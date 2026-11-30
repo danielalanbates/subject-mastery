@@ -201,6 +201,13 @@ def run(browser, name, width, base, base_v3, base_broken):
     page.wait_for_function("window.__smAudio().src.includes('audio/v/nova/') && !window.__smAudio().paused && !window.__smAudio().muted && window.__smAudio().currentTime > 1")
     st = audio_state(page)
     check(f'{tag} switch while playing: keeps playing in the new voice, unmuted', not st['paused'] and not st['muted'] and st['t'] > 1, json.dumps(st))
+    if name == 'chromium':   # the null sink gives Chromium a clock; WebKit needs a running audio device
+        try:
+            page.wait_for_function("(t0) => window.__smAudio().currentTime > t0 + 0.3", arg=st['t'], timeout=6000)
+            moving = True
+        except Exception:
+            moving = False
+        check(f'{tag} switch while playing: the new recording is actually advancing', moving, json.dumps([st['t'], audio_state(page)['t']]))
     page.click('.play-btn')
     page.wait_for_function("window.__smAudio().paused")
     page.select_option('#voice-select', 'tone')
@@ -320,7 +327,9 @@ def main():
     srvb, baseb = serve(V4, broken=('audio/v/nova/',))
     try:
         with sync_playwright() as pw:
-            engines = [('chromium', pw.chromium, {'args': ['--mute-audio', '--autoplay-policy=no-user-gesture-required']})]
+            # --disable-audio-output: a null audio sink with its own clock, so nothing reaches the speakers and
+            # playback advances even when the Mac's audio device is not running.
+            engines = [('chromium', pw.chromium, {'args': ['--mute-audio', '--disable-audio-output', '--autoplay-policy=no-user-gesture-required']})]
             if '--webkit' in sys.argv:
                 engines.append(('webkit', pw.webkit, {}))
             for name, kind, opts in engines:

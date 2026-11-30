@@ -57,8 +57,9 @@ Open `http://127.0.0.1:8765/`. Without recordings, lessons use browser speech. T
 | `SM_REPO` | Canonical source checkout when running a local mirror |
 | `SM_BUILD` | Build workspace; defaults to `~/Downloads/subject-mastery-build` |
 | `SM_CONTENT_DIR`, `SM_WEB_DIR`, `SM_DIST_DIR` | Override content, player source, or build destination |
-| `SM_AUDIO_DIR` | Recording folder (John-voice MP3 masters with JSON sidecars) |
-| `SM_VOICES_DIR`, `SM_PIPER_PYTHON` | Installed Piper voice models and Python environment |
+| `SM_AUDIO_ROOT` | Recording masters, one folder per voice id (`<root>/<voice>/<lesson key>.mp3` with JSON sidecars). Keep it on a local disk |
+| `SM_PHONON_PYTHON`, `SM_ASR_PYTHON`, `HF_HOME` | Python environments for the Phonon engine and the speech-recognition listener, and where their models download (docs/VOICE.md) |
+| `SM_VOICES_DIR`, `SM_PIPER_PYTHON` | Piper voice models and Python environment (the legacy John voice) |
 | `SM_SECRETS_FILE` | Ignored JSON credential file, or use provider environment variables |
 | `SM_APP_SITE` | Verified static build to bundle in the Mac beta |
 
@@ -80,7 +81,7 @@ python3 -B web/tests/e2e_math_plan.py ~/Downloads/subject-mastery-build/dist ~/D
 SM_APP_SITE=~/Downloads/subject-mastery-build/dist bash app/build_app.sh
 ```
 
-GitHub Actions validates player logic, content builds, the ten-minute recording gate and privacy. Browser tests run headlessly in isolated contexts and use mocked accounts. The Mathematics plan test uses a silent test voice to verify recording-to-speech transitions; it does not assess pronunciation. Validation details are in [docs/VALIDATION.md](docs/VALIDATION.md).
+`tools/verify.sh` runs the player tests, the pipeline tests (ten-minute recording gate, voices, audio check), the content contract and the privacy scan on your own machine. Nothing runs on GitHub's servers: the workflow file is manual-only. Browser tests run headlessly and silently in isolated contexts and use mocked accounts. The Mathematics plan test uses a silent test voice to verify recording-to-speech transitions; it does not assess pronunciation. Validation details are in [docs/VALIDATION.md](docs/VALIDATION.md).
 
 ## Repository map
 
@@ -112,6 +113,6 @@ The canonical source lives in the Google Drive Code workspace. Build artifacts, 
 
 Public source is licensed under **PolyForm Noncommercial 1.0.0 with a commercial-use rider**. Noncommercial use is free. Commercial use requires a separate agreement with Bates LLC; standard terms are 10% of gross revenue attributable to the product/service incorporating the software. This is source available, not OSI open source. See [LICENSE](LICENSE).
 
-The small Piper adapter is separately GPL-3.0-or-later; reused icons retain their original ISC/MIT notices. See [NOTICE](NOTICE) and `LICENSES/`. Piper and its voice models are external tools, not included in git.
+The small Piper adapter is separately GPL-3.0-or-later; reused icons retain their original ISC/MIT notices. See [NOTICE](NOTICE) and `LICENSES/`. The speech engines (Phonon, Piper), their voice models and the Whisper listener are external tools, not included in git.
 
 Report bugs and factual corrections through GitHub issues or **help@batesai.org**. Include the lesson or screen, expected behavior and a way to reproduce it. Pull requests are welcome.

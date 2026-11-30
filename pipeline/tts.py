@@ -537,12 +537,32 @@ def free_gb():
     return shutil.disk_usage(os.path.expanduser("~")).free / 1e9
 
 
+def busy_program():
+    """The command line of a running program that matches SM_YIELD_TO, or None. Shells, interpreters
+    and tools are ignored, so a script or editor that merely mentions the pattern does not count."""
+    if not YIELD_TO:
+        return None
+    skip = {"zsh", "bash", "sh", "pgrep", "ps", "rsync", "node", "grep", "tail", "nohup", "claude"}
+    out = subprocess.run(["ps", "-Ao", "comm=,args="], capture_output=True, text=True).stdout
+    for line in out.splitlines():
+        comm, _, args = line.strip().partition(" ")
+        name = os.path.basename(comm).lower()
+        if name in skip or name.startswith("python"):
+            continue
+        if re.search(YIELD_TO, line, flags=re.I):
+            return (args.strip() or comm)[:80]
+    return None
+
+
 def wait_while_busy():
     """Block while a program named by SM_YIELD_TO is running."""
     waited = False
-    while YIELD_TO and subprocess.run(["pgrep", "-f", YIELD_TO], capture_output=True).returncode == 0:
+    while True:
+        who = busy_program()
+        if not who:
+            break
         if not waited:
-            log(f"waiting: a program matching {YIELD_TO!r} is running")
+            log(f"waiting: {who} is running (SM_YIELD_TO)")
             waited = True
         time.sleep(60)
     if waited:

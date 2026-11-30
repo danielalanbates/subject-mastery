@@ -9,7 +9,12 @@ garble words (any autoregressive model, e.g. Phonon) is checked before a page is
 and how voices are compared (voice_compare.py). Pure functions, no audio code: the listening
 is done by asr_worker.py.
 
-    judge(segments, transcripts) -> {"status": "ok"|"fail", "wer": 1.8, "issues": [...], ...}
+    judge_segment(text, heard)   -> {"verdict": "ok"|"retry"|"fail", "why": "...", ...}   one segment
+    judge(segments, transcripts) -> {"status": "ok"|"fail", "wer": 1.8, "issues": [...], ...}   a whole page
+
+"fail" means the page must not be published with that take (a skip, a repeat, a garble, silence).
+"retry" is a blemish worth another take but not worth holding a page back for: an extra sound
+after the last word, a last word not heard, two words dropped, a short heading not heard exactly.
 
 Spelling differences that are not voice errors are evened out first (canon): Whisper writes
 "19th", "66", "St." and "NADH" where the script says "nineteenth", "sixty six", "Saint" and
@@ -31,6 +36,8 @@ EXTRA_RUN = 6        # this many heard words in a row that are not in the script
 SEGMENT_WER = 30.0   # a segment of at least SEGMENT_MIN words this wrong is garbled
 SEGMENT_MIN = 12
 LESSON_WER = 8.0     # the whole page this wrong is not publishable, whatever the cause
+SMALL_RUN = 2        # this many words dropped or added in a row is worth another take (verdict "retry")
+SHORT_SEGMENT = 4    # a heading this short should be heard exactly
 
 
 def _two(n):
@@ -102,14 +109,18 @@ def canon(text):
 def align(ref_text, hyp_text):
     """Compare one stretch of script with what was heard.
     -> {"words", "errors", "missing" (longest run of script words not heard), "extra" (longest run of
-        heard words not in the script), "diffs": [(op, script words, heard words), ...]}"""
+        heard words not in the script), "tail" (extra words heard after the script's last word),
+        "cut" (script words at the very end that were not heard), "diffs": [(op, script, heard), ...]}"""
     r, h = canon(ref_text), canon(hyp_text)
-    errors = missing = extra = 0
+    errors = missing = extra = tail = cut = 0
     diffs = []
     for op, a1, a2, b1, b2 in difflib.SequenceMatcher(None, r, h, autojunk=False).get_opcodes():
         if op == "equal":
             continue
         errors += max(a2 - a1, b2 - b1)
+        if a2 == len(r) and r:   # at the very end of the script: extra words are a tail, lost ones a cut
+            tail = max(0, (b2 - b1) - (a2 - a1))
+            cut = max(0, (a2 - a1) - (b2 - b1))
         if op == "delete":
             missing = max(missing, a2 - a1)
         elif op == "insert":
@@ -118,35 +129,69 @@ def align(ref_text, hyp_text):
             missing = max(missing, (a2 - a1) - (b2 - b1))
             extra = max(extra, (b2 - b1) - (a2 - a1))
         diffs.append((op, " ".join(r[a1:a2]), " ".join(h[b1:b2])))
-    return {"words": len(r), "errors": errors, "missing": missing, "extra": extra, "diffs": diffs}
+    return {"words": len(r), "errors": errors, "missing": missing, "extra": extra, "tail": tail, "cut": cut,
+            "diffs": diffs}
+
+
+def judge_segment(text, heard):
+    """One segment's verdict: "ok", "retry" (a blemish worth another take) or "fail" (unpublishable)."""
+    a = align(text, heard or "")
+    words = a["words"]
+    wer = 100.0 * a["errors"] / max(1, words)
+    verdict, why = "ok", ""
+    if words >= 2 and not canon(heard or ""):
+        verdict, why = "fail", "nothing was heard for this segment"
+    elif a["missing"] >= MISSING_RUN:
+        verdict, why = "fail", f"{a['missing']} script words in a row were not heard"
+    elif a["extra"] >= EXTRA_RUN:
+        verdict, why = "fail", f"{a['extra']} extra words in a row were heard"
+    elif words >= SEGMENT_MIN and wer > SEGMENT_WER:
+        verdict, why = "fail", f"{wer:.0f}% of the words differ"
+    elif a["tail"] >= 1:
+        verdict, why = "retry", "an extra sound was heard after the last word"
+    elif a["cut"] >= 1:
+        verdict, why = "retry", "the last word was not heard"
+    elif a["missing"] >= SMALL_RUN:
+        verdict, why = "retry", f"{a['missing']} script words in a row were not heard"
+    elif a["extra"] >= SMALL_RUN:
+        verdict, why = "retry", f"{a['extra']} extra words in a row were heard"
+    elif words <= SHORT_SEGMENT and a["errors"]:
+        verdict, why = "retry", "a short heading was not heard exactly"
+    return {"verdict": verdict, "why": why, "words": words, "errors": a["errors"], "wer": round(wer, 1)}
+
+
+def rank(v):
+    """Lower is better: keeps the best of several takes of one segment."""
+    return ({"ok": 0, "retry": 1, "fail": 2}[v["verdict"]], v["errors"])
+
+
+def page_summary(verdicts):
+    """The page-level record for a sidecar, from its segments' final verdicts."""
+    words = sum(v["words"] for v in verdicts)
+    errors = sum(v["errors"] for v in verdicts)
+    return {"wer": round(100.0 * errors / max(1, words), 2), "blemishes": sum(1 for v in verdicts if v["verdict"] == "retry")}
 
 
 def judge(segments, transcripts):
     """Whole-page verdict from per-segment transcripts.
     segments: [(speakable text, pause)], transcripts: [heard text] in the same order.
-    A page fails when any segment has a skip (MISSING_RUN), a repeat or invention (EXTRA_RUN), is
-    garbled (SEGMENT_WER), or the page as a whole is over LESSON_WER."""
-    issues, words, errors = [], 0, 0
+    A page fails when any segment is silent, has a skip (MISSING_RUN), a repeat or invention
+    (EXTRA_RUN), is garbled (SEGMENT_WER), or the page as a whole is over LESSON_WER."""
+    issues, verdicts = [], []
     worst = 0.0
     for i, ((text, _pause), heard) in enumerate(zip(segments, transcripts)):
-        a = align(text, heard or "")
-        words += a["words"]
-        errors += a["errors"]
-        seg_wer = 100.0 * a["errors"] / max(1, a["words"])
-        worst = max(worst, seg_wer if a["words"] >= SEGMENT_MIN else 0.0)
-        why = None
-        if a["missing"] >= MISSING_RUN:
-            why = f"{a['missing']} script words in a row were not heard"
-        elif a["extra"] >= EXTRA_RUN:
-            why = f"{a['extra']} extra words in a row were heard"
-        elif a["words"] >= SEGMENT_MIN and seg_wer > SEGMENT_WER:
-            why = f"{seg_wer:.0f}% of the words differ"
-        if why:
-            issues.append({"segment": i, "why": why, "script": text[:160], "heard": (heard or "")[:160]})
-    wer = round(100.0 * errors / max(1, words), 2)
+        v = judge_segment(text, heard)
+        verdicts.append(v)
+        worst = max(worst, v["wer"] if v["words"] >= SEGMENT_MIN else 0.0)
+        if v["verdict"] == "fail":
+            issues.append({"segment": i, "why": v["why"], "script": text[:160], "heard": (heard or "")[:160]})
+    summary = page_summary(verdicts)
+    wer = summary["wer"]
     if not issues and wer > LESSON_WER:
         issues.append({"segment": -1, "why": f"{wer}% of the page's words differ"})
-    return {"status": "fail" if issues else "ok", "wer": wer, "words": words, "worstSegmentWer": round(worst, 1),
+    return {"status": "fail" if issues else "ok", "wer": wer, "words": sum(v["words"] for v in verdicts),
+            "worstSegmentWer": round(worst, 1), "blemishes": summary["blemishes"],
+            "blemishNotes": [f"segment {i}: {v['why']}" for i, v in enumerate(verdicts) if v["verdict"] == "retry"],
             "issues": issues}
 
 

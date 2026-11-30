@@ -211,7 +211,9 @@ export async function renderLesson(ctx, route) {
     const recorded = !!narration && !!engine && engine.kind === 'audio';
     credit.hidden = !recorded;
     if (recorded) {
-      credit.append(showPicker ? null : icon('speaker'),
+      // (Element.append would print a null child as the word "null".)
+      if (!showPicker) credit.append(icon('speaker'));
+      credit.append(
         h('span', null, narration.voice ? voiceLine(narration.voice, voices) : 'Recorded narration', ' · '),
         h('a', { href: `${href.about()}?credits` }, 'Credits'));
     }

@@ -92,7 +92,7 @@ export async function renderAccount(ctx) {
     const rateSel = h('select', { id: 'pref-rate' }, RATES.map((r) => h('option', { value: String(r), selected: p.rate === r ? true : null }, `${r}×`)));
     rateSel.addEventListener('change', () => ctx.prefs.set({ rate: Number(rateSel.value) }));
     // Narration voice: shown once the library has more than one (CONTRACT v4).
-    let voiceRow = null;
+    let voiceRow = [];
     if (voices.length > 1) {
       const voiceSel = h('select', { id: 'pref-voice', 'aria-describedby': 'pref-voice-hint' },
         h('option', { value: '', selected: !p.voice ? true : null }, 'Automatic (each page’s best voice)'),
@@ -107,7 +107,7 @@ export async function renderAccount(ctx) {
       h('h2', { id: 'prefs-h' }, 'Listening preferences'),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-mode' }, 'Show pages as'), modeSel),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-rate' }, 'Speed'), rateSel),
-      voiceRow,
+      ...voiceRow,
       toggle('Autoplay the next page', p.autoplayNext, (v) => ctx.prefs.set({ autoplayNext: v }), { hint: 'When a page finishes, the next one starts on its own.' }));
   }
 

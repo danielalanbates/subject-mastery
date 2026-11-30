@@ -47,13 +47,21 @@ If the workspace is gone (it is in a temporary folder that a reboot clears), rec
 `ptts` environment (docs/VOICE.md "How to render"), point `SM_AUDIO_ROOT` at the masters and run
 `tts.py --voice hadley <subject>` per subject. Nothing already rendered is lost.
 
+## Where the session of 2026-11-30 stopped (usage limit)
+
+- **Hadley has finished Economics (61 of 61, none withheld).** A build with it passed `web/tests/e2e_voices_site.py` 21 of 21 locally, but it is **not deployed**: the live site still plays John everywhere. Publishing it is the next step below, starting at step 3.
+- The render carries on by itself with the other subjects, then Trevor.
+- An independent code review of the v0.3.0 voice code was started and stopped unfinished; nothing from it has been applied. Run one before the next release.
+- The v0.3.0 GitHub release was still uploading its 1.56 GB site archive. If it is still a draft, upload `subject-mastery-v0.3.0-web.zip` again (`gh release upload`) and publish it.
+- Branch `voices-rollout` holds two commits after v0.3.0 (a fairer audio check, this note, the site voice check). Merge it with the next release.
+
 ## Publish a newly narrated subject (repeat as subjects finish)
 
 1. `python3 -B pipeline/build.py` with `SM_AUDIO_ROOT` set. A voice appears for a subject once it has
    read 95% of it (`minSubjectCoverage`); the build prints which voices are still held back.
 2. For the four new subjects, set their status to `available` in `content/catalog.json` once Hadley has
    read them, and rebuild. Commit that change.
-3. `tools/verify.sh`, then the browser suites against the build (README), then
+3. `tools/verify.sh`, then the browser suites against the build (README) and `web/tests/e2e_voices_site.py --dist <dist>`, then
    `SM_BUILD=<workspace> tools/deploy_audio.sh <dist>` (uploads only new files, verifies every recording).
 4. In a website checkout on a new branch from its `main`: `scripts/stage_subjectmastery.sh <dist>`,
    `node --test tests/*.test.mjs`, commit, push. Test the Cloudflare preview

@@ -1,0 +1,24 @@
+# The Binomial and Geometric Distributions
+
+Imagine a multiple-choice quiz: what's the chance of six correct guesses on ten questions? Or, fixing a software bug: how many attempts until success? These questions use discrete probability distributions. We've explored discrete random variables, which count listable outcomes, and expected value, the average outcome over many repetitions. Today, we'll dive into two powerful models for discrete random variables: the binomial and geometric distributions. These models provide frameworks for understanding situations involving repeated trials.
+
+First, consider the binomial distribution. It models a fixed number of independent trials, each with two outcomes: "success" or "failure." The probability of success must be constant. The random variable counts the number of successes in these trials. To find the probability of exactly k successes in n trials, we multiply the number of ways to choose k successes, the probability of success to the power of k, and the probability of failure to the power of n minus k.
+
+Think of flipping a fair coin ten times. Each flip is an independent trial with two outcomes: heads or tails. The probability of success is one-half. If we want the probability of exactly seven heads in ten flips, the binomial distribution is our tool. Let's also consider a quality control example: selecting three items from a large production line, where ten percent are defective. What's the probability that exactly one item is defective?
+
+Here, for the quality control example, we have three trials, with a success probability of zero point one. The random variable, capital X, is the number of defective items. To find the probability that capital X equals one, we calculate the probability of one success and two failures, multiplied by the three possible sequences (for example, defective-not-not). This results in zero point two four three. For any binomial distribution, the expected value, or mean, is the number of trials multiplied by the probability of success. The variance is that value multiplied by the probability of failure.
+
+Now, let's turn to the geometric distribution. While the binomial counts successes in a fixed number of trials, the geometric counts the number of trials until the first success occurs. Like the binomial, it requires independent trials with two outcomes and a constant probability of success.
+
+Consider a salesperson making cold calls, with a five percent chance of a sale on any call. What's the probability of making their first sale on the fourth call? This means the first three calls must be failures, and the fourth call a success. The probability of a failure is one minus zero point zero five, which is zero point nine five. So, the probability is zero point nine five cubed multiplied by zero point zero five, which is approximately zero point zero four two nine.
+
+For the geometric distribution, the expected value, or mean, is simply one divided by the probability of success. The variance is the probability of failure divided by the square of the probability of success. A unique characteristic is its memoryless property: the probability of needing additional trials to achieve the first success does not depend on how many trials have already occurred without success.
+
+Finally, a quick note on the hypergeometric distribution. This model is used when sampling without replacement from a small, finite population, where the probability of success changes with each item drawn. For instance, drawing cards from a deck without putting them back. However, when the population is large relative to the sample size, the hypergeometric distribution can be closely approximated by the binomial distribution.
+
+Understanding these distributions helps us model and predict outcomes in a wide range of real-world situations, from quality control to marketing. Next, we'll explore another powerful discrete distribution, the Poisson distribution, which helps us model counts of events occurring over a continuous interval, such as time or space.
+
+## Key ideas
+- The binomial distribution models the number of successes in a fixed number of independent trials, with its mean being the number of trials times the probability of success, and its variance being the number of trials times the probability of success times the probability of failure.
+- The geometric distribution models the number of trials until the first success, has a memoryless property, and its mean is one divided by the probability of success, while its variance is the probability of failure divided by the square of the probability of success.
+- The hypergeometric distribution is used for sampling without replacement from a small population, but it approaches the binomial distribution when the population is large relative to the sample size.

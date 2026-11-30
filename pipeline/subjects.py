@@ -473,4 +473,327 @@ Modern physics: special relativity (time dilation, length contraction, mass-ener
                     "must be written in full words. Credit discoveries accurately and say when a 'first' is disputed. Never "
                     "give instructions for building weapons or dangerous devices; stay with standard textbook physics.",
     },
+    "statistics": {
+        "title": "Statistics",
+        "tagline": "Data, probability, inference and how to reason with uncertainty.",
+        "description": "Introductory and intermediate statistics made for listening, picking up where the Mathematics "
+                       "path ends. It starts with how data are collected and described, builds probability, "
+                       "distributions, sampling and the logic of confidence intervals and hypothesis tests, then rises "
+                       "to regression, analysis of variance, nonparametric and resampling methods, Bayesian reasoning "
+                       "and the design of studies. Every formula is spoken in words, and every number is interpreted "
+                       "in context.",
+        "category": "Mathematics & Computing",
+        "color": "#0b7a5b",
+        "reference": """\
+Align scope and order with a standard introductory college statistics course (chapter order of OpenStax Introductory Statistics 2e, used as reference only), then rising to regression, ANOVA, nonparametric methods, Bayesian reasoning and study design. The learner has finished the Mathematics subject (college algebra); no calculus required.
+Data and sampling: what statistics is and the cycle of a statistical investigation; populations, samples, parameters and statistics; variables and types of data (categorical and quantitative, discrete and continuous, levels of measurement); sampling methods (simple random, stratified, cluster, systematic, convenience) and sources of bias (undercoverage, nonresponse, voluntary response, question wording); observational studies and experiments (treatments, control groups, random assignment, blinding and placebos).
+Describing data: displaying data described in words (bar charts, dot plots, stem-and-leaf plots, histograms); the shape of a distribution (symmetry, skew, modes, gaps and outliers); measures of center (mean, median, mode, and when each misleads); measures of spread (range, interquartile range, variance, standard deviation); measures of position (percentiles, quartiles, the five-number summary and box plots described in words, z-scores).
+Probability: the language of probability (experiments, sample spaces, events, relative frequency and the law of large numbers); the complement and addition rules and mutually exclusive events; conditional probability and two-way tables; independence, the multiplication rule and tree diagrams described in words; Bayes' theorem through natural frequencies (base rates, false positives and false negatives).
+Random variables and the normal distribution: discrete probability distributions, expected value and standard deviation; the binomial distribution (the geometric and hypergeometric distributions in brief); the Poisson distribution; continuous random variables as area under a density curve (the uniform and exponential distributions); the normal distribution, the empirical rule and the standard normal distribution (z-scores, probabilities, percentiles, checking normality).
+Sampling distributions and confidence intervals: sampling variability and sampling distributions by simulation; the central limit theorem and the standard error of a sample mean and a sample proportion; confidence intervals for a mean (the Student t distribution and degrees of freedom); confidence intervals for a proportion; what a confidence level means and does not mean, the margin of error and choosing a sample size.
+Hypothesis testing: the logic of a significance test (null and alternative hypotheses, one-sided and two-sided tests); test statistics and the p-value stated correctly; significance level, type one and type two errors, and power; one-sample tests for a mean and for a proportion; statistical versus practical significance (effect size, the link to confidence intervals, misuses of p-values).
+Comparing groups and categorical data: two independent means (the Welch t test); matched pairs; two proportions; the chi-square distribution and goodness-of-fit tests; chi-square tests of independence and homogeneity (expected counts, conditions, Simpson's paradox).
+Correlation and simple regression: scatterplots described in words and the correlation coefficient; the least-squares regression line (slope and intercept interpreted in context); residuals and the coefficient of determination; outliers, influential points and the dangers of extrapolation; inference for the slope (confidence and prediction intervals) and correlation versus causation (lurking and confounding variables).
+ANOVA and multiple regression: the F distribution and comparing two variances; one-way analysis of variance (variation between groups and within groups); multiple comparisons (Tukey and Bonferroni) and two-way designs with interaction in brief; multiple regression (coefficients holding other variables fixed, categorical predictors, multicollinearity); model checking, overfitting and logistic regression in brief.
+Nonparametric and resampling methods: when assumptions fail (robustness, outliers, ranks); the sign test and the Wilcoxon signed-rank test; the Wilcoxon rank-sum (Mann-Whitney) and Kruskal-Wallis tests; Spearman rank correlation; the bootstrap and permutation tests.
+Bayesian reasoning: Bayes' theorem revisited as updating beliefs with evidence; prior, likelihood and posterior (estimating a proportion); credible intervals compared with confidence intervals; Bayes factors and comparing hypotheses; the frequentist and Bayesian schools compared fairly (what probability means, choosing priors, where each is used).
+Study design and statistics in practice: designing experiments (randomization, replication, blocking, factorial designs); observational studies and causal inference (confounding, matching, natural experiments, the Bradford Hill considerations); surveys and polls (sampling frames, weighting, the margin of error in the news); reproducibility (multiple testing, p-hacking, preregistration, meta-analysis); reading and communicating statistics honestly, and where statistics goes next (data science and machine learning).""",
+        "guidance": "This subject is heard, not seen, so statistics must work by ear. Follow the Mathematics subject's "
+                    "rules for speaking mathematics: write every symbol, formula and expression in words, every time, and "
+                    "never type an equals sign, plus sign, slash, caret, square root sign, summation sign, percent sign, "
+                    "inequality sign, superscript, subscript or grouping parentheses. Say a formula as a sentence before "
+                    "naming any letters ('the standard error of the mean is the standard deviation divided by the square "
+                    "root of the sample size'). Name quantities by their role ('the sample mean', 'the population standard "
+                    "deviation', 'the sample proportion', 'the null hypothesis') rather than by notation; if the usual "
+                    "notation helps, say it once in words (mu, sigma, x bar, p hat) and always write Greek letters as words. "
+                    "Say 'negative one point five' for a negative z-score and 'minus' only for subtraction. Say decimals "
+                    "and significance levels in words ('point zero five'), write 'percent' in full, and never write a range "
+                    "of numbers with a dash ('between twenty and thirty'). Spell out abbreviations: write analysis of "
+                    "variance, interquartile range, standard deviation and randomized controlled trial in full, never as "
+                    "capital-letter acronyms, because the voice spells short capital words letter by letter. Write 'type "
+                    "one error' and 'type two error', never Roman numerals. The narrator's voice reads a lone letter a as "
+                    "the word 'a' (it says 'uh'), so never use a or capital A as the name of a variable, event, group, "
+                    "treatment, point or answer choice; say 'the treatment group' and 'the control group', 'the first "
+                    "event', or use other letters (event E and event F, group one and group two), and when a famous formula "
+                    "such as Bayes' theorem is usually printed with A and B, say so once, then use other letters or role "
+                    "names. Say odds and ratios in words ('three to one') and never put a colon between numbers, which the "
+                    "voice reads as a Bible verse. Write numbers of four or more digits that are not years with commas "
+                    "(1,250), because a bare 1250 is read as a year. Never rely on a picture or a table: describe every "
+                    "graph in words (for a distribution, its shape, center, spread and any outliers; for a scatterplot, its "
+                    "direction, form and strength), give the counts of a two-way table in sentences, and never ask the "
+                    "listener to look up a value in a printed table; say what a calculator or software gives. Keep data sets "
+                    "tiny (five or six values) so they can be held in memory, use small round numbers, walk through every "
+                    "calculation step by step in sentences, name intermediate results, and state each answer plainly. "
+                    "Explain why each method works, not only how to apply it. Interpret every number in context with its "
+                    "units ('a standard deviation of about four minutes, so most waits fall within a few minutes of the "
+                    "average'). Keep correlation and causation apart every time: an association in observational data does "
+                    "not show cause, so name possible lurking or confounding variables and say that well-designed randomized "
+                    "experiments are what best support causal claims. State the p-value correctly: it is the probability, "
+                    "computed assuming the null hypothesis is true, of a result at least as extreme as the one observed; it "
+                    "is not the probability that the null hypothesis is true or that the result happened by chance, a large "
+                    "p-value does not prove the null hypothesis, and statistical significance is not practical importance, "
+                    "so give an effect size or confidence interval alongside it. Say 'fail to reject the null hypothesis', "
+                    "never 'accept the null hypothesis'. State the confidence level correctly: the method captures the true "
+                    "value in about ninety-five percent of repeated samples; do not say there is a ninety-five percent "
+                    "probability that this particular interval contains it, and explain that a Bayesian credible interval "
+                    "does allow that reading. Present frequentist and Bayesian approaches as legitimate schools and name "
+                    "their real disagreements fairly (what probability means, how to choose priors). Label every made-up "
+                    "example as made up ('suppose a class of five students'); never invent statistics, study results or "
+                    "survey figures and present them as real; give well-established real figures with 'about' and their "
+                    "source and year. Where textbooks differ on a convention (dividing by the sample size or by one less "
+                    "than the sample size for the variance, the rule of thumb for a large enough sample, how quartiles are "
+                    "computed), say so and state the convention this course uses. Keep examples neutral: when polls, "
+                    "health, money or religion appear, never use statistics to argue for a political side or for or against "
+                    "faith, and give no personal medical or financial advice. When the history of the field comes up, "
+                    "credit Galton, Pearson and Fisher for their methods and state plainly and soberly that they promoted "
+                    "eugenics.",
+    },
+    "philosophy": {
+        "title": "Philosophy",
+        "tagline": "The big questions of knowledge, reality, mind and the good life, and how philosophers argue.",
+        "description": "Entry-level college philosophy made for listening, rising to advanced work. It starts with "
+                       "what philosophy is and how arguments work, tells the story of philosophy from the ancient "
+                       "Greeks, India and China through the medieval, modern and contemporary periods, and then "
+                       "takes up the main questions in turn: knowledge, reality, mind, God, ethics and politics, "
+                       "science and art. Every position is presented at its strongest alongside its serious "
+                       "objections, and every argument is spoken in plain sentences.",
+        "category": "Humanities",
+        "color": "#7a4b9e",
+        "reference": """\
+Align scope and order with a standard introduction to philosophy course (OpenStax Introduction to Philosophy topic order as reference only) rising to history of philosophy (ancient, medieval, modern, contemporary), logic and argument, epistemology, metaphysics, philosophy of mind, philosophy of religion, ethics overview, political philosophy, philosophy of science, aesthetics. Ethics and Logic are separate subjects, so cover them only at survey depth.
+Doing philosophy: what philosophy is and its main branches; how philosophy relates to science and to religious faith; arguments, premises and conclusions in plain words; charity, clarity, intuitions and thought experiments; Socrates, the Socratic method and the examined life.
+Ancient philosophy: the Presocratics (Thales, Heraclitus, Parmenides, Zeno, the atomists) and the Sophists; the trial of Socrates and Plato (the Forms, the cave, the soul and the just city); Aristotle (substance, the four causes, the soul, virtue and the good life); the Hellenistic schools (Stoics, Epicureans, Skeptics) and Plotinus; classical Indian philosophy (the Upanishads, Nyaya and Vedanta, Jain thought, the Buddhist teachings of no-self and dependent origination); classical Chinese philosophy (Confucius and Mencius, Laozi and Zhuangzi, the Mohists, Xunzi).
+Medieval philosophy: Augustine and Boethius (Neoplatonism, time, evil, grace, providence and free will); Islamic and Jewish philosophy (al-Kindi, al-Farabi, Avicenna, al-Ghazali, Averroes, Maimonides); Anselm (faith seeking understanding), Abelard and the problem of universals; Thomas Aquinas on faith and reason, God, the soul and natural law; Duns Scotus, William of Ockham and the late medieval turn, with Shankara in India and Zhu Xi in China.
+Early modern philosophy: the Renaissance and the scientific revolution (Machiavelli, Montaigne, Bacon, Galileo); Descartes (the method of doubt, I think therefore I am, mind and body) and his critics, including Elisabeth of Bohemia; the rationalists Spinoza and Leibniz; the empiricists Locke, Berkeley and Hume; Kant's critical philosophy (the limits of reason and how the mind structures experience).
+Late modern and contemporary philosophy: Hegel, Marx and the philosophy of history; Schopenhauer, Kierkegaard and Nietzsche; pragmatism (Peirce, James, Dewey) and the analytic turn (Frege, Russell, the early and later Wittgenstein, logical positivism and its decline); phenomenology and existentialism (Husserl, Heidegger, Sartre, de Beauvoir, Camus); philosophy since 1950 (Quine, the revival of metaphysics and philosophy of religion, critical theory, feminist philosophy, postmodernism, African and global philosophy today).
+Logic and argument at survey depth: deductive and inductive arguments, validity, soundness and strength; common valid forms (modus ponens, modus tollens, the chain argument) and their look-alike fallacies (affirming the consequent, denying the antecedent); informal fallacies (ad hominem, straw man, begging the question, false dilemma, appeal to authority, slippery slope); inference to the best explanation, analogy and how to map and evaluate a real argument.
+Epistemology: what knowledge is (the justified true belief account) and the Gettier problem; skepticism (Descartes' dream and demon, the brain in a vat) and replies (Moore, contextualism, externalism); reason and experience revisited (knowledge independent of experience and knowledge from experience, Kant's middle way); theories of justification (foundationalism, coherentism, reliabilism, virtue epistemology); perception, memory, testimony, disagreement and the ethics of belief (Clifford and William James).
+Metaphysics: what metaphysics studies, existence and the debate over universals (realism, nominalism, conceptualism); substance, identity and change (the ship of Theseus); personal identity over time (Locke's memory view, bodily and psychological continuity, Parfit); causation, laws of nature, time and possibility (Hume and his critics, the tensed and tenseless views of time, possible worlds); free will (hard determinism, compatibilism, libertarian free will and moral responsibility).
+Philosophy of mind: the mind-body problem, substance and property dualism and the interaction problem; behaviorism and the mind-brain identity theory; functionalism and the computer model of the mind; consciousness and the hard problem (qualia, Nagel's bat, Jackson's Mary, philosophical zombies); artificial intelligence, the Turing test and Searle's Chinese room, other minds and animal minds.
+Philosophy of religion: the concept of God, the divine attributes and the ontological argument (Anselm, Gaunilo, Kant, Plantinga); cosmological arguments (Aquinas's five ways, the kalam argument, Leibniz on sufficient reason) and their critics; design and fine-tuning arguments (Paley, Hume, Darwin, the multiverse reply) and the moral argument; the problem of evil (logical and evidential forms, the free will defense, soul-making, skeptical theism) and divine hiddenness; faith and reason (evidentialism, fideism, Pascal's wager, Reformed epistemology), religious experience, miracles and religious diversity.
+Ethics and political philosophy at survey depth: metaethics in brief (moral realism, relativism, divine command theory and the Euthyphro dilemma); the major normative theories (consequentialism, Kantian deontology, virtue ethics, natural law); the social contract and political authority (Hobbes, Locke, Rousseau); liberty, equality and justice (Mill's harm principle, Wollstonecraft, Rawls, Nozick, communitarian critics); the great political traditions (conservatism and Burke, liberalism, socialism and Marx) and democracy and its critics from Plato to the present.
+Philosophy of science, aesthetics and a closing look: the problem of induction and how evidence confirms theories; what makes science science (Popper's falsification, Kuhn's paradigms and scientific revolutions); scientific realism and anti-realism, explanation, and science and religion (conflict, independence, dialogue and integration); aesthetics (beauty and taste from Plato to Hume and Kant, what art is, art and morality); the open questions of philosophy and how to keep thinking philosophically.""",
+        "guidance": "Teach philosophy as careful argument, not a list of names and opinions. Present each position "
+                    "at its strongest, as its best defenders would state it, then name the most serious objections "
+                    "and replies, and say where the debate stands today. Keep historical claims and arguments apart: "
+                    "first say what a thinker held and why, in context, then weigh the argument on its merits, and "
+                    "make clear which you are doing. When the reading of a text is disputed (the historical Socrates "
+                    "and Plato's Socrates, Kant, Nietzsche, the early and later Wittgenstein), name the main "
+                    "readings. Be fair to religious and secular views alike: give theistic arguments with their "
+                    "strongest atheistic objections and atheistic arguments with their strongest theistic replies "
+                    "(the Euthyphro dilemma together with the reply that grounds goodness in God's nature); never "
+                    "mock belief or unbelief, never preach, and leave the verdict on open questions to the listener, "
+                    "while saying plainly when an argument is invalid or a historical claim is false. Fair is not "
+                    "false balance: state settled science accurately (the age of the universe, evolution) and keep "
+                    "it apart from the philosophical question an argument raises. Say that what neuroscience shows "
+                    "about free will and consciousness (for example Libet's experiments) is disputed. Historians of "
+                    "science largely reject the simple warfare story of science and religion popularized by Draper "
+                    "and White; say so, and name the real disagreements that remain. Do not claim what most "
+                    "philosophers believe unless it is well established, and never invent survey percentages. Treat "
+                    "Indian, Chinese, Islamic, Jewish, African and Indigenous thought as philosophy, as seriously as "
+                    "the European tradition, and include women philosophers where the record places them (Elisabeth "
+                    "of Bohemia, Mary Wollstonecraft, Simone de Beauvoir). Separate what a thinker wrote from how "
+                    "later movements used it (Rousseau, Marx, Nietzsche). State conservative, liberal, libertarian "
+                    "and socialist traditions in terms their own adherents would accept; never take sides on current "
+                    "partisan issues or characterize living politicians. Ethics and Logic are separate subjects: "
+                    "survey them only, with no formal proofs, truth-table methods or long applied-ethics debates. "
+                    "Correct famous myths: educated medieval Europeans knew the earth is round; no scholastic "
+                    "debated how many angels can dance on a pin; the line about defending to the death your right to "
+                    "say it is by Evelyn Beatrice Hall, not Voltaire. Credit thought experiments to their authors "
+                    "(Gettier, Jackson, Searle, Nagel) and never invent quotations or attributions. Quote only short "
+                    "public-domain passages (works written in English before 1931, such as Locke, Hume and Mill, or "
+                    "old translations such as Benjamin Jowett's Plato), naming the source; paraphrase modern writers "
+                    "and modern translations. Bible quotations only from the King James Version, World English Bible "
+                    "or American Standard Version, with the translation and the reference in words ('Romans one, "
+                    "twenty'). For the ear: state arguments in connected sentences ('the first premise says... so "
+                    "the conclusion follows'), never as lists or with labels such as P1, and never type logical "
+                    "symbols; say 'if... then', 'not', 'for every', 'therefore'. The narrator's voice reads a lone "
+                    "letter a as the word 'a' (it says 'uh'), so never use a or capital A as the name of a "
+                    "proposition, term, person, option or theory: use concrete sentences or P and Q, give people in "
+                    "thought experiments names (Smith and Jones), and call McTaggart's views of time the tensed and "
+                    "tenseless views, never by letter. The Latin terms a priori and a posteriori start with that "
+                    "same lone a: name each once, then use plain phrases ('known independently of experience', "
+                    "'known through experience'). Never cite Stephanus or Bekker numbers such as Republic 514a; say "
+                    "'in Book Seven of the Republic'. Write book numbers and regnal numbers in words, never Roman "
+                    "numerals ('Pope Leo the Thirteenth'). Never put a colon between numbers, which the voice reads "
+                    "as a Bible verse. Give dates as numerals, with BCE for ancient dates (399 BCE) and 'about' when "
+                    "approximate, and write numbers of four or more digits that are not years with commas (2,500 "
+                    "years), because a bare 2500 is read as a year. Spell out symbols and abbreviations ('for "
+                    "example', 'that is', 'versus', 'Saint Augustine'), and avoid all-capital abbreviations, which "
+                    "the voice spells letter by letter ('the principle of sufficient reason', not PSR). Write "
+                    "foreign names and terms in plain letters without accent marks (Shankara, Laozi, Avicenna, whose "
+                    "Arabic name is Ibn Sina) and give the plain meaning of every technical or foreign term when it "
+                    "first appears (epistemology, the study of knowledge; eudaimonia, flourishing). The listener "
+                    "cannot see a diagram: describe the divided line, the square of opposition, Venn diagrams and "
+                    "argument maps in words, tell the allegory of the cave as a story, and give Pascal's wager as "
+                    "sentences, never as a table.",
+    },
+    "astronomy": {
+        "title": "Astronomy",
+        "tagline": "The sky, the solar system, stars, galaxies and the history of the universe.",
+        "description": "A complete introductory astronomy path at college level, made for listening and using algebra "
+                       "only. It starts with the sky and its motions, the history of astronomy, gravity and light, then "
+                       "tours the solar system planet by planet and the Sun, and follows the stars from their birth to "
+                       "their deaths as white dwarfs, neutron stars and black holes. It ends with the Milky Way, other "
+                       "galaxies, the big bang and the search for life in the universe, with every number spoken in "
+                       "words and every image and diagram described aloud.",
+        "category": "Natural Sciences",
+        "color": "#2b3a8c",
+        "reference": """\
+Align scope and order with a standard one-semester-plus college astronomy survey (OpenStax Astronomy 2e chapter order as reference only): the sky and celestial motions, history of astronomy, gravity and orbits, light and telescopes, the solar system planet by planet, the Sun, stellar properties, star formation, stellar evolution and death, black holes, the Milky Way, galaxies, cosmology, life in the universe. Algebra only.
+The sky and its motions: astronomy as a science and the scale of the universe; the celestial sphere, constellations and sky coordinates; the daily and yearly motions of the sky and the seasons; the phases of the Moon and eclipses; time and calendars.
+The history of astronomy: ancient sky watchers (Babylon, Egypt, China, the Maya); Greek astronomy (the round Earth, Eratosthenes, Hipparchus, Ptolemy's Earth-centered model); astronomy in the medieval Islamic world, India and Europe; Copernicus and the Sun-centered model; Tycho Brahe, Kepler's three laws and Galileo's telescope.
+Gravity and orbits: Newton's laws of motion; universal gravitation and weight; orbits, satellites and escape velocity; using orbits to weigh planets and stars; tides; Einstein's general relativity and curved spacetime in brief.
+Light and telescopes: light and the electromagnetic spectrum; temperature and thermal radiation; atoms, spectra and spectral lines; the Doppler effect; telescopes on the ground and in space, and observing across the spectrum.
+The solar system and the inner planets: a tour of the solar system and comparative planetology; Earth as a planet; the Moon and its origin; Mercury and Venus; Mars and the search for water.
+The outer solar system: Jupiter and Saturn; Uranus and Neptune; moons and rings (Io, Europa, Titan, Enceladus, Triton); Pluto, dwarf planets and the Kuiper belt; comets, asteroids and meteorites; how the solar system formed.
+The Sun: the Sun's layers and atmosphere; sunspots, the solar cycle, flares and space weather; how the Sun makes energy by nuclear fusion; probing the solar interior with neutrinos and solar vibrations.
+Measuring the stars: brightness and the magnitude scale; distances by parallax, light-years and parsecs; color, temperature and spectral classes; masses and sizes from binary stars; the Hertzsprung-Russell diagram.
+Star birth and other worlds: gas and dust between the stars; molecular clouds and how stars form; protostars, disks and the formation of planets; finding exoplanets (transits, the radial velocity method, direct imaging); what exoplanet surveys have found.
+Stellar lives and deaths: the main sequence and why mass sets a star's lifetime; red giants and star clusters as tests of stellar evolution; the deaths of Sun-like stars (planetary nebulae and white dwarfs); supernovae and the origin of the elements; neutron stars and pulsars; black holes and gravitational waves.
+The Milky Way and other galaxies: the structure of the Milky Way and our place in it; the supermassive black hole at the galactic center and the evidence for dark matter; types of galaxies; galaxy distances, standard candles and Hubble's law; active galaxies, quasars and how galaxies evolve.
+Cosmology and life in the universe: the expanding universe and the big bang; the cosmic microwave background and the first elements; dark energy and the fate of the universe; open questions (cosmic inflation, the disagreement over the expansion rate, the very beginning); life in the universe (habitable zones, the search on Mars and the icy moons, the search for intelligent life).""",
+        "guidance": "This subject is heard, not seen, so astronomy must work by ear. Use algebra only, never calculus. "
+                    "State each law first as a sentence, then walk through every calculation step by step with round "
+                    "numbers, saying why each step is taken, and give the answer with its unit and a sense check (an "
+                    "asteroid four astronomical units from the Sun takes eight years to go around it, because four cubed "
+                    "and eight squared are both sixty-four). Never type an equals sign, plus sign, slash, caret, "
+                    "superscript, degree sign or Greek letter symbol; write Greek letters as words (Alpha Centauri, "
+                    "lambda). Say scientific notation in words ('about two times ten to the thirtieth kilograms') and add "
+                    "an everyday comparison for huge or tiny numbers; check the arithmetic of any scale model. Spell out "
+                    "units and abbreviations in full every time (kilometers per second, light-years, parsecs, astronomical "
+                    "units, solar masses), explain each unit the first time it appears, and say that a light-year is a "
+                    "distance, not a time. Say 'kelvins', not 'degrees Kelvin', and add Celsius when it helps. Explain that "
+                    "the magnitude scale runs backward (smaller numbers mean brighter, a difference of five magnitudes is a "
+                    "factor of one hundred in brightness) and say 'negative' for a negative magnitude. Say 'about' whenever "
+                    "a number is approximate, which in astronomy is most of the time, and round sensibly (the universe is "
+                    "about 13.8 billion years old; the Earth and the solar system are about four and a half billion years "
+                    "old). Keep established findings and open questions apart: say plainly what is well tested (the "
+                    "Sun-centered solar system, fusion powering the stars, the expanding universe and the big bang model, "
+                    "the existence of black holes) and what is still unknown or debated (what dark matter and dark energy "
+                    "are, whether cosmic inflation happened, the disagreement between measurements of the expansion rate, "
+                    "whether life exists beyond Earth). Date claims about fast-moving research and missions ('as of the "
+                    "mid-2020s'), give counts that keep changing (confirmed exoplanets, known moons of the giant planets) as "
+                    "rounded dated figures, and present tentative signs of life elsewhere, such as the reported phosphine "
+                    "on Venus, as disputed and unconfirmed. Pluto became a dwarf planet by an International Astronomical "
+                    "Union vote on a definition in 2006; say that some planetary scientists still dispute it. Never rely on "
+                    "a picture: describe every diagram, graph, telescope image and sky view in words. For the "
+                    "Hertzsprung-Russell diagram, say what runs along each side (temperature across, hottest on the left; "
+                    "true brightness up the side) and where each group sits (the main sequence as a band from upper left to "
+                    "lower right, giants at upper right, white dwarfs at lower left). Say that the colors in many space "
+                    "images are assigned to show light our eyes cannot see. When telling listeners where to look, name the "
+                    "hemisphere, season, time of night and direction, and remember that seasons are reversed south of the "
+                    "equator. Correct common misconceptions plainly: the seasons come from the tilt of Earth's axis, not its "
+                    "distance from the Sun (Earth is closest to the Sun in early January); the Moon's phases come from how "
+                    "much of its sunlit half we see, not Earth's shadow; the far side of the Moon is not always dark; "
+                    "astronauts in orbit float because they are falling around Earth, not because gravity is absent; stars "
+                    "shine by nuclear fusion, not burning; a black hole does not suck in everything around it; the North "
+                    "Star is not the brightest star in the sky. When eclipses or solar observing come up, say that looking "
+                    "at the Sun without a proper solar filter can permanently damage the eyes and that sunglasses are not "
+                    "safe. Credit discoveries fairly, including astronomers of the ancient world, the medieval Islamic "
+                    "world, India and China, and women such as Henrietta Leavitt, Cecilia Payne and Jocelyn Bell Burnell, "
+                    "and say when a 'first' is disputed. Educated medieval Europeans knew the Earth was round; the story "
+                    "that Columbus's contemporaries thought it flat is a later myth. Tell the Galileo affair as historians "
+                    "now do, with its scientific, theological, political and personal causes, neither as a simple war "
+                    "between science and religion nor as a whitewash. Treat astrology as history and culture, not science, "
+                    "and say plainly that careful tests have not supported it, without mocking anyone. Present the big "
+                    "bang model and the ages of the universe and the Earth as mainstream science does, with the evidence, "
+                    "and do not add religious commentary to scientific lessons. Where a lesson naturally reaches questions "
+                    "observation cannot settle (why there is a universe at all, whether time had a beginning, why physical "
+                    "constants seem suited to life), say so and describe the main religious, including Christian, and "
+                    "secular answers briefly and fairly, without preaching or dismissing any; historical facts may be "
+                    "noted where relevant, such as that Georges Lemaitre, one of the first to propose the expanding "
+                    "universe and its dense beginning, was a Catholic priest. The narrator's voice reads a lone letter a "
+                    "as the word 'a' (it says 'uh'), so never use a or capital A as the name of a star, point, object, "
+                    "quantity or option: call the members of a binary star 'the brighter star' and 'its companion', say "
+                    "'the average distance' instead of its usual letter in Kepler's third law, call the Milky Way's central "
+                    "black hole by that description rather than its catalog name with a lone A, describe the spectral class "
+                    "written A by its place and examples ('the white stars of the class between B and F, such as Sirius and "
+                    "Vega'), and call the supernovae made by exploding white dwarfs 'white dwarf supernovae' rather than "
+                    "writing their type label. The voice spells any all-capital word of two to five letters letter by "
+                    "letter and reads a capital A inside it as 'uh', so write names in full (the European Space Agency, "
+                    "the James Webb Space Telescope, an active galactic nucleus), write NASA as Nasa, and write catalog "
+                    "names in words ('the Andromeda Galaxy, also called Messier thirty-one'). Never put a colon between "
+                    "numbers, which the voice reads as a Bible verse; say orbital resonances, ratios and clock times in "
+                    "words ('Neptune goes around the Sun three times for every two orbits of Pluto'). Write numbers of "
+                    "four or more digits that are not years with commas (5,800 kelvins, 1,250 light-years), because a "
+                    "bare four-digit number is read as a year.",
+    },
+    "anatomy-and-physiology": {
+        "title": "Anatomy & Physiology",
+        "tagline": "How the human body is built and how its systems work together.",
+        "description": "A full two-semester college anatomy and physiology path made for listening. It starts with how "
+                       "the body is organized and kept in balance and the cells and tissues it is built from, then "
+                       "works through every organ system in turn, from skin, bones and muscles through the nervous and "
+                       "endocrine systems, blood, heart, immunity, breathing, digestion and the kidneys, to reproduction "
+                       "and development. Every structure is described in words, every Latin or Greek term is explained, "
+                       "and each part is tied to how it works.",
+        "category": "Health & Medicine",
+        "color": "#b8324f",
+        "reference": """\
+Align scope and order with a standard two-semester college anatomy and physiology sequence (OpenStax Anatomy and Physiology 2e chapter order as reference only): levels of organization and homeostasis, chemistry and cells in brief (Biology is a separate prerequisite subject), tissues, integumentary, skeletal and joints, muscular, nervous system and senses, endocrine, blood, heart and vessels, lymphatic and immune, respiratory, digestive and metabolism, urinary, fluids and acid-base, reproductive, development and inheritance.
+The body as an organized whole: what anatomy and physiology study and why structure fits function; levels of organization from atoms to organism, with the organ systems in overview; homeostasis, set points and negative and positive feedback loops; anatomical position, directional terms, body planes, body cavities, membranes and abdominal regions; the chemistry the body runs on (ions, water, acids, bases, pH and buffers, the large molecules of life and adenosine triphosphate).
+Cells and tissues: the plasma membrane and passive and active transport, including osmosis; organelles, the nucleus and protein synthesis in brief; the cell cycle, cell division, differentiation and stem cells; epithelial tissue and glands; connective, muscle and nervous tissues, body membranes, and tissue injury, repair and aging.
+Skin and bone tissue: the layers of the skin and the tissue beneath it; hair, nails, and sweat and oil glands; functions of the skin (protection, temperature regulation, sensation, vitamin D), wound healing, and burns and skin cancers in overview; the structure of bone tissue (compact and spongy bone, bone cells) and how bones form and grow; bone remodeling, calcium balance, fracture repair, and the effects of exercise, nutrition, hormones and aging on bone.
+The skeleton and joints: the skull and the vertebral column; the thoracic cage, the pectoral girdle and the upper limb; the pelvic girdle and the lower limb, with typical differences between female and male pelvises; joints classified by structure and by function; synovial joints, their types and the movements they allow, with joint disorders in overview.
+Muscle tissue and the muscular system: skeletal muscle structure from whole muscle to sarcomere, and the sliding filament model; the neuromuscular junction, excitation-contraction coupling and how muscles grade their force; muscle metabolism, fatigue, fiber types and the effects of exercise and aging; cardiac and smooth muscle compared; how muscles act on bones as levers, how they are named, and the major muscle groups of the head, trunk and limbs.
+Nervous tissue and the central nervous system: the organization of the nervous system and its cells (neurons and glial cells); the resting membrane potential and the action potential; synapses, neurotransmitters and neural circuits; the regions of the brain (cerebrum and its lobes, diencephalon, brainstem, cerebellum), its protective coverings, cerebrospinal fluid and the blood-brain barrier; the spinal cord, its sensory and motor pathways, and reflexes.
+The peripheral and autonomic nervous systems and the senses: cranial nerves, spinal nerves and nerve plexuses; the general senses (touch, temperature, pain and body position) and how the brain integrates sensation, movement and higher functions such as memory, language and sleep; vision; hearing, balance, taste and smell; the autonomic nervous system, its sympathetic and parasympathetic divisions and their central control.
+The endocrine system and blood: hormones, receptors and feedback control, with the hypothalamus and pituitary gland; the thyroid, parathyroid and adrenal glands and the stress response; the pancreas and blood glucose regulation (diabetes in overview) and other hormone-producing tissues; the composition of blood, the formation of blood cells, and red blood cells and oxygen transport; white blood cells, platelets, clotting, and blood groups and transfusion.
+The heart and blood vessels: the chambers and valves of the heart and the path of blood through the pulmonary and systemic circuits; cardiac muscle, the conduction system and the electrocardiogram described in words; the cardiac cycle, heart sounds and cardiac output; arteries, capillaries and veins, blood flow, blood pressure and capillary exchange; nervous, hormonal and kidney regulation of blood pressure, the major circulatory routes, and cardiovascular disease in overview.
+The lymphatic, immune and respiratory systems: lymph, lymphatic vessels and lymphoid organs; innate defenses, inflammation and fever; adaptive immunity (B cells and antibodies, T cells), immunological memory and vaccination, with allergy, autoimmunity and immunodeficiency in overview; the airways, the lungs and the mechanics of breathing; gas exchange, the transport of oxygen and carbon dioxide in the blood, and the control of breathing.
+The digestive system and metabolism: the organization of the digestive tract and its wall, and the mouth, pharynx and esophagus; the stomach; the small intestine and the accessory organs (liver, gallbladder and pancreas); chemical digestion, absorption and the large intestine; metabolism (cellular respiration in brief, the absorptive and fasting states, energy balance, body temperature regulation and nutrition).
+The urinary system, fluid balance, reproduction and development: the kidneys and the nephron; urine formation by filtration, reabsorption and secretion, and the ureters, bladder and urination; fluid, electrolyte and acid-base balance; the male and female reproductive systems, and the ovarian and uterine cycles and their hormones; fertilization, embryonic and fetal development, pregnancy, birth and lactation; patterns of inheritance, and how the organ systems work together across the lifespan.""",
+        "guidance": "Teach structure and function together: for each part, say where it is, what it is made of, what it "
+                    "does and how its structure suits that job, and walk through every process (a feedback loop, an "
+                    "action potential, a heartbeat, urine formation) step by step in the order it happens, saying what "
+                    "causes each step. Give the plain meaning of every Latin or Greek term the first time it appears in "
+                    "a lesson ('the deltoid, named for the Greek letter delta because it is triangular'; 'hepatic, "
+                    "meaning of the liver'), spell each term normally, and use the current standard name, mentioning an "
+                    "older name only when listeners will meet it (the auditory tube, once called the Eustachian tube). "
+                    "The listener cannot see a diagram, model or image: describe every structure, location, pathway and "
+                    "graph in words. Describe locations from anatomical position (standing upright, facing forward, arms "
+                    "at the sides, palms forward), and explain each directional term in plain words on first use in a "
+                    "lesson (medial, meaning toward the midline of the body; proximal, meaning closer to where a limb "
+                    "attaches; superficial, meaning nearer the surface). Left and right always mean the body's own left "
+                    "and right, not the viewer's; say so when it matters. Trace pathways as journeys ('blood leaves the "
+                    "right ventricle through the pulmonary valve into the pulmonary trunk'), use everyday comparisons for "
+                    "size and shape, and where it helps, point to a landmark listeners can feel on their own body (the "
+                    "bony bump on the outer side of the ankle). Spell out every symbol, unit and abbreviation: write ions "
+                    "and gases by name (sodium ions, potassium ions, calcium ions, oxygen, carbon dioxide), never as "
+                    "chemical symbols, charge signs or arrows; write units in full words (millimeters of mercury, "
+                    "milliliters, liters per minute, beats per minute, millivolts); say blood pressure in words ('one "
+                    "hundred twenty over eighty millimeters of mercury'), never with a slash; and give hormone, test and "
+                    "disease names in full (thyroid-stimulating hormone, electrocardiogram, chronic obstructive pulmonary "
+                    "disease). The narrator's voice spells short all-capital abbreviations letter by letter and reads a "
+                    "capital A in them as 'uh', so for abbreviations containing the letter A (ATP, ADH, ACTH, DNA, RNA, "
+                    "the SA and AV nodes) always write the full name (adenosine triphosphate, antidiuretic hormone, the "
+                    "sinoatrial node) or refer back to it in plain words ('this energy carrier'). The voice also reads a "
+                    "lone letter a as the word 'a' (it says 'uh'), so never use a or capital A as the name of a "
+                    "variable, point, option or example; where a standard name contains a lone A (blood type A and type "
+                    "AB, vitamin A, the A band of a sarcomere), keep the name, but on first mention in a lesson add a "
+                    "phrase that tells the listener which letter is meant ('type A, named with the first letter of the "
+                    "alphabet'). Never put a colon between numbers, which the voice reads as a Bible verse; say ratios "
+                    "in words ('three to two'). Write numbers of four or more digits that are not years with commas "
+                    "(1,500 milliliters), because a bare 1500 is read as a year, and prefer words for large round counts "
+                    "('about five million red blood cells in a microliter of blood'). Write pH values and negative "
+                    "values in words ('a pH of about seven point four', 'a resting potential of about negative seventy "
+                    "millivolts'). Normal values differ between sources and laboratories: say 'about', give typical "
+                    "ranges rather than one exact figure, and never invent statistics. Correct common myths plainly when "
+                    "they come up (blood in veins is not blue, the tongue has no taste map, people do not use only ten "
+                    "percent of their brains, lactic acid does not cause next-day muscle soreness, humans have more than "
+                    "five senses), present models such as the sliding filament model as models, and where research is "
+                    "still settling (the roles of the gut microbiome, the functions of sleep), say so and date the claim "
+                    "('as of the mid-2020s'). This course is educational, not medical advice: describe diseases and "
+                    "treatments in general terms to show how the body works, never diagnose the listener or suggest "
+                    "doses, treatments or self-tests, and when a lesson discusses symptoms, say once that anyone who has "
+                    "them should see a doctor, and that chest pain, signs of stroke or trouble breathing call for "
+                    "emergency services right away. Treat reproduction and sexuality factually, with correct anatomical "
+                    "terms and without graphic detail. Present evolutionary explanations, such as shared structures "
+                    "across vertebrates, as mainstream science does, briefly and without polemic. Where the biology "
+                    "touches questions of ethics, meaning or faith (when human life begins, organ donation, end-of-life "
+                    "care, reproductive technologies), state the science accurately and leave moral and religious "
+                    "judgments to the listener, respectfully and without dismissing any view. Biology and Chemistry are "
+                    "separate subjects: review chemistry and cell biology only as far as each body system needs it.",
+    },
 }

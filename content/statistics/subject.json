@@ -1,0 +1,394 @@
+{
+  "id": "statistics",
+  "title": "Statistics",
+  "tagline": "Data, probability, inference and how to reason with uncertainty.",
+  "description": "Introductory and intermediate statistics made for listening, picking up where the Mathematics path ends. It starts with how data are collected and described, builds probability, distributions, sampling and the logic of confidence intervals and hypothesis tests, then rises to regression, analysis of variance, nonparametric and resampling methods, Bayesian reasoning and the design of studies. Every formula is spoken in words, and every number is interpreted in context.",
+  "category": "Mathematics & Computing",
+  "color": "#0b7a5b",
+  "modules": [
+    {
+      "id": "m01-data-samples-and-studies",
+      "title": "Data, Samples, and Studies",
+      "summary": "Learners will understand what a statistical investigation is, how data are classified, and how the way data are collected, by sampling or by experiment, limits the conclusions they can support.",
+      "lessons": [
+        {
+          "id": "l01-populations-samples-parameters",
+          "title": "Populations, Samples, Parameters, and Statistics",
+          "summary": "Learners will understand how a statistical investigation moves from a question through data collection and analysis to a conclusion, and how a statistic from a sample estimates an unknown parameter of a population."
+        },
+        {
+          "id": "l02-types-of-data-and-levels-of-measurement",
+          "title": "Types of Data and Levels of Measurement",
+          "summary": "Learners will understand how to classify variables as categorical or quantitative, quantitative data as discrete or continuous, and measurements as nominal, ordinal, interval or ratio."
+        },
+        {
+          "id": "l03-sampling-methods-and-sources-of-bias",
+          "title": "Sampling Methods and Sources of Bias",
+          "summary": "Learners will understand how simple random, stratified, cluster and systematic samples are drawn, why convenience and voluntary response samples mislead, and how undercoverage, nonresponse and question wording bias results."
+        },
+        {
+          "id": "l04-observational-studies-and-experiments",
+          "title": "Observational Studies and Experiments",
+          "summary": "Learners will understand how an observational study differs from an experiment, and why random assignment, control groups, blinding and placebos let a well-designed experiment best support cause-and-effect conclusions."
+        }
+      ]
+    },
+    {
+      "id": "m02-summarizing-and-describing-data",
+      "title": "Summarizing and Describing Data",
+      "summary": "Learners will understand how to describe a distribution in words by its shape, center and spread, and how to locate an individual value within it.",
+      "lessons": [
+        {
+          "id": "l01-data-displays-and-distribution-shape",
+          "title": "Data Displays and Distribution Shape",
+          "summary": "Learners will understand how bar charts summarize categorical data, how dot plots, stem-and-leaf plots and histograms show quantitative data, and how to describe a distribution's symmetry or skew, modes, gaps and outliers."
+        },
+        {
+          "id": "l02-measures-of-center-and-when-they-mislead",
+          "title": "Measures of Center and When They Mislead",
+          "summary": "Learners will understand how the mean, median and mode summarize a typical value, why the median resists skew and outliers while the mean does not, and how to choose among them."
+        },
+        {
+          "id": "l03-measures-of-spread-and-standard-deviation",
+          "title": "Measures of Spread and Standard Deviation",
+          "summary": "Learners will understand how the range, interquartile range, variance and standard deviation measure variability, and why the sample variance divides by one less than the sample size."
+        },
+        {
+          "id": "l04-percentiles-box-plots-and-z-scores",
+          "title": "Percentiles, Box Plots, and z-Scores",
+          "summary": "Learners will understand how percentiles, quartiles, the five-number summary, box plots described in words and z-scores show where an individual value stands, and how the one and a half interquartile range rule flags outliers."
+        }
+      ]
+    },
+    {
+      "id": "m03-foundations-of-probability",
+      "title": "Foundations of Probability",
+      "summary": "Learners will understand how to quantify uncertainty with the basic rules of probability, conditional probability, independence and Bayes' theorem.",
+      "lessons": [
+        {
+          "id": "l01-sample-spaces-events-and-long-run-frequency",
+          "title": "Sample Spaces, Events, and Long-Run Frequency",
+          "summary": "Learners will understand the language of chance processes, sample spaces and events, and how the law of large numbers ties probability to long-run relative frequency."
+        },
+        {
+          "id": "l02-complement-rule-and-the-addition-rule",
+          "title": "The Complement Rule and the Addition Rule",
+          "summary": "Learners will understand how to find the probability that an event does not occur, and the probability that at least one of two events occurs, subtracting the overlap unless the events are mutually exclusive."
+        },
+        {
+          "id": "l03-conditional-probability-and-two-way-tables",
+          "title": "Conditional Probability and Two-Way Tables",
+          "summary": "Learners will understand how conditional probability measures the chance of one event given that another has occurred, using counts from a two-way table given in words."
+        },
+        {
+          "id": "l04-independence-multiplication-and-tree",
+          "title": "Independence, Multiplication, and Tree Diagrams",
+          "summary": "Learners will understand how to check whether two events are independent, how the multiplication rule gives the probability that both occur, and how tree diagrams described in words organize multi-stage problems."
+        },
+        {
+          "id": "l05-bayes-theorem-with-natural-frequencies",
+          "title": "Bayes' Theorem with Natural Frequencies",
+          "summary": "Learners will understand how base rates, false positives and false negatives together determine what a positive test result means, reasoning with natural frequency counts."
+        }
+      ]
+    },
+    {
+      "id": "m04-random-variables-and-probability",
+      "title": "Random Variables and Probability Distributions",
+      "summary": "Learners will understand how probability models describe random counts and continuous measurements, building to the normal distribution.",
+      "lessons": [
+        {
+          "id": "l01-discrete-random-variables-and-expected-value",
+          "title": "Discrete Random Variables and Expected Value",
+          "summary": "Learners will understand how a probability distribution assigns probabilities to the values of a discrete random variable, and how its expected value and standard deviation describe the long-run average and typical spread."
+        },
+        {
+          "id": "l02-binomial-and-geometric-distributions",
+          "title": "The Binomial and Geometric Distributions",
+          "summary": "Learners will understand how the binomial model counts successes in a fixed number of independent trials, how the geometric model counts trials until the first success, and when sampling without replacement calls for the hypergeometric model instead."
+        },
+        {
+          "id": "l03-poisson-distribution",
+          "title": "The Poisson Distribution",
+          "summary": "Learners will understand how the Poisson model gives probabilities for counts of independent events occurring at a constant average rate in a fixed interval of time or space, and why its mean equals its variance."
+        },
+        {
+          "id": "l04-continuous-distributions-and-density-curves",
+          "title": "Continuous Distributions and Density Curves",
+          "summary": "Learners will understand how probabilities for a continuous variable are areas under a density curve, why any single exact value has probability zero, and how the uniform and exponential distributions work."
+        },
+        {
+          "id": "l05-normal-curve-and-the-empirical-rule",
+          "title": "The Normal Curve and the Empirical Rule",
+          "summary": "Learners will understand how a normal distribution is fixed by its mean and standard deviation, and how the empirical rule gives the approximate share of values within one, two and three standard deviations of the mean."
+        },
+        {
+          "id": "l06-standard-normal-probabilities",
+          "title": "Standard Normal Probabilities and Percentiles",
+          "summary": "Learners will understand how standardizing turns any normal question into one about the standard normal distribution, how software gives probabilities and percentiles, and how to judge whether data are roughly normal."
+        }
+      ]
+    },
+    {
+      "id": "m05-sampling-distributions-and-confidence",
+      "title": "Sampling Distributions and Confidence Intervals",
+      "summary": "Learners will understand how sample statistics vary from sample to sample, and how that variation is used to build and correctly interpret confidence intervals.",
+      "lessons": [
+        {
+          "id": "l01-sampling-variability-and-sampling",
+          "title": "Sampling Variability and Sampling Distributions",
+          "summary": "Learners will understand how a statistic varies from sample to sample, and how simulating many random samples builds a sampling distribution that centers on the true parameter when the statistic is unbiased."
+        },
+        {
+          "id": "l02-central-limit-theorem-and-standard-error",
+          "title": "The Central Limit Theorem and Standard Error",
+          "summary": "Learners will understand why the sampling distribution of a sample mean becomes approximately normal as the sample size grows, and how the standard error of a mean or a proportion shrinks with the square root of the sample size."
+        },
+        {
+          "id": "l03-logic-of-confidence-intervals",
+          "title": "The Logic of Confidence Intervals",
+          "summary": "Learners will understand how an interval built as an estimate plus or minus a margin of error captures the true parameter in a stated share of repeated samples, and why the confidence level is not the probability that one particular interval is correct."
+        },
+        {
+          "id": "l04-confidence-intervals-for-a-proportion",
+          "title": "Confidence Intervals for a Proportion",
+          "summary": "Learners will understand how to build and interpret an interval for a population proportion, check its large-sample conditions, and choose the sample size needed for a desired margin of error."
+        },
+        {
+          "id": "l05-confidence-intervals-for-a-mean",
+          "title": "Confidence Intervals for a Mean",
+          "summary": "Learners will understand how the Student t distribution and its degrees of freedom allow for estimating the standard deviation when building an interval for a population mean, and when the method is reliable."
+        }
+      ]
+    },
+    {
+      "id": "m06-fundamentals-of-hypothesis-testing",
+      "title": "Fundamentals of Hypothesis Testing",
+      "summary": "Learners will understand the logic of significance tests, how to state p-values correctly, the errors a test can make, and the difference between statistical and practical significance.",
+      "lessons": [
+        {
+          "id": "l01-null-and-alternative-hypotheses",
+          "title": "Null and Alternative Hypotheses",
+          "summary": "Learners will understand how to turn a research question into a null hypothesis of no effect and an alternative hypothesis, and how to choose a one-sided or two-sided alternative before seeing the data."
+        },
+        {
+          "id": "l02-test-statistics-and-p-values",
+          "title": "Test Statistics and p-Values",
+          "summary": "Learners will understand how a test statistic measures how far the data fall from what the null hypothesis predicts, and why the p-value is the probability, assuming the null hypothesis is true, of a result at least as extreme as the one observed."
+        },
+        {
+          "id": "l03-one-sample-tests-for-means-and-proportions",
+          "title": "One-Sample Tests for Means and Proportions",
+          "summary": "Learners will understand how to carry out a one-sample t test for a mean and a one-sample z test for a proportion, from checking conditions to comparing the p-value with a significance level and stating a conclusion in context."
+        },
+        {
+          "id": "l04-decision-errors-and-statistical-power",
+          "title": "Decision Errors and Statistical Power",
+          "summary": "Learners will understand how type one and type two errors trade off as the significance level changes, and how sample size and effect size determine a test's power to detect a real effect."
+        },
+        {
+          "id": "l05-statistical-and-practical-significance",
+          "title": "Statistical and Practical Significance",
+          "summary": "Learners will understand why a statistically significant result need not be practically important, how effect sizes and confidence intervals add context, and which common misreadings of p-values to avoid."
+        }
+      ]
+    },
+    {
+      "id": "m07-comparing-groups-and-categorical-data",
+      "title": "Comparing Groups and Categorical Data",
+      "summary": "Learners will understand how to compare two means or two proportions, and how chi-square tests analyze counts for one or two categorical variables.",
+      "lessons": [
+        {
+          "id": "l01-comparing-two-independent-means",
+          "title": "Comparing Two Independent Means",
+          "summary": "Learners will understand how the Welch two-sample t test and interval compare the means of two independent groups without assuming equal variances."
+        },
+        {
+          "id": "l02-matched-pairs-and-paired-differences",
+          "title": "Matched Pairs and Paired Differences",
+          "summary": "Learners will understand how analyzing the differences within matched pairs removes subject-to-subject variation and turns a two-group comparison into a one-sample t procedure on the differences."
+        },
+        {
+          "id": "l03-comparing-two-population-proportions",
+          "title": "Comparing Two Population Proportions",
+          "summary": "Learners will understand how to estimate and test the difference between two population proportions, using a pooled proportion for the test and the separate sample proportions for the confidence interval."
+        },
+        {
+          "id": "l04-chi-square-goodness-of-fit-test",
+          "title": "The Chi-Square Goodness-of-Fit Test",
+          "summary": "Learners will understand how the chi-square statistic compares observed counts with the counts expected under a hypothesized distribution for one categorical variable, and how the chi-square distribution gives the p-value."
+        },
+        {
+          "id": "l05-chi-square-tests-of-independence",
+          "title": "Chi-Square Tests of Independence and Homogeneity",
+          "summary": "Learners will understand how expected counts in a two-way table test for association between two categorical variables, which conditions the test needs, and how Simpson's paradox can reverse an association when groups are combined."
+        }
+      ]
+    },
+    {
+      "id": "m08-correlation-and-simple-linear-regression",
+      "title": "Correlation and Simple Linear Regression",
+      "summary": "Learners will understand how to describe and model a straight-line relationship between two quantitative variables, use it with appropriate caution, and draw inferences about its slope.",
+      "lessons": [
+        {
+          "id": "l01-scatterplots-and-the-correlation-coefficient",
+          "title": "Scatterplots and the Correlation Coefficient",
+          "summary": "Learners will understand how to describe a scatterplot's direction, form and strength in words, and how the correlation coefficient measures the direction and strength of a linear relationship on a scale from negative one to one."
+        },
+        {
+          "id": "l02-least-squares-regression-line",
+          "title": "The Least-Squares Regression Line",
+          "summary": "Learners will understand how the least-squares line minimizes the sum of squared vertical prediction errors, and how to interpret its slope and intercept in context."
+        },
+        {
+          "id": "l03-residuals-and-the-coefficient",
+          "title": "Residuals and the Coefficient of Determination",
+          "summary": "Learners will understand how residuals and residual plots show whether a straight line fits, and how r squared gives the share of variation in the response explained by the linear relationship."
+        },
+        {
+          "id": "l04-influential-points-extrapolation-and-lurking",
+          "title": "Influential Points, Extrapolation, and Lurking Variables",
+          "summary": "Learners will understand how outliers and influential points can distort a fitted line, why predictions beyond the observed range are unreliable, and why even a strong association does not show cause when lurking or confounding variables may explain it."
+        },
+        {
+          "id": "l05-inference-for-the-regression-slope",
+          "title": "Inference for the Regression Slope",
+          "summary": "Learners will understand how to test whether the true slope is zero and build a confidence interval for it, and how a confidence interval for a mean response differs from a wider prediction interval for one new case."
+        }
+      ]
+    },
+    {
+      "id": "m09-analysis-of-variance-and-multiple-regression",
+      "title": "Analysis of Variance and Multiple Regression",
+      "summary": "Learners will understand how to compare several group means at once, and how regression extends to many predictors and to yes-or-no outcomes.",
+      "lessons": [
+        {
+          "id": "l01-one-way-analysis-of-variance",
+          "title": "One-Way Analysis of Variance",
+          "summary": "Learners will understand how the F statistic, a ratio of variation between group means to variation within groups, tests whether three or more population means are equal, and how the F distribution gives its p-value."
+        },
+        {
+          "id": "l02-multiple-comparisons-and-two-way-designs",
+          "title": "Multiple Comparisons and Two-Way Designs",
+          "summary": "Learners will understand why running many pairwise tests inflates the chance of a false positive, how the Tukey and Bonferroni methods control it, and what an interaction between two factors means."
+        },
+        {
+          "id": "l03-multiple-regression-and-holding-variables",
+          "title": "Multiple Regression and Holding Variables Fixed",
+          "summary": "Learners will understand how each coefficient in a multiple regression estimates the change in the response per unit change in one predictor with the others held fixed, and how categorical predictors enter as indicator variables."
+        },
+        {
+          "id": "l04-checking-models-and-avoiding-overfitting",
+          "title": "Checking Models and Avoiding Overfitting",
+          "summary": "Learners will understand how residual plots check regression conditions, why strongly correlated predictors make coefficients unstable, and why adding predictors can fit noise instead of signal."
+        },
+        {
+          "id": "l05-logistic-regression-for-yes-or-no-outcomes",
+          "title": "Logistic Regression for Yes-or-No Outcomes",
+          "summary": "Learners will understand how logistic regression models the probability of a yes-or-no outcome through the log of the odds, and how to read its coefficients as odds ratios."
+        }
+      ]
+    },
+    {
+      "id": "m10-nonparametric-and-resampling-methods",
+      "title": "Nonparametric and Resampling Methods",
+      "summary": "Learners will understand what to do when the conditions behind normal-based methods fail, using rank-based tests and computer resampling.",
+      "lessons": [
+        {
+          "id": "l01-robustness-outliers-and-the-idea-of-ranks",
+          "title": "Robustness, Outliers, and the Idea of Ranks",
+          "summary": "Learners will understand when skewness, outliers and small samples undermine methods built on the normal model, which methods tolerate modest departures, and why replacing values by their ranks resists extreme values."
+        },
+        {
+          "id": "l02-sign-test-and-wilcoxon-signed-rank-test",
+          "title": "The Sign Test and Wilcoxon Signed-Rank Test",
+          "summary": "Learners will understand how the sign test and the Wilcoxon signed-rank test assess the center of one distribution or of paired differences, using only the signs or the signs together with ranked sizes."
+        },
+        {
+          "id": "l03-wilcoxon-rank-sum-and-kruskal-wallis-tests",
+          "title": "The Wilcoxon Rank-Sum and Kruskal-Wallis Tests",
+          "summary": "Learners will understand how the Wilcoxon rank-sum test, also called the Mann-Whitney test, compares two independent groups and the Kruskal-Wallis test compares three or more, by ranking all the observations together."
+        },
+        {
+          "id": "l04-spearman-rank-correlation",
+          "title": "Spearman Rank Correlation",
+          "summary": "Learners will understand how computing the correlation of ranks measures a monotonic relationship, one that consistently rises or falls, even when it is not a straight line or contains outliers."
+        },
+        {
+          "id": "l05-permutation-tests-by-shuffling-labels",
+          "title": "Permutation Tests by Shuffling Labels",
+          "summary": "Learners will understand how reshuffling group labels many times by computer builds the distribution a statistic would have if the null hypothesis were true, giving a p-value without a distribution formula."
+        },
+        {
+          "id": "l06-bootstrap-resampling-and-confidence",
+          "title": "Bootstrap Resampling and Confidence Intervals",
+          "summary": "Learners will understand how resampling the observed data with replacement estimates a statistic's sampling variability and yields confidence intervals when no simple formula exists."
+        }
+      ]
+    },
+    {
+      "id": "m11-bayesian-thinking-and-inference",
+      "title": "Bayesian Thinking and Inference",
+      "summary": "Learners will understand how Bayesian methods update prior beliefs with data, how their intervals and hypothesis comparisons differ from frequentist ones, and where the two schools genuinely disagree.",
+      "lessons": [
+        {
+          "id": "l01-prior-likelihood-and-posterior",
+          "title": "Prior, Likelihood, and Posterior",
+          "summary": "Learners will understand how Bayes' theorem, revisited as updating beliefs with evidence, combines prior probabilities with the likelihood of the data to give posterior probabilities for competing explanations."
+        },
+        {
+          "id": "l02-estimating-a-proportion-the-bayesian-way",
+          "title": "Estimating a Proportion the Bayesian Way",
+          "summary": "Learners will understand how a beta prior for an unknown proportion combines with observed successes and failures to give a beta posterior whose mean balances the prior and the data."
+        },
+        {
+          "id": "l03-credible-and-confidence-intervals-compared",
+          "title": "Credible and Confidence Intervals Compared",
+          "summary": "Learners will understand how a credible interval gives a probability statement about the parameter given the prior and the data, while a confidence interval describes how often its method captures the true value, and why the two can agree in number yet differ in meaning."
+        },
+        {
+          "id": "l04-comparing-hypotheses-with-bayes-factors",
+          "title": "Comparing Hypotheses with Bayes Factors",
+          "summary": "Learners will understand how a Bayes factor measures how much more probable the data are under one hypothesis than another, how it turns prior odds into posterior odds, and how it differs from a p-value."
+        },
+        {
+          "id": "l05-frequentist-and-bayesian-schools-compared",
+          "title": "The Frequentist and Bayesian Schools Compared",
+          "summary": "Learners will understand the real disagreements between the frequentist and Bayesian schools over what probability means and how priors are chosen, and where each approach is commonly used."
+        }
+      ]
+    },
+    {
+      "id": "m12-study-design-and-statistics-in-practice",
+      "title": "Study Design and Statistics in Practice",
+      "summary": "Learners will understand how stronger study designs, careful causal reasoning, sound polling and honest reporting make statistical findings credible.",
+      "lessons": [
+        {
+          "id": "l01-blocking-replication-and-factorial-designs",
+          "title": "Blocking, Replication, and Factorial Designs",
+          "summary": "Learners will understand how replication, blocking similar units together, and factorial designs that vary several factors at once make experiments more precise and able to reveal interactions."
+        },
+        {
+          "id": "l02-causal-inference-without-experiments",
+          "title": "Causal Inference Without Experiments",
+          "summary": "Learners will understand how confounding threatens causal claims from observational data, and how matching, natural experiments and the Bradford Hill considerations can strengthen, though never guarantee, a causal conclusion."
+        },
+        {
+          "id": "l03-polls-sampling-frames-and-weighting",
+          "title": "Polls, Sampling Frames, and Weighting",
+          "summary": "Learners will understand how sampling frames, nonresponse and weighting shape real polls, and what a reported margin of error does and does not cover."
+        },
+        {
+          "id": "l04-reproducibility-p-hacking",
+          "title": "Reproducibility, p-Hacking, and Preregistration",
+          "summary": "Learners will understand how multiple testing, p-hacking and selective publication produce false findings, and how preregistration, replication and meta-analysis help correct the record."
+        },
+        {
+          "id": "l05-reading-and-communicating-statistics",
+          "title": "Reading and Communicating Statistics Honestly",
+          "summary": "Learners will understand how to spot and avoid misleading graphs, relative-risk headlines and cherry-picked numbers, with a closing look at how statistics connects to data science and machine learning."
+        }
+      ]
+    }
+  ]
+}

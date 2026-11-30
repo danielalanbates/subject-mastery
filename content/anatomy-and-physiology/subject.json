@@ -1,0 +1,394 @@
+{
+  "id": "anatomy-and-physiology",
+  "title": "Anatomy & Physiology",
+  "tagline": "How the human body is built and how its systems work together.",
+  "description": "A full two-semester college anatomy and physiology path made for listening. It starts with how the body is organized and kept in balance and the cells and tissues it is built from, then works through every organ system in turn, from skin, bones and muscles through the nervous and endocrine systems, blood, heart, immunity, breathing, digestion and the kidneys, to reproduction and development. Every structure is described in words, every Latin or Greek term is explained, and each part is tied to how it works.",
+  "category": "Health & Medicine",
+  "color": "#b8324f",
+  "modules": [
+    {
+      "id": "m01-foundations-of-body-organization",
+      "title": "Foundations of Body Organization and Homeostasis",
+      "summary": "Learners will understand how the body is organized, how it is described in standard anatomical terms, the chemistry it runs on, and how feedback loops keep it stable.",
+      "lessons": [
+        {
+          "id": "l01-levels-of-structural-organization-in-humans",
+          "title": "Levels of Structural Organization in Humans",
+          "summary": "Learners will understand what anatomy and physiology study, why structure fits function, and how the body is organized from atoms to cells, tissues, organs, the eleven organ systems and the whole organism."
+        },
+        {
+          "id": "l02-principles-of-dynamic-homeostasis",
+          "title": "Principles of Dynamic Homeostasis and Feedback Loops",
+          "summary": "Learners will understand how sensors, control centers, and effectors maintain physiological set points through negative and positive feedback mechanisms."
+        },
+        {
+          "id": "l03-anatomical-terms-planes-and-body-cavities",
+          "title": "Anatomical Terms, Planes, and Body Cavities",
+          "summary": "Learners will understand anatomical position, directional terms and body planes, and how the body cavities, serous membranes and abdominal regions are named and mapped."
+        },
+        {
+          "id": "l04-essential-biological-chemistry-and-energy",
+          "title": "Essential Biological Chemistry and Energy Molecules",
+          "summary": "Learners will understand how ions, water, acids, bases, pH and buffers, the large molecules of life and adenosine triphosphate support body function."
+        }
+      ]
+    },
+    {
+      "id": "m02-cellular-architecture-and-tissue-types",
+      "title": "Cellular Architecture and Tissue Types",
+      "summary": "Learners will understand how cell membrane transport mechanisms, organelle functions, cellular life cycles, and primary tissue categories form functional organs.",
+      "lessons": [
+        {
+          "id": "l01-plasma-membrane-and-transport-mechanisms",
+          "title": "The Plasma Membrane and Transport Mechanisms",
+          "summary": "Learners will understand how selective permeability enables passive diffusion, osmosis, active transport, and vesicular transport across the plasma membrane."
+        },
+        {
+          "id": "l02-cellular-organelles-and-protein-synthesis",
+          "title": "Cellular Organelles and Protein Synthesis Fundamentals",
+          "summary": "Learners will understand how intracellular organelles collaborate to execute cellular metabolism, house genetic material, and manufacture proteins."
+        },
+        {
+          "id": "l03-cell-division-cycle-and-stem-cell",
+          "title": "Cell Division Cycle and Stem Cell Differentiation",
+          "summary": "Learners will understand how cells replicate through mitosis, regulate the cell cycle, and differentiate from unspecialized stem cells into mature cell lineages."
+        },
+        {
+          "id": "l04-structure-and-functions-of-epithelial",
+          "title": "Structure and Functions of Epithelial Tissues",
+          "summary": "Learners will understand how cellular arrangements, apical specializations, and basement membranes fit epithelial tissues for protection, secretion, and absorption."
+        },
+        {
+          "id": "l05-connective-muscle-and-nervous-tissues",
+          "title": "Connective, Muscle, and Nervous Tissues",
+          "summary": "Learners will understand how connective, muscle and nervous tissues differ in cells and extracellular matrix, how body membranes are built, and how tissues repair and age."
+        }
+      ]
+    },
+    {
+      "id": "m03-integumentary-system-and-bone-histology",
+      "title": "The Integumentary System and Bone Histology",
+      "summary": "Learners will understand the protective structures of the skin and the microscopic architecture, growth, and remodeling processes of living bone tissue.",
+      "lessons": [
+        {
+          "id": "l01-layers-of-the-epidermis-and-dermis",
+          "title": "Layers of the Epidermis and Dermis",
+          "summary": "Learners will understand the microscopic structural layers of the epidermis, dermis, and subcutaneous tissue, including specialized pigment-producing and sensory cells."
+        },
+        {
+          "id": "l02-appendages-and-functions-of-the-integument",
+          "title": "Appendages and Functions of the Integument",
+          "summary": "Learners will understand how hair, nails, and cutaneous glands develop and support thermoregulation, protection, sensation, and vitamin D synthesis."
+        },
+        {
+          "id": "l03-wound-healing-burns-and-skin-cancers",
+          "title": "Wound Healing, Burns, and Skin Cancers",
+          "summary": "Learners will understand how skin repairs cuts and scrapes, how burns are classified by depth, and how the main types of skin cancer differ."
+        },
+        {
+          "id": "l04-microscopic-architecture-of-compact",
+          "title": "Microscopic Architecture of Compact and Spongy Bone",
+          "summary": "Learners will understand how osteons, trabeculae, osteocytes, osteoblasts, and osteoclasts build and maintain hard bone matrix."
+        },
+        {
+          "id": "l05-bone-development-and-ossification-processes",
+          "title": "Bone Development and Ossification Processes",
+          "summary": "Learners will understand how bones form through intramembranous and endochondral ossification and how growth plates lengthen bones until adulthood."
+        },
+        {
+          "id": "l06-calcium-homeostasis-bone-remodeling",
+          "title": "Calcium Homeostasis, Bone Remodeling, and Repair",
+          "summary": "Learners will understand how hormones regulate blood calcium, how bone is continuously remodeled and repairs fractures, and how exercise, nutrition and aging affect bone."
+        }
+      ]
+    },
+    {
+      "id": "m04-skeletal-system-and-articulations",
+      "title": "The Skeletal System and Articulations",
+      "summary": "Learners will understand the bones of the axial and appendicular skeleton and how joints unite bones to provide stability and movement.",
+      "lessons": [
+        {
+          "id": "l01-skull-vertebral-column-and-thoracic-cage",
+          "title": "Skull, Vertebral Column, and Thoracic Cage",
+          "summary": "Learners will understand how the skull, vertebral column and thoracic cage form the axial skeleton that protects the brain, spinal cord and chest organs."
+        },
+        {
+          "id": "l02-girdles-and-limbs-of-the-appendicular",
+          "title": "Girdles and Limbs of the Appendicular Skeleton",
+          "summary": "Learners will understand the bones of the pectoral girdle, upper limb, pelvic girdle and lower limb, including typical differences between female and male pelvises."
+        },
+        {
+          "id": "l03-structural-and-functional-classification",
+          "title": "Structural and Functional Classification of Joints",
+          "summary": "Learners will understand how fibrous, cartilaginous, and synovial joints are categorized by their structural connective materials and functional degrees of movement."
+        },
+        {
+          "id": "l04-synovial-joint-mechanics-and-body-movements",
+          "title": "Synovial Joint Mechanics and Body Movements",
+          "summary": "Learners will understand how synovial joint structures and joint types permit specific movements, and how arthritis, sprains and dislocations impair them."
+        }
+      ]
+    },
+    {
+      "id": "m05-muscle-tissue-and-systemic-muscular-action",
+      "title": "Muscle Tissue and Systemic Muscular Action",
+      "summary": "Learners will understand how skeletal muscle fibers generate force, manage energy, act as mechanical levers, and form major body muscle groups.",
+      "lessons": [
+        {
+          "id": "l01-sarcomere-architecture-and-the-sliding",
+          "title": "Sarcomere Architecture and the Sliding Filament Model",
+          "summary": "Learners will understand skeletal muscle structure from whole muscle down to the sarcomere and how thick and thin filaments slide past each other to shorten it."
+        },
+        {
+          "id": "l02-excitation-contraction-coupling-and-force",
+          "title": "Excitation-Contraction Coupling and Force Control",
+          "summary": "Learners will understand how action potentials at the neuromuscular junction trigger calcium release, cross-bridge cycling, and graded muscle tension."
+        },
+        {
+          "id": "l03-muscle-metabolism-fiber-types-and-smooth",
+          "title": "Muscle Metabolism, Fiber Types, and Smooth Muscle",
+          "summary": "Learners will understand how skeletal muscle makes ATP, why it fatigues, how fiber types and exercise differ, and how cardiac and smooth muscle compare with skeletal muscle."
+        },
+        {
+          "id": "l04-muscle-levers-and-how-muscles-are-named",
+          "title": "Muscle Levers and How Muscles Are Named",
+          "summary": "Learners will understand how muscles act on bones as first-, second- and third-class levers, and how muscle names encode shape, location, size and action."
+        },
+        {
+          "id": "l05-major-muscle-groups-of-the-human-body",
+          "title": "Major Muscle Groups of the Human Body",
+          "summary": "Learners will understand the anatomical locations, structural names, and primary actions of key muscle groups in the head, trunk, and limbs."
+        }
+      ]
+    },
+    {
+      "id": "m06-nervous-tissue-and-the-central-nervous",
+      "title": "Nervous Tissue and the Central Nervous System",
+      "summary": "Learners will understand neural signaling pathways, electrophysiology, and the anatomical structures of the brain and spinal cord.",
+      "lessons": [
+        {
+          "id": "l01-neurons-glial-cells-and-nervous-system",
+          "title": "Neurons, Glial Cells, and Nervous System Organization",
+          "summary": "Learners will understand how the nervous system is divided into central and peripheral parts and the roles of neurons and the glial cells that support them."
+        },
+        {
+          "id": "l02-generation-of-resting-and-action-potentials",
+          "title": "Generation of Resting and Action Potentials",
+          "summary": "Learners will understand how ion channels, ion pumps, and membrane permeability changes generate resting potential, depolarization, repolarization, and nerve impulses."
+        },
+        {
+          "id": "l03-synaptic-transmission-and-neural-processing",
+          "title": "Synaptic Transmission and Neural Processing Circuits",
+          "summary": "Learners will understand how electrical signals cross chemical synapses via neurotransmitters and how neural circuits integrate sensory input and motor output."
+        },
+        {
+          "id": "l04-gross-anatomy-and-functions-of-the-brain",
+          "title": "Gross Anatomy and Functions of the Brain",
+          "summary": "Learners will understand the cerebrum and its lobes, diencephalon, brainstem and cerebellum, and how the meninges, cerebrospinal fluid and blood-brain barrier protect the brain."
+        },
+        {
+          "id": "l05-anatomy-of-the-spinal-cord-and-reflex",
+          "title": "Anatomy of the Spinal Cord and Reflex Pathways",
+          "summary": "Learners will understand how gray matter, white matter tracts, sensory pathways, motor pathways, and spinal reflex arcs execute neural functions."
+        }
+      ]
+    },
+    {
+      "id": "m07-peripheral-nervous-system-and-special-senses",
+      "title": "Peripheral Nervous System and Special Senses",
+      "summary": "Learners will understand cranial and spinal nerves, the general and special senses, and how the autonomic nervous system controls internal organs.",
+      "lessons": [
+        {
+          "id": "l01-spinal-nerves-nerve-plexuses-and-cranial",
+          "title": "Spinal Nerves, Nerve Plexuses, and Cranial Nerves",
+          "summary": "Learners will understand the twelve pairs of cranial nerves, the thirty-one pairs of spinal nerves and the major nerve plexuses they form."
+        },
+        {
+          "id": "l02-somatic-senses-and-pain-pathways",
+          "title": "Somatic Senses and Pain Pathways",
+          "summary": "Learners will understand how receptors in skin, muscles and joints detect touch, temperature, body position and pain, and how those signals reach the brain."
+        },
+        {
+          "id": "l03-chemical-senses-of-taste-and-smell",
+          "title": "Chemical Senses of Taste and Smell",
+          "summary": "Learners will understand how taste buds and olfactory receptors detect dissolved chemicals and how their signals reach the brain."
+        },
+        {
+          "id": "l04-anatomy-and-physiology-of-vision",
+          "title": "Anatomy and Physiology of Vision",
+          "summary": "Learners will understand how the refractive structures of the eye focus light onto photoreceptors in the retina to initiate visual pathways."
+        },
+        {
+          "id": "l05-structures-and-mechanisms-of-hearing",
+          "title": "Structures and Mechanisms of Hearing and Balance",
+          "summary": "Learners will understand how external, middle, and inner ear components translate sound waves into audition and head position changes into equilibrium."
+        },
+        {
+          "id": "l06-sympathetic-and-parasympathetic-autonomic",
+          "title": "Sympathetic and Parasympathetic Autonomic Divisions",
+          "summary": "Learners will understand how the sympathetic and parasympathetic divisions of the autonomic nervous system exert dual involuntary control over visceral organs."
+        }
+      ]
+    },
+    {
+      "id": "m08-endocrine-system-and-blood-composition",
+      "title": "Endocrine System and Blood Composition",
+      "summary": "Learners will understand hormonal signaling mechanisms, major endocrine gland functions, and the formed elements and plasma components of blood.",
+      "lessons": [
+        {
+          "id": "l01-mechanisms-of-hormone-action-and-feedback",
+          "title": "Mechanisms of Hormone Action and Feedback Control",
+          "summary": "Learners will understand how chemical classes of hormones bind specific cell receptors to alter cellular activities through feedback mechanisms."
+        },
+        {
+          "id": "l02-hypothalamus-and-pituitary-signaling-axis",
+          "title": "The Hypothalamus and Pituitary Signaling Axis",
+          "summary": "Learners will understand how neurological inputs to the hypothalamus regulate hormone secretion by the anterior and posterior lobes of the pituitary gland."
+        },
+        {
+          "id": "l03-thyroid-adrenal-pancreatic-and-other-glands",
+          "title": "Thyroid, Adrenal, Pancreatic, and Other Glands",
+          "summary": "Learners will understand how the thyroid, parathyroid, adrenal glands, pancreas, pineal gland and gonads regulate metabolism, calcium, stress, blood glucose and rhythms."
+        },
+        {
+          "id": "l04-plasma-blood-cells-and-hematopoiesis",
+          "title": "Plasma, Blood Cells, and Hematopoiesis",
+          "summary": "Learners will understand what plasma contains and how red cells, white cells and platelets are made in bone marrow and what each does."
+        },
+        {
+          "id": "l05-hemostasis-blood-clotting-and-blood-typing",
+          "title": "Hemostasis, Blood Clotting, and Blood Typing",
+          "summary": "Learners will understand vascular spasm, platelet plugs and the coagulation cascade, and how ABO and Rh antigens determine blood type and transfusion compatibility."
+        }
+      ]
+    },
+    {
+      "id": "m09-cardiovascular-system-and-hemodynamics",
+      "title": "Cardiovascular System and Hemodynamics",
+      "summary": "Learners will understand cardiac structure, internal electrical signaling, the cardiac cycle, blood vessel anatomy, and blood pressure regulation.",
+      "lessons": [
+        {
+          "id": "l01-anatomy-of-heart-chambers-valves",
+          "title": "Anatomy of Heart Chambers, Valves, and Pathways",
+          "summary": "Learners will understand the internal structures of the heart and trace blood flow through systemic, pulmonary, and coronary circulatory circuits."
+        },
+        {
+          "id": "l02-cardiac-conduction-and-the-electrocardiogram",
+          "title": "Cardiac Conduction and the Electrocardiogram",
+          "summary": "Learners will understand how pacemaker cells set the heartbeat, how the impulse spreads through the heart, and what the waves of an electrocardiogram represent."
+        },
+        {
+          "id": "l03-cardiac-cycle-and-cardiac-output-regulation",
+          "title": "The Cardiac Cycle and Cardiac Output Regulation",
+          "summary": "Learners will understand how pressure changes drive atrial and ventricular systole and diastole while stroke volume and heart rate set cardiac output."
+        },
+        {
+          "id": "l04-structural-organization-of-vessels",
+          "title": "Structural Organization of Vessels and Capillary Exchange",
+          "summary": "Learners will understand structural differences between arteries, capillaries, and veins and how diffusion, filtration, and reabsorption occur across capillary beds."
+        },
+        {
+          "id": "l05-blood-pressure-regulation-and-major",
+          "title": "Blood Pressure Regulation and Major Circulatory Routes",
+          "summary": "Learners will understand how neural reflexes, hormones, the kidneys and vessel resistance regulate blood pressure, and the major arteries and veins of the systemic circuit."
+        }
+      ]
+    },
+    {
+      "id": "m10-lymphatic-system-and-immune-defenses",
+      "title": "Lymphatic System and Immune Defenses",
+      "summary": "Learners will understand how the lymphatic network drains fluid, inspects tissue space, and coordinates non-specific and specific immune responses.",
+      "lessons": [
+        {
+          "id": "l01-lymphatic-vessels-fluid-dynamics",
+          "title": "Lymphatic Vessels, Fluid Dynamics, and Lymphoid Organs",
+          "summary": "Learners will understand how lymphatic capillaries collect interstitial fluid, how lymph flows through nodes, and the roles of the bone marrow, thymus, spleen and tonsils."
+        },
+        {
+          "id": "l02-innate-defenses-inflammation-and-fever",
+          "title": "Innate Defenses, Inflammation, and Fever Response",
+          "summary": "Learners will understand how physical barriers, phagocytes, natural killer cells, complement proteins, inflammation, and fever act as non-specific defenses."
+        },
+        {
+          "id": "l03-adaptive-immunity-b-cells-and-antibody",
+          "title": "Adaptive Immunity, B Cells, and Antibody Production",
+          "summary": "Learners will understand how humoral adaptive immunity recognizes specific foreign antigens, activates B cells, secretes antibodies, and establishes memory."
+        },
+        {
+          "id": "l04-cell-mediated-adaptive-immunity-and-t-cell",
+          "title": "Cell-Mediated Adaptive Immunity and T Cell Action",
+          "summary": "Learners will understand how antigen-presenting cells display foreign antigens to activate helper T cells and cytotoxic T cells for cellular immune responses."
+        },
+        {
+          "id": "l05-immunological-memory-vaccines-and-immune",
+          "title": "Immunological Memory, Vaccines, and Immune Dysfunction",
+          "summary": "Learners will understand how secondary immune responses prevent reinfection, how vaccination induces immunity, and how allergies, autoimmunity, and immunodeficiencies arise."
+        }
+      ]
+    },
+    {
+      "id": "m11-respiratory-and-digestive-systems",
+      "title": "Respiratory and Digestive Systems",
+      "summary": "Learners will understand breathing, gas exchange and its control, the digestive tract and accessory organs, and how the body uses nutrients for energy and heat.",
+      "lessons": [
+        {
+          "id": "l01-airways-lungs-and-pulmonary-ventilation",
+          "title": "Airways, Lungs, and Pulmonary Ventilation",
+          "summary": "Learners will understand the structures from nose to alveoli and how pressure changes driven by the diaphragm move air in and out of the lungs."
+        },
+        {
+          "id": "l02-gas-exchange-transport-and-breathing-control",
+          "title": "Gas Exchange, Transport, and Breathing Control",
+          "summary": "Learners will understand how partial pressure gradients drive oxygen and carbon dioxide exchange, how blood carries both gases, and how the brainstem sets breathing rate."
+        },
+        {
+          "id": "l03-mouth-esophagus-and-stomach",
+          "title": "Mouth, Esophagus, and Stomach",
+          "summary": "Learners will understand the tissue layers shared by the digestive tract and how the mouth, esophagus and stomach begin mechanical and chemical digestion."
+        },
+        {
+          "id": "l04-liver-pancreas-and-intestinal-absorption",
+          "title": "Liver, Pancreas, and Intestinal Absorption",
+          "summary": "Learners will understand how bile, pancreatic enzymes and the small intestine complete digestion and absorb nutrients, and how the large intestine reclaims water."
+        },
+        {
+          "id": "l05-cellular-metabolism-energy-balance-and-body",
+          "title": "Cellular Metabolism, Energy Balance, and Body Temperature",
+          "summary": "Learners will understand how cells use nutrients in absorptive and postabsorptive states to synthesize adenosine triphosphate and regulate core body temperature."
+        }
+      ]
+    },
+    {
+      "id": "m12-urinary-system-fluids-reproduction",
+      "title": "Urinary System, Fluids, Reproduction, and Development",
+      "summary": "Learners will understand renal urine formation, systemic fluid balance, reproductive system anatomy, gametogenesis, embryonic development, and basic inheritance.",
+      "lessons": [
+        {
+          "id": "l01-kidneys-nephrons-and-urine-formation",
+          "title": "Kidneys, Nephrons, and Urine Formation",
+          "summary": "Learners will understand kidney structure, how nephrons form urine by filtration, reabsorption and secretion, and how ureters and bladder carry and release it."
+        },
+        {
+          "id": "l02-fluid-electrolyte-and-acid-base-homeostasis",
+          "title": "Fluid, Electrolyte, and Acid-Base Homeostasis",
+          "summary": "Learners will understand how the kidneys, lungs, and chemical buffer systems maintain total body water volume, ion concentrations, and blood pH balances."
+        },
+        {
+          "id": "l03-male-and-female-reproductive-systems",
+          "title": "Male and Female Reproductive Systems and Gametogenesis",
+          "summary": "Learners will understand the organs of the male and female reproductive systems and how meiosis produces sperm and eggs."
+        },
+        {
+          "id": "l04-ovarian-and-uterine-hormonal-cycles",
+          "title": "The Ovarian and Uterine Hormonal Cycles",
+          "summary": "Learners will understand how cyclic pituitary and ovarian hormones coordinate follicle maturation, ovulation, and structural changes in the uterine lining."
+        },
+        {
+          "id": "l05-fertilization-pregnancy-birth",
+          "title": "Fertilization, Pregnancy, Birth, and Inheritance",
+          "summary": "Learners will understand fertilization, embryonic and fetal development, the changes of pregnancy, labor and lactation, and basic patterns of genetic inheritance."
+        }
+      ]
+    }
+  ]
+}

@@ -41,7 +41,7 @@
       "title": "Calculus",
       "tagline": "Limits, derivatives, integrals and the mathematics of change.",
       "category": "Mathematics & Computing",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "statistics",
@@ -76,7 +76,7 @@
       "title": "Physics",
       "tagline": "Motion, energy, waves, electricity, magnetism and the modern physics of atoms and light.",
       "category": "Natural Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "chemistry",

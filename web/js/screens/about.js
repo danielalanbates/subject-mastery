@@ -90,7 +90,7 @@ export async function renderAbout(ctx) {
 
     section('credits', 'Credits',
       h('h3', { class: 'small-h' }, 'Narration'),
-      h('p', null, 'Every recording is made on our own machine with open speech models. No lesson text or audio is sent to a cloud voice service.'),
+      h('p', null, h('strong', null, 'Narration is AI-generated speech. '), 'Every recording is made on our own machine with open speech models. No lesson text or audio is sent to a cloud voice service.'),
       h('p', { class: 'muted small' }, 'Each recorded page names its voice under the player, and where more than one voice has read a page you can choose between them there. The voices used by the published lessons are:'),
       voiceList,
       h('h3', { class: 'small-h' }, 'Everything else'),

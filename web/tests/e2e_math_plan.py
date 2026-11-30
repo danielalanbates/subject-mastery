@@ -54,7 +54,8 @@ try:
     subjects = [g.Subject(g.fetch_json(base, f"data/subjects/{s['id']}.json"))
                 for s in catalog["subjects"] if s.get("status") == "available"]
     with g.sync_playwright() as p:
-        browser = p.chromium.launch(headless=True, args=["--autoplay-policy=no-user-gesture-required", "--mute-audio"])
+        browser = p.chromium.launch(headless=True, args=["--autoplay-policy=no-user-gesture-required", "--mute-audio",
+                                                         "--disable-audio-output"])   # null sink: see e2e_goal.py
         try:
             for width in (1280, 390):
                 r = g.Run(browser, base, width, 900, str(width), subjects)

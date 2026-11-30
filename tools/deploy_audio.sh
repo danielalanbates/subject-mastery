@@ -3,10 +3,13 @@
 # help@batesai.org · https://batesai.org
 #
 # Upload a verified build's recordings to the Cloudflare Pages project `subjectmastery-audio`.
-# batesai.org serves them at /subjectmastery/audio/<lesson key>.mp3 through the website's
-# functions/subjectmastery/audio/[[path]].js (Range + edge cache). Run this BEFORE staging data that
-# marks new lessons hasAudio into the website repo.
-#   SM_BUILD=~/Downloads/<build> tools/deploy_audio.sh <verified dist>
+# batesai.org serves them at /subjectmastery/audio/... through the website's
+# functions/subjectmastery/audio/[[path]].js (Range + edge cache). John's files sit at
+# audio/<lesson key>.mp3, every later voice at audio/v/<voice id>/<lesson key>.mp3 (contract v4).
+# A Pages deploy is a whole snapshot, so <verified dist>/audio must hold every recording that
+# should stay online, for every voice. Run this BEFORE staging data that names new recordings
+# into the website repo.
+#   SM_BUILD=<workspace> tools/deploy_audio.sh <verified dist>
 set -euo pipefail
 cd "$(dirname "$0")/.."
 DIST="${1:?usage: tools/deploy_audio.sh <verified dist>}"
@@ -22,7 +25,13 @@ echo "uploading $n recordings"
 python3 - "$DIST" <<'PY'
 import concurrent.futures, glob, json, sys, urllib.request
 dist = sys.argv[1]
-keys = [j["audio"] for j in (json.load(open(f)) for f in glob.glob(dist + "/data/lessons/**/*.json", recursive=True)) if j.get("audio")]
+keys = set()
+for f in glob.glob(dist + "/data/lessons/**/*.json", recursive=True):
+    j = json.load(open(f))
+    if j.get("audio"):
+        keys.add(j["audio"])
+    keys.update(n["audio"] for n in j.get("narrations") or [] if n.get("audio"))   # every voice, not only the default
+keys = sorted(keys)
 def head(a):
     req = urllib.request.Request("https://subjectmastery-audio.pages.dev/" + a, method="HEAD",
                                  headers={"User-Agent": "subject-mastery-deploy-check/1.0"})

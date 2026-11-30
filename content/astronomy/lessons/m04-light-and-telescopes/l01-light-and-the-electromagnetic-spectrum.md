@@ -1,0 +1,23 @@
+# Light and the Electromagnetic Spectrum
+
+When you stand outside on a clear night, your eyes catch the faint, steady gleam of distant stars. Gravity shapes the paths of those worlds and star systems, but light is the messenger that actually reaches us across the void. Every star, gas cloud, and galaxy speaks to us through radiation. Yet visible light, the brilliant rainbow of colors we perceive with our own eyes, is only a tiny fraction of a reality that spans a vast spectrum. To read the universe, we must learn to see it across all its wavelengths.
+
+Light is a deeply curious phenomenon, behaving both as a continuous wave and as a stream of discrete particles called photons. Picture an ocean ripple moving outward from a dropped stone, carrying energy across the water. Light travels similarly through space as oscillating electric and magnetic fields, undulating at a fixed speed known as the speed of light, which is about three hundred thousand kilometers per second. At the same time, light delivers its energy in distinct packets or chunks called photons, each carrying a specific amount of energy tied to its frequency.
+
+To understand how light varies, we rely on three interconnected properties: wavelength, frequency, and energy. Wavelength is the physical distance between two successive peaks of a wave. Frequency is the count of wave peaks passing a given point each second. These two are inversely related because the product of wavelength and frequency always equals the constant speed of light. If a wave has a long wavelength, its frequency must be low. If its wavelength is short, its frequency is high.
+
+Energy is directly tied to frequency. A photon of high frequency carries much more energy than a photon of low frequency. Think of shaking a heavy rope. If you move your hand up and down slowly, you create long, lazy waves with low energy. If you thrash your hand rapidly, you create short, choppy waves packed with energy. This relationship lets astronomers read the conditions of distant bodies just by measuring their radiation.
+
+This entire sweep of possible wavelengths is called the electromagnetic spectrum, and it is divided into distinct bands depending on scale. At the lowest energy and longest wavelengths are radio waves, which can stretch for meters or even kilometers across. Next come microwaves, followed by infrared radiation, which we feel as heat on our skin. Then, occupying a razor-thin slice in the middle, lies visible light, running from red at the longer wavelength end to blue and violet at the shorter wavelength end.
+
+Beyond violet lie ultraviolet rays, X-rays, and finally gamma rays, which possess the shortest wavelengths and the highest energies in the universe. Imagine scaling this entire spectrum so that visible light is just the width of a single human hair. On that same scale, radio waves would stretch for miles, while gamma rays would shrink to dimensions comparable to small molecules. Each of these bands reveals a completely different facet of the cosmos. Cool dust clouds glow in the infrared, while violent explosions of dying stars flash in high-energy gamma rays.
+
+Let us walk through a quick calculation to see how wavelength and frequency relate. Suppose an astronomer detects a radio wave with a frequency of one hundred megahertz, which means one hundred million cycles per second. Since the speed of light is about three hundred million meters per second, we find the wavelength by dividing the speed of light by the frequency. Three hundred million meters per second divided by one hundred million per second gives us a wavelength of three meters. A common household radio broadcast operates near this exact frequency, meaning the invisible waves carrying your favorite station are three meters long from peak to peak.
+
+A quick sense check confirms our math. If we multiply our three-meter wavelength by the one hundred million frequency, we recover the original speed of three hundred million meters per second. The algebra holds, and the numbers make physical sense. In our next lesson, we will build directly on these wave properties to examine how temperature governs the thermal radiation that stars and planets emit.
+
+## Key ideas
+- Light travels through space as both a continuous wave and a stream of discrete particles called photons.
+- Wavelength and frequency are inversely related, meaning longer waves have lower frequencies and shorter waves have higher frequencies.
+- The energy of a photon is directly proportional to its frequency, so high-frequency radiation carries the most energy.
+- The electromagnetic spectrum ranges from low-energy radio waves through infrared, visible light, and ultraviolet, up to high-energy X-rays and gamma rays.

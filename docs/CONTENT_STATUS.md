@@ -2,24 +2,28 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-10-27. Ten subjects are available, with 639 pages, every one recorded with the John voice. Calculus and Physics are fully drafted and expert-reviewed but stay planned until they are narrated. Every written lesson has an expert-review record: the four pilots were reviewed by hand on 2026-10-02, and the other eight on 2026-10-27 (docs/EXPERT_REVIEW.md). Regenerate the table with `SM_AUDIO_DIR=<John audio folder> python3 -B pipeline/status.py --write-doc`._
+_Updated 2026-11-30. Twelve subjects are available, with 756 pages, every one recorded (John voice; the Hadley and Trevor voices are being recorded subject by subject, see docs/VOICE.md). Statistics, Philosophy, Astronomy and Anatomy & Physiology (240 pages) are drafted and expert-reviewed, and stay planned until they are narrated. Every written lesson has an expert-review record in its subject's provenance.json; dates, method and results are in docs/EXPERT_REVIEW.md. The table counts a page as recorded for a voice when that voice's sidecar exists._
 
 <!-- STATUS-TABLE -->
-| Subject | Modules | Lessons written | With audio | Audio minutes | Hand-reviewed | Draft models |
-|---|---|---|---|---|---|---|
-| Economics | 12 | 61/61 | 61 | 434 | 61 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
-| Biology | 12 | 61/61 | 61 | 442 | 61 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
-| World History | 12 | 63/63 | 63 | 473 | 63 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
-| Biblical Studies & Theology | 12 | 65/65 | 65 | 449 | 65 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (7), groq:openai/gpt-oss-120b (3), gemini:gemini-3-flash-preview (1), gemini:gemini-3.5-flash (1) |
-| Mathematics | 12 | 66/66 | 66 | 445 | 66 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (13) |
-| Psychology | 12 | 68/68 | 68 | 458 | 68 | gemini:gemini-3.1-flash-lite (68) |
-| US History | 12 | 66/66 | 66 | 461 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Chemistry | 12 | 63/63 | 63 | 408 | 63 | gemini:gemini-3.1-flash-lite (63) |
-| Computer Science | 12 | 60/60 | 60 | 384 | 60 | gemini:gemini-3.1-flash-lite (60) |
-| Church History | 12 | 66/66 | 66 | 433 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Calculus | 12 | 59/59 | 0 | 0 | 59 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
-| Physics | 12 | 58/58 | 0 | 0 | 58 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
-| **All** | 144 | 756/756 | 639 | 4386 | 756 | |
+| Subject | Modules | Lessons written | With audio | Hadley | Trevor | John | Audio minutes | Hand-reviewed | Draft models |
+|---|---|---|---|---|---|---|---|---|---|
+| Economics | 12 | 61/61 | 61 | 36 | 0 | 61 | 389 | 61 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
+| Biology | 12 | 61/61 | 61 | 0 | 0 | 61 | 442 | 61 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
+| World History | 12 | 63/63 | 63 | 0 | 0 | 63 | 473 | 63 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
+| Biblical Studies & Theology | 12 | 65/65 | 65 | 0 | 0 | 65 | 449 | 65 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (7), groq:openai/gpt-oss-120b (3), gemini:gemini-3-flash-preview (1), gemini:gemini-3.5-flash (1) |
+| Mathematics | 12 | 66/66 | 66 | 0 | 0 | 66 | 445 | 66 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (13) |
+| Psychology | 12 | 68/68 | 68 | 0 | 0 | 68 | 458 | 68 | gemini:gemini-3.1-flash-lite (68) |
+| US History | 12 | 66/66 | 66 | 0 | 0 | 66 | 461 | 66 | gemini:gemini-3.1-flash-lite (66) |
+| Chemistry | 12 | 63/63 | 63 | 0 | 0 | 63 | 408 | 63 | gemini:gemini-3.1-flash-lite (63) |
+| Computer Science | 12 | 60/60 | 60 | 0 | 0 | 60 | 384 | 60 | gemini:gemini-3.1-flash-lite (60) |
+| Church History | 12 | 66/66 | 66 | 0 | 0 | 66 | 433 | 66 | gemini:gemini-3.1-flash-lite (66) |
+| Calculus | 12 | 59/59 | 59 | 0 | 0 | 59 | 414 | 59 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
+| Physics | 12 | 58/58 | 58 | 0 | 0 | 58 | 389 | 58 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
+| Statistics | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.5-flash-lite (26), gemini:gemini-3.1-flash-lite (11), gemini:gemini-3.6-flash (9), gemini:gemini-2.5-flash (7), gemini:gemini-3-flash-preview (5), groq:openai/gpt-oss-120b (2) |
+| Philosophy | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (50), gemini:gemini-3.5-flash-lite (10) |
+| Astronomy | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.5-flash-lite (60) |
+| Anatomy & Physiology | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.1-flash-lite (10) |
+| **All** | 192 | 996/996 | 756 | 36 | 0 | 756 | 5145 | 996 | |
 
 Per module:
 
@@ -175,33 +179,93 @@ Per module:
 
 **Calculus**
 
-- `m01-functions-and-limits-foundations` Functions and Limits Foundations: 4/4 written, 0 audio, 4 hand-reviewed
-- `m02-limits-and-continuity` Limits and Continuity: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-derivative` The Derivative: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-differentiation-rules` Differentiation Rules: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-applications-of-derivatives` Applications of Derivatives: 6/6 written, 0 audio, 6 hand-reviewed
-- `m06-integral` The Integral: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-applications-of-integration` Applications of Integration: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-techniques-of-integration` Techniques of Integration: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-differential-equations` Differential Equations: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-sequences-and-series` Sequences and Series: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-power-series` Power Series: 4/4 written, 0 audio, 4 hand-reviewed
-- `m12-parametric-and-polar-curves` Parametric and Polar Curves: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-functions-and-limits-foundations` Functions and Limits Foundations: 4/4 written, 4 audio, 4 hand-reviewed
+- `m02-limits-and-continuity` Limits and Continuity: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-derivative` The Derivative: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-differentiation-rules` Differentiation Rules: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-applications-of-derivatives` Applications of Derivatives: 6/6 written, 6 audio, 6 hand-reviewed
+- `m06-integral` The Integral: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-applications-of-integration` Applications of Integration: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-techniques-of-integration` Techniques of Integration: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-differential-equations` Differential Equations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-sequences-and-series` Sequences and Series: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-power-series` Power Series: 4/4 written, 4 audio, 4 hand-reviewed
+- `m12-parametric-and-polar-curves` Parametric and Polar Curves: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Physics**
 
-- `m01-foundations-of-physical-measurement` Foundations of Physical Measurement: 4/4 written, 0 audio, 4 hand-reviewed
-- `m02-motion-in-one-dimension` Motion in One Dimension: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-motion-in-two-dimensions` Motion in Two Dimensions: 4/4 written, 0 audio, 4 hand-reviewed
-- `m04-forces-and-newtons-laws` Forces and Newton's Laws: 6/6 written, 0 audio, 6 hand-reviewed
-- `m05-work-and-energy` Work and Energy: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-momentum-and-rotational-motion` Momentum and Rotational Motion: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-fluids-and-thermodynamics` Fluids and Thermodynamics: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-oscillations-and-waves` Oscillations and Waves: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-electricity-and-circuits` Electricity and Circuits: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-magnetism-and-electromagnetism` Magnetism and Electromagnetism: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-light-and-optics` Light and Optics: 4/4 written, 0 audio, 4 hand-reviewed
-- `m12-modern-physics` Modern Physics: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-foundations-of-physical-measurement` Foundations of Physical Measurement: 4/4 written, 4 audio, 4 hand-reviewed
+- `m02-motion-in-one-dimension` Motion in One Dimension: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-motion-in-two-dimensions` Motion in Two Dimensions: 4/4 written, 4 audio, 4 hand-reviewed
+- `m04-forces-and-newtons-laws` Forces and Newton's Laws: 6/6 written, 6 audio, 6 hand-reviewed
+- `m05-work-and-energy` Work and Energy: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-momentum-and-rotational-motion` Momentum and Rotational Motion: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-fluids-and-thermodynamics` Fluids and Thermodynamics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-oscillations-and-waves` Oscillations and Waves: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-electricity-and-circuits` Electricity and Circuits: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-magnetism-and-electromagnetism` Magnetism and Electromagnetism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-light-and-optics` Light and Optics: 4/4 written, 4 audio, 4 hand-reviewed
+- `m12-modern-physics` Modern Physics: 5/5 written, 5 audio, 5 hand-reviewed
+
+**Statistics**
+
+- `m01-data-samples-and-studies` Data, Samples, and Studies: 4/4 written, 0 audio, 4 hand-reviewed
+- `m02-summarizing-and-describing-data` Summarizing and Describing Data: 4/4 written, 0 audio, 4 hand-reviewed
+- `m03-foundations-of-probability` Foundations of Probability: 5/5 written, 0 audio, 5 hand-reviewed
+- `m04-random-variables-and-probability` Random Variables and Probability Distributions: 6/6 written, 0 audio, 6 hand-reviewed
+- `m05-sampling-distributions-and-confidence` Sampling Distributions and Confidence Intervals: 5/5 written, 0 audio, 5 hand-reviewed
+- `m06-fundamentals-of-hypothesis-testing` Fundamentals of Hypothesis Testing: 5/5 written, 0 audio, 5 hand-reviewed
+- `m07-comparing-groups-and-categorical-data` Comparing Groups and Categorical Data: 5/5 written, 0 audio, 5 hand-reviewed
+- `m08-correlation-and-simple-linear-regression` Correlation and Simple Linear Regression: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-analysis-of-variance-and-multiple-regression` Analysis of Variance and Multiple Regression: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-nonparametric-and-resampling-methods` Nonparametric and Resampling Methods: 6/6 written, 0 audio, 6 hand-reviewed
+- `m11-bayesian-thinking-and-inference` Bayesian Thinking and Inference: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-study-design-and-statistics-in-practice` Study Design and Statistics in Practice: 5/5 written, 0 audio, 5 hand-reviewed
+
+**Philosophy**
+
+- `m01-doing-philosophy` Doing Philosophy: 4/4 written, 0 audio, 4 hand-reviewed
+- `m02-ancient-greek-and-roman-philosophy` Ancient Greek and Roman Philosophy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m03-classical-indian-and-chinese-philosophy` Classical Indian and Chinese Philosophy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m04-medieval-philosophy` Medieval Philosophy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m05-early-modern-philosophy` Early Modern Philosophy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m06-late-modern-and-contemporary-philosophy` Late Modern and Contemporary Philosophy: 6/6 written, 0 audio, 6 hand-reviewed
+- `m07-epistemology-and-the-limits-of-knowledge` Epistemology and the Limits of Knowledge: 5/5 written, 0 audio, 5 hand-reviewed
+- `m08-metaphysics-and-the-nature-of-reality` Metaphysics and the Nature of Reality: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-philosophy-of-mind` Philosophy of Mind: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-philosophy-of-religion` Philosophy of Religion: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-ethics-and-political-philosophy` Ethics and Political Philosophy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-science-art-and-open-questions` Science, Art, and Open Questions: 5/5 written, 0 audio, 5 hand-reviewed
+
+**Astronomy**
+
+- `m01-sky-and-celestial-motions` The Sky and Celestial Motions: 5/5 written, 0 audio, 5 hand-reviewed
+- `m02-history-of-astronomy` The History of Astronomy: 6/6 written, 0 audio, 6 hand-reviewed
+- `m03-gravity-and-orbits` Gravity and Orbits: 4/4 written, 0 audio, 4 hand-reviewed
+- `m04-light-and-telescopes` Light and Telescopes: 5/5 written, 0 audio, 5 hand-reviewed
+- `m05-inner-solar-system` The Inner Solar System: 5/5 written, 0 audio, 5 hand-reviewed
+- `m06-outer-solar-system-and-small-worlds` The Outer Solar System and Small Worlds: 5/5 written, 0 audio, 5 hand-reviewed
+- `m07-sun-our-star` The Sun, Our Star: 4/4 written, 0 audio, 4 hand-reviewed
+- `m08-measuring-the-stars` Measuring the Stars: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-star-birth-and-planetary-systems` Star Birth and Planetary Systems: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-lives-and-deaths-of-stars` The Lives and Deaths of Stars: 6/6 written, 0 audio, 6 hand-reviewed
+- `m11-milky-way-and-other-galaxies` The Milky Way and Other Galaxies: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-cosmology-and-life-in-the-universe` Cosmology and Life in the Universe: 5/5 written, 0 audio, 5 hand-reviewed
+
+**Anatomy & Physiology**
+
+- `m01-foundations-of-body-organization` Foundations of Body Organization and Homeostasis: 4/4 written, 0 audio, 4 hand-reviewed
+- `m02-cellular-architecture-and-tissue-types` Cellular Architecture and Tissue Types: 5/5 written, 0 audio, 5 hand-reviewed
+- `m03-integumentary-system-and-bone-histology` The Integumentary System and Bone Histology: 6/6 written, 0 audio, 6 hand-reviewed
+- `m04-skeletal-system-and-articulations` The Skeletal System and Articulations: 4/4 written, 0 audio, 4 hand-reviewed
+- `m05-muscle-tissue-and-systemic-muscular-action` Muscle Tissue and Systemic Muscular Action: 5/5 written, 0 audio, 5 hand-reviewed
+- `m06-nervous-tissue-and-the-central-nervous` Nervous Tissue and the Central Nervous System: 5/5 written, 0 audio, 5 hand-reviewed
+- `m07-peripheral-nervous-system-and-special-senses` Peripheral Nervous System and Special Senses: 6/6 written, 0 audio, 6 hand-reviewed
+- `m08-endocrine-system-and-blood-composition` Endocrine System and Blood Composition: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-cardiovascular-system-and-hemodynamics` Cardiovascular System and Hemodynamics: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-lymphatic-system-and-immune-defenses` Lymphatic System and Immune Defenses: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-respiratory-and-digestive-systems` Respiratory and Digestive Systems: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-urinary-system-fluids-reproduction` Urinary System, Fluids, Reproduction, and Development: 5/5 written, 0 audio, 5 hand-reviewed
 <!-- /STATUS-TABLE -->
 
 ## How to resume
@@ -311,7 +375,7 @@ the reason. The patterns:
   is identical). `tts.py` now reads "June 28, 1914" as "June twenty-eighth".
 
 <!-- HAND-EDITS -->
-### Hand edits (576)
+### Hand edits (743)
 
 - economics/m01-foundations/l02-opportunity-cost: reviewer (gpt-oss) had pushed a wrong definition (opportunity cost excludes the ticket / tuition). Restored textbook definition: opportunity cost = explicit + implicit costs (festival 110 dollars, college 45,000); removed "visual representation".
 - economics/m01-foundations/l03-budget-constraint: removed "price ratio, also called the marginal rate of transformation" (MRT is the PPF slope); replaced symbol-letter equation (P S times Q S...) with words; clarified the pivot point.
@@ -889,9 +953,296 @@ the reason. The patterns:
 - calculus/m12-parametric-and-polar-curves/l01-parametric-curves-and-motion: Wrong description: for t between zero and one, x of t equals t cubed minus three t decreases, so the particle moves left, not right; the self-crossing is at (0, 1) when t is plus or minus root three, and t equals two ends at (2, 2). (2026-10-27 expert review)
 - calculus/m12-parametric-and-polar-curves/l02-calculus-with-parametric-curves: Presents a study habit as a mathematical requirement. (2026-10-27 expert review)
 - calculus/m12-parametric-and-polar-curves/l05-future-of-higher-mathematics: Fourier series are not descendants of Taylor series; they are a parallel kind of expansion. (2026-10-27 expert review)
+- philosophy/m01-doing-philosophy/l03-valid-forms-and-common-fallacies: Validity does not guarantee truth; it guarantees only that true premises yield a true conclusion (as the lesson's own Key ideas say). (2026-11-29 expert review)
+- philosophy/m01-doing-philosophy/l04-charity-clarity-and-thought-experiments: Prose is exactly 600 words by build.py's count, on the floor of the 600-1000 rule; this adds margin and corrects 'guarantee', which holds only for deductive arguments (lesson l02 taught the difference). (2026-11-29 expert review)
+- philosophy/m02-ancient-greek-and-roman-philosophy/l01-presocratic-search-for-first-principles: 'The hard problem of consciousness' is not introduced until module 9; say what it is in plain words here. (2026-11-29 expert review)
+- philosophy/m02-ancient-greek-and-roman-philosophy/l02-socrates-the-sophists-and-the-examined-life: In Plato's Apology Socrates grants that the craftsmen really did know their crafts; their error was thinking themselves wise in the greatest matters. 'Knew nothing at all' misstates the text. (2026-11-29 expert review)
+- philosophy/m02-ancient-greek-and-roman-philosophy/l04-aristotle-on-substance-soul-and-virtue: Aristotle's efficient cause of a statue is the sculptor (or the art of sculpture); the chisel is only an instrument. (2026-11-29 expert review)
+- philosophy/m02-ancient-greek-and-roman-philosophy/l05-hellenistic-schools-and-plotinus: What follows is a statement of Stoic doctrine, not a proof; calling it a proof blurs what the Stoics held with whether the argument succeeds, which the subject guidance says to keep apart.; 'Proved providence' asserts as established what is a contested Stoic doctrine.; Sextus Empiricus wrote around 200 CE, centuries after the Hellenistic schools arose; he is the main surviving source, not the leader. The movement traces itself to Pyrrho (about 360 to 270 BCE).; Pyrrhonists reach tranquility by suspending judgment, and Sextus defines the Skeptic as one who keeps inquiring; 'giving up the search' is the opposite of the school's self-description. Also introduces 'suspending judgment', which the Key ideas rely on.; The hand-off never says which tradition comes next; the next lesson is the Upanishads and Vedanta. (2026-11-29 expert review)
+- philosophy/m03-classical-indian-and-chinese-philosophy/l01-upanishads-and-vedanta: The cycle is rebirth (samsara); karma is the law of action and consequence that drives it, not the cycle itself. (2026-11-29 expert review)
+- philosophy/m03-classical-indian-and-chinese-philosophy/l03-nyaya-logic-and-jain-many-sidedness: Calling the one-sided dogmatist 'relativistic' is confused; the Jain charge is that one-sidedness falsifies by ignoring other aspects. (2026-11-29 expert review)
+- philosophy/m03-classical-indian-and-chinese-philosophy/l05-mohists-laozi-and-zhuangzi: 'Consequentialist' is not taught until module 11; it needs a gloss here. (2026-11-29 expert review)
+- philosophy/m04-medieval-philosophy/l01-augustine-and-boethius: The Confessions, the work cited in this sentence, was written about 397 to 400, not in the early fifth century.; 'Faith seeking understanding' is Anselm's motto (correctly credited to him in lesson l03 and in subject.json); Augustine's own formula is 'believe in order to understand'.; Same misattribution in the Key ideas; Boethius's Consolation in particular never invokes that principle. (2026-11-29 expert review)
+- philosophy/m04-medieval-philosophy/l02-islamic-and-jewish-philosophers: The contested doctrine is that the world has no temporal beginning; that is what al-Ghazali attacks in the next paragraph and what the summary calls 'the eternity of the world'. 'No temporal end' misses the point. (2026-11-29 expert review)
+- philosophy/m04-medieval-philosophy/l03-anselm-abelard-and-the-problem-of-universals: The lesson has just said Anselm did not make doubt the starting point; the doubting-and-inquiring method is Abelard's (Sic et Non), whose own phrase is 'the first key to wisdom'. (2026-11-29 expert review)
+- philosophy/m04-medieval-philosophy/l04-thomas-aquinas-on-faith-reason-and-law: 'Define God into existence' is the critics' gibe, not a fair statement of Anselm's argument; the guidance asks for each position at its strongest. (2026-11-29 expert review)
+- philosophy/m04-medieval-philosophy/l05-scotus-ockham-and-zhu-xi: Zhu Xi (1130 to 1200) died before Scotus (born about 1266) and Ockham (born about 1287) were born; the events were not simultaneous. subject.json itself calls Zhu Xi's account 'earlier'. (2026-11-29 expert review)
+- philosophy/m05-early-modern-philosophy/l01-renaissance-and-the-scientific-revolution: Machiavelli wrote The Prince about 1513 and died in 1527; Montaigne was born in 1533 and published the Essays from 1580. (2026-11-29 expert review)
+- philosophy/m05-early-modern-philosophy/l04-empiricism-from-locke-to-hume: Berkeley denied material substance but insisted that ordinary objects are real; 'the material world is an illusion' is the standard misreading he explicitly rejected.; For Berkeley reality is minds (spirits) and their ideas; minds are not ideas. (2026-11-29 expert review)
+- philosophy/m05-early-modern-philosophy/l05-kant-and-the-limits-of-reason: The text presents space and time as examples of the categories of the understanding. For Kant they are the forms of intuition (sensibility), distinct from the categories; subject.json and the Key ideas list them separately.; 'Transcendental idealist' is Kant's own label for his view, not one reading of it, and the forms of knowing are not 'human biology'. The two standard readings (two-worlds and two-aspects) should be named, as the guidance requires for Kant. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l01-hegel-marx-and-the-philosophy-of-history: The thesis, antithesis, synthesis formula is a later textbook summary (from Fichte, popularised by Chalybaeus); Hegel did not describe his own dialectic in those terms. The guidance asks for famous myths to be corrected. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l02-schopenhauer-kierkegaard-and-nietzsche: subject.json promises 'the main readings of each'; the pseudonymous authorship is the central interpretive dispute about Kierkegaard.; The summary and the subject guidance require the main readings of Nietzsche to be named; the lesson gives only one reading and the later misuse. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l03-pragmatism-from-peirce-to-dewey: Peirce did not hold that a belief which works for the moment is thereby true; he defined truth as the opinion fated to be agreed on by all who investigate. The original wording gives him James's view. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l04-frege-russell-and-the-analytic-turn: Frege treated concepts (predicates) as functions taking objects as arguments, as the lesson's own apple example shows; statements are not themselves the functions.; Same correction in the Key ideas.; The Tractatus picture is a logical picture sharing form with a fact, not a mental image. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l05-phenomenology-and-existentialism: The wording reproduces the copyrighted 1953 Parshley translation word for word; the guidance says to paraphrase modern translations.; Near-verbatim from the copyrighted 1955 O'Brien translation of The Myth of Sisyphus; paraphrase instead. (2026-11-29 expert review)
+- philosophy/m06-late-modern-and-contemporary-philosophy/l06-philosophy-since-1950: Critical theory and feminist philosophy did not converge into postmodernism; leading critical theorists such as Habermas opposed it.; 'No truth exists at all' is nihilism about truth, not relativism (defined correctly in module 11). (2026-11-29 expert review)
+- philosophy/m07-epistemology-and-the-limits-of-knowledge/l01-justified-true-belief-and-the-gettier: The stopped-clock case is Russell's (1948), not one of Gettier's two cases; the guidance asks that thought experiments be credited to their authors. (2026-11-29 expert review)
+- philosophy/m07-epistemology-and-the-limits-of-knowledge/l02-philosophical-skepticism-and-its-responses: Credit the thought experiment, per the subject guidance.; Direct quotation from Moore's 1939 lecture, which is not public domain; put it in indirect speech. (2026-11-29 expert review)
+- philosophy/m07-epistemology-and-the-limits-of-knowledge/l05-testimony-disagreement-and-the-ethics: The principle of charity is not a position in the peer-disagreement debate; the two positions are conciliationism and the steadfast view. The original sets charity up as a rival camp.; The Key idea omitted the steadfast view and presented charity as the answer to peer disagreement; subject.json promises 'how to respond when equally informed peers disagree'. (2026-11-29 expert review)
+- philosophy/m08-metaphysics-and-the-nature-of-reality/l01-existence-universals-and-particulars: Treating properties as sets of their instances is class nominalism (named as such in the next paragraph), not a form of realism; 'set-theoretic realism' is not a position in this debate.; Plato's realism is 'transcendent' (Forms beyond particulars); 'transcendental' is Kant's term for something else. (2026-11-29 expert review)
+- philosophy/m08-metaphysics-and-the-nature-of-reality/l02-substance-identity-and-the-ship-of-theseus: The reassembled-planks version is Hobbes's; credit thought experiments to their authors. (2026-11-29 expert review)
+- philosophy/m08-metaphysics-and-the-nature-of-reality/l03-personal-identity-over-time: The brave officer objection is Thomas Reid's; credit it.; Parfit's degrees of connectedness hold between stages of one life (near versus distant), not past versus future selves, and not between a person and friends. (2026-11-29 expert review)
+- philosophy/m08-metaphysics-and-the-nature-of-reality/l04-causation-time-and-possible-worlds: The moving-spotlight theory holds that past and future exist; 'only the present is real' is presentism. Both are tensed views, and the text ran them together. (2026-11-29 expert review)
+- philosophy/m08-metaphysics-and-the-nature-of-reality/l05-determinism-free-will-and-moral: Makes clear that perfect predictability is the determinist's claim, not settled physics. (2026-11-29 expert review)
+- philosophy/m09-philosophy-of-mind/l01-dualism-and-the-mind-body-problem: The software and hardware picture is the functionalist model (lessons l02 and l03 use it for functionalism), and software is fully realised by physical states, so it misrepresents property dualism and will confuse the two theories. (2026-11-29 expert review)
+- philosophy/m09-philosophy-of-mind/l02-behaviorism-and-the-identity-theory: Ungrammatical as written and awkward when read aloud. (2026-11-29 expert review)
+- philosophy/m09-philosophy-of-mind/l03-functionalism-and-the-computer-model-of-mind: Typo: 'a emotional' is read aloud as written. (2026-11-29 expert review)
+- philosophy/m09-philosophy-of-mind/l04-consciousness-and-the-hard-problem: Credit the term to its author, per the subject guidance. (2026-11-29 expert review)
+- philosophy/m10-philosophy-of-religion/l01-gods-attributes-and-the-ontological-argument: The paradox is left as if unanswered; the guidance requires each objection to be given with its strongest theistic reply.; The 'no greatest possible island' point is a modern reply (Plantinga), not Anselm's. (2026-11-29 expert review)
+- philosophy/m10-philosophy-of-religion/l02-cosmological-arguments-and-their-critics: The 'explain each part and the whole is explained' point is Hume's; Russell's argument in the 1948 debate with Copleston was the fallacy of composition. (2026-11-29 expert review)
+- philosophy/m10-philosophy-of-religion/l04-problem-of-evil-and-divine-hiddenness: The fawn is William Rowe's example; credit it.; This is the only lesson with no Key ideas section; the rule requires 3 to 6 one-sentence bullets after the prose. (2026-11-29 expert review)
+- philosophy/m11-ethics-and-political-philosophy/l02-consequentialism-deontology-and-virtue: Credit the thought experiment to its authors, per the subject guidance.; In the lever case the one person is not used as a means; the death is a side effect. The mere-means objection applies to the footbridge case, and many Kantians permit turning the trolley. (2026-11-29 expert review)
+- philosophy/m11-ethics-and-political-philosophy/l04-liberty-equality-and-justice: Wollstonecraft's Vindication (1792) predates On Liberty (1859) by two generations; the original order implies she followed Mill.; Rawls's justice as fairness has two principles, and the first (equal basic liberties) has priority; giving only the difference principle misstates the theory. (2026-11-29 expert review)
+- philosophy/m11-ethics-and-political-philosophy/l05-conservatism-liberalism-socialism: The opening caricatures liberalism (clear-cutting for profit) and socialism (dismantling all rules) while flattering conservatism; subject.json and the guidance require each tradition in terms its own adherents would accept. (2026-11-29 expert review)
+- philosophy/m12-science-art-and-open-questions/l01-induction-evidence-and-explanation: subject.json promises 'Hume's problem of induction and the main responses'; the lesson gave none of the standard responses. (2026-11-29 expert review)
+- philosophy/m12-science-art-and-open-questions/l03-how-science-and-religion-relate: The guidance says to state settled science plainly (age of the earth, evolution) rather than leave it as one claim among others. (2026-11-29 expert review)
+- statistics/m01-data-samples-and-studies/l02-types-of-data-and-levels-of-measurement: Heard aloud, 'Even numbers can be categorical' parses as the even numbers two, four, six. (2026-11-29 expert review)
+- statistics/m01-data-samples-and-studies/l04-observational-studies-and-experiments: A test does not show the result is 'unlikely due to chance'; subject guidance forbids that reading of a p-value. (2026-11-29 expert review)
+- statistics/m02-summarizing-and-describing-data/l01-data-displays-and-distribution-shape: Uses interquartile range and quartiles two and three lessons before they are defined; restated in plain words as a forward reference.; Same undefined terms in the Key ideas bullet. (2026-11-29 expert review)
+- statistics/m02-summarizing-and-describing-data/l02-measures-of-center-and-when-they-mislead: The normal distribution is not introduced until module 4; add a short gloss. (2026-11-29 expert review)
+- statistics/m02-summarizing-and-describing-data/l03-measures-of-spread-and-standard-deviation: Quartiles are used here but only defined in the next lesson. (2026-11-29 expert review)
+- statistics/m02-summarizing-and-describing-data/l04-percentiles-box-plots-and-z-scores: No standard text uses a multiple of one point zero; the real variant is Tukey's outer fence at three interquartile ranges. (2026-11-29 expert review)
+- statistics/m03-foundations-of-probability/l01-sample-spaces-events-and-long-run-frequency: The normaliser turns parentheses into commas, so the voice says 'is three, two, four, six, divided by six'; guidance bans grouping parentheses. (2026-11-29 expert review)
+- statistics/m03-foundations-of-probability/l03-conditional-probability-and-two-way-tables: A lone capital A is read as the article 'a' (subject guidance); the lesson body already uses E and F. (2026-11-29 expert review)
+- statistics/m03-foundations-of-probability/l04-independence-multiplication-and-tree: Sentence fragments are hard to follow by ear; also labels the example as made up, as guidance requires. (2026-11-29 expert review)
+- statistics/m04-random-variables-and-probability/l01-discrete-random-variables-and-expected-value: The normaliser's roman-numeral rule (capitalised word followed by X) rewrites 'Let X' as 'Let the Tenth'; confirmed by running normalise().; Third term should use probability 0.25; as written the sum is 1.5, not the stated 1.0. Also removes typed parentheses.; The order of operations is not recoverable by ear from the original sentence.; 'The expected value of X squared' is ambiguous when heard: it could be the square of the expected value. (2026-11-29 expert review)
+- statistics/m04-random-variables-and-probability/l04-continuous-distributions-and-density-curves: For a continuous variable the probability of one exact value is exactly zero, as the lesson summary and Key ideas state.; COMMON_RULES forbid splitting a word into syllables; the voice misreads 'lam-bda' and it shows on screen.; Ambiguous by ear, and guidance reserves 'minus' for subtraction and 'negative' for a negative quantity. (2026-11-29 expert review)
+- statistics/m04-random-variables-and-probability/l05-normal-curve-and-the-empirical-rule: The normaliser spells two-to-five-letter capital words letter by letter, so the voice says 'pronounced M U' and 'pronounced S I G M A'.; The normaliser replaces an en dash with the word 'to', giving 'lies to it's the peak'.; A function is not raised to a power here; the density uses the number e raised to that power. (2026-11-29 expert review)
+- statistics/m05-sampling-distributions-and-confidence/l02-central-limit-theorem-and-standard-error: The typed symbol (p plus a combining circumflex) cannot be read by any voice; guidance says to write 'p hat'. Also makes the grouping under the square root clear. (2026-11-29 expert review)
+- statistics/m05-sampling-distributions-and-confidence/l04-confidence-intervals-for-a-proportion: Introduces the spoken-decimal form used in the corrected calculation below.; The square root of 0.0006 is 0.0245, which is twenty-four and a half thousandths, not ten-thousandths. Restated in spoken decimals per guidance.; 1.96 times 0.0245 is 0.048 (forty-eight thousandths), not forty-eight ten-thousandths; the stated margin was ten times too small for the stated bounds. Also removes parentheses.; 1.96 squared times 0.25 divided by 0.03 squared is 1,067.1, so 1,068, not roughly 1,200. (2026-11-29 expert review)
+- statistics/m05-sampling-distributions-and-confidence/l05-confidence-intervals-for-a-mean: The exact margin is 2.571 times 0.8165 = 2.10 (interval 7.90 to 12.10); 2.11 came from multiplying rounded values. (2026-11-29 expert review)
+- statistics/m06-fundamentals-of-hypothesis-testing/l01-null-and-alternative-hypotheses: The previous module never mentioned these plants.; The rejection rule compares the significance level with the probability of data at least as extreme, not of the data itself; and the type one error rate equals alpha only when the null hypothesis is true. (2026-11-29 expert review)
+- statistics/m06-fundamentals-of-hypothesis-testing/l02-test-statistics-and-p-values: The previous lesson used a fertilizer example and defined no coin hypotheses.; 'Point fifteen eight' is not a speakable decimal (0.158), and the subtraction must be heard as done before the division.; Doubling 0.6 percent gives 1.2 percent, not 0.1 percent; the conventional alpha is five percent, not 0.5 percent. 'Probably biased' reads the p-value as a probability about the hypothesis. Ten flips also fail the large-sample condition (exact two-sided p = 0.021).; The stated interval 0.21 to 0.79 is not centred on the observed 0.9 and does contain 0.5, contradicting the next sentence. The simple formula gives 0.71 to 1.09, exceeding one; the Wilson interval is 0.60 to 0.98. (2026-11-29 expert review)
+- statistics/m06-fundamentals-of-hypothesis-testing/l03-one-sample-tests-for-means-and-proportions: The data average 3.9 minutes, above three, so testing 'less than three' is incoherent. Reframed as a test that the wait exceeds three. 'The first ten customers' is also not the random sample the lesson requires.; The sample standard deviation of these ten values is 1.663.; Direction of the alternative must match the data and the reframed claim (see statistics-033).; The t statistic is (3.9 minus 3) divided by 0.526 = positive 1.71, not negative 1.76; the sign was wrong and the step was not shown.; With t = 1.71 and nine degrees of freedom the upper-tail p-value is 0.061; the lower-tail value for these data would be 0.94, not 0.055. Conclusion reworded to match the reframed claim. (2026-11-29 expert review)
+- statistics/m06-fundamentals-of-hypothesis-testing/l04-decision-errors-and-statistical-power: The lesson announces three levers of power but names only two. (2026-11-29 expert review)
+- statistics/m06-fundamentals-of-hypothesis-testing/l05-statistical-and-practical-significance: A test does not assess whether the effect is 'likely due to chance'; that is the misreading the guidance rules out.; 'Unlikely to be zero' assigns a probability to the hypothesis, the exact misreading this lesson warns against two paragraphs later.; Stated backwards: an interval that excludes practically important values shows the effect is not practically important.; Courts return a verdict of not guilty, not 'innocent'; the analogy depends on that distinction.; A ninety-five percent interval whose lower end is 0.1 corresponds to a p-value of about 0.048, not 0.03. 'Point one points' is also awkward aloud.; Key idea repeated the 'occurred by chance' reading of significance. (2026-11-29 expert review)
+- statistics/m07-comparing-groups-and-categorical-data/l01-comparing-two-independent-means: Matched pairs are taught in the next lesson, not before this one.; The unequal-variances t test is due to Bernard Lewis Welch (papers of 1938 and 1947), not 'William Welch'.; The worked example stopped at the test statistic; guidance asks that each answer be stated. Welch degrees of freedom 2.94, two-sided p = 0.104. (2026-11-29 expert review)
+- statistics/m07-comparing-groups-and-categorical-data/l02-matched-pairs-and-paired-differences: The worked example never gave its t statistic or p-value (t = 3.63, four degrees of freedom, two-sided p = 0.022).; The next lesson compares two independent proportions; it does not cover matched categorical outcomes. (2026-11-29 expert review)
+- statistics/m07-comparing-groups-and-categorical-data/l03-comparing-two-population-proportions: 0.10 plus 0.12 is 0.22, not 0.224. Guidance also asks for 'negative', keeping 'minus' for subtraction. (2026-11-29 expert review)
+- statistics/m07-comparing-groups-and-categorical-data/l04-chi-square-goodness-of-fit-test: 'The ten percent condition' is named as if known but is introduced nowhere earlier in the course. (2026-11-29 expert review)
+- statistics/m07-comparing-groups-and-categorical-data/l05-chi-square-tests-of-independence: Garbled: expected counts are not computed 'by comparing'; they are computed and then compared.; A p-value is not a statement that the association is 'unlikely to be pure chance'; the point here is that it does not measure strength. (2026-11-29 expert review)
+- statistics/m08-correlation-and-simple-linear-regression/l01-scatterplots-and-the-correlation-coefficient: The worked example never states its answer; r for these three cars is -0.961. (2026-11-29 expert review)
+- statistics/m08-correlation-and-simple-linear-regression/l02-least-squares-regression-line: The correlation for these five points is 0.98, which is strong, not moderate.; Eighteen minus 1.28 times ten is 5.2 (5.24 with the unrounded slope); 5.22 matches neither.; Same intercept correction as statistics-058. (2026-11-29 expert review)
+- statistics/m08-correlation-and-simple-linear-regression/l05-inference-for-the-regression-slope: The sum of products is -400 - 100 + 0 - 100 - 400 = -1,000, so the slope is -1; sales fall ten loaves for every ten degrees.; The standard error of the slope is the residual standard deviation, not the variance, divided by the square root of the sum of squared deviations. (2026-11-29 expert review)
+- statistics/m09-analysis-of-variance-and-multiple-regression/l02-multiple-comparisons-and-two-way-designs: Six tests give about a 26 percent chance of a false positive, which is not 'practically guaranteed'. (2026-11-29 expert review)
+- statistics/m09-analysis-of-variance-and-multiple-regression/l04-checking-models-and-avoiding-overfitting: Five exams plus the three junk variables make eight predictors, but the next sentence calls it ten; seven exams makes ten. (2026-11-29 expert review)
+- statistics/m09-analysis-of-variance-and-multiple-regression/l05-logistic-regression-for-yes-or-no-outcomes: The original comparison is hard to parse by ear; this states the asymmetry that motivates the logarithm.; The intercept is the log odds; it is not the odds.; The five-student data (fail, fail, pass, pass, pass) are perfectly separated, so no finite maximum-likelihood slope exists; the quoted slope cannot come from them. (2026-11-29 expert review)
+- statistics/m10-nonparametric-and-resampling-methods/l02-sign-test-and-wilcoxon-signed-rank-test: A list of 'minus ten, plus two, plus five' is heard as a running sum; guidance asks for 'negative' and keeps 'minus' for subtraction.; Six or more, or one or fewer, positives out of seven has probability 16 out of 128 = 0.125, not 0.25.; Same as statistics-067: signed values read as 'plus' and 'minus' sound like arithmetic.; The worked example ended without a result; the exact two-sided p-value is 6 out of 32 = 0.19.; Keeps the example consistent with statistics-069. (2026-11-29 expert review)
+- statistics/m10-nonparametric-and-resampling-methods/l03-wilcoxon-rank-sum-and-kruskal-wallis-tests: The worked example ended at the rank sum; the exact two-sided p-value is 14 out of 20 = 0.70. (2026-11-29 expert review)
+- statistics/m10-nonparametric-and-resampling-methods/l04-spearman-rank-correlation: Listing the complaint ranks as one to five contradicts the next paragraph, which correctly uses five, four, three, two, one. (2026-11-29 expert review)
+- statistics/m10-nonparametric-and-resampling-methods/l05-permutation-tests-by-shuffling-labels: Signed values read as 'plus' and 'minus' sound like arithmetic; these are also the actual outcomes, not a hypothetical. (2026-11-29 expert review)
+- statistics/m10-nonparametric-and-resampling-methods/l06-bootstrap-resampling-and-confidence: Percentile bootstrap intervals only approximate the stated coverage and under-cover in small samples such as the ten butterflies of the opening. (2026-11-29 expert review)
+- statistics/m11-bayesian-thinking-and-inference/l01-prior-likelihood-and-posterior: The summary promises showing how prior and likelihood combine into posterior probabilities, but the lesson never computed one. (2026-11-29 expert review)
+- statistics/m11-bayesian-thinking-and-inference/l02-estimating-a-proportion-the-bayesian-way: A beta distribution with both parameters equal to two is an inverted parabola, not a bell-shaped curve.; Mixed vocabulary; the coin shows heads and tails.; 69 divided by 114 is 0.605, which rounds to 0.61. (2026-11-29 expert review)
+- statistics/m11-bayesian-thinking-and-inference/l03-credible-and-confidence-intervals-compared: An interval as narrow as four to six percent needs roughly 1,800 people, so 'small sample' is inconsistent. (2026-11-29 expert review)
+- statistics/m11-bayesian-thinking-and-inference/l04-comparing-hypotheses-with-bayes-factors: 0.59049 divided by 0.03125 is 18.90, not 19.06.; The usual scales (Jeffreys; Lee and Wagenmakers) label ten to thirty as strong; the original skipped that band, which is where the worked example falls, and never interpreted the example. (2026-11-29 expert review)
+- statistics/m11-bayesian-thinking-and-inference/l05-frequentist-and-bayesian-schools-compared: Missing possessive; reads as an error aloud and on screen. (2026-11-29 expert review)
+- statistics/m12-study-design-and-statistics-in-practice/l02-causal-inference-without-experiments: The smoking evidence was dozens of studies from a handful of countries, not studies in dozens of countries.; 'Certainty' contradicts the next paragraph, which says observational evidence can never guarantee a causal claim. (2026-11-29 expert review)
+- statistics/m12-study-design-and-statistics-in-practice/l05-reading-and-communicating-statistics: An interval is not a method; the ninety-five percent refers to the method that produced it.; Same correction in the Key ideas bullet. (2026-11-29 expert review)
+- anatomy-and-physiology/m01-foundations-of-body-organization/l01-levels-of-structural-organization-in-humans: The macron letter in the transliteration is outside plain ASCII and speech engines stumble on it or skip it; the usual plain spelling 'systema' reads cleanly.; The sentence was a fragment with no verb, and 'the layers upon tissues' is a garbled gloss of epithelium; this makes it a complete sentence with a plain description. (2026-11-30 expert review)
+- anatomy-and-physiology/m01-foundations-of-body-organization/l03-anatomical-terms-planes-and-body-cavities: In anatomical position the palms face forward (anteriorly), not outward; this is the standard definition and matches the subject guidance.; Same correction in Key ideas: palms face forward in anatomical position. (2026-11-30 expert review)
+- anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l02-cellular-organelles-and-protein-synthesis: The nucleolus is a dark-staining body, not an unstained one; textbooks describe it as dense, dark-staining and not bounded by a membrane. (2026-11-30 expert review)
+- anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l04-structure-and-functions-of-epithelial: 'Boxy and tall' contradicts the cube shape and blurs the contrast with columnar cells in the next sentence.; The stomach lining secretes but absorbs very little; nutrient absorption by simple columnar epithelium happens in the intestines. (2026-11-30 expert review)
+- anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l05-connective-muscle-and-nervous-tissues: Not every body membrane has an epithelium: synovial membranes, named later in the same paragraph, are connective tissue only.; Synovial membranes are connective tissue membranes without epithelium, and their job is to secrete lubricating synovial fluid rather than to cushion.; Key idea brought in line with the corrected body text: synovial membranes have no epithelial layer. (2026-11-30 expert review)
+- anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l02-appendages-and-functions-of-the-integument: The stated origin of the name is invented; eccrine comes from Greek ekkrinein, to secrete. The point about undamaged cells is kept as a description. (2026-11-30 expert review)
+- anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l03-wound-healing-burns-and-skin-cancers: The normaliser spells ABCDE letter by letter and the voice reads the capital A as 'uh'; the five cue words that follow (asymmetry, border, color, diameter, evolving) already carry the letters.; Same misreading of the spelled-out abbreviation in Key ideas. (2026-11-30 expert review)
+- anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l04-microscopic-architecture-of-compact: The shaft of a long bone is mostly compact bone around a marrow cavity; the compact shell over a spongy interior described here is found at the ends. (2026-11-30 expert review)
+- anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l06-calcium-homeostasis-bone-remodeling: The summary promises the effect of aging on bone, but the lesson never mentions it; this adds the standard account in three short sentences. (2026-11-30 expert review)
+- anatomy-and-physiology/m04-skeletal-system-and-articulations/l01-skull-vertebral-column-and-thoracic-cage: Each vertebra has its own vertebral foramen, enclosed by its body and arch; it is the stacked foramina that form the vertebral canal.; Standard classification: ribs eight to twelve are all false ribs, and the floating ribs (eleven and twelve) are a subset of them, not a third separate class. (2026-11-30 expert review)
+- anatomy-and-physiology/m04-skeletal-system-and-articulations/l02-girdles-and-limbs-of-the-appendicular: The clavicle articulates with the sternum at the sternoclavicular joint, so the girdle is not attached by muscles only; only the scapula is.; The summary promises the typical differences between female and male pelvises, and the lesson had none; the three bones of the hip bone are added in the same place.; Adds a fifth Key idea for the pelvis comparison that the summary promises (the limit is six). (2026-11-30 expert review)
+- anatomy-and-physiology/m04-skeletal-system-and-articulations/l03-structural-and-functional-classification: Symphyses are amphiarthroses, but synchondroses are classed as synarthroses (immovable) in standard texts.; Key idea brought in line with the corrected body text on synchondroses. (2026-11-30 expert review)
+- anatomy-and-physiology/m04-skeletal-system-and-articulations/l04-synovial-joint-mechanics-and-body-movements: Synovial does not mean egg-shaped; the name refers to the egg-white consistency of the fluid, as the previous lesson says. (2026-11-30 expert review)
+- anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l01-sarcomere-architecture-and-the-sliding: The summary promises structure 'from whole muscle down to the sarcomere', but the lesson skipped the connective tissue wrappings and fascicles entirely.; The voice reads a lone capital A as 'uh'; the guidance asks for a phrase on first mention that tells the listener which letter is meant. (2026-11-30 expert review)
+- anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l03-muscle-metabolism-fiber-types-and-smooth: The normaliser does not convert 'IIa' (a letter follows the numeral), so engines read it as letters or a nonsense word; written in words with the lone A identified.; 'IIx' is likewise left untouched by the normaliser and will be misread.; Same misreading of 'IIa' and 'IIx' in Key ideas.; Cardiac muscle does store glycogen and does run glycolysis (the previous sentence says it burns glucose); what it lacks is meaningful anaerobic capacity.; The summary promises how exercise differs; the lesson named sports but never said what endurance and resistance training do to muscle. (2026-11-30 expert review)
+- anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l04-muscle-levers-and-how-muscles-are-named: The sentence lists four parts (bar, fulcrum, force, load), as the Key ideas also do.; Delta is the fourth letter of the Greek alphabet, not the first; the next lesson gives the origin correctly. (2026-11-30 expert review)
+- anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l01-neurons-glial-cells-and-nervous-system: Only Schwann cells form peripheral myelin; satellite cells surround cell bodies, as the body text says.; The one-to-one finding came from a cell-counting method devised as an alternative to stereology, so 'stereological' misnames the evidence. (2026-11-30 expert review)
+- anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l02-generation-of-resting-and-action-potentials: Axon is the Greek word meaning axis; 'axis' itself is the Latin form. (2026-11-30 expert review)
+- anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l03-synaptic-transmission-and-neural-processing: The nervous system has on the order of a hundred billion neurons; it is the synaptic connections that number in the trillions, as the last paragraph says.; The normaliser spells GABA letter by letter and the voice reads each capital A as 'uh'; the guidance requires the full name. (2026-11-30 expert review)
+- anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l04-gross-anatomy-and-functions-of-the-brain: 'Arachnid' names the animal group, not the membrane; this gives the term its plain meaning as the other two layers have. (2026-11-30 expert review)
+- anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l05-anatomy-of-the-spinal-cord-and-reflex: There are thirty-one segments, not thirty-one pairs of segments; the pairs are the spinal nerves. (2026-11-30 expert review)
+- anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l01-spinal-nerves-nerve-plexuses-and-cranial: The cervical, brachial, lumbar and sacral plexuses lie one below another, not front to back; the paragraph itself goes on to say 'just below' and 'lower down'.; The summary promises the twelve pairs of cranial nerves, and these three were the only ones left unnamed. (2026-11-30 expert review)
+- anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l03-chemical-senses-of-taste-and-smell: Receptors are membrane proteins, not chemical messengers.; The one-trillion figure comes from a single 2014 estimate whose method was disputed in print the following year; the guidance asks that unsettled research be flagged as such. (2026-11-30 expert review)
+- anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l01-mechanisms-of-hormone-action-and-feedback: As written it sounds as if the second messengers, which act inside the cell, never enter it; the point is that the hormone stays outside. (2026-11-30 expert review)
+- anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l02-hypothalamus-and-pituitary-signaling-axis: The posterior pituitary holds axons and axon terminals; the neuron cell bodies are in the hypothalamus, as the next paragraph itself says. (2026-11-30 expert review)
+- anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l03-thyroid-adrenal-pancreatic-and-other-glands: Parathyroid hormone stimulates the kidneys to activate vitamin D; the activated vitamin then acts on the intestine (stated correctly in the bone remodeling lesson). (2026-11-30 expert review)
+- anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l04-plasma-blood-cells-and-hematopoiesis: Hematocrit is defined as the share of blood volume taken up by red blood cells, not by all formed elements; the forty-five percent figure is unchanged because white cells and platelets add under one percent.; Key idea brought in line with the standard definition of hematocrit. (2026-11-30 expert review)
+- anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l02-cardiac-conduction-and-the-electrocardiogram: A rate of about one hundred cannot be 'reined in' to a range whose top is one hundred; the typical resting value is about seventy-five, as the next lesson uses.; The recording is made through electrode patches on the skin, not through patches of skin. (2026-11-30 expert review)
+- anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l01-lymphatic-vessels-fluid-dynamics: The etymology is invented: endothelium is not built from 'thallos'. Replaced with a plain description and the part of the origin that is correct.; 'Tonsil' does not mean almond-shaped mass; the shape is kept as a description instead of a claimed meaning. (2026-11-30 expert review)
+- anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l02-innate-defenses-inflammation-and-fever: The definition was circular (interferons are interferon proteins); the plain description serves the listener better. (2026-11-30 expert review)
+- anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l03-adaptive-immunity-b-cells-and-antibody: The B stands for the bursa of Fabricius in birds; 'bursa-equivalent tissue' leaves the listener without the actual origin or the human site of maturation.; Helper T cells are not taught until the following lesson, so the first mention needs a brief pointer. (2026-11-30 expert review)
+- anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l04-cell-mediated-adaptive-immunity-and-t-cell: The multiplication of a selected lymphocyte is clonal expansion (the term the previous lesson uses); clonal selection is the picking of the matching cell by its antigen. (2026-11-30 expert review)
+- anatomy-and-physiology/m11-respiratory-and-digestive-systems/l01-airways-lungs-and-pulmonary-ventilation: The trachea divides within the thorax at about the level of the sternal angle, not at the base of the neck. (2026-11-30 expert review)
+- anatomy-and-physiology/m11-respiratory-and-digestive-systems/l02-gas-exchange-transport-and-breathing-control: The Bohr effect delivers more oxygen; oxygen is not a fuel. (2026-11-30 expert review)
+- anatomy-and-physiology/m11-respiratory-and-digestive-systems/l03-mouth-esophagus-and-stomach: Only the lower third is purely smooth muscle (the middle third is mixed), and the esophageal phase of swallowing is involuntary even where the muscle is skeletal.; The bullet read as though hydrochloric acid produces intrinsic factor; both are secreted by parietal cells. (2026-11-30 expert review)
+- anatomy-and-physiology/m11-respiratory-and-digestive-systems/l05-cellular-metabolism-energy-balance-and-body: The title promises cellular metabolism, yet the lesson never named cellular respiration or its stages.; Vasoconstriction conserves heat rather than producing it, so it is not a form of thermogenesis.; Energy balance is in the title but received a single defining sentence; this adds what the balance means in practice. (2026-11-30 expert review)
+- anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l01-kidneys-nephrons-and-urine-formation: The kidneys lie partly under the eleventh and twelfth ribs rather than below the rib cage.; The glomerulus is the capillary tuft; Bowman's capsule is the cup around it. The bullet equated the two, contradicting the body text. (2026-11-30 expert review)
+- anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l03-male-and-female-reproductive-systems: Meiosis produces gametes; it does not combine them, and these organs also make hormones, so 'sole purpose' overstates.; The figure is in degrees Celsius; without the unit a listener who thinks in Fahrenheit hears a much smaller difference.; The route was given backwards: the ductus deferens first ascends into the pelvic cavity and then passes behind the bladder.; The summary promises the organs of the male reproductive system, but the penis was never mentioned and the urethra's role was not stated.; The guidance asks for correct anatomical terms; 'the male organs' is vague and inaccurate. (2026-11-30 expert review)
+- anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l04-ovarian-and-uterine-hormonal-cycles: A stray Russian word in Cyrillic letters sits in the middle of the sentence; it is shown on screen and no English voice can read it. (2026-11-30 expert review)
+- anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l05-fertilization-pregnancy-birth: As written it sounds as if the outer third alone is called the fallopian tube.; In pregnancy it is mainly the depth of each breath that rises; the breathing rate changes little. (2026-11-30 expert review)
+- astronomy/m01-sky-and-celestial-motions/l01-science-and-the-scale-of-the-universe: A year has about 31.6 million seconds (rounds to 32, not 31); 300,000 x 31 million gives 9.3 trillion, not the 9.5 trillion stated. Also the parsec is named in the lesson and Key ideas but never explained; the subject guidance requires each unit to be explained when it first appears. (2026-11-30 expert review)
+- astronomy/m01-sky-and-celestial-motions/l04-phases-of-the-moon-and-eclipses: Earth never 'crosses' the nodes: the nodes are points on the Moon's orbit, and eclipse seasons occur when the line of nodes points at the Sun. Also, at new moon the Moon is nowhere near Earth's shadow; it is the Moon's shadow that misses Earth.; Coming straight after 'A few days later', 'Two weeks later' is heard as two weeks after the crescent; full moon is about two weeks after new moon. (2026-11-30 expert review)
+- astronomy/m01-sky-and-celestial-motions/l05-keeping-time-and-calendars: 'An even number' is heard as even versus odd; the point is 'a whole number'. 'The Moon does not orbit Earth an even number of times in a month' is meaningless, since a month is one lunar cycle; the real mismatch is about 12.4 lunar cycles per year. (2026-11-30 expert review)
+- astronomy/m02-history-of-astronomy/l01-ancient-sky-watchers-and-early-cosmology: Egypt is not down the river from Mesopotamia; the Tigris and Euphrates flow to the Persian Gulf.; Chinese 'guest stars' included comets and novae as well; only some were supernovae. Also glosses the word supernovae on first use. (2026-11-30 expert review)
+- astronomy/m02-history-of-astronomy/l02-greek-astronomy-and-the-earth-centered-model: Ptolemy's device is the eccentric (an off-center circle), not 'eccentricities', and it is not a point.; The factor-of-one-hundred definition was added in the nineteenth century; as written it is attributed to Hipparchus. (2026-11-30 expert review)
+- astronomy/m02-history-of-astronomy/l03-medieval-astronomy-across-global-cultures: The astrolabe was not invented in the medieval period; it is a Hellenistic Greek invention that Islamic-world astronomers perfected.; Chinese astronomers generally treated the Earth as flat until Jesuit contact in the seventeenth century, and the lesson body makes the claim only for Europe. The Key idea overreaches.; The lesson names no astronomer at all, though the subject guidance asks for discoveries of the medieval Islamic world to be credited; also lifts a lesson that is only just above the minimum length.; Credits named Indian astronomers, as the subject guidance asks. (2026-11-30 expert review)
+- astronomy/m02-history-of-astronomy/l05-tycho-brahe-and-keplers-laws: Tycho lost part of his nose, and analysis of his remains in 2010 pointed to brass rather than silver; 'metal' is safe. (2026-11-30 expert review)
+- astronomy/m02-history-of-astronomy/l06-galileo-and-the-telescope: The phases of Venus refuted Ptolemy's model but not Tycho's Earth-centered hybrid, which explains them equally well; 'only the sun-centered model' is wrong and matters for telling the Galileo affair as historians do. (2026-11-30 expert review)
+- astronomy/m03-gravity-and-orbits/l02-orbits-escape-velocity-and-weighing-worlds: 'Exoplanet' is not taught until module nine and is used here without explanation. (2026-11-30 expert review)
+- astronomy/m03-gravity-and-orbits/l04-general-relativity-and-curved-spacetime: Thirty-eight microseconds is the net of two effects (plus 45 from weaker gravity, minus 7 from orbital speed), not the gravitational effect alone. Thirty-eight microseconds of light travel is about eleven kilometers per day, not 'kilometers within hours'. (2026-11-30 expert review)
+- astronomy/m04-light-and-telescopes/l03-spectral-lines-and-atomic-energy-levels: With joules, the speed of light must be in meters per second. Multiplying by three hundred thousand (kilometers per second) and dividing as described gives ten to the minus nine, not the ten to the minus six meters stated. (2026-11-30 expert review)
+- astronomy/m04-light-and-telescopes/l05-telescopes-on-the-ground-and-in-space: Light grasp scales with diameter squared: ten meters against a twenty-centimeter backyard telescope is fifty squared, or 2,500 times; against ten centimeters it is 10,000 times. (2026-11-30 expert review)
+- astronomy/m05-inner-solar-system/l01-tour-of-the-solar-system: The scale model is wrong by a wide margin. With a seventy-centimeter Sun, Earth is 6 millimeters across and 75 meters away, Jupiter is 7 centimeters across and 390 meters away, and Neptune is 2.3 kilometers away; nothing fits in a gymnasium and the planets are not grains of sand. The lesson summary promises the true scale.; The summary promises the solar system's members, but the lesson never names the four giant planets or the small bodies.; Mercury's average distance is 0.387 astronomical units, which rounds to 0.39.; The great Martian canyon system is tectonic, as the Mars lesson itself says; floods carved the outflow channels. (2026-11-30 expert review)
+- astronomy/m05-inner-solar-system/l03-moon-and-its-origin: The fission, capture and co-formation hypotheses date from the late nineteenth and twentieth centuries, not 'centuries' of debate. (2026-11-30 expert review)
+- astronomy/m05-inner-solar-system/l04-mercury-and-venus: Mercury's magnetic field was discovered by Mariner 10 in 1974, not by Messenger (in orbit 2011 to 2015), which mapped it and confirmed the polar ice first suggested by Earth-based radar. (2026-11-30 expert review)
+- astronomy/m05-inner-solar-system/l05-mars-and-the-search-for-water: Subject guidance: date claims about ongoing missions rather than saying 'currently'. (2026-11-30 expert review)
+- astronomy/m06-outer-solar-system-and-small-worlds/l01-jupiter-and-saturn: A stray repeat of the title sits as the first body paragraph, so the narrator reads the title twice. (2026-11-30 expert review)
+- astronomy/m06-outer-solar-system-and-small-worlds/l02-uranus-and-neptune: A pole of Uranus points almost at the Sun only near a solstice; what lasts forty-two years is continuous daylight.; The fields of Jupiter and Saturn arise in liquid metallic hydrogen, as the previous lesson says, not in 'metallic cores'. (2026-11-30 expert review)
+- astronomy/m06-outer-solar-system-and-small-worlds/l03-active-moons-and-ocean-worlds: The opening contradicts itself: nobody expects a world in a microwave oven to freeze.; Only Cassini has done this, and its mission ended in 2017; the present tense implies it is still happening.; The Kuiper Belt is not explained until the next lesson. (2026-11-30 expert review)
+- astronomy/m07-sun-our-star/l01-suns-layers-and-atmosphere: Subject guidance asks open questions to be marked as open; this also lifts a lesson sitting at the 600-word minimum. (2026-11-30 expert review)
+- astronomy/m07-sun-our-star/l03-nuclear-fusion-in-the-suns-core: A positron is not 'ghostly'; it is a charged antimatter electron that annihilates almost at once. Only the neutrino passes through matter.; The answer in joules needs the mass in kilograms: seven millionths of a kilogram times nine times ten to the sixteenth gives the stated 630 billion joules. Using 0.007 directly would not.; A gram of hydrogen gas fills about eleven liters at room conditions; a mass comparison is what is meant. (2026-11-30 expert review)
+- astronomy/m07-sun-our-star/l04-solar-neutrinos-and-helioseismology: The two previous lessons both say hundreds of thousands of years for the same journey.; Neutrinos leave the Sun in about two seconds; eight minutes is the travel time to Earth, as the body of the lesson says.; The Homestake and Sudbury experiments ran in working mines, not abandoned ones. (2026-11-30 expert review)
+- astronomy/m08-measuring-the-stars/l01-brightness-and-the-magnitude-scale: Later lessons use 'luminosity' constantly, but this lesson, which introduces the idea, never names it. (2026-11-30 expert review)
+- astronomy/m08-measuring-the-stars/l04-binary-stars-and-stellar-masses: Surveys find companions for a little under half of Sun-like stars, and most of the far more numerous red dwarfs are single, so 'more than half of all star systems' overstates it.; Keeps the Key idea in step with the corrected body sentence.; 'Main-sequence' is not taught until the next lesson and is used here unexplained. (2026-11-30 expert review)
+- astronomy/m09-star-birth-and-planetary-systems/l01-interstellar-medium: Garbled word 'ofkes' will be read aloud as nonsense and shows on screen.; Broken sentence: a missing 'when' leaves two clauses run together. (2026-11-30 expert review)
+- astronomy/m09-star-birth-and-planetary-systems/l02-how-stars-are-born: As written the comparison has no second term and seems to say a room holds more molecules than the whole cloud. (2026-11-30 expert review)
+- astronomy/m09-star-birth-and-planetary-systems/l03-how-the-solar-system-formed: Planetesimals are by the usual definition about a kilometer and larger; boulders are far smaller. (2026-11-30 expert review)
+- astronomy/m09-star-birth-and-planetary-systems/l04-how-astronomers-find-exoplanets: The James Webb Space Telescope does not survey thousands of stars for transits; Kepler and the Transiting Exoplanet Survey Satellite do. Webb studies known planets one at a time.; In reflected visible light, which the sentence is about, a Sun-like star outshines a Jupiter by about a billion and an Earth by about ten billion. (2026-11-30 expert review)
+- astronomy/m10-lives-and-deaths-of-stars/l01-stellar-mass-and-main-sequence-lifetimes: The example is a main sequence star; 'giant' is a specific later stage that the learner has just met on the Hertzsprung-Russell diagram. (2026-11-30 expert review)
+- astronomy/m10-lives-and-deaths-of-stars/l03-planetary-nebulae-and-white-dwarfs: Two times ten to the thirtieth kilograms divided by one trillion cubic kilometers is about two million grams per cubic centimeter (1.8 million with the unrounded volume), not one million; a teaspoon is then nine to ten tons.; Keeps the Key idea in step with the corrected worked example. (2026-11-30 expert review)
+- astronomy/m10-lives-and-deaths-of-stars/l04-supernovae-and-the-origin-of-the-elements: Only hydrogen fusion happens on the main sequence; the helium, carbon and later stages listed next come after it, as the earlier lessons taught.; The next lesson gives about one billion tons for the same teaspoon; five cubic centimeters at nuclear density is a little over one billion metric tons.; 'Metals' in the astronomers' sense (everything heavier than helium) is never explained, and the list just given is mostly non-metals such as oxygen. (2026-11-30 expert review)
+- astronomy/m10-lives-and-deaths-of-stars/l05-neutron-stars-and-pulsars: Only the first source existed at that point; the text goes on to say the others were found afterward. (2026-11-30 expert review)
+- astronomy/m10-lives-and-deaths-of-stars/l06-black-holes-and-gravitational-waves: The normaliser's roman-numeral rule turns a capitalised word followed by a lone X into an ordinal, so 'Cygnus X-one' is spoken 'Cygnus the Tenth-one'. Describing the object avoids the catalog name, as the guidance does for other objects.; The published catalogs passed ninety events in 2021 and two hundred by 2025, so 'dozens' is out of date, and the list omits pairs of neutron stars, the very mergers the previous lessons credit with making gold. (2026-11-30 expert review)
+- astronomy/m11-milky-way-and-other-galaxies/l02-galactic-center-and-dark-matter: On a real carousel the outer riders move faster than the inner ones, so the image points the wrong way; the surprise in a galaxy is that the outer stars are not slower.; Vera Rubin's work was optical spectroscopy of other spiral galaxies, with Kent Ford, not radio or infrared observations of the Milky Way. (2026-11-30 expert review)
+- astronomy/m11-milky-way-and-other-galaxies/l03-galaxy-types-groups-and-clusters: The known membership has passed eighty as faint dwarfs keep being found; guidance asks for changing counts to be dated. (2026-11-30 expert review)
+- astronomy/m11-milky-way-and-other-galaxies/l04-standard-candles-and-hubbles-law: 1927 to 1929 is two years.; The image mixes the balloon-with-dots model and the raisin bread model; the next sentence talks about raisins that have not been introduced.; The cosmic microwave background is not taught until the next module and is used here unexplained. (2026-11-30 expert review)
+- astronomy/m11-milky-way-and-other-galaxies/l05-quasars-and-how-galaxies-evolve: 'About millions or even about one billion' is garbled; the largest such black holes are tens of billions of solar masses.; In a 13.8-billion-year-old universe, light that left when the universe was a few billion years old has traveled more than ten billion years, not 'several billion'. (2026-11-30 expert review)
+- astronomy/m12-cosmology-and-life-in-the-universe/l01-expanding-universe-and-the-big-bang: Light is redshifted more, not 'faster'.; Alexander Friedmann published expanding solutions in 1922, and Lemaitre's primeval atom dates from 1931; the subject guidance itself says 'one of the first'. (2026-11-30 expert review)
+- astronomy/m12-cosmology-and-life-in-the-universe/l02-first-elements-and-the-microwave-background: The seventy-five to twenty-five split is by mass; by number of nuclei hydrogen is about ninety-two percent.; A 3,000-kelvin glow peaks near one thousand nanometers, in the near-infrared, as the thermal radiation lesson works out for a 3,000-kelvin star; it is not ultraviolet. (2026-11-30 expert review)
+- astronomy/m12-cosmology-and-life-in-the-universe/l03-dark-energy-and-the-universes-fate: As of the mid-2020s, large galaxy surveys have reported unconfirmed hints of evolving dark energy, so 'point firmly' overstates the case; guidance asks that open questions be kept apart from settled findings.; Follow-on to astronomy-070. Once the body says surveys hint that dark energy may be weakening, the Key idea's 'strongly suggest an endless future of accelerated expansion' contradicts it. The conditional is true for a cosmological constant. String occurs exactly once; still one sentence. (2026-11-30 expert review)
+- astronomy/m12-cosmology-and-life-in-the-universe/l05-search-for-life-beyond-earth: 'Mid-twenty-twos' is a slip for 'mid-twenty-twenties' and is read aloud as written.; Same slip, second occurrence.; Saturn's count rose to 274 in March 2025 when 128 more moons were recognized; 146 is out of date, and the guidance asks for such counts to be dated.; Most false alarms were human-made interference rather than natural, and a few signals remain unexplained rather than explained.; A phrase from the writing instructions ('Where a lesson naturally reaches questions observation cannot settle') leaked into the lesson text. (2026-11-30 expert review)
 
-<details><summary>All hand-reviewed lessons (756), read in full by Claude (the four pilots on 2026-10-02; Mathematics and the five other drafted subjects on 2026-10-27); --rereview-weak skips these</summary>
+<details><summary>All hand-reviewed lessons (996), read in full by Claude (dates and method in docs/EXPERT_REVIEW.md); --rereview-weak skips these</summary>
 
+- `anatomy-and-physiology/m01-foundations-of-body-organization/l01-levels-of-structural-organization-in-humans`: reviewed
+- `anatomy-and-physiology/m01-foundations-of-body-organization/l02-principles-of-dynamic-homeostasis`: reviewed
+- `anatomy-and-physiology/m01-foundations-of-body-organization/l03-anatomical-terms-planes-and-body-cavities`: reviewed
+- `anatomy-and-physiology/m01-foundations-of-body-organization/l04-essential-biological-chemistry-and-energy`: reviewed
+- `anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l01-plasma-membrane-and-transport-mechanisms`: reviewed
+- `anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l02-cellular-organelles-and-protein-synthesis`: reviewed
+- `anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l03-cell-division-cycle-and-stem-cell`: reviewed
+- `anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l04-structure-and-functions-of-epithelial`: reviewed
+- `anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l05-connective-muscle-and-nervous-tissues`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l01-layers-of-the-epidermis-and-dermis`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l02-appendages-and-functions-of-the-integument`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l03-wound-healing-burns-and-skin-cancers`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l04-microscopic-architecture-of-compact`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l05-bone-development-and-ossification-processes`: reviewed
+- `anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l06-calcium-homeostasis-bone-remodeling`: reviewed
+- `anatomy-and-physiology/m04-skeletal-system-and-articulations/l01-skull-vertebral-column-and-thoracic-cage`: reviewed
+- `anatomy-and-physiology/m04-skeletal-system-and-articulations/l02-girdles-and-limbs-of-the-appendicular`: reviewed
+- `anatomy-and-physiology/m04-skeletal-system-and-articulations/l03-structural-and-functional-classification`: reviewed
+- `anatomy-and-physiology/m04-skeletal-system-and-articulations/l04-synovial-joint-mechanics-and-body-movements`: reviewed
+- `anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l01-sarcomere-architecture-and-the-sliding`: reviewed
+- `anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l02-excitation-contraction-coupling-and-force`: reviewed
+- `anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l03-muscle-metabolism-fiber-types-and-smooth`: reviewed
+- `anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l04-muscle-levers-and-how-muscles-are-named`: reviewed
+- `anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l05-major-muscle-groups-of-the-human-body`: reviewed
+- `anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l01-neurons-glial-cells-and-nervous-system`: reviewed
+- `anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l02-generation-of-resting-and-action-potentials`: reviewed
+- `anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l03-synaptic-transmission-and-neural-processing`: reviewed
+- `anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l04-gross-anatomy-and-functions-of-the-brain`: reviewed
+- `anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l05-anatomy-of-the-spinal-cord-and-reflex`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l01-spinal-nerves-nerve-plexuses-and-cranial`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l02-somatic-senses-and-pain-pathways`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l03-chemical-senses-of-taste-and-smell`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l04-anatomy-and-physiology-of-vision`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l05-structures-and-mechanisms-of-hearing`: reviewed
+- `anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l06-sympathetic-and-parasympathetic-autonomic`: reviewed
+- `anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l01-mechanisms-of-hormone-action-and-feedback`: reviewed
+- `anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l02-hypothalamus-and-pituitary-signaling-axis`: reviewed
+- `anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l03-thyroid-adrenal-pancreatic-and-other-glands`: reviewed
+- `anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l04-plasma-blood-cells-and-hematopoiesis`: reviewed
+- `anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l05-hemostasis-blood-clotting-and-blood-typing`: reviewed
+- `anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l01-anatomy-of-heart-chambers-valves`: reviewed
+- `anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l02-cardiac-conduction-and-the-electrocardiogram`: reviewed
+- `anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l03-cardiac-cycle-and-cardiac-output-regulation`: reviewed
+- `anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l04-structural-organization-of-vessels`: reviewed
+- `anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l05-blood-pressure-regulation-and-major`: reviewed
+- `anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l01-lymphatic-vessels-fluid-dynamics`: reviewed
+- `anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l02-innate-defenses-inflammation-and-fever`: reviewed
+- `anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l03-adaptive-immunity-b-cells-and-antibody`: reviewed
+- `anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l04-cell-mediated-adaptive-immunity-and-t-cell`: reviewed
+- `anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l05-immunological-memory-vaccines-and-immune`: reviewed
+- `anatomy-and-physiology/m11-respiratory-and-digestive-systems/l01-airways-lungs-and-pulmonary-ventilation`: reviewed
+- `anatomy-and-physiology/m11-respiratory-and-digestive-systems/l02-gas-exchange-transport-and-breathing-control`: reviewed
+- `anatomy-and-physiology/m11-respiratory-and-digestive-systems/l03-mouth-esophagus-and-stomach`: reviewed
+- `anatomy-and-physiology/m11-respiratory-and-digestive-systems/l04-liver-pancreas-and-intestinal-absorption`: reviewed
+- `anatomy-and-physiology/m11-respiratory-and-digestive-systems/l05-cellular-metabolism-energy-balance-and-body`: reviewed
+- `anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l01-kidneys-nephrons-and-urine-formation`: reviewed
+- `anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l02-fluid-electrolyte-and-acid-base-homeostasis`: reviewed
+- `anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l03-male-and-female-reproductive-systems`: reviewed
+- `anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l04-ovarian-and-uterine-hormonal-cycles`: reviewed
+- `anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l05-fertilization-pregnancy-birth`: reviewed
+- `astronomy/m01-sky-and-celestial-motions/l01-science-and-the-scale-of-the-universe`: reviewed
+- `astronomy/m01-sky-and-celestial-motions/l02-celestial-sphere-and-constellations`: reviewed
+- `astronomy/m01-sky-and-celestial-motions/l03-earths-tilt-and-the-seasons`: reviewed
+- `astronomy/m01-sky-and-celestial-motions/l04-phases-of-the-moon-and-eclipses`: reviewed
+- `astronomy/m01-sky-and-celestial-motions/l05-keeping-time-and-calendars`: reviewed
+- `astronomy/m02-history-of-astronomy/l01-ancient-sky-watchers-and-early-cosmology`: reviewed
+- `astronomy/m02-history-of-astronomy/l02-greek-astronomy-and-the-earth-centered-model`: reviewed
+- `astronomy/m02-history-of-astronomy/l03-medieval-astronomy-across-global-cultures`: reviewed
+- `astronomy/m02-history-of-astronomy/l04-copernicus-and-the-sun-centered-model`: reviewed
+- `astronomy/m02-history-of-astronomy/l05-tycho-brahe-and-keplers-laws`: reviewed
+- `astronomy/m02-history-of-astronomy/l06-galileo-and-the-telescope`: reviewed
+- `astronomy/m03-gravity-and-orbits/l01-newtons-laws-and-universal-gravitation`: reviewed
+- `astronomy/m03-gravity-and-orbits/l02-orbits-escape-velocity-and-weighing-worlds`: reviewed
+- `astronomy/m03-gravity-and-orbits/l03-tides-and-tidal-locking`: reviewed
+- `astronomy/m03-gravity-and-orbits/l04-general-relativity-and-curved-spacetime`: reviewed
+- `astronomy/m04-light-and-telescopes/l01-light-and-the-electromagnetic-spectrum`: reviewed
+- `astronomy/m04-light-and-telescopes/l02-temperature-and-thermal-radiation`: reviewed
+- `astronomy/m04-light-and-telescopes/l03-spectral-lines-and-atomic-energy-levels`: reviewed
+- `astronomy/m04-light-and-telescopes/l04-doppler-effect-in-astronomy`: reviewed
+- `astronomy/m04-light-and-telescopes/l05-telescopes-on-the-ground-and-in-space`: reviewed
+- `astronomy/m05-inner-solar-system/l01-tour-of-the-solar-system`: reviewed
+- `astronomy/m05-inner-solar-system/l02-earth-as-a-planet`: reviewed
+- `astronomy/m05-inner-solar-system/l03-moon-and-its-origin`: reviewed
+- `astronomy/m05-inner-solar-system/l04-mercury-and-venus`: reviewed
+- `astronomy/m05-inner-solar-system/l05-mars-and-the-search-for-water`: reviewed
+- `astronomy/m06-outer-solar-system-and-small-worlds/l01-jupiter-and-saturn`: reviewed
+- `astronomy/m06-outer-solar-system-and-small-worlds/l02-uranus-and-neptune`: reviewed
+- `astronomy/m06-outer-solar-system-and-small-worlds/l03-active-moons-and-ocean-worlds`: reviewed
+- `astronomy/m06-outer-solar-system-and-small-worlds/l04-pluto-the-kuiper-belt-and-comets`: reviewed
+- `astronomy/m06-outer-solar-system-and-small-worlds/l05-asteroids-meteors-and-meteorites`: reviewed
+- `astronomy/m07-sun-our-star/l01-suns-layers-and-atmosphere`: reviewed
+- `astronomy/m07-sun-our-star/l02-sunspots-the-solar-cycle-and-space-weather`: reviewed
+- `astronomy/m07-sun-our-star/l03-nuclear-fusion-in-the-suns-core`: reviewed
+- `astronomy/m07-sun-our-star/l04-solar-neutrinos-and-helioseismology`: reviewed
+- `astronomy/m08-measuring-the-stars/l01-brightness-and-the-magnitude-scale`: reviewed
+- `astronomy/m08-measuring-the-stars/l02-parallax-and-stellar-distances`: reviewed
+- `astronomy/m08-measuring-the-stars/l03-stellar-spectra-and-spectral-classes`: reviewed
+- `astronomy/m08-measuring-the-stars/l04-binary-stars-and-stellar-masses`: reviewed
+- `astronomy/m08-measuring-the-stars/l05-hertzsprung-russell-diagram`: reviewed
+- `astronomy/m09-star-birth-and-planetary-systems/l01-interstellar-medium`: reviewed
+- `astronomy/m09-star-birth-and-planetary-systems/l02-how-stars-are-born`: reviewed
+- `astronomy/m09-star-birth-and-planetary-systems/l03-how-the-solar-system-formed`: reviewed
+- `astronomy/m09-star-birth-and-planetary-systems/l04-how-astronomers-find-exoplanets`: reviewed
+- `astronomy/m09-star-birth-and-planetary-systems/l05-what-exoplanet-surveys-have-found`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l01-stellar-mass-and-main-sequence-lifetimes`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l02-red-giants-and-star-clusters`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l03-planetary-nebulae-and-white-dwarfs`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l04-supernovae-and-the-origin-of-the-elements`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l05-neutron-stars-and-pulsars`: reviewed
+- `astronomy/m10-lives-and-deaths-of-stars/l06-black-holes-and-gravitational-waves`: reviewed
+- `astronomy/m11-milky-way-and-other-galaxies/l01-structure-of-the-milky-way-galaxy`: reviewed
+- `astronomy/m11-milky-way-and-other-galaxies/l02-galactic-center-and-dark-matter`: reviewed
+- `astronomy/m11-milky-way-and-other-galaxies/l03-galaxy-types-groups-and-clusters`: reviewed
+- `astronomy/m11-milky-way-and-other-galaxies/l04-standard-candles-and-hubbles-law`: reviewed
+- `astronomy/m11-milky-way-and-other-galaxies/l05-quasars-and-how-galaxies-evolve`: reviewed
+- `astronomy/m12-cosmology-and-life-in-the-universe/l01-expanding-universe-and-the-big-bang`: reviewed
+- `astronomy/m12-cosmology-and-life-in-the-universe/l02-first-elements-and-the-microwave-background`: reviewed
+- `astronomy/m12-cosmology-and-life-in-the-universe/l03-dark-energy-and-the-universes-fate`: reviewed
+- `astronomy/m12-cosmology-and-life-in-the-universe/l04-open-questions-in-modern-cosmology`: reviewed
+- `astronomy/m12-cosmology-and-life-in-the-universe/l05-search-for-life-beyond-earth`: reviewed
 - `biblical-studies/m01-foundations-of-theology/l01-what-theology-is`: reviewed
 - `biblical-studies/m01-foundations-of-theology/l02-general-and-special-revelation`: reviewed
 - `biblical-studies/m01-foundations-of-theology/l03-sources-of-authority`: reviewed
@@ -1393,6 +1744,66 @@ the reason. The patterns:
 - `mathematics/m12-proof-and-mathematical-reasoning/l03-mathematical-induction`: reviewed
 - `mathematics/m12-proof-and-mathematical-reasoning/l04-sets-and-functions`: reviewed
 - `mathematics/m12-proof-and-mathematical-reasoning/l05-where-mathematics-goes-next`: reviewed
+- `philosophy/m01-doing-philosophy/l01-what-philosophy-is-and-why-it-matters`: reviewed
+- `philosophy/m01-doing-philosophy/l02-arguments-premises-and-conclusions`: reviewed
+- `philosophy/m01-doing-philosophy/l03-valid-forms-and-common-fallacies`: reviewed
+- `philosophy/m01-doing-philosophy/l04-charity-clarity-and-thought-experiments`: reviewed
+- `philosophy/m02-ancient-greek-and-roman-philosophy/l01-presocratic-search-for-first-principles`: reviewed
+- `philosophy/m02-ancient-greek-and-roman-philosophy/l02-socrates-the-sophists-and-the-examined-life`: reviewed
+- `philosophy/m02-ancient-greek-and-roman-philosophy/l03-platos-forms-and-the-just-city`: reviewed
+- `philosophy/m02-ancient-greek-and-roman-philosophy/l04-aristotle-on-substance-soul-and-virtue`: reviewed
+- `philosophy/m02-ancient-greek-and-roman-philosophy/l05-hellenistic-schools-and-plotinus`: reviewed
+- `philosophy/m03-classical-indian-and-chinese-philosophy/l01-upanishads-and-vedanta`: reviewed
+- `philosophy/m03-classical-indian-and-chinese-philosophy/l02-buddhist-no-self-and-dependent-origination`: reviewed
+- `philosophy/m03-classical-indian-and-chinese-philosophy/l03-nyaya-logic-and-jain-many-sidedness`: reviewed
+- `philosophy/m03-classical-indian-and-chinese-philosophy/l04-confucius-mencius-and-xunzi`: reviewed
+- `philosophy/m03-classical-indian-and-chinese-philosophy/l05-mohists-laozi-and-zhuangzi`: reviewed
+- `philosophy/m04-medieval-philosophy/l01-augustine-and-boethius`: reviewed
+- `philosophy/m04-medieval-philosophy/l02-islamic-and-jewish-philosophers`: reviewed
+- `philosophy/m04-medieval-philosophy/l03-anselm-abelard-and-the-problem-of-universals`: reviewed
+- `philosophy/m04-medieval-philosophy/l04-thomas-aquinas-on-faith-reason-and-law`: reviewed
+- `philosophy/m04-medieval-philosophy/l05-scotus-ockham-and-zhu-xi`: reviewed
+- `philosophy/m05-early-modern-philosophy/l01-renaissance-and-the-scientific-revolution`: reviewed
+- `philosophy/m05-early-modern-philosophy/l02-descartes-doubt-and-mind-body-dualism`: reviewed
+- `philosophy/m05-early-modern-philosophy/l03-rationalist-systems-of-spinoza-and-leibniz`: reviewed
+- `philosophy/m05-early-modern-philosophy/l04-empiricism-from-locke-to-hume`: reviewed
+- `philosophy/m05-early-modern-philosophy/l05-kant-and-the-limits-of-reason`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l01-hegel-marx-and-the-philosophy-of-history`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l02-schopenhauer-kierkegaard-and-nietzsche`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l03-pragmatism-from-peirce-to-dewey`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l04-frege-russell-and-the-analytic-turn`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l05-phenomenology-and-existentialism`: reviewed
+- `philosophy/m06-late-modern-and-contemporary-philosophy/l06-philosophy-since-1950`: reviewed
+- `philosophy/m07-epistemology-and-the-limits-of-knowledge/l01-justified-true-belief-and-the-gettier`: reviewed
+- `philosophy/m07-epistemology-and-the-limits-of-knowledge/l02-philosophical-skepticism-and-its-responses`: reviewed
+- `philosophy/m07-epistemology-and-the-limits-of-knowledge/l03-reason-experience-and-perception`: reviewed
+- `philosophy/m07-epistemology-and-the-limits-of-knowledge/l04-foundationalism-coherentism-and-reliabilism`: reviewed
+- `philosophy/m07-epistemology-and-the-limits-of-knowledge/l05-testimony-disagreement-and-the-ethics`: reviewed
+- `philosophy/m08-metaphysics-and-the-nature-of-reality/l01-existence-universals-and-particulars`: reviewed
+- `philosophy/m08-metaphysics-and-the-nature-of-reality/l02-substance-identity-and-the-ship-of-theseus`: reviewed
+- `philosophy/m08-metaphysics-and-the-nature-of-reality/l03-personal-identity-over-time`: reviewed
+- `philosophy/m08-metaphysics-and-the-nature-of-reality/l04-causation-time-and-possible-worlds`: reviewed
+- `philosophy/m08-metaphysics-and-the-nature-of-reality/l05-determinism-free-will-and-moral`: reviewed
+- `philosophy/m09-philosophy-of-mind/l01-dualism-and-the-mind-body-problem`: reviewed
+- `philosophy/m09-philosophy-of-mind/l02-behaviorism-and-the-identity-theory`: reviewed
+- `philosophy/m09-philosophy-of-mind/l03-functionalism-and-the-computer-model-of-mind`: reviewed
+- `philosophy/m09-philosophy-of-mind/l04-consciousness-and-the-hard-problem`: reviewed
+- `philosophy/m09-philosophy-of-mind/l05-artificial-intelligence-and-other-minds`: reviewed
+- `philosophy/m10-philosophy-of-religion/l01-gods-attributes-and-the-ontological-argument`: reviewed
+- `philosophy/m10-philosophy-of-religion/l02-cosmological-arguments-and-their-critics`: reviewed
+- `philosophy/m10-philosophy-of-religion/l03-design-fine-tuning-and-moral-arguments`: reviewed
+- `philosophy/m10-philosophy-of-religion/l04-problem-of-evil-and-divine-hiddenness`: reviewed
+- `philosophy/m10-philosophy-of-religion/l05-faith-reason-and-religious-experience`: reviewed
+- `philosophy/m11-ethics-and-political-philosophy/l01-moral-realism-relativism-and-divine-command`: reviewed
+- `philosophy/m11-ethics-and-political-philosophy/l02-consequentialism-deontology-and-virtue`: reviewed
+- `philosophy/m11-ethics-and-political-philosophy/l03-social-contract-and-political-authority`: reviewed
+- `philosophy/m11-ethics-and-political-philosophy/l04-liberty-equality-and-justice`: reviewed
+- `philosophy/m11-ethics-and-political-philosophy/l05-conservatism-liberalism-socialism`: reviewed
+- `philosophy/m12-science-art-and-open-questions/l01-induction-evidence-and-explanation`: reviewed
+- `philosophy/m12-science-art-and-open-questions/l02-falsification-paradigms-and-scientific`: reviewed
+- `philosophy/m12-science-art-and-open-questions/l03-how-science-and-religion-relate`: reviewed
+- `philosophy/m12-science-art-and-open-questions/l04-beauty-taste-and-the-nature-of-art`: reviewed
+- `philosophy/m12-science-art-and-open-questions/l05-open-questions-of-philosophy`: reviewed
 - `physics/m01-foundations-of-physical-measurement/l01-models-and-the-scientific-method`: reviewed
 - `physics/m01-foundations-of-physical-measurement/l02-units-and-the-international-system`: reviewed
 - `physics/m01-foundations-of-physical-measurement/l03-significant-figures-and-estimation`: reviewed
@@ -1519,6 +1930,66 @@ the reason. The patterns:
 - `psychology/m12-therapy-and-treatment/l04-biomedical-treatments`: reviewed
 - `psychology/m12-therapy-and-treatment/l05-group-family-and-community-approaches`: reviewed
 - `psychology/m12-therapy-and-treatment/l06-how-well-treatment-works`: reviewed
+- `statistics/m01-data-samples-and-studies/l01-populations-samples-parameters`: reviewed
+- `statistics/m01-data-samples-and-studies/l02-types-of-data-and-levels-of-measurement`: reviewed
+- `statistics/m01-data-samples-and-studies/l03-sampling-methods-and-sources-of-bias`: reviewed
+- `statistics/m01-data-samples-and-studies/l04-observational-studies-and-experiments`: reviewed
+- `statistics/m02-summarizing-and-describing-data/l01-data-displays-and-distribution-shape`: reviewed
+- `statistics/m02-summarizing-and-describing-data/l02-measures-of-center-and-when-they-mislead`: reviewed
+- `statistics/m02-summarizing-and-describing-data/l03-measures-of-spread-and-standard-deviation`: reviewed
+- `statistics/m02-summarizing-and-describing-data/l04-percentiles-box-plots-and-z-scores`: reviewed
+- `statistics/m03-foundations-of-probability/l01-sample-spaces-events-and-long-run-frequency`: reviewed
+- `statistics/m03-foundations-of-probability/l02-complement-rule-and-the-addition-rule`: reviewed
+- `statistics/m03-foundations-of-probability/l03-conditional-probability-and-two-way-tables`: reviewed
+- `statistics/m03-foundations-of-probability/l04-independence-multiplication-and-tree`: reviewed
+- `statistics/m03-foundations-of-probability/l05-bayes-theorem-with-natural-frequencies`: reviewed
+- `statistics/m04-random-variables-and-probability/l01-discrete-random-variables-and-expected-value`: reviewed
+- `statistics/m04-random-variables-and-probability/l02-binomial-and-geometric-distributions`: reviewed
+- `statistics/m04-random-variables-and-probability/l03-poisson-distribution`: reviewed
+- `statistics/m04-random-variables-and-probability/l04-continuous-distributions-and-density-curves`: reviewed
+- `statistics/m04-random-variables-and-probability/l05-normal-curve-and-the-empirical-rule`: reviewed
+- `statistics/m04-random-variables-and-probability/l06-standard-normal-probabilities`: reviewed
+- `statistics/m05-sampling-distributions-and-confidence/l01-sampling-variability-and-sampling`: reviewed
+- `statistics/m05-sampling-distributions-and-confidence/l02-central-limit-theorem-and-standard-error`: reviewed
+- `statistics/m05-sampling-distributions-and-confidence/l03-logic-of-confidence-intervals`: reviewed
+- `statistics/m05-sampling-distributions-and-confidence/l04-confidence-intervals-for-a-proportion`: reviewed
+- `statistics/m05-sampling-distributions-and-confidence/l05-confidence-intervals-for-a-mean`: reviewed
+- `statistics/m06-fundamentals-of-hypothesis-testing/l01-null-and-alternative-hypotheses`: reviewed
+- `statistics/m06-fundamentals-of-hypothesis-testing/l02-test-statistics-and-p-values`: reviewed
+- `statistics/m06-fundamentals-of-hypothesis-testing/l03-one-sample-tests-for-means-and-proportions`: reviewed
+- `statistics/m06-fundamentals-of-hypothesis-testing/l04-decision-errors-and-statistical-power`: reviewed
+- `statistics/m06-fundamentals-of-hypothesis-testing/l05-statistical-and-practical-significance`: reviewed
+- `statistics/m07-comparing-groups-and-categorical-data/l01-comparing-two-independent-means`: reviewed
+- `statistics/m07-comparing-groups-and-categorical-data/l02-matched-pairs-and-paired-differences`: reviewed
+- `statistics/m07-comparing-groups-and-categorical-data/l03-comparing-two-population-proportions`: reviewed
+- `statistics/m07-comparing-groups-and-categorical-data/l04-chi-square-goodness-of-fit-test`: reviewed
+- `statistics/m07-comparing-groups-and-categorical-data/l05-chi-square-tests-of-independence`: reviewed
+- `statistics/m08-correlation-and-simple-linear-regression/l01-scatterplots-and-the-correlation-coefficient`: reviewed
+- `statistics/m08-correlation-and-simple-linear-regression/l02-least-squares-regression-line`: reviewed
+- `statistics/m08-correlation-and-simple-linear-regression/l03-residuals-and-the-coefficient`: reviewed
+- `statistics/m08-correlation-and-simple-linear-regression/l04-influential-points-extrapolation-and-lurking`: reviewed
+- `statistics/m08-correlation-and-simple-linear-regression/l05-inference-for-the-regression-slope`: reviewed
+- `statistics/m09-analysis-of-variance-and-multiple-regression/l01-one-way-analysis-of-variance`: reviewed
+- `statistics/m09-analysis-of-variance-and-multiple-regression/l02-multiple-comparisons-and-two-way-designs`: reviewed
+- `statistics/m09-analysis-of-variance-and-multiple-regression/l03-multiple-regression-and-holding-variables`: reviewed
+- `statistics/m09-analysis-of-variance-and-multiple-regression/l04-checking-models-and-avoiding-overfitting`: reviewed
+- `statistics/m09-analysis-of-variance-and-multiple-regression/l05-logistic-regression-for-yes-or-no-outcomes`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l01-robustness-outliers-and-the-idea-of-ranks`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l02-sign-test-and-wilcoxon-signed-rank-test`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l03-wilcoxon-rank-sum-and-kruskal-wallis-tests`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l04-spearman-rank-correlation`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l05-permutation-tests-by-shuffling-labels`: reviewed
+- `statistics/m10-nonparametric-and-resampling-methods/l06-bootstrap-resampling-and-confidence`: reviewed
+- `statistics/m11-bayesian-thinking-and-inference/l01-prior-likelihood-and-posterior`: reviewed
+- `statistics/m11-bayesian-thinking-and-inference/l02-estimating-a-proportion-the-bayesian-way`: reviewed
+- `statistics/m11-bayesian-thinking-and-inference/l03-credible-and-confidence-intervals-compared`: reviewed
+- `statistics/m11-bayesian-thinking-and-inference/l04-comparing-hypotheses-with-bayes-factors`: reviewed
+- `statistics/m11-bayesian-thinking-and-inference/l05-frequentist-and-bayesian-schools-compared`: reviewed
+- `statistics/m12-study-design-and-statistics-in-practice/l01-blocking-replication-and-factorial-designs`: reviewed
+- `statistics/m12-study-design-and-statistics-in-practice/l02-causal-inference-without-experiments`: reviewed
+- `statistics/m12-study-design-and-statistics-in-practice/l03-polls-sampling-frames-and-weighting`: reviewed
+- `statistics/m12-study-design-and-statistics-in-practice/l04-reproducibility-p-hacking`: reviewed
+- `statistics/m12-study-design-and-statistics-in-practice/l05-reading-and-communicating-statistics`: reviewed
 - `us-history/m01-native-america-and-the-atlantic-world/l01-native-societies-before-contact`: reviewed
 - `us-history/m01-native-america-and-the-atlantic-world/l02-europe-and-west-africa-before-1492`: reviewed
 - `us-history/m01-native-america-and-the-atlantic-world/l03-columbus-and-the-columbian-exchange`: reviewed

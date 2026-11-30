@@ -12,7 +12,9 @@ dist/ gets:
   * a copy of the repo's web/ folder (read-only for us; the player is built elsewhere), minus web/tests
   * data/catalog.json, data/subjects/<id>.json, data/lessons/<lesson key>.json  (CONTRACT.md v1 + v2)
   * data/search.json, the library search index (CONTRACT.md v3)
-  * audio/<lesson key>.mp3 (hard links to ~/Downloads/subject-mastery-build/audio when possible)
+  * every current recording of every published voice in pipeline/voices.json (CONTRACT.md v4):
+    <voice sitePrefix><lesson key>.mp3, hard-linked from <SM_AUDIO_ROOT>/<voice id>/ when possible.
+    A page's default narration is the first voice, in registry order, that has a current recording.
 
 Every id, key, colour, status and lesson file is validated against CONTRACT.md; any violation
 stops the build with a non-zero exit and a list of problems. The new dist is assembled in
@@ -31,11 +33,10 @@ import time
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, REPO_FIXED  # noqa: E402
-import tts  # noqa: E402  (speech_segments + voice/length settings give the audio freshness hash)
+import tts  # noqa: E402  (voice registry, speech_segments and the audio freshness hash)
 
 # The repo's web/ (fixed path, so a local copy of the pipeline still reads the real player; never written to)
 WEB = os.environ.get("SM_WEB_DIR") or os.path.join(REPO_FIXED, "web")
-AUDIO = os.environ.get("SM_AUDIO_DIR") or os.path.join(BUILD, "audio")
 DIST = os.environ.get("SM_DIST_DIR") or os.path.join(BUILD, "dist")
 
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -44,6 +45,7 @@ LES_ID = re.compile(r"^l\d{2}-[a-z0-9]+(-[a-z0-9]+)*$")
 LESSON_KEY_V1 = re.compile(r"^[a-z0-9-]{1,48}/[a-z0-9-]{1,48}/[a-z0-9-]{1,48}$")
 LESSON_KEY_V2 = re.compile(r"^[a-z0-9-]{1,48}(/[a-z0-9-]{1,48}){2,7}$")
 COLOR = re.compile(r"^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$")
+AUDIO_REL = re.compile(r"^audio/[A-Za-z0-9._/-]+\.mp3$")   # what the player's safeAudioPath accepts
 STATUSES = {"available", "planned"}
 MIN_WORDS, MAX_WORDS, PAGE_MAX_WORDS = 600, 1000, 1500
 WPM = 150
@@ -131,23 +133,42 @@ def walk_modules(subject_id, node, path, P, out):
         walk_modules(subject_id, m, path + [mid], P, out)
 
 
-def audio_info(key, md_text):
-    """(fresh, sidecar) - audio is fresh when it was rendered from this exact text with the current voice."""
-    mp3 = os.path.join(AUDIO, key + ".mp3")
-    side = os.path.join(AUDIO, key + ".json")
+def audio_info(cfg, key, md_text):
+    """(fresh, sidecar) for one voice: fresh when it was rendered from this exact text with this voice's settings."""
+    mp3 = os.path.join(tts.audio_dir(cfg), key + ".mp3")
+    side = os.path.join(tts.audio_dir(cfg), key + ".json")
     if not (os.path.exists(mp3) and os.path.exists(side)):
         return False, None
     try:
         sc = read_json(side)
     except (OSError, ValueError):
         return False, None
-    voice = sc.get("voice", "").split(":", 1)[-1]
-    sha = hashlib.sha256(json.dumps([voice, tts.LENGTH_SCALE, tts.speech_segments(md_text)]).encode()).hexdigest()
-    return sc.get("textSha256") == sha, sc
+    sha = tts.text_hash(cfg, tts.speech_segments(md_text, cfg.get("normaliser", 1)))
+    return sc.get("textSha256") == sha and sc.get("voice") == tts.voice_tag(cfg), sc
+
+
+def published_voice(cfg, recordings):
+    """What the player needs to name, describe and credit a voice (catalog.json `voices`, CONTRACT v4)."""
+    out = {"id": cfg["id"], "voice": tts.voice_tag(cfg), "name": cfg["name"], "recordings": recordings}
+    for f in ("gender", "accent", "style", "engineName", "engineUrl", "engineLicence", "credit", "licence",
+              "licenceUrl"):
+        if isinstance(cfg.get(f), str) and cfg[f]:
+            out[f] = cfg[f]
+    return out
 
 
 def link_or_copy(src, dst):
+    """Put a recording in the dist without spending disk: APFS clone, else hard link, else a real copy.
+    A clone is preferred because the audio root may be cloud-synced, and a clone stays valid if the
+    sync client later evicts or replaces the original."""
     os.makedirs(os.path.dirname(dst), exist_ok=True)
+    try:
+        import ctypes
+        libc = ctypes.CDLL(None, use_errno=True)
+        if libc.clonefile(os.fsencode(src), os.fsencode(dst), 0) == 0:
+            return
+    except (OSError, AttributeError):
+        pass
     try:
         os.link(src, dst)
     except OSError:
@@ -251,6 +272,10 @@ def build(check_only=False, with_web=True):
     ids = set()
     subjects_out, lessons_out, audio_out = {}, {}, []
     stats = {}
+    voices = [v for v in tts.load_voices() if v["status"] in tts.PUBLISHED_STATUSES]
+    voice_count = {v["id"]: 0 for v in voices}
+    stale = {v["id"]: 0 for v in voices}
+    held = {}   # subject id -> voice ids not published for it yet (minSubjectCoverage)
     for s in catalog.get("subjects", []):
         sid = s.get("id")
         where = f"catalog.json:{sid}"
@@ -280,6 +305,24 @@ def build(check_only=False, with_web=True):
                 P.add(sp, f"missing {f}")
         flat = []
         walk_modules(sid, subj, [sid], P, flat)
+        # A voice with minSubjectCoverage arrives a whole subject at a time: until it has current
+        # recordings of that share of the subject's written pages, none of them are published here.
+        held[sid] = set()
+        texts = {}
+        for key, _ls in flat:
+            md_path = os.path.join(CONTENT, sid, "lessons", *key.split("/")[1:]) + ".md"
+            if os.path.exists(md_path):
+                with open(md_path, encoding="utf-8") as f:
+                    texts[key] = f.read()
+        for v in voices:
+            need = float(v.get("minSubjectCoverage") or 0)
+            if need > 0 and texts:
+                have = sum(1 for key, md in texts.items() if audio_info(v, key, md)[0])
+                if have < need * len(texts):
+                    held[sid].add(v["id"])
+                    if have:
+                        print(f"note: voice {v['id']} is held back from {sid} until it has read {need:.0%} of it "
+                              f"({have} of {len(texts)} pages so far)")
         for key, ls in flat:
             if not LESSON_KEY_V1.match(key):
                 pass  # nested (v2) keys are allowed; v1 regex only applies to flat 3-part keys
@@ -295,23 +338,33 @@ def build(check_only=False, with_web=True):
                 md = f.read()
             check_markdown(md_path, md, ls["title"], sid, P)
             prose, total = prose_and_total_words(md)
-            fresh, sc = audio_info(key, md)
-            if sc and not fresh:
-                print(f"note: stale audio ignored for {key} (text or voice changed since rendering)")
-            if fresh and (not isinstance(sc.get("durationSec"), (int, float))
-                          or not 0 < sc["durationSec"] <= 600):
-                P.add(key, "recorded page must have a duration greater than zero and at most 600 seconds")
-                fresh = False
-            dur = round(sc["durationSec"]) if fresh else None
+            narrations = []
+            for v in voices:
+                if v["id"] in held[sid]:
+                    continue
+                fresh, sc = audio_info(v, key, md)
+                if sc and not fresh:
+                    stale[v["id"]] += 1
+                if not fresh:
+                    continue
+                d = sc.get("durationSec")
+                if isinstance(d, bool) or not isinstance(d, (int, float)) or not 0 < d <= 600:
+                    P.add(key, f"recorded page must have a duration greater than zero and at most 600 seconds "
+                               f"(voice {v['id']})")
+                    continue
+                rel = tts.site_prefix(v) + key + ".mp3"
+                narrations.append({"id": v["id"], "voice": tts.voice_tag(v), "audio": rel,
+                                   "durationSec": max(1, round(d))})
+                audio_out.append((os.path.join(tts.audio_dir(v), key + ".mp3"), rel))
+                voice_count[v["id"]] += 1
+            first = narrations[0] if narrations else None
+            dur = first["durationSec"] if first else None
             minutes = max(1, round(dur / 60)) if dur else max(1, round(total / WPM))
             ls["minutes"] = minutes
-            ls["hasAudio"] = bool(fresh)
-            rel_audio = f"audio/{key}.mp3" if fresh else None
+            ls["hasAudio"] = bool(first)
             lessons_out[key] = {"key": key, "title": ls["title"], "markdown": md, "words": total,
-                                "minutes": minutes, "audio": rel_audio, "durationSec": dur,
-                                "voice": sc["voice"] if fresh else None}
-            if fresh:
-                audio_out.append(key)
+                                "minutes": minutes, "audio": first["audio"] if first else None, "durationSec": dur,
+                                "voice": first["voice"] if first else None, "narrations": narrations}
         # module-level enrichment: topic key + counts (handy for the player; extra fields are harmless)
         def enrich(node, path):
             node_lessons = []
@@ -353,6 +406,10 @@ def build(check_only=False, with_web=True):
     for sid, st in stats.items():
         print(f"{sid}: {st['modules']} modules, {st['lessons_written']}/{st['lessons_planned']} lessons written, "
               f"{st['audio']} with audio, {st['minutes']} min")
+    for v in voices:
+        note = f", {stale[v['id']]} stale recording(s) ignored (text or voice settings changed)" if stale[v["id"]] else ""
+        print(f"voice {v['id']} ({tts.voice_tag(v)}): {voice_count[v['id']]} current recording(s){note}")
+    catalog["voices"] = [published_voice(v, voice_count[v["id"]]) for v in voices if voice_count[v["id"]]]
     if check_only:
         print("check: OK")
         return
@@ -379,8 +436,8 @@ def build(check_only=False, with_web=True):
     dump("data/search.json", search_index(catalog, subjects_out))
     for key, les in lessons_out.items():
         dump(f"data/lessons/{key}.json", les)
-    for key in audio_out:
-        link_or_copy(os.path.join(AUDIO, key + ".mp3"), os.path.join(stage, "audio", key + ".mp3"))
+    for src, rel in audio_out:
+        link_or_copy(src, os.path.join(stage, rel))
     verify(stage)
     old = DIST + ".old"
     shutil.rmtree(old, ignore_errors=True)
@@ -397,6 +454,12 @@ def verify(stage):
     """Re-read what was written and check it against the contract shapes the player relies on."""
     errs = []
     cat = read_json(os.path.join(stage, "data/catalog.json"))
+    voice_ids = {}
+    for v in cat.get("voices", []):
+        if not tts.VOICE_ID.match(str(v.get("id", ""))) or not tts.VOICE_TAG.match(str(v.get("voice", ""))) \
+                or not isinstance(v.get("name"), str) or not v["name"] or v["id"] in voice_ids:
+            errs.append(f"catalog voice {v.get('id')} shape")
+        voice_ids[v.get("id")] = v.get("voice")
     for s in cat["subjects"]:
         if s["status"] == "available":
             for f in ("moduleCount", "lessonCount", "minutes"):
@@ -425,15 +488,29 @@ def verify(stage):
                                 errs.append(f"{ls['key']} lesson.{f}")
                         if lj["key"] != ls["key"] or lj["minutes"] != ls["minutes"]:
                             errs.append(f"{ls['key']} lesson/subject mismatch")
-                        if ls["hasAudio"]:
-                            if lj.get("audio") != f"audio/{ls['key']}.mp3" or not os.path.exists(
-                                    os.path.join(stage, lj["audio"])):
-                                errs.append(f"{ls['key']} audio missing")
-                            if not isinstance(lj.get("durationSec"), int) or not str(lj.get("voice", "")).startswith(
-                                    "piper:"):
-                                errs.append(f"{ls['key']} durationSec/voice")
-                        elif lj.get("audio") is not None:
-                            errs.append(f"{ls['key']} audio should be null")
+                        narr = lj.get("narrations")
+                        if not isinstance(narr, list):
+                            errs.append(f"{ls['key']} narrations must be a list")
+                            narr = []
+                        seen = set()
+                        for n in narr:
+                            rel = str(n.get("audio", ""))
+                            if n.get("id") in seen or voice_ids.get(n.get("id")) != n.get("voice") \
+                                    or not AUDIO_REL.match(rel) or ".." in rel.split("/") \
+                                    or not rel.endswith("/" + ls["key"] + ".mp3") \
+                                    or not os.path.exists(os.path.join(stage, rel)):
+                                errs.append(f"{ls['key']} narration {n.get('id')} voice/audio")
+                            if isinstance(n.get("durationSec"), bool) or not isinstance(n.get("durationSec"), int) \
+                                    or not 0 < n["durationSec"] <= 600:
+                                errs.append(f"{ls['key']} narration {n.get('id')} durationSec")
+                            seen.add(n.get("id"))
+                        if ls["hasAudio"] != bool(narr):
+                            errs.append(f"{ls['key']} hasAudio does not match its narrations")
+                        if narr:
+                            if any(lj.get(f) != narr[0][f] for f in ("audio", "durationSec", "voice")):
+                                errs.append(f"{ls['key']} default audio/durationSec/voice must equal the first narration")
+                        elif lj.get("audio") is not None or lj.get("voice") is not None:
+                            errs.append(f"{ls['key']} audio and voice should be null")
                 for m in node.get("modules", []) or []:
                     walk(m)
             walk(subj)

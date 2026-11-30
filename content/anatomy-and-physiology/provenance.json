@@ -1,0 +1,1138 @@
+{
+  "lessons": {
+    "anatomy-and-physiology/m01-foundations-of-body-organization/l01-levels-of-structural-organization-in-humans": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 138,
+      "words": 748
+    },
+    "anatomy-and-physiology/m01-foundations-of-body-organization/l02-principles-of-dynamic-homeostasis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 81,
+      "words": 888
+    },
+    "anatomy-and-physiology/m01-foundations-of-body-organization/l03-anatomical-terms-planes-and-body-cavities": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 92,
+      "words": 918
+    },
+    "anatomy-and-physiology/m01-foundations-of-body-organization/l04-essential-biological-chemistry-and-energy": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 99,
+      "words": 1020
+    },
+    "anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l01-plasma-membrane-and-transport-mechanisms": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 83,
+      "words": 844
+    },
+    "anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l02-cellular-organelles-and-protein-synthesis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 90,
+      "words": 827
+    },
+    "anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l03-cell-division-cycle-and-stem-cell": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 59,
+      "words": 909
+    },
+    "anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l04-structure-and-functions-of-epithelial": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 75,
+      "words": 967
+    },
+    "anatomy-and-physiology/m02-cellular-architecture-and-tissue-types/l05-connective-muscle-and-nervous-tissues": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 96,
+      "words": 851
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l01-layers-of-the-epidermis-and-dermis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 84,
+      "words": 737
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l02-appendages-and-functions-of-the-integument": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 76,
+      "words": 1044
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l03-wound-healing-burns-and-skin-cancers": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 100,
+      "words": 891
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l04-microscopic-architecture-of-compact": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 126,
+      "words": 798
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l05-bone-development-and-ossification-processes": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 81,
+      "words": 827
+    },
+    "anatomy-and-physiology/m03-integumentary-system-and-bone-histology/l06-calcium-homeostasis-bone-remodeling": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 106,
+      "words": 763
+    },
+    "anatomy-and-physiology/m04-skeletal-system-and-articulations/l01-skull-vertebral-column-and-thoracic-cage": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 14,
+      "words": 755
+    },
+    "anatomy-and-physiology/m04-skeletal-system-and-articulations/l02-girdles-and-limbs-of-the-appendicular": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 11,
+      "words": 767
+    },
+    "anatomy-and-physiology/m04-skeletal-system-and-articulations/l03-structural-and-functional-classification": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 234,
+      "words": 707
+    },
+    "anatomy-and-physiology/m04-skeletal-system-and-articulations/l04-synovial-joint-mechanics-and-body-movements": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 376,
+      "words": 738
+    },
+    "anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l01-sarcomere-architecture-and-the-sliding": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 86,
+      "words": 953
+    },
+    "anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l02-excitation-contraction-coupling-and-force": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 101,
+      "words": 793
+    },
+    "anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l03-muscle-metabolism-fiber-types-and-smooth": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 91,
+      "words": 884
+    },
+    "anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l04-muscle-levers-and-how-muscles-are-named": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 80,
+      "words": 1043
+    },
+    "anatomy-and-physiology/m05-muscle-tissue-and-systemic-muscular-action/l05-major-muscle-groups-of-the-human-body": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 116,
+      "words": 768
+    },
+    "anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l01-neurons-glial-cells-and-nervous-system": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 71,
+      "words": 918
+    },
+    "anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l02-generation-of-resting-and-action-potentials": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 90,
+      "words": 969
+    },
+    "anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l03-synaptic-transmission-and-neural-processing": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 14,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 124,
+      "words": 990
+    },
+    "anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l04-gross-anatomy-and-functions-of-the-brain": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 98,
+      "words": 869
+    },
+    "anatomy-and-physiology/m06-nervous-tissue-and-the-central-nervous/l05-anatomy-of-the-spinal-cord-and-reflex": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 144,
+      "words": 847
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l01-spinal-nerves-nerve-plexuses-and-cranial": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 99,
+      "words": 990
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l02-somatic-senses-and-pain-pathways": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 163,
+      "words": 801
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l03-chemical-senses-of-taste-and-smell": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 121,
+      "words": 992
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l04-anatomy-and-physiology-of-vision": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 96,
+      "words": 842
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l05-structures-and-mechanisms-of-hearing": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 112,
+      "words": 864
+    },
+    "anatomy-and-physiology/m07-peripheral-nervous-system-and-special-senses/l06-sympathetic-and-parasympathetic-autonomic": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 89,
+      "words": 1008
+    },
+    "anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l01-mechanisms-of-hormone-action-and-feedback": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 67,
+      "words": 728
+    },
+    "anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l02-hypothalamus-and-pituitary-signaling-axis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 98,
+      "words": 728
+    },
+    "anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l03-thyroid-adrenal-pancreatic-and-other-glands": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 92,
+      "words": 751
+    },
+    "anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l04-plasma-blood-cells-and-hematopoiesis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 84,
+      "words": 961
+    },
+    "anatomy-and-physiology/m08-endocrine-system-and-blood-composition/l05-hemostasis-blood-clotting-and-blood-typing": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 113,
+      "words": 921
+    },
+    "anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l01-anatomy-of-heart-chambers-valves": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 75,
+      "words": 987
+    },
+    "anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l02-cardiac-conduction-and-the-electrocardiogram": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 94,
+      "words": 965
+    },
+    "anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l03-cardiac-cycle-and-cardiac-output-regulation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 66,
+      "words": 920
+    },
+    "anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l04-structural-organization-of-vessels": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 116,
+      "words": 886
+    },
+    "anatomy-and-physiology/m09-cardiovascular-system-and-hemodynamics/l05-blood-pressure-regulation-and-major": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 17,
+      "words": 964
+    },
+    "anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l01-lymphatic-vessels-fluid-dynamics": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 114,
+      "words": 884
+    },
+    "anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l02-innate-defenses-inflammation-and-fever": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 129,
+      "words": 959
+    },
+    "anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l03-adaptive-immunity-b-cells-and-antibody": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 185,
+      "words": 742
+    },
+    "anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l04-cell-mediated-adaptive-immunity-and-t-cell": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 20,
+      "words": 808
+    },
+    "anatomy-and-physiology/m10-lymphatic-system-and-immune-defenses/l05-immunological-memory-vaccines-and-immune": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 121,
+      "words": 751
+    },
+    "anatomy-and-physiology/m11-respiratory-and-digestive-systems/l01-airways-lungs-and-pulmonary-ventilation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 737
+    },
+    "anatomy-and-physiology/m11-respiratory-and-digestive-systems/l02-gas-exchange-transport-and-breathing-control": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 96,
+      "words": 705
+    },
+    "anatomy-and-physiology/m11-respiratory-and-digestive-systems/l03-mouth-esophagus-and-stomach": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 104,
+      "words": 774
+    },
+    "anatomy-and-physiology/m11-respiratory-and-digestive-systems/l04-liver-pancreas-and-intestinal-absorption": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 83,
+      "words": 711
+    },
+    "anatomy-and-physiology/m11-respiratory-and-digestive-systems/l05-cellular-metabolism-energy-balance-and-body": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 116,
+      "words": 784
+    },
+    "anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l01-kidneys-nephrons-and-urine-formation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 87,
+      "words": 961
+    },
+    "anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l02-fluid-electrolyte-and-acid-base-homeostasis": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 195,
+      "words": 743
+    },
+    "anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l03-male-and-female-reproductive-systems": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 197,
+      "words": 1013
+    },
+    "anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l04-ovarian-and-uterine-hormonal-cycles": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 82,
+      "words": 844
+    },
+    "anatomy-and-physiology/m12-urinary-system-fluids-reproduction/l05-fertilization-pregnancy-birth": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 133,
+      "words": 947
+    }
+  },
+  "outline": {
+    "date": "2026-11-25",
+    "hand_reviewed": true,
+    "model": "gemini:gemini-3.6-flash",
+    "raw": "outline-raw-anatomy-and-physiology-20261125-075701.json",
+    "review": {
+      "by": "expert review (Claude), 2026-11-25",
+      "changes": "60 lessons kept; merged 2 (anatomical terms+cavities; joint disorders into synovial joints), added 2 (wound healing/burns/skin cancers; taste and smell); retitled 17, rewrote 30+ summaries (BBB, muscle naming, breathing control, accessory digestive organs, urinary tract, birth/lactation, ABO/Rh)"
+    }
+  }
+}

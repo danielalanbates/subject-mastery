@@ -1,0 +1,5 @@
+# Subject Mastery lesson recordings. The batesai.org player links here through a redirect.
+/audio/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  X-Content-Type-Options: nosniff

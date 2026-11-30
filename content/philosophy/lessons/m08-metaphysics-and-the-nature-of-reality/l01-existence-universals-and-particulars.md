@@ -1,0 +1,24 @@
+# Existence, Universals, and Particulars
+
+Imagine you are standing in a field of poppies. You see many individual flowers, each with its own stem, height, and specific pattern of petals. You also notice that every one of them shares a distinct, vibrant color: red. Now, ask yourself a question that has occupied philosophers for millennia. Is the redness that you see in one flower the exact same thing as the redness in another? Or is redness merely a label we use to group together separate, unrelated experiences? This is the central puzzle of existence, particulars, and universals.
+
+In our previous lesson, we explored how we can know things through testimony and the ethics of belief. Now, we turn to metaphysics, the study of the fundamental nature of reality. Metaphysics moves beyond how we know things to investigate what kinds of things exist and how they relate to one another.
+
+When we look at those poppies, the individual flowers are what philosophers call particulars. A particular is a specific object or instance that exists at a certain place and time. Conversely, redness is a universal. A universal is a property or quality that can be shared by many different particulars at once. If two poppies are red, they both instantiate the universal of redness.
+
+The realist tradition offers one answer to this puzzle. Plato argued for a robust realism, suggesting that universals are abstract entities existing in a realm beyond the physical world, which he called the Forms. He believed that physical objects are merely imperfect copies of these perfect, eternal Forms. However, critics often raise the third man argument against this view. If a particular is red because it participates in the Form of redness, then there must be a second Form to explain the similarity between the particular and the first Form, leading to an infinite regress of explanations. Aristotle offered an alternative, known as immanent realism. He argued that universals do not exist in a separate realm but are contained within the particulars themselves.
+
+A significant challenge for realists is the problem of how a universal can be wholly present in multiple locations simultaneously. Critics argue this makes universals seem like mysterious, non-physical entities. Some modern thinkers avoid the problem through trope theory, which views properties as particularized, unique instances that each belong to a single object, so that no property is ever in two places at once.
+
+Nominalism rejects the existence of universals entirely, arguing that only particulars exist. For the nominalist, there is no redness itself. Instead, there are only individual red things. Different varieties of nominalism attempt to explain similarity without universals. Predicate nominalism argues that we group things together because they satisfy the same linguistic predicate. Class nominalism suggests that objects belong to the same class, while trope nominalism argues that objects share a resemblance based on their specific, individual properties. The difficulty for nominalists is explaining what grounds these similarities if there is no shared feature.
+
+Medieval thinkers helped refine these debates. Peter Abelard proposed conceptualism, a middle ground. He argued that while universals do not exist as independent objects, they are more than just arbitrary words. They exist as mental concepts that we form by abstracting commonalities from our experience. Later, William of Ockham defended a strict nominalism, arguing that we should not multiply entities beyond what is necessary to explain our experience.
+
+Today, the debate remains active. Some philosophers advocate for structural realism, which suggests that the fundamental features of the world are relations or structures rather than objects. Others continue to refine property realism, treating properties as essential components of scientific explanation. While there is no consensus, the discussion forces us to be precise about how we categorize the world. We have established that the world contains individual objects and the properties they possess. This leads us to consider what happens when those objects change, which brings us to the study of substance and identity.
+
+## Key ideas
+
+- Metaphysics investigates the fundamental nature of reality, focusing on what exists and how properties relate to objects.
+- Realism posits that universals are objective features of reality, while nominalism argues that only particulars exist and similarities are explained through language, classes, or resemblance.
+- Conceptualism views universals as mental concepts that allow us to categorize and organize our experience of the world.
+- The debate over universals includes historical positions like Platonic transcendent realism, Aristotelian immanent realism, and medieval developments like Ockham’s nominalism and Abelard’s conceptualism.

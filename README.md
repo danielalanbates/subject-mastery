@@ -5,18 +5,20 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.2.0:** 639 available lessons in ten subjects, every one recorded with the John voice (about 73 hours). Every lesson has been read in full by an expert AI reviewer, and every correction was independently re-checked before it was applied. A library-wide search finds any subject, topic or page. Calculus and Physics (117 more lessons) are drafted and expert-reviewed as the next step up. They stay unpublished until they are narrated. The catalog lists 44 subject paths for future expansion. Content starts at college foundations and moves on to intermediate material.
+**Version 0.3.0:** 756 available lessons in twelve subjects, every one recorded (about 86 hours). Calculus and Physics are new. The player can now offer **several narration voices per page**: two new high-quality voices, Hadley and Trevor, are being recorded across the whole library and arrive one subject at a time; each of their recordings is heard back by speech recognition, segment by segment, before it is published ([how](docs/VOICE.md)). Every lesson has been read in full by an expert AI reviewer, and every correction was independently re-checked before it was applied. Four more subjects (Statistics, Philosophy, Astronomy, Anatomy & Physiology: 240 lessons) are drafted and expert-reviewed, and will be published once they are narrated.
 
-| Subject | Available pages | Recorded hours |
+| Subject | Available pages | Recorded hours (John) |
 |---|---:|---:|
-| Economics | 61 | 7.3 |
+| Economics | 61 | 7.2 |
 | Biology | 61 | 7.4 |
 | World History | 63 | 7.9 |
-| Biblical Studies & Theology | 65 | 7.4 |
+| Biblical Studies & Theology | 65 | 7.5 |
 | Mathematics | 66 | 7.4 |
+| Calculus | 59 | 6.9 |
 | Computer Science | 60 | 6.4 |
+| Physics | 58 | 6.5 |
 | Chemistry | 63 | 6.8 |
-| Psychology | 68 | 7.7 |
+| Psychology | 68 | 7.6 |
 | US History | 66 | 7.7 |
 | Church History | 66 | 7.2 |
 
@@ -33,6 +35,7 @@ Lessons are original AI-assisted texts with review provenance. Further expert co
 | Subject knowledge | A persistent subject bar and topic bar grow after each completed or known page. The fill uses the exact fraction, so a single page visibly moves the bar. |
 | Already Known | Skip from the top button, the bottom text button, the mini-player, or the K key. Each skip counts toward knowledge; an undo window protects accidental clicks. |
 | Continuous listening | One Play click starts a lesson. Finishing its audio completes the page and starts the next. Recordings are at most ten minutes at 1x. Device speech times are estimates. |
+| Choose your narrator | Where more than one voice has read a page, a Voice picker sits in the player. Changing it swaps the recording in place at the same point in the page and remembers the choice. A page your voice has not read yet plays in its default voice and says so. |
 | Search the library | Search titles, topics and summaries across every available subject from any screen. Results show each page's status and length. |
 | Resume or choose any page | Selecting a subject resumes at its first unfinished page; the full topic tree lets you start anywhere. |
 | Study Plan | Drag subjects or nested topics into blocks on your profile. One block means one next unfinished lesson. Three Biology blocks then one Mathematics block play three consecutive Biology lessons, followed by Mathematics. Touch and keyboard controls are included. |
@@ -57,8 +60,9 @@ Open `http://127.0.0.1:8765/`. Without recordings, lessons use browser speech. T
 | `SM_REPO` | Canonical source checkout when running a local mirror |
 | `SM_BUILD` | Build workspace; defaults to `~/Downloads/subject-mastery-build` |
 | `SM_CONTENT_DIR`, `SM_WEB_DIR`, `SM_DIST_DIR` | Override content, player source, or build destination |
-| `SM_AUDIO_DIR` | Recording folder (John-voice MP3 masters with JSON sidecars) |
-| `SM_VOICES_DIR`, `SM_PIPER_PYTHON` | Installed Piper voice models and Python environment |
+| `SM_AUDIO_ROOT` | Recording masters, one folder per voice id (`<root>/<voice>/<lesson key>.mp3` with JSON sidecars). Keep it on a local disk |
+| `SM_PHONON_PYTHON`, `SM_ASR_PYTHON`, `HF_HOME` | Python environments for the Phonon engine and the speech-recognition listener, and where their models download (docs/VOICE.md) |
+| `SM_VOICES_DIR`, `SM_PIPER_PYTHON` | Piper voice models and Python environment (the legacy John voice) |
 | `SM_SECRETS_FILE` | Ignored JSON credential file, or use provider environment variables |
 | `SM_APP_SITE` | Verified static build to bundle in the Mac beta |
 
@@ -75,12 +79,13 @@ python3 -B tools/privacy_scan.py .
 python3 -B web/tests/make_fixture.py ~/Downloads/subject-mastery-build/fixture-dist
 python3 -B web/tests/e2e_playwright.py ~/Downloads/subject-mastery-build/fixture-dist
 python3 -B web/tests/e2e_goal.py --dist ~/Downloads/subject-mastery-build/dist
+python3 -B web/tests/make_fixture.py <work>/fixture-v4 --voices && python3 -B web/tests/e2e_voices.py <work>/fixture-v4 ~/Downloads/subject-mastery-build/fixture-dist <work>/screens-voices
 python3 -B web/tests/e2e_math_plan.py ~/Downloads/subject-mastery-build/dist ~/Downloads/subject-mastery-build/screens-math
 # macOS + Xcode command-line tools, archives the previous app and installs once:
 SM_APP_SITE=~/Downloads/subject-mastery-build/dist bash app/build_app.sh
 ```
 
-GitHub Actions validates player logic, content builds, the ten-minute recording gate and privacy. Browser tests run headlessly in isolated contexts and use mocked accounts. The Mathematics plan test uses a silent test voice to verify recording-to-speech transitions; it does not assess pronunciation. Validation details are in [docs/VALIDATION.md](docs/VALIDATION.md).
+`tools/verify.sh` runs the player tests, the pipeline tests (ten-minute recording gate, voices, audio check), the content contract and the privacy scan on your own machine. Nothing runs on GitHub's servers: the workflow file is manual-only. Browser tests run headlessly and silently in isolated contexts and use mocked accounts. The Mathematics plan test uses a silent test voice to verify recording-to-speech transitions; it does not assess pronunciation. Validation details are in [docs/VALIDATION.md](docs/VALIDATION.md).
 
 ## Repository map
 
@@ -92,19 +97,19 @@ GitHub Actions validates player logic, content builds, the ten-minute recording 
 | `site-integration/` | batesai.org API snapshots, migrations and integration checks |
 | `app/` | Swift beta app, loopback server and app build script |
 | `docs/` | Goal, contract, source references, content review, validation and successor handoff |
-| `tools/` | Privacy scan for files eligible for git |
+| `tools/` | Local verification, privacy scan, expert-review workflow, audio deployment |
 | `archive/` | Retired approaches and dated setup/deployment records |
 
-The canonical source lives in the Google Drive Code workspace. Build artifacts, audio masters, logs and browser screenshots live in Downloads. Personal machine paths are in ignored `docs/LOCAL_PATHS.md`; credentials and learner exports are never tracked.
+GitHub is the permanent home of the source, and a copy is kept in Daniel's Google Drive Code folder. Builds, audio masters, logs and browser screenshots live in a local workspace outside any synced folder (Drive stalls file reads while it syncs) and are mirrored to Drive. Personal machine paths are in ignored `docs/LOCAL_PATHS.md`; credentials and learner exports are never tracked.
 
 ## Next development paths
 
-- Narrate the reviewed Calculus and Physics lessons, then activate them (see docs/HANDOFF.md).
+- Finish recording Hadley and Trevor across the library, then publish Statistics, Philosophy, Astronomy and Anatomy & Physiology (see docs/HANDOFF.md).
+- Have a person listen to the new voices; the choice so far rests on measurements (docs/VOICE.md).
 - Add quick knowledge checks and spaced repetition to distinguish completion from retained understanding.
 - Expand the catalog into deeper college and advanced paths, preserving published lesson IDs.
 - Add offline web caching and accessible mathematical notation alongside spoken explanations.
-- Move to subjectmastery.com or subjectmastery.org after domain acquisition; no domain was purchased.
-- Improve narrator pronunciations where listeners report problems; Whisper checks of the new recordings found no meaning-changing errors.
+- Move to its own domain once one is bought (subjectmastery.com is taken; see docs/NAMING.md). No domain was purchased.
 
 [docs/HANDOFF.md](docs/HANDOFF.md) records architectural decisions, current state and alternatives for the next contributor. Related open-licensed projects were researched before development; see [docs/RELATED_PROJECTS.md](docs/RELATED_PROJECTS.md).
 
@@ -112,6 +117,6 @@ The canonical source lives in the Google Drive Code workspace. Build artifacts, 
 
 Public source is licensed under **PolyForm Noncommercial 1.0.0 with a commercial-use rider**. Noncommercial use is free. Commercial use requires a separate agreement with Bates LLC; standard terms are 10% of gross revenue attributable to the product/service incorporating the software. This is source available, not OSI open source. See [LICENSE](LICENSE).
 
-The small Piper adapter is separately GPL-3.0-or-later; reused icons retain their original ISC/MIT notices. See [NOTICE](NOTICE) and `LICENSES/`. Piper and its voice models are external tools, not included in git.
+The small Piper adapter is separately GPL-3.0-or-later; reused icons retain their original ISC/MIT notices. See [NOTICE](NOTICE) and `LICENSES/`. The speech engines (Phonon, Piper), their voice models and the Whisper listener are external tools, not included in git.
 
 Report bugs and factual corrections through GitHub issues or **help@batesai.org**. Include the lesson or screen, expected behavior and a way to reproduce it. Pull requests are welcome.

@@ -1,0 +1,1131 @@
+{
+  "lessons": {
+    "philosophy/m01-doing-philosophy/l01-what-philosophy-is-and-why-it-matters": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 124,
+      "words": 858
+    },
+    "philosophy/m01-doing-philosophy/l02-arguments-premises-and-conclusions": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 92,
+      "words": 863
+    },
+    "philosophy/m01-doing-philosophy/l03-valid-forms-and-common-fallacies": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 75,
+      "words": 858
+    },
+    "philosophy/m01-doing-philosophy/l04-charity-clarity-and-thought-experiments": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "contract"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 126,
+      "words": 685
+    },
+    "philosophy/m02-ancient-greek-and-roman-philosophy/l01-presocratic-search-for-first-principles": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 83,
+      "words": 1013
+    },
+    "philosophy/m02-ancient-greek-and-roman-philosophy/l02-socrates-the-sophists-and-the-examined-life": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 897
+    },
+    "philosophy/m02-ancient-greek-and-roman-philosophy/l03-platos-forms-and-the-just-city": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 99,
+      "words": 792
+    },
+    "philosophy/m02-ancient-greek-and-roman-philosophy/l04-aristotle-on-substance-soul-and-virtue": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 125,
+      "words": 796
+    },
+    "philosophy/m02-ancient-greek-and-roman-philosophy/l05-hellenistic-schools-and-plotinus": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 71,
+      "words": 1055
+    },
+    "philosophy/m03-classical-indian-and-chinese-philosophy/l01-upanishads-and-vedanta": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 81,
+      "words": 777
+    },
+    "philosophy/m03-classical-indian-and-chinese-philosophy/l02-buddhist-no-self-and-dependent-origination": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 801
+    },
+    "philosophy/m03-classical-indian-and-chinese-philosophy/l03-nyaya-logic-and-jain-many-sidedness": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 106,
+      "words": 875
+    },
+    "philosophy/m03-classical-indian-and-chinese-philosophy/l04-confucius-mencius-and-xunzi": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 68,
+      "words": 830
+    },
+    "philosophy/m03-classical-indian-and-chinese-philosophy/l05-mohists-laozi-and-zhuangzi": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 136,
+      "words": 807
+    },
+    "philosophy/m04-medieval-philosophy/l01-augustine-and-boethius": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 14,
+      "words": 880
+    },
+    "philosophy/m04-medieval-philosophy/l02-islamic-and-jewish-philosophers": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 79,
+      "words": 913
+    },
+    "philosophy/m04-medieval-philosophy/l03-anselm-abelard-and-the-problem-of-universals": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 310,
+      "words": 857
+    },
+    "philosophy/m04-medieval-philosophy/l04-thomas-aquinas-on-faith-reason-and-law": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 914
+    },
+    "philosophy/m04-medieval-philosophy/l05-scotus-ockham-and-zhu-xi": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 911
+    },
+    "philosophy/m05-early-modern-philosophy/l01-renaissance-and-the-scientific-revolution": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 13,
+      "words": 883
+    },
+    "philosophy/m05-early-modern-philosophy/l02-descartes-doubt-and-mind-body-dualism": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 818
+    },
+    "philosophy/m05-early-modern-philosophy/l03-rationalist-systems-of-spinoza-and-leibniz": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 861
+    },
+    "philosophy/m05-early-modern-philosophy/l04-empiricism-from-locke-to-hume": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 838
+    },
+    "philosophy/m05-early-modern-philosophy/l05-kant-and-the-limits-of-reason": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 794
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l01-hegel-marx-and-the-philosophy-of-history": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 848
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l02-schopenhauer-kierkegaard-and-nietzsche": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 820
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l03-pragmatism-from-peirce-to-dewey": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 861
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l04-frege-russell-and-the-analytic-turn": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 865
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l05-phenomenology-and-existentialism": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 899
+    },
+    "philosophy/m06-late-modern-and-contemporary-philosophy/l06-philosophy-since-1950": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 885
+    },
+    "philosophy/m07-epistemology-and-the-limits-of-knowledge/l01-justified-true-belief-and-the-gettier": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 886
+    },
+    "philosophy/m07-epistemology-and-the-limits-of-knowledge/l02-philosophical-skepticism-and-its-responses": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "quotation"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 866
+    },
+    "philosophy/m07-epistemology-and-the-limits-of-knowledge/l03-reason-experience-and-perception": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 19,
+      "words": 1071
+    },
+    "philosophy/m07-epistemology-and-the-limits-of-knowledge/l04-foundationalism-coherentism-and-reliabilism": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 12,
+      "words": 883
+    },
+    "philosophy/m07-epistemology-and-the-limits-of-knowledge/l05-testimony-disagreement-and-the-ethics": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 117,
+      "words": 766
+    },
+    "philosophy/m08-metaphysics-and-the-nature-of-reality/l01-existence-universals-and-particulars": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 13,
+      "words": 740
+    },
+    "philosophy/m08-metaphysics-and-the-nature-of-reality/l02-substance-identity-and-the-ship-of-theseus": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 188,
+      "words": 828
+    },
+    "philosophy/m08-metaphysics-and-the-nature-of-reality/l03-personal-identity-over-time": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 9,
+      "words": 871
+    },
+    "philosophy/m08-metaphysics-and-the-nature-of-reality/l04-causation-time-and-possible-worlds": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 818
+    },
+    "philosophy/m08-metaphysics-and-the-nature-of-reality/l05-determinism-free-will-and-moral": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 788
+    },
+    "philosophy/m09-philosophy-of-mind/l01-dualism-and-the-mind-body-problem": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 828
+    },
+    "philosophy/m09-philosophy-of-mind/l02-behaviorism-and-the-identity-theory": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 787
+    },
+    "philosophy/m09-philosophy-of-mind/l03-functionalism-and-the-computer-model-of-mind": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 842
+    },
+    "philosophy/m09-philosophy-of-mind/l04-consciousness-and-the-hard-problem": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 809
+    },
+    "philosophy/m09-philosophy-of-mind/l05-artificial-intelligence-and-other-minds": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 903
+    },
+    "philosophy/m10-philosophy-of-religion/l01-gods-attributes-and-the-ontological-argument": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 861
+    },
+    "philosophy/m10-philosophy-of-religion/l02-cosmological-arguments-and-their-critics": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 860
+    },
+    "philosophy/m10-philosophy-of-religion/l03-design-fine-tuning-and-moral-arguments": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 887
+    },
+    "philosophy/m10-philosophy-of-religion/l04-problem-of-evil-and-divine-hiddenness": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "contract",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 711
+    },
+    "philosophy/m10-philosophy-of-religion/l05-faith-reason-and-religious-experience": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 876
+    },
+    "philosophy/m11-ethics-and-political-philosophy/l01-moral-realism-relativism-and-divine-command": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 829
+    },
+    "philosophy/m11-ethics-and-political-philosophy/l02-consequentialism-deontology-and-virtue": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 829
+    },
+    "philosophy/m11-ethics-and-political-philosophy/l03-social-contract-and-political-authority": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 807
+    },
+    "philosophy/m11-ethics-and-political-philosophy/l04-liberty-equality-and-justice": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 860
+    },
+    "philosophy/m11-ethics-and-political-philosophy/l05-conservatism-liberalism-socialism": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 864
+    },
+    "philosophy/m12-science-art-and-open-questions/l01-induction-evidence-and-explanation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 843
+    },
+    "philosophy/m12-science-art-and-open-questions/l02-falsification-paradigms-and-scientific": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 849
+    },
+    "philosophy/m12-science-art-and-open-questions/l03-how-science-and-religion-relate": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 831
+    },
+    "philosophy/m12-science-art-and-open-questions/l04-beauty-taste-and-the-nature-of-art": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 181,
+      "words": 851
+    },
+    "philosophy/m12-science-art-and-open-questions/l05-open-questions-of-philosophy": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 707
+    }
+  },
+  "outline": {
+    "date": "2026-11-25",
+    "hand_reviewed": true,
+    "model": "gemini:gemini-3.6-flash",
+    "raw": "outline-raw-philosophy-20261125-075610.json",
+    "review": {
+      "by": "expert review (Claude), 2026-11-25",
+      "changes": "12 modules / 60 lessons (draft also 12/60); all ids regenerated (3 unchanged); 41 lessons new or retitled, 19 titles kept; every module and lesson summary rewritten. Structure now follows the reference: logic folded into m01 at survey depth (was m08, after the history); late modern and twentieth-century merged into one 6-lesson module; the overloaded last module (religion, ethics, politics, science and art in 5 lessons) split into Philosophy of Religion (5), Ethics and Political Philosophy (5) and Science, Art, and Open Questions (5). Socrates moved to the ancient module with the Sophists; Shankara moved into the Vedanta lesson (removed duplicated non-dualism); Nyaya paired with Jain thought; Xunzi paired with Mencius, Mohists with the Daoists; Zhu Xi paired with Scotus and Ockham; removed the vague 'Roots of Social and Political Critique' lesson and the m01 science/faith duplicate; new lessons on cosmological, design and moral arguments, hiddenness, faith and reason, social contract, political traditions, scientific realism, science and religion, aesthetics and a closing lesson; fixed the inaccurate 'late Chinese thought' and 'global scholasticism' labels."
+    }
+  }
+}

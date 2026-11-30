@@ -1,7 +1,9 @@
 name: Verify public source
+# Manual only. Daniel's standing rule is not to use GitHub compute, so nothing here runs on a push
+# or a pull request (it did until 2026-11-30). Run the same checks on your own machine with
+# tools/verify.sh; this file is kept so the list of checks has one home.
 on:
-  push:
-  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

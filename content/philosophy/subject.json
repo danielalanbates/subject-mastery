@@ -1,0 +1,394 @@
+{
+  "id": "philosophy",
+  "title": "Philosophy",
+  "tagline": "The big questions of knowledge, reality, mind and the good life, and how philosophers argue.",
+  "description": "Entry-level college philosophy made for listening, rising to advanced work. It starts with what philosophy is and how arguments work, tells the story of philosophy from the ancient Greeks, India and China through the medieval, modern and contemporary periods, and then takes up the main questions in turn: knowledge, reality, mind, God, ethics and politics, science and art. Every position is presented at its strongest alongside its serious objections, and every argument is spoken in plain sentences.",
+  "category": "Humanities",
+  "color": "#7a4b9e",
+  "modules": [
+    {
+      "id": "m01-doing-philosophy",
+      "title": "Doing Philosophy",
+      "summary": "Learners will understand what philosophy is and how philosophers reason, with a survey of the argument skills, fallacies and methods the rest of the path relies on.",
+      "lessons": [
+        {
+          "id": "l01-what-philosophy-is-and-why-it-matters",
+          "title": "What Philosophy Is and Why It Matters",
+          "summary": "Learners will understand what philosophy studies, its main branches from metaphysics and epistemology to ethics and logic, and how its methods differ from and connect with the sciences and religious faith."
+        },
+        {
+          "id": "l02-arguments-premises-and-conclusions",
+          "title": "Arguments, Premises, and Conclusions",
+          "summary": "Learners will understand how to pick out an argument's premises and conclusion in plain words, and how deductive arguments are judged by validity and soundness while inductive, explanatory and analogical arguments are judged by their strength."
+        },
+        {
+          "id": "l03-valid-forms-and-common-fallacies",
+          "title": "Valid Forms and Common Fallacies",
+          "summary": "Learners will understand the valid forms modus ponens, modus tollens and the chain argument, their look-alike fallacies of affirming the consequent and denying the antecedent, and common informal fallacies such as ad hominem, straw man, begging the question, false dilemma, misplaced appeal to authority and slippery slope."
+        },
+        {
+          "id": "l04-charity-clarity-and-thought-experiments",
+          "title": "Charity, Clarity, and Thought Experiments",
+          "summary": "Learners will understand how to state an opposing argument at its strongest, define terms clearly, map and evaluate a real argument, and use intuitions and thought experiments as evidence while knowing their limits."
+        }
+      ]
+    },
+    {
+      "id": "m02-ancient-greek-and-roman-philosophy",
+      "title": "Ancient Greek and Roman Philosophy",
+      "summary": "Learners will understand how Greek and Roman thinkers from Thales to Plotinus turned from myth to argument and framed lasting questions about nature, knowledge, the soul and the good life.",
+      "lessons": [
+        {
+          "id": "l01-presocratic-search-for-first-principles",
+          "title": "The Presocratic Search for First Principles",
+          "summary": "Learners will understand how Thales, Heraclitus, Parmenides, Zeno and the atomists Leucippus and Democritus sought natural, reasoned accounts of what everything is made of and whether change is real."
+        },
+        {
+          "id": "l02-socrates-the-sophists-and-the-examined-life",
+          "title": "Socrates, the Sophists, and the Examined Life",
+          "summary": "Learners will understand the Sophists' teaching of persuasion and Protagoras's claim that man is the measure of all things, Socrates' method of questioning, his trial and death in 399 BCE, why he held the unexamined life not worth living, and why the historical Socrates is hard to separate from Plato's portrait."
+        },
+        {
+          "id": "l03-platos-forms-and-the-just-city",
+          "title": "Plato's Forms and the Just City",
+          "summary": "Learners will understand Plato's theory of the Forms, the allegory of the cave, his three-part account of the soul and the Republic's picture of a just city ruled by philosophers, with the objections raised in Plato's own Parmenides and by Aristotle."
+        },
+        {
+          "id": "l04-aristotle-on-substance-soul-and-virtue",
+          "title": "Aristotle on Substance, Soul, and Virtue",
+          "summary": "Learners will understand Aristotle's account of substance, his four causes and purpose-directed view of nature, the soul as the form of a living body, and his ethics of virtue as a mean aimed at eudaimonia, or flourishing."
+        },
+        {
+          "id": "l05-hellenistic-schools-and-plotinus",
+          "title": "Hellenistic Schools and Plotinus",
+          "summary": "Learners will understand Stoicism, Epicureanism and ancient Skepticism as rival guides to a good and untroubled life, and Plotinus's Neoplatonic picture of all reality flowing from the One."
+        }
+      ]
+    },
+    {
+      "id": "m03-classical-indian-and-chinese-philosophy",
+      "title": "Classical Indian and Chinese Philosophy",
+      "summary": "Learners will understand the main schools of classical India and China, their arguments about the self, knowledge, ethics and the order of nature, and their debates with one another.",
+      "lessons": [
+        {
+          "id": "l01-upanishads-and-vedanta",
+          "title": "The Upanishads and Vedanta",
+          "summary": "Learners will understand the Upanishads' teaching on Brahman, ultimate reality, and atman, the self, with karma and liberation, and how later Vedanta read them, above all Shankara's non-dualism of about the eighth century CE alongside Ramanuja's qualified non-dualism."
+        },
+        {
+          "id": "l02-buddhist-no-self-and-dependent-origination",
+          "title": "Buddhist No-Self and Dependent Origination",
+          "summary": "Learners will understand the Buddha's Four Noble Truths and the teachings of no-self, impermanence and dependent origination, and how they challenged the Upanishadic idea of a permanent self."
+        },
+        {
+          "id": "l03-nyaya-logic-and-jain-many-sidedness",
+          "title": "Nyaya Logic and Jain Many-Sidedness",
+          "summary": "Learners will understand the Nyaya school's sources of valid knowledge, its five-part model of inference and its defense of the self against Buddhist critics, and the Jain teaching that reality is many-sided and claims hold only in some respect, together with the Jain commitment to non-harm."
+        },
+        {
+          "id": "l04-confucius-mencius-and-xunzi",
+          "title": "Confucius, Mencius, and Xunzi",
+          "summary": "Learners will understand Confucius on humaneness, ritual propriety and the cultivated person, and the debate within Confucianism between Mencius, who held human nature to be good, and Xunzi, who held it to be bad and in need of reform through ritual and learning."
+        },
+        {
+          "id": "l05-mohists-laozi-and-zhuangzi",
+          "title": "The Mohists, Laozi, and Zhuangzi",
+          "summary": "Learners will understand the Mohist case for impartial care, judged by its benefits and set against costly Confucian ritual, and the Daoist alternatives of Laozi and Zhuangzi: following the Dao, acting without forcing, and questioning fixed human distinctions."
+        }
+      ]
+    },
+    {
+      "id": "m04-medieval-philosophy",
+      "title": "Medieval Philosophy",
+      "summary": "Learners will understand how Christian, Islamic and Jewish thinkers joined Greek philosophy to faith in one God and argued over how far reason can reach, and how Neo-Confucianism remade Chinese thought in the same centuries.",
+      "lessons": [
+        {
+          "id": "l01-augustine-and-boethius",
+          "title": "Augustine and Boethius",
+          "summary": "Learners will understand Augustine's Christian Platonism, his account of evil as the absence of good, his puzzles about time and his teaching on grace and free will, and Boethius's argument in The Consolation of Philosophy that divine foreknowledge does not destroy human freedom."
+        },
+        {
+          "id": "l02-islamic-and-jewish-philosophers",
+          "title": "Islamic and Jewish Philosophers",
+          "summary": "Learners will understand how al-Kindi, al-Farabi, Avicenna and Averroes built on Aristotle and Plato, why al-Ghazali challenged the philosophers on the eternity of the world and on causation, and how Maimonides sought to reconcile Aristotle with the Hebrew Bible."
+        },
+        {
+          "id": "l03-anselm-abelard-and-the-problem-of-universals",
+          "title": "Anselm, Abelard, and the Problem of Universals",
+          "summary": "Learners will understand Anselm's program of faith seeking understanding and the medieval debate over universals between realists and nominalists, with Abelard's middle view that universals are meaningful words rather than things."
+        },
+        {
+          "id": "l04-thomas-aquinas-on-faith-reason-and-law",
+          "title": "Thomas Aquinas on Faith, Reason, and Law",
+          "summary": "Learners will understand Thomas Aquinas's account of what reason can know without revelation, his arguments for God's existence in outline, his view of the soul as the form of the body, and his theory of natural law."
+        },
+        {
+          "id": "l05-scotus-ockham-and-zhu-xi",
+          "title": "Scotus, Ockham, and Zhu Xi",
+          "summary": "Learners will understand John Duns Scotus on individuality and the will, William of Ockham's razor and nominalism and how they loosened the medieval synthesis, and Zhu Xi's earlier Neo-Confucian account of principle and vital energy in twelfth-century China."
+        }
+      ]
+    },
+    {
+      "id": "m05-early-modern-philosophy",
+      "title": "Early Modern Philosophy",
+      "summary": "Learners will understand how the scientific revolution and the rationalist and empiricist philosophers reshaped questions of knowledge, mind and reality, leading to Kant's critical philosophy.",
+      "lessons": [
+        {
+          "id": "l01-renaissance-and-the-scientific-revolution",
+          "title": "The Renaissance and the Scientific Revolution",
+          "summary": "Learners will understand how Machiavelli's political realism, Montaigne's skeptical essays, Bacon's new method of induction and Galileo's mathematical physics broke with medieval authority, and why the Galileo affair is more complicated than a simple clash of science and faith."
+        },
+        {
+          "id": "l02-descartes-doubt-and-mind-body-dualism",
+          "title": "Descartes, Doubt, and Mind-Body Dualism",
+          "summary": "Learners will understand Descartes's method of doubt, the dreaming and evil demon arguments, his conclusion I think, therefore I am, his case for God and for mind and body as distinct substances, and the objections of Elisabeth of Bohemia and others."
+        },
+        {
+          "id": "l03-rationalist-systems-of-spinoza-and-leibniz",
+          "title": "Rationalist Systems of Spinoza and Leibniz",
+          "summary": "Learners will understand Spinoza's view that there is only one substance, God or Nature, and his ethics of understanding, and Leibniz's monads, pre-established harmony, principle of sufficient reason and claim that this is the best of all possible worlds."
+        },
+        {
+          "id": "l04-empiricism-from-locke-to-hume",
+          "title": "Empiricism from Locke to Hume",
+          "summary": "Learners will understand Locke's view that all ideas come from experience and his primary and secondary qualities, Berkeley's idealism that to be is to be perceived, and Hume's account of causation as habit and of the self as a bundle of perceptions."
+        },
+        {
+          "id": "l05-kant-and-the-limits-of-reason",
+          "title": "Kant and the Limits of Reason",
+          "summary": "Learners will understand Kant's answer to the rationalists and empiricists, that space, time and the categories of the mind structure all experience so that we know appearances but not things in themselves, and why his view is read in more than one way."
+        }
+      ]
+    },
+    {
+      "id": "m06-late-modern-and-contemporary-philosophy",
+      "title": "Late Modern and Contemporary Philosophy",
+      "summary": "Learners will understand the main movements from Hegel and his critics through pragmatism, analytic philosophy, phenomenology and existentialism to today's global field.",
+      "lessons": [
+        {
+          "id": "l01-hegel-marx-and-the-philosophy-of-history",
+          "title": "Hegel, Marx, and the Philosophy of History",
+          "summary": "Learners will understand Hegel's view of history as the dialectical unfolding of Spirit toward freedom and Marx's materialist reworking of it around economic classes, kept apart from how later movements used Marx."
+        },
+        {
+          "id": "l02-schopenhauer-kierkegaard-and-nietzsche",
+          "title": "Schopenhauer, Kierkegaard, and Nietzsche",
+          "summary": "Learners will understand Schopenhauer's pessimism about the restless will, Kierkegaard's stages of life and leap of faith, and Nietzsche's death of God, critique of morality and revaluation of values, with the main readings of each and how Nietzsche's work was later misused."
+        },
+        {
+          "id": "l03-pragmatism-from-peirce-to-dewey",
+          "title": "Pragmatism from Peirce to Dewey",
+          "summary": "Learners will understand how Charles Sanders Peirce, William James and John Dewey tied meaning and truth to practical consequences and ongoing inquiry, and the main objections to the pragmatic theory of truth."
+        },
+        {
+          "id": "l04-frege-russell-and-the-analytic-turn",
+          "title": "Frege, Russell, and the Analytic Turn",
+          "summary": "Learners will understand how Frege and Russell used the new logic to analyze language, how the early Wittgenstein's picture theory gave way to his later language-games, and why logical positivism's verification principle rose and declined."
+        },
+        {
+          "id": "l05-phenomenology-and-existentialism",
+          "title": "Phenomenology and Existentialism",
+          "summary": "Learners will understand Husserl's study of experience as it is lived, Heidegger's question of Being, Sartre and Simone de Beauvoir on freedom, responsibility and oppression, and Camus on the absurd."
+        },
+        {
+          "id": "l06-philosophy-since-1950",
+          "title": "Philosophy Since 1950",
+          "summary": "Learners will understand Quine's challenge to the line between analytic and synthetic truths, the revival of metaphysics and philosophy of religion, critical theory, feminist philosophy, postmodernism, and African and other global philosophy today."
+        }
+      ]
+    },
+    {
+      "id": "m07-epistemology-and-the-limits-of-knowledge",
+      "title": "Epistemology and the Limits of Knowledge",
+      "summary": "Learners will understand what knowledge is, whether we have any, where it comes from and how beliefs are justified, both for individuals and in communities.",
+      "lessons": [
+        {
+          "id": "l01-justified-true-belief-and-the-gettier",
+          "title": "Justified True Belief and the Gettier Problem",
+          "summary": "Learners will understand the analysis of knowledge as justified true belief, Edmund Gettier's 1963 counterexamples, and the main attempts to repair or replace the analysis."
+        },
+        {
+          "id": "l02-philosophical-skepticism-and-its-responses",
+          "title": "Philosophical Skepticism and Its Responses",
+          "summary": "Learners will understand the dreaming and evil demon arguments and the brain in a vat, the replies of G. E. Moore, contextualism and externalism, and what each reply concedes to the skeptic."
+        },
+        {
+          "id": "l03-reason-experience-and-perception",
+          "title": "Reason, Experience, and Perception",
+          "summary": "Learners will understand the difference between knowledge independent of experience and knowledge through experience, the rationalist and empiricist answers and Kant's middle way, and how perception and memory can give knowledge despite illusion and error."
+        },
+        {
+          "id": "l04-foundationalism-coherentism-and-reliabilism",
+          "title": "Foundationalism, Coherentism, and Reliabilism",
+          "summary": "Learners will understand whether justification rests on basic beliefs, on coherence among beliefs, on reliable belief-forming processes or on intellectual virtues, and the debate between internalists and externalists."
+        },
+        {
+          "id": "l05-testimony-disagreement-and-the-ethics",
+          "title": "Testimony, Disagreement, and the Ethics of Belief",
+          "summary": "Learners will understand when we may rely on what others tell us, how to respond when equally informed peers disagree, and the debate between W. K. Clifford's evidentialism and William James's will to believe."
+        }
+      ]
+    },
+    {
+      "id": "m08-metaphysics-and-the-nature-of-reality",
+      "title": "Metaphysics and the Nature of Reality",
+      "summary": "Learners will understand what metaphysics studies and the main positions on universals, identity, persons, causation, time, possibility and free will.",
+      "lessons": [
+        {
+          "id": "l01-existence-universals-and-particulars",
+          "title": "Existence, Universals, and Particulars",
+          "summary": "Learners will understand what metaphysics studies and the debate over whether properties such as redness exist as universals, with realism, nominalism and conceptualism each stated at its strongest."
+        },
+        {
+          "id": "l02-substance-identity-and-the-ship-of-theseus",
+          "title": "Substance, Identity, and the Ship of Theseus",
+          "summary": "Learners will understand what a substance is and the puzzles of how a thing can survive change, from the ship of Theseus to the statue and its lump of clay."
+        },
+        {
+          "id": "l03-personal-identity-over-time",
+          "title": "Personal Identity over Time",
+          "summary": "Learners will understand Locke's memory view and its objections, bodily and psychological continuity theories, and Derek Parfit's argument that identity is not what matters in survival."
+        },
+        {
+          "id": "l04-causation-time-and-possible-worlds",
+          "title": "Causation, Time, and Possible Worlds",
+          "summary": "Learners will understand Hume's regularity view of causation and its critics, what laws of nature might be, the tensed and tenseless views of time, and possible worlds as a way to think about necessity and possibility."
+        },
+        {
+          "id": "l05-determinism-free-will-and-moral",
+          "title": "Determinism, Free Will, and Moral Responsibility",
+          "summary": "Learners will understand hard determinism, compatibilism and libertarian free will, what each implies for moral responsibility, and why the neuroscience often cited in the debate is disputed."
+        }
+      ]
+    },
+    {
+      "id": "m09-philosophy-of-mind",
+      "title": "Philosophy of Mind",
+      "summary": "Learners will understand the main theories of how the mind relates to the body and brain, the problem of consciousness, and whether machines and animals have minds.",
+      "lessons": [
+        {
+          "id": "l01-dualism-and-the-mind-body-problem",
+          "title": "Dualism and the Mind-Body Problem",
+          "summary": "Learners will understand the mind-body problem, the arguments for substance and property dualism, and the interaction problem of how a nonphysical mind could move a physical body."
+        },
+        {
+          "id": "l02-behaviorism-and-the-identity-theory",
+          "title": "Behaviorism and the Identity Theory",
+          "summary": "Learners will understand the behaviorist view that mental states are dispositions to behave, the identity theory that they are brain states, and the objections that led beyond both, including multiple realizability."
+        },
+        {
+          "id": "l03-functionalism-and-the-computer-model-of-mind",
+          "title": "Functionalism and the Computer Model of Mind",
+          "summary": "Learners will understand the functionalist view that mental states are defined by their causal roles, the computer model of the mind it inspired, and objections such as Ned Block's China brain."
+        },
+        {
+          "id": "l04-consciousness-and-the-hard-problem",
+          "title": "Consciousness and the Hard Problem",
+          "summary": "Learners will understand qualia and the hard problem of consciousness, Thomas Nagel's bat, Frank Jackson's Mary and the philosophical zombie argument against physicalism, and the main physicalist replies."
+        },
+        {
+          "id": "l05-artificial-intelligence-and-other-minds",
+          "title": "Artificial Intelligence and Other Minds",
+          "summary": "Learners will understand Alan Turing's imitation game, John Searle's Chinese room argument and the replies to it, and how we can know that other people, animals or machines have minds."
+        }
+      ]
+    },
+    {
+      "id": "m10-philosophy-of-religion",
+      "title": "Philosophy of Religion",
+      "summary": "Learners will understand the main arguments for and against the existence of God and the debates over evil, faith, reason and religious experience, each given with its strongest objections and replies.",
+      "lessons": [
+        {
+          "id": "l01-gods-attributes-and-the-ontological-argument",
+          "title": "God's Attributes and the Ontological Argument",
+          "summary": "Learners will understand the classical attributes of God and the puzzles they raise, and the ontological argument from Anselm to Plantinga with the objections of Gaunilo and Kant."
+        },
+        {
+          "id": "l02-cosmological-arguments-and-their-critics",
+          "title": "Cosmological Arguments and Their Critics",
+          "summary": "Learners will understand Aquinas's first three ways, the kalam argument that the universe began to exist, and Leibniz's argument from sufficient reason, with the objections of Hume, Russell and others and the replies to them."
+        },
+        {
+          "id": "l03-design-fine-tuning-and-moral-arguments",
+          "title": "Design, Fine-Tuning, and Moral Arguments",
+          "summary": "Learners will understand Paley's design argument and Hume's earlier criticisms, the impact of Darwin, the fine-tuning argument and the multiverse reply, and the moral argument from objective moral values, with objections and replies."
+        },
+        {
+          "id": "l04-problem-of-evil-and-divine-hiddenness",
+          "title": "The Problem of Evil and Divine Hiddenness",
+          "summary": "Learners will understand the logical and evidential problems of evil, the free will defense, soul-making and skeptical theism as replies, and the argument from divine hiddenness."
+        },
+        {
+          "id": "l05-faith-reason-and-religious-experience",
+          "title": "Faith, Reason, and Religious Experience",
+          "summary": "Learners will understand evidentialism, fideism, Pascal's wager and Reformed epistemology on whether belief in God needs evidence, and the debates over religious experience, miracles and religious diversity."
+        }
+      ]
+    },
+    {
+      "id": "m11-ethics-and-political-philosophy",
+      "title": "Ethics and Political Philosophy",
+      "summary": "Learners will understand at survey depth, the main questions and theories of moral philosophy and the leading accounts of political authority, liberty, justice and democracy.",
+      "lessons": [
+        {
+          "id": "l01-moral-realism-relativism-and-divine-command",
+          "title": "Moral Realism, Relativism, and Divine Command",
+          "summary": "Learners will understand whether moral claims can be objectively true, the case for and against relativism, and divine command theory with the Euthyphro dilemma and the reply that grounds goodness in God's nature."
+        },
+        {
+          "id": "l02-consequentialism-deontology-and-virtue",
+          "title": "Consequentialism, Deontology, and Virtue Ethics",
+          "summary": "Learners will understand utilitarianism and other consequentialist theories, Kant's ethics of duty, virtue ethics and natural law theory, with the most serious objection to each."
+        },
+        {
+          "id": "l03-social-contract-and-political-authority",
+          "title": "The Social Contract and Political Authority",
+          "summary": "Learners will understand why Hobbes, Locke and Rousseau thought people in a state of nature would agree to government, and what their accounts say about when a state's authority is legitimate."
+        },
+        {
+          "id": "l04-liberty-equality-and-justice",
+          "title": "Liberty, Equality, and Justice",
+          "summary": "Learners will understand Mill's harm principle, Mary Wollstonecraft's case for the equal rights of women, John Rawls's justice as fairness, Robert Nozick's entitlement theory and the communitarian critics of both."
+        },
+        {
+          "id": "l05-conservatism-liberalism-socialism",
+          "title": "Conservatism, Liberalism, Socialism, and Democracy",
+          "summary": "Learners will understand Burke's conservatism, liberalism and socialism, including Marx, each in terms its own adherents would accept, and the case for democracy and its critics from Plato to the present."
+        }
+      ]
+    },
+    {
+      "id": "m12-science-art-and-open-questions",
+      "title": "Science, Art, and Open Questions",
+      "summary": "Learners will understand how science gains and tests knowledge, how science and religion relate, what beauty and art are, and which of philosophy's great questions remain open.",
+      "lessons": [
+        {
+          "id": "l01-induction-evidence-and-explanation",
+          "title": "Induction, Evidence, and Explanation",
+          "summary": "Learners will understand Hume's problem of induction and the main responses, how evidence confirms or disconfirms a theory, and what makes a scientific explanation good."
+        },
+        {
+          "id": "l02-falsification-paradigms-and-scientific",
+          "title": "Falsification, Paradigms, and Scientific Realism",
+          "summary": "Learners will understand Karl Popper's test of falsifiability, Thomas Kuhn's paradigms and scientific revolutions, and the debate over whether successful theories describe an unobservable reality."
+        },
+        {
+          "id": "l03-how-science-and-religion-relate",
+          "title": "How Science and Religion Relate",
+          "summary": "Learners will understand the models of conflict, independence, dialogue and integration, why historians of science largely reject the warfare story told by Draper and White, and the real disagreements that remain."
+        },
+        {
+          "id": "l04-beauty-taste-and-the-nature-of-art",
+          "title": "Beauty, Taste, and the Nature of Art",
+          "summary": "Learners will understand accounts of beauty and taste from Plato to Hume and Kant, competing definitions of art, and the debate over how art and morality relate."
+        },
+        {
+          "id": "l05-open-questions-of-philosophy",
+          "title": "The Open Questions of Philosophy",
+          "summary": "Learners will understand which great questions from this path remain open, why progress in philosophy often means sharper questions rather than final answers, and how to keep thinking philosophically."
+        }
+      ]
+    }
+  ]
+}

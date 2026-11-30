@@ -1,219 +1,140 @@
-# Narration voice
+# Narration voices
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Decided 2026-10-02. The measurements below were taken that afternoon on this Mac, at the same time as
-the content builder and a game were running._
+_Decided 2026-11-30, after Daniel asked for "high quality voices". The earlier record (how John was
+chosen among the Piper voices on 2026-10-02, with the Piper licence table) is kept in
+`archive/2026-11-29/VOICE_2026-10-02_piper_john.md`._
 
 ## Decision
 
-**Chosen: `en_US-john-medium`.** This is Piper's "John" voice by Bryce Beattie: a US English male voice
-trained on public-domain LibriVox recordings.
+| Voice | Role | Engine and model | Why |
+|---|---|---|---|
+| **Hadley** (US, female) | Default narrator | Phonon 31m (`gradium/phonon-31m-en`) through `ptts` 0.8.0 | Highest predicted naturalness of eight Phonon voices, low error, calm pace |
+| **Trevor** (US, male) | Second voice, chosen in the player | Same | Lowest error of the male voices at a moderate pace |
+| **John** (US, male) | Legacy: plays wherever the new voices have not recorded a page yet, and stays selectable | Piper `en_US-john-medium` | Every page recorded before 2026-11-30 |
 
-| Test | Result |
+The registry is `pipeline/voices.json`; its order is the default preference. The data contract is
+docs/CONTRACT.md "Narration voices (v4)".
+
+## Measurements (2026-11-29/30, this Mac: M1, 8 GB, busy with other work)
+
+Same five lessons for every voice (theology with King James quotations, glycolysis, a calculus
+lesson read in words, an economics lesson, Mesopotamia), rendered with `pipeline/voice_compare.py`,
+which uses the production worker, normaliser, pauses and MP3 encoding. One take per page, no retakes.
+
+| Voice | Heard-back error %, mean of 5 | Pages with a skip or repeat | UTMOS (predicted naturalness, 1 to 5) | Words/min | Speed |
+|---|---:|---:|---:|---:|---:|
+| **Hadley** (Phonon) | 1.57 | 0 of 5 | **4.49** | 157 | 13 to 14x realtime |
+| Harper (Phonon) | 2.00 | 1 of 5 | 4.48 | 170 | 9 to 15x |
+| Delia (Phonon) | 2.28 | 1 of 5 | 4.45 | 162 | 11 to 12x |
+| Everly (Phonon) | 2.45 | 1 of 5 | 4.44 | 159 | 11 to 12x |
+| Easton (Phonon) | 1.51 | 0 of 5 | 4.43 | 181 | 11x |
+| **Trevor** (Phonon) | **1.52** | 0 of 5 | 4.42 | 160 | 12x |
+| Preston (Phonon) | 1.72 | 0 of 5 | 4.41 | 162 | 11 to 15x |
+| Miles (Phonon) | 1.56 | 0 of 5 | 4.38 | 168 | 11 to 13x |
+| **John** (Piper, the existing recordings) | 4.77 | (whole-file check) | 4.02 | 130 | n/a |
+
+- **Heard-back error**: local Whisper `base.en` transcribes the recording and `asr_check.py` compares it
+  with the script after evening out spelling ("19th" and "nineteenth", "NADH" and "N A D H"). Much of
+  what remains is Whisper mishearing rare words (adenosine triphosphate, ceteris paribus, Ur-Nammu), so
+  read it as a comparison between voices, not as an absolute. John's figure is from whole-file
+  transcription, which is slightly less forgiving than the per-segment method used for the others.
+- **UTMOS** (`utmos22_strong`) is a model's guess at a listener's rating, on six ten-second clips of
+  each published MP3. It is a proxy. **Nobody has listened yet**: Daniel should compare the voices by
+  ear (below) and say if he prefers another pair.
+- **Skips and repeats are real.** Three of forty Phonon pages had one in a single take (29 extra words
+  twice, 5 dropped words once). Phonon is autoregressive, and its vendor confirms word-level glitches on
+  the 31m model. That is why production does not publish single takes (next section).
+- Phonon reads about 20% faster than John at a natural pace, so pages are shorter (longest 392 s
+  against 471 s), comfortably inside the ten-minute rule.
+
+## The audio check (why a page can be trusted)
+
+`pipeline/tts.py` renders a checked voice one segment (title, paragraph, bullet) at a time:
+
+| Step | What happens |
 |---|---|
-| Licence | **Commercial use allowed.** The dataset is public domain (LibriVox). The voice was fine-tuned from Bryce's "Kristin" voice, which was trained from scratch on public-domain LibriVox audio. Nothing in the chain comes from lessac (Blizzard 2013, research-only) or Ryan (CC BY-NC-SA). |
-| Intelligibility | Mean normalised Whisper WER over 4 lessons (one per pilot subject): **1.82%**. The best voice, `ryan-high` (noncommercial), scored 1.12%, so John is 0.7 points behind and inside the 1-point bar. |
-| Render speed | Medium model, **13 to 20x realtime**: 33 to 57 s per lesson including encoding on this busy Mac. ryan-high runs at about 3x realtime, or 2 to 3 min per lesson. |
-| Audio sanity | -19.1 to -19.7 LUFS, true peak -1.2 dBFS or lower, **0 clipped samples** in every MP3. |
-| Accent | American, like the old contract default `ryan-high`. |
+| 1. Synthesize | The engine (GPU) speaks one segment with seed `base + segment + 100003 × attempt`. |
+| 2. Hear it back | `asr_worker.py` (faster-whisper `base.en`, CPU) transcribes that take while the engine starts the next segment. |
+| 3. Judge | `asr_check.judge_segment`: **fail** = silence, 5+ script words in a row not heard, 6+ extra words in a row, or over 30% different. **retry** = a blemish: a stray sound after the last word, a cut-off last word, 2+ words dropped or added, a short heading not heard exactly. |
+| 4. Retake | Anything but "ok" is taken again with a new seed, up to 3 tries. The best take is kept. |
+| 5. Second opinion | A segment that still fails is heard by `small.en`. If that passes, it is kept. |
+| 6. Publish or withhold | If it still fails, the whole page is withheld (`<key>.failed.json` says why) and the next voice in the registry reads that page. Blemishes never withhold a page; they are listed in the sidecar (`check.notes`). |
 
-Why John and not the other licence-clean voices:
+Sidecars record `check: { asr, wer, retakes, blemishes, notes? }`. `tts.py --retry-failed` tries
+withheld pages again with unused seeds. Piper cannot drop or repeat words and has no check.
 
-- **`en_US-ljspeech-medium`** had the best clean WER (1.60%). But Whisper heard **"theology" as "philology"** in 3 of 4 uses in the Theology lesson and 1 of 6 in a probe, which is a bad miss for a subject named Theology. Its MP3s also reach **+0.7 dBTP** and have 3 clipped samples.
-- **`en_US-kristin-medium`** (1.89%) turned **"law" into "lore"** in 4 of 7 uses in the history lesson and 2 of 5 in the probe. "Law" is a common word in history, theology and economics (the law of demand).
-- **`en_GB-cori-medium`** (1.81%) is effectively tied with John and was the only voice with a perfect probe. It is the **runner-up**. It lost only on the mild American-English preference, and it is faster-paced (142 vs 129 words per minute).
-- **`en_US-norman-medium`** (2.16%) was the weakest US voice. Whisper heard Aquinas as "Aquarius", lawgiver as "wargiver", proton as "protein" and Hammurabi as "Henry Warby".
-- **High models** (`libritts-high`, `cori-high`, `ljspeech-high`) are about as intelligible as the mediums. They render 6 to 8x slower, though, which is the same cost as ryan-high.
+## Text normalisation (profile 2)
 
-John's known weaknesses:
+Phonon reads plain words well and guesses at everything else, so profile-2 voices are sent words only.
+`tts.spell_numbers` spells every number (ordinals, decades, years, decimals, money, thousands,
+letter-digit codes such as G3P, p53, COVID-19). Phonon's own word rewrites are **off**
+(`"rewrites": "none"`), because they read 1054 as "1 thousand 54" and turn "the Sun." into "the Sunday"
+(44 places in this library). Profile 1 is frozen: John's recordings hash its exact output.
+`RESPELL` in `tts.py` is the place for pronunciation respellings once a mispronunciation is confirmed
+by ear; it is empty today.
 
-- **Slow pace.** At `LENGTH_SCALE 1.15` he speaks about 129 words per minute, where ljspeech gives 134, cori 142 and lessac 159. A 1,000-word lesson runs about 7.8 min, against 6.3 min with lessac. The longest lesson so far (1,097 words) is about 8.5 min, so every lesson still fits the 10-minute page rule. Listeners can also speed up playback in the player.
-- **Mispronounces "cuneiform"** ("coniform", 4 of 4 times).
-- **Nobody has listened to it yet.** Whisper measures intelligibility, not how pleasant a voice sounds. Daniel should play the side-by-side samples listed under "Listen" below before the site switches over.
+## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 
-## Status of the John render (started 2026-10-02 15:11:32)
+| Part | Licence | Evidence |
+|---|---|---|
+| Phonon 31m weights, tokenizer, voices | Apache-2.0 | Model card: "The weights, tokenizer and voices in this repository are released under Apache 2.0, which allows commercial use"; the repo's LICENSE file is the Apache 2.0 text; voice catalogue card `license: apache-2.0` (https://huggingface.co/gradium/phonon-31m-en, https://huggingface.co/gradium/phonon-voices) |
+| `ptts` runtime | MIT OR Apache-2.0 | PyPI `license_expression`; LICENSE-MIT and LICENSE-APACHE in https://github.com/gradium-ai/xn-ptts |
+| faster-whisper, Whisper `base.en` / `small.en` (the listener) | MIT | Used locally as a tool; no audio leaves the machine |
+| John (Piper) | Voice public domain; Piper runtime GPL-3.0-or-later (a separate tool) | Archived VOICE record and NOTICE |
 
-| Item | Value |
-|---|---|
-| PID | **70097** (`tts.py`), with Piper worker child **70115** |
-| Lessons queued | 151, every lesson in `BUILD/work/content` at start time. Lessons written later are picked up by re-running the command. |
-| Output | `~/Downloads/subject-mastery-build/audio-en_US-john-medium/<lesson key>.mp3` + `.json` sidecar (`"voice": "piper:en_US-john-medium"`) |
-| Log | `~/Downloads/subject-mastery-build/logs-voice/render-en_US-john-medium.out`, plus `logs-voice/tts-YYYYMMDD.log` |
-| Speed | The first 10 lessons took 6 min 52 s, an average of 41 s each (33 to 57 s), so the ETA is **about 17:00** on 2026-10-02. It runs slower while the builder's own `tts.py` is running. |
-| First 3 checked | l01: 471 s for 1,033 words (132 wpm), -19.3 LUFS. l02: 472 s for 1,071 words (136 wpm), -19.3 LUFS. l03: 419 s for 956 words (137 wpm), -19.2 LUFS. True peak -1.2 to -1.3 dBFS, 0 clipped samples. Sidecar voice `piper:en_US-john-medium`. Whisper spot-check of l02: raw WER 5.42%, **normalised 1.68%**. Its real errors were "concert" heard as "concept" and "negative" as "an additive"; the rest were spelling variants such as forgo/forego. |
+**Never use the Phonon 40m models**: they are CC BY-NC 4.0. `phonon_worker.py` refuses them.
 
-**Resume or continue the render.** `tts.py` skips every lesson whose MP3 and sidecar already match the text and voice, so the same command resumes after a stop and also picks up new lessons:
+Honest gaps: Gradium does not say who the catalogue voices are or what the model was trained on, and
+Phonon builds on Kyutai's Pocket TTS, whose own paper lists some non-commercial training corpora. The
+licence grant is explicit and unconditional; the provenance is undocumented, as it is for every small
+open model surveyed. The model card asks that listeners be told speech is synthetic: the About page and
+every voice credit say narration is AI-generated. This is a reading of the licence texts, not legal advice.
+
+## How to render
 
 ```sh
-B=~/Downloads/subject-mastery-build; V=en_US-john-medium
-cd $B && SM_CONTENT_DIR=$B/work/content SM_AUDIO_DIR=$B/audio-$V SM_TMP_DIR=$B/tmp-$V \
-  SM_VOICES_DIR=$B/voices SM_LOGS_DIR=$B/logs-voice \
-  nohup nice -n 10 python3 -B $B/voice-pipeline/tts.py --voice $V > $B/logs-voice/render-$V.out 2>&1 &
+# once: a small environment for the engine (kept outside the repo and outside any synced folder)
+uv venv --python 3.12 $SM_BUILD/venvs/ptts && uv pip install --python $SM_BUILD/venvs/ptts/bin/python ptts==0.8.0 numpy
+# the listener needs faster-whisper in the Python that runs tts.py (or set SM_ASR_PYTHON)
+
+export SM_BUILD=<workspace> SM_AUDIO_ROOT=<audio masters> SM_CONTENT_DIR=<repo>/content HF_HOME=$SM_BUILD/hf
+python3 -B pipeline/tts.py voices                      # the registry and how many recordings each voice has
+python3 -B pipeline/tts.py --voice hadley economics    # one subject; finished pages are skipped
+python3 -B pipeline/voice_compare.py --out <dir> --voices hadley,trevor <lesson key> ...   # measure voices
+python3 -B pipeline/voice_compare.py --out <dir> --mos --report
 ```
 
-`voice-pipeline/` is a local copy of `pipeline/`, so a Drive stall can't hang the run. Refresh it first with
-`cp "<repo>/pipeline/"*.py $B/voice-pipeline/` (use `timeout 60` on Drive reads). If the builder has changed `tts.py`'s
-normalisation rules since, the refreshed copy re-renders only the lessons whose speakable text changed. This is the same
-rule `build.py` uses to call audio "fresh".
-
-## How to switch voices
-
-**One command renders a whole library in any voice** (`SM_VOICES_DIR` was added to `tts.py` on 2026-10-02):
-
-```sh
-SM_VOICES_DIR=~/Downloads/subject-mastery-build/voices python3 -B pipeline/tts.py --voice en_US-john-medium
-```
-
-Add `SM_AUDIO_DIR=…` to keep it apart from the current audio, as the render above does. Leave `SM_VOICES_DIR` unset for the
-voices installed with VanaVoice (`en_GB-cori-medium`, `en_US-ryan-high`, `en_US-lessac-medium` and others).
-
-**Make John the site's voice.** Do this once the content builder has stopped, because it renders with `DEFAULT_VOICE`:
-
-1. Point `build.py` at the John audio: `SM_AUDIO_DIR=~/Downloads/subject-mastery-build/audio-en_US-john-medium python3 -B pipeline/build.py`.
-   `build.py` reads the voice from each sidecar, so no code change is needed. While the builder still owns `BUILD/dist`, add
-   `SM_DIST_DIR=…` to keep the outputs apart.
-2. The public defaults in `pipeline/tts.py` now set `DEFAULT_VOICE = "en_US-john-medium"` and make `VOICES` fall back to
-   `~/Downloads/subject-mastery-build/voices` (VanaVoice is read-only, so the file can't go there). Update the "Voice" line in
-   `pipeline/README.md` and the example `"voice"` in `docs/CONTRACT.md`.
-3. Credit the voice on the About page: "Narration: Piper TTS (MIT), voice 'John' by Bryce Beattie, trained on public-domain
-   LibriVox recordings."
-
-**Getting the voice files.** They live outside the repo and are not committed:
-
-```sh
-cd ~/Downloads/subject-mastery-build/voices
-for e in onnx onnx.json; do curl -L -o en_US-john-medium.$e \
-  https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/john/medium/en_US-john-medium.$e; done
-shasum -a 256 en_US-john-medium.onnx   # 789c6c875726e627ddee93d51d8727859abe9c091c3d141591f4b83c2072e988
-```
-
-## Licences (each read from the MODEL_CARD on 2026-10-02)
-
-Fetched with `curl https://huggingface.co/rhasspy/piper-voices/raw/main/en/<locale>/<name>/<quality>/MODEL_CARD`. Copies are in
-`~/Downloads/subject-mastery-build/voices/model-cards/`. The piper-voices repo itself is MIT (its README metadata). Bryce
-Beattie's page (https://brycebeattie.com/files/tts/) lists PD for LJSpeech, Cori, Kristin, John, Bryce and Norman and says:
-"Feel free to use these for any legal and ethical purpose." Downloaded `.onnx` SHA-256 values matched Hugging Face's LFS ids.
-
-**Tested (licence-clean, plus ryan-high and lessac as references):**
-
-| Voice | Training per MODEL_CARD | Dataset licence | Commercial use? | MODEL_CARD |
-|---|---|---|---|---|
-| **en_US-john-medium** (US M) | Fine-tuned from Kristin (PD, from scratch); 12.5 h LibriVox | public domain | **Yes** | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD) |
-| en_US-kristin-medium (US F) | From scratch; 11.5 h LibriVox | public domain | Yes | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/kristin/medium/MODEL_CARD) |
-| en_US-norman-medium (US M) | From scratch; 15.5 h LibriVox | public domain | Yes | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/norman/medium/MODEL_CARD) |
-| en_US-ljspeech-medium / -high (US F) | From scratch; LJ Speech | public domain | Yes | [medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD), [high](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD) |
-| en_US-libritts-high (904 speakers; default speaker 0 = `p3922` tested) | From scratch; LibriTTS train-clean-360 | CC BY 4.0 | Yes, with attribution | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/libritts/high/MODEL_CARD) |
-| en_GB-cori-medium / -high (GB F) | From scratch; 24 h LibriVox | public domain | Yes | [medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD), [high](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/high/MODEL_CARD) |
-| en_US-ryan-high (reference) | From scratch; RyanSpeech | CC BY-NC-SA 4.0 | **No**, noncommercial only | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ryan/high/MODEL_CARD) |
-| en_US-lessac-medium (reference, what the builder renders with now) | From scratch; Blizzard 2013 lessac | [research-only licence](https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html) | **No** | [card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/lessac/medium/MODEL_CARD) |
-
-**Excluded without testing:**
-
-| Voices | Reason (from MODEL_CARD) |
+| Setting | Meaning |
 |---|---|
-| alan-medium, alba, aru, jenny_dioco, northern_english_male, semaine, vctk (en_GB); amy-medium, arctic, hfc_female, hfc_male, joe, kusal, l2arctic, libritts_r, mike, reza_ibrahim, sam, ryan-medium (en_US) | "Finetuned from U.S. English lessac voice". They inherit lessac's research-only data, even where their own data is CC0 (joe, mike) or CC BY (alba, vctk). **ryan-medium is also lessac-based**, unlike ryan-high. |
-| alan-low, southern_english_female-low (en_GB); amy-low, danny-low, kathleen-low (en_US) | "Finetuned from U.S. English Ryan voice (low quality)", which inherits RyanSpeech's NC-SA. These are also low quality at 16 kHz. |
-| ryan-low | RyanSpeech, CC BY-NC-SA. Low quality. |
-| bryce-medium | PD own-voice data, but "finetuned … from an unreleased voice", whose training data can't be checked. |
+| `SM_AUDIO_ROOT` | Masters: `<root>/<voice id>/<lesson key>.mp3` + `.json`. Keep it on a local disk; Google Drive stalls reads for minutes while it syncs (seen twice on 2026-11-29/30). Mirror to Drive afterwards. |
+| `SM_PHONON_PYTHON`, `SM_PHONON_DEVICE` | Engine Python (default `$SM_BUILD/venvs/ptts/bin/python`) and `metal` or `cpu`. Metal with f32 weights ran 14.7x realtime here; CPU needs `"quant": "q8"` (12.8x). Two Metal processes at once are no faster than one. |
+| `SM_ASR_PYTHON` | Python with faster-whisper (default: the one running `tts.py`). 4 threads is fastest on an M1 (8 is three times slower). |
+| `SM_YIELD_TO` | A regex of program names; while one runs (a game), the render waits. |
+| `HF_HOME` | Where the model, voices and Whisper models are downloaded (about 0.7 GB). |
 
-The Piper runtime (VanaVoice's piper-tts 1.7.0, `License: GPL-3.0-or-later`, from OHF-Voice/piper1-gpl) and its espeak-ng
-phonemizer are GPL. That licence covers the program, not the audio it produces. The open question about our
-`piper_worker.py` importing the `piper` module is tracked in `HANDOFF.md` ("Open decisions") and `NOTICE` item 1. Whichever
-voice is chosen, that question stays the same. `NOTICE` item 2 now credits John.
+Measured cost on this Mac: about 55 seconds a page while other work was running, so about 15 hours a
+voice for 995 pages. The time is the engine's; the listener and the encoder run beside it.
 
-## Measurements
+## Add or change a voice
 
-**Method.** `pipeline/voice_compare.py` renders through `tts.py`'s own code: the same `speech_segments`,
-`LENGTH_SCALE 1.15` and pauses, and the same `loudnorm I=-19:TP=-1.5` 40 kbps MP3 encode. It sends each MP3 to Groq's free
-`whisper-large-v3`, and measures loudness and true peak with `ffmpeg ebur128` and clipping as full-scale samples in the MP3.
-Only one Piper process of ours ran at a time, under `nice -n 10`. Results, MP3s and transcripts are in
-`~/Downloads/subject-mastery-build/voice-compare-2026-10-02/`.
+1. Add it to `pipeline/voices.json` as `"status": "candidate"` (never published) and measure it with
+   `voice_compare.py` on the five lessons above. The eight Phonon voices tried are still listed there.
+2. To publish, set `"status": "active"` and place it where it belongs in the order. `minSubjectCoverage`
+   (0.95 for Hadley and Trevor) holds a voice back from a subject until it has read nearly all of it, so
+   listeners never get a patchwork of voices inside one subject.
+3. Voice ids are permanent once published. Anything audible goes in `settings` (it changes the
+   freshness hash and so re-renders); device, threads and seed go in `runtime`.
 
-- **WER raw** is `tts.py compare`'s formula. It counts Whisper's spelling choices as errors: "19th" against "nineteenth", "$20"
-  against "twenty dollars", "St." against "Saint", "N A D H" against "NADH". Whisper also always drops "percent" after a number.
-- **WER normalised** evens those spellings out and sets aside whole sentences Whisper skipped. Full-file Whisper dropped a
-  21-word sentence from Norman's theology render; transcribing that 60 s slice alone showed the audio was fine. The same
-  happened once for Cori, with 30 words in biology. Normalised WER is the fairer voice comparison. It is computed the same
-  way for every voice: `voice_compare.py --report`.
-- **x realtime** is noisy. The builder's own Piper, its LLM runs and a game were running at the same time. All medium models
-  are the same size (63.5 MB, 63,531,379 bytes each) and run at the same speed: 11 to 21x realtime in most runs. The low
-  readings were cori-medium at 3.6 to 11.7x and one Norman run at 4.2x; they happened while other heavy work was running (the
-  builder's `tts.py` was confirmed running during cori-medium's round-1 renders). In the short probe, run back to back, every
-  medium voice scored 12.7 to 17.1x. All high models run at 2.2 to 3.6x.
+## Other pathways considered
 
-**Round 1: the two lessons of the earlier A/B** (`economics/m01/l01-scarcity-and-the-economic-way-of-thinking`, then
-`biblical-studies/m01/l02-general-and-special-revelation`). These are the current texts, so the numbers differ from the
-morning A/B, which used older text and a faster pace.
-
-| Voice | Licence | WER raw (econ · theo) | WER norm. (econ · theo) | Mean norm. | Words/min | x realtime | LUFS | Max true peak dBFS | Clipped MP3 samples |
-|---|---|---|---|---|---|---|---|---|---|
-| en_US-lessac-medium (ref) | research-only | 0.87 · 2.71 | 0.29 · 1.31 | **0.80** | 159 | 10.8–14.4 | -19.7 · -19.8 | -1.5 | 0 |
-| en_US-ryan-high (ref) | NC | 2.32 · 2.31 | 0.97 · 0.71 | 0.84 | 160 | 2.9–3.0 | -19.3 · -19.4 | -1.9 | 0 |
-| en_US-ljspeech-medium | PD | 1.65 · 3.01 | 0.58 · 1.41 | 0.99 | 137 | 19.8–20.5 | -19.5 · -19.3 | **+0.1** | 0 |
-| en_US-ljspeech-high | PD | 1.55 · 3.11 | 0.48 · 1.61 | 1.04 | 139 | 2.6–3.3 | -19.4 · -19.3 | **+0.4** | **1** |
-| en_US-libritts-high | CC BY | 1.45 · 2.71 | 0.87 · 1.31 | 1.09 | 157 | 2.4–3.6 | -19.8 · -19.7 | -1.0 | 0 |
-| en_GB-cori-high | PD | 1.16 · 2.81 | 0.68 · 1.51 | 1.09 | 148 | 2.2–2.3 | -19.3 · -19.4 | -1.9 | 0 |
-| en_GB-cori-medium | PD | 1.65 · 2.81 | 0.97 · 1.41 | 1.19 | 147 | 8.7–11.7 | -19.3 · -19.2 | -2.0 | 0 |
-| en_US-kristin-medium | PD | 1.65 · 3.51 | 0.77 · 2.02 | 1.40 | 141 | 19.9–21.1 | -19.4 · -19.6 | -1.0 | 0 |
-| **en_US-john-medium** | PD | 1.84 · 2.91 | 1.45 · 1.41 | 1.43 | 134 | 19.8–20.2 | -19.5 · -19.4 | -1.5 | 0 |
-| en_US-norman-medium | PD | 1.45 · 7.33 | 0.77 · 2.50 | 1.64 | 154 | 19.8–21.4 | -19.5 · -19.5 | -1.3 | 0 |
-
-**Round 2: the medium finalists plus ryan-high on two more subjects.** These were `biology/m03/l02-glycolysis-and-citric-acid-cycle`
-(technical terms) and `world-history/m02/l01-mesopotamia` (names). The ranking above was too close to call on two lessons.
-
-| Voice | WER norm. (bio · hist) | **Mean norm. WER, all 4 lessons** | Words/min, all 4 | Max true peak, all 4 | Clipped MP3 samples, all 4 | Recurring miss (Whisper heard) |
-|---|---|---|---|---|---|---|
-| en_US-ryan-high (ref, NC) | 1.26 · 1.54 | **1.12** | 154 | -1.9 | 0 | none |
-| en_US-ljspeech-medium | 2.52 · 1.89 | 1.60 | 134 | **+0.7** | **3** | theology → "philology" (3/4 in lesson) |
-| en_GB-cori-medium | 2.84 · 2.01 | 1.81 | 142 | -2.0 | 0 | none systematic |
-| **en_US-john-medium** | 1.60 · 2.84 | **1.82** | 129 | -1.2 | 0 | cuneiform → "coniform" (2/2) |
-| en_US-kristin-medium | 2.40 · 2.36 | 1.89 | 137 | -0.8 | 0 | law → "lore" (4/7) |
-| en_US-norman-medium | 2.52 · 2.84 | 2.16 | 147 | -1.0 | 0 | many one-off misses |
-
-**Probe of subject words** (`voice-compare-2026-10-02/probe/probe-domain-words.md`, 131 words: theology ×6, law ×5,
-cuneiform ×2, carbon ×3 and more). Normalised misses:
-
-| Voice | Misses |
+| Option | Verdict (2026-11-29) |
 |---|---|
-| en_GB-cori-medium | none |
-| en_US-ljspeech-medium | "theology" heard as "philology" (1 of 6); "the" as "this" |
-| en_US-kristin-medium | "law" heard as "lore" (2 of 5) |
-| en_US-john-medium | "cuneiform" heard as "coniform" (2 of 2); "and" as "in" |
-| en_US-norman-medium | "Hammurabi" heard as "Henry Warby" |
-| en_US-ryan-high | "the study of God" heard as "this a event" |
-
-Errors every voice shares come from espeak-ng phonemes or Whisper's vocabulary, so they don't help choose a voice:
-
-- KJV archaic words: "sheweth", "handywork", "shew".
-- "noetic", "ceteris paribus", "Ur-Nammu", "Eshnunna" and "stele".
-- Fixing these needs a pronunciation lexicon in `tts.py normalise()`, not a different voice.
-
-**Raw Piper WAVs** from every voice contain some full-scale samples (9 to 74 per lesson), meaning Piper's float output went
-past 1.0 before int16 conversion. loudnorm then lowers the level, so the MP3s are clean except ljspeech's.
-
-## Listen (side by side, same text)
-
-`~/Downloads/subject-mastery-build/voice-compare-2026-10-02/<voice>/<lesson>.mp3`. Start with
-`theology-l02-general-and-special-revelation.mp3` for `en_US-john-medium`, `en_GB-cori-medium`, `en_US-kristin-medium`,
-`en_US-ljspeech-medium` and `en_US-ryan-high`.
-
-## Pathways and open items
-
-1. **Human listening test** (Daniel) of John against Cori. If John sounds worse, switch to `en_GB-cori-medium`. It is just as
-   licence-clean, is installed in VanaVoice already, and needs no `SM_VOICES_DIR`.
-2. **Per-voice pace.** `LENGTH_SCALE` is global (1.15, tuned for lessac). John would be about 150 wpm near 1.0. Changing it
-   changes every audio hash, so do it only when the builder is not rendering. It could be a `{voice: length_scale}` map.
-3. **Pronunciation lexicon** for words every voice gets wrong, plus John's "cuneiform": add respellings in `normalise()`.
-4. **True peak.** loudnorm's single pass lets some voices exceed -1.5 dBTP (ljspeech up to +0.7). A two-pass loudnorm or an
-   `alimiter` after it would fix that for any voice.
-5. **Disk.** The candidate models in `~/Downloads/subject-mastery-build/voices/` take 591 MB. All but `en_US-john-medium.*`
-   can be deleted once the choice is final; they can be downloaded again and their SHA-256 values are listed above.
-6. **Re-run the comparison** for a new candidate. About 14,000 audio-seconds went through Groq's free Whisper in about
-   1.5 hours on 2026-10-02 with no HTTP 429; `voice_compare.py` waits and retries if one comes:
-
-   ```sh
-   B=~/Downloads/subject-mastery-build; O=$B/voice-compare-2026-10-02
-   SM_TMP_DIR=$B/tmp-voice nice -n 10 python3 -B pipeline/voice_compare.py --out $O --voices <voice> $O/lessons/*.md
-   python3 -B pipeline/voice_compare.py --out $O --report $O/lessons/*.md
-   ```
+| Kokoro-82M v1.0 (Apache-2.0) through mlx-audio | The safest against skipped words (not autoregressive) and the best documented. Lower human-preference score than Phonon (Speech Arena Elo 1061 against 1108), best male voices graded C+ by its author, a StyleTTS2 disclosure condition, and voice provenance tied to commercial presets. The fallback if Phonon disappoints by ear. Install: `uv pip install mlx-audio==0.6.8 "misaki[en]==0.9.4"` plus the spaCy `en_core_web_sm` wheel; not `kokoro-onnx` (near realtime only on an M1). |
+| Supertonic 3 | Archived upstream; OpenRAIL-M requires a machine-generated notice; speed on an M1 uncertain. |
+| KittenTTS 2 Mini | Apache-2.0 but two weeks old, no independent evaluation, undisclosed Kokoro-like lineage. |
+| Kyutai Pocket TTS | Not usable: its paper lists non-commercial training data. |
+| Chatterbox, NeuTTS, Qwen3-TTS, VibeVoice, Orpheus, Dia, Zonos, F5-TTS and others | Too slow or too large for an 8 GB M1, or non-commercial. |
+| Cloud voices | Every clearly better one costs more than the 50 USD approval line for about 6 million characters: OpenAI tts-1 about 90, Inworld 90 to 150, Google Chirp 3 HD about 150, ElevenLabs 240 to 480 (prices as fetched 2026-11-29; output terms not reviewed). Daniel decides. |
+| A human listening pass | Still the missing step. Samples of all eight Phonon voices and John on the same five lessons are in the build workspace under `voice-compare/<voice>/`. |

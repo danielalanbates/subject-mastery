@@ -1,0 +1,394 @@
+{
+  "id": "astronomy",
+  "title": "Astronomy",
+  "tagline": "The sky, the solar system, stars, galaxies and the history of the universe.",
+  "description": "A complete introductory astronomy path at college level, made for listening and using algebra only. It starts with the sky and its motions, the history of astronomy, gravity and light, then tours the solar system planet by planet and the Sun, and follows the stars from their birth to their deaths as white dwarfs, neutron stars and black holes. It ends with the Milky Way, other galaxies, the big bang and the search for life in the universe, with every number spoken in words and every image and diagram described aloud.",
+  "category": "Natural Sciences",
+  "color": "#2b3a8c",
+  "modules": [
+    {
+      "id": "m01-sky-and-celestial-motions",
+      "title": "The Sky and Celestial Motions",
+      "summary": "Learners will understand the scale of the universe, how the sky appears to turn each day and shift through the year, why seasons happen, and how the Moon's phases, eclipses and calendars follow from these motions.",
+      "lessons": [
+        {
+          "id": "l01-science-and-the-scale-of-the-universe",
+          "title": "Science and the Scale of the Universe",
+          "summary": "Learners will understand the sizes and distances from Earth out to the observable universe, why a light-year is a distance and not a time, and how astronomers test ideas against observation."
+        },
+        {
+          "id": "l02-celestial-sphere-and-constellations",
+          "title": "The Celestial Sphere and Constellations",
+          "summary": "Learners will understand constellations as eighty-eight official regions of the sky, how Earth's rotation makes the sky turn around the celestial poles, why some stars never set from a given latitude, and how right ascension and declination locate objects like latitude and longitude."
+        },
+        {
+          "id": "l03-earths-tilt-and-the-seasons",
+          "title": "Earth's Tilt and the Seasons",
+          "summary": "Learners will understand the Sun's yearly path along the ecliptic, the solstices and equinoxes, and why the tilt of Earth's axis, not its distance from the Sun, causes the seasons, which are reversed in the Southern Hemisphere."
+        },
+        {
+          "id": "l04-phases-of-the-moon-and-eclipses",
+          "title": "Phases of the Moon and Eclipses",
+          "summary": "Learners will understand how the Moon's phases come from how much of its sunlit half we see, that the same side always faces Earth while the far side is not always dark, and why solar and lunar eclipses happen only when the Sun, Earth and Moon line up where the Moon's tilted orbit crosses Earth's."
+        },
+        {
+          "id": "l05-keeping-time-and-calendars",
+          "title": "Keeping Time and Calendars",
+          "summary": "Learners will understand the difference between solar and sidereal days, how time zones work, and how lunar, lunisolar and solar calendars, including the Julian and Gregorian calendars and their leap years, fit days, months and years together."
+        }
+      ]
+    },
+    {
+      "id": "m02-history-of-astronomy",
+      "title": "The History of Astronomy",
+      "summary": "Learners will understand how sky watchers across many cultures, from ancient Babylon to Galileo, built and tested models of the heavens, leading to the Sun-centered solar system and Kepler's laws.",
+      "lessons": [
+        {
+          "id": "l01-ancient-sky-watchers-and-early-cosmology",
+          "title": "Ancient Sky Watchers and Early Cosmology",
+          "summary": "Learners will understand how Babylonian, Egyptian, Chinese and Maya observers kept careful sky records for calendars, farming and ritual, and how early pictures of the cosmos and astrology grew up alongside that record keeping."
+        },
+        {
+          "id": "l02-greek-astronomy-and-the-earth-centered-model",
+          "title": "Greek Astronomy and the Earth-Centered Model",
+          "summary": "Learners will understand how Greek thinkers showed that the Earth is round, how Eratosthenes estimated its size, why Aristarchus's early Sun-centered idea was set aside, and how Hipparchus and Ptolemy built an Earth-centered model with epicycles to explain the planets' backward loops."
+        },
+        {
+          "id": "l03-medieval-astronomy-across-global-cultures",
+          "title": "Medieval Astronomy Across Global Cultures",
+          "summary": "Learners will understand how astronomers in the Islamic world, India, China and Europe preserved and improved ancient knowledge with observatories, instruments such as the astrolabe, star catalogs and new mathematics, and why the idea that medieval Europeans thought the Earth was flat is a later myth."
+        },
+        {
+          "id": "l04-copernicus-and-the-sun-centered-model",
+          "title": "Copernicus and the Sun-Centered Model",
+          "summary": "Learners will understand how Copernicus's Sun-centered model explained the planets' backward loops as an effect of Earth's own motion, fixed the order and relative distances of the planets, and why it was not widely accepted at first."
+        },
+        {
+          "id": "l05-tycho-brahe-and-keplers-laws",
+          "title": "Tycho Brahe and Kepler's Laws",
+          "summary": "Learners will understand how Tycho Brahe's precise naked-eye observations let Johannes Kepler discover that planets move in ellipses, sweep out equal areas in equal times, and take longer to orbit the farther they are from the Sun."
+        },
+        {
+          "id": "l06-galileo-and-the-telescope",
+          "title": "Galileo and the Telescope",
+          "summary": "Learners will understand what Galileo's telescope revealed about the Moon, Jupiter's moons, the phases of Venus, sunspots and the Milky Way, and how scientific, theological, political and personal causes combined in his trial."
+        }
+      ]
+    },
+    {
+      "id": "m03-gravity-and-orbits",
+      "title": "Gravity and Orbits",
+      "summary": "Learners will understand how Newton's laws and universal gravitation explain orbits and tides and let astronomers weigh distant bodies, and how Einstein's general relativity describes gravity as curved spacetime.",
+      "lessons": [
+        {
+          "id": "l01-newtons-laws-and-universal-gravitation",
+          "title": "Newton's Laws and Universal Gravitation",
+          "summary": "Learners will understand Newton's three laws of motion, how the pull of gravity grows with mass and weakens with the square of distance, and the difference between mass and weight."
+        },
+        {
+          "id": "l02-orbits-escape-velocity-and-weighing-worlds",
+          "title": "Orbits, Escape Velocity and Weighing Worlds",
+          "summary": "Learners will understand an orbit as continuous falling around a body, why astronauts float, what escape velocity is, and how Newton's version of Kepler's third law lets astronomers calculate the masses of the Sun and planets."
+        },
+        {
+          "id": "l03-tides-and-tidal-locking",
+          "title": "Tides and Tidal Locking",
+          "summary": "Learners will understand how the difference in the Moon's and Sun's pull across Earth raises two tidal bulges, why spring and neap tides occur, and how tidal forces slow a moon's spin until it keeps one face toward its planet."
+        },
+        {
+          "id": "l04-general-relativity-and-curved-spacetime",
+          "title": "General Relativity and Curved Spacetime",
+          "summary": "Learners will understand Einstein's picture of gravity as curved spacetime and its tested predictions, including starlight bending around the Sun, the slow shift of Mercury's orbit and clocks running slower in stronger gravity."
+        }
+      ]
+    },
+    {
+      "id": "m04-light-and-telescopes",
+      "title": "Light and Telescopes",
+      "summary": "Learners will understand how light carries information about the temperature, composition and motion of distant objects, and how telescopes on the ground and in space collect it across the electromagnetic spectrum.",
+      "lessons": [
+        {
+          "id": "l01-light-and-the-electromagnetic-spectrum",
+          "title": "Light and the Electromagnetic Spectrum",
+          "summary": "Learners will understand light as both a wave and a stream of particles called photons, how wavelength, frequency and energy are related, and the bands of the spectrum from radio waves to gamma rays."
+        },
+        {
+          "id": "l02-temperature-and-thermal-radiation",
+          "title": "Temperature and Thermal Radiation",
+          "summary": "Learners will understand how every warm object glows with a continuous spectrum whose peak shifts to bluer colors and whose total output rises steeply as its temperature increases."
+        },
+        {
+          "id": "l03-spectral-lines-and-atomic-energy-levels",
+          "title": "Spectral Lines and Atomic Energy Levels",
+          "summary": "Learners will understand how electrons jumping between energy levels in atoms make bright emission lines and dark absorption lines, and how these fingerprints reveal what distant objects are made of."
+        },
+        {
+          "id": "l04-doppler-effect-in-astronomy",
+          "title": "The Doppler Effect in Astronomy",
+          "summary": "Learners will understand how motion toward or away from us shifts spectral lines to bluer or redder wavelengths, and how the size of that shift measures speed along the line of sight."
+        },
+        {
+          "id": "l05-telescopes-on-the-ground-and-in-space",
+          "title": "Telescopes on the Ground and in Space",
+          "summary": "Learners will understand how a telescope's light-collecting area and resolution set what it can see, how adaptive optics corrects atmospheric blurring, and why radio waves can be studied from the ground while most infrared, ultraviolet, X-ray and gamma-ray light must be observed from space."
+        }
+      ]
+    },
+    {
+      "id": "m05-inner-solar-system",
+      "title": "The Inner Solar System",
+      "summary": "Learners will understand the layout of the solar system and how Earth, the Moon, Mercury, Venus and Mars compare in structure, atmosphere and geologic history.",
+      "lessons": [
+        {
+          "id": "l01-tour-of-the-solar-system",
+          "title": "Tour of the Solar System",
+          "summary": "Learners will understand the solar system's members and true scale, the difference between rocky and giant planets, and how comparing worlds shows that size controls geologic activity and crater counts date surfaces."
+        },
+        {
+          "id": "l02-earth-as-a-planet",
+          "title": "Earth as a Planet",
+          "summary": "Learners will understand Earth's layered interior, plate tectonics, magnetic field and atmosphere, and how the greenhouse effect and living things shape its surface environment."
+        },
+        {
+          "id": "l03-moon-and-its-origin",
+          "title": "The Moon and Its Origin",
+          "summary": "Learners will understand the Moon's dark lava plains and bright cratered highlands, how Apollo rock samples and crater counts date its surface, and the evidence that it formed from debris of a giant impact on the young Earth."
+        },
+        {
+          "id": "l04-mercury-and-venus",
+          "title": "Mercury and Venus",
+          "summary": "Learners will understand Mercury's large iron core, cratered surface and extreme temperature swings, and how a runaway greenhouse effect made Venus the hottest planet even though its clouds reflect most sunlight."
+        },
+        {
+          "id": "l05-mars-and-the-search-for-water",
+          "title": "Mars and the Search for Water",
+          "summary": "Learners will understand Mars's giant volcanoes and canyons, the evidence from orbiters and rovers that liquid water once flowed on its surface, and where water ice remains today."
+        }
+      ]
+    },
+    {
+      "id": "m06-outer-solar-system-and-small-worlds",
+      "title": "The Outer Solar System and Small Worlds",
+      "summary": "Learners will understand the giant planets with their rings and moons, and the dwarf planets, comets and asteroids left over from the solar system's formation.",
+      "lessons": [
+        {
+          "id": "l01-jupiter-and-saturn",
+          "title": "Jupiter and Saturn",
+          "summary": "Learners will understand the hydrogen and helium makeup, banded clouds and storms, internal heat and strong magnetic fields of Jupiter and Saturn, and why rings like Saturn's exist close to a giant planet."
+        },
+        {
+          "id": "l02-uranus-and-neptune",
+          "title": "Uranus and Neptune",
+          "summary": "Learners will understand how the ice giants differ from Jupiter and Saturn in makeup and interior, why Uranus is tipped on its side, why their magnetic fields are so tilted, and how Neptune was found by mathematical prediction."
+        },
+        {
+          "id": "l03-active-moons-and-ocean-worlds",
+          "title": "Active Moons and Ocean Worlds",
+          "summary": "Learners will understand how tidal heating powers Io's volcanoes and the hidden oceans of Europa and Enceladus, and what makes Ganymede, Titan and Triton distinctive worlds."
+        },
+        {
+          "id": "l04-pluto-the-kuiper-belt-and-comets",
+          "title": "Pluto, the Kuiper Belt and Comets",
+          "summary": "Learners will understand Pluto and the icy Kuiper belt beyond Neptune, why a 2006 vote on the definition of a planet made Pluto a dwarf planet and why some scientists still dispute it, and how comets from the Kuiper belt and the distant Oort cloud grow comas and tails near the Sun."
+        },
+        {
+          "id": "l05-asteroids-meteors-and-meteorites",
+          "title": "Asteroids, Meteors and Meteorites",
+          "summary": "Learners will understand the asteroid belt and near-Earth asteroids, how the impact hazard is tracked, why meteor showers come from comet dust, and how meteorites preserve material from the solar system's birth about four and a half billion years ago."
+        }
+      ]
+    },
+    {
+      "id": "m07-sun-our-star",
+      "title": "The Sun, Our Star",
+      "summary": "Learners will understand the Sun's layers and magnetic activity, how nuclear fusion in its core powers it, and how neutrinos and solar vibrations let astronomers probe its hidden interior.",
+      "lessons": [
+        {
+          "id": "l01-suns-layers-and-atmosphere",
+          "title": "The Sun's Layers and Atmosphere",
+          "summary": "Learners will understand the Sun's interior zones and its visible surface, chromosphere and corona of over a million kelvins, and how the corona streams outward as the solar wind."
+        },
+        {
+          "id": "l02-sunspots-the-solar-cycle-and-space-weather",
+          "title": "Sunspots, the Solar Cycle and Space Weather",
+          "summary": "Learners will understand how the Sun's magnetic field produces sunspots, flares and coronal mass ejections in a cycle of about eleven years, and how that activity causes auroras and space weather that can disrupt technology on Earth."
+        },
+        {
+          "id": "l03-nuclear-fusion-in-the-suns-core",
+          "title": "Nuclear Fusion in the Sun's Core",
+          "summary": "Learners will understand how the proton-proton chain fuses hydrogen into helium and turns a small fraction of mass into energy, and how a balance between gravity and pressure keeps the Sun stable while that energy works its way out."
+        },
+        {
+          "id": "l04-solar-neutrinos-and-helioseismology",
+          "title": "Solar Neutrinos and Helioseismology",
+          "summary": "Learners will understand how neutrino detectors confirmed that fusion powers the core and resolved the solar neutrino problem, and how measuring the Sun's vibrations maps its interior."
+        }
+      ]
+    },
+    {
+      "id": "m08-measuring-the-stars",
+      "title": "Measuring the Stars",
+      "summary": "Learners will understand how astronomers find the brightness, distance, temperature, composition, mass and size of stars and organize them on the Hertzsprung-Russell diagram.",
+      "lessons": [
+        {
+          "id": "l01-brightness-and-the-magnitude-scale",
+          "title": "Brightness and the Magnitude Scale",
+          "summary": "Learners will understand the backward-running magnitude scale, the difference between how bright a star looks and how much light it truly gives off, and how distance dims starlight by the inverse-square law."
+        },
+        {
+          "id": "l02-parallax-and-stellar-distances",
+          "title": "Parallax and Stellar Distances",
+          "summary": "Learners will understand how the small yearly shift of nearby stars against distant ones gives their distances, and how parsecs and light-years are defined and compared."
+        },
+        {
+          "id": "l03-stellar-spectra-and-spectral-classes",
+          "title": "Stellar Spectra and Spectral Classes",
+          "summary": "Learners will understand how a star's color and spectral lines reveal its surface temperature, how stars are sorted into spectral classes from hottest to coolest, and how Annie Jump Cannon and Cecilia Payne showed what the classes mean and that stars are mostly hydrogen and helium."
+        },
+        {
+          "id": "l04-binary-stars-and-stellar-masses",
+          "title": "Binary Stars and Stellar Masses",
+          "summary": "Learners will understand how visual, spectroscopic and eclipsing binary stars reveal stellar masses and diameters, and how mass sets the luminosity of a main-sequence star."
+        },
+        {
+          "id": "l05-hertzsprung-russell-diagram",
+          "title": "The Hertzsprung-Russell Diagram",
+          "summary": "Learners will understand how plotting true brightness against surface temperature separates main-sequence stars, giants, supergiants and white dwarfs, and what each region tells us about a star's size and stage of life."
+        }
+      ]
+    },
+    {
+      "id": "m09-star-birth-and-planetary-systems",
+      "title": "Star Birth and Planetary Systems",
+      "summary": "Learners will understand how stars and planets form from the gas and dust between the stars, and how astronomers find and study planets orbiting other stars.",
+      "lessons": [
+        {
+          "id": "l01-interstellar-medium",
+          "title": "The Interstellar Medium",
+          "summary": "Learners will understand the gas and dust between the stars, how dust dims and reddens starlight, how glowing and dark nebulae arise, and why cold molecular clouds are where stars are born."
+        },
+        {
+          "id": "l02-how-stars-are-born",
+          "title": "How Stars Are Born",
+          "summary": "Learners will understand how dense cores in molecular clouds collapse into spinning protostars with disks and jets, how a young star settles onto the main sequence, and why objects too small to fuse hydrogen become brown dwarfs."
+        },
+        {
+          "id": "l03-how-the-solar-system-formed",
+          "title": "How the Solar System Formed",
+          "summary": "Learners will understand how a spinning disk of gas and dust became the planets, why rocky planets formed near the Sun and giant planets beyond the frost line, and how meteorite ages and disks seen around young stars support this picture."
+        },
+        {
+          "id": "l04-how-astronomers-find-exoplanets",
+          "title": "How Astronomers Find Exoplanets",
+          "summary": "Learners will understand how the transit and radial velocity methods detect planets from dips in starlight and stellar wobbles, and how direct imaging and gravitational microlensing find planets those methods miss."
+        },
+        {
+          "id": "l05-what-exoplanet-surveys-have-found",
+          "title": "What Exoplanet Surveys Have Found",
+          "summary": "Learners will understand what the thousands of known exoplanets reveal, from hot Jupiters to the common super-Earths and mini-Neptunes, how their atmospheres are studied, and how our solar system compares."
+        }
+      ]
+    },
+    {
+      "id": "m10-lives-and-deaths-of-stars",
+      "title": "The Lives and Deaths of Stars",
+      "summary": "Learners will understand how a star's mass sets its life story, from the main sequence through the giant stages to its end as a white dwarf, neutron star or black hole, and how stars forge the chemical elements.",
+      "lessons": [
+        {
+          "id": "l01-stellar-mass-and-main-sequence-lifetimes",
+          "title": "Stellar Mass and Main Sequence Lifetimes",
+          "summary": "Learners will understand why a star spends most of its life fusing hydrogen in its core, and why more massive stars use up their fuel far faster and live far shorter lives."
+        },
+        {
+          "id": "l02-red-giants-and-star-clusters",
+          "title": "Red Giants and Star Clusters",
+          "summary": "Learners will understand how a star swells into a red giant and begins fusing helium after its core hydrogen runs out, and how the Hertzsprung-Russell diagrams of star clusters test these models and reveal the clusters' ages."
+        },
+        {
+          "id": "l03-planetary-nebulae-and-white-dwarfs",
+          "title": "Planetary Nebulae and White Dwarfs",
+          "summary": "Learners will understand how Sun-like stars shed their outer layers as planetary nebulae and leave behind white dwarfs, Earth-sized remnants held up by tightly packed electrons, with a maximum mass of about one point four solar masses."
+        },
+        {
+          "id": "l04-supernovae-and-the-origin-of-the-elements",
+          "title": "Supernovae and the Origin of the Elements",
+          "summary": "Learners will understand how massive stars build heavier elements up to iron, why their cores then collapse and explode, how white dwarf supernovae differ, and how these explosions and neutron star mergers spread the elements that make planets and people."
+        },
+        {
+          "id": "l05-neutron-stars-and-pulsars",
+          "title": "Neutron Stars and Pulsars",
+          "summary": "Learners will understand neutron stars as city-sized collapsed stellar cores, how Jocelyn Bell Burnell's discovery of pulsars revealed them, and why they spin rapidly and sweep beams of radiation like lighthouses."
+        },
+        {
+          "id": "l06-black-holes-and-gravitational-waves",
+          "title": "Black Holes and Gravitational Waves",
+          "summary": "Learners will understand what an event horizon is, why black holes do not suck in everything around them, how X-ray binary stars reveal stellar black holes, and how gravitational wave detectors have recorded black holes and neutron stars merging since 2015."
+        }
+      ]
+    },
+    {
+      "id": "m11-milky-way-and-other-galaxies",
+      "title": "The Milky Way and Other Galaxies",
+      "summary": "Learners will understand the structure of our galaxy and its central black hole, the evidence for dark matter, the types and groupings of galaxies, how galaxy distances are measured, and how quasars reveal galaxies evolving.",
+      "lessons": [
+        {
+          "id": "l01-structure-of-the-milky-way-galaxy",
+          "title": "Structure of the Milky Way Galaxy",
+          "summary": "Learners will understand the Milky Way's disk, spiral arms, central bulge and halo, how astronomers mapped it despite obscuring dust, and that the Sun lies in the disk about twenty-six thousand light-years from the center."
+        },
+        {
+          "id": "l02-galactic-center-and-dark-matter",
+          "title": "The Galactic Center and Dark Matter",
+          "summary": "Learners will understand how stars orbiting the Milky Way's center reveal a black hole of about four million solar masses, and how rotation speeds that stay high far from the center show that unseen dark matter outweighs the visible stars and gas."
+        },
+        {
+          "id": "l03-galaxy-types-groups-and-clusters",
+          "title": "Galaxy Types, Groups and Clusters",
+          "summary": "Learners will understand how galaxies are classified as spiral, barred spiral, elliptical, lenticular or irregular, and how they gather into groups like our Local Group, rich clusters and a vast cosmic web of filaments and voids."
+        },
+        {
+          "id": "l04-standard-candles-and-hubbles-law",
+          "title": "Standard Candles and Hubble's Law",
+          "summary": "Learners will understand how Henrietta Leavitt's Cepheid variable stars and white dwarf supernovae serve as standard candles for measuring galaxy distances, and how Georges Lemaitre and Edwin Hubble found that more distant galaxies are moving away faster."
+        },
+        {
+          "id": "l05-quasars-and-how-galaxies-evolve",
+          "title": "Quasars and How Galaxies Evolve",
+          "summary": "Learners will understand how active galaxies and quasars are powered by matter falling toward supermassive black holes, and how looking far out in space, and so back in time, shows galaxies growing through collisions and mergers."
+        }
+      ]
+    },
+    {
+      "id": "m12-cosmology-and-life-in-the-universe",
+      "title": "Cosmology and Life in the Universe",
+      "summary": "Learners will understand the evidence that the universe is expanding from a hot, dense beginning, what dark energy and the open questions of cosmology are, and how scientists search for life beyond Earth.",
+      "lessons": [
+        {
+          "id": "l01-expanding-universe-and-the-big-bang",
+          "title": "The Expanding Universe and the Big Bang",
+          "summary": "Learners will understand why the redshifts of distant galaxies mean that space itself is expanding with no center, and how running that expansion backward points to a hot, dense beginning about 13.8 billion years ago."
+        },
+        {
+          "id": "l02-first-elements-and-the-microwave-background",
+          "title": "First Elements and the Microwave Background",
+          "summary": "Learners will understand how the amounts of hydrogen, helium and lithium made in the first few minutes and the faint cosmic microwave background released a few hundred thousand years later confirm the hot early universe, and how tiny ripples in that glow seeded later galaxies."
+        },
+        {
+          "id": "l03-dark-energy-and-the-universes-fate",
+          "title": "Dark Energy and the Universe's Fate",
+          "summary": "Learners will understand how distant white dwarf supernovae revealed that cosmic expansion is speeding up, what dark energy might be, how the universe's mix of ordinary matter, dark matter and dark energy is measured, and what this implies for its far future."
+        },
+        {
+          "id": "l04-open-questions-in-modern-cosmology",
+          "title": "Open Questions in Modern Cosmology",
+          "summary": "Learners will understand which questions remain open, including what dark matter and dark energy are, whether cosmic inflation happened, why measurements of the expansion rate disagree, and what observation can and cannot tell us about the very beginning."
+        },
+        {
+          "id": "l05-search-for-life-beyond-earth",
+          "title": "The Search for Life Beyond Earth",
+          "summary": "Learners will understand what life needs and where it might exist, from Mars and the icy moons to exoplanets in habitable zones, how scientists look for signs of life and of technology, and why no life beyond Earth has yet been confirmed."
+        }
+      ]
+    }
+  ]
+}

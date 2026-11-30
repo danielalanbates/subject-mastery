@@ -214,6 +214,28 @@ class JudgeTests(unittest.TestCase):
         a = asr_check.align(script, heard)
         self.assertEqual(a["errors"], 0, a["diffs"])
 
+    def test_mishearings_of_rare_words_are_not_blemishes(self):
+        j = asr_check.judge_segment
+        for script, heard in (("The Keynesian Perspective.", "the Kinesian perspective."),
+                              ("Oligopoly and Game Theory.", "Oliga Poly and Game Theory."),
+                              ("Protectionism and Tariffs.", "Protectionism and Terrace."),
+                              ("Firms raise revenue by increasing prices only when demand is inelastic.",
+                               "Firms raise revenue by increasing prices only when demand is an elastic."),
+                              ("Opportunity Cost.", "Opportunity Coast")):
+            self.assertEqual(j(script, heard)["verdict"], "ok", (script, heard))
+
+    def test_numbers_money_and_decades_match_however_the_listener_writes_them(self):
+        for script, heard in (("The product of our island economy is three million dollars.", "The product of our island economy is $3 million."),
+                              ("It has grown more slowly since the nineteen seventies.", "It has grown more slowly since the 1970s."),
+                              ("About four point four billion years and twenty-five percent.", "About 4.4 billion years and 25%."),
+                              ("In ten sixty-six and the sixteenth century.", "In 1066 and the 16th century.")):
+            a = asr_check.align(script, heard)
+            self.assertEqual((a["errors"], a["cut"], a["tail"]), (0, 0, 0), (script, a["diffs"]))
+        # as Whisper really wrote it: one stray "dollars" mid-sentence, and the ending still lines up
+        v = asr_check.judge_segment("Debt rises from one trillion dollars to one trillion fifty billion dollars.",
+                                    "Debt rises from $1 trillion to $1 trillion $50 billion.")
+        self.assertEqual((v["verdict"], v["errors"]), ("ok", 1))
+
     def test_spelled_acronyms_match_however_they_end(self):
         for script, heard in (("a molecule called D N A.", "a molecule called DNA."),
                               ("D N A and R N A carry it, says the C I A in the U S A today.", "DNA and RNA carry it, says the CIA in the USA today."),
@@ -254,7 +276,8 @@ class JudgeTests(unittest.TestCase):
         self.assertEqual(j("Key ideas.", "Key ideas ends.")["why"], "an extra sound was heard after the last word")
         self.assertEqual(j("Key ideas.", "Key ID is in")["verdict"], "retry")
         self.assertEqual(j("Every choice has a cost today.", "Every choice has a cost")["why"], "the last word was not heard")
-        self.assertEqual(j("Opportunity Cost.", "Opportunity Coast")["why"], "a short heading was not heard exactly")
+        self.assertEqual(j("Opportunity Cost.", "Opportunity Lost Again")["verdict"], "retry")
+        self.assertEqual(j("Scarcity and Choice.", "Banana and voice")["why"], "a short heading was not heard clearly")
         self.assertEqual(j(LONG, LONG.replace("larger than the", "larger"))["why"], "2 script words in a row were not heard")
         self.assertEqual(j(LONG, LONG.replace("larger", "really much larger"))["verdict"], "retry")
         self.assertEqual(j(LONG, LONG.replace("value", "volume"))["verdict"], "ok", "one misheard word mid-sentence is not a blemish")

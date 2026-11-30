@@ -1,7 +1,5 @@
 # Jupiter and Saturn
 
-Jupiter and Saturn.
-
 Imagine standing on a world so massive that gravity would pin you to the ground with crushing force, yet that world has no solid surface to stand upon. Beyond the rocky inner planets we discussed last time, past the dry red expanses of Mars, our solar system enters a completely different realm. Here, the two largest planets, Jupiter and Saturn, dwarf everything around them except the Sun itself. Together, they hold most of the planetary mass in our solar system, operating not as solid spheres of rock and metal, but as immense fluid giants held together by their own colossal gravity.
 
 If you plunged deep into Jupiter or Saturn, you would not find dirt or stone beneath your feet. Instead, you would descend through increasingly dense layers of gas. Both planets are composed almost entirely of hydrogen and helium, the two lightest elements in the universe, matching the primordial composition of the Sun itself. As you sink deeper, the crushing atmospheric pressure forces the gaseous hydrogen into a dense liquid state. Farther down still, under immense pressure, the liquid hydrogen becomes metallic, a strange state of matter where electrons flow freely just as they do inside a copper wire. This sea of liquid metallic hydrogen is the engine behind their most extraordinary invisible features.

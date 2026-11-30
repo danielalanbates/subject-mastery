@@ -33,6 +33,7 @@ import subprocess
 import sys
 import time
 import uuid
+import wave
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -375,6 +376,8 @@ class Worker:
             self.p.wait(timeout=30)
         except Exception:  # noqa: BLE001
             self.p.kill()
+        finally:
+            self.p.stdout.close()
 
 
 class Listener:
@@ -414,6 +417,8 @@ class Listener:
             self.p.wait(timeout=30)
         except Exception:  # noqa: BLE001
             self.p.kill()
+        finally:
+            self.p.stdout.close()
 
 
 def spans_of(segs, report):
@@ -529,107 +534,241 @@ def run(args):
         f"free disk {free_gb():.1f} GB")
     if not todo:
         return
-    check = cfg.get("check") or {}
-    attempts_max = max(1, int(check.get("attempts", 3))) if check.get("asr") else 1
-    worker = Worker(cfg)
-    listener = Listener(check["asr"], int(check.get("threads", 4))) if check.get("asr") else None
-    seed0 = base_seed(cfg)
-    queue = collections.deque((item, 0) for item in todo)   # (lesson, attempts so far)
-    pending = None    # a rendered page whose audio check is still running
-    done = failed = retried = 0
+    ctx = {"cfg": cfg, "tag": tag, "enc": enc, "todo": todo, "prior": item_retries, "done": 0}
     t_run = time.time()
+    if (cfg.get("check") or {}).get("asr"):
+        failed, retakes = render_checked(ctx)
+        tail = f", {retakes} segment retake(s), {failed} page(s) failed the audio check"
+    else:
+        failed = render_plain(ctx)
+        tail = f", {failed} failed" if failed else ""
+    log(f"tts end: rendered {ctx['done']}{tail} in {(time.time() - t_run) / 60:.0f} min; free disk {free_gb():.1f} GB")
 
-    def publish(item, wav, raw, seed, qa, attempt, t0):
-        nonlocal done
-        key, segs, sha, mp3, side, album, text = item
-        os.makedirs(os.path.dirname(mp3), exist_ok=True)
-        encode(wav, mp3, re.sub(r"^#\s+", "", text.splitlines()[0]).strip(), album, enc)
-        dur = duration(mp3)
-        if not 0 < dur <= 600:   # the ten-minute page rule holds for every voice
-            log(f"  WARNING {key}: {dur:.0f}s is outside the ten-minute page rule; build.py will refuse it")
-        words = len(re.findall(r"[A-Za-z0-9']+", " ".join(s for s, _ in segs)))
-        sidecar = {"key": key, "durationSec": round(dur, 2), "voice": tag, "voiceId": cfg["id"],
-                   "textSha256": sha, "words": words, "bytes": os.path.getsize(mp3),
-                   "rendered": time.strftime("%Y-%m-%d %H:%M:%S")}
-        if qa:
-            sidecar.update(seed=seed, attempts=attempt + 1,
-                           check={"asr": check["asr"], "wer": qa["wer"], "worstSegmentWer": qa["worstSegmentWer"]})
-        with open(side, "w") as f:
-            json.dump(sidecar, f, indent=1)
-        failed_note = side[:-5] + ".failed.json"
-        if os.path.exists(failed_note):
-            os.remove(failed_note)
-        done += 1
-        heard = f", heard back {qa['wer']}% off" + (f" on try {attempt + 1}" if attempt else "") if qa else ""
-        log(f"  {key}: {dur:.0f}s audio ({raw:.0f}s raw) {os.path.getsize(mp3) / 1e6:.2f} MB "
-            f"in {time.time() - t0:.0f}s{heard} [{done}/{len(todo)}]")
+
+def publish(ctx, item, wav, raw, t0, extra=None, heard=""):
+    """Encode a finished page WAV, write its sidecar, and clear any earlier failure note."""
+    key, segs, sha, mp3, side, album, text = item
+    cfg = ctx["cfg"]
+    os.makedirs(os.path.dirname(mp3), exist_ok=True)
+    encode(wav, mp3, re.sub(r"^#\s+", "", text.splitlines()[0]).strip(), album, ctx["enc"])
+    dur = duration(mp3)
+    if not 0 < dur <= 600:   # the ten-minute page rule holds for every voice
+        log(f"  WARNING {key}: {dur:.0f}s is outside the ten-minute page rule; build.py will refuse it")
+    words = len(re.findall(r"[A-Za-z0-9']+", " ".join(s for s, _ in segs)))
+    sidecar = {"key": key, "durationSec": round(dur, 2), "voice": ctx["tag"], "voiceId": cfg["id"],
+               "textSha256": sha, "words": words, "bytes": os.path.getsize(mp3),
+               "rendered": time.strftime("%Y-%m-%d %H:%M:%S")}
+    sidecar.update(extra or {})
+    with open(side, "w") as f:
+        json.dump(sidecar, f, indent=1)
+    note = side[:-5] + ".failed.json"
+    if os.path.exists(note):
+        os.remove(note)
+    ctx["done"] += 1
+    log(f"  {key}: {dur:.0f}s audio ({raw:.0f}s raw) {os.path.getsize(mp3) / 1e6:.2f} MB "
+        f"in {time.time() - t0:.0f}s{heard} [{ctx['done']}/{len(ctx['todo'])}]")
+
+
+def render_plain(ctx):
+    """One job per page, no audio check: for engines that cannot drop or repeat words (Piper)."""
+    worker = Worker(ctx["cfg"])
+    failed = 0
+    try:
+        for item in ctx["todo"]:
+            if free_gb() < MIN_FREE_GB + 0.5:
+                log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
+                break
+            t0 = time.time()
+            wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
+            try:
+                raw, _report = worker.render(item[1], wav)
+                publish(ctx, item, wav, raw, t0)
+            except RuntimeError as e:
+                failed += 1
+                log(f"  FAILED {item[0]}: the engine could not render it ({e})")
+            finally:
+                if os.path.exists(wav):
+                    os.remove(wav)
+    finally:
+        worker.close()
+    return failed
+
+
+def render_checked(ctx):
+    """Segment by segment, each take heard back before it is used (voices with `check.asr`).
+
+    The engine synthesizes one segment at a time. While it works on the next one, the listener
+    (CPU) transcribes the last, and asr_check.judge_segment gives a verdict: "ok" keeps the take,
+    "retry" or "fail" asks for another take with a new seed, up to `check.attempts`; the best take
+    is kept. A segment that still fails gets a second opinion from a larger model when
+    `check.second` names one. If it fails that too, the page is not published and a
+    <key>.failed.json note records why. Pages overlap in the pipeline, so the engine never waits
+    for the listener at a page boundary.
+    """
+    cfg, todo, prior = ctx["cfg"], ctx["todo"], ctx["prior"]
+    check = cfg["check"]
+    attempts_max = max(1, int(check.get("attempts", 3)))
+    worker = Worker(cfg)
+    listener = Listener(check["asr"], int(check.get("threads", 4)))
+    second = None                       # a larger model, started only if a segment needs a second opinion
+    seed0 = base_seed(cfg)
+    lessons = iter(enumerate(todo))
+    state = {}                          # lesson index -> its segments' best takes so far
+    fresh = collections.deque()         # (lesson, segment, attempt) not yet tried
+    again = collections.deque()         # retakes, served first
+    pending = None                      # the take the listener is hearing now
+    stats = {"failed": 0, "retakes": 0, "stopped": False}
+
+    def drop(paths):
+        for p in paths:
+            if p and os.path.exists(p):
+                os.remove(p)
+
+    def start_lesson():
+        if stats["stopped"]:
+            return False
+        if free_gb() < MIN_FREE_GB + 0.5:
+            log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
+            stats["stopped"] = True
+            return False
+        try:
+            li, item = next(lessons)
+        except StopIteration:
+            stats["stopped"] = True
+            return False
+        n = len(item[1])
+        state[li] = {"item": item, "best": [None] * n, "open": n, "t0": time.time(), "retakes": 0, "dead": False}
+        fresh.extend((li, si, 0) for si in range(n))
+        return True
+
+    def take():
+        while True:
+            if again:
+                task = again.popleft()
+            elif fresh or start_lesson():
+                task = fresh.popleft()
+            else:
+                return None
+            if not state[task[0]]["dead"]:
+                return task
+
+    def give_up(li, why, si=None, heard=""):
+        st = state[li]
+        st["dead"] = True
+        stats["failed"] += 1
+        key, segs, sha, _mp3, side, _album, _text = st["item"]
+        drop(b["wav"] for b in st["best"] if b)
+        os.makedirs(os.path.dirname(side), exist_ok=True)
+        with open(side[:-5] + ".failed.json", "w") as f:
+            json.dump({"key": key, "voice": ctx["tag"], "textSha256": sha, "attempts": prior.get(key, 0) + attempts_max,
+                       "segment": si, "why": why, "script": segs[si][0][:300] if si is not None else "",
+                       "heard": heard[:300], "when": time.strftime("%Y-%m-%d %H:%M:%S")}, f, indent=1)
+        log(f"  FAILED {key}: not published ({why}" + (f", segment {si + 1} of {len(segs)}" if si is not None else "") + ")")
+
+    def synth(task):
+        li, si, attempt = task
+        st = state[li]
+        text = st["item"][1][si][0]
+        wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
+        seed = seed0 + si + 100003 * (attempt + prior.get(st["item"][0], 0))
+        try:
+            seconds, _report = worker.render([[text, 0]], wav, seed)
+        except RuntimeError as e:
+            drop([wav])
+            give_up(li, f"the engine could not render it: {e}", si)
+            return None
+        return (li, si, attempt, wav, seconds)
+
+    def finish(li):
+        st = state[li]
+        item = st["item"]
+        page = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
+        frames = rate = 0
+        try:
+            with wave.open(page, "wb") as out:
+                for (_text, pause), part in zip(item[1], st["best"]):
+                    with wave.open(part["wav"], "rb") as w:
+                        if not rate:
+                            rate = w.getframerate()
+                            out.setnchannels(1)
+                            out.setsampwidth(2)
+                            out.setframerate(rate)
+                        out.writeframes(w.readframes(w.getnframes()))
+                        frames += w.getnframes()
+                    n = int(rate * float(pause))
+                    out.writeframes(bytes(n * 2))
+                    frames += n
+            summary = asr_check.page_summary(st["best"])
+            extra = {"seed": seed0, "check": {"asr": check["asr"], "wer": summary["wer"], "retakes": st["retakes"],
+                                              "blemishes": summary["blemishes"]}}
+            heard = f", heard back {summary['wer']}% off" + (f", {st['retakes']} retake(s)" if st["retakes"] else "") \
+                + (f", {summary['blemishes']} blemish(es) kept" if summary["blemishes"] else "")
+            publish(ctx, item, page, frames / max(1, rate), st["t0"], extra, heard)
+        finally:
+            drop([page] + [b["wav"] for b in st["best"] if b])
+            st["best"] = []
 
     def settle(p):
-        """Finish a page whose audio check has come back: publish it, queue another try, or give up."""
-        nonlocal failed, retried
-        item, attempt, wav, raw, report, seed, t0 = p
-        try:
-            qa = asr_check.judge(item[1], listener.collect())
-            if qa["status"] == "ok":
-                publish(item, wav, raw, seed, qa, attempt, t0)
-            elif attempt + 1 < attempts_max:
-                retried += 1
-                log(f"  retry {item[0]} (try {attempt + 1} failed the audio check: {qa['issues'][0]['why']})")
-                queue.appendleft((item, attempt + 1))
-            else:
-                failed += 1
-                side = item[4]
-                os.makedirs(os.path.dirname(side), exist_ok=True)
-                with open(side[:-5] + ".failed.json", "w") as f:
-                    json.dump({"key": item[0], "voice": tag, "textSha256": item[2], "attempts": attempt + 1,
-                               "wer": qa["wer"], "issues": qa["issues"][:6],
-                               "when": time.strftime("%Y-%m-%d %H:%M:%S")}, f, indent=1)
-                log(f"  FAILED {item[0]}: not published after {attempt + 1} tries ({qa['issues'][0]['why']})")
-        finally:
-            if os.path.exists(wav):
-                os.remove(wav)
+        nonlocal second
+        li, si, attempt, wav, seconds = p
+        st = state[li]
+        heard = listener.collect()[0]
+        if st["dead"]:
+            drop([wav])
+            return
+        text = st["item"][1][si][0]
+        v = dict(asr_check.judge_segment(text, heard), wav=wav, seconds=seconds, heard=heard)
+        best = st["best"][si]
+        if best is None or asr_check.rank(v) < asr_check.rank(best):
+            if best:
+                drop([best["wav"]])
+            st["best"][si] = best = v
+        else:
+            drop([wav])
+        if v["verdict"] != "ok" and attempt + 1 < attempts_max:
+            st["retakes"] += 1
+            stats["retakes"] += 1
+            again.append((li, si, attempt + 1))
+            return
+        if best["verdict"] == "fail" and check.get("second"):
+            if second is None:
+                second = Listener(check["second"], int(check.get("threads", 4)))
+            second.submit(best["wav"], [(0, best["seconds"])])
+            heard2 = second.collect()[0]
+            v2 = asr_check.judge_segment(text, heard2)
+            if v2["verdict"] != "fail":
+                log(f"  {st['item'][0]} segment {si + 1}: passed on a second listen ({check['second']})")
+                best.update(v2, heard=heard2)
+        if best["verdict"] == "fail":
+            give_up(li, best["why"], si, best["heard"])
+            return
+        st["open"] -= 1
+        if st["open"] == 0:
+            try:
+                finish(li)
+            except (RuntimeError, subprocess.SubprocessError, OSError) as e:
+                give_up(li, f"could not encode it: {e}")
 
     try:
-        while queue or pending:
-            current = None
-            if queue:
-                if free_gb() < MIN_FREE_GB + 0.5:
-                    log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
-                    queue.clear()
-                else:
-                    item, attempt = queue.popleft()
-                    t0 = time.time()
-                    wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
-                    seed = seed0 + 100003 * (attempt + item_retries.get(item[0], 0))
-                    try:
-                        raw, report = worker.render(item[1], wav, seed if listener else None)
-                        current = (item, attempt, wav, raw, report, seed, t0)
-                    except RuntimeError as e:
-                        failed += 1
-                        log(f"  FAILED {item[0]}: the engine could not render it ({e})")
-                        if os.path.exists(wav):
-                            os.remove(wav)
+        while True:
+            task = take()
+            current = synth(task) if task else None
             if pending:
                 settle(pending)
                 pending = None
             if current:
-                item, attempt, wav, raw, report, seed, t0 = current
-                if listener and report:
-                    listener.submit(wav, spans_of(item[1], report))
-                    pending = current
-                else:
-                    try:
-                        publish(item, wav, raw, seed, None, attempt, t0)
-                    finally:
-                        if os.path.exists(wav):
-                            os.remove(wav)
+                listener.submit(current[3], [(0, current[4])])
+                pending = current
+            if not task and not pending and not again and not fresh and stats["stopped"]:
+                break
     finally:
         worker.close()
-        if listener:
-            listener.close()
-    took = time.time() - t_run
-    log(f"tts end: rendered {done}" + (f", {retried} retried, {failed} failed the audio check" if listener or failed else "")
-        + f" in {took / 60:.0f} min; free disk {free_gb():.1f} GB")
+        listener.close()
+        if second:
+            second.close()
+        for st in state.values():
+            drop(b["wav"] for b in st["best"] if b)
+    return stats["failed"], stats["retakes"]
 
 
 # ---------------------------------------------------------------- speech-recognition helpers (voice_compare.py)

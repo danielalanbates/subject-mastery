@@ -214,6 +214,14 @@ class JudgeTests(unittest.TestCase):
         a = asr_check.align(script, heard)
         self.assertEqual(a["errors"], 0, a["diffs"])
 
+    def test_spelled_acronyms_match_however_they_end(self):
+        for script, heard in (("a molecule called D N A.", "a molecule called DNA."),
+                              ("D N A and R N A carry it, says the C I A in the U S A today.", "DNA and RNA carry it, says the CIA in the USA today."),
+                              ("A T P is a molecule and I am a person.", "ATP is a molecule and I am a person.")):
+            a = asr_check.align(script, heard)
+            self.assertEqual((a["errors"], a["cut"]), (0, 0), (script, a["diffs"]))
+        self.assertEqual(asr_check.judge_segment("the structure of D N A.", "the structure of DNA.")["verdict"], "ok")
+
     def test_a_skip_a_repeat_and_a_garble_each_fail_the_page(self):
         seg = [(LONG, 0.5)]
         self.assertEqual(asr_check.judge(seg, [LONG])["status"], "ok")

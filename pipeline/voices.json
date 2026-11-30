@@ -1,48 +1,20 @@
 {
   "version": 1,
-  "about": "Narration voice registry (docs/CONTRACT.md v4, docs/VOICE.md). Order is the default preference: a page's default narration is the first voice in this list that has a current recording of it. status: active = rendered and published; legacy = published where recordings exist, no longer rendered for new pages; candidate = benchmark only, never published. Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org",
+  "about": "Narration voice registry (docs/CONTRACT.md v4, docs/VOICE.md). Order is the default preference: a page's default narration is the first voice in this list that has a current recording of it. status: active = rendered and published; legacy = published where recordings exist, no longer rendered for new pages; candidate = benchmark only, never published. minSubjectCoverage: a voice's recordings of a subject are published only once it has read at least that share of the subject's pages, so a voice arrives a whole subject at a time. Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org",
   "voices": [
-    {
-      "id": "john",
-      "engine": "piper",
-      "model": "en_US-john-medium",
-      "status": "active",
-      "name": "John",
-      "gender": "male",
-      "accent": "US English",
-      "style": "Steady, measured audiobook narrator",
-      "engineName": "Piper TTS",
-      "engineUrl": "https://github.com/OHF-Voice/piper1-gpl",
-      "engineLicence": "GPL-3.0-or-later",
-      "credit": "Voice by Bryce Beattie, trained on public-domain LibriVox audiobook recordings (fine-tuned from his Kristin voice)",
-      "licence": "public domain",
-      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
-      "sitePrefix": "audio/",
-      "hash": "v1",
-      "normaliser": 1,
-      "settings": {
-        "lengthScale": 1.15,
-        "sentenceSilence": 0.3
-      },
-      "encode": {
-        "sampleRate": 22050,
-        "bitrate": "40k",
-        "filter": "loudnorm=I=-19:TP=-1.5:LRA=11"
-      }
-    },
     {
       "id": "hadley",
       "engine": "phonon",
       "model": "31m-en-hadley",
-      "status": "candidate",
+      "status": "active",
       "name": "Hadley",
       "gender": "female",
       "accent": "US English",
-      "style": "Settled, even-toned and kind",
+      "style": "Settled, even-toned and warm",
       "engineName": "Phonon 31m",
       "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
       "engineLicence": "Apache-2.0",
-      "credit": "The Hadley voice from Gradium's Phonon voice catalogue.",
+      "credit": "The Hadley voice from Gradium's Phonon voice catalogue. Narration is AI-generated speech.",
       "licence": "Apache-2.0",
       "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
       "normaliser": 2,
@@ -61,7 +33,73 @@
       },
       "check": {
         "asr": "base.en",
+        "second": "small.en",
         "attempts": 3
+      },
+      "minSubjectCoverage": 0.95
+    },
+    {
+      "id": "trevor",
+      "engine": "phonon",
+      "model": "31m-en-trevor",
+      "status": "active",
+      "name": "Trevor",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Resonant, steady and clear",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Trevor voice from Gradium's Phonon voice catalogue. Narration is AI-generated speech.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Trevor",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en",
+        "rewrites": "none"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "second": "small.en",
+        "attempts": 3
+      },
+      "minSubjectCoverage": 0.95
+    },
+    {
+      "id": "john",
+      "engine": "piper",
+      "model": "en_US-john-medium",
+      "status": "legacy",
+      "name": "John",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Classic: steady and measured",
+      "engineName": "Piper TTS",
+      "engineUrl": "https://github.com/OHF-Voice/piper1-gpl",
+      "engineLicence": "GPL-3.0-or-later",
+      "credit": "Voice by Bryce Beattie, trained on public-domain LibriVox audiobook recordings (fine-tuned from his Kristin voice)",
+      "licence": "public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
+      "sitePrefix": "audio/",
+      "hash": "v1",
+      "normaliser": 1,
+      "settings": {
+        "lengthScale": 1.15,
+        "sentenceSilence": 0.3
+      },
+      "encode": {
+        "sampleRate": 22050,
+        "bitrate": "40k",
+        "filter": "loudnorm=I=-19:TP=-1.5:LRA=11"
       }
     },
     {
@@ -185,40 +223,6 @@
       "settings": {
         "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
         "voice": "Preston",
-        "quant": "f32",
-        "temperature": 0.3,
-        "lang": "en",
-        "rewrites": "none"
-      },
-      "runtime": {
-        "device": "metal",
-        "threads": 4,
-        "seed": 20261129
-      },
-      "check": {
-        "asr": "base.en",
-        "attempts": 3
-      }
-    },
-    {
-      "id": "trevor",
-      "engine": "phonon",
-      "model": "31m-en-trevor",
-      "status": "candidate",
-      "name": "Trevor",
-      "gender": "male",
-      "accent": "US English",
-      "style": "Buoyant over a resonant low core",
-      "engineName": "Phonon 31m",
-      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
-      "engineLicence": "Apache-2.0",
-      "credit": "The Trevor voice from Gradium's Phonon voice catalogue.",
-      "licence": "Apache-2.0",
-      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
-      "normaliser": 2,
-      "settings": {
-        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
-        "voice": "Trevor",
         "quant": "f32",
         "temperature": 0.3,
         "lang": "en",

@@ -52,6 +52,9 @@ LENGTH_SCALE = 1.15   # Piper John's pace, part of his v1 freshness hash; other 
 SENTENCE_SILENCE = 0.30
 PAUSE_TITLE, PAUSE_PARA, PAUSE_KEY_HEAD, PAUSE_BULLET, PAUSE_END = 1.0, 0.65, 0.6, 0.55, 1.0
 MIN_FREE_GB = 9.0
+# A courtesy for a shared machine: while a process matching this pgrep -f pattern runs (a game, a
+# video export), the render waits and checks again every minute. Empty = never wait.
+YIELD_TO = os.environ.get("SM_YIELD_TO", "")
 DEFAULT_ENCODE = {"sampleRate": 24000, "bitrate": "56k",
                   "filter": "loudnorm=I=-19:TP=-2.0:LRA=11,alimiter=limit=0.8:level=false"}
 VOICE_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -533,6 +536,18 @@ def free_gb():
     return shutil.disk_usage(os.path.expanduser("~")).free / 1e9
 
 
+def wait_while_busy():
+    """Block while a program named by SM_YIELD_TO is running."""
+    waited = False
+    while YIELD_TO and subprocess.run(["pgrep", "-f", YIELD_TO], capture_output=True).returncode == 0:
+        if not waited:
+            log(f"waiting: a program matching {YIELD_TO!r} is running")
+            waited = True
+        time.sleep(60)
+    if waited:
+        log("resuming")
+
+
 # ---------------------------------------------------------------- driver
 def lessons_in(subject_id, modules=None):
     with open(os.path.join(CONTENT, subject_id, "subject.json")) as f:
@@ -710,6 +725,7 @@ def render_checked(ctx):
             log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
             stats["stopped"] = True
             return False
+        wait_while_busy()
         try:
             li, item = next(lessons)
         except StopIteration:

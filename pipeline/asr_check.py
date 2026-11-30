@@ -14,7 +14,7 @@ is done by asr_worker.py.
 
 "fail" means the page must not be published with that take (a skip, a repeat, a garble, silence).
 "retry" is a blemish worth another take but not worth holding a page back for: an extra sound
-after the last word, a last word not heard, two words dropped, a short heading not heard exactly.
+after the last word, a last word not heard, two words dropped, a short heading not heard clearly.
 
 Spelling differences that are not voice errors are evened out first (canon): Whisper writes
 "19th", "66", "St." and "NADH" where the script says "nineteenth", "sixty six", "Saint" and
@@ -23,74 +23,30 @@ Spelling differences that are not voice errors are evened out first (canon): Whi
 import difflib
 import re
 
-ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
-        "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
-TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
-ORD = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth",
-       "twelve": "twelfth"}
-SAME = {"st": "saint", "dr": "doctor", "mr": "mister", "mrs": "missus", "vs": "versus", "ok": "okay",
-        "percent": "percent", "per": "per", "cent": "cent", "&": "and"}
-# Thresholds for judge(); tuned on Subject Mastery lessons (docs/VOICE.md, "Audio check").
+SAME = {"st": "saint", "dr": "doctor", "mr": "mister", "mrs": "missus", "vs": "versus", "ok": "okay"}
+# Thresholds for judge(); tuned on Subject Mastery lessons (docs/VOICE.md, "The audio check").
 MISSING_RUN = 5      # this many script words in a row with nothing heard: a skip or an early stop
 EXTRA_RUN = 6        # this many heard words in a row that are not in the script: a repeat or invention
 SEGMENT_WER = 30.0   # a segment of at least SEGMENT_MIN words this wrong is garbled
 SEGMENT_MIN = 12
 LESSON_WER = 8.0     # the whole page this wrong is not publishable, whatever the cause
 SMALL_RUN = 2        # this many words dropped or added in a row is worth another take (verdict "retry")
-SHORT_SEGMENT = 4    # a heading this short should be heard exactly
-
-
-def _two(n):
-    if n < 20:
-        return ONES[n]
-    t, o = divmod(n, 10)
-    return TENS[t] + (" " + ONES[o] if o else "")
-
-
-def _cardinal(n):
-    if n < 100:
-        return _two(n) or "zero"
-    if n < 1000:
-        return _two(n // 100) + " hundred" + (" " + _two(n % 100) if n % 100 else "")
-    if n < 1000000:
-        return _cardinal(n // 1000) + " thousand" + (" " + _cardinal(n % 1000) if n % 1000 else "")
-    return _cardinal(n // 1000000) + " million" + (" " + _cardinal(n % 1000000) if n % 1000000 else "")
-
-
-def _ordinal(n):
-    w = _two(n).split()
-    last = w[-1]
-    w[-1] = ORD.get(last) or (last[:-1] + "ieth" if last.endswith("y") else last + "th")
-    return " ".join(w)
-
-
-def _year(y):
-    if 2000 <= y <= 2009:
-        return "two thousand" + (" " + ONES[y - 2000] if y > 2000 else "")
-    hi, lo = divmod(y, 100)
-    if lo == 0:
-        return _two(hi) + " hundred"
-    if lo < 10:
-        return _two(hi) + " oh " + ONES[lo]
-    return _two(hi) + " " + _two(lo)
+SHORT_SEGMENT = 4    # a heading this short should be heard nearly letter for letter
+SOUNDS_ALIKE = 0.6   # letters in common (0 to 1) above which two word groups are one misheard word, not a skip
+HEADING_ALIKE = 0.75
 
 
 def canon(text):
-    """Word list with the spelling differences that are not voice errors evened out."""
-    text = re.sub(r"(?<=\d),(?=\d{3})", "", text.lower().replace("’", "'"))
-    text = re.sub(r"\$(\d+)", r"\1 dollars", text).replace("%", " percent ")
-    text = re.sub(r"(?<=[a-z])(?=\d)", " ", text)   # "fadh2" -> "fadh 2"
+    """Word list with the spelling differences that are not voice errors evened out. Both the script
+    and the transcript go through the profile-2 speech normaliser, so "$3 million", "the 1970s", "25%",
+    "19th" and "NADH" come out as the same words whichever side wrote them as digits or symbols."""
+    import tts   # here, not at the top: tts imports this module
+    text = tts.normalise(text.replace("’", "'"), 2).lower()
     out = []
-    for w in re.findall(r"[a-z0-9']+", text):
+    for w in re.findall(r"[a-z']+", text):
         w = w.replace("'", "")
-        m = re.fullmatch(r"(\d+)(st|nd|rd|th)?", w)
-        if m and m.group(2) and int(m.group(1)) < 100:
-            w = _ordinal(int(m.group(1)))
-        elif m and not m.group(2) and 1100 <= int(w) <= 2099:
-            w = _year(int(w))
-        elif m and not m.group(2) and int(w) < 1000000000:
-            w = _cardinal(int(w))
-        out.extend(SAME.get(x, x) for x in w.replace("-", " ").split())
+        if w:
+            out.append(SAME.get(w, w))
     # the script spells acronyms letter by letter ("N A D H", "B C E"); Whisper writes "NADH", "BCE"
     merged, in_run = [], False
     for i, w in enumerate(out):
@@ -106,6 +62,12 @@ def canon(text):
     return merged
 
 
+def alike(a_words, b_words):
+    """Share of letters two word groups have in common, in order (1.0 = the same letters)."""
+    a, b = "".join(a_words), "".join(b_words)
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() if a or b else 1.0
+
+
 def align(ref_text, hyp_text):
     """Compare one stretch of script with what was heard.
     -> {"words", "errors", "missing" (longest run of script words not heard), "extra" (longest run of
@@ -118,17 +80,21 @@ def align(ref_text, hyp_text):
         if op == "equal":
             continue
         errors += max(a2 - a1, b2 - b1)
-        if a2 == len(r) and r:   # at the very end of the script: extra words are a tail, lost ones a cut
-            tail = max(0, (b2 - b1) - (a2 - a1))
-            cut = max(0, (a2 - a1) - (b2 - b1))
+        diffs.append((op, " ".join(r[a1:a2]), " ".join(h[b1:b2])))
+        # The same sounds written as different words are a mishearing, not a skip or a repeat:
+        # "adenosine triphosphate" heard as "a denosane tripos fate", "inelastic" as "an elastic".
+        if op == "replace" and alike(r[a1:a2], h[b1:b2]) >= SOUNDS_ALIKE:
+            continue
         if op == "delete":
             missing = max(missing, a2 - a1)
         elif op == "insert":
             extra = max(extra, b2 - b1)
-        elif op == "replace":   # a replace that is mostly one-sided is a skip or a repeat with noise
+        else:   # a replace that is mostly one-sided is a skip or a repeat with noise
             missing = max(missing, (a2 - a1) - (b2 - b1))
             extra = max(extra, (b2 - b1) - (a2 - a1))
-        diffs.append((op, " ".join(r[a1:a2]), " ".join(h[b1:b2])))
+        if a2 == len(r) and r:   # at the very end: extra words are a tail (a stray sound), lost ones a cut
+            tail = max(0, (b2 - b1) - (a2 - a1))
+            cut = max(0, (a2 - a1) - (b2 - b1))
     return {"words": len(r), "errors": errors, "missing": missing, "extra": extra, "tail": tail, "cut": cut,
             "diffs": diffs}
 
@@ -155,8 +121,8 @@ def judge_segment(text, heard):
         verdict, why = "retry", f"{a['missing']} script words in a row were not heard"
     elif a["extra"] >= SMALL_RUN:
         verdict, why = "retry", f"{a['extra']} extra words in a row were heard"
-    elif words <= SHORT_SEGMENT and a["errors"]:
-        verdict, why = "retry", "a short heading was not heard exactly"
+    elif words <= SHORT_SEGMENT and a["errors"] and alike(canon(text), canon(heard or "")) < HEADING_ALIKE:
+        verdict, why = "retry", "a short heading was not heard clearly"
     return {"verdict": verdict, "why": why, "words": words, "errors": a["errors"], "wer": round(wer, 1)}
 
 

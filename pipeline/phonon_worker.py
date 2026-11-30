@@ -8,13 +8,16 @@ Apache-2.0; a Rust extension, no PyTorch). Run it with the Python of a small ven
 `ptts` and `numpy` (SM_PHONON_PYTHON; see docs/VOICE.md). tts.py starts exactly one of these
 per render and feeds it jobs, so the model is loaded once.
 
-    phonon_worker.py <model> <voice> <device> <quant> <threads> <temperature> <seed> <lang> [<cfg_coef>]
+    phonon_worker.py <model> <voice> <device> <quant> <threads> <temperature> <seed> <lang> [<cfg_coef> [<rewrites>]]
 
   model   hf://gradium/phonon-31m-en[@revision] or a local model folder (ONLY the 31m model:
           the 40m Phonon models are CC BY-NC and must never be used here)
   voice   a catalog voice name, e.g. Hadley
   device  metal | cpu      quant  f32 | q8 (q8 runs on the CPU only)
-  lang    en = also run the runtime's own number/currency rewrites after ours; none = skip them
+  lang    en (the runtime's own text clean-up for English)
+  rewrites  which of the runtime's word rewrites run: "none" (default here: tts.py's profile-2
+          normaliser has already spelled out every number, and the runtime's "abbreviations" rule
+          turns "the Sun." into "the Sunday"), "default", or a comma-separated list of rule names
 
 Protocol (stdin/stdout, one JSON object per line), the same as piper_worker.py:
   in : {"out": "/path/file.wav", "segments": [["text", pause_after_seconds], ...], "seed": 7}
@@ -39,11 +42,12 @@ def main():
     seed = int(sys.argv[7]) if len(sys.argv) > 7 else 20261129
     lang = sys.argv[8] if len(sys.argv) > 8 else "en"
     cfg = float(sys.argv[9]) if len(sys.argv) > 9 and sys.argv[9] not in ("", "none") else None
+    rewrites = sys.argv[10] if len(sys.argv) > 10 else "none"
     if "phonon-40m" in model:
         raise SystemExit("phonon-40m models are CC BY-NC: not allowed for Subject Mastery narration")
     ptts.set_num_threads(threads)
     tts = ptts.TTS(model, device=device, quant=quant, voice=voice, temperature=temperature, seed=seed,
-                   cfg_coef=cfg, lang=None if lang == "none" else lang)
+                   cfg_coef=cfg, lang=None if lang == "none" else lang, rewrites=rewrites)
     rate = tts.sample_rate
     tts.synth("Ready.", voice=voice, seed=seed)   # warm up, and fail now if the voice is missing
     sys.stdout.write(json.dumps({"ready": True, "sample_rate": rate, "device": tts.device, "quant": tts.quant}) + "\n")

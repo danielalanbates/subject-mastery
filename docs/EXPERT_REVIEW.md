@@ -53,6 +53,47 @@ Representative corrections:
 
 The rejected edits were judgment calls in which the original wording was acceptable. Examples: "trillions of operations" for a quadratic sort of a million items, and a Key ideas list that left out a topic without saying anything wrong.
 
+## 2026-11-29/30: Statistics, Philosophy, Astronomy, Anatomy & Physiology
+
+The same process ran on the four subjects drafted on 2026-11-25 (240 lessons), with Claude Fable 5.2
+as both reviewer and independent verifier. It ran two subjects at a time, never more than four agents at once.
+
+| Subject | Lessons | Proposed | Rejected | Corrected by verifier | Extra found by verifier | Applied |
+|---|---:|---:|---:|---:|---:|---:|
+| Statistics | 60 | 87 | 2 | 1 | 0 | 85 |
+| Philosophy | 60 | 64 | 0 | 1 | 0 | 64 |
+| Astronomy | 60 | 75 | 0 | 2 | 1 | 76 |
+| Anatomy & Physiology | 60 | 73 | 0 | 2 | 0 | 73 |
+| **All** | **240** | **299** | **2** | **6** | **1** | **298** |
+
+Applied edits by kind: 137 factual, 39 numeric, 3 quotation, 24 text-to-speech, 40 coherence, 51 clarity,
+4 contract. No lesson needed a rewrite, and every edit applied cleanly. Representative corrections:
+
+- **Statistics:**
+  - An expected-value sum that added to 1.5 where the text said 1.0 (a wrong probability in one term).
+  - A margin of error ten times too small for the bounds the lesson then stated.
+  - "p" with a typed circumflex, which no voice can read, became "p hat".
+- **Philosophy:**
+  - Space and time were filed under Kant's categories of the understanding. They are the forms of intuition.
+  - Sextus Empiricus was called the leader of a school he wrote about centuries later.
+  - The Confessions was dated to the early fifth century; it was written about 397 to 400.
+- **Astronomy:**
+  - A scale model that put the planets inside a gymnasium. With a seventy-centimeter Sun, Neptune is 2.3 kilometers away.
+  - Mercury's magnetic field was credited to Messenger. Mariner 10 found it in 1974.
+  - The astrolabe was called a medieval invention. It is Hellenistic.
+- **Anatomy & Physiology:**
+  - A stray Russian word in Cyrillic letters in the middle of a sentence.
+  - Palms "outward" in anatomical position; they face forward.
+  - The nucleolus described as unstained; it is dark-staining.
+
+The two rejected edits were roundings the verifier judged acceptable as spoken. The reviewers also
+reported two speech-normaliser faults, which were fixed at the source for the new voices rather than
+only worked around in the text (normaliser profile 2, docs/VOICE.md): "Let X" was read as "Let the
+Tenth", and digits were left for the engine to guess. The workflow journals are kept with the build logs
+(`logs/reviews/`).
+
+These four subjects stay planned until their narration is complete.
+
 ## Limits
 
 - The reviewers are AI models, not credentialed subject-matter experts. This review is far stronger than the free-model pass, but it is not peer review or accreditation. Corrections from readers are welcome at help@batesai.org or as GitHub issues.

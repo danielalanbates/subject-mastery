@@ -1,0 +1,28 @@
+# Percentiles, Box Plots, and z-Scores
+
+Imagine scoring eighty-five out of one hundred on an exam. Is that a strong result? If the average score was ninety-five, your eighty-five places you near the bottom of the group. But if the average score was sixty, your eighty-five might be one of the highest in the class. A raw value alone tells only part of the story. To truly understand a data point, we must locate its relative position within the entire distribution.
+
+One common way to describe relative position is with percentiles. The p percentile is the value at or below which p percent of observations fall. If your test score sits at the eighty-fifth percentile, eighty-five percent of your classmates earned a score equal to or lower than yours. The median, which splits an ordered dataset into two equal halves, is simply the fiftieth percentile.
+
+We can divide a dataset into four equal sections using three quartiles. The first quartile is the twenty-fifth percentile, separating the lowest quarter of data from the rest. The second quartile is the median. The third quartile is the seventy-fifth percentile, marking the boundary for the top quarter. Together with the minimum and maximum values, these quartiles form the five-number summary. Textbooks sometimes differ slightly on how to calculate quartiles when a dataset has an odd number of values; in this course, we exclude the median when taking the middle of each half.
+
+The five-number summary provides a quick way to check for skewness. If the median sits closer to the first quartile, or if the upper values stretch out much farther than the lower values, the distribution is skewed right.
+
+The five-number summary also forms the foundation of a box plot. A central box spans from the first quartile to the third quartile, with a line inside marking the median. Lines called whiskers extend outward from the box. Specifically, under Tukey's rule—the convention used in this course—whiskers extend to the lowest and highest data points within one and a half interquartile ranges of the box. Some software also marks values more than three interquartile ranges beyond the box as extreme outliers, but one point five is our standard rule. Any observation beyond these boundaries is flagged as a potential outlier and plotted separately.
+
+The interquartile range is the distance between the third quartile and the first quartile, measuring the middle fifty percent of data. To identify potential outliers, we multiply the interquartile range by one point five. Subtracting that product from the first quartile sets the lower boundary, while adding it to the third quartile sets the upper boundary.
+
+Let us walk through a small example with six recorded response times in seconds: four, six, eight, ten, twelve, and thirty-two. Ordering these values, the median is nine, halfway between eight and ten. The lower half consists of four, six, and eight, making the first quartile six. The upper half consists of ten, twelve, and thirty-two, making the third quartile twelve. The interquartile range is twelve minus six, which equals six. One point five times six equals nine. Subtracting nine from six gives a lower boundary of negative three. Adding nine to twelve gives an upper boundary of twenty-one. Because thirty-two is larger than twenty-one, thirty-two is an outlier. The upper whisker stops at twelve, the highest data point inside the boundary.
+
+While percentiles and box plots work well for datasets of any shape, measuring position with a z-score is most useful when a distribution is approximately symmetric or normal. A z-score measures how many standard deviations an observation lies above or below the sample mean. To compute a z-score, subtract the sample mean from an individual value, and divide by the sample standard deviation. When data follow a bell-shaped normal curve, z-scores convert directly into percentiles using the standard normal distribution. A z-score of zero lands at the fiftieth percentile, while a z-score of positive one point nine six corresponds to roughly the ninety-seven point fifth percentile.
+
+Suppose a runner completes a five-kilometer race in twenty-one minutes. Across all runners in the event, the mean completion time was twenty-five minutes, with a standard deviation of two minutes. Subtracting the mean of twenty-five from twenty-one gives negative four. Dividing negative four by the standard deviation of two yields a z-score of negative two. This means the runner was two standard deviations faster than the average participant. A positive z-score indicates a value above the mean, while a negative z-score indicates a value below the mean.
+
+With shape, center, spread, and individual position now clearly defined, we have completed our toolkit for describing datasets. In the next module, we pivot from summarizing collected data to evaluating uncertainty about future events, starting with sample spaces, events, and long-run frequency.
+
+## Key ideas
+
+- A percentile describes relative position by giving the percentage of observations in a distribution that fall at or below a specific value.
+- The five-number summary consists of the minimum, first quartile, median, third quartile, and maximum, which together reveal center, spread, and skewness.
+- Under Tukey's rule, whiskers in a box plot extend to the lowest and highest data points within one and a half interquartile ranges of the quartiles, with any points beyond flagged as potential outliers.
+- A z-score measures how many standard deviations an observation lies from the mean, and for symmetric bell-shaped distributions, it converts directly into a percentile using the standard normal distribution.

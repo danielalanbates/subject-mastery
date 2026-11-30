@@ -1,0 +1,21 @@
+# Structure of the Milky Way Galaxy
+
+If you walk outside on a clear, moonless night far from city lights, you will see a milky white band of light stretching all the way across the sky. Ancient stargazers named this glowing river of stars after milk, but today we know it as our very own home: the Milky Way Galaxy. Just as a fish swimming deep in the ocean cannot easily photograph the whole shape of the sea, we face a grand challenge in studying our galaxy. We are sitting right inside it. In our previous study of the lives and deaths of stars, we traced how individual suns are born, shine, and leave behind dense remnants like white dwarfs, neutron stars, and black holes. Now we zoom out to see how hundreds of billions of these stars, along with vast clouds of gas and dust, are organized into a colossal cosmic city.
+
+To understand the shape of our galaxy, astronomers had to piece together puzzle clues from every possible angle, much like explorers mapping a continent while trapped in a dense forest. If you could somehow leave the Milky Way and look down at it from millions of light-years away in space, you would see a magnificent pinwheel. The main part of the galaxy is a flat, rotating disk. Winding through this disk are bright spiral arms filled with young, hot, luminous blue stars, glowing gas clouds, and newly forming star systems. Cutting right through the inner region of the disk is a pronounced stellar bar, a massive elongated bridge of older stars that helps channel gas and shapes the flow of the spiral arms.
+
+Right at the heart of this disk sits the central bulge, a dense, boxy or peanut-shaped swarm of older, reddish stars packed tightly together around the center of the galaxy. Surrounding both the disk and the bulge is a vast, roughly spherical halo. The halo is a sparse realm containing ancient star clusters and mysterious invisible matter, stretching far beyond the glowing spiral we see. A light-year, which is the distance that light travels in one Earth year, serves as our standard cosmic yardstick. To grasp the scale, the entire Milky Way disk spans about one hundred thousand light-years across.
+
+Where is our solar system located inside this grand architecture? We do not live in the crowded, bustling center, nor out in the empty fringe of the halo. The Sun resides firmly within the galactic disk, sitting about twenty-six thousand light-years away from the center. We orbit that hidden center once every two hundred thirty million years, a journey known as a galactic year.
+
+For a long time, mapping this structure seemed almost impossible because of the obscuring dust in the interstellar medium. Tiny dust grains scattered throughout the disk block and dim visible starlight, acting like a thick, dirty fog that hides the distant parts of our galaxy from our view. If astronomers relied only on visible light telescopes, the center of the Milky Way would remain completely invisible.
+
+To pierce through this cosmic haze, modern astronomers turned to invisible wavelengths of light. Infrared light, microwaves, and radio waves pass right through interstellar dust clouds without being blocked. By scanning the sky with radio telescopes and infrared cameras, researchers could finally trace the dense clouds of hydrogen gas and chart the spiral arms stretching across the other side of the galaxy. X-ray and gamma-ray observations added even more detail, revealing the violent energetic processes at work in the deep interior.
+
+As we continue our journey into the heart of this great starry system, we must ask what powers the center itself. Next, we will travel deep into the galactic center to investigate the supermassive black hole lurking there and the invisible dark matter that holds our galaxy together.
+
+## Key ideas
+- The Milky Way is a barred spiral galaxy consisting of a flat rotating disk, a boxy or peanut-shaped central bulge, and a vast spherical halo.
+- The Sun is located in the galactic disk, about twenty-six thousand light-years from the center, completing an orbit every two hundred thirty million years.
+- Interstellar dust blocks visible light from mapping the galaxy, forcing astronomers to use infrared, radio, and X-ray observations to pierce the fog.
+- A light-year measures distance rather than time, representing the space light covers in one Earth year.

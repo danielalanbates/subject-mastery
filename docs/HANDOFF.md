@@ -1,55 +1,96 @@
-# Successor handoff: Subject Mastery, 2026-10-27
+# Successor handoff: Subject Mastery, 2026-11-30
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Read AGENTS.md, GOAL.md and CONTRACT.md first. Published lesson IDs are permanent. This handoff supersedes the 2026-10-08 one, which is preserved under archive/2026-10-08/HANDOFF.md.
+Read AGENTS.md, GOAL.md and CONTRACT.md first. Published lesson IDs and voice ids are permanent.
+This handoff supersedes the 2026-10-27 one (`archive/2026-11-29/HANDOFF_2026-10-27.md`).
 
-## Current state (v0.2.0)
+## Current state (v0.3.0)
 
 | Part | State |
 |---|---|
-| Public website | https://batesai.org/subjectmastery/: 639 pages in ten subjects, every page recorded |
-| Recordings | 639 John-voice MP3s, 73.1 hours; the longest is 546 s (limit 600 s) |
-| Subjects | Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Computer Science, Chemistry, Psychology, US History, Church History |
-| Review | Every available lesson has an expert-review record in provenance: the pilots by hand on 2026-10-02, the other six on 2026-10-27 (docs/EXPERT_REVIEW.md, 442 verified corrections) |
-| New in 0.2.0 | Library-wide search (`#/search`, `data/search.json`, contract v3); five subjects activated; Mathematics recorded; web/icons tracked again (the old `Icon?` ignore rule hid it) |
-| Next subjects | Calculus (59) and Physics (58) are fully drafted by free models and expert-reviewed (147 verified corrections). Status planned. They are not narrated yet |
-| Source | Public `danielalanbates/subject-mastery`, release v0.2.0. The canonical checkout is in Google Drive Code. Local paths are only in the ignored LOCAL_PATHS.md |
-| Website integration | Private `danielalanbates/website`, branch `subjectmastery` (PR #12). Deployed as a static-only update; see VALIDATION.md for the deployment id |
-| Mac beta | /Applications/Subject Mastery.app 0.2.0 bundles the full site and recordings (APFS clones). Older builds are archived in the build workspace |
+| Public website | https://batesai.org/subjectmastery/: 756 pages in twelve subjects, every page recorded |
+| Subjects | Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Computer Science, Physics, Chemistry, Psychology, US History, Church History |
+| Voices | **Hadley** (default) and **Trevor**: Phonon 31m, rendered with a segment-by-segment audio check. **John**: Piper, legacy, plays wherever the new voices have not recorded a subject yet. Decision, measurements and licences: docs/VOICE.md |
+| Player | Voice picker and Narration voice setting (contract v4). Hidden while only one voice is published |
+| Waiting to publish | Statistics, Philosophy, Astronomy, Anatomy & Physiology: 240 pages, drafted and expert-reviewed (298 corrections, docs/EXPERT_REVIEW.md). They become available once narrated |
+| Review | Every one of the 996 written lessons has an expert-review record in provenance |
+| Source | Public `danielalanbates/subject-mastery`, release v0.3.0. No GitHub compute: the workflow is manual-only; run `tools/verify.sh` |
+| Website integration | Private `danielalanbates/website`; `scripts/stage_subjectmastery.sh` stages a build and rebuilds the themed index.html. A merge to its `main` deploys production |
+| Recordings | Cloudflare Pages project `subjectmastery-audio` (direct upload). John at `audio/<key>.mp3`, later voices at `audio/v/<voice>/<key>.mp3` |
+| Mac beta | /Applications/Subject Mastery.app; see docs/VALIDATION.md for the installed version |
 
-## How 0.2.0 was produced
+## What happened on 2026-11-29/30
 
-1. Restore. The old Downloads build folder had been deleted. The 250 existing MP3s were recovered from the Mac beta bundle with `tools/adopt_audio.py`, which writes tts-compatible sidecars only when the lesson text is unchanged. The John model was re-downloaded from rhasspy/piper-voices. VanaVoice's Python is broken, because its uv CPython was removed from the machine, so Piper now runs from a separate venv set with `SM_PIPER_PYTHON`.
-2. Review. `tools/review_workflow.js` ran one expert reviewer plus one independent verifier per subject. `tools/apply_review.py` applied only verified edits.
-3. Narration. `pipeline/tts.py` ran with one Piper process at nice 19, using `tools/render_rest.sh` to wait for disk space. Whisper spot checks of real audio are done with `tools/asr_diff.py`.
-4. Build, check and ship. Run build.py, ffprobe every MP3, the node unit tests, the pipeline tests, the GOAL browser suite and the privacy scan. Then deploy, rebuild the .app and publish the GitHub release.
-
-## Continue work
-
-| Task | Steps |
+| Area | Change |
 |---|---|
-| Activate Calculus and Physics | Drafts and expert review are done. Render with `tools/render_rest.sh calculus physics` (about 117 × 30 s), then Whisper-check a few lessons with tools/asr_diff.py. Set both catalog statuses to available, rebuild, run the tests and the GOAL suite, then deploy following site-integration/README.md and refresh the .app |
-| More subjects | Add a spec to pipeline/subjects.py: a reference syllabus, plus guidance that includes the voice rules (lone "a", colons, four-digit numbers, symbols). Then run outline.py, fix the titles by hand, and run write_lessons.py. Keep the subject planned until it has been reviewed and narrated |
-| Player change | Edit web/ and run the node tests, e2e_search.py and the relevant e2e_goal.py groups. Rebuild, deploy and refresh the .app |
-| Deploy | See site-integration/README.md. Rebuild the website from branch `subjectmastery` (or whatever branch production was last deployed from; check `wrangler pages deployment list`). Stage the dist with `cp -cR`, build, run live_diff.py (every non-Subject-Mastery file must be SAME), then deploy. /play and /dev/play are NOT live (an earlier deploy dropped them). Do not stage the Antediluvia build unless Daniel has approved that build |
-| Mac beta | `SM_BUILD=<build> SM_APP_SITE=<verified dist> bash app/build_app.sh`. It refuses to install while the app is running |
+| Voices | Daniel asked for high quality voices. Two researchers surveyed 30+ open speech models and a third verified licences; Phonon 31m (Apache-2.0, 12 US voices) won. Eight of its voices were measured against John on five lessons. `tts.py` became registry-driven (`voices.json`) with engine workers, a normaliser profile 2 and the audio check |
+| Player | Several narrations per page, default by registry order, fallback when a recording is missing or fails to load, positions mapped across voices of different pace |
+| Content | Calculus and Physics activated. The four new subjects expert-reviewed and applied |
+| Process | Work moved off Google Drive to a local workspace after Drive stalled reads twice. GitHub Actions stopped (manual-only). Browser tests made silent and independent of the Mac's audio device |
 
-## Machine hazards seen this run
+## The render in progress
 
-- **Disk:** free space swung between 7 and 25 GB during the run (iCloud CloudKit cache runaway, swap growth, another session's 7.3 GB simulator runtime). The user-level `cloudd` and `bird` processes were SIGSTOPped to stop a cache runaway of up to 1.2 GB/min. A reboot or `kill -CONT` resumes them. Check `df` before every bulk step; Daniel's floor is 8 GB.
-- **Free models:** the writer stops when every provider fails ("providers exhausted"). Rerun it later; finished lessons are skipped.
-- **Drive:** git inside Google Drive hangs. Work in a Downloads clone, push to GitHub, then copy the tree back to Drive.
+A detached job renders Hadley, then Trevor, for all sixteen subjects (996 pages a voice, about
+55 seconds a page here, so roughly 15 hours a voice). It is safe to stop and start; finished pages are
+skipped.
+
+| Thing | Where (Daniel's machine; exact paths in LOCAL_PATHS.md) |
+|---|---|
+| Script | `<workspace>/render/render.sh hadley trevor` (one `tts.py` run per voice and subject, from a frozen snapshot of `pipeline/` and `content/`) |
+| Progress | `<workspace>/logs/render.out`; finished subjects in `<workspace>/render/done.txt` |
+| Masters | `$SM_AUDIO_ROOT/<voice>/…`: a local, persistent folder outside the home directory and outside Drive. Each finished subject is mirrored to Drive `Code/_work/subject-mastery-work/audio/` |
+| Withheld pages | `<key>.failed.json` beside where the MP3 would be; retry with `tts.py --voice <id> --retry-failed <subject>` |
+
+If the workspace is gone (it is in a temporary folder that a reboot clears), recreate it: clone the repo, make the
+`ptts` environment (docs/VOICE.md "How to render"), point `SM_AUDIO_ROOT` at the masters and run
+`tts.py --voice hadley <subject>` per subject. Nothing already rendered is lost.
+
+## Publish a newly narrated subject (repeat as subjects finish)
+
+1. `python3 -B pipeline/build.py` with `SM_AUDIO_ROOT` set. A voice appears for a subject once it has
+   read 95% of it (`minSubjectCoverage`); the build prints which voices are still held back.
+2. For the four new subjects, set their status to `available` in `content/catalog.json` once Hadley has
+   read them, and rebuild. Commit that change.
+3. `tools/verify.sh`, then the browser suites against the build (README), then
+   `SM_BUILD=<workspace> tools/deploy_audio.sh <dist>` (uploads only new files, verifies every recording).
+4. In a website checkout on a new branch from its `main`: `scripts/stage_subjectmastery.sh <dist>`,
+   `node --test tests/*.test.mjs`, commit, push. Test the Cloudflare preview
+   (`wrangler pages deployment list --project-name website --environment preview`), open a PR, merge,
+   then check the live catalog, a lesson and a recording's byte range.
+5. Refresh the Mac beta: `SM_BUILD=<workspace> SM_APP_SITE=<dist> SM_APP_ARCHIVE=<durable folder> bash app/build_app.sh`.
+6. Record what was checked in docs/VALIDATION.md.
+
+## Machine hazards seen
+
+- **Google Drive stalls reads** for minutes while it syncs (a build sat ten minutes on one `open`; a
+  review script hung). Keep the checkout, masters and builds on a local disk and mirror to Drive.
+- **The Mac's audio device can be asleep.** Browser playback clocks then stop, which looked like a
+  player regression. The browser suites now pass `--disable-audio-output` (a null sink).
+- **Phonon drops or repeats words now and then** (3 of 40 single-take pages in the benchmark) and
+  adds a faint sound after some short headings. The audio check exists for this; do not publish
+  unchecked Phonon audio. Whisper needs timestamps on for passages over 30 seconds, or it reports
+  skips that are not there.
+- **Phonon's own text rewriting is wrong for this library** ("the Sun." becomes "the Sunday"). Keep
+  `"rewrites": "none"` and let profile 2 spell numbers.
+- **Disk:** free space swings between 12 and 21 GB with other sessions' work; Daniel's floor is 8 GB.
+  `tts.py` stops near 9.5 GB and the render script waits below 11.
+- **Memory:** 8 GB. One engine and one listener at a time; two Metal engines are no faster than one.
+- **Never more than four agents at once** (Daniel's rule), and no GitHub compute.
 
 ## Further paths
 
 | Path | Notes |
 |---|---|
-| Knowledge checks and spaced repetition | Completion currently measures exposure plus self-report. Short recall questions per page would give real evidence of retention |
-| Irregular plurals in search | "matrix/matrices", "crisis/crises" don't match each other yet (see web/README.md search section) |
-| Offline PWA | Needs a cache and versioning plan for a 1.3 GB audio library. The Mac beta already works offline |
-| Own domain | subjectmastery.org/.net looked unregistered on 2026-10-02. Daniel approves any purchase |
-| Signing and notarization | The beta is ad-hoc signed. Developer ID notarization is the next step if the app is distributed |
+| Listening test | Nobody has heard the new voices. Samples of eight Phonon voices and John on five lessons are in the workspace `voice-compare/`. If Daniel prefers another pair, change `voices.json` and render |
+| Pronunciation | Rare terms are probably the weakest point (adenosine triphosphate, ceteris paribus, Ur-Nammu were misheard by Whisper for every voice). Confirm by ear, then add respellings to `RESPELL` in `tts.py` |
+| Faster renders | CPU `q8` and Metal `f32` together gave 1.5x in a test; a second machine would halve the time |
+| Storage at scale | A Pages deploy is a whole snapshot, so every MP3 must be on disk for every audio deploy. Cloudflare R2 would allow incremental uploads; it needs a payment method on the account, which is Daniel's call |
+| Cloud voices | Clearly better ones cost 90 to 480 USD for this library (docs/VOICE.md); needs Daniel's approval |
+| Knowledge checks and spaced repetition | Completion still measures exposure plus self-report |
+| Own domain | subjectmastery.com is taken; docs/NAMING.md has a shortlist. Nothing bought |
+| Offline PWA | Needs a cache plan for several gigabytes of audio per voice |
 
-Retired code belongs in archive/ with a note on why it failed. Keep keys, personal information, audio masters, logs, generated builds and learner data out of git.
+Retired code belongs in archive/ with a note on why. Keep keys, personal information, audio masters,
+logs, generated builds and learner data out of git.

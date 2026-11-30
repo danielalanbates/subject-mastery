@@ -2,13 +2,15 @@
 # Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 # help@batesai.org · https://batesai.org
 """Adopt MP3s bundled in the Mac beta as current John renders when the lesson text is unchanged.
-Writes tts.py-compatible sidecars so tts.py skips them. Usage: adopt_audio.py <app Site dir> <repo> <audio out>"""
+Writes tts.py-compatible sidecars so tts.py skips them. Usage: adopt_audio.py <app Site dir> <repo> <audio out>
+(<audio out> is John's folder: <SM_AUDIO_ROOT>/john)."""
 import hashlib, json, os, shutil, subprocess, sys
 site, repo, out = sys.argv[1:4]
 sys.path.insert(0, os.path.join(repo, "pipeline"))
 os.environ["SM_CONTENT_DIR"] = os.path.join(repo, "content")
 import tts
-voice = "en_US-john-medium"
+cfg = tts.find_voice("john")
+voice = cfg["model"]
 adopted = changed = 0
 for root, _, files in os.walk(os.path.join(site, "data", "lessons")):
     for fn in files:
@@ -23,7 +25,7 @@ for root, _, files in os.walk(os.path.join(site, "data", "lessons")):
         if d.get("voice") != "piper:" + voice:
             print("VOICE", key, d.get("voice")); continue
         segs = tts.speech_segments(text)
-        sha = hashlib.sha256(json.dumps([voice, tts.LENGTH_SCALE, segs]).encode()).hexdigest()
+        sha = tts.text_hash(cfg, segs)
         src = os.path.join(site, d["audio"]); mp3 = os.path.join(out, key + ".mp3")
         os.makedirs(os.path.dirname(mp3), exist_ok=True); shutil.copy2(src, mp3)
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",

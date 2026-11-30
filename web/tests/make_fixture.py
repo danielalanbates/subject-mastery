@@ -4,8 +4,9 @@
 """Build a small FIXTURE site for testing the web player without the real pipeline.
 
     python3 web/tests/make_fixture.py ~/Downloads/subject-mastery-build/fixture-dist
+    python3 web/tests/make_fixture.py <dest> --voices     # CONTRACT v4: two narration voices
 
-Copies the player (index.html, css/, js/, icons/, favicon.svg) and writes data
+Copies the player (index.html, css/, js/, icons/, favicon.svg, manifest.webmanifest) and writes data
 that follows docs/CONTRACT.md:
   - economics (available, v1 shape): 2 modules x 2 lessons; one lesson has no
     audio (speech fallback), one has no text (coming soon).
@@ -14,6 +15,10 @@ that follows docs/CONTRACT.md:
   - data/search.json (CONTRACT v3), the same shape and order pipeline/build.py writes.
     Two summaries carry diacritics and HTML characters to exercise search and escaping.
   - short, quiet sine-tone MP3s made with ffmpeg (-ac 1 -ar 22050 -b:a 40k).
+  - with --voices: catalog.voices lists "Nova" and "Tone"; every recorded page has Tone at the
+    pre-v4 path audio/<key>.mp3, and three pages also have a shorter Nova recording at
+    audio/v/nova/<key>.mp3, which is then that page's default. Without the flag the data is
+    the pre-v4 shape (no catalog.voices, no narrations), which the player must still play.
 Never run this inside Google Drive; the destination should be under ~/Downloads.
 """
 import json
@@ -127,14 +132,25 @@ def search_index(subjects):
     return {'version': 1, 'entries': entries}
 
 
-def main(dest):
+NOVA_PAGES = ('economics/m01-foundations/l01-scarcity-and-choice', 'biology/m01-cells/l01-what-is-life',
+              'biology/m02-genetics/l01-dna')
+VOICES = [
+    {'id': 'nova', 'voice': 'fixture:nova', 'name': 'Nova', 'gender': 'female', 'accent': 'US English', 'style': 'Warm and clear',
+     'engineName': 'Fixture Engine', 'engineUrl': 'https://example.org/engine', 'engineLicence': 'Apache-2.0',
+     'credit': 'A quiet sine tone standing in for a voice.', 'licence': 'CC0', 'licenceUrl': 'https://example.org/licence'},
+    {'id': 'tone', 'voice': 'fixture:sine', 'name': 'Tone', 'gender': 'male', 'accent': 'US English',
+     'engineName': 'Fixture Engine', 'credit': 'Another quiet sine tone.', 'licence': 'CC0'},
+]
+
+
+def main(dest, voices=False):
     dest = os.path.abspath(os.path.expanduser(dest))
     if 'GoogleDrive' in dest or 'CloudStorage' in dest:
         sys.exit('Refusing to build inside Google Drive. Use ~/Downloads/subject-mastery-build/.')
     if os.path.exists(dest):
         shutil.rmtree(dest)
     os.makedirs(dest)
-    for item in ('index.html', 'favicon.svg'):
+    for item in ('index.html', 'favicon.svg', 'manifest.webmanifest'):
         shutil.copy2(os.path.join(WEB, item), dest)
     for folder in ('css', 'js', 'icons'):
         shutil.copytree(os.path.join(WEB, folder), os.path.join(dest, folder))
@@ -213,8 +229,13 @@ def main(dest):
 
     data = os.path.join(dest, 'data')
     os.makedirs(os.path.join(data, 'subjects'))
+    catalog = {'version': 1, 'subjects': catalog_subjects}
+    if voices:
+        recorded = [k for k, v in lessons.items() if v[2] and v[3]]
+        counts = {'nova': sum(1 for k in recorded if k in NOVA_PAGES), 'tone': len(recorded)}
+        catalog['voices'] = [dict(v, recordings=counts[v['id']]) for v in VOICES]
     with open(os.path.join(data, 'catalog.json'), 'w') as f:
-        json.dump({'version': 1, 'subjects': catalog_subjects}, f, indent=1)
+        json.dump(catalog, f, indent=1)
     for s in (economics, biology):
         with open(os.path.join(data, 'subjects', f"{s['id']}.json"), 'w') as f:
             json.dump(s, f, indent=1)
@@ -229,12 +250,26 @@ def main(dest):
             tone(os.path.join(dest, audio_rel), secs, 330 + 40 * (len(key) % 7))
         path = os.path.join(data, 'lessons', key + '.json')
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        lesson = {'key': key, 'title': title, 'markdown': md, 'words': words(md),
+                  'minutes': max(1, round(words(md) / 150)), 'audio': audio_rel,
+                  'durationSec': secs, 'voice': 'fixture:sine' if secs else None}
+        if voices:
+            narrations = []
+            if secs and key in NOVA_PAGES:   # Nova reads faster: three quarters of Tone's length
+                nova_secs = max(3, round(secs * 0.75))
+                nova_rel = f'audio/v/nova/{key}.mp3'
+                tone(os.path.join(dest, nova_rel), nova_secs, 520 + 40 * (len(key) % 7))
+                narrations.append({'id': 'nova', 'voice': 'fixture:nova', 'audio': nova_rel, 'durationSec': nova_secs})
+            if secs:
+                narrations.append({'id': 'tone', 'voice': 'fixture:sine', 'audio': audio_rel, 'durationSec': secs})
+            lesson['narrations'] = narrations
+            if narrations:
+                lesson.update(audio=narrations[0]['audio'], durationSec=narrations[0]['durationSec'], voice=narrations[0]['voice'])
         with open(path, 'w') as f:
-            json.dump({'key': key, 'title': title, 'markdown': md, 'words': words(md),
-                       'minutes': max(1, round(words(md) / 150)), 'audio': audio_rel,
-                       'durationSec': secs, 'voice': 'fixture:sine'}, f, indent=1)
+            json.dump(lesson, f, indent=1)
     print('fixture written to', dest)
 
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/Downloads/subject-mastery-build/fixture-dist'))
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    main(args[0] if args else os.path.expanduser('~/Downloads/subject-mastery-build/fixture-dist'), voices='--voices' in sys.argv)

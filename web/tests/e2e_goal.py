@@ -858,18 +858,26 @@ def g_about(r, subjects):
     t = r.page.locator('.about').text_content()
     need = ['not accredited', 'not a tutor', 'Estimated IQ is a playful learning score, not a clinical IQ test',
             'drafted by AI and reviewed by AI', 'help@batesai.org', 'docs/SOURCES.md', 'Nothing is copied from CC BY-NC-SA textbooks',
-            'Piper TTS', 'GPL-3.0-or-later licence, OHF-Voice/piper1-gpl']
+            'Narration is AI-generated speech']
     missing = [n for n in need if n not in t]
-    check(f'[{r.label}] About page states what it is and is not, AI drafting, sources and Piper TTS credit', not missing, json.dumps(missing))
+    check(f'[{r.label}] About page states what it is and is not, AI drafting, sources and that narration is AI-generated', not missing, json.dumps(missing))
     voices = r.page.evaluate("[...document.querySelectorAll('.credit')].map((c) => c.dataset.voice)")
-    # the voice ids the published lessons actually carry (first and last recorded page per subject)
-    expect = set()
-    for S in subjects:
-        rec = [k for k in S.keys if k in S.audio]
-        for k in (rec[:1] + rec[-1:]):
-            v = fetch_json(r.base, f'data/lessons/{k}.json').get('voice')
-            if v:
-                expect.add(v)
+    # From contract v4 the catalog lists the published voices; before it, the voice ids come from
+    # the lessons themselves (first and last recorded page per subject).
+    listed = [v for v in (fetch_json(r.base, 'data/catalog.json').get('voices') or []) if v.get('voice')]
+    expect = {v['voice'] for v in listed}
+    if not listed:
+        for S in subjects:
+            rec = [k for k in S.keys if k in S.audio]
+            for k in (rec[:1] + rec[-1:]):
+                v = fetch_json(r.base, f'data/lessons/{k}.json').get('voice')
+                if v:
+                    expect.add(v)
+    for v in listed:
+        text = r.page.locator(f'.credit[data-voice="{v["voice"]}"]').text_content() if v['voice'] in voices else ''
+        wanted = [v['name']] + [v[f] for f in ('engineName', 'engineLicence', 'licence') if v.get(f)]
+        check(f'[{r.label}] About credits {v["name"]} with its engine, engine licence and voice licence',
+              all(w in text for w in wanted), json.dumps([wanted, text]))
     check(f'[{r.label}] About credits name every voice the lessons use, from their "voice" field ({", ".join(sorted(expect))})',
           set(voices) == expect and all(r.page.locator(f'.credit[data-voice="{v}"]').text_content().find('licence') > 0 for v in voices),
           json.dumps([voices, sorted(expect)]))
@@ -1073,7 +1081,9 @@ def main():
         if want('content'):
             g_content(base, subjects)
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True, args=['--autoplay-policy=no-user-gesture-required'])
+            # Silent and independent of the Mac's speakers: --disable-audio-output gives Chromium a null audio sink with its
+            # own clock. Without it playback stalls whenever the system audio device is not running (seen 2026-11-30).
+            browser = p.chromium.launch(headless=True, args=['--autoplay-policy=no-user-gesture-required', '--mute-audio', '--disable-audio-output'])
             try:
                 for w in [int(x) for x in ARGS.viewports.split(',') if x.strip()]:
                     label = f'{w}'

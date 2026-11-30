@@ -4,8 +4,9 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesa
 
 Turns a subject into a standardized path of lesson scripts and narrated audio, and builds the
 static data the web player reads. Everything here is Python 3 standard library plus `ffmpeg`
-and `ffprobe` (Homebrew). There are no pip dependencies. **Running it costs $0.** It only calls
-free LLM tiers and local Piper TTS.
+and `ffprobe` (Homebrew). The pipeline itself has no pip dependencies; each narration engine and the
+speech-recognition listener live in their own Python environments outside the repo (docs/VOICE.md).
+**Running it costs $0.** It only calls free LLM tiers and local speech models.
 
 The binding data rules are in [`../docs/CONTRACT.md`](../docs/CONTRACT.md). The current state of
 each subject is in [`../docs/CONTENT_STATUS.md`](../docs/CONTENT_STATUS.md).
@@ -18,8 +19,11 @@ each subject is in [`../docs/CONTENT_STATUS.md`](../docs/CONTENT_STATUS.md).
 | `subjects.py` | Per-subject specs: syllabus skeleton, writing guidance, colours; shared paths |
 | `outline.py` | Generates `content/<subject>/subject.json` (modules and lessons, contract slugs) |
 | `write_lessons.py` | For each lesson: draft, then independent review, then revise, then contract checks |
-| `tts.py` + `piper_worker.py` | Markdown to speakable text, then Piper WAV, then loudness-normalized MP3, plus a sidecar JSON |
-| `voice_compare.py` | Voice A/B: Whisper word-error-rate, pace, loudness and clipping per voice (`docs/VOICE.md`). `tts.py` takes `SM_VOICES_DIR` for voices outside VanaVoice |
+| `voices.json` | The narration voice registry: engine, model, pacing, encoding, audio check, publishing order (CONTRACT v4) |
+| `tts.py` | Markdown to speakable text (normaliser profiles 1 and 2), then one engine worker, then loudness-normalized MP3 plus a sidecar JSON. Checked voices are rendered segment by segment with retakes |
+| `phonon_worker.py`, `piper_worker.py` | Engine workers (Phonon 31m through `ptts`; Piper), one JSON job per line |
+| `asr_worker.py` + `asr_check.py` | The audio check: local Whisper hears each take back; skip, repeat, garble and blemish verdicts |
+| `voice_compare.py` | Measures registry voices on real lessons with the production path: heard-back error, pace, speed, loudness, optional UTMOS (`docs/VOICE.md`) |
 | `build.py` | Validates everything against the contract and writes `~/Downloads/subject-mastery-build/dist/` |
 | `status.py` | Markdown progress table (lessons written, audio, models used) |
 | `sync_content.py` | Copies `content/` between the Drive repo and a local mirror, with timeouts |

@@ -1,0 +1,1152 @@
+{
+  "lessons": {
+    "astronomy/m01-sky-and-celestial-motions/l01-science-and-the-scale-of-the-universe": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 729
+    },
+    "astronomy/m01-sky-and-celestial-motions/l02-celestial-sphere-and-constellations": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 12,
+      "words": 829
+    },
+    "astronomy/m01-sky-and-celestial-motions/l03-earths-tilt-and-the-seasons": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 813
+    },
+    "astronomy/m01-sky-and-celestial-motions/l04-phases-of-the-moon-and-eclipses": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 724
+    },
+    "astronomy/m01-sky-and-celestial-motions/l05-keeping-time-and-calendars": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 871
+    },
+    "astronomy/m02-history-of-astronomy/l01-ancient-sky-watchers-and-early-cosmology": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 746
+    },
+    "astronomy/m02-history-of-astronomy/l02-greek-astronomy-and-the-earth-centered-model": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 10,
+      "words": 794
+    },
+    "astronomy/m02-history-of-astronomy/l03-medieval-astronomy-across-global-cultures": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 4
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 702
+    },
+    "astronomy/m02-history-of-astronomy/l04-copernicus-and-the-sun-centered-model": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 757
+    },
+    "astronomy/m02-history-of-astronomy/l05-tycho-brahe-and-keplers-laws": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 10,
+      "words": 807
+    },
+    "astronomy/m02-history-of-astronomy/l06-galileo-and-the-telescope": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 8,
+      "words": 803
+    },
+    "astronomy/m03-gravity-and-orbits/l01-newtons-laws-and-universal-gravitation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 87,
+      "words": 776
+    },
+    "astronomy/m03-gravity-and-orbits/l02-orbits-escape-velocity-and-weighing-worlds": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 168,
+      "words": 838
+    },
+    "astronomy/m03-gravity-and-orbits/l03-tides-and-tidal-locking": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 768
+    },
+    "astronomy/m03-gravity-and-orbits/l04-general-relativity-and-curved-spacetime": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 53,
+      "words": 690
+    },
+    "astronomy/m04-light-and-telescopes/l01-light-and-the-electromagnetic-spectrum": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 115,
+      "words": 769
+    },
+    "astronomy/m04-light-and-telescopes/l02-temperature-and-thermal-radiation": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 133,
+      "words": 871
+    },
+    "astronomy/m04-light-and-telescopes/l03-spectral-lines-and-atomic-energy-levels": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 76,
+      "words": 1005
+    },
+    "astronomy/m04-light-and-telescopes/l04-doppler-effect-in-astronomy": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 80,
+      "words": 779
+    },
+    "astronomy/m04-light-and-telescopes/l05-telescopes-on-the-ground-and-in-space": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 76,
+      "words": 722
+    },
+    "astronomy/m05-inner-solar-system/l01-tour-of-the-solar-system": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 696
+    },
+    "astronomy/m05-inner-solar-system/l02-earth-as-a-planet": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 85,
+      "words": 786
+    },
+    "astronomy/m05-inner-solar-system/l03-moon-and-its-origin": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 86,
+      "words": 717
+    },
+    "astronomy/m05-inner-solar-system/l04-mercury-and-venus": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 161,
+      "words": 992
+    },
+    "astronomy/m05-inner-solar-system/l05-mars-and-the-search-for-water": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 62,
+      "words": 835
+    },
+    "astronomy/m06-outer-solar-system-and-small-worlds/l01-jupiter-and-saturn": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "contract"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 163,
+      "words": 696
+    },
+    "astronomy/m06-outer-solar-system-and-small-worlds/l02-uranus-and-neptune": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 75,
+      "words": 748
+    },
+    "astronomy/m06-outer-solar-system-and-small-worlds/l03-active-moons-and-ocean-worlds": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 106,
+      "words": 737
+    },
+    "astronomy/m06-outer-solar-system-and-small-worlds/l04-pluto-the-kuiper-belt-and-comets": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 93,
+      "words": 861
+    },
+    "astronomy/m06-outer-solar-system-and-small-worlds/l05-asteroids-meteors-and-meteorites": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 68,
+      "words": 847
+    },
+    "astronomy/m07-sun-our-star/l01-suns-layers-and-atmosphere": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 130,
+      "words": 685
+    },
+    "astronomy/m07-sun-our-star/l02-sunspots-the-solar-cycle-and-space-weather": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 107,
+      "words": 760
+    },
+    "astronomy/m07-sun-our-star/l03-nuclear-fusion-in-the-suns-core": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 127,
+      "words": 1060
+    },
+    "astronomy/m07-sun-our-star/l04-solar-neutrinos-and-helioseismology": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 118,
+      "words": 756
+    },
+    "astronomy/m08-measuring-the-stars/l01-brightness-and-the-magnitude-scale": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 82,
+      "words": 849
+    },
+    "astronomy/m08-measuring-the-stars/l02-parallax-and-stellar-distances": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 114,
+      "words": 816
+    },
+    "astronomy/m08-measuring-the-stars/l03-stellar-spectra-and-spectral-classes": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 97,
+      "words": 836
+    },
+    "astronomy/m08-measuring-the-stars/l04-binary-stars-and-stellar-masses": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 133,
+      "words": 945
+    },
+    "astronomy/m08-measuring-the-stars/l05-hertzsprung-russell-diagram": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 78,
+      "words": 924
+    },
+    "astronomy/m09-star-birth-and-planetary-systems/l01-interstellar-medium": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 99,
+      "words": 838
+    },
+    "astronomy/m09-star-birth-and-planetary-systems/l02-how-stars-are-born": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 127,
+      "words": 694
+    },
+    "astronomy/m09-star-birth-and-planetary-systems/l03-how-the-solar-system-formed": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 733
+    },
+    "astronomy/m09-star-birth-and-planetary-systems/l04-how-astronomers-find-exoplanets": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 26,
+      "words": 991
+    },
+    "astronomy/m09-star-birth-and-planetary-systems/l05-what-exoplanet-surveys-have-found": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 129,
+      "words": 788
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l01-stellar-mass-and-main-sequence-lifetimes": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 79,
+      "words": 791
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l02-red-giants-and-star-clusters": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 92,
+      "words": 825
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l03-planetary-nebulae-and-white-dwarfs": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 94,
+      "words": 738
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l04-supernovae-and-the-origin-of-the-elements": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 76,
+      "words": 834
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l05-neutron-stars-and-pulsars": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 85,
+      "words": 781
+    },
+    "astronomy/m10-lives-and-deaths-of-stars/l06-black-holes-and-gravitational-waves": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 136,
+      "words": 920
+    },
+    "astronomy/m11-milky-way-and-other-galaxies/l01-structure-of-the-milky-way-galaxy": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 74,
+      "words": 730
+    },
+    "astronomy/m11-milky-way-and-other-galaxies/l02-galactic-center-and-dark-matter": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 84,
+      "words": 774
+    },
+    "astronomy/m11-milky-way-and-other-galaxies/l03-galaxy-types-groups-and-clusters": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 53,
+      "words": 887
+    },
+    "astronomy/m11-milky-way-and-other-galaxies/l04-standard-candles-and-hubbles-law": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 105,
+      "words": 966
+    },
+    "astronomy/m11-milky-way-and-other-galaxies/l05-quasars-and-how-galaxies-evolve": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 146,
+      "words": 828
+    },
+    "astronomy/m12-cosmology-and-life-in-the-universe/l01-expanding-universe-and-the-big-bang": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 150,
+      "words": 889
+    },
+    "astronomy/m12-cosmology-and-life-in-the-universe/l02-first-elements-and-the-microwave-background": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 111,
+      "words": 872
+    },
+    "astronomy/m12-cosmology-and-life-in-the-universe/l03-dark-energy-and-the-universes-fate": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 66,
+      "words": 741
+    },
+    "astronomy/m12-cosmology-and-life-in-the-universe/l04-open-questions-in-modern-cosmology": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-30",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 48,
+      "words": 852
+    },
+    "astronomy/m12-cosmology-and-life-in-the-universe/l05-search-for-life-beyond-earth": {
+      "date": "2026-11-25",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "contract",
+          "factual"
+        ],
+        "date": "2026-11-30",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 88,
+      "words": 897
+    }
+  },
+  "outline": {
+    "date": "2026-11-25",
+    "hand_reviewed": true,
+    "model": "gemini:gemini-3.6-flash",
+    "raw": "outline-raw-astronomy-20261125-075637.json",
+    "review": {
+      "by": "expert review (Claude), 2026-11-25",
+      "changes": "59 -> 60 lessons in 12 modules; all ids regenerated with outline.slugify. Splits: Kepler/Galileo into Tycho and Kepler's Laws + Galileo and the Telescope; neutron stars/black holes into Neutron Stars and Pulsars + Black Holes and Gravitational Waves; comets/asteroids/solar system origin into Pluto, Kuiper Belt and Comets + Asteroids, Meteors and Meteorites, with solar system formation moved to the star-birth module beside protostellar disks; Hubble law/active galaxies/evolution into Standard Candles and Hubble's Law + Quasars and How Galaxies Evolve. Merges: orbits+weighing worlds (Newton's form of Kepler's third law); transit/radial velocity + direct imaging into one detection-methods lesson; atmospheres into the survey-results lesson. Gaps filled: constellations and daily motion, star clusters as tests of stellar evolution, galaxy groups/clusters/cosmic web, Hubble-Lemaitre credit, X-ray binaries, white dwarf mass limit, Oort cloud, meteor showers, the medieval flat-earth myth. Accuracy fixes: Earth is not central in the Milky Way (Sun about 26,000 light-years from center); Copernicus explained retrograde loops by Earth's motion rather than simplifying the model; sunspots come from concentrated magnetic fields, not field reversals; Titan is not tidally heated and moons are not 'within ring environments'; Pluto was reclassified by a 2006 IAU vote, still disputed, not by Kuiper belt discoveries alone; redundant 'Thermal Temperature' and typo 'Dependance' removed. Modules retitled: Light and Telescopes, The Inner Solar System, The Sun, Our Star, Measuring the Stars, Star Birth and Planetary Systems, The Lives and Deaths of Stars. Every title given list commas; every summary rewritten as one accurate, scoped sentence."
+    }
+  }
+}

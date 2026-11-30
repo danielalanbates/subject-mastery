@@ -4,6 +4,7 @@
 """Apply verifier-accepted expert-review edits from a review workflow journal.
 
     apply_review.py <journal.jsonl> <repo> <logs dir> [--dry-run]
+    SM_REVIEW_DATE=2026-11-29 SM_REVIEWER="Claude (Fable 5.2) expert reviewer + independent verifier" apply_review.py ...
 
 Reads every agent result in the journal, pairs each subject's reviewer edits with the
 verifier's decisions, applies accepted edits (corrected_new wins) plus the verifier's own
@@ -22,7 +23,10 @@ sys.path.insert(0, os.path.join(repo, "pipeline"))
 os.environ.setdefault("SM_CONTENT_DIR", os.path.join(repo, "content"))
 import write_lessons  # noqa: E402
 
-DATE = "2026-10-27"
+import time  # noqa: E402
+
+DATE = os.environ.get("SM_REVIEW_DATE") or time.strftime("%Y-%m-%d")
+REVIEWER = os.environ.get("SM_REVIEWER") or "Claude expert reviewer + independent verifier"
 reviews, verifies = {}, {}
 for line in open(journal):
     try:
@@ -95,7 +99,7 @@ for subj, rv in reviews.items():
             rec = prov["lessons"].setdefault(k, {})
             es = by_key.get(k, [])
             rec["expert_review"] = {
-                "date": DATE, "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+                "date": DATE, "by": REVIEWER,
                 "edits": len(es), "categories": sorted({e["category"] for e in es}),
             }
         with open(pp, "w") as f:

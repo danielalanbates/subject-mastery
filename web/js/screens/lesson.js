@@ -13,20 +13,28 @@
 // - Audio position is saved every 5 s while playing so "Continue" resumes mid-page.
 // - Once the player card scrolls out of view (Audio or Both mode), a slim
 //   mini-player docks at the bottom with play/pause, progress and a skip-as-known.
-// - The recording's voice is credited under the player (js/credits.js).
+// - The recording's voice is credited under the player (js/credits.js). When the
+//   library has more than one narration voice (CONTRACT v4, js/voices.js) a Voice
+//   picker sits beside the credit; changing it swaps the recording in place, at
+//   the same point in the page, and remembers the choice. A page the chosen voice
+//   has not recorded yet plays its default voice and says so.
 // - Inside a Study Plan run the next page comes from the plan instead of the path.
 
 import { h, clear, formatTime, formatMinutes, isTypingTarget } from '../dom.js';
 import { icon, STATUS_LABEL, STATUS_ICON } from '../icons.js';
 import { button, iconButton, breadcrumbs, errorState, toggle } from '../components.js';
 import { href } from '../router.js';
-import { getSubject, getLesson, safeAudioPath } from '../data.js';
+import { getSubject, getLesson } from '../data.js';
 import { neighbor, topicOfLesson, lessonOrdinal } from '../tree.js';
 import { renderMarkdown, speechBlocks, chunkForSpeech } from '../markdown.js';
 import { createAudioEngine, createSpeechEngine, speechSupported } from '../player.js';
 import { RATES } from '../prefs.js';
 import { renderNotFound } from './notfound.js';
 import { voiceLine } from '../credits.js';
+import { safeLocalStorage } from '../progress.js';
+import {
+  lessonNarrations, pickNarration, catalogVoices, voiceOptions, narrationName, scalePosition, createPositionLengths,
+} from '../voices.js';
 
 const SAVE_EVERY_MS = 5000;
 const MODES = [
@@ -57,8 +65,11 @@ export async function renderLesson(ctx, route) {
 
   let lesson = null;
   let loadError = null;
+  let voices = []; // catalog.voices; the page still plays if the catalog cannot be read
   if (meta.hasText) {
-    try { lesson = await getLesson(key); } catch (e) { loadError = e; }
+    const [l, c] = await Promise.allSettled([getLesson(key), ctx.catalog()]);
+    if (l.status === 'fulfilled') lesson = l.value; else loadError = l.reason;
+    if (c.status === 'fulfilled') voices = catalogVoices(c.value);
   }
 
   const cleanups = [];
@@ -167,7 +178,11 @@ export async function renderLesson(ctx, route) {
   const modeBar = h('div', { class: 'seg', role: 'group', 'aria-label': 'Show as' }, modeButtons);
 
   // ----- player -------------------------------------------------------------
-  const audioPath = safeAudioPath(lesson.audio);
+  const narrations = lessonNarrations(lesson);
+  let narration = pickNarration(narrations, prefs.voice);
+  const failedVoices = new Set(); // recordings that would not load this visit
+  const posLengths = createPositionLengths(safeLocalStorage());
+  let pendingSwap = null; // { frac, play } while a newly chosen voice's recording loads
   const canSpeak = speechSupported();
   const chunks = chunkForSpeech(speechBlocks(lesson.markdown || ''));
 
@@ -183,9 +198,40 @@ export async function renderLesson(ctx, route) {
   const sourceNote = h('p', { class: 'source-note', role: 'note' });
   const resumeNote = h('p', { class: 'resume-note', hidden: true });
   const autoplayToggle = toggle('Autoplay next page', ctx.prefs.get().autoplayNext, (v) => ctx.prefs.set({ autoplayNext: v }));
-  const credit = audioPath && lesson.voice
-    ? h('p', { class: 'voice-credit' }, icon('speaker'), h('span', null, voiceLine(lesson.voice), ' · '), h('a', { href: `${href.about()}?credits` }, 'Credits'))
+  const options = voiceOptions(voices, narrations);
+  const showPicker = narrations.length > 0 && options.length > 1;
+  const voiceSel = showPicker ? h('select', { class: 'voice-select', id: 'voice-select' }) : null;
+  const voicePick = showPicker
+    ? h('div', { class: 'voice-pick' }, h('label', { for: 'voice-select' }, icon('speaker'), h('span', null, 'Voice')), voiceSel)
     : null;
+  const credit = h('p', { class: 'voice-credit', hidden: true });
+  const voiceNote = h('p', { class: 'voice-note', role: 'note', hidden: true });
+  function drawVoice() {
+    clear(credit);
+    const recorded = !!narration && !!engine && engine.kind === 'audio';
+    credit.hidden = !recorded;
+    if (recorded) {
+      // (Element.append would print a null child as the word "null".)
+      if (!showPicker) credit.append(icon('speaker'));
+      credit.append(
+        h('span', null, narration.voice ? voiceLine(narration.voice, voices) : 'Recorded narration', ' · '),
+        h('a', { href: `${href.about()}?credits` }, 'Credits'));
+    }
+    if (voiceSel) {
+      clear(voiceSel);
+      for (const o of options) {
+        const usable = o.available && !failedVoices.has(o.id);
+        voiceSel.append(h('option', { value: o.id, disabled: usable ? null : true, selected: recorded && o.id === narration.id ? true : null },
+          usable ? o.label : `${o.label} (not recorded for this page yet)`));
+      }
+      if (!recorded) voiceSel.selectedIndex = -1;
+    }
+    const want = ctx.prefs.get().voice;
+    const wanted = want ? options.find((o) => o.id === want) : null;
+    const fellBack = recorded && !!wanted && want !== narration.id;
+    voiceNote.hidden = !fellBack;
+    voiceNote.textContent = fellBack ? `${wanted.name} has not recorded this page yet, so ${narrationName(voices, narration)} reads it.` : '';
+  }
 
   const controls = h('div', { class: 'controls' },
     h('div', { class: 'scrub-row' }, timeCur, scrub, timeDur),
@@ -194,7 +240,7 @@ export async function renderLesson(ctx, route) {
 
   const playerCard = h('section', { class: 'player card', 'aria-label': 'Audio player' },
     sourceNote, controls, resumeNote,
-    h('div', { class: 'player-foot' }, autoplayToggle, credit,
+    h('div', { class: 'player-foot' }, autoplayToggle, voicePick, credit, voiceNote,
       h('details', { class: 'keys' },
         h('summary', null, icon('keyboard'), h('span', null, 'Shortcuts')),
         h('ul', null,
@@ -308,7 +354,10 @@ export async function renderLesson(ctx, route) {
     if (!force && now - lastSave < SAVE_EVERY_MS) return;
     lastSave = now;
     const t = engine.currentTime;
-    if (t > 1) ctx.store.savePosition(key, t);
+    if (t > 1) {
+      ctx.store.savePosition(key, t);
+      if (engine.kind === 'audio' && engine.duration) posLengths.set(key, engine.duration);
+    }
   }
 
   function bind(e) {
@@ -324,12 +373,20 @@ export async function renderLesson(ctx, route) {
       e.on('ended', () => onFinished()),
       e.on('blocked', () => { updateControls(); }),
       e.on('error', (err) => {
-        if (e.kind === 'audio' && canSpeak) {
+        const other = e.kind === 'audio' && narration
+          ? (failedVoices.add(narration.id), narrations.find((n) => !failedVoices.has(n.id)))
+          : null;
+        if (other) {
+          // This voice's recording would not load: another voice has the same page.
+          swapTo(other, { play: pendingSwap ? pendingSwap.play : !e.paused });
+        } else if (e.kind === 'audio' && canSpeak) {
           const wasAt = e.currentTime;
+          pendingSwap = null;
           e.destroy();
           bind(createSpeechEngine(chunks, { rate: ctx.prefs.get().rate }));
           setSourceNote('speech', 'The recording could not be loaded, so your browser’s built-in voice reads this page instead.');
           if (wasAt > 0) engine.seekTo(wasAt);
+          drawVoice();
         } else if (e.kind === 'speech') {
           // Blocked (no user gesture yet) or stalled: keep the controls so Play can retry.
           const code = err && err.error;
@@ -345,27 +402,69 @@ export async function renderLesson(ctx, route) {
       }),
     ];
     if (e.kind === 'audio') {
-      offs.push(e.on('ready', () => applyResume()));
+      offs.push(e.on('ready', () => {
+        if (!pendingSwap) { applyResume(); return; }
+        // A voice change: carry on from the same point in the page.
+        const swap = pendingSwap;
+        pendingSwap = null;
+        if (e.duration && swap.frac > 0) e.seekTo(Math.max(0, swap.frac * e.duration - 1));
+        e.el.muted = false;
+      }));
     }
     unbindEngine = () => offs.forEach((off) => off());
     updateControls();
+  }
+
+  /** Replace the playing recording with another voice's, at the same proportion of the page. */
+  function swapTo(next, { play } = {}) {
+    const d = engine ? engine.duration : 0;
+    const frac = engine && d ? Math.min(1, engine.currentTime / d) : 0;
+    const keepPlaying = play === undefined ? !!engine && !engine.paused : play;
+    if (unbindEngine) { unbindEngine(); unbindEngine = null; }
+    if (engine) engine.destroy();
+    narration = next;
+    pendingSwap = { frac: pendingSwap ? pendingSwap.frac : frac, play: keepPlaying };
+    setSourceNote('audio');
+    controls.hidden = false;
+    resumeNote.hidden = true;
+    const e = createAudioEngine(next.audio, { rate: ctx.prefs.get().rate });
+    bind(e);
+    if (keepPlaying) {
+      // Start inside this user gesture (Safari), silently until the seek lands.
+      if (pendingSwap.frac > 0) e.el.muted = true;
+      e.play();
+    }
+    drawVoice();
+    drawMini();
+  }
+
+  if (voiceSel) {
+    voiceSel.addEventListener('change', () => {
+      const id = voiceSel.value;
+      ctx.prefs.set({ voice: id });
+      const next = narrations.find((n) => n.id === id);
+      if (!next || (narration && next.id === narration.id && engine && engine.kind === 'audio')) { drawVoice(); return; }
+      swapTo(next);
+    });
   }
 
   function applyResume() {
     const rec = ctx.store.get(key);
     if (!rec || rec.status !== 'in_progress' || rec.position < 4) return;
     const d = engine.duration;
-    if (d && rec.position > d - 5) return;
-    engine.seekTo(Math.max(0, rec.position - 2));
+    // Saved with another voice's (longer or shorter) recording: land on the same place in the page.
+    const pos = engine.kind === 'audio' ? scalePosition(rec.position, posLengths.get(key), d) : rec.position;
+    if (pos < 4 || (d && pos > d - 5)) return;
+    engine.seekTo(Math.max(0, pos - 2));
     resumeNote.hidden = false;
     clear(resumeNote);
-    resumeNote.append(`Picking up where you left off, at ${formatTime(rec.position)}. `,
+    resumeNote.append(`Picking up where you left off, at ${formatTime(pos)}. `,
       h('button', { type: 'button', class: 'link-btn', onClick: () => { engine.seekTo(0); resumeNote.hidden = true; } }, 'Start from the beginning'));
   }
 
-  if (audioPath) {
+  if (narration) {
     setSourceNote('audio');
-    bind(createAudioEngine(audioPath, { rate: prefs.rate }));
+    bind(createAudioEngine(narration.audio, { rate: prefs.rate }));
   } else if (canSpeak && chunks.length) {
     setSourceNote('speech');
     bind(createSpeechEngine(chunks, { rate: prefs.rate }));
@@ -374,6 +473,7 @@ export async function renderLesson(ctx, route) {
     setSourceNote('none');
     controls.hidden = true;
   }
+  drawVoice();
 
   // ----- mode ---------------------------------------------------------------
   function setMode(m, { persist = true } = {}) {

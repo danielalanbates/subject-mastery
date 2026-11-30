@@ -2,23 +2,28 @@
 # Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 # help@batesai.org · https://batesai.org
 """
-voice_compare.py - A/B any number of Piper voices on the same lessons (see docs/VOICE.md).
+voice_compare.py - measure narration voices on real lessons, with the production code path.
 
-    python3 voice_compare.py --out DIR --voices en_US-norman-medium,en_US-ryan-high A.md [B.md ...]
-    python3 voice_compare.py --out DIR --report A.md [B.md ...]     # markdown table from saved results
+    python3 voice_compare.py --out <dir> --voices hadley,preston,john <lesson key> [<lesson key> ...]
+    python3 voice_compare.py --out <dir> --report          # print the markdown table from saved results
+    python3 voice_compare.py --out <dir> --mos             # add predicted naturalness (UTMOS) to saved results
 
-For every voice and lesson it records render speed (x realtime), audio length and words per
-minute, integrated loudness and true peak (ffmpeg ebur128), clipped samples (raw Piper WAV and
-decoded MP3), worker memory, and the Groq Whisper (free whisper-large-v3) word-error-rate
-against the speakable text that tts.py feeds Piper. Rendering and encoding are tts.py's own
-code, so the numbers match production (same LENGTH_SCALE, pauses and loudnorm).
-"WER raw" is tts.py compare's formula. "WER normalised" (--report) first evens out spellings that
-are not voice errors (digits, "$", "St.", apostrophes) and sets aside whole sentences Whisper skipped.
+Voices are ids from pipeline/voices.json, of any status (a voice being tried out is listed there
+as "candidate", which keeps it out of every build). Each voice reads each lesson through tts.py's
+own worker, normaliser profile, pauses and MP3 encoding, so the numbers are what production gets.
 
-Voices are looked up in SM_VOICES_DIR, then ~/Downloads/subject-mastery-build/voices, then
-VanaVoice (read-only). Exactly one Piper process of ours runs at a time. Results are written to
-DIR/results.json after every render, and a rerun skips pairs already measured. Run it with
-SM_TMP_DIR set so the WAVs land outside the main pipeline's tmp folder.
+Measured per voice and lesson:
+  - speed: synthesis seconds, x realtime (this machine, whatever else is running: note the load)
+  - pace: words per minute, and the page length in seconds (the ten-minute rule)
+  - audio check: every segment heard back by local Whisper (asr_worker.py), normalised word error
+    and the skip / repeat / garble verdict of asr_check.judge (the same gate production uses)
+  - loudness (LUFS), true peak and clipped samples of the MP3
+  - with --mos: UTMOS (utmos22_strong), a model's guess at how natural listeners would rate it,
+    on up to MOS_CLIPS ten-second clips per recording. It needs torch in the Python that runs this
+    tool and downloads the predictor once. It is a proxy, never a substitute for listening.
+
+Results: <out>/results.json, and <out>/<voice id>/<lesson>.mp3 for side-by-side listening.
+This replaces the 2026-10 Piper-only version (archive/2026-11-29/voice_compare_piper_groq.py).
 """
 import argparse
 import array
@@ -28,33 +33,18 @@ import re
 import subprocess
 import sys
 import time
-import urllib.error
 import wave
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asr_check  # noqa: E402
 import tts  # noqa: E402
 
-SEARCH = [d for d in (os.environ.get("SM_VOICES_DIR"), os.path.join(tts.BUILD, "voices"),
-                      os.path.join(tts.VANAVOICE, "voices")) if d]
-
-
-def voice_dir(voice):
-    for d in SEARCH:
-        if os.path.exists(os.path.join(d, voice + ".onnx")):
-            return d
-    raise SystemExit(f"voice not found in {SEARCH}: {voice}")
+MOS_CLIPS = 6
 
 
 def clipped(samples):
     return samples.count(32767) + samples.count(-32768)
-
-
-def wav_stats(path):
-    with wave.open(path, "rb") as w:
-        a = array.array("h", w.readframes(w.getnframes()))
-    peak = max(max(a), -min(a)) if a else 0
-    return {"rawPeak": round(peak / 32768, 4), "rawClipped": clipped(a)}
 
 
 def mp3_stats(path):
@@ -72,181 +62,167 @@ def mp3_stats(path):
             "mp3Clipped": clipped(a)}
 
 
-def whisper(path, tries=8):
-    """tts._whisper with patience for Groq's free audio-seconds-per-hour limit (HTTP 429)."""
-    for i in range(tries):
-        try:
-            return tts._whisper(path)
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or i == tries - 1:
-                raise
-            wait = min(900, int(float(e.headers.get("retry-after") or 60)) + 5)
-            print(f"    whisper 429, waiting {wait}s", flush=True)
-            time.sleep(wait)
-
-
-def _canon(text):
-    """Word list with the spelling differences that are not voice errors evened out: Whisper writes
-    "19th", "66", "St." and "God's" where the script says "nineteenth", "sixty six", "Saint", "God’s"."""
-    def cardinal(n):
-        if n < 100:
-            return tts.two(n) or "zero"
-        if n < 1000:
-            return tts.two(n // 100) + " hundred" + (" " + tts.two(n % 100) if n % 100 else "")
-        return cardinal(n // 1000) + " thousand" + (" " + cardinal(n % 1000) if n % 1000 else "")
-
-    text = re.sub(r"(?<=\d),(?=\d{3})", "", text.lower().replace("’", "'"))
-    text = re.sub(r"\$(\d+)", r"\1 dollars", text).replace("%", " percent ")
-    text = re.sub(r"(?<=[a-z])(?=\d)", " ", text)   # "fadh2" -> "fadh 2"
-    out = []
-    for w in re.findall(r"[a-z0-9']+", text):
-        w = w.replace("'", "")
-        m = re.fullmatch(r"(\d+)(st|nd|rd|th)?", w)
-        if m and m.group(2) and int(m.group(1)) < 100:
-            w = tts.ordinal(int(m.group(1)))
-        elif m and not m.group(2) and 1100 <= int(w) <= 2099:
-            w = tts.year_words(int(w))
-        elif m and not m.group(2) and int(w) < 1000000:
-            w = cardinal(int(w))
-        out.extend({"st": "saint", "dr": "doctor", "mr": "mister"}.get(x, x) for x in w.replace("-", " ").split())
-    # tts.py spells acronyms letter by letter ("N A D H", "B C E"); Whisper writes "NADH", "BCE"
-    merged, in_run = [], False
-    for i, w in enumerate(out):
-        single = len(w) == 1 and w.isalpha()
-        nxt = out[i + 1] if i + 1 < len(out) else ""
-        if single and w in "ai" and not (len(nxt) == 1 and nxt.isalpha()):
-            single = False   # the words "a" and "I" after an acronym, not part of it
-        if single and in_run:
-            merged[-1] += w
-        else:
-            merged.append(w)
-        in_run = single
-    return merged
-
-
-def norm_wer(ref, hyp, skip_run=8):
-    """(word-error-rate %, words in Whisper skips): canonical spelling, and any run of >= skip_run
-    reference words with no transcript at all is set aside as a Whisper skip (full-file Whisper
-    sometimes drops a whole sentence; re-transcribing that slice alone shows the audio is fine)."""
-    import difflib
-    r, h = _canon(ref), _canon(hyp)
-    errors = skipped = 0
-    for op, a1, a2, b1, b2 in difflib.SequenceMatcher(None, r, h, autojunk=False).get_opcodes():
-        if op == "delete" and a2 - a1 >= skip_run:
-            skipped += a2 - a1
-        elif op != "equal":
-            errors += max(a2 - a1, b2 - b1)
-    return round(100 * errors / max(1, len(r) - skipped), 2), skipped
-
-
-def report(out_dir, lessons):
-    rows = json.load(open(os.path.join(out_dir, "results.json")))
-    refs = {}
-    for path in lessons:
-        with open(path) as f:
-            refs[os.path.splitext(os.path.basename(path))[0]] = " ".join(s for s, _ in tts.speech_segments(f.read()))
-    by_voice = {}
-    for r in rows:
-        if r["lesson"] not in refs:
-            continue
-        r["normWer"], r["skipped"] = None, 0
-        txt = os.path.join(out_dir, r["voice"], r["lesson"] + ".whisper.txt")
-        if os.path.exists(txt):
-            with open(txt) as f:
-                r["normWer"], r["skipped"] = norm_wer(refs[r["lesson"]], f.read())
-        by_voice.setdefault(r["voice"], []).append(r)
-    print("| Voice | WER raw | WER normalised | Mean normalised WER | Words/min | x realtime | LUFS | "
-          "True peak dBFS | Clipped samples (Piper WAV / MP3) | Worker RSS MB |")
-    print("|---|---|---|---|---|---|---|---|---|---|")
-    for v, rs in by_voice.items():
-        rs.sort(key=lambda r: r["lesson"])
-
-        def j(fmt):
-            return " · ".join(fmt.format(**r) for r in rs)
-        norm = [r["normWer"] for r in rs if r.get("normWer") is not None]
-        skips = sum(r.get("skipped") or 0 for r in rs)
-        print(f"| {v} | {j('{wer}')} | {j('{normWer}')}{f' ({skips} words lost to a Whisper skip)' if skips else ''} | "
-              f"{sum(norm) / max(1, len(norm)):.2f} | {j('{wpm}')} | {j('{xRealtime}')} | {j('{lufs}')} | "
-              f"{j('{truePeakDb}')} | {j('{rawClipped} / {mp3Clipped}')} | {max(r['workerRssMb'] or 0 for r in rs)} |")
-    print("\nEach cell lists the lessons in this order: " + ", ".join(sorted(refs)))
-    with open(os.path.join(out_dir, "results-normalised.json"), "w") as f:
-        json.dump(rows, f, indent=1)
-
-
 def rss_mb(pid):
     out = subprocess.run(["ps", "-o", "rss=", "-p", str(pid)], capture_output=True, text=True).stdout.strip()
     return round(int(out) / 1024) if out else None
 
 
+def lesson_path(key):
+    sid, rest = key.split("/", 1)
+    return os.path.join(tts.CONTENT, sid, "lessons", rest + ".md")
+
+
+def load(out):
+    p = os.path.join(out, "results.json")
+    return json.load(open(p)) if os.path.exists(p) else []
+
+
+def save(out, rows):
+    with open(os.path.join(out, "results.json"), "w") as f:
+        json.dump(rows, f, indent=1)
+
+
+def run(out, voice_ids, keys, asr_model):
+    rows = load(out)
+    have = {(r["voice"], r["lesson"]) for r in rows}
+    listener = tts.Listener(asr_model, 4)
+    try:
+        for vid in voice_ids:
+            cfg = tts.find_voice(vid)
+            todo = [k for k in keys if (cfg["id"], k) not in have]
+            if not todo:
+                continue
+            t0 = time.time()
+            worker = tts.Worker(cfg)
+            load_s = time.time() - t0
+            enc = tts.encode_settings(cfg)
+            try:
+                for key in todo:
+                    with open(lesson_path(key)) as f:
+                        md = f.read()
+                    segs = tts.speech_segments(md, cfg.get("normaliser", 1))
+                    name = key.replace("/", "__")
+                    os.makedirs(os.path.join(out, cfg["id"]), exist_ok=True)
+                    wav = os.path.join(out, cfg["id"], name + ".wav")
+                    mp3 = os.path.join(out, cfg["id"], name + ".mp3")
+                    t0 = time.time()
+                    raw, report = worker.render(segs, wav, tts.base_seed(cfg))
+                    synth = time.time() - t0
+                    rss = rss_mb(worker.p.pid)
+                    row = {"voice": cfg["id"], "tag": tts.voice_tag(cfg), "lesson": key, "loadSec": round(load_s, 1),
+                           "synthSec": round(synth, 1), "rawSec": round(raw, 1), "xRealtime": round(raw / synth, 1),
+                           "workerRssMb": rss, "load1": round(os.getloadavg()[0], 1)}
+                    words = len(re.findall(r"[A-Za-z0-9']+", " ".join(s for s, _ in segs)))
+                    if report:
+                        listener.submit(wav, tts.spans_of(segs, report))
+                        heard = listener.collect()
+                    else:   # an engine that does not report segment lengths: hear the whole file in one go
+                        with wave.open(wav, "rb") as w:
+                            total = w.getnframes() / w.getframerate()
+                        listener.submit(wav, [(0, total)])
+                        heard = listener.collect()
+                        segs_for_check = [(" ".join(s for s, _ in segs), 0)]
+                    qa = asr_check.judge(segs if report else segs_for_check, heard)
+                    with open(os.path.join(out, cfg["id"], name + ".heard.json"), "w") as f:
+                        json.dump({"segments": [s for s, _ in segs], "heard": heard, "check": qa}, f, indent=1)
+                    tts.encode(wav, mp3, re.sub(r"^#\s+", "", md.splitlines()[0]).strip(), "voice test", enc)
+                    os.remove(wav)   # 20 MB a page; the MP3 is what listeners (and --mos) hear
+                    dur = tts.duration(mp3)
+                    row.update(durationSec=round(dur, 1), words=words, wpm=round(words / (dur / 60)),
+                               wer=qa["wer"], worstSegmentWer=qa["worstSegmentWer"], check=qa["status"],
+                               issues=[i["why"] for i in qa["issues"]], perSegmentCheck=bool(report), **mp3_stats(mp3))
+                    rows.append(row)
+                    save(out, rows)
+                    print(f"{cfg['id']:10} {key}: {dur:.0f}s, {row['wpm']} wpm, x{row['xRealtime']} realtime, "
+                          f"heard back {qa['wer']}% off ({qa['status']}), {row['lufs']} LUFS, peak {row['truePeakDb']} dBTP",
+                          flush=True)
+            finally:
+                worker.close()
+    finally:
+        listener.close()
+
+
+def mos(out):
+    """Predicted naturalness (UTMOS22 strong) on evenly spaced ten-second clips of each recording."""
+    import numpy as np
+    import torch
+    predictor = torch.hub.load("tarepan/SpeechMOS:v1.2.0", "utmos22_strong", trust_repo=True)
+    predictor.eval()
+    rows = load(out)
+    for r in rows:
+        if r.get("utmos") is not None:
+            continue
+        mp3 = os.path.join(out, r["voice"], r["lesson"].replace("/", "__") + ".mp3")
+        if not os.path.exists(mp3):
+            continue
+        rate = 16000   # the predictor's own rate; scored on the published MP3, as listeners hear it
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", str(rate), "-"],
+                             capture_output=True, check=True, timeout=300).stdout
+        pcm = np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
+        clip = 10 * rate
+        starts = np.linspace(20 * rate, max(20 * rate, len(pcm) - clip - 5 * rate), MOS_CLIPS).astype(int)
+        scores = []
+        for s0 in starts:
+            piece = pcm[s0:s0 + clip]
+            if len(piece) < clip // 2:
+                continue
+            with torch.no_grad():
+                scores.append(float(predictor(torch.from_numpy(piece).unsqueeze(0), rate)))
+        if scores:
+            r["utmos"] = round(sum(scores) / len(scores), 3)
+            r["utmosMin"] = round(min(scores), 3)
+            print(f"{r['voice']:10} {r['lesson']}: UTMOS {r['utmos']} (lowest clip {r['utmosMin']})", flush=True)
+            save(out, rows)
+
+
+def report(out):
+    rows = load(out)
+    lessons = sorted({r["lesson"] for r in rows})
+    by = {}
+    for r in rows:
+        by.setdefault(r["voice"], []).append(r)
+    has_mos = any(r.get("utmos") is not None for r in rows)
+    print("| Voice | Engine:model | Heard-back error % (per lesson) | Mean error % | Check | "
+          + ("UTMOS (mean) | " if has_mos else "") + "Words/min | Longest page (s) | x realtime | LUFS | Max true peak dBTP | Clipped | Worker RSS MB |")
+    print("|---|---|---|---:|---|" + ("---:|" if has_mos else "") + "---:|---:|---:|---|---:|---:|---:|")
+    def mean(xs):
+        xs = [x for x in xs if x is not None]
+        return sum(xs) / len(xs) if xs else float("nan")
+    order = sorted(by, key=lambda v: (-(mean([r.get("utmos") for r in by[v]]) if has_mos else 0), mean([r["wer"] for r in by[v]])))
+    for v in order:
+        rs = sorted(by[v], key=lambda r: r["lesson"])
+        fails = sum(1 for r in rs if r["check"] != "ok")
+        print(f"| {v} | {rs[0]['tag']} | {' · '.join(str(r['wer']) for r in rs)} | {mean([r['wer'] for r in rs]):.2f} | "
+              f"{'all ok' if not fails else f'{fails} of {len(rs)} failed'} | "
+              + (f"{mean([r.get('utmos') for r in rs]):.2f} | " if has_mos else "")
+              + f"{round(mean([r['wpm'] for r in rs]))} | {max(r['durationSec'] for r in rs):.0f} | "
+              f"{min(r['xRealtime'] for r in rs)}–{max(r['xRealtime'] for r in rs)} | "
+              f"{min(r['lufs'] for r in rs)} to {max(r['lufs'] for r in rs)} | {max(r['truePeakDb'] for r in rs)} | "
+              f"{sum(r['mp3Clipped'] for r in rs)} | {max(r['workerRssMb'] or 0 for r in rs)} |")
+    print("\nLessons, in cell order: " + ", ".join(lessons))
+    for v in order:
+        for r in sorted(by[v], key=lambda r: r["lesson"]):
+            for why in r.get("issues", []):
+                print(f"- {v} · {r['lesson']}: {why}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--voices", help="comma-separated voice names")
+    ap.add_argument("--voices", help="comma-separated voice ids from voices.json")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--report", action="store_true", help="print the markdown table from saved results only")
-    ap.add_argument("lessons", nargs="+")
+    ap.add_argument("--asr", default="base.en", help="faster-whisper model that hears the recordings back")
+    ap.add_argument("--report", action="store_true")
+    ap.add_argument("--mos", action="store_true")
+    ap.add_argument("lessons", nargs="*", help="lesson keys, e.g. economics/m01-foundations/l01-scarcity")
     a = ap.parse_args()
-    if a.report:
-        report(a.out, a.lessons)
-        return
-    if not a.voices:
-        ap.error("--voices is required unless --report")
     os.makedirs(a.out, exist_ok=True)
-    tmp = os.environ.get("SM_TMP_DIR") or os.path.join(a.out, "tmp")
-    os.makedirs(tmp, exist_ok=True)
-    res_path = os.path.join(a.out, "results.json")
-    results = json.load(open(res_path)) if os.path.exists(res_path) else []
-    done = {(r["voice"], r["lesson"]) for r in results if r.get("wer") is not None}
-    lessons = []
-    for path in a.lessons:
-        with open(path) as f:
-            md = f.read()
-        segs = tts.speech_segments(md)
-        ref = " ".join(s for s, _ in segs)
-        lessons.append((os.path.splitext(os.path.basename(path))[0], segs, ref, md))
-    for voice in [v.strip() for v in a.voices.split(",") if v.strip()]:
-        todo = [ls for ls in lessons if (voice, ls[0]) not in done]
-        if not todo:
-            continue
-        tts.VOICES = voice_dir(voice)
-        t0 = time.time()
-        piper = tts.Piper(voice)
-        load = time.time() - t0
-        try:
-            for name, segs, ref, md in todo:
-                vdir = os.path.join(a.out, voice)
-                os.makedirs(vdir, exist_ok=True)
-                wav = os.path.join(tmp, f"{voice}-{name}.wav")
-                mp3 = os.path.join(vdir, name + ".mp3")
-                t1 = time.time()
-                raw = piper.render(segs, wav)
-                synth = time.time() - t1
-                mem = rss_mb(piper.p.pid)
-                ws = wav_stats(wav)
-                tts.encode(wav, mp3, re.sub(r"^#\s+", "", md.splitlines()[0]).strip(), "voice test")
-                os.remove(wav)
-                dur = tts.duration(mp3)
-                words = len(re.findall(r"[A-Za-z0-9']+", ref))
-                row = {"voice": voice, "lesson": name, "voicesDir": tts.VOICES, "loadSec": round(load, 1),
-                       "synthSec": round(synth, 1), "rawSec": round(raw, 1), "durationSec": round(dur, 1),
-                       "xRealtime": round(dur / synth, 1), "words": words, "wpm": round(words / (dur / 60)),
-                       "workerRssMb": mem, **ws, **mp3_stats(mp3), "wer": None}
-                try:
-                    hyp = whisper(mp3)
-                    with open(os.path.join(vdir, name + ".whisper.txt"), "w") as f:
-                        f.write(hyp)
-                    row["wer"] = round(tts._wer(ref, hyp) * 100, 2)
-                except Exception as e:  # noqa: BLE001 - keep the render, record why WER is missing
-                    row["werError"] = f"{type(e).__name__}: {e}"[:300]
-                results = [r for r in results if (r["voice"], r["lesson"]) != (voice, name)] + [row]
-                with open(res_path + ".tmp", "w") as f:
-                    json.dump(results, f, indent=1)
-                os.replace(res_path + ".tmp", res_path)
-                print(f"{voice} {name}: {dur:.0f}s audio, {row['wpm']} wpm, synth {synth:.0f}s "
-                      f"(x{row['xRealtime']}), {row['lufs']} LUFS, TP {row['truePeakDb']} dB, "
-                      f"clipped raw/mp3 {ws['rawClipped']}/{row['mp3Clipped']}, rss {mem} MB, WER {row['wer']}%",
-                      flush=True)
-        finally:
-            piper.close()
+    os.makedirs(tts.TMP, exist_ok=True)
+    if a.voices and a.lessons:
+        run(a.out, [v.strip() for v in a.voices.split(",") if v.strip()], a.lessons, a.asr)
+    if a.mos:
+        mos(a.out)
+    if a.report or not (a.voices and a.lessons):
+        report(a.out)
 
 
 if __name__ == "__main__":

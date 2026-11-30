@@ -526,7 +526,9 @@ def main():
     base = f'http://127.0.0.1:{srv.server_address[1]}/'
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True, args=['--autoplay-policy=no-user-gesture-required'])
+            # Silent and independent of the Mac's speakers: --disable-audio-output gives Chromium a null audio sink with its
+            # own clock. Without it playback stalls whenever the system audio device is not running (seen 2026-11-30).
+            browser = p.chromium.launch(headless=True, args=['--autoplay-policy=no-user-gesture-required', '--mute-audio', '--disable-audio-output'])
             try:
                 for key, part in (('a', part_a), ('b', part_b), ('c', part_c)):
                     if key not in PARTS:

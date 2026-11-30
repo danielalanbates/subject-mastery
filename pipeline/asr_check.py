@@ -96,8 +96,8 @@ def canon(text):
     for i, w in enumerate(out):
         single = len(w) == 1 and w.isalpha()
         nxt = out[i + 1] if i + 1 < len(out) else ""
-        if single and w in "ai" and not (len(nxt) == 1 and nxt.isalpha()):
-            single = False   # the words "a" and "I" after an acronym, not part of it
+        if single and w in "ai" and not in_run and not (len(nxt) == 1 and nxt.isalpha()):
+            single = False   # the ordinary words "a" and "I"; inside a run they are letters ("D N A", "C I A")
         if single and in_run:
             merged[-1] += w
         else:

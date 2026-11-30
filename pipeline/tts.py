@@ -24,6 +24,7 @@ protocol documented in piper_worker.py). Stops before free disk would fall under
 """
 import argparse
 import collections
+import concurrent.futures
 import hashlib
 import json
 import os
@@ -639,12 +640,23 @@ def run(args):
     log(f"tts end: rendered {ctx['done']}{tail} in {(time.time() - t_run) / 60:.0f} min; free disk {free_gb():.1f} GB")
 
 
-def publish(ctx, item, wav, raw, t0, extra=None, heard=""):
-    """Encode a finished page WAV, write its sidecar, and clear any earlier failure note."""
-    key, segs, sha, mp3, side, album, text = item
-    cfg = ctx["cfg"]
+def encode_page(ctx, item, wav):
+    """Encode a finished page WAV to its MP3 (blocking; render_checked runs it on a side thread)."""
+    _key, _segs, _sha, mp3, _side, album, text = item
     os.makedirs(os.path.dirname(mp3), exist_ok=True)
     encode(wav, mp3, re.sub(r"^#\s+", "", text.splitlines()[0]).strip(), album, ctx["enc"])
+
+
+def publish(ctx, item, wav, raw, t0, extra=None, heard=""):
+    """Encode a finished page WAV, write its sidecar, and clear any earlier failure note."""
+    encode_page(ctx, item, wav)
+    record(ctx, item, raw, t0, extra, heard)
+
+
+def record(ctx, item, raw, t0, extra=None, heard=""):
+    """After a page's MP3 exists: write its sidecar, clear any earlier failure note, log it."""
+    key, segs, sha, mp3, side, album, text = item
+    cfg = ctx["cfg"]
     dur = duration(mp3)
     if not 0 < dur <= 600:   # the ten-minute page rule holds for every voice
         log(f"  WARNING {key}: {dur:.0f}s is outside the ten-minute page rule; build.py will refuse it")
@@ -711,7 +723,24 @@ def render_checked(ctx):
     fresh = collections.deque()         # (lesson, segment, attempt) not yet tried
     again = collections.deque()         # retakes, served first
     pending = None                      # the take the listener is hearing now
-    stats = {"failed": 0, "retakes": 0, "stopped": False}
+    stats = {"failed": 0, "retakes": 0, "stopped": False, "synth": 0.0, "listen": 0.0}
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=2)   # MP3 encoding, off the engine's path
+    encoding = []                       # (future, lesson index, page WAV, raw seconds, sidecar extras, log note)
+
+    def reap(wait=False):
+        """Record every page whose MP3 has finished encoding (all of them when wait=True)."""
+        for job in list(encoding):
+            fut, li, page, raw, extra, heard = job
+            if not (wait or fut.done()):
+                continue
+            encoding.remove(job)
+            try:
+                fut.result()
+                record(ctx, state[li]["item"], raw, state[li]["t0"], extra, heard)
+            except (RuntimeError, subprocess.SubprocessError, OSError) as e:
+                give_up(li, f"could not encode it: {e}")
+            finally:
+                drop([page])
 
     def drop(paths):
         for p in paths:
@@ -766,12 +795,15 @@ def render_checked(ctx):
         text = st["item"][1][si][0]
         wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
         seed = seed0 + si + 100003 * (attempt + prior.get(st["item"][0], 0))
+        t = time.time()
         try:
             seconds, _report = worker.render([[text, 0]], wav, seed)
         except RuntimeError as e:
             drop([wav])
             give_up(li, f"the engine could not render it: {e}", si)
             return None
+        finally:
+            stats["synth"] += time.time() - t
         return (li, si, attempt, wav, seconds)
 
     def finish(li):
@@ -796,18 +828,27 @@ def render_checked(ctx):
             summary = asr_check.page_summary(st["best"])
             extra = {"seed": seed0, "check": {"asr": check["asr"], "wer": summary["wer"], "retakes": st["retakes"],
                                               "blemishes": summary["blemishes"]}}
+            notes = [{"segment": i, "why": v["why"], "script": item[1][i][0][-80:], "heard": v["heard"][-80:]}
+                     for i, v in enumerate(st["best"]) if v["verdict"] == "retry"]
+            if notes:
+                extra["check"]["notes"] = notes   # what the listener still heard differently, for review
             heard = f", heard back {summary['wer']}% off" + (f", {st['retakes']} retake(s)" if st["retakes"] else "") \
                 + (f", {summary['blemishes']} blemish(es) kept" if summary["blemishes"] else "")
-            publish(ctx, item, page, frames / max(1, rate), st["t0"], extra, heard)
+            encoding.append((pool.submit(encode_page, ctx, item, page), li, page, frames / max(1, rate), extra, heard))
+        except BaseException:
+            drop([page])
+            raise
         finally:
-            drop([page] + [b["wav"] for b in st["best"] if b])
+            drop(b["wav"] for b in st["best"] if b)
             st["best"] = []
 
     def settle(p):
         nonlocal second
         li, si, attempt, wav, seconds = p
         st = state[li]
+        t = time.time()
         heard = listener.collect()[0]
+        stats["listen"] += time.time() - t   # time the engine stood idle waiting for the listener
         if st["dead"]:
             drop([wav])
             return
@@ -841,8 +882,8 @@ def render_checked(ctx):
         if st["open"] == 0:
             try:
                 finish(li)
-            except (RuntimeError, subprocess.SubprocessError, OSError) as e:
-                give_up(li, f"could not encode it: {e}")
+            except (RuntimeError, OSError) as e:
+                give_up(li, f"could not assemble it: {e}")
 
     try:
         while True:
@@ -854,15 +895,20 @@ def render_checked(ctx):
             if current:
                 listener.submit(current[3], [(0, current[4])])
                 pending = current
+            reap()
             if not task and not pending and not again and not fresh and stats["stopped"]:
                 break
+        reap(wait=True)
     finally:
         worker.close()
         listener.close()
         if second:
             second.close()
+        pool.shutdown(wait=True)
         for st in state.values():
             drop(b["wav"] for b in st["best"] if b)
+        drop(job[2] for job in encoding)
+    log(f"time: {stats['synth']:.0f}s synthesizing, {stats['listen']:.0f}s waiting for the listener")
     return stats["failed"], stats["retakes"]
 
 

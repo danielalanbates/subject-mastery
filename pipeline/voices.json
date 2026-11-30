@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "about": "Narration voice registry (docs/CONTRACT.md v4, docs/VOICE.md). Order is the default preference: a page's default narration is the first voice in this list that has a current recording of it. status: active = rendered and published; legacy = published where recordings exist, no longer rendered for new pages; candidate = benchmark only, never published. Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org",
+  "voices": [
+    {
+      "id": "john",
+      "engine": "piper",
+      "model": "en_US-john-medium",
+      "status": "active",
+      "name": "John",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Steady, measured audiobook narrator",
+      "engineName": "Piper TTS",
+      "engineUrl": "https://github.com/OHF-Voice/piper1-gpl",
+      "engineLicence": "GPL-3.0-or-later",
+      "credit": "Voice by Bryce Beattie, trained on public-domain LibriVox audiobook recordings (fine-tuned from his Kristin voice)",
+      "licence": "public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
+      "sitePrefix": "audio/",
+      "hash": "v1",
+      "normaliser": 1,
+      "settings": { "lengthScale": 1.15, "sentenceSilence": 0.3 },
+      "encode": { "sampleRate": 22050, "bitrate": "40k", "filter": "loudnorm=I=-19:TP=-1.5:LRA=11" }
+    }
+  ]
+}

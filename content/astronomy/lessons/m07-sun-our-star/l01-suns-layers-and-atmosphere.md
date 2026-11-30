@@ -1,0 +1,21 @@
+# The Sun's Layers and Atmosphere
+
+Imagine holding a small thermometer just two inches away from a roaring campfire. You would feel an intense wave of heat immediately. Yet if you travel away from that fire into the bitter chill of a winter evening, the warmth drops off fast. Now think about the Sun. As we journey inward from the freezing vacuum of space where distant asteroids and frozen comets drift, we approach a furnace so vast that its outermost breath reaches a temperature of over a million kelvins. Welcome to our home star, the dynamic engine at the center of the solar system.
+
+To truly understand how this stellar engine operates, we must look at it layer by layer, moving steadily from the inside out. Deep within the core, conditions are extreme beyond imagination. Immense gravitational pressure compresses matter until hydrogen nuclei fuse into helium, releasing enormous amounts of energy through nuclear fusion. Surrounding this core is the radiative zone. In this layer, energy travels outward not as a direct breeze, but in the form of photons that bounce endlessly through a dense soup of plasma. A single particle may take hundreds of thousands of years to make its slow, zig-zagging journey through this region.
+
+Above the radiative zone lies the convective zone. Here, the transport of energy shifts gears. Massive columns of hot gas bubble upward toward the surface, release their heat into space, cool down, and sink back down in a continuous churning motion. This process looks very much like water boiling vigorously in a large pot on a hot kitchen stove.
+
+At the top of this convective churn sits the photosphere, which serves as the visible surface of the Sun. When we look at the Sun with a properly filtered telescope, the photosphere appears as the bright, grainy disk that defines our daytime sky. It has a temperature of about five thousand eight hundred kelvins. While this layer marks the boundary of the dense interior, the story of the Sun does not end there. A vast, complex solar atmosphere extends far beyond this bright boundary.
+
+Right above the photosphere lies the chromosphere, a reddish layer of lower density that glows brilliantly during a total solar eclipse when the blindingly bright disk of the Sun is blocked out by the Moon. As we move higher still into the outer atmosphere, the temperature behaves in a strange and surprising way. Instead of continuing to drop as we get farther from the central nuclear furnace, the temperature climbs sharply. This outer realm is the corona, a ghostly halo of plasma whose temperature soars to over a million kelvins. For many decades, the puzzle of why the corona is so much hotter than the surface below has driven intensive solar research.
+
+The outermost edge of the corona does not simply stop at a hard, well-defined boundary. Instead, the superheated gas escapes into space as a continuous, outward stream of charged particles known as the solar wind. This wind sweeps outward through the entire solar system at hundreds of kilometers per second, shaping the magnetic environments and upper atmospheres of every planet in its path.
+
+As an essential safety reminder, always remember that looking directly at the Sun without a certified solar filter can cause permanent, irreversible eye damage, and ordinary sunglasses are never safe for viewing our star. The layers of the Sun, from its bubbling interior surface to its scorching corona, set the stage for the dynamic magnetic spectacles we will explore next. In our upcoming lessons, we will examine how sunspots, the sunspot cycle, and disruptive space weather emerge from this turbulent plasma.
+
+## Key ideas
+- The Sun is structured in distinct interior zones, including the core and the radiative and convective zones, leading outward to the visible surface called the photosphere.
+- Above the photosphere lies the reddish chromosphere and the extremely hot corona, which reaches temperatures of over a million kelvins.
+- The outermost atmosphere streams continually outward into the solar system as the solar wind, sweeping past all the planets.
+- Looking directly at the Sun requires proper safety filters because unfiltered sunlight can permanently damage human eyes.

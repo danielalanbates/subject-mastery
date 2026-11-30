@@ -1,0 +1,24 @@
+# Earth as a Planet
+
+Imagine standing on the deck of a ship, watching the hull of a departing vessel sink slowly below the horizon before its mast disappears. That familiar sight, noticed by ancient Greek observers, gives us our first clue about our home. Earth is not a flat disk. It is a roughly spherical world. Building on our recent tour of the inner solar system, where we contrasted our planet with its rocky neighbors, we now turn inward to examine Earth itself. We want to understand what makes this world dynamic, habitable, and unique.
+
+To understand Earth, we must peel back its layers, much like an onion. Deep at the center lies the core, a dense sphere mostly made of iron and nickel. The inner core is solid, held together by immense pressure, while the outer core is liquid metal. As that liquid iron churns and flows beneath our feet, driven by heat escaping from the interior, it generates a powerful magnetic field. This invisible shield, called the magnetosphere, stretches far out into space and protects our atmosphere from being stripped away by the high-speed stream of charged particles blowing outward from the Sun.
+
+Surrounding the core is the mantle, a thick, rocky shell made of silicates that behaves rather like extremely thick, warm plastic over long periods. Heat from the core causes the mantle to churn in slow convection currents, carrying material upward and sinking cooler rock back down. Resting on top of the mantle is the crust, which is the cool, brittle outermost skin of the planet. Under the oceans, the crust is thin and dense, while beneath the continents, it is thick and buoyant.
+
+The crust and the uppermost part of the mantle are broken into huge, rigid slabs called tectonic plates. Because the mantle underneath is constantly moving, these plates drift slowly across the globe at rates of just a few centimeters a year, about as fast as a human fingernail grows. Where tectonic plates collide, they buckle upward to form towering mountain ranges, or one plate dives beneath another into a deep ocean trench, causing earthquakes and volcanic eruptions. Where plates pull apart, fresh molten rock rises from the mantle to create new crust. This constant recycling of rock through plate tectonics is unique among the inner planets and keeps our surface fresh and geologically active.
+
+Earth's active interior also supplies its atmosphere. Volcanic outgassing over billions of years released water vapor, carbon dioxide, and nitrogen, forming an envelope of air held close by gravity. Our atmosphere extends upward for hundreds of kilometers, growing thinner with altitude until it fades into the vacuum of space. While nitrogen makes up about seventy-eight percent of the dry air and oxygen makes up about twenty-one percent, it is the trace gases that control our climate through the greenhouse effect.
+
+Without the natural greenhouse effect, Earth would be a frozen wasteland with an average surface temperature well below freezing. Sunlight passes through the atmosphere and warms the ground, which then radiates heat outward as infrared radiation. Trace gases in the atmosphere, especially water vapor and carbon dioxide, absorb much of this outgoing heat and trap it near the surface, keeping the average global temperature at a comfortable fifteen degrees Celsius.
+
+What truly sets Earth apart from every other world in our solar system is the presence of life. Living organisms have transformed our planet over billions of years. Primitive photosynthetic microbes pumped oxygen into the oceans and air, paving the way for complex plants and animals. Today, life, water, and rock interact in a vast, self-regulating system. Plants draw carbon dioxide from the air, while weathering of rocks locks carbon away in limestone over long spans of time, stabilizing our climate against the brightening of the ancient Sun.
+
+As we look across the solar system, we see other worlds that are either too hot, too cold, or dead inside. Earth is the rare place where geology, atmosphere, and life came together in a delicate balance. Next, we will cross space to visit our constant companion, the Moon, to discover its origins and its deep gravitational ties to our planet.
+
+## Key ideas
+- Earth is a dynamic rocky planet with a layered interior consisting of a metallic core, a churning mantle, and a brittle crust.
+- Convection in the liquid outer core generates the global magnetic field, which shields the surface from the solar wind.
+- Plate tectonics continuously reshapes the surface by moving crustal slabs, driving volcanism, and recycling rock.
+- The greenhouse effect traps outgoing heat from the surface, keeping the planet warm enough for liquid water to exist.
+- Living things have actively altered Earth over billions of years, transforming the atmosphere and stabilizing the global climate.

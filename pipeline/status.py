@@ -20,14 +20,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, LOGS, REPO_FIXED, SUBJECTS  # noqa: E402
 
 import tts  # noqa: E402
-# Recording status is reported for the default narration voice (pipeline/voices.json).
-AUDIO = tts.audio_dir(tts.default_voice())
+# Recording status is reported per published voice (pipeline/voices.json): a sidecar next to the MP3.
+VOICES = [v for v in tts.load_voices() if v["status"] in tts.PUBLISHED_STATUSES]
 
 
 def table_and_modules():
     """(markdown table, per-module lines, list of missing keys, totals)."""
-    rows = ["| Subject | Modules | Lessons written | With audio | Audio minutes | Hand-reviewed | Draft models |",
-            "|---|---|---|---|---|---|---|"]
+    names = " | ".join(v["name"] for v in VOICES)
+    rows = [f"| Subject | Modules | Lessons written | With audio | {names} | Audio minutes | Hand-reviewed | Draft models |",
+            "|---|---|---|---|" + "---|" * len(VOICES) + "---|---|---|"]
     reviewed = set()
     hp = os.path.join(LOGS, "hand_reviewed.txt")
     if os.path.exists(hp):
@@ -53,7 +54,11 @@ def table_and_modules():
                 key = f"{sid}/{m['id']}/{ls['id']}"
                 c["total"] += 1
                 has_md = os.path.exists(os.path.join(CONTENT, sid, "lessons", m["id"], ls["id"] + ".md"))
-                side = os.path.join(AUDIO, key + ".json")
+                sides = [os.path.join(tts.audio_dir(v), key + ".json") for v in VOICES]
+                have = [os.path.exists(x) for x in sides]
+                side = next((x for x, h in zip(sides, have) if h), None)   # the first voice in registry order
+                for v, h in zip(VOICES, have):
+                    c["voice:" + v["id"]] += int(h)
                 if has_md:
                     c["written"] += 1
                     mw += 1
@@ -62,7 +67,7 @@ def table_and_modules():
                     if key in reviewed or prov.get(key, {}).get("expert_review"):
                         c["reviewed"] += 1
                         mr += 1
-                if os.path.exists(side):
+                if side:
                     c["audio"] += 1
                     ma += 1
                     with open(side) as f:
@@ -71,13 +76,15 @@ def table_and_modules():
                     missing.append(key)
             mods.append(f"- `{m['id']}` {m['title']}: {mw}/{len(m['lessons'])} written, {ma} audio, {mr} hand-reviewed")
         top = ", ".join(f"{k} ({v})" for k, v in models.most_common())
-        rows.append(f"| {s['title']} | {len(s['modules'])} | {c['written']}/{c['total']} | {c['audio']} | "
+        per_voice = " | ".join(str(c["voice:" + v["id"]]) for v in VOICES)
+        rows.append(f"| {s['title']} | {len(s['modules'])} | {c['written']}/{c['total']} | {c['audio']} | {per_voice} | "
                     f"{secs / 60:.0f} | {c['reviewed']} | {top} |")
         tot.update(c)
         tot["modules"] += len(s["modules"])
         tot["minutes"] += secs / 60
-    rows.append(f"| **All** | {tot['modules']} | {tot['written']}/{tot['total']} | {tot['audio']} | {tot['minutes']:.0f} | "
-                f"{tot['reviewed']} | |")
+    per_voice = " | ".join(str(tot["voice:" + v["id"]]) for v in VOICES)
+    rows.append(f"| **All** | {tot['modules']} | {tot['written']}/{tot['total']} | {tot['audio']} | {per_voice} | "
+                f"{tot['minutes']:.0f} | {tot['reviewed']} | |")
     return "\n".join(rows), "\n".join(mods), missing, tot
 
 
@@ -99,9 +106,8 @@ def write_doc():
     blocks = {
         "STATUS-TABLE": table + "\n\nPer module:\n" + mods,
         "HAND-EDITS": "### Hand edits (" + str(len(edits)) + ")\n\n" + "\n".join(edits)
-        + "\n\n<details><summary>All hand-reviewed lessons (" + str(len(reviewed)) + "), read in full by Claude (the four "
-        "pilots on 2026-10-02; Mathematics and the five other drafted subjects on 2026-10-27); --rereview-weak skips "
-        "these</summary>\n\n" + "\n".join(f"- `{k}`: reviewed" for k in reviewed)
+        + "\n\n<details><summary>All hand-reviewed lessons (" + str(len(reviewed)) + "), read in full by Claude (dates and "
+        "method in docs/EXPERT_REVIEW.md); --rereview-weak skips these</summary>\n\n" + "\n".join(f"- `{k}`: reviewed" for k in reviewed)
         + "\n\n</details>",
     }
     for name, body in blocks.items():
@@ -123,47 +129,13 @@ def main():
     if "--write-doc" in sys.argv:
         write_doc()
         return
-    missing = "--missing" in sys.argv
-    print("| Subject | Modules | Lessons written | Audio | Audio minutes | Models (draft) |")
-    print("|---|---|---|---|---|---|")
-    details = []
-    for sid in SUBJECTS:
-        with open(os.path.join(CONTENT, sid, "subject.json")) as f:
-            s = json.load(f)
-        prov = {}
-        pp = os.path.join(CONTENT, sid, "provenance.json")
-        if os.path.exists(pp):
-            with open(pp) as f:
-                prov = json.load(f).get("lessons", {})
-        total = written = audio = 0
-        secs = 0.0
-        models = collections.Counter()
-        mod_rows = []
-        for m in s["modules"]:
-            mw = ma = 0
-            for ls in m["lessons"]:
-                key = f"{sid}/{m['id']}/{ls['id']}"
-                total += 1
-                md = os.path.join(CONTENT, sid, "lessons", m["id"], ls["id"] + ".md")
-                side = os.path.join(AUDIO, key + ".json")
-                has_md = os.path.exists(md)
-                has_a = os.path.exists(side)
-                if has_md:
-                    written += 1
-                    mw += 1
-                    models[prov.get(key, {}).get("draft", "hand/unknown")] += 1
-                if has_a:
-                    audio += 1
-                    ma += 1
-                    with open(side) as f:
-                        secs += json.load(f).get("durationSec", 0)
-                if missing and (not has_md or not has_a):
-                    details.append(f"- `{key}`: {'text' if has_md else 'NO TEXT'}, {'audio' if has_a else 'NO AUDIO'}")
-            mod_rows.append(f"  - {m['id']}: {mw}/{len(m['lessons'])} written, {ma} audio")
-        top = ", ".join(f"{k} ({v})" for k, v in models.most_common())
-        print(f"| {s['title']} | {len(s['modules'])} | {written}/{total} | {audio} | {secs / 60:.0f} | {top} |")
-        details.insert(0, f"\n**{s['title']}**\n" + "\n".join(mod_rows)) if not missing else None
-    print("\n".join(details))
+    table, mods, missing, _tot = table_and_modules()
+    print(table)
+    print(mods)
+    if "--missing" in sys.argv:
+        print("\nNot written yet:" if missing else "\nEvery planned lesson is written.")
+        for key in missing:
+            print(f"- `{key}`")
 
 
 if __name__ == "__main__":

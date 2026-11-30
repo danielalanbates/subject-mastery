@@ -21,7 +21,8 @@ NAME="Subject Mastery"
 APP="$OUT/$NAME.app"
 DEST="/Applications/$NAME.app"
 SITE="${SM_APP_SITE:-$BUILD_ROOT/dist-live}"
-ARCHIVE="$BUILD_ROOT/archive"
+# Old copies of the app are moved here; point SM_APP_ARCHIVE at somewhere durable.
+ARCHIVE="${SM_APP_ARCHIVE:-$BUILD_ROOT/archive}"
 TARGET="arm64-apple-macos12.0"
 INSTALL=1
 SERVER_CLI=0

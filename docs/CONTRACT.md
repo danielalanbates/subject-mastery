@@ -1,4 +1,4 @@
-# Subject Mastery — shared contract (v1)
+# Subject Mastery — shared contract (v1, with v2, v3 and v4 additions)
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
@@ -17,10 +17,10 @@ Live URL: `https://batesai.org/subjectmastery/` (no own domain yet — Daniel ap
 
 | What | Where |
 |---|---|
-| Source of truth (git, GitHub `danielalanbates/subject-mastery`) | `$SM_REPO`, the repo checkout (Daniel's is in Google Drive `My Drive/Code/subject-mastery`; exact path in the gitignored `docs/LOCAL_PATHS.md`) |
-| Build / scratch / audio masters (never build in Drive) | `~/Downloads/subject-mastery-build/` |
-| Generated audio (gitignored, regenerable) | `~/Downloads/subject-mastery-build/audio/<subject>/<module>/<lesson>.mp3` |
-| Built static site (what gets copied to the website) | `~/Downloads/subject-mastery-build/dist/` → website `public/subjectmastery/` |
+| Source of truth (git) | GitHub `danielalanbates/subject-mastery`. Daniel also keeps a copy in Google Drive `My Drive/Code` (exact path in the gitignored `docs/LOCAL_PATHS.md`) |
+| Working checkout, builds, logs, test output (never inside a synced folder) | `$SM_BUILD`, a local workspace; `$SM_REPO` is the checkout |
+| Audio masters (gitignored; mirrored to Drive) | `$SM_AUDIO_ROOT/<voice id>/<subject>/<module>/<lesson>.mp3` plus `.json` sidecars (v4) |
+| Built static site (what gets staged into the website) | `$SM_DIST_DIR` → website `public/subjectmastery/`; recordings go to the `subjectmastery-audio` Pages project |
 
 ## IDs
 

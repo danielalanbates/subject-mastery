@@ -2,9 +2,10 @@
 // help@batesai.org · https://batesai.org
 //
 // About (#/about): what Subject Mastery is and is not, how lessons are made,
-// privacy, credits and licences. The narration credit is data-driven: it reads
-// the `voice` field of published lessons (a few per subject, in parallel) and
-// maps each id through js/credits.js. `#/about?credits` scrolls to the credits.
+// privacy, credits and licences. The narration credit is data-driven: it lists
+// catalog.voices (CONTRACT v4). A catalog from before v4 has none, so then it
+// reads the `voice` field of published lessons (a few per subject, in parallel)
+// and maps each id through js/credits.js. `#/about?credits` scrolls to the credits.
 
 import { h, clear } from '../dom.js';
 import { icon } from '../icons.js';
@@ -12,13 +13,19 @@ import { linkButton } from '../components.js';
 import { href } from '../router.js';
 import { getAllSubjects, getLesson } from '../data.js';
 import { ENGINE, voiceCredit } from '../credits.js';
+import { catalogVoices } from '../voices.js';
 
 const REPO_URL = 'https://github.com/danielalanbates/subject-mastery';
 const REPORT_MAIL = 'mailto:help@batesai.org?subject=Subject%20Mastery%20correction';
 
-/** Voice ids used by the published lessons: the first and last recorded page of each subject. */
+/**
+ * The published voices as credits, in catalog order. Before v4 the catalog has no list, so the
+ * voice ids come from the first and last recorded page of each subject instead.
+ */
 async function voicesInUse(ctx) {
   const catalog = await ctx.catalog();
+  const listed = catalogVoices(catalog);
+  if (listed.length) return listed.filter((v) => v.voice).map((v) => voiceCredit(v.voice, listed));
   const indexes = await getAllSubjects(catalog);
   const keys = new Set();
   for (const idx of indexes) {
@@ -28,7 +35,15 @@ async function voicesInUse(ctx) {
   const lessons = await Promise.allSettled([...keys].map((k) => getLesson(k)));
   const ids = new Set();
   for (const r of lessons) if (r.status === 'fulfilled' && r.value && r.value.voice) ids.add(r.value.voice);
-  return [...ids].sort();
+  return [...ids].sort().map((id) => voiceCredit(id));
+}
+
+/** A voice's credit as a sentence. Pre-v4 map entries are a bare dataset description ("LibriVox recordings…"). */
+function creditSentence(text) {
+  const t = String(text || '').trim();
+  if (!t) return '';
+  const full = /^(Voice|Trained|Recorded|Based|Built|Made|Fine-tuned|A |An |The )/.test(t) ? t : `Trained on ${t}`;
+  return /[.!?]$/.test(full) ? full : `${full}.`;
 }
 
 function section(id, title, ...body) {
@@ -75,8 +90,8 @@ export async function renderAbout(ctx) {
 
     section('credits', 'Credits',
       h('h3', { class: 'small-h' }, 'Narration'),
-      h('p', null, ext(ENGINE.url, ENGINE.name), ` (${ENGINE.licence} licence, ${ENGINE.source}). ${ENGINE.note}`),
-      h('p', { class: 'muted small' }, 'Each recorded page names its voice under the player. The voices used by the published lessons are:'),
+      h('p', null, 'Every recording is made on our own machine with open speech models. No lesson text or audio is sent to a cloud voice service.'),
+      h('p', { class: 'muted small' }, 'Each recorded page names its voice under the player, and where more than one voice has read a page you can choose between them there. The voices used by the published lessons are:'),
       voiceList,
       h('h3', { class: 'small-h' }, 'Everything else'),
       h('p', null, 'Published by Daniel Bates / Bates LLC, with lessons drafted by AI. Type is your device’s own system font, and the icons are drawn for this site.')),
@@ -87,18 +102,20 @@ export async function renderAbout(ctx) {
         ext(REPO_URL, 'the project on GitHub'), ' or write to ', h('a', { href: 'mailto:help@batesai.org' }, 'help@batesai.org'), '.'),
       h('p', null, 'Subject Mastery is a ', ext('https://batesai.org/', 'BatesAI'), ' project.')));
 
-  voicesInUse(ctx).then((ids) => {
+  voicesInUse(ctx).then((credits) => {
     clear(voiceList);
-    if (!ids.length) {
+    if (!credits.length) {
       voiceList.append(h('li', { class: 'muted' }, 'No recordings are published yet. Pages without a recording are read by your browser’s built-in voice.'));
       return;
     }
-    for (const id of ids) {
-      const c = voiceCredit(id);
+    for (const c of credits) {
+      const engineUrl = c.engineUrl || (c.engine === ENGINE.name ? ENGINE.url : '');
+      const engineLicence = c.engineLicence || (c.engine === ENGINE.name ? ENGINE.licence : '');
       voiceList.append(h('li', { class: 'credit', dataset: { voice: c.id } },
         h('p', { class: 'credit-name' }, c.known ? `${c.name} voice` : c.name, c.accent ? h('span', { class: 'muted' }, ` · ${c.accent}`) : null),
+        c.engine ? h('p', { class: 'muted small' }, 'Engine: ', engineUrl ? ext(engineUrl, c.engine) : c.engine, engineLicence ? ` (${engineLicence} licence).` : '.') : null,
         c.known
-          ? h('p', { class: 'muted small' }, `Trained on ${c.dataset}. Data licence: `, c.url ? ext(c.url, c.licence) : c.licence, '.')
+          ? h('p', { class: 'muted small' }, creditSentence(c.dataset), c.licence ? ' Voice licence: ' : '', c.licence ? (c.url ? ext(c.url, c.licence) : c.licence) : '', c.licence ? '.' : '')
           : h('p', { class: 'muted small' }, 'Credit details for this voice are being added.')));
     }
     voiceList.append(h('li', { class: 'muted small' }, 'Pages without a recording yet are read by your browser’s built-in voice.'));

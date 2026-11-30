@@ -1,12 +1,14 @@
 // Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 // help@batesai.org · https://batesai.org
 //
-// Credits for the narration. Every lesson JSON names the voice that read it
-// (`"voice": "piper:<model>"`, CONTRACT v1); this map turns that id into a
-// human credit with the voice's training-data licence. An unknown voice falls
-// back to its id, so a new voice never breaks a page; add it here when one is
-// introduced. Licences are from the Hugging Face `rhasspy/piper-voices` model
-// cards, as recorded in docs/RELATED_PROJECTS.md ("Voice licensing").
+// Credits for the narration. Every recording names the voice that read it
+// (`"voice": "<engine>:<model>"`). From CONTRACT v4 the catalog carries each
+// published voice's name, engine, credit and licence (catalog.voices, built
+// from pipeline/voices.json), and that is the first source. The map below
+// covers data from before v4 and voices the catalog does not list; an unknown
+// voice falls back to its id, so a new voice never breaks a page. Licences in
+// the map are from the Hugging Face `rhasspy/piper-voices` model cards, as
+// recorded in docs/RELATED_PROJECTS.md ("Voice licensing").
 // Pure data and functions, no DOM.
 
 export const ENGINE = Object.freeze({
@@ -58,12 +60,22 @@ export const VOICES = Object.freeze({
 const VOICE_ID_RE = /^[a-z0-9]+:[A-Za-z0-9_.-]{1,64}$/;
 
 /**
- * Credit for one lesson's `voice` field.
- * @returns {{id, known, name, accent, engine, dataset, licence, url} | null}  null when the lesson has no recording
+ * Credit for one recording's `voice` field.
+ * @param voiceId  "<engine>:<model>"
+ * @param voices   catalogVoices(catalog) (js/voices.js); optional
+ * @returns {{id, known, name, accent, engine, engineUrl, engineLicence, dataset, licence, url} | null}  null when there is no recording
  */
-export function voiceCredit(voiceId) {
+export function voiceCredit(voiceId, voices = []) {
   if (typeof voiceId !== 'string' || !voiceId) return null;
   const id = VOICE_ID_RE.test(voiceId) ? voiceId : 'unknown voice';
+  const listed = Array.isArray(voices) ? voices.find((x) => x && x.voice === id) : null;
+  if (listed) {
+    return {
+      id, known: true, name: listed.name, accent: listed.accent || '', engine: listed.engineName || '',
+      engineUrl: listed.engineUrl || '', engineLicence: listed.engineLicence || '',
+      dataset: listed.credit || '', licence: listed.licence || '', url: listed.licenceUrl || '',
+    };
+  }
   const v = VOICES[id];
   const engine = id.startsWith('piper:') ? ENGINE.name : '';
   if (!v) return { id, known: false, name: id, accent: '', engine, dataset: '', licence: '', url: '' };
@@ -71,8 +83,8 @@ export function voiceCredit(voiceId) {
 }
 
 /** One short line for under the player, e.g. "Narrated by Piper TTS · Lessac voice (US English)". */
-export function voiceLine(voiceId) {
-  const c = voiceCredit(voiceId);
+export function voiceLine(voiceId, voices = []) {
+  const c = voiceCredit(voiceId, voices);
   if (!c) return '';
   const who = c.known ? `${c.name} voice${c.accent ? ` (${c.accent})` : ''}` : `voice ${c.name}`;
   return c.engine ? `Narrated by ${c.engine} · ${who}` : `Narrated by ${who}`;

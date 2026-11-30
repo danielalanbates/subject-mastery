@@ -9,6 +9,7 @@ import { icon } from '../icons.js';
 import { button, avatar, toggle } from '../components.js';
 import { summarize } from '../progress.js';
 import { RATES } from '../prefs.js';
+import { catalogVoices, voiceLabel } from '../voices.js';
 
 const STATUS_TEXT = {
   idle: 'Ready.',
@@ -81,6 +82,7 @@ export async function renderAccount(ctx) {
       note);
   }
 
+  let voices = []; // catalog.voices, filled in once the catalog has loaded
   function drawPrefs() {
     clear(prefsSlot);
     const p = ctx.prefs.get();
@@ -89,10 +91,23 @@ export async function renderAccount(ctx) {
     modeSel.addEventListener('change', () => ctx.prefs.set({ mode: modeSel.value }));
     const rateSel = h('select', { id: 'pref-rate' }, RATES.map((r) => h('option', { value: String(r), selected: p.rate === r ? true : null }, `${r}×`)));
     rateSel.addEventListener('change', () => ctx.prefs.set({ rate: Number(rateSel.value) }));
+    // Narration voice: shown once the library has more than one (CONTRACT v4).
+    let voiceRow = null;
+    if (voices.length > 1) {
+      const voiceSel = h('select', { id: 'pref-voice', 'aria-describedby': 'pref-voice-hint' },
+        h('option', { value: '', selected: !p.voice ? true : null }, 'Automatic (each page’s best voice)'),
+        voices.map((v) => h('option', { value: v.id, selected: p.voice === v.id ? true : null }, voiceLabel(v))));
+      voiceSel.addEventListener('change', () => ctx.prefs.set({ voice: voiceSel.value || null }));
+      voiceRow = [
+        h('div', { class: 'field-row' }, h('label', { for: 'pref-voice' }, 'Narration voice'), voiceSel),
+        h('p', { class: 'muted small', id: 'pref-voice-hint' }, 'A page your voice has not recorded yet plays in its default voice. You can also change voice on any page.'),
+      ];
+    }
     prefsSlot.append(
       h('h2', { id: 'prefs-h' }, 'Listening preferences'),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-mode' }, 'Show pages as'), modeSel),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-rate' }, 'Speed'), rateSel),
+      voiceRow,
       toggle('Autoplay the next page', p.autoplayNext, (v) => ctx.prefs.set({ autoplayNext: v }), { hint: 'When a page finishes, the next one starts on its own.' }));
   }
 
@@ -160,6 +175,7 @@ export async function renderAccount(ctx) {
   drawWho();
   drawPrefs();
   drawData();
+  ctx.catalog().then((c) => { voices = catalogVoices(c); if (voices.length > 1) drawPrefs(); }).catch(() => { /* no picker offline */ });
   const unsub = [
     ctx.sync.subscribe(drawWho),
     ctx.store.subscribe(() => { if (!confirmSlot.firstChild) drawData(); }),

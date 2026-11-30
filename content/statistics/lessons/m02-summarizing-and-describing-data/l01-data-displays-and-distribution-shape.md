@@ -16,11 +16,11 @@ Once a quantitative display is created, statisticians describe its distribution 
 
 We also examine peaks, known as modes. A distribution with one dominant peak is unimodal. A distribution with two distinct peaks is bimodal, which often indicates that two distinct underlying groups were combined, such as adult and child shoe sizes. If values occur with roughly equal frequency across the scale, the distribution is uniform.
 
-Finally, we look for unusual features such as gaps, where no observations occur, and outliers, which are extreme values far from the main body of data. A common rule of thumb identifies an outlier as any value that lies more than one point five times the interquartile range above the third quartile or below the first quartile. Identifying outliers is vital because a single extreme value can alter numerical summaries and drastically change our interpretation.
+Finally, we look for unusual features such as gaps, where no observations occur, and outliers, which are extreme values far from the main body of data. A common rule of thumb, developed in a later lesson, flags a value as an outlier when it lies far beyond the middle half of the data, more than one and a half times the width of that middle half past either end of it. Identifying outliers is vital because a single extreme value can alter numerical summaries and drastically change our interpretation.
 
 ## Key ideas
 
 - Bar charts display categorical data with spaces between bars, while dot plots, stem-and-leaf plots, and histograms display quantitative data along a numerical scale.
 - Constructing quantitative displays involves organizing values by stems and leaves or grouping counts into continuous bins, where the choice of bin width alters the apparent shape of a histogram.
 - Skewness is named by the direction of the long tail, so right-skewed distributions stretch toward higher values and left-skewed distributions stretch toward lower values.
-- Describing a distribution requires analyzing its symmetry, number of modes, gaps, and outliers, which are often identified as values lying more than one point five times the interquartile range past the quartiles.
+- Describing a distribution requires analyzing its symmetry, number of modes, gaps, and outliers, which are often identified as values lying far beyond the middle half of the data.

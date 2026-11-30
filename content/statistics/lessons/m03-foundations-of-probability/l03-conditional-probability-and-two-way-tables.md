@@ -23,4 +23,4 @@ The formal rule states that the probability of event F given event E equals the 
 - Conditional probability measures the likelihood of an event occurring based on the knowledge that another event has already taken place.
 - Marginal probabilities are calculated by dividing the row or column totals of a two-way table by the grand total of the entire sample.
 - To find a conditional probability from a table, use the count of the intersection of both events as the numerator and the total count of the condition as the denominator.
-- The order of the condition is essential because the probability of event A given event B is rarely the same as the probability of event B given event A.
+- The order of the condition is essential because the probability of event E given event F is rarely the same as the probability of event F given event E.

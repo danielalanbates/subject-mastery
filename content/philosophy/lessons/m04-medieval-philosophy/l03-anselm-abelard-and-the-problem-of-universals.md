@@ -12,7 +12,7 @@ While Anselm debated the nature of divinity, a fierce academic battle raged over
 
 Peter Abelard stepped into this fray with a brilliant middle view that changed the course of medieval logic. Abelard argued that universals are not independent real things, nor are they utterly meaningless noises. Instead, they are meaningful words that signify shared features present in individual things, and they derive their power from how our minds conceptualize the world. When you notice that multiple dogs share canine traits, your mind abstracts that common nature, giving the general word a legitimate function in our language without needing to invent a mysterious, separate entity called dogness floating around in the cosmos.
 
-Abelard's razor-sharp intellect and famously turbulent life made him a legendary figure, but his critical method also brought him into conflict with ecclesiastical authorities who feared he was leaning too heavily on human reason alone. Yet Abelard, much like Anselm before him, insisted that questioning is the very key to knowledge. By doubting, we come to inquire, and by inquiring, we discern the truth.
+Abelard's razor-sharp intellect and famously turbulent life made him a legendary figure, but his critical method also brought him into conflict with ecclesiastical authorities who feared he was leaning too heavily on human reason alone. Yet Abelard, who shared Anselm's confidence in reason, insisted that questioning is the first key to wisdom. By doubting, we come to inquire, and by inquiring, we discern the truth.
 
 As medieval thinkers refined their tools for balancing logic against sacred texts, they prepared the ground for the towering system of Thomas Aquinas, who would soon take these debates to their highest synthesis.
 

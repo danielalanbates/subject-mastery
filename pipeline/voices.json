@@ -20,8 +20,279 @@
       "sitePrefix": "audio/",
       "hash": "v1",
       "normaliser": 1,
-      "settings": { "lengthScale": 1.15, "sentenceSilence": 0.3 },
-      "encode": { "sampleRate": 22050, "bitrate": "40k", "filter": "loudnorm=I=-19:TP=-1.5:LRA=11" }
+      "settings": {
+        "lengthScale": 1.15,
+        "sentenceSilence": 0.3
+      },
+      "encode": {
+        "sampleRate": 22050,
+        "bitrate": "40k",
+        "filter": "loudnorm=I=-19:TP=-1.5:LRA=11"
+      }
+    },
+    {
+      "id": "hadley",
+      "engine": "phonon",
+      "model": "31m-en-hadley",
+      "status": "candidate",
+      "name": "Hadley",
+      "gender": "female",
+      "accent": "US English",
+      "style": "Settled, even-toned and kind",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Hadley voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Hadley",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "harper",
+      "engine": "phonon",
+      "model": "31m-en-harper",
+      "status": "candidate",
+      "name": "Harper",
+      "gender": "female",
+      "accent": "US English",
+      "style": "Modern, confident and friendly",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Harper voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Harper",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "everly",
+      "engine": "phonon",
+      "model": "31m-en-everly",
+      "status": "candidate",
+      "name": "Everly",
+      "gender": "female",
+      "accent": "US English",
+      "style": "Soft-edged and relaxed",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Everly voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Everly",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "delia",
+      "engine": "phonon",
+      "model": "31m-en-delia",
+      "status": "candidate",
+      "name": "Delia",
+      "gender": "female",
+      "accent": "US English",
+      "style": "Low, grounded and direct",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Delia voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Delia",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "preston",
+      "engine": "phonon",
+      "model": "31m-en-preston",
+      "status": "candidate",
+      "name": "Preston",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Trim, focused and steady",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Preston voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Preston",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "trevor",
+      "engine": "phonon",
+      "model": "31m-en-trevor",
+      "status": "candidate",
+      "name": "Trevor",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Buoyant over a resonant low core",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Trevor voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Trevor",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "miles",
+      "engine": "phonon",
+      "model": "31m-en-miles",
+      "status": "candidate",
+      "name": "Miles",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Resonant and decisive",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Miles voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Miles",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
+    },
+    {
+      "id": "easton",
+      "engine": "phonon",
+      "model": "31m-en-easton",
+      "status": "candidate",
+      "name": "Easton",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Punchy and close",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Easton voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
+      "settings": {
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Easton",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en"
+      },
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
+      }
     }
   ]
 }

@@ -3,6 +3,12 @@
     "statistics/m01-data-samples-and-studies/l01-populations-samples-parameters": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -14,6 +20,14 @@
     "statistics/m01-data-samples-and-studies/l02-types-of-data-and-levels-of-measurement": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 3,
@@ -25,6 +39,12 @@
     "statistics/m01-data-samples-and-studies/l03-sampling-methods-and-sources-of-bias": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 0,
@@ -36,6 +56,14 @@
     "statistics/m01-data-samples-and-studies/l04-observational-studies-and-experiments": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -47,6 +75,14 @@
     "statistics/m02-summarizing-and-describing-data/l01-data-displays-and-distribution-shape": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
@@ -58,6 +94,14 @@
     "statistics/m02-summarizing-and-describing-data/l02-measures-of-center-and-when-they-mislead": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -69,6 +113,14 @@
     "statistics/m02-summarizing-and-describing-data/l03-measures-of-spread-and-standard-deviation": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 0,
@@ -80,6 +132,14 @@
     "statistics/m02-summarizing-and-describing-data/l04-percentiles-box-plots-and-z-scores": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 8,
@@ -91,6 +151,14 @@
     "statistics/m03-foundations-of-probability/l01-sample-spaces-events-and-long-run-frequency": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -104,6 +172,12 @@
     "statistics/m03-foundations-of-probability/l02-complement-rule-and-the-addition-rule": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
@@ -115,6 +189,14 @@
     "statistics/m03-foundations-of-probability/l03-conditional-probability-and-two-way-tables": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -128,6 +210,14 @@
     "statistics/m03-foundations-of-probability/l04-independence-multiplication-and-tree": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -141,6 +231,12 @@
     "statistics/m03-foundations-of-probability/l05-bayes-theorem-with-natural-frequencies": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
@@ -152,6 +248,16 @@
     "statistics/m04-random-variables-and-probability/l01-discrete-random-variables-and-expected-value": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 4
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -165,6 +271,12 @@
     "statistics/m04-random-variables-and-probability/l02-binomial-and-geometric-distributions": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -178,6 +290,12 @@
     "statistics/m04-random-variables-and-probability/l03-poisson-distribution": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -191,6 +309,16 @@
     "statistics/m04-random-variables-and-probability/l04-continuous-distributions-and-density-curves": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [
         "groq:openai/gpt-oss-120b"
       ],
@@ -204,6 +332,15 @@
     "statistics/m04-random-variables-and-probability/l05-normal-curve-and-the-empirical-rule": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
@@ -215,6 +352,12 @@
     "statistics/m04-random-variables-and-probability/l06-standard-normal-probabilities": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -228,6 +371,12 @@
     "statistics/m05-sampling-distributions-and-confidence/l01-sampling-variability-and-sampling": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [
         "groq:openai/gpt-oss-120b"
       ],
@@ -241,6 +390,14 @@
     "statistics/m05-sampling-distributions-and-confidence/l02-central-limit-theorem-and-standard-error": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 11,
@@ -252,6 +409,12 @@
     "statistics/m05-sampling-distributions-and-confidence/l03-logic-of-confidence-intervals": {
       "date": "2026-11-25",
       "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-3.1-flash-lite"
       ],
@@ -265,6 +428,15 @@
     "statistics/m05-sampling-distributions-and-confidence/l04-confidence-intervals-for-a-proportion": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 4
+      },
       "fixes": [
         "groq:openai/gpt-oss-120b",
         "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
@@ -279,6 +451,14 @@
     "statistics/m05-sampling-distributions-and-confidence/l05-confidence-intervals-for-a-mean": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 1,
@@ -290,6 +470,15 @@
     "statistics/m06-fundamentals-of-hypothesis-testing/l01-null-and-alternative-hypotheses": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
@@ -301,6 +490,16 @@
     "statistics/m06-fundamentals-of-hypothesis-testing/l02-test-statistics-and-p-values": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 4
+      },
       "fixes": [
         "groq:openai/gpt-oss-120b"
       ],
@@ -314,6 +513,14 @@
     "statistics/m06-fundamentals-of-hypothesis-testing/l03-one-sample-tests-for-means-and-proportions": {
       "date": "2026-11-25",
       "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 5
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
       ],
@@ -327,6 +534,14 @@
     "statistics/m06-fundamentals-of-hypothesis-testing/l04-decision-errors-and-statistical-power": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -338,6 +553,15 @@
     "statistics/m06-fundamentals-of-hypothesis-testing/l05-statistical-and-practical-significance": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 6
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -349,6 +573,16 @@
     "statistics/m07-comparing-groups-and-categorical-data/l01-comparing-two-independent-means": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 3,
@@ -360,6 +594,15 @@
     "statistics/m07-comparing-groups-and-categorical-data/l02-matched-pairs-and-paired-differences": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
       ],
@@ -373,6 +616,14 @@
     "statistics/m07-comparing-groups-and-categorical-data/l03-comparing-two-population-proportions": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
@@ -384,6 +635,14 @@
     "statistics/m07-comparing-groups-and-categorical-data/l04-chi-square-goodness-of-fit-test": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 8,
@@ -395,6 +654,15 @@
     "statistics/m07-comparing-groups-and-categorical-data/l05-chi-square-tests-of-independence": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite",
         "gemini:gemini-3.1-flash-lite"
@@ -409,6 +677,14 @@
     "statistics/m08-correlation-and-simple-linear-regression/l01-scatterplots-and-the-correlation-coefficient": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -420,6 +696,15 @@
     "statistics/m08-correlation-and-simple-linear-regression/l02-least-squares-regression-line": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -431,6 +716,12 @@
     "statistics/m08-correlation-and-simple-linear-regression/l03-residuals-and-the-coefficient": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -442,6 +733,12 @@
     "statistics/m08-correlation-and-simple-linear-regression/l04-influential-points-extrapolation-and-lurking": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -453,6 +750,15 @@
     "statistics/m08-correlation-and-simple-linear-regression/l05-inference-for-the-regression-slope": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 5,
@@ -464,6 +770,12 @@
     "statistics/m09-analysis-of-variance-and-multiple-regression/l01-one-way-analysis-of-variance": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
@@ -475,6 +787,14 @@
     "statistics/m09-analysis-of-variance-and-multiple-regression/l02-multiple-comparisons-and-two-way-designs": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -486,6 +806,12 @@
     "statistics/m09-analysis-of-variance-and-multiple-regression/l03-multiple-regression-and-holding-variables": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -497,6 +823,14 @@
     "statistics/m09-analysis-of-variance-and-multiple-regression/l04-checking-models-and-avoiding-overfitting": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
@@ -508,6 +842,15 @@
     "statistics/m09-analysis-of-variance-and-multiple-regression/l05-logistic-regression-for-yes-or-no-outcomes": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -519,6 +862,12 @@
     "statistics/m10-nonparametric-and-resampling-methods/l01-robustness-outliers-and-the-idea-of-ranks": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
@@ -530,6 +879,16 @@
     "statistics/m10-nonparametric-and-resampling-methods/l02-sign-test-and-wilcoxon-signed-rank-test": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 5
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
@@ -541,6 +900,14 @@
     "statistics/m10-nonparametric-and-resampling-methods/l03-wilcoxon-rank-sum-and-kruskal-wallis-tests": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 5,
@@ -552,6 +919,14 @@
     "statistics/m10-nonparametric-and-resampling-methods/l04-spearman-rank-correlation": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 8,
@@ -563,6 +938,14 @@
     "statistics/m10-nonparametric-and-resampling-methods/l05-permutation-tests-by-shuffling-labels": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 5,
@@ -574,6 +957,14 @@
     "statistics/m10-nonparametric-and-resampling-methods/l06-bootstrap-resampling-and-confidence": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -585,6 +976,14 @@
     "statistics/m11-bayesian-thinking-and-inference/l01-prior-likelihood-and-posterior": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -596,6 +995,16 @@
     "statistics/m11-bayesian-thinking-and-inference/l02-estimating-a-proportion-the-bayesian-way": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 3
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -607,6 +1016,14 @@
     "statistics/m11-bayesian-thinking-and-inference/l03-credible-and-confidence-intervals-compared": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -618,6 +1035,15 @@
     "statistics/m11-bayesian-thinking-and-inference/l04-comparing-hypotheses-with-bayes-factors": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -629,6 +1055,14 @@
     "statistics/m11-bayesian-thinking-and-inference/l05-frequentist-and-bayesian-schools-compared": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-11-29",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -640,6 +1074,12 @@
     "statistics/m12-study-design-and-statistics-in-practice/l01-blocking-replication-and-factorial-designs": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -651,6 +1091,15 @@
     "statistics/m12-study-design-and-statistics-in-practice/l02-causal-inference-without-experiments": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -662,6 +1111,12 @@
     "statistics/m12-study-design-and-statistics-in-practice/l03-polls-sampling-frames-and-weighting": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -673,6 +1128,12 @@
     "statistics/m12-study-design-and-statistics-in-practice/l04-reproducibility-p-hacking": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-11-29",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -684,6 +1145,14 @@
     "statistics/m12-study-design-and-statistics-in-practice/l05-reading-and-communicating-statistics": {
       "date": "2026-11-25",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Fable 5.2) expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-11-29",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,

@@ -19,7 +19,9 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, LOGS, REPO_FIXED, SUBJECTS  # noqa: E402
 
-AUDIO = os.environ.get("SM_AUDIO_DIR") or os.path.join(BUILD, "audio")
+import tts  # noqa: E402
+# Recording status is reported for the default narration voice (pipeline/voices.json).
+AUDIO = tts.audio_dir(tts.default_voice())
 
 
 def table_and_modules():

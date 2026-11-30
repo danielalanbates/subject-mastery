@@ -78,7 +78,7 @@ class SearchIndexTests(unittest.TestCase):
             outputs = []
             for _ in range(2):
                 with patch.object(build, "CONTENT", str(content)), patch.object(build, "DIST", str(dist)), \
-                     patch.object(build, "AUDIO", str(root / "no-audio")), contextlib.redirect_stdout(io.StringIO()):
+                     patch.object(build.tts, "AUDIO_ROOT", str(root / "no-audio")), contextlib.redirect_stdout(io.StringIO()):
                     build.build(with_web=False)
                 outputs.append((dist / "data/search.json").read_bytes())
             self.assertEqual(outputs[0], outputs[1], "same content must give the same bytes")
@@ -103,6 +103,125 @@ class SearchIndexTests(unittest.TestCase):
             self.assertNotIn("concept", raw, "no lesson body text in the index")
             self.assertNotIn("later", raw, "planned subjects stay out")
             self.assertIn("Détail", raw, "UTF-8, not \\u escapes")
+
+
+class NarrationTests(unittest.TestCase):
+    """CONTRACT v4: several narration voices per page, a default by registry order, candidates never published."""
+
+    VOICES = {"version": 1, "voices": [
+        dict(id="nova", engine="testengine", model="nova-1", status="active", name="Nova", gender="female",
+             accent="US English", credit="A test voice", licence="Apache-2.0", settings={"speed": 1.0}, normaliser=2),
+        dict(id="john", engine="piper", model="en_US-john-medium", status="legacy", name="John", sitePrefix="audio/",
+             hash="v1", normaliser=1, settings={"lengthScale": 1.15}),
+        dict(id="draft", engine="testengine", model="draft-9", status="candidate", name="Draft"),
+    ]}
+
+    def _site(self, root):
+        content = root / "content"
+        subject = dict(id="example", title="Example", tagline="A subject.", category="Science",
+                       description="An original learning path.", color="#123456")
+        (content / "example").mkdir(parents=True)
+        (content / "catalog.json").write_text(json.dumps(dict(version=1, subjects=[dict(subject, status="available")])))
+        lessons = ["l01-one", "l02-two", "l03-three", "l04-four"]
+        for lid in lessons:
+            md = content / "example/lessons/m01-start" / (lid + ".md")
+            md.parent.mkdir(parents=True, exist_ok=True)
+            md.write_text(f"# {lid}\n\n" + "concept " * 600)
+        subject["modules"] = [dict(id="m01-start", title="Start", summary="Start here.",
+                                   lessons=[dict(id=x, title=x, summary="") for x in lessons])]
+        (content / "example/subject.json").write_text(json.dumps(subject))
+        (root / "voices.json").write_text(json.dumps(self.VOICES))
+        return content
+
+    def _record(self, root, voice, key, seconds, stale=False):
+        cfg = next(v for v in self.VOICES["voices"] if v["id"] == voice)
+        md = (root / "content/example/lessons" / key.split("/", 1)[1]).with_suffix(".md").read_text()
+        sha = build.tts.text_hash(cfg, build.tts.speech_segments(md, cfg.get("normaliser", 1)))
+        mp3 = root / "audio" / voice / (key + ".mp3")
+        mp3.parent.mkdir(parents=True, exist_ok=True)
+        mp3.write_bytes(f"{voice}:{key}".encode())
+        mp3.with_suffix(".json").write_text(json.dumps(dict(
+            key=key, durationSec=seconds, voice=build.tts.voice_tag(cfg), textSha256="0" * 64 if stale else sha)))
+
+    def _build(self, root, **kw):
+        with patch.object(build, "CONTENT", str(root / "content")), patch.object(build, "DIST", str(root / "dist")), \
+             patch.object(build.tts, "AUDIO_ROOT", str(root / "audio")), \
+             patch.object(build.tts, "VOICES_FILE", str(root / "voices.json")), \
+             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            build.build(with_web=False, **kw)
+
+    def test_each_page_lists_its_current_recordings_and_defaults_to_the_first_voice_in_registry_order(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as folder:
+            root = Path(folder)
+            self._site(root)
+            k = "example/m01-start/"
+            self._record(root, "nova", k + "l01-one", 300.4)
+            self._record(root, "john", k + "l01-one", 421)
+            self._record(root, "draft", k + "l01-one", 100)        # candidate: never published
+            self._record(root, "nova", k + "l02-two", 200)
+            self._record(root, "john", k + "l02-two", 400, stale=True)   # text changed since John read it
+            self._record(root, "john", k + "l03-three", 359.6)
+            self._build(root)
+            dist = root / "dist"
+            lesson = lambda lid: json.loads((dist / "data/lessons" / (k + lid + ".json")).read_text())
+            one, two, three, four = (lesson(x) for x in ("l01-one", "l02-two", "l03-three", "l04-four"))
+            self.assertEqual(one["narrations"], [
+                {"id": "nova", "voice": "testengine:nova-1", "audio": f"audio/v/nova/{k}l01-one.mp3", "durationSec": 300},
+                {"id": "john", "voice": "piper:en_US-john-medium", "audio": f"audio/{k}l01-one.mp3", "durationSec": 421}])
+            self.assertEqual((one["audio"], one["durationSec"], one["voice"], one["minutes"]),
+                             (f"audio/v/nova/{k}l01-one.mp3", 300, "testengine:nova-1", 5))
+            self.assertEqual([n["id"] for n in two["narrations"]], ["nova"], "a stale recording is not published")
+            self.assertEqual((three["audio"], three["voice"], three["durationSec"]),
+                             (f"audio/{k}l03-three.mp3", "piper:en_US-john-medium", 360),
+                             "a page the first voice has not read yet falls back to the next voice")
+            self.assertEqual((four["audio"], four["voice"], four["narrations"]), (None, None, []))
+            self.assertEqual((dist / f"audio/v/nova/{k}l01-one.mp3").read_bytes(), f"nova:{k}l01-one".encode())
+            self.assertEqual((dist / f"audio/{k}l03-three.mp3").read_bytes(), f"john:{k}l03-three".encode())
+            self.assertFalse((dist / "audio/v/draft").exists())
+            self.assertFalse((dist / f"audio/{k}l02-two.mp3").exists(), "stale audio stays out of the dist")
+            catalog = json.loads((dist / "data/catalog.json").read_text())
+            self.assertEqual([(v["id"], v["voice"], v["recordings"]) for v in catalog["voices"]],
+                             [("nova", "testengine:nova-1", 2), ("john", "piper:en_US-john-medium", 2)])
+            self.assertEqual(catalog["voices"][0]["credit"], "A test voice")
+            subject = json.loads((dist / "data/subjects/example.json").read_text())
+            self.assertEqual([x["hasAudio"] for x in subject["modules"][0]["lessons"]], [True, True, True, False])
+
+    def test_the_ten_minute_rule_applies_to_every_voice(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as folder:
+            root = Path(folder)
+            self._site(root)
+            self._record(root, "nova", "example/m01-start/l01-one", 300)
+            self._record(root, "john", "example/m01-start/l01-one", 601)   # second voice too long
+            with self.assertRaises(SystemExit) as result:
+                self._build(root, check_only=True)
+            self.assertEqual(result.exception.code, 2)
+
+    def test_johns_freshness_hash_is_the_pre_v4_formula_and_new_voices_hash_their_settings(self):
+        import hashlib
+        john, nova = self.VOICES["voices"][0 + 1], self.VOICES["voices"][0]
+        segs = build.tts.speech_segments("# Title\n\nIn 1453 the city fell.\n")
+        legacy = hashlib.sha256(json.dumps(["en_US-john-medium", 1.15, segs]).encode()).hexdigest()
+        self.assertEqual(build.tts.text_hash(john, segs), legacy)
+        faster = dict(nova, settings={"speed": 1.1})
+        self.assertNotEqual(build.tts.text_hash(nova, segs), build.tts.text_hash(faster, segs))
+        self.assertNotEqual(build.tts.text_hash(nova, segs), legacy)
+
+    def test_the_registry_refuses_duplicate_ids_tags_and_site_folders(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        a = dict(id="a", engine="e", model="m1", status="active", name="A")
+        for bad in (dict(a), dict(a, id="b"), dict(a, id="b", model="m2", sitePrefix="audio/v/a/"),
+                    dict(a, id="B", model="m2"), dict(a, id="b", model="m2", status="published"),
+                    dict(a, id="b", model="m2", sitePrefix="/audio/x/")):
+            with tempfile.TemporaryDirectory(dir=scratch) as folder, self.subTest(bad=bad):
+                path = Path(folder) / "voices.json"
+                path.write_text(json.dumps({"version": 1, "voices": [a, bad]}))
+                with self.assertRaises(SystemExit):
+                    build.tts.load_voices(str(path))
 
 
 if __name__ == "__main__":

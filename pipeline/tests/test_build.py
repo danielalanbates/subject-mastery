@@ -188,6 +188,36 @@ class NarrationTests(unittest.TestCase):
             subject = json.loads((dist / "data/subjects/example.json").read_text())
             self.assertEqual([x["hasAudio"] for x in subject["modules"][0]["lessons"]], [True, True, True, False])
 
+    def test_a_voice_with_a_coverage_floor_arrives_a_whole_subject_at_a_time(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as folder:
+            root = Path(folder)
+            self._site(root)
+            reg = json.loads(json.dumps(self.VOICES))
+            reg["voices"][0]["minSubjectCoverage"] = 0.75      # Nova must have read 3 of the 4 pages
+            (root / "voices.json").write_text(json.dumps(reg))
+            k = "example/m01-start/"
+            for lid in ("l01-one", "l02-two", "l03-three", "l04-four"):
+                self._record(root, "john", k + lid, 400)
+            self._record(root, "nova", k + "l01-one", 300)
+            self._record(root, "nova", k + "l02-two", 300)
+            self._build(root)
+            dist = root / "dist"
+            one = json.loads((dist / "data/lessons" / (k + "l01-one.json")).read_text())
+            self.assertEqual([n["id"] for n in one["narrations"]], ["john"], "two of four pages: Nova is held back")
+            catalog = json.loads((dist / "data/catalog.json").read_text())
+            self.assertEqual([v["id"] for v in catalog["voices"]], ["john"])
+            self.assertFalse((dist / "audio/v/nova").exists())
+            self._record(root, "nova", k + "l03-three", 300)
+            self._build(root)
+            one = json.loads((dist / "data/lessons" / (k + "l01-one.json")).read_text())
+            four = json.loads((dist / "data/lessons" / (k + "l04-four.json")).read_text())
+            self.assertEqual([n["id"] for n in one["narrations"]], ["nova", "john"], "three of four: Nova is published")
+            self.assertEqual([n["id"] for n in four["narrations"]], ["john"], "the page Nova has not read keeps John")
+            catalog = json.loads((dist / "data/catalog.json").read_text())
+            self.assertEqual([(v["id"], v["recordings"]) for v in catalog["voices"]], [("nova", 3), ("john", 4)])
+
     def test_the_ten_minute_rule_applies_to_every_voice(self):
         scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
         scratch.mkdir(parents=True, exist_ok=True)

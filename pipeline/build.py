@@ -275,6 +275,7 @@ def build(check_only=False, with_web=True):
     voices = [v for v in tts.load_voices() if v["status"] in tts.PUBLISHED_STATUSES]
     voice_count = {v["id"]: 0 for v in voices}
     stale = {v["id"]: 0 for v in voices}
+    held = {}   # subject id -> voice ids not published for it yet (minSubjectCoverage)
     for s in catalog.get("subjects", []):
         sid = s.get("id")
         where = f"catalog.json:{sid}"
@@ -304,6 +305,24 @@ def build(check_only=False, with_web=True):
                 P.add(sp, f"missing {f}")
         flat = []
         walk_modules(sid, subj, [sid], P, flat)
+        # A voice with minSubjectCoverage arrives a whole subject at a time: until it has current
+        # recordings of that share of the subject's written pages, none of them are published here.
+        held[sid] = set()
+        texts = {}
+        for key, _ls in flat:
+            md_path = os.path.join(CONTENT, sid, "lessons", *key.split("/")[1:]) + ".md"
+            if os.path.exists(md_path):
+                with open(md_path, encoding="utf-8") as f:
+                    texts[key] = f.read()
+        for v in voices:
+            need = float(v.get("minSubjectCoverage") or 0)
+            if need > 0 and texts:
+                have = sum(1 for key, md in texts.items() if audio_info(v, key, md)[0])
+                if have < need * len(texts):
+                    held[sid].add(v["id"])
+                    if have:
+                        print(f"note: voice {v['id']} is held back from {sid} until it has read {need:.0%} of it "
+                              f"({have} of {len(texts)} pages so far)")
         for key, ls in flat:
             if not LESSON_KEY_V1.match(key):
                 pass  # nested (v2) keys are allowed; v1 regex only applies to flat 3-part keys
@@ -321,6 +340,8 @@ def build(check_only=False, with_web=True):
             prose, total = prose_and_total_words(md)
             narrations = []
             for v in voices:
+                if v["id"] in held[sid]:
+                    continue
                 fresh, sc = audio_info(v, key, md)
                 if sc and not fresh:
                     stale[v["id"]] += 1

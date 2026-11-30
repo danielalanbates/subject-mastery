@@ -40,10 +40,10 @@ skipped.
 |---|---|
 | Script | `<workspace>/render/render.sh hadley trevor` (one `tts.py` run per voice and subject, from a frozen snapshot of `pipeline/` and `content/`) |
 | Progress | `<workspace>/logs/render.out`; finished subjects in `<workspace>/render/done.txt` |
-| Masters | `/Users/Shared/SubjectMastery/audio/<voice>/…` (local, persistent), each finished subject mirrored to Drive `Code/_work/subject-mastery-work/audio/` |
+| Masters | `$SM_AUDIO_ROOT/<voice>/…`: a local, persistent folder outside the home directory and outside Drive. Each finished subject is mirrored to Drive `Code/_work/subject-mastery-work/audio/` |
 | Withheld pages | `<key>.failed.json` beside where the MP3 would be; retry with `tts.py --voice <id> --retry-failed <subject>` |
 
-If the workspace under `/private/tmp` is gone (a reboot clears it), recreate it: clone the repo, make the
+If the workspace is gone (it is in a temporary folder that a reboot clears), recreate it: clone the repo, make the
 `ptts` environment (docs/VOICE.md "How to render"), point `SM_AUDIO_ROOT` at the masters and run
 `tts.py --voice hadley <subject>` per subject. Nothing already rendered is lost.
 

@@ -51,7 +51,8 @@
         "voice": "Hadley",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -84,7 +85,8 @@
         "voice": "Harper",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -117,7 +119,8 @@
         "voice": "Everly",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -150,7 +153,8 @@
         "voice": "Delia",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -183,7 +187,8 @@
         "voice": "Preston",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -216,7 +221,8 @@
         "voice": "Trevor",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -249,7 +255,8 @@
         "voice": "Miles",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",
@@ -282,7 +289,8 @@
         "voice": "Easton",
         "quant": "f32",
         "temperature": 0.3,
-        "lang": "en"
+        "lang": "en",
+        "rewrites": "none"
       },
       "runtime": {
         "device": "metal",

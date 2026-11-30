@@ -67,10 +67,11 @@ class AudioCheckTests(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.root, True)
         content = self.root / "content/example"
         lessons = ["l01-alpha", "l02-beta", "l03-gamma"]
-        for lid in lessons:
+        for lid in lessons:   # the spoken text names the page in words (alpha, beta, gamma), not by its id
+            name = lid.split("-")[1]
             md = content / "lessons/m01-start" / (lid + ".md")
             md.parent.mkdir(parents=True, exist_ok=True)
-            md.write_text(f"# {lid}\n\n{LONG}\n\nA second paragraph about {lid} follows here.\n")
+            md.write_text(f"# {name.capitalize()} page\n\n{LONG}\n\nA second paragraph about {name} follows here.\n")
         (content / "subject.json").write_text(json.dumps(dict(id="example", title="Example", modules=[
             dict(id="m01-start", title="Start", lessons=[dict(id=x, title=x) for x in lessons])])))
         self.voice = json.loads(json.dumps(VOICE))
@@ -135,18 +136,18 @@ class AudioCheckTests(unittest.TestCase):
 
     def test_only_the_segment_with_dropped_words_is_taken_again_with_a_new_seed(self):
         FakeListener.mishear = staticmethod(
-            lambda model, text, seed: dropped(text) if "about l02" in text and seed == BASE_SEED + 2 else None)
+            lambda model, text, seed: dropped(text) if "about beta" in text and seed == BASE_SEED + 2 else None)
         log = self.render()
         self.assertIn("rendered 3, 1 segment retake(s), 0 page(s) failed", log)
-        self.assertEqual(self.seeds("about l02"), [BASE_SEED + 2, BASE_SEED + 2 + 100003])
+        self.assertEqual(self.seeds("about beta"), [BASE_SEED + 2, BASE_SEED + 2 + 100003])
         self.assertEqual(self.side("l02-beta")["check"], {"asr": "fake", "wer": 0.0, "retakes": 1, "blemishes": 0})
         self.assertEqual(self.side("l01-alpha")["check"]["retakes"], 0)
         self.assertEqual(len(FakeListener.heard), 10, "nine segments plus one retake, not a whole page again")
 
     def test_a_page_that_never_passes_is_not_published_and_is_skipped_until_asked_or_its_text_changes(self):
-        FakeListener.mishear = staticmethod(lambda model, text, seed: dropped(text) if "about l03" in text else None)
+        FakeListener.mishear = staticmethod(lambda model, text, seed: dropped(text) if "about gamma" in text else None)
         log = self.render()
-        self.assertIn("FAILED example/m01-start/l03-gamma: not published (7 script words in a row were not heard, "
+        self.assertIn("FAILED example/m01-start/l03-gamma: not published (5 script words in a row were not heard, "
                       "segment 3 of 3)", log)
         self.assertIn("rendered 2, 2 segment retake(s), 1 page(s) failed", log)
         self.assertIsNone(self.side("l03-gamma"), "no sidecar, so build.py never publishes it")
@@ -162,9 +163,9 @@ class AudioCheckTests(unittest.TestCase):
         self.assertEqual(FakeListener.heard, [], "a known failure is not rendered again by default")
 
         FakeListener.mishear = staticmethod(
-            lambda model, text, seed: dropped(text) if "about l03" in text and seed < BASE_SEED + 2 + 100003 * 4 else None)
+            lambda model, text, seed: dropped(text) if "about gamma" in text and seed < BASE_SEED + 2 + 100003 * 4 else None)
         self.render(retry_failed=True)
-        self.assertEqual(self.seeds("about l03"), [BASE_SEED + 2 + 100003 * 3, BASE_SEED + 2 + 100003 * 4],
+        self.assertEqual(self.seeds("about gamma"), [BASE_SEED + 2 + 100003 * 3, BASE_SEED + 2 + 100003 * 4],
                          "a retry continues with unused seeds")
         self.assertEqual(self.side("l03-gamma")["check"]["retakes"], 1)
         self.assertIsNone(self.side("l03-gamma", ".failed.json"), "the failure note goes once the page passes")
@@ -172,7 +173,7 @@ class AudioCheckTests(unittest.TestCase):
     def test_a_failed_page_is_tried_again_by_itself_after_its_text_changes(self):
         state = {"fixed": False}
         FakeListener.mishear = staticmethod(
-            lambda model, text, seed: dropped(text) if "about l01" in text and not state["fixed"] else None)
+            lambda model, text, seed: dropped(text) if "about alpha" in text and not state["fixed"] else None)
         self.render()
         self.assertIsNotNone(self.side("l01-alpha", ".failed.json"))
         md = self.root / "content/example/lessons/m01-start/l01-alpha.md"
@@ -183,23 +184,23 @@ class AudioCheckTests(unittest.TestCase):
         self.assertEqual(self.side("l01-alpha")["check"]["retakes"], 0)
 
     def test_a_blemish_is_taken_again_but_never_holds_the_page_back(self):
-        FakeListener.mishear = staticmethod(lambda model, text, seed: text + " ends" if text.startswith("l02") else None)
+        FakeListener.mishear = staticmethod(lambda model, text, seed: text + " ends" if text.startswith("Beta page") else None)
         log = self.render()
         self.assertIn("rendered 3, 2 segment retake(s), 0 page(s) failed", log)
         self.assertIn("1 blemish(es) kept", log)
         check = self.side("l02-beta")["check"]
         self.assertEqual((check["retakes"], check["blemishes"]), (2, 1))
-        self.assertEqual(len(self.seeds("l02-beta.")), 3, "the title was tried three times")
+        self.assertEqual(len(self.seeds("Beta page.")), 3, "the title was tried three times")
 
     def test_a_larger_model_gives_a_second_opinion_before_a_page_is_held_back(self):
         self.voice["check"]["second"] = "bigger"
         self.write_registry()
         FakeListener.mishear = staticmethod(
-            lambda model, text, seed: dropped(text) if "about l02" in text and model == "fake" else None)
+            lambda model, text, seed: dropped(text) if "about beta" in text and model == "fake" else None)
         log = self.render()
         self.assertIn("passed on a second listen (bigger)", log)
         self.assertIn("rendered 3, 2 segment retake(s), 0 page(s) failed", log)
-        self.assertEqual(len(self.seeds("about l02", "bigger")), 1)
+        self.assertEqual(len(self.seeds("about beta", "bigger")), 1)
         self.assertIsNotNone(self.side("l02-beta"))
         self.assertEqual(os.listdir(self.root / "tmp"), [])
 
@@ -253,6 +254,55 @@ class JudgeTests(unittest.TestCase):
         self.assertEqual([t["verdict"] for t in sorted(takes, key=asr_check.rank)], ["ok", "retry", "fail"])
         page = asr_check.judge([(LONG, 0.5), ("Key ideas.", 0.6)], [LONG, "Key ideas ends"])
         self.assertEqual((page["status"], page["blemishes"]), ("ok", 1))
+
+
+class NormaliserTests(unittest.TestCase):
+    def test_profile_one_is_frozen_because_johns_recordings_hash_its_output(self):
+        golden = {
+            "In 1453 the city fell; by the 1990s, 25% of NADH (and FADH2) was known.":
+                "In fourteen fifty-three the city fell; by the nineteen nineties, 25 percent of N A D H, and F A D H 2, was known.",
+            "Henry VIII met Dr. Smith on June 28, 1914 — e.g. at St. Paul's.":
+                "Henry the Eighth met Doctor Smith on June twenty-eighth, nineteen fourteen, for example, at Saint Paul's.",
+            "John 3:16-18 and World War II; Let X be 5,800.":
+                "John 3, verses 16 to 18 and World War Two; Let the Tenth be 5,800.",
+        }
+        for text, spoken in golden.items():
+            self.assertEqual(tts.normalise(text), spoken)
+            self.assertEqual(tts.normalise(text, 1), spoken)
+
+    def test_profile_two_spells_every_number_so_no_engine_has_to_guess(self):
+        cases = {
+            "Known as G1 and G2, then G3P.": "Known as G one and G two, then G three P.",
+            "The famous p53 protein and the COVID-19 pandemic.": "The famous p fifty-three protein and the COVID nineteen pandemic.",
+            "In the 16th century and the 761st Battalion.": "In the sixteenth century and the seven hundred sixty-first Battalion.",
+            "By the late 370s and the early 700s.": "By the late three seventies and the early seven hundreds.",
+            "Exactly 1.258934 meters; about 4.4 billion years.": "Exactly one point two five eight nine three four meters; about four point four billion years.",
+            "It costs $20 or $3.50, or $1.5 million.": "It costs twenty dollars or three dollars and fifty cents, or one point five million dollars.",
+            "A gigawatt is 1,000,000,000 watts.": "A gigawatt is one billion watts.",
+            "Schism of 1054; Nicaea in 325; since March 2020.": "Schism of ten fifty-four; Nicaea in three hundred twenty-five; since March twenty twenty.",
+            "In 1453 and the 1990s, 25% of NADH (and FADH2).": "In fourteen fifty-three and the nineteen nineties, twenty-five percent of N A D H, and F A D H two.",
+            "John 3:16-18 says; ages 10-15.": "John three, verses sixteen to eighteen says; ages ten to fifteen.",
+            "The 100th time, the 1000th, a 5,280 foot mile.": "The one hundredth time, the one thousandth, a five thousand two hundred eighty foot mile.",
+            "Energy from the Sun. It is hot.": "Energy from the Sun. It is hot.",
+        }
+        for text, spoken in cases.items():
+            self.assertEqual(tts.normalise(text, 2), spoken)
+            self.assertNotRegex(tts.normalise(text, 2), r"\d")
+
+    def test_profile_two_reads_a_lone_v_or_x_as_a_numeral_only_after_a_name_or_a_numbered_thing(self):
+        self.assertEqual(tts.normalise("Let X be a variable; Malcolm X spoke; Cygnus X is a source.", 2),
+                         "Let X be a variable; Malcolm X spoke; Cygnus X is a source.")
+        self.assertEqual(tts.normalise("Pius X and Charles V; Chapter X; Henry VIII; Menelik II; World War II.", 2),
+                         "Pius the Tenth and Charles the Fifth; Chapter Ten; Henry the Eighth; Menelik the Second; World War Two.")
+
+    def test_number_words(self):
+        self.assertEqual([tts.cardinal(n) for n in (0, 7, 21, 100, 470, 1000, 5800, 10000, 200000, 1250000, 3260000000)],
+                         ["zero", "seven", "twenty-one", "one hundred", "four hundred seventy", "one thousand",
+                          "five thousand eight hundred", "ten thousand", "two hundred thousand",
+                          "one million two hundred fifty thousand", "three billion two hundred sixty million"])
+        self.assertEqual([tts.ordinal_words(n) for n in (1, 2, 3, 12, 20, 21, 100, 101, 761, 1000)],
+                         ["first", "second", "third", "twelfth", "twentieth", "twenty-first", "one hundredth",
+                          "one hundred first", "seven hundred sixty-first", "one thousandth"])
 
 
 if __name__ == "__main__":

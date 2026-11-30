@@ -82,7 +82,8 @@ ENGINES = {
                              os.environ.get("SM_PHONON_DEVICE") or cfg.get("runtime", {}).get("device", "cpu"),
                              cfg["settings"].get("quant", "f32"), str(cfg.get("runtime", {}).get("threads", 4)),
                              str(cfg["settings"].get("temperature", 0.3)), str(base_seed(cfg)),
-                             cfg["settings"].get("lang", "en"), str(cfg["settings"].get("cfgCoef", "none"))],
+                             cfg["settings"].get("lang", "en"), str(cfg["settings"].get("cfgCoef", "none")),
+                             cfg["settings"].get("rewrites", "none")],
         "needs": lambda cfg: [],
     },
 }
@@ -245,11 +246,87 @@ ABBREV = [
 # frozen profile 1 keeps every pre-v4 recording current. Each entry is (regex, replacement) and is
 # added only after a recording of the word was checked by ear or by speech recognition (docs/VOICE.md).
 RESPELL = {2: []}
+DIGIT_WORDS = "zero one two three four five six seven eight nine".split()
+# Names that take a regnal number. Profile 2 reads a lone V or X as a numeral only after one of
+# these or a CARDINAL_BEFORE_ROMAN word, so "Let X be", "Malcolm X" and "Cygnus X" keep their letter.
+REGNAL_NAMES = set(
+    "Elizabeth Charles James Henry Peter Catherine Napoleon Francis Frederick Louis William Mary Edward George "
+    "Richard Philip Alexander Nicholas Leo Gregory Innocent Clement Urban Pius John Paul Darius Xerxes Ferdinand "
+    "Isabella Selim Suleiman Mehmed Chandragupta Constantine Justinian Otto Cyrus Artaxerxes Ramesses Benedict "
+    "Alfonso Boniface Celestine Sixtus Julius Adrian Martin Stephen Victor Christian Gustav Olaf Harald Ivan "
+    "Basil Leopold Maximilian Rudolf Sigismund Wenceslaus Casimir Ptolemy Antiochus Seleucus Mithridates "
+    "Thutmose Amenhotep Seti Shapur Khosrow Murad Bayezid Ahmed Mahmud Osman Menelik Tewodros Yohannes".split())
+
+
+def cardinal(n):
+    """470 -> four hundred seventy; 5800 -> five thousand eight hundred; 1250000 -> one million two hundred fifty thousand."""
+    if n < 100:
+        return two(n) or "zero"
+    if n < 1000:
+        h, r = divmod(n, 100)
+        return ONES[h] + " hundred" + (" " + two(r) if r else "")
+    for size, name in ((10 ** 12, "trillion"), (10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand")):
+        if n >= size:
+            h, r = divmod(n, size)
+            if h >= 1000:   # beyond trillions: read the digits
+                return " ".join(DIGIT_WORDS[int(d)] for d in str(n))
+            return cardinal(h) + " " + name + (" " + cardinal(r) if r else "")
+    return str(n)
+
+
+def ordinal_words(n):
+    """16 -> sixteenth; 761 -> seven hundred sixty-first; 100 -> one hundredth."""
+    if n < 100:
+        return ordinal(n)
+    h, r = divmod(n, 100)
+    return cardinal(h * 100) + (" " + ordinal(r) if r else "th")
+
+
+def spell_numbers(t):
+    """Profile 2: every digit left by the profile-1 rules becomes words, so no engine has to guess how
+    to read a number (Phonon's own rewriting reads 1054 as "1 thousand 54" and "the Sun." as "the Sunday")."""
+    # money: $20 -> twenty dollars; $3.50 -> three dollars and fifty cents; $1.5 million -> one point five million dollars
+    def money(m):
+        whole, cents, scale = m.group(1).replace(",", ""), m.group(2), m.group(3)
+        if scale:
+            return f"{whole}{'.' + cents if cents else ''} {scale.strip()} dollars"
+        out = f"{whole} dollar" + ("" if whole == "1" else "s")
+        return out + (f" and {int(cents)} cent" + ("" if int(cents) == 1 else "s") if cents and len(cents) == 2 else "")
+    t = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?( (?:thousand|million|billion|trillion))?", money, t)
+    # ordinals: 16th -> sixteenth, 761st -> seven hundred sixty-first (also mid-20th, 19th-century)
+    t = re.sub(r"(?<![\d.,])(\d{1,4})(?:st|nd|rd|th)\b", lambda m: ordinal_words(int(m.group(1))), t)
+    # decades the profile-1 rules leave: 370s -> three seventies, 700s -> seven hundreds, 60s -> sixties
+    def decade(m):
+        n = int(m.group(1))
+        if n < 100:
+            return plural_decade(two(n))
+        h, r = divmod(n, 100)
+        return ONES[h] + (" hundreds" if r == 0 else " " + plural_decade(two(r)))
+    t = re.sub(r"(?<![\d.,])([1-9]\d?0)s\b", decade, t)
+    # years 1010-1099 and 2010-2099: ten fifty-four, twenty twenty-three
+    t = re.sub(r"(?<![\d,.])\b(10[1-9]\d|20[1-9]\d)\b(?![,.]?\d)",
+               lambda m: two(int(m.group(1)[:2])) + " " + two(int(m.group(1)[2:])), t)
+    # letter-digit codes: G3P -> G 3 P, p53 -> p 53, Cas9 -> Cas 9, 1s -> 1 s, COVID-19 -> COVID 19
+    t = re.sub(r"(?<=[A-Za-z])(?=\d)|(?<=\d)(?=[A-Za-z])", " ", t)
+    t = re.sub(r"(?<=[A-Za-z])-(?=\d)|(?<=\d)-(?=[A-Za-z])", " ", t)
+    t = re.sub(r"(?<=\d)-(?=\d)", " to ", t)
+    # decimals: 4.4 -> four point four; 365.2422 -> three hundred sixty-five point two four two two
+    t = re.sub(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)\.(\d+)(?![\w]|\.\d)",
+               lambda m: cardinal(int(m.group(1).replace(",", ""))) + " point "
+               + " ".join(DIGIT_WORDS[int(d)] for d in m.group(2)), t)
+    # whole numbers, with or without thousands commas
+    t = re.sub(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(?!\w)", lambda m: cardinal(int(m.group(1).replace(",", ""))), t)
+    t = re.sub(r"\d", lambda m: " " + DIGIT_WORDS[int(m.group(0))] + " ", t)   # anything still left, digit by digit
+    t = re.sub(r",(?=[A-Za-z])", ", ", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
 
 
 def normalise(text, profile=1):
-    """Lesson prose -> text a speech engine reads correctly. Profile 1 is frozen; see RESPELL."""
-    t = _normalise_v1(text)
+    """Lesson prose -> text a speech engine reads correctly. Profile 1 is frozen (John's recordings
+    depend on it byte for byte); profile 2 adds spell_numbers, the regnal-name guard and RESPELL."""
+    t = _normalise_base(text, profile)
+    if profile >= 2:
+        t = spell_numbers(t)
     for level in sorted(RESPELL):
         if level <= profile:
             for pat, repl in RESPELL[level]:
@@ -257,7 +334,7 @@ def normalise(text, profile=1):
     return t
 
 
-def _normalise_v1(text):
+def _normalise_base(text, profile=1):
     t = text.replace("\u2011", "-").replace("\u2010", "-").replace("\u202f", " ").replace("\u00a0", " ")
     for pat, rep in ABBREV:
         t = re.sub(pat, rep, t)
@@ -278,6 +355,8 @@ def _normalise_v1(text):
     def roman(m):
         word, rn = m.group(1), m.group(2)
         n = ROMAN[rn]
+        if profile >= 2 and len(rn) == 1 and word not in CARDINAL_BEFORE_ROMAN and word not in REGNAL_NAMES:
+            return m.group(0)   # a lone V or X after an ordinary word is a letter: "Let X be"
         return f"{word} {two(n).capitalize()}" if word in CARDINAL_BEFORE_ROMAN else f"{word} the {ordinal(n).capitalize()}"
     t = re.sub(r"\b([A-Z][a-z]+) (" + "|".join(sorted(ROMAN, key=len, reverse=True)) + r")\b(?![a-z])", roman, t)
     # science names with numerals: "RNA polymerase II", "photosystem II", "meiosis II", "type II diabetes"

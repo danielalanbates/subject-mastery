@@ -23,6 +23,7 @@ Exactly one engine worker process runs at a time (ENGINES below; each worker spe
 protocol documented in piper_worker.py). Stops before free disk would fall under 9 GB.
 """
 import argparse
+import collections
 import hashlib
 import json
 import os
@@ -36,6 +37,7 @@ import uuid
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, LOGS, SUBJECTS  # noqa: E402
+import asr_check  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VANAVOICE = os.path.expanduser("~/Library/Application Support/VanaVoice/engine")
@@ -69,7 +71,24 @@ ENGINES = {
                              str(cfg.get("settings", {}).get("sentenceSilence", SENTENCE_SILENCE))],
         "needs": lambda cfg: [os.path.join(VOICES, cfg["model"] + ".onnx")],
     },
+    # Phonon 31m (Gradium, Apache-2.0) through the ptts runtime; see phonon_worker.py and docs/VOICE.md.
+    # The model and the voice download from Hugging Face on first use (set HF_HOME to keep them in
+    # the build workspace). `runtime` (device, threads, seed) is not part of the freshness hash.
+    "phonon": {
+        "python": lambda: os.environ.get("SM_PHONON_PYTHON") or os.path.join(BUILD, "venvs", "ptts", "bin", "python"),
+        "worker": "phonon_worker.py",
+        "argv": lambda cfg: [cfg["settings"]["repo"], cfg["settings"]["voice"],
+                             os.environ.get("SM_PHONON_DEVICE") or cfg.get("runtime", {}).get("device", "cpu"),
+                             cfg["settings"].get("quant", "f32"), str(cfg.get("runtime", {}).get("threads", 4)),
+                             str(cfg["settings"].get("temperature", 0.3)), str(base_seed(cfg)),
+                             cfg["settings"].get("lang", "en"), str(cfg["settings"].get("cfgCoef", "none"))],
+        "needs": lambda cfg: [],
+    },
 }
+
+
+def base_seed(cfg):
+    return int(cfg.get("runtime", {}).get("seed", 20261129))
 
 
 def load_voices(path=None):
@@ -335,8 +354,12 @@ class Worker:
             raise SystemExit(f"{cfg['engine']} worker failed to start for voice {cfg['id']}")
         self.sample_rate = ready.get("sample_rate")
 
-    def render(self, segments, out_wav):
-        self.p.stdin.write(json.dumps({"out": out_wav, "segments": segments}) + "\n")
+    def render(self, segments, out_wav, seed=None):
+        """-> (seconds of audio, per-segment [speech seconds, words] or None if the engine does not report them)."""
+        job = {"out": out_wav, "segments": segments}
+        if seed is not None:
+            job["seed"] = seed
+        self.p.stdin.write(json.dumps(job) + "\n")
         self.p.stdin.flush()
         line = self.p.stdout.readline()
         if not line:
@@ -344,7 +367,7 @@ class Worker:
         r = json.loads(line)
         if not r.get("ok"):
             raise RuntimeError(r.get("error"))
-        return r["seconds"]
+        return r["seconds"], r.get("segments")
 
     def close(self):
         try:
@@ -352,6 +375,54 @@ class Worker:
             self.p.wait(timeout=30)
         except Exception:  # noqa: BLE001
             self.p.kill()
+
+
+class Listener:
+    """One long-lived speech-recognition process (asr_worker.py) that hears each new recording back.
+    submit() returns at once and collect() waits for the oldest job, so a page is checked on the CPU
+    while the engine is already synthesizing the next one."""
+
+    def __init__(self, model, threads=4):
+        py = os.environ.get("SM_ASR_PYTHON") or sys.executable
+        self.p = subprocess.Popen([py, "-B", os.path.join(HERE, "asr_worker.py"), model, str(threads)],
+                                  stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                                  text=True, bufsize=1)
+        try:
+            ready = json.loads(self.p.stdout.readline())
+        except ValueError:
+            ready = {}
+        if not ready.get("ready"):
+            raise SystemExit("speech-recognition worker failed to start (is faster-whisper installed for "
+                             f"{py}? set SM_ASR_PYTHON; see docs/VOICE.md)")
+
+    def submit(self, wav, spans):
+        self.p.stdin.write(json.dumps({"wav": wav, "spans": spans}) + "\n")
+        self.p.stdin.flush()
+
+    def collect(self):
+        line = self.p.stdout.readline()
+        if not line:
+            raise RuntimeError("speech-recognition worker died")
+        r = json.loads(line)
+        if not r.get("ok"):
+            raise RuntimeError(r.get("error"))
+        return r["texts"]
+
+    def close(self):
+        try:
+            self.p.stdin.close()
+            self.p.wait(timeout=30)
+        except Exception:  # noqa: BLE001
+            self.p.kill()
+
+
+def spans_of(segs, report):
+    """(start, end) seconds of each segment's speech in the WAV, from the worker's per-segment lengths."""
+    t, out = 0.0, []
+    for (_text, pause), (speech, _words) in zip(segs, report):
+        out.append((round(t, 3), round(t + speech, 3)))
+        t += speech + pause
+    return out
 
 
 def encode(wav, mp3, title, album, enc=None):
@@ -390,6 +461,16 @@ def lessons_in(subject_id, modules=None):
             yield f"{subject_id}/{m['id']}/{ls['id']}", md, s["title"]
 
 
+def failed_tries(note, sha, tag):
+    """How many tries an earlier run spent on this exact text and voice before giving up (0 = none)."""
+    try:
+        with open(note) as f:
+            d = json.load(f)
+        return int(d.get("attempts", 0)) if d.get("textSha256") == sha and d.get("voice") == tag else 0
+    except (OSError, ValueError):
+        return 0
+
+
 def sidecar_ok(side, sha, tag, mp3):
     if not (os.path.exists(side) and os.path.exists(mp3)):
         return False
@@ -416,6 +497,8 @@ def run(args):
     cfg = find_voice(args.voice) if args.voice else default_voice()
     tag, out_dir, enc = voice_tag(cfg), audio_dir(cfg), encode_settings(cfg)
     todo = []
+    item_retries = {}     # lesson key -> tries already spent in earlier runs (so new runs use new seeds)
+    skipped_failed = 0
     for sid in ids:
         for key, md, album in lessons_in(sid, mods):
             if args.only and key not in args.only:
@@ -430,7 +513,15 @@ def run(args):
             side = os.path.join(out_dir, key + ".json")
             if not args.force and sidecar_ok(side, sha, tag, mp3):
                 continue
+            tries = failed_tries(side[:-5] + ".failed.json", sha, tag)
+            if tries and not (args.retry_failed or args.force):
+                skipped_failed += 1
+                continue
+            item_retries[key] = tries
             todo.append((key, segs, sha, mp3, side, album, text))
+    if skipped_failed:
+        log(f"note: {skipped_failed} page(s) failed the audio check earlier and are skipped; "
+            f"--retry-failed tries them again with new seeds")
     total = len(todo)
     if args.limit and args.limit < total:
         todo = todo[:args.limit]
@@ -438,36 +529,107 @@ def run(args):
         f"free disk {free_gb():.1f} GB")
     if not todo:
         return
-    piper = Worker(cfg)
-    done = 0
+    check = cfg.get("check") or {}
+    attempts_max = max(1, int(check.get("attempts", 3))) if check.get("asr") else 1
+    worker = Worker(cfg)
+    listener = Listener(check["asr"], int(check.get("threads", 4))) if check.get("asr") else None
+    seed0 = base_seed(cfg)
+    queue = collections.deque((item, 0) for item in todo)   # (lesson, attempts so far)
+    pending = None    # a rendered page whose audio check is still running
+    done = failed = retried = 0
+    t_run = time.time()
+
+    def publish(item, wav, raw, seed, qa, attempt, t0):
+        nonlocal done
+        key, segs, sha, mp3, side, album, text = item
+        os.makedirs(os.path.dirname(mp3), exist_ok=True)
+        encode(wav, mp3, re.sub(r"^#\s+", "", text.splitlines()[0]).strip(), album, enc)
+        dur = duration(mp3)
+        if not 0 < dur <= 600:   # the ten-minute page rule holds for every voice
+            log(f"  WARNING {key}: {dur:.0f}s is outside the ten-minute page rule; build.py will refuse it")
+        words = len(re.findall(r"[A-Za-z0-9']+", " ".join(s for s, _ in segs)))
+        sidecar = {"key": key, "durationSec": round(dur, 2), "voice": tag, "voiceId": cfg["id"],
+                   "textSha256": sha, "words": words, "bytes": os.path.getsize(mp3),
+                   "rendered": time.strftime("%Y-%m-%d %H:%M:%S")}
+        if qa:
+            sidecar.update(seed=seed, attempts=attempt + 1,
+                           check={"asr": check["asr"], "wer": qa["wer"], "worstSegmentWer": qa["worstSegmentWer"]})
+        with open(side, "w") as f:
+            json.dump(sidecar, f, indent=1)
+        failed_note = side[:-5] + ".failed.json"
+        if os.path.exists(failed_note):
+            os.remove(failed_note)
+        done += 1
+        heard = f", heard back {qa['wer']}% off" + (f" on try {attempt + 1}" if attempt else "") if qa else ""
+        log(f"  {key}: {dur:.0f}s audio ({raw:.0f}s raw) {os.path.getsize(mp3) / 1e6:.2f} MB "
+            f"in {time.time() - t0:.0f}s{heard} [{done}/{len(todo)}]")
+
+    def settle(p):
+        """Finish a page whose audio check has come back: publish it, queue another try, or give up."""
+        nonlocal failed, retried
+        item, attempt, wav, raw, report, seed, t0 = p
+        try:
+            qa = asr_check.judge(item[1], listener.collect())
+            if qa["status"] == "ok":
+                publish(item, wav, raw, seed, qa, attempt, t0)
+            elif attempt + 1 < attempts_max:
+                retried += 1
+                log(f"  retry {item[0]} (try {attempt + 1} failed the audio check: {qa['issues'][0]['why']})")
+                queue.appendleft((item, attempt + 1))
+            else:
+                failed += 1
+                side = item[4]
+                os.makedirs(os.path.dirname(side), exist_ok=True)
+                with open(side[:-5] + ".failed.json", "w") as f:
+                    json.dump({"key": item[0], "voice": tag, "textSha256": item[2], "attempts": attempt + 1,
+                               "wer": qa["wer"], "issues": qa["issues"][:6],
+                               "when": time.strftime("%Y-%m-%d %H:%M:%S")}, f, indent=1)
+                log(f"  FAILED {item[0]}: not published after {attempt + 1} tries ({qa['issues'][0]['why']})")
+        finally:
+            if os.path.exists(wav):
+                os.remove(wav)
+
     try:
-        for key, segs, sha, mp3, side, album, text in todo:
-            if free_gb() < MIN_FREE_GB + 0.5:
-                log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
-                break
-            t0 = time.time()
-            wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
-            try:
-                raw = piper.render(segs, wav)
-                os.makedirs(os.path.dirname(mp3), exist_ok=True)
-                encode(wav, mp3, re.sub(r"^#\s+", "", text.splitlines()[0]).strip(), album, enc)
-            finally:
-                if os.path.exists(wav):
-                    os.remove(wav)
-            dur = duration(mp3)
-            if not 0 < dur <= 600:   # the ten-minute page rule holds for every voice
-                log(f"  WARNING {key}: {dur:.0f}s is outside the ten-minute page rule; build.py will refuse it")
-            words = len(re.findall(r"[A-Za-z0-9']+", " ".join(s for s, _ in segs)))
-            with open(side, "w") as f:
-                json.dump({"key": key, "durationSec": round(dur, 2), "voice": tag, "voiceId": cfg["id"],
-                           "textSha256": sha, "words": words, "bytes": os.path.getsize(mp3),
-                           "rendered": time.strftime("%Y-%m-%d %H:%M:%S")}, f, indent=1)
-            done += 1
-            log(f"  {key}: {dur:.0f}s audio ({raw:.0f}s raw) {os.path.getsize(mp3) / 1e6:.2f} MB "
-                f"in {time.time() - t0:.0f}s [{done}/{len(todo)}]")
+        while queue or pending:
+            current = None
+            if queue:
+                if free_gb() < MIN_FREE_GB + 0.5:
+                    log(f"STOP: free disk {free_gb():.1f} GB is near the {MIN_FREE_GB} GB floor")
+                    queue.clear()
+                else:
+                    item, attempt = queue.popleft()
+                    t0 = time.time()
+                    wav = os.path.join(TMP, f"{uuid.uuid4().hex}.wav")
+                    seed = seed0 + 100003 * (attempt + item_retries.get(item[0], 0))
+                    try:
+                        raw, report = worker.render(item[1], wav, seed if listener else None)
+                        current = (item, attempt, wav, raw, report, seed, t0)
+                    except RuntimeError as e:
+                        failed += 1
+                        log(f"  FAILED {item[0]}: the engine could not render it ({e})")
+                        if os.path.exists(wav):
+                            os.remove(wav)
+            if pending:
+                settle(pending)
+                pending = None
+            if current:
+                item, attempt, wav, raw, report, seed, t0 = current
+                if listener and report:
+                    listener.submit(wav, spans_of(item[1], report))
+                    pending = current
+                else:
+                    try:
+                        publish(item, wav, raw, seed, None, attempt, t0)
+                    finally:
+                        if os.path.exists(wav):
+                            os.remove(wav)
     finally:
-        piper.close()
-    log(f"tts end: rendered {done}; free disk {free_gb():.1f} GB")
+        worker.close()
+        if listener:
+            listener.close()
+    took = time.time() - t_run
+    log(f"tts end: rendered {done}" + (f", {retried} retried, {failed} failed the audio check" if listener or failed else "")
+        + f" in {took / 60:.0f} min; free disk {free_gb():.1f} GB")
 
 
 # ---------------------------------------------------------------- speech-recognition helpers (voice_compare.py)
@@ -520,6 +682,8 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--voice", help="voice id from voices.json (default: the first active voice)")
     ap.add_argument("--limit", type=int, default=0, help="render at most this many lessons, then stop")
+    ap.add_argument("--retry-failed", action="store_true",
+                    help="try pages that failed the audio check in an earlier run again, with new seeds")
     a = ap.parse_args()
     if a.subjects and a.subjects[0] == "speak":
         cfg = find_voice(a.voice) if a.voice else default_voice()

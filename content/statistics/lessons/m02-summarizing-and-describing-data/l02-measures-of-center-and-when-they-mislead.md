@@ -16,7 +16,7 @@ Now suppose a luxury estate sells for nine hundred thousand dollars, adding a si
 
 We say that the median is resistant, or robust, to outliers and skewness, while the sample mean is sensitive, or non-resistant. The mean is sensitive because its formula uses the exact numerical magnitude of every observation. The median is resistant because it relies on relative ranking, remaining indifferent to how far away an extreme value sits on the number line.
 
-This distinction highlights a central trade-off between robustness and efficiency. While the median is more resistant to extreme values, the sample mean is statistically more efficient when data come from a normal population. Higher efficiency means the sample mean varies less from sample to sample, providing more precise estimates for symmetric normal data.
+This distinction highlights a central trade-off between robustness and efficiency. While the median is more resistant to extreme values, the sample mean is statistically more efficient when data come from a normal population, the symmetric bell-shaped pattern we study later in this course. Higher efficiency means the sample mean varies less from sample to sample, providing more precise estimates for symmetric normal data.
 
 When data are strongly skewed—such as household income or real estate values—the median provides a far more realistic summary of a typical individual experience. When data are symmetric and free of severe outliers, researchers prefer the sample mean because of its statistical efficiency.
 

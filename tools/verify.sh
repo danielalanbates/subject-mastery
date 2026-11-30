@@ -17,5 +17,11 @@ python3 -B -m unittest discover -s pipeline/tests 2>&1 | tail -3
 echo "== content contract"
 SM_CONTENT_DIR="${SM_CONTENT_DIR:-$PWD/content}" python3 -B pipeline/build.py --check | tail -1
 echo "== privacy scan"
-python3 -B tools/privacy_scan.py . | head -1
+scan="$(python3 -B tools/privacy_scan.py . || true)"
+echo "$scan" | head -1
+if ! echo "$scan" | head -1 | grep -q "; 0 findings"; then
+  echo "$scan" | sed -n '3,12p'
+  echo "verify: FAILED (privacy scan)" >&2
+  exit 1
+fi
 echo "verify: OK"

@@ -155,7 +155,7 @@ def part_a(browser, base):
     # Lesson with audio: play, position save, resume
     page.goto(base + '#/l/' + E1)
     page.wait_for_selector('.play-btn')
-    check('lesson: mode toggle has 3 options', page.locator('.seg-btn').count() == 3)
+    check('lesson: no mode toggle, player and text both shown', page.locator('.lesson .seg-btn').count() == 0 and page.locator('.player').is_visible() and page.locator('.prose').is_visible())
     check('lesson: markdown escaped (no injected img/script)', page.locator('.prose img, .prose script').count() == 0 and '<script>' in page.locator('.prose').inner_text())
     check('lesson: "Already Known" at top and "Mark as known" at bottom',
           page.get_by_role('button', name='Already Known').count() == 1 and page.get_by_role('button', name='Mark as known').count() == 1)
@@ -211,23 +211,22 @@ def part_a(browser, base):
     page.keyboard.press('Space')
     check('keyboard space: pauses', wait_for(lambda: page.locator('.play-btn').get_attribute('aria-label') == 'Play', 3))
 
-    # Text mode, remembered in prefs
-    page.get_by_role('button', name='Text', exact=True).click()
-    check('mode text: player hidden', not page.locator('.player').is_visible())
-    check('mode text: saved in prefs', (ls(page, 'sm.prefs.v1') or {}).get('mode') == 'text')
+    # No modes: player and text always shown together, nothing remembered
+    check('lesson: player and text both visible', page.locator('.player').is_visible() and page.locator('.prose').is_visible())
+    check('prefs: no mode stored', 'mode' not in (ls(page, 'sm.prefs.v1') or {}))
     page.reload()
     page.wait_for_selector('.prose')
-    check('mode text: survives reload', not page.locator('.player').is_visible() and page.locator('.prose').is_visible())
+    check('reload: player and text still both visible', page.locator('.player').is_visible() and page.locator('.prose').is_visible())
     check('end of subject: "Back to topic" instead of Next', page.locator('.lesson-nav a.nav-next').count() == 1)
 
-    # Text-mode completion: reach the end, press Next
+    # Completion: reach the end, press Next
     page.goto(base + '#/l/' + B2)
     page.wait_for_selector('.prose')
     page.locator('.text-end').scroll_into_view_if_needed()
     page.wait_for_timeout(300)
     page.locator('.text-end').get_by_role('button', name='Next page').click()
     ok = wait_for(lambda: B3 in page.url, 4)
-    check('text mode: reaching the end + Next marks completed', ok and progress(page).get(B2, {}).get('status') == 'completed', json.dumps(progress(page).get(B2)))
+    check('reaching the end + Next marks completed', ok and progress(page).get(B2, {}).get('status') == 'completed', json.dumps(progress(page).get(B2)))
     shot(page, 'a05_lesson_text_mode_1280')
     check('nested lesson: thin topic bar for "Membranes"', 'Membranes knowledge' in page.locator('.kbar-topic').inner_text())
     page.goto(base + '#/s/biology')
@@ -239,8 +238,7 @@ def part_a(browser, base):
     check('topic page: thin topic bar under the subject bar', page.locator('.kbar-row').count() == 2)
     shot(page, 'a05b_topic_nested_1280')
     page.goto(base + '#/l/' + B3)
-    page.wait_for_selector('.seg-btn')
-    page.get_by_role('button', name='Both', exact=True).click()
+    page.wait_for_selector('.play-btn')
 
     # Lesson without text
     page.goto(base + '#/l/' + E4)

@@ -86,9 +86,6 @@ export async function renderAccount(ctx) {
   function drawPrefs() {
     clear(prefsSlot);
     const p = ctx.prefs.get();
-    const modeSel = h('select', { id: 'pref-mode' },
-      [['both', 'Audio and text'], ['audio', 'Audio only'], ['text', 'Text only']].map(([v, l]) => h('option', { value: v, selected: p.mode === v ? true : null }, l)));
-    modeSel.addEventListener('change', () => ctx.prefs.set({ mode: modeSel.value }));
     const rateSel = h('select', { id: 'pref-rate' }, RATES.map((r) => h('option', { value: String(r), selected: p.rate === r ? true : null }, `${r}×`)));
     rateSel.addEventListener('change', () => ctx.prefs.set({ rate: Number(rateSel.value) }));
     // Narration voice: shown once the library has more than one (CONTRACT v4).
@@ -105,7 +102,6 @@ export async function renderAccount(ctx) {
     }
     prefsSlot.append(
       h('h2', { id: 'prefs-h' }, 'Listening preferences'),
-      h('div', { class: 'field-row' }, h('label', { for: 'pref-mode' }, 'Show pages as'), modeSel),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-rate' }, 'Speed'), rateSel),
       ...voiceRow,
       toggle('Autoplay the next page', p.autoplayNext, (v) => ctx.prefs.set({ autoplayNext: v }), { hint: 'When a page finishes, the next one starts on its own.' }));

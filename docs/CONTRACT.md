@@ -196,7 +196,7 @@ Absent = not started. Each record: `{ status, position (seconds, float), updated
 - **Always** stored in `localStorage` key `sm.progress.v1` = `{ "<key>": {status, position, updatedAt} }`.
 - When signed in, synced with the server; **last-write-wins on `updatedAt`** per key, except
   a `completed`/`known` record is never downgraded to `in_progress` by a merely-newer position save.
-- Prefs in `localStorage` `sm.prefs.v1` = `{ mode: "audio"|"text"|"both", rate: 1, autoplayNext: true, voice: null }` (`voice` from v4).
+- Prefs in `localStorage` `sm.prefs.v1` = `{ rate: 1, autoplayNext: true, voice: null }` (`voice` from v4). Every page shows the player and the text together; the Audio/Text/Both toggle was removed 2026-12-09.
 
 ## Site API (Cloudflare Pages Functions on batesai.org, D1 binding `DB`)
 

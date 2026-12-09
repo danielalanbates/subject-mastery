@@ -886,7 +886,8 @@ def g_about(r, subjects):
     if lesson:
         r.goto(lesson_route(lesson), '.player')
         line = r.page.locator('.voice-credit').text_content() if r.page.locator('.voice-credit').count() else ''
-        check(f'[{r.label}] a recorded page credits its narration voice under the player', line.startswith('Narrated by Piper TTS'), line)
+        want = f'Narrated by {listed[0]["engineName"]}' if listed and listed[0].get('engineName') else 'Narrated by Piper TTS'
+        check(f'[{r.label}] a recorded page credits its narration voice under the player', line.startswith(want), line)
         r.pause_if_playing()
     foot = r.page.locator('.footer-legal').text_content().strip()
     check(f'[{r.label}] footer reads "© 2026 Daniel Bates / Bates LLC · batesai.org · help@batesai.org"',

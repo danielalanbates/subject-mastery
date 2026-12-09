@@ -2,16 +2,16 @@
 // help@batesai.org · https://batesai.org
 //
 // Lesson player (#/l/<lessonKey>).
-// - Mode Audio / Text / Both (remembered in prefs).
+// - Every page shows the player and the text together.
 // - Audio: the lesson MP3, or the browser's speechSynthesis when there is no
 //   recording (said plainly on screen). Play/pause, ±15 s, restart, speed,
 //   scrubber, time, Media Session (lock screen), keyboard shortcuts.
 // - "Already Known" at the top and "Mark as known" under the text set `known`
 //   and advance. Audio ending sets `completed` and, with autoplay on, plays the
-//   next page. Text mode: reaching the end and pressing Next/Mark complete
+//   next page. Reaching the end of the text and pressing Next/Mark complete
 //   sets `completed`.
 // - Audio position is saved every 5 s while playing so "Continue" resumes mid-page.
-// - Once the player card scrolls out of view (Audio or Both mode), a slim
+// - Once the player card scrolls out of view, a slim
 //   mini-player docks at the bottom with play/pause, progress and a skip-as-known.
 // - The recording's voice is credited under the player (js/credits.js). When the
 //   library has more than one narration voice (CONTRACT v4, js/voices.js) a Voice
@@ -37,11 +37,6 @@ import {
 } from '../voices.js';
 
 const SAVE_EVERY_MS = 5000;
-const MODES = [
-  { id: 'audio', label: 'Audio', icon: 'headphones' },
-  { id: 'text', label: 'Text', icon: 'book' },
-  { id: 'both', label: 'Both', icon: 'both' },
-];
 
 export async function renderLesson(ctx, route) {
   let index;
@@ -169,13 +164,6 @@ export async function renderLesson(ctx, route) {
     return { el, title: meta.title, cleanup: () => {} };
   }
 
-  // ----- mode toggle --------------------------------------------------------
-  let mode = prefs.mode;
-  const modeButtons = MODES.map((m) => h('button', {
-    type: 'button', class: 'seg-btn', 'aria-pressed': String(m.id === mode), dataset: { mode: m.id },
-    onClick: () => setMode(m.id),
-  }, icon(m.icon), h('span', null, m.label)));
-  const modeBar = h('div', { class: 'seg', role: 'group', 'aria-label': 'Show as' }, modeButtons);
 
   // ----- player -------------------------------------------------------------
   const narrations = lessonNarrations(lesson);
@@ -278,13 +266,13 @@ export async function renderLesson(ctx, route) {
   miniPlay.addEventListener('click', () => engine && engine.toggle());
   let playerOffscreen = false;
   function drawMini() {
-    const show = playerOffscreen && mode !== 'text' && !!engine && !controls.hidden;
+    const show = playerOffscreen && !!engine && !controls.hidden;
     mini.hidden = !show;
     document.body.classList.toggle('has-mini', show);
   }
 
   const el = h('div', { class: 'wrap lesson', style: { '--subject': index.color } },
-    planStrip, head, modeBar, playerCard, textSection, navBar, mini);
+    planStrip, head, playerCard, textSection, navBar, mini);
 
   const ms = 'mediaSession' in navigator ? navigator.mediaSession : null;
 
@@ -475,17 +463,6 @@ export async function renderLesson(ctx, route) {
   }
   drawVoice();
 
-  // ----- mode ---------------------------------------------------------------
-  function setMode(m, { persist = true } = {}) {
-    mode = m;
-    if (persist) ctx.prefs.set({ mode: m });
-    for (const b of modeButtons) b.setAttribute('aria-pressed', String(b.dataset.mode === m));
-    playerCard.hidden = m === 'text';
-    textSection.hidden = m === 'audio';
-    if (m === 'text' && engine && !engine.paused) engine.pause();
-    drawMini();
-  }
-  setMode(mode, { persist: false });
 
   if ('IntersectionObserver' in window) {
     const pio = new IntersectionObserver((entries) => {
@@ -497,7 +474,7 @@ export async function renderLesson(ctx, route) {
   }
   cleanups.push(() => document.body.classList.remove('has-mini'));
 
-  // Reaching the end of the text (text or both mode).
+  // Reaching the end of the text.
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
       for (const en of entries) if (en.isIntersecting && !textSection.hidden) readToEnd = true;
@@ -524,7 +501,7 @@ export async function renderLesson(ctx, route) {
   }
 
   function wantsAutoplay() {
-    return mode !== 'text' && !!engine && (!engine.paused || openedWithAutoplay);
+    return !!engine && (!engine.paused || openedWithAutoplay);
   }
 
   function markKnownAndAdvance() {
@@ -548,7 +525,7 @@ export async function renderLesson(ctx, route) {
 
   function onNextClick() {
     const autoplay = wantsAutoplay();
-    if (mode !== 'audio' && readToEnd && !ctx.isDone(ctx.store.status(key))) {
+    if (readToEnd && !ctx.isDone(ctx.store.status(key))) {
       finished = true;
       ctx.store.setStatus(key, 'completed');
     } else {
@@ -622,12 +599,12 @@ export async function renderLesson(ctx, route) {
     const t = e.target instanceof Element ? e.target : null;
     if (e.key === ' ' || e.code === 'Space') {
       if (t && t.closest('button, a, summary, input, select, [role="switch"]')) return;
-      if (!engine || mode === 'text') return;
+      if (!engine) return;
       e.preventDefault();
       engine.toggle();
     } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
       if (t && t.closest('input, select')) return;
-      if (!engine || mode === 'text') return;
+      if (!engine) return;
       e.preventDefault();
       engine.seekBy(e.key === 'ArrowLeft' ? -15 : 15);
     } else if ((e.key === 'k' || e.key === 'K') && !e.shiftKey) {
@@ -654,9 +631,9 @@ export async function renderLesson(ctx, route) {
       if (ctx.pendingAutoplay === key) {
         ctx.pendingAutoplay = null;
         openedWithAutoplay = true;
-        if (engine && mode !== 'text') engine.play();
+        if (engine) engine.play();
       }
-      if (mode !== 'audio') ctx.store.markStarted(key);
+      ctx.store.markStarted(key);
     },
     cleanup() {
       savePosition(true);

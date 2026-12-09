@@ -7,15 +7,13 @@ import { safeLocalStorage } from './progress.js';
 import { isVoiceId } from './voices.js';
 
 export const PREFS_KEY = 'sm.prefs.v1';
-export const MODES = Object.freeze(['audio', 'text', 'both']);
 export const RATES = Object.freeze([0.75, 1, 1.25, 1.5, 1.75, 2]);
 // voice: a narration voice id from catalog.voices, or null for automatic (each page's default voice).
-export const DEFAULT_PREFS = Object.freeze({ mode: 'both', rate: 1, autoplayNext: true, voice: null });
+export const DEFAULT_PREFS = Object.freeze({ rate: 1, autoplayNext: true, voice: null });
 
 export function normalizePrefs(p) {
   const out = { ...DEFAULT_PREFS };
   if (p && typeof p === 'object') {
-    if (MODES.includes(p.mode)) out.mode = p.mode;
     const r = Number(p.rate);
     if (Number.isFinite(r) && r >= 0.75 && r <= 2) out.rate = r;
     if (typeof p.autoplayNext === 'boolean') out.autoplayNext = p.autoplayNext;

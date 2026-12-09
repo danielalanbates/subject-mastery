@@ -48,7 +48,7 @@
       "title": "Statistics",
       "tagline": "Data, probability, inference and how to reason with uncertainty.",
       "category": "Mathematics & Computing",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "logic",
@@ -90,7 +90,7 @@
       "title": "Astronomy",
       "tagline": "The sky, the solar system, stars, galaxies and the history of the universe.",
       "category": "Natural Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "geology",
@@ -111,7 +111,7 @@
       "title": "Anatomy & Physiology",
       "tagline": "How the human body is built and how its systems work together.",
       "category": "Health & Medicine",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "medicine-basics",
@@ -216,7 +216,7 @@
       "title": "Philosophy",
       "tagline": "The big questions of knowledge, reality, mind and the good life, and how philosophers argue.",
       "category": "Humanities",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "ethics",

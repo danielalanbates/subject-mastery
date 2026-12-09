@@ -75,7 +75,7 @@ If the workspace is gone (it is in a temporary folder that a reboot clears), rec
 - **Phonon's own text rewriting is wrong for this library** ("the Sun." becomes "the Sunday"). Keep
   `"rewrites": "none"` and let profile 2 spell numbers.
 - **Disk:** free space swings between 12 and 21 GB with other sessions' work; Daniel's floor is 8 GB.
-  `tts.py` stops near 9.5 GB and the render script waits below 11.
+  `tts.py` stops near 9.5 GB and the render script waits below 8 (`SM_MIN_FREE_GB`, was 11).
 - **Memory:** 8 GB. One engine and one listener at a time; two Metal engines are no faster than one.
 - **Never more than four agents at once** (Daniel's rule), and no GitHub compute.
 

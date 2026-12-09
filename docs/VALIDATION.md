@@ -5,6 +5,29 @@ help@batesai.org · https://batesai.org
 
 The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.2.0.md`.
 
+## Validation in progress: v0.4.0 (16 subjects), 2026-12-09 — unpublished
+
+Build `/Users/Shared/SubjectMastery/build/dist`: 16 available subjects, 996 lessons,
+2748 audio files (Hadley 996, Trevor 996, John 756), 6.2 GB. `verify: dist data matches
+the contract`. Both new voices rendered every page with 0 failed pages.
+
+| Check | Result |
+|---|---|
+| Player unit tests | 100 passed, 0 failed |
+| Pipeline tests | 23 passed |
+| Content contract | `build.py --check` OK for all sixteen subjects |
+| Privacy | `tools/privacy_scan.py`: 0 findings over 1180 files |
+| Player browser suite | 96 of 96 (Chromium + WebKit, 1280 + 390) |
+| Search browser suite | 52 of 52 |
+| GOAL suite on the 16-subject build | 150 of 150. Two checks first failed on a stale expectation (`Narrated by Piper TTS`): the default voice is now Hadley, so the test reads the expected credit from the catalog instead of hardcoding Piper. Product was correct; test fixed. |
+| Mac beta | 0.4.0 installed at /Applications/Subject Mastery.app; 0.3.0 archived to the local build workspace. Window self-test not exercised twice (no result in 120 s; firewall consent needs a person). Bundled site verified through the app's own server code: catalog 16 available, voices.js and search index 200, a 206 range byte-identical to the bundled Hadley file, 404 for path traversal. |
+| Source changes this cycle | `tools/render_rest.sh`: render wait below 11 GB free to below 8 GB (`SM_MIN_FREE_GB`). `content/catalog.json`: statistics, astronomy, anatomy-and-physiology, philosophy to available. `web/tests/e2e_goal.py`: data-driven voice credit. New `docs/CONTENT_PATHWAYS.md`. |
+
+Not done (needs Daniel or his token): audio deploy to `subjectmastery-audio` (wrangler needs
+`CLOUDFLARE_API_TOKEN`), website staging + PR + merge, live checks, human listening test, own domain.
+
+
+
 | Check | Result |
 |---|---|
 | Player unit tests | 100 passed, 0 failed (91 earlier plus 9 for voices, the voice preference and catalog credits) |

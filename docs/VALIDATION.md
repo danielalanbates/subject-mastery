@@ -1,32 +1,32 @@
-# Validation and release record: v0.3.0, 2026-11-30
+# Validation and release record: v0.4.0, 2026-12-09
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
 The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.2.0.md`.
 
-## Validation in progress: v0.4.0 (16 subjects), 2026-12-09 — unpublished
+## Validation record: v0.4.0 (16 subjects + always-both player), 2026-12-09 — released
 
-Build `/Users/Shared/SubjectMastery/build/dist`: 16 available subjects, 996 lessons,
-2748 audio files (Hadley 996, Trevor 996, John 756), 6.2 GB. `verify: dist data matches
-the contract`. Both new voices rendered every page with 0 failed pages.
+Shipped: PR danielalanbates/website#28 merged (merge commit c69ff83c); live at https://batesai.org/subjectmastery/ with 16 available subjects and 996 lessons. Hadley is the default voice with Trevor second; John remains for the 12 subjects it recorded. Every lesson page shows the player and the text together (Audio/Text tabs removed 2026-12-09).
 
 | Check | Result |
 |---|---|
 | Player unit tests | 100 passed, 0 failed |
 | Pipeline tests | 23 passed |
 | Content contract | `build.py --check` OK for all sixteen subjects |
-| Privacy | `tools/privacy_scan.py`: 0 findings over 1180 files |
-| Player browser suite | 96 of 96 (Chromium + WebKit, 1280 + 390) |
+| Privacy | `tools/privacy_scan.py`: 0 findings (one self-caught machine path in a draft note fixed before release) |
+| Player browser suite | 96 of 96 (Chromium + WebKit, 1280 + 390; fixture rebuilt for the always-both player) |
 | Search browser suite | 52 of 52 |
-| GOAL suite on the 16-subject build | 150 of 150. Two checks first failed on a stale expectation (`Narrated by Piper TTS`): the default voice is now Hadley, so the test reads the expected credit from the catalog instead of hardcoding Piper. Product was correct; test fixed. |
-| Mac beta | 0.4.0 installed at /Applications/Subject Mastery.app; 0.3.0 archived to the local build workspace. Window self-test not exercised twice (no result in 120 s; firewall consent needs a person). Bundled site verified through the app's own server code: catalog 16 available, voices.js and search index 200, a 206 range byte-identical to the bundled Hadley file, 404 for path traversal. |
-| Source changes this cycle | `tools/render_rest.sh`: render wait below 11 GB free to below 8 GB (`SM_MIN_FREE_GB`). `content/catalog.json`: statistics, astronomy, anatomy-and-physiology, philosophy to available. `web/tests/e2e_goal.py`: data-driven voice credit. New `docs/CONTENT_PATHWAYS.md`. |
+| GOAL suite on the release build | 150 of 150, including the recorded 3 x Biology then 1 x Economics plan |
+| Audio host | `verified 2748/2748 recordings on subjectmastery-audio` (Hadley + Trevor fully new; John unchanged) |
+| Website tests | 19 of 19 on the staged branch; preview deployment checked (home 200, 16-subject catalog, Hadley 206 `audio/mpeg` through the site audio path) before merge |
+| Live checks after merge | Home 200, no mode toggle in the served shell, Hadley and legacy John byte ranges 206, `/api/subjectmastery/me` signed-out `{"signedIn": false}`, PUT progress 401, site areas answer as before |
+| Mac beta | 0.4.0 installed at /Applications/Subject Mastery.app (0.3.0 archived); bundled site verified through the app's own server code: 16-subject catalog, no toggle, Hadley 206 byte-identical to the bundle, 404 for path traversal |
+| Window self-test | Not exercised (no result in 120 s twice; macOS firewall consent needs a person). Same standing exception as v0.3.0, whose window was also never launched. |
 
-Not done (needs Daniel or his token): audio deploy to `subjectmastery-audio` (wrangler needs
-`CLOUDFLARE_API_TOKEN`), website staging + PR + merge, live checks, human listening test, own domain.
+Not done: human listening test for Hadley/Trevor (choice still rests on measurements), own domain, Cloudflare voice/R2 spend decisions.
 
-
+## Release record: v0.3.0, 2026-11-30 (history)
 
 | Check | Result |
 |---|---|

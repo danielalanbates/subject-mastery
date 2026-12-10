@@ -127,7 +127,7 @@ export async function renderAccount(ctx) {
       body.push(h('p', { class: 'muted' }, 'No subjects are ready yet.'));
     } else {
       body.push(h('fieldset', { class: 'field' },
-        h('legend', null, 'Subjects to play one after another'),
+        h('legend', null, 'Subjects, taking turns'),
         h('div', { class: 'checks' }, subjects.map((s) => h('label', { class: 'check' },
           h('input', { type: 'checkbox', id: `order-on-${s.id}`, 'data-focus': `on:${s.id}`, checked: order.includes(s.id) ? true : null,
             onChange: () => setOrder(toggleSubject(ctx.prefs.get().subjectOrder, s.id), `on:${s.id}`) }),
@@ -155,7 +155,7 @@ export async function renderAccount(ctx) {
     }
     orderSlot.append(
       h('h2', { id: 'order-h' }, 'Subject order for autoplay'),
-      h('p', { class: 'muted' }, 'Choose the subjects to play one after another and arrange them. Pages in these subjects autoplay even when Autoplay is off above. Each subject starts where you left off, and pages you have already completed or marked known are skipped.'),
+      h('p', { class: 'muted' }, 'Choose the subjects and arrange them. When a lesson finishes, autoplay moves to the next listed subject, so each subject plays one lesson per turn. Pages in these subjects autoplay even when Autoplay is off above. Each subject starts where you left off, and pages you have already completed or marked known are skipped.'),
       ...body);
     if (pendingFocus) {
       const key = pendingFocus;

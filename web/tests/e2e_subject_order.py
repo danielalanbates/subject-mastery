@@ -159,13 +159,24 @@ def run(browser, width, base, econ_keys, bio_keys):
     check(f'{tag}: Play in this order opens the first listed subject', hash_of(page) == '#/l/' + bio_keys[0], hash_of(page))
     page.wait_for_timeout(200)
 
+    # Autoplay takes turns: one Biology lesson ends, then the next listed subject plays one lesson, then Biology again.
+    page.goto(base + '#/l/' + bio_keys[0])
+    page.wait_for_selector('.player')
+    finish_recording(page)
+    check(f'{tag}: autoplay moves to the next listed subject after one lesson', hash_of(page) == '#/l/' + econ_keys[0], hash_of(page))
+    finish_recording(page)
+    check(f'{tag}: autoplay then returns to the first subject for its next lesson', hash_of(page) == '#/l/' + bio_keys[1], hash_of(page))
+    page.goto(base + '#/l/' + bio_keys[0])
+    page.wait_for_selector('.player')
+
     # Finish Biology: Already Known on its last page carries on into Economics.
     last_bio = bio_keys[-1]
     page.goto(base + '#/l/' + last_bio)
     page.wait_for_selector('.player')
     page.get_by_role('button', name='Already Known').first.click()
     page.wait_for_timeout(600)
-    check(f'{tag}: a finished subject carries on into the next listed subject', hash_of(page) == '#/l/' + econ_keys[0], hash_of(page))
+    # Economics' first lesson was completed by the turn-taking check above, so its resume point is the second.
+    check(f'{tag}: a finished subject carries on into the next listed subject', hash_of(page) == '#/l/' + econ_keys[1], hash_of(page))
     toast = page.locator('.toast').all_inner_texts()
     check(f'{tag}: the handover says what comes next', any('Economics' in t for t in toast), str(toast))
 

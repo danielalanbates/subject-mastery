@@ -42,9 +42,9 @@ Lessons are original AI-assisted texts with review provenance. Further expert co
 | Choose your narrator | Where more than one voice has read a page, a Voice picker sits in the player. Changing it swaps the recording in place at the same point in the page and remembers the choice. A page your voice has not read yet plays in its default voice and says so. |
 | Search the library | Search titles, topics and summaries across every available subject from any screen. Results show each page's status and length. |
 | Resume or choose any page | Selecting a subject resumes at its first unfinished page; the full topic tree lets you start anywhere. |
-| Subject order | Account settings choose which subjects autoplay and their order. A subject picks up where you left off, and a finished subject carries on into the next one in your order. |
+| Subject order | The Study Plan tab holds the autoplay switch and the subject order: choose which subjects autoplay and their order. A subject picks up where you left off, and a finished subject carries on into the next one in your order. |
 | Study Plan | Drag subjects or nested topics into blocks on your profile. One block means one next unfinished lesson. Three Biology blocks then one Mathematics block play three consecutive Biology lessons, followed by Mathematics. Touch and keyboard controls are included. |
-| Personal profile | Customize your name, photo/initials/emoji, bio, accent, banner and featured subjects. |
+| Personal profile | Customize your name, photo/initials/emoji, bio, accent and featured subjects. |
 | Estimated IQ | The requested display starts at 100 and increases with learning. It is explicitly a playful learning score, not a measured or clinical IQ. |
 | Save your progress | Browser storage works without an account. Google sign-in on batesai.org syncs progress, profile and Study Plan across devices. Export/reset controls are on the Account page. |
 

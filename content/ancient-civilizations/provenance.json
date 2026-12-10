@@ -1,5 +1,63 @@
 {
-  "lessons": {},
+  "lessons": {
+    "ancient-civilizations/m01-foundations-of-ancient-history/l01-tools-of-the-historian": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 44,
+      "words": 669
+    },
+    "ancient-civilizations/m01-foundations-of-ancient-history/l02-methods-of-archaeological-discovery": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 113,
+      "words": 854
+    },
+    "ancient-civilizations/m01-foundations-of-ancient-history/l03-dating-the-ancient-past": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 81,
+      "words": 843
+    },
+    "ancient-civilizations/m01-foundations-of-ancient-history/l04-neolithic-revolution": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 63,
+      "words": 870
+    },
+    "ancient-civilizations/m01-foundations-of-ancient-history/l05-rise-of-the-first-cities": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 185,
+      "words": 856
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

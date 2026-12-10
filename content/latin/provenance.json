@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "latin/m01-latin-alphabet-and-pronunciation/l01-latin-alphabet-and-vowel-sounds": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 91,
+      "words": 852
+    },
+    "latin/m01-latin-alphabet-and-pronunciation/l02-consonants-and-diphthongs-in-classical-latin": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 106,
+      "words": 697
+    },
+    "latin/m01-latin-alphabet-and-pronunciation/l03-stress-and-accentuation-rules": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 115,
+      "words": 928
+    },
+    "latin/m01-latin-alphabet-and-pronunciation/l04-ecclesiastical-pronunciation-patterns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 175,
+      "words": 842
+    },
+    "latin/m01-latin-alphabet-and-pronunciation/l05-comparing-classical-and-ecclesiastical": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 123,
+      "words": 758
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

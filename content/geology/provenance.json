@@ -32,6 +32,30 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 32,
       "words": 876
+    },
+    "geology/m01-earth-as-a-system/l04-core-and-magnetism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 623,
+      "words": 895
+    },
+    "geology/m01-earth-as-a-system/l05-earth-as-a-heat-engine": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 257,
+      "words": 887
     }
   },
   "outline": {

@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "sociology/m01-sociological-perspective/l01-sociological-imagination": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 110,
+      "words": 711
+    },
+    "sociology/m01-sociological-perspective/l02-durkheim-and-social-facts": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 134,
+      "words": 792
+    },
+    "sociology/m01-sociological-perspective/l03-marx-and-class-conflict": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 95,
+      "words": 696
+    },
+    "sociology/m01-sociological-perspective/l04-weber-and-rationalization": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 98,
+      "words": 826
+    },
+    "sociology/m01-sociological-perspective/l05-modern-theoretical-paradigms": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 99,
+      "words": 811
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

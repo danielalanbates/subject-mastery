@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "law-basics/m01-foundations-and-sources-of-law/l01-concept-of-the-rule-of-law": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 832
+    },
+    "law-basics/m01-foundations-and-sources-of-law/l02-primary-sources-of-legal-authority": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 90,
+      "words": 784
+    },
+    "law-basics/m01-foundations-and-sources-of-law/l03-common-law-and-civil-law-systems": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 139,
+      "words": 717
+    },
+    "law-basics/m01-foundations-and-sources-of-law/l04-hierarchy-of-laws": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 695
+    },
+    "law-basics/m01-foundations-and-sources-of-law/l05-state-versus-federal-jurisdictions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 98,
+      "words": 757
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

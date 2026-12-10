@@ -5,7 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  normalizeSubjectOrder, toggleSubject, moveSubject, nextSubjectInOrder, inSubjectOrder, resumeInOrder, MAX_SUBJECT_ORDER,
+  normalizeSubjectOrder, toggleSubject, moveSubject, nextSubjectInOrder, inSubjectOrder, resumeInOrder, turnOrder, MAX_SUBJECT_ORDER,
 } from '../js/subject-order.js';
 import { indexSubject } from '../js/tree.js';
 import { normalizePrefs, DEFAULT_PREFS } from '../js/prefs.js';
@@ -92,4 +92,21 @@ test('the subject order preference is normalized and defaults to off', () => {
   // A fresh object each time: callers cannot change the defaults by editing the result.
   normalizePrefs(null).subjectOrder.push('biology');
   assert.deepEqual(normalizePrefs(null).subjectOrder, []);
+});
+
+test('turnOrder: autoplay takes turns, starting after the current subject and ending with it', () => {
+  // Biology is first: the next turn goes to Economics, then Chemistry, then back to Biology.
+  assert.deepEqual(turnOrder(['biology', 'economics', 'chemistry'], 'biology'), ['economics', 'chemistry', 'biology']);
+  assert.deepEqual(turnOrder(['biology', 'economics', 'chemistry'], 'economics'), ['chemistry', 'biology', 'economics']);
+  // The last subject wraps to the first.
+  assert.deepEqual(turnOrder(['biology', 'economics', 'chemistry'], 'chemistry'), ['biology', 'economics', 'chemistry']);
+  // One listed subject: its own turn comes round again.
+  assert.deepEqual(turnOrder(['biology'], 'biology'), ['biology']);
+  // A subject that is not listed gets the whole order unchanged.
+  assert.deepEqual(turnOrder(['biology', 'economics'], 'history'), ['biology', 'economics']);
+  assert.deepEqual(turnOrder([], 'biology'), []);
+  // A fresh array: the input is never changed.
+  const order = ['biology', 'economics'];
+  turnOrder(order, 'biology').push('x');
+  assert.deepEqual(order, ['biology', 'economics']);
 });

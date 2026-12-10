@@ -2,9 +2,10 @@
 // help@batesai.org · https://batesai.org
 //
 // Subject order for autoplay (Account settings, pref `subjectOrder` in sm.prefs.v1).
-// The learner picks the subjects that should play one after another and their order.
-// A page in a listed subject autoplays its next page as usual; when that subject runs out,
-// playback moves on to the resume point of the next listed subject (skipping subjects that
+// The learner picks the subjects and their order. With autoplay on, playback takes turns: one
+// lesson from each listed subject in turn (turnOrder), starting from its resume point. A subject
+// with nothing left is skipped. Manual Next stays inside the current subject, and when a subject
+// runs out, playback moves on to the resume point of the next listed subject (skipping subjects that
 // are already known or have no recorded text). Pure list operations: no DOM, no storage.
 
 import { isSlug, resumeKey } from './tree.js';
@@ -54,6 +55,17 @@ export function nextSubjectInOrder(order, subjectId) {
 
 export function inSubjectOrder(order, subjectId) {
   return order.includes(subjectId);
+}
+
+/**
+ * The order in which autoplay takes its next turn after a lesson in `subjectId`: the listed
+ * subjects after it, then those before it, ending with `subjectId` itself. Pass it to resumeInOrder
+ * to get one lesson per subject per turn. An unlisted subject gets the whole order.
+ */
+export function turnOrder(order, subjectId) {
+  const i = order.indexOf(subjectId);
+  if (i < 0) return order.slice();
+  return [...order.slice(i + 1), ...order.slice(0, i + 1)];
 }
 
 /**

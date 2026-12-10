@@ -22,7 +22,7 @@ The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.
 | Browser: goal | 150 of 150 on the real `dist-v050` build (`e2e_goal.py`) |
 | Browser: Mathematics plan | passes at 1280 and 390. Test updated: Mathematics now has recordings, so the last page is finished by seeking, not by waiting for speech. The old "speech page" case is no longer in the library (every available subject has recordings) |
 | Website | PR danielalanbates/website#29 staged (`scripts/stage_subjectmastery.sh`), website tests 19 of 19. **Not merged.** |
-| Mac app | Version 0.5.0, build 20261209.1934, installed; the previous copy archived to `archive/app-20261209-193504`. The one-time self-test did NOT complete (`app/verify_app.sh --direct` got no result in 120 s). I quit the process I started. Needs a manual `app/verify_app.sh` run |
+| Mac app | Retired 2026-12-10: Daniel decided Subject Mastery gets no local app. The 0.5.0 build was installed, then moved to the build archive; the self-test had not completed (its `app/verify_app.sh` run left a process that was closed by hand). Sources are in `archive/2026-12-10-mac-app`. (Earlier: the self-test did NOT complete (`app/verify_app.sh --direct` got no result in 120 s). I quit the process I started. Needs a manual `app/verify_app.sh` run |
 
 Not done in this release, and why:
 

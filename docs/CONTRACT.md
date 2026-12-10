@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-Every part of the system (content pipeline, web player, server API, .app) agrees on
+Every part of the system (content pipeline, web player, server API) agrees on
 this file. Change it here first, then in code.
 
 ## Product

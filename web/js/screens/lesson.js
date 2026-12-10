@@ -20,8 +20,9 @@
 //   has not recorded yet plays its default voice and says so.
 // - Inside a Study Plan run the next page comes from the plan instead of the path.
 // - Account settings can list subjects in an autoplay order (js/subject-order.js). Pages of
-//   a listed subject autoplay even with Autoplay off, and when a subject runs out playback
-//   moves to the resume point of the next listed subject.
+//   a listed subject autoplay even with Autoplay off. When a lesson finishes (or is marked known
+//   while playing), autoplay takes turns: the next listed subject's resume point, one lesson per
+//   subject. Manual Next stays inside the current subject. A subject that runs out is skipped.
 
 import { h, clear, formatTime, formatMinutes, isTypingTarget } from '../dom.js';
 import { icon, STATUS_LABEL, STATUS_ICON } from '../icons.js';
@@ -29,7 +30,7 @@ import { button, iconButton, breadcrumbs, errorState, toggle } from '../componen
 import { href } from '../router.js';
 import { getSubject, getLesson } from '../data.js';
 import { neighbor, topicOfLesson, lessonOrdinal } from '../tree.js';
-import { inSubjectOrder, resumeInOrder } from '../subject-order.js';
+import { inSubjectOrder, resumeInOrder, turnOrder } from '../subject-order.js';
 import { renderMarkdown, speechBlocks, chunkForSpeech } from '../markdown.js';
 import { createAudioEngine, createSpeechEngine, speechSupported } from '../player.js';
 import { RATES } from '../prefs.js';
@@ -490,13 +491,26 @@ export async function renderLesson(ctx, route) {
   }
 
   // ----- actions ------------------------------------------------------------
-  async function goNext({ autoplay }) {
+  // `rotate`: an autoplay step after a finished or skipped lesson takes the next subject's turn.
+  async function goNext({ autoplay, rotate = false }) {
     if (inPlan) {
       const nk = await ctx.planRun.advance();
       if (nk) { ctx.navigate(href.lesson(nk), { autoplay: true }); return; }
       ctx.toast.show({ message: 'Study Plan finished. Well done.' });
       ctx.navigate(href.plan());
       return;
+    }
+    // Autoplay in the learner's subject order takes turns: one lesson from each listed subject.
+    if (rotate && autoplay) {
+      const listed = ctx.prefs.get().subjectOrder;
+      if (inSubjectOrder(listed, index.id)) {
+        const turn = await resumeInOrder(turnOrder(listed, index.id), 0, { load: getSubject, progress: ctx.store.all() });
+        if (turn && turn.subjectId !== index.id) {
+          ctx.toast.show({ message: `Up next in your subject order: ${turn.title}.` });
+          ctx.navigate(href.lesson(turn.key), { autoplay: true });
+          return;
+        }
+      }
     }
     if (nextKey) { ctx.navigate(href.lesson(nextKey), { autoplay }); return; }
     // The subject is over. In the learner's subject order, carry on with the next listed subject.
@@ -531,7 +545,7 @@ export async function renderLesson(ctx, route) {
       undoMessage: `“${title}” is back the way it was.`,
       onUndo: () => ctx.navigate(href.lesson(key)),
     });
-    goNext({ autoplay });
+    goNext({ autoplay, rotate: autoplay });
   }
 
   function markComplete() {
@@ -566,7 +580,7 @@ export async function renderLesson(ctx, route) {
     if (!ctx.isDone(ctx.store.status(key)) || ctx.store.status(key) === 'known') ctx.store.setStatus(key, 'completed');
     const prefs = ctx.prefs.get();
     if (inPlan || prefs.autoplayNext || inSubjectOrder(prefs.subjectOrder, index.id)) {
-      goNext({ autoplay: true });
+      goNext({ autoplay: true, rotate: true });
     } else {
       ctx.toast.show({ message: 'Page complete.' });
     }

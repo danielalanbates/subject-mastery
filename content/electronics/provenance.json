@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "electronics/m01-electric-charge-current-and-voltage/l01-nature-of-electric-charge": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 71,
+      "words": 742
+    },
+    "electronics/m01-electric-charge-current-and-voltage/l02-electric-current-and-charge-flow": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 64,
+      "words": 782
+    },
+    "electronics/m01-electric-charge-current-and-voltage/l03-potential-difference-and-voltage": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 689
+    },
+    "electronics/m01-electric-charge-current-and-voltage/l04-water-analogy-for-circuits": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 35,
+      "words": 795
+    },
+    "electronics/m01-electric-charge-current-and-voltage/l05-measuring-electrical-quantities": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 47,
+      "words": 908
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

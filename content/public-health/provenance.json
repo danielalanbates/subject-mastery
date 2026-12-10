@@ -1,5 +1,64 @@
 {
-  "lessons": {},
+  "lessons": {
+    "public-health/m01-foundations-of-public-health/l01-defining-the-population-health-perspective": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 856
+    },
+    "public-health/m01-foundations-of-public-health/l02-three-levels-of-prevention": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 99,
+      "words": 700
+    },
+    "public-health/m01-foundations-of-public-health/l03-sanitation-and-the-great-stink": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 211,
+      "words": 741
+    },
+    "public-health/m01-foundations-of-public-health/l04-evolution-of-modern-public-health": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 135,
+      "words": 886
+    },
+    "public-health/m01-foundations-of-public-health/l05-public-health-vs-clinical-medicine": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 64,
+      "words": 681
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

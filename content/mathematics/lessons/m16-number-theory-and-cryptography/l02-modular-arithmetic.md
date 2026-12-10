@@ -1,0 +1,27 @@
+# Modular Arithmetic
+
+If it is nine o’clock in the morning and you have a meeting in five hours, you do not say the meeting is at fourteen o’clock. You say it is at two o’clock. You intuitively know that once the hours pass twelve, they wrap around and start over. This everyday logic is the foundation of modular arithmetic. In our previous lesson, we explored how integers divide and identified the building blocks we call primes. Now, we will formalize the study of remainders, turning the infinite number line into a set of tame repeating cycles.
+
+In mathematics, we call this clock arithmetic the study of congruences. We say that two integers are congruent modulo a third number, which we call the modulus, if they leave the same remainder when divided by that modulus. For example, let us use a modulus of twelve, just like a standard clock. Seventeen is congruent to five modulo twelve. We know this is true because if you divide seventeen by twelve, you get a quotient of one and a remainder of five. Because they share that same remainder, they occupy the same position on our mathematical clock.
+
+Another way to define congruence is through divisibility. Two numbers are congruent modulo seven if their difference is a multiple of seven. Take the numbers eighteen and four. If we subtract four from eighteen, we get fourteen. Since fourteen is a multiple of seven, we can say eighteen is congruent to four modulo seven. This definition is often easier to use when we deal with negative numbers. For instance, negative one is congruent to eleven modulo twelve because eleven minus negative one is twelve, which is exactly one times our modulus.
+
+We call these categories congruence classes. If our modulus is three, every integer falls into one of three classes: the class of numbers with a remainder of zero, the class with a remainder of one, or the class with a remainder of two. The number six is in the zero class, seven is in the one class, and eight is in the two class. Then the cycle repeats. This turns the infinite set of integers into a finite system. If the modulus is ten, we are essentially just looking at the last digit of every number.
+
+The real power of this system is that it respects the basic laws of arithmetic. You can add, subtract, and multiply congruent numbers and the results will still be congruent. Suppose we want to find the remainder when the sum of one thousand and one and two thousand and two is divided by five. We could add them to get three thousand and three and see that the remainder is three. Or, we could look at each number individually modulo five. One plus two is three. The result is the same.
+
+Let us walk through a slightly more complex example using multiplication. Suppose we want to find the remainder when eleven times thirteen is divided by twelve. We could multiply them to get one hundred and forty-three and then divide by twelve to find the remainder, but there is a faster way. Eleven is congruent to negative one modulo twelve, and thirteen is congruent to one modulo twelve. If we multiply negative one by one, we get negative one. As we discussed earlier, negative one is congruent to eleven modulo twelve.
+
+This principle is incredibly useful for calculating powers. Imagine trying to find the last digit of seven to the power of three. The last digit is simply the number modulo ten. Seven to the power of one is seven. Seven squared is forty-nine, which is congruent to nine modulo ten. To find seven cubed, we multiply that nine by seven again to get sixty-three. Sixty-three is congruent to three modulo ten. So, the last digit of seven cubed is three. This technique is a cornerstone of the algorithms that keep internet communications secure.
+
+However, we must be careful with division. In standard arithmetic, if two times x equals two times y, we can usually divide by two to say x equals y. In modular arithmetic, this is not always allowed. Consider modulo six. Two times zero is zero, and two times three is six, which is also congruent to zero. Here, two times zero is congruent to two times three, but zero is certainly not congruent to three. Division only works reliably when the number we are dividing by shares no common factors with the modulus.
+
+By focusing on remainders, we have moved from the infinite scale of the integers to the finite, repeating world of the modulus. This shift allows us to solve problems about large numbers by looking at their smaller representatives. We have seen how addition and multiplication carry over perfectly into this new system. To go further and solve more complex equations, we need a reliable way to find the connections between different numbers and their divisors. In the next lesson, we will explore the greatest common divisor and the ancient algorithm used to find it.
+
+## Key ideas
+
+- Modular arithmetic is a system for integers where numbers wrap around upon reaching a certain value called the modulus.
+- Two integers are considered congruent modulo n if they leave the same remainder when divided by n, or equivalently, if their difference is a multiple of n.
+- Addition, subtraction, and multiplication are consistent in modular arithmetic, meaning you can simplify numbers by the modulus before or after performing the operation.
+- Every integer belongs to exactly one congruence class modulo n, which corresponds to its remainder between zero and n minus one.
+- Division in modular arithmetic is more restricted than other operations and requires the divisor to be relatively prime to the modulus.

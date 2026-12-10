@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 # help@batesai.org · https://batesai.org
-"""3 Biology recordings followed by 1 Mathematics speech page, with one Play click.
+"""3 Biology recordings followed by 1 Mathematics recording, with one Play click.
+Mathematics has Hadley and Trevor recordings since v0.5.0, so its page plays audio and is
+finished by seeking to the end (a full page would take minutes in a headless browser).
 
 Uses a deterministic silent speech voice because headless Chromium has no OS voices.
 This verifies fallback completion and plan transitions, not audible pronunciation.
@@ -85,7 +87,11 @@ try:
                             print("SEEK", width, i, r.page.evaluate("() => ({audio: window.__testAudio.map(a => ({t:a.currentTime,d:a.duration,p:a.paused,s:a.seeking,ready:a.readyState})), scrub:document.querySelector('.scrub')?.value})"), flush=True)
                         else:
                             assert key.startswith("mathematics/"), key
-                            r.shot("biology_then_math_speech")
+                            assert r.wait_playing(10)
+                            r.wait_duration()
+                            r.page.wait_for_function("() => { const a = window.__testAudio.at(-1); return a && a.readyState >= 2 && Number.isFinite(a.duration) && a.seekable.length > 0; }")
+                            r.seek_near_end()
+                            r.shot("biology_then_math_recording")
                         if not r.wait_hash_change("#/l/" + key, 30):
                             r.shot("math_plan_stalled")
                             raise AssertionError({"block": i, "key": key, "hash": r.hash(),

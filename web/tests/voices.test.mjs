@@ -128,10 +128,13 @@ test('voices: recording lengths are remembered per page on this device, bounded'
 });
 
 test('prefs: the narration voice is remembered; junk falls back to automatic', () => {
+  assert.equal(normalizePrefs({ rate: 3 }).rate, 3, 'speed goes up to 3x');
+  assert.equal(normalizePrefs({ rate: 3.5 }).rate, 1, 'above 3x falls back to normal speed');
+  assert.equal(normalizePrefs({ rate: 0.5 }).rate, 1, 'below 0.75x falls back to normal speed');
   assert.equal(DEFAULT_PREFS.voice, null);
   assert.equal(normalizePrefs({ voice: 'nova' }).voice, 'nova');
   for (const bad of ['Nova!', '', 7, {}, '../x', 'x'.repeat(40)]) assert.equal(normalizePrefs({ voice: bad }).voice, null, String(bad));
-  assert.deepEqual(normalizePrefs({ mode: 'audio', rate: 1.5, autoplayNext: false }), { rate: 1.5, autoplayNext: false, voice: null }); // unknown mode key is ignored
+  assert.deepEqual(normalizePrefs({ mode: 'audio', rate: 1.5, autoplayNext: false }), { rate: 1.5, autoplayNext: false, voice: null, subjectOrder: [] }); // unknown mode key is ignored
   const storage = memoryStorage();
   const prefs = createPrefs(storage);
   prefs.set({ voice: 'john' });

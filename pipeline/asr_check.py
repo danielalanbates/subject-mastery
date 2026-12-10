@@ -58,6 +58,8 @@ def _cardinal(n):
 
 
 def _ordinal(n):
+    if n == 0:          # _two(0) is empty; "0th" (from a script or a transcript) is "zeroth"
+        return "zeroth"
     w = _two(n).split()
     last = w[-1]
     w[-1] = ORD.get(last) or (last[:-1] + "ieth" if last.endswith("y") else last + "th")

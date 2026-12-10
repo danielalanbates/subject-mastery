@@ -1,0 +1,27 @@
+# Inclusion-Exclusion
+
+Suppose you survey a group of college students and find that twenty take Spanish and fifteen take French. If you want to know how many students take at least one of these languages, can you simply add twenty and fifteen? Not if five students take both classes. Simply adding the two group sizes gives thirty-five, but those five bilingual students were counted twice. To find the correct total, you must subtract the overlap of five, leaving thirty students. In the previous lesson on the pigeonhole principle, we saw that overlapping categories are guaranteed when items crowd into containers. The Principle of Inclusion-Exclusion is the precise counting tool that allows us to correct for those overlaps without double counting.
+
+In set theory language, the collection of elements belonging to set X, set Y, or both is called their union. The collection of elements belonging to both sets simultaneously is called their intersection. The two-set inclusion-exclusion rule states that the size of the union of set X and set Y equals the size of set X plus the size of set Y minus the size of their intersection. We include the full sizes of both sets, and then we exclude the overcounted middle section.
+
+When we deal with three sets—say, set X, set Y, and set Z—the counting process requires a few more alternating steps. We begin by adding the individual sizes of all three sets. However, any element lying in the overlap of two sets has now been counted twice. To fix this, we subtract the sizes of the three pairwise intersections: the intersection of X and Y, the intersection of Y and Z, and the intersection of X and Z. But now consider an element that belongs to all three sets at once. That element was counted three times in the initial sum, and then subtracted three times when we removed the pairs. Right now, it is not counted at all! To correct this, we must add back the size of the triple intersection—the elements belonging to X, Y, and Z together.
+
+This alternating pattern of adding, subtracting, adding, and subtracting is the heart of the principle. For any finite collection of sets, you include the individual set sizes, exclude the pairwise overlaps, include the triple overlaps, exclude the quadruple overlaps, and continue until every combination is accounted for.
+
+A famous showcase of inclusion-exclusion is the counting of derangements. Imagine five friends who leave their coats at a check counter. At the end of the evening, the coats are handed back completely at random. What is the count of arrangements in which no person receives their own coat back? A permutation where every element moves away from its original spot is called a derangement.
+
+To count derangements of five items, we start with all possible permutations, which is five factorial, or one hundred twenty. We then define five properties: property one means person one gets their coat, property two means person two gets their coat, and so on. We want the number of permutations where none of these five properties hold. Using inclusion-exclusion, we subtract the permutations where at least one person gets their coat, add back those where at least two do, subtract those with three, add those with four, and subtract the single case where all five get their own coat.
+
+When you compute the sum, the size turns out to be one hundred twenty times the quantity one minus one over one factorial plus one over two factorial minus one over three factorial plus one over four factorial minus one over five factorial. Evaluating the arithmetic inside the parentheses gives eleven over thirty. Multiplying one hundred twenty by eleven over thirty yields exactly forty-four derangements. Remarkably, as the number of items grows large, the fraction of permutations that are derangements approaches one over the mathematical constant e, which is roughly thirty-seven percent.
+
+This same alternating idea drives the sieve methods of number theory. Suppose you want to count how many integers from one to one hundred are not divisible by two, three, or five. You start with one hundred total numbers. You exclude the fifty multiples of two, the thirty-three multiples of three, and the twenty multiples of five. Next, you add back the multiples of six, ten, and fifteen, because they were subtracted twice. Finally, you subtract the multiples of thirty, which were added back too many times. By systematically sieving out multiples, number theorists can count prime numbers and compute functions like Euler's totient function, which counts numbers that share no common factors with a given integer.
+
+With inclusion-exclusion, we complete our core toolkit for systematic counting and combinatorics. Next, we will cross the bridge into graph theory, where we will use nodes and connecting edges to model relationships in networks.
+
+## Key ideas
+
+- The Principle of Inclusion-Exclusion prevents double counting by alternating between adding the sizes of set intersections and subtracting them.
+- For two sets, the size of the union equals the sum of the individual set sizes minus the size of their intersection.
+- For three sets, you add the single set sizes, subtract the three pairwise intersections, and add back the triple intersection.
+- A derangement is a permutation with no fixed points, and its count is calculated using the alternating signs of inclusion-exclusion.
+- Sieve methods apply inclusion-exclusion to filter out multiples of prime numbers when counting coprime integers.

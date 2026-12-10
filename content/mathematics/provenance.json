@@ -1572,6 +1572,651 @@
         "model": "gemini:gemini-3.1-flash-lite"
       },
       "words": 816
+    },
+    "mathematics/m13-sets-relations-and-functions/l01-what-sets-are": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 73,
+      "words": 923,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m13-sets-relations-and-functions/l02-combining-sets": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 162,
+      "words": 937,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m13-sets-relations-and-functions/l03-relations": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 251,
+      "words": 982,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m13-sets-relations-and-functions/l04-equivalence-and-order": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 138,
+      "words": 932,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m13-sets-relations-and-functions/l05-functions-in-depth": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 128,
+      "words": 918,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m13-sets-relations-and-functions/l06-infinity-and-counting": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 140,
+      "words": 1007,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l01-product-and-sum-rules": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 140,
+      "words": 958,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l02-permutations": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 493,
+      "words": 946,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l03-combinations": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 64,
+      "words": 910,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l04-binomial-theorem": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 91,
+      "words": 903,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l05-pigeonhole-principle": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 89,
+      "words": 1072,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m14-counting-and-combinatorics/l06-inclusion-exclusion": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 48,
+      "words": 910,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l01-what-is-a-graph": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 75,
+      "words": 977,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l02-paths-and-connectivity": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 880,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l03-euler-tours-and-hamiltonian-cycles": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 863,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l04-trees": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 102,
+      "words": 835,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l05-planar-graphs": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 33,
+      "words": 921,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m15-graph-theory/l06-graph-coloring": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 171,
+      "words": 867,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l01-divisibility-and-primes": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 14,
+      "words": 1072,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l02-modular-arithmetic": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 956,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l03-gcd-and-euclid": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1085,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l04-fermat-and-euler": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 35,
+      "words": 850,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l05-public-key-cryptography": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 27,
+      "words": 1027,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m16-number-theory-and-cryptography/l06-unsolved-problems": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 87,
+      "words": 1081,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l01-connectives-and-truth-tables": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 1060,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l02-predicates-and-quantifiers": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 116,
+      "words": 999,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l03-valid-argument-forms": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 130,
+      "words": 754,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l04-boolean-algebra": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 146,
+      "words": 823,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l05-logic-gates-and-circuits": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 826,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m17-logic-and-quantifiers/l06-paradoxes-and-limits": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 120,
+      "words": 806,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l01-weak-induction": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 100,
+      "words": 834,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l02-strong-induction": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 67,
+      "words": 902,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l03-structural-induction": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 780,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l04-recursive-definitions": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 66,
+      "words": 738,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-12-09",
+        "edits": 1
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l05-invariants-and-termination": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 115,
+      "words": 917,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
+    },
+    "mathematics/m18-induction-recursion-and-growth/l06-big-o-and-growth": {
+      "date": "2026-12-09",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 79,
+      "words": 913,
+      "expert_review": {
+        "by": "Claude (Haiku 5.5) full-text reviewer; AI review, not a credentialed subject expert",
+        "categories": [],
+        "date": "2026-12-09",
+        "edits": 0
+      }
     }
   },
   "outline": {

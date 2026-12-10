@@ -12,7 +12,7 @@ import { href } from '../router.js';
 import { getAllSubjects } from '../data.js';
 import { knowledge, subjectOf } from '../tree.js';
 import { iqFromProgress, minutesToNextPoint, IQ_BASELINE, IQ_LABEL, IQ_DISCLAIMER } from '../iq.js';
-import { ACCENTS, BANNERS, EMOJI_CHOICES, MAX_BIO, MAX_NAME, MAX_FEATURED, bannerStops, initialsOf, normalizeProfile } from '../profile.js';
+import { ACCENTS, EMOJI_CHOICES, MAX_BIO, MAX_NAME, MAX_FEATURED, initialsOf, normalizeProfile } from '../profile.js';
 import { groupBlocks, insertBlock, moveRange, removeRange, moveGroup, MAX_BLOCKS } from '../plan.js';
 import { summarize } from '../progress.js';
 import { imageFileToAvatar } from '../image.js';
@@ -51,7 +51,6 @@ export async function renderProfile(ctx) {
     const counts = summarize(progress);
     const name = p.displayName || (user && user.name) || 'Learner';
     return h('section', { class: `profile-card card${preview ? ' is-preview' : ''}`, style: { ...bannerStyle(p.banner), '--accent-user': p.accent }, 'aria-label': preview ? 'Preview' : 'Profile' },
-      h('div', { class: 'profile-banner', 'aria-hidden': 'true' }),
       h('div', { class: 'profile-main' },
         h('div', { class: 'profile-avatar' }, avatar(p, user, 96)),
         h('div', { class: 'profile-id' },
@@ -161,24 +160,6 @@ export async function renderProfile(ctx) {
       refresh();
     });
 
-    // Banner
-    const [ba, bb] = bannerStops(draft.banner);
-    const bannerA = h('input', { type: 'color', value: ba, class: 'color-input', 'aria-label': 'Banner start colour' });
-    const bannerB = h('input', { type: 'color', value: bb, class: 'color-input', 'aria-label': 'Banner end colour' });
-    const bannerRow = h('div', { class: 'swatches', role: 'group', 'aria-label': 'Banner' },
-      BANNERS.map((b) => h('button', { type: 'button', class: 'swatch swatch-wide', style: { '--banner-a': b.stops[0], '--banner-b': b.stops[1] }, 'aria-label': `${b.label} banner`, title: b.label, 'aria-pressed': String(draft.banner === b.id), onClick: (e) => {
-        draft.banner = b.id; bannerA.value = b.stops[0]; bannerB.value = b.stops[1];
-        for (const x of bannerRow.querySelectorAll('.swatch')) x.setAttribute('aria-pressed', String(x === e.currentTarget));
-        refresh();
-      } })),
-      h('span', { class: 'custom-gradient' }, bannerA, bannerB));
-    const onCustomBanner = () => {
-      draft.banner = `${bannerA.value},${bannerB.value}`;
-      for (const x of bannerRow.querySelectorAll('.swatch')) x.setAttribute('aria-pressed', 'false');
-      refresh();
-    };
-    bannerA.addEventListener('input', onCustomBanner);
-    bannerB.addEventListener('input', onCustomBanner);
 
     // Featured subjects
     const featuredNote = h('p', { class: 'muted small' });
@@ -211,7 +192,6 @@ export async function renderProfile(ctx) {
       h('div', { class: 'field' }, h('label', { for: 'pf-bio' }, 'Bio'), bioInput, bioCount),
       h('fieldset', { class: 'field' }, h('legend', null, 'Picture'), h('div', { class: 'seg', role: 'group', 'aria-label': 'Picture type' }, kindButtons), kindPanel),
       h('fieldset', { class: 'field' }, h('legend', null, 'Accent colour'), accentRow),
-      h('fieldset', { class: 'field' }, h('legend', null, 'Banner'), bannerRow),
       indexes.length ? h('fieldset', { class: 'field' }, h('legend', null, `Featured subjects (up to ${MAX_FEATURED})`), h('div', { class: 'checks' }, featuredBoxes), featuredNote) : null,
       h('div', { class: 'field' }, iqToggle),
       errorLine,

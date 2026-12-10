@@ -120,14 +120,14 @@ def run(browser, width, base, econ_keys, bio_keys):
     page.on('pageerror', lambda e: errors.append(str(e)))
 
     # Fresh profile: no order, the card explains it and playing is off.
-    page.goto(base + '#/account')
+    page.goto(base + '#/plan')
     page.wait_for_selector('#order-on-economics')
     check(f'{tag}: settings card lists the available subjects', page.locator('#order-on-economics').count() == 1 and page.locator('#order-on-biology').count() == 1)
     check(f'{tag}: unlisted subjects are not offered as planned', page.locator('#order-on-world-history').count() == 0)
     check(f'{tag}: empty order shows the off note and disables Play', page.locator('ol.order-list').count() == 0 and page.get_by_role('button', name='Play in this order').is_disabled())
     if width == 390:
         w = page.evaluate('[document.documentElement.scrollWidth, document.documentElement.clientWidth]')
-        check(f'{tag}: account page does not scroll sideways', w[0] <= w[1], str(w))
+        check(f'{tag}: study plan page does not scroll sideways', w[0] <= w[1], str(w))
     page.locator('#order-h').scroll_into_view_if_needed()
     page.screenshot(path=os.path.join(SHOTS, f'order-empty-{tag}.png'), full_page=False)
 
@@ -188,7 +188,7 @@ def run(browser, width, base, econ_keys, bio_keys):
     check(f'{tag}: the end of the order returns to the subject page', hash_of(page).startswith('#/s/'), hash_of(page))
 
     # Arrange the rest: remove Biology, the order is Economics alone.
-    page.goto(base + '#/account')
+    page.goto(base + '#/plan')
     page.wait_for_selector('#order-on-economics')
     page.locator('[data-focus="remove:biology"]').click()
     settle(page)
@@ -205,7 +205,7 @@ def run(browser, width, base, econ_keys, bio_keys):
     check(f'{tag}: with no order, a finished subject returns to its page', hash_of(page).startswith('#/s/'), hash_of(page))
 
     # Autoplay off: a listed subject still plays its next page when a recording ends...
-    page.goto(base + '#/account')
+    page.goto(base + '#/plan')
     page.wait_for_selector('#order-on-economics')
     page.locator('#order-on-biology').check()
     settle(page)
@@ -218,7 +218,7 @@ def run(browser, width, base, econ_keys, bio_keys):
     check(f'{tag}: listed subject autoplays with Autoplay off', hash_of(page) == '#/l/' + bio_keys[1], hash_of(page))
 
     # ...while an unlisted subject does not.
-    page.goto(base + '#/account')
+    page.goto(base + '#/plan')
     page.wait_for_selector('#order-on-economics')
     page.locator('#order-on-biology').uncheck()
     settle(page)

@@ -308,6 +308,7 @@ const TABS = [
   { id: 'catalog', label: 'Subjects', icon: 'grid', href: href.catalog() },
   { id: 'plan', label: 'Study Plan', icon: 'calendar', href: href.plan() },
   { id: 'profile', label: 'Profile', icon: 'user', href: href.profile() },
+  { id: 'account', label: 'Settings', icon: 'sliders', href: href.account() },
 ];
 for (const t of TABS) {
   tabsTop.append(h('a', { href: t.href, class: 'tab', dataset: { tab: t.id } }, icon(t.icon), h('span', null, t.label)));

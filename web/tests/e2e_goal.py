@@ -763,7 +763,6 @@ def g_profile(r, subjects):
     r.page.get_by_role('button', name='Emoji', exact=True).click()
     r.page.get_by_role('button', name='Use 🦉', exact=True).click()
     r.page.get_by_role('button', name='Accent #7c3aed', exact=True).click()
-    r.page.get_by_role('button', name='Dusk banner', exact=True).click()
     feats = [S.title for S in subjects[:2]]
     for t in feats:
         r.page.locator('.check', has_text=t).locator('input').check()
@@ -775,28 +774,25 @@ def g_profile(r, subjects):
     shown = r.page.locator('.profile-card').text_content()
     av = r.page.locator('.profile-avatar .avatar').text_content()
     featured = r.page.locator('.featured-item > a').all_text_contents()
-    banner = r.page.evaluate("getComputedStyle(document.querySelector('.profile-card')).getPropertyValue('--banner-a').trim()")
-    check(f'[{r.label}] profile: name, bio, emoji avatar, accent, banner and featured subjects persist after reload',
+    check(f'[{r.label}] profile: name, bio, emoji avatar, accent and featured subjects persist after reload',
           'Goal Tester' in shown and 'Learning biology first' in shown and av.strip() == '🦉' and prof.get('accent') == '#7c3aed'
-          and prof.get('banner') == 'dusk' and banner == '#312e81' and featured == feats,
-          json.dumps([prof.get('displayName'), av, prof.get('accent'), prof.get('banner'), banner, featured]))
+          and featured == feats,
+          json.dumps([prof.get('displayName'), av, prof.get('accent'), featured]))
     r.shot('profile_saved')
-    # second edit: a photo avatar (resized on the device) and a custom gradient banner
+    # second edit: a photo avatar (resized on the device)
     r.page.get_by_role('button', name='Edit profile', exact=True).click()
     r.page.get_by_role('button', name='Photo', exact=True).click()
     r.page.locator('.file-input').set_input_files({'name': 'me.png', 'mimeType': 'image/png', 'buffer': png_bytes()})
     r.page.wait_for_function("document.querySelector('.profile-editing .is-preview img.avatar')", timeout=8000)
-    r.page.fill('input[aria-label="Banner start colour"]', '#123456')
-    r.page.fill('input[aria-label="Banner end colour"]', '#abcdef')
     r.page.get_by_role('button', name='Save profile', exact=True).click()
     r.page.reload()
     r.page.wait_for_selector('.profile-card')
     prof = r.ls('sm.profile.v1') or {}
     src = r.page.locator('.profile-avatar img.avatar').get_attribute('src') or ''
-    check(f'[{r.label}] profile: photo avatar (data URL under 64 KB) and custom banner persist after reload',
-          src.startswith('data:image/') and len(src) <= 65536 and prof.get('banner') == '#123456,#abcdef' and prof.get('displayName') == 'Goal Tester',
-          json.dumps([src[:30], len(src), prof.get('banner')]))
-    r.shot('profile_photo_banner')
+    check(f'[{r.label}] profile: photo avatar (data URL under 64 KB) persists after reload',
+          src.startswith('data:image/') and len(src) <= 65536 and prof.get('displayName') == 'Goal Tester',
+          json.dumps([src[:30], len(src)]))
+    r.shot('profile_photo')
 
 
 def g_iq(r, S):

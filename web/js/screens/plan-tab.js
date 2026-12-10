@@ -11,6 +11,7 @@ import { button, linkButton } from '../components.js';
 import { href } from '../router.js';
 import { getSubject } from '../data.js';
 import { resumeKey, subjectOf } from '../tree.js';
+import { renderAutoplaySettings } from './autoplay-settings.js';
 
 export async function renderPlanTab(ctx) {
   const body = h('div', { class: 'plan-body' });
@@ -110,9 +111,13 @@ export async function renderPlanTab(ctx) {
 
   await loadIndexes();
   draw();
+  // Autoplay settings (the switch and the subject order) live here, below the plan.
+  const autoplay = renderAutoplaySettings(ctx);
+  el.append(autoplay.el);
   const unsub = [
     ctx.planStore.subscribe(async () => { await loadIndexes(); draw(); }),
     ctx.store.subscribe(() => draw()),
+    autoplay.cleanup,
   ];
   return { el, title: 'Study Plan', cleanup: () => unsub.forEach((u) => u()) };
 }

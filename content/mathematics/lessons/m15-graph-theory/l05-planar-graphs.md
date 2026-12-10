@@ -1,0 +1,27 @@
+# Planar Graphs
+
+Imagine you are an urban planner designing a new neighborhood. You have three houses and three utility centers: one for water, one for gas, and one for electricity. Your goal is to connect every house to every utility center using underground pipes. However, there is a catch. To prevent accidents, no two pipes are allowed to cross each other. As you sketch the lines, you quickly realize that no matter how you curve them, you always end up with a crossing. This classic brain teaser introduces us to planarity.
+
+In graph theory, we define a graph as planar if it is possible to draw it in a two-dimensional plane such that its edges intersect only at their endpoints. It is important to remember that planarity is a property of the graph's structure, not just one specific drawing. If you see a graph drawn with crossing lines, it might still be planar if you can find a different way to arrange the vertices and edges to untangle them. Planarity is about the potential for a crossing-free layout.
+
+When we successfully draw a planar graph without any crossings, the edges divide the plane into distinct regions. We call these regions faces. One of these faces is always the infinite area that surrounds the entire graph, known as the outer face. The other faces are the enclosed shapes created by the cycles. In the eighteenth century, the mathematician Leonhard Euler discovered a beautiful relationship here. He found that the number of vertices minus the number of edges plus the number of faces always equals two for connected planar graphs.
+
+Let us test this formula with a simple square. It has four vertices and four edges. When you draw this, you have two faces: the region inside the square and the infinite region outside. If we take four vertices, subtract four edges, and add two faces, the result is exactly two. Now, imagine adding a diagonal edge across the square. We still have four vertices, but now we have five edges and three faces. Four minus five plus three still equals two. No matter the complexity, this sum remains constant for planar graphs.
+
+Euler’s formula is a powerful tool for proving that certain graphs are impossible to draw without crossings. Consider the three-utilities puzzle again. In graph theory, this is a complete bipartite graph with six vertices and nine edges. If we assume this graph is planar, Euler’s formula tells us it would need exactly five faces. However, because every cycle in this specific graph must have at least four edges, the geometry cannot satisfy the formula. Therefore, the three-utilities puzzle is mathematically impossible to solve on a flat surface.
+
+There is another famous graph that is non-planar: the complete graph with five vertices. Imagine five points arranged in a circle, where every single point is connected to every other point. This forms a five-pointed star inside a pentagon, totaling ten edges. If you try to draw this without crossings, you will find it is just as impossible as the utility puzzle. These two graphs—the three-utility graph and the five-vertex complete graph—are the fundamental building blocks of non-planarity. They represent the limits of what we can draw in two dimensions.
+
+In the nineteen thirties, the Polish mathematician Kazimierz Kuratowski published a landmark theorem that settled the question of planarity. He identified these two specific graphs as the forbidden pair. Kuratowski’s Theorem states that a graph is planar if and only if it does not contain a version of the five-vertex complete graph or the three-utility graph hidden inside it. This means that even if you add extra vertices along existing edges, the underlying non-planar structure remains. If you cannot find these shapes, a crossing-free drawing must exist.
+
+Understanding planar graphs is essential for many practical fields. In computer science, engineers designing integrated circuits for microchips must ensure that electrical pathways do not cross in ways that cause short circuits. Since a chip surface is essentially flat, planarity determines how many layers of material are needed to build the device. If a circuit design is non-planar, the engineer must use multiple layers to jump one wire over another. In our next lesson, we will see how planarity leads to the famous challenge of coloring maps.
+
+Planarity forces us to think about the relationship between the abstract connections of a network and the physical space those connections occupy. While many graphs appear messy at first glance, the tools provided by Euler and Kuratowski allow us to determine their true nature. Whether we are solving ancient puzzles or designing the hardware of the future, these principles provide a rigorous framework for navigating the two-dimensional world. By mastering these concepts, we gain a deeper appreciation for the hidden geometry that governs the networks all around us.
+
+## Key ideas
+
+- A graph is planar if it can be drawn on a flat surface so that no two edges cross except at their endpoints.
+- Euler’s formula states that for any connected planar graph, the number of vertices minus edges plus faces always equals two.
+- The three-utilities graph and the five-vertex complete graph are the two fundamental examples of non-planar structures.
+- Kuratowski’s Theorem establishes that a graph is planar if and only if it does not contain a version of these two forbidden graphs.
+- Planarity is a structural property of a graph rather than a characteristic of one specific way it is drawn.

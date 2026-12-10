@@ -3,15 +3,13 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Standing state (v0.3.0): 12 subjects, 756 pages, every page recorded. Waiting: Statistics,
-Philosophy, Astronomy, Anatomy & Physiology — 240 pages drafted and expert-reviewed, unpublished
-until narrated. Second voices (Hadley, Trevor) render in progress. Published lesson IDs and
+Standing state (v0.5.0, 2026-12-09): 16 subjects, 1,032 pages, Hadley and Trevor recorded for every page; Mathematics grown to 18 modules. Waiting: Easton and Harper library renders; planned subjects. Published lesson IDs and
 voice ids are permanent; growth is additive. Nothing here overrides the license rules in
 docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and structure only).
 
 | # | Pathway | What it adds | Gate to publish | Status |
 |---|---|---|---|---|
-| 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, Mac beta, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |
+| 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |
 | 2 | Second-voice rollout | Hadley/Trevor recordings for the 12 published subjects; Voice picker appears per subject at 95% coverage | Same as 1, per subject | Rendering in progress |
 | 3 | Deepen existing subjects | New lessons appended inside current topic trees | Full pipeline: draft, expert review, provenance, contract check, narration | Open; needs subject prioritization |
 | 4 | New subjects | 17th subject and beyond (outlines, lessons, review, narration) | Same as 3 | Open; product decision |

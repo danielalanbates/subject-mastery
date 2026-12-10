@@ -127,6 +127,31 @@ voice for 995 pages. The time is the engine's; the listener and the encoder run 
 3. Voice ids are permanent once published. Anything audible goes in `settings` (it changes the
    freshness hash and so re-renders); device, threads and seed go in `runtime`.
 
+## More voices (2026-12-09)
+
+Daniel asked for more high-quality voices. Installed and active in `pipeline/voices.json`:
+
+| Voice | Heard-back error % (5 lessons) | UTMOS | Skips in 5 lessons | Licence |
+|---|---:|---:|---:|---|
+| Easton (Phonon 31m) | 1.51 | 4.43 | 0 of 5 | Apache-2.0 (weights and voice) |
+| Harper (Phonon 31m) | 2.00 | 4.48 | 1 of 5 | Apache-2.0 (weights and voice) |
+
+Both load and synthesize on this Mac (`ptts` 0.8.0, pinned repo revision 92741c5). The voice
+files come from `gradium/phonon-voices`, which is downloaded once on first use. Their measurements
+are the 2026-11-29 ones above. Nobody has listened yet.
+
+Still to do for each: render the full library (about 1,032 pages, roughly 15 to 20 hours of engine
+time on this Mac) with the audio check, then publish a subject once the voice has read at least 95% of
+it. Order in the registry is Hadley, Trevor, Easton, Harper, John, so Hadley stays the default.
+
+Looked at and not adopted:
+
+| Option | Finding |
+|---|---|
+| Voxtral TTS (Mistral, open weights, March 2026) | 4B parameters: too large for 8 GB of memory alongside the audio check. Licence not checked. |
+| Qwen3-TTS | Licence terms not confirmed in this search; about 10 languages. Not tried. |
+| Kokoro-82M | Still the fallback if Phonon disappoints by ear (see below). |
+
 ## Other pathways considered
 
 | Option | Verdict (2026-11-29) |

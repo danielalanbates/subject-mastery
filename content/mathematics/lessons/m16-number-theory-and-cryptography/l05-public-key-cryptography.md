@@ -1,0 +1,29 @@
+# Public-Key Cryptography
+
+Imagine you are in a crowded room and want to tell a friend a secret, but a spy is standing right between you, listening to every word. You cannot whisper, and you have never met this friend before to agree on a secret code in private. This sounds like an impossible riddle. For centuries, cryptography required a shared secret key that both parties already knew. If you did not have a way to meet in secret first, you could not communicate securely. This is the fundamental problem of the digital age, where your computer needs to talk to a bank's server across a public network without a spy seeing your private information.
+
+The breakthrough came in the nineteen-seventies with the idea of public-key cryptography. Think of it like a physical padlock. If I want you to send me a secret message, I can send you an open padlock that only I have the key for. You put your message in a box, snap my padlock shut, and send it back. Even if a spy intercepts the box, they cannot open it because they do not have my private key. In this system, the lock is public—anyone can use it to seal a message—but the key is private and never leaves my possession.
+
+The most famous way to build this mathematical padlock is the RSA algorithm, named after its creators Rivest, Shamir, and Adleman. It relies on the properties of prime numbers and modular arithmetic that we explored in our previous lessons. To start, we pick two large prime numbers. For our example, let us use very small ones so we can track the math easily: let the first prime, p, be three and the second prime, q, be eleven. We multiply them together to get thirty-three. This number, thirty-three, is the foundation of our public key.
+
+Next, we need to use Euler’s totient function. As we learned, for a number that is the product of two primes, the totient is found by subtracting one from each prime and then multiplying those results together. In our case, we take three minus one, which is two, and eleven minus one, which is ten. Two times ten equals twenty. This number, twenty, is a secret known only to the person who created the key. It allows us to find a pair of exponents that undo each other in the world of modular arithmetic.
+
+Now we choose a public exponent, let us use seven, which must not share any common factors with our totient, twenty. This seven, along with our original product thirty-three, makes up our public key. To find the corresponding private key, we need a number that, when multiplied by our public exponent seven, results in a number that is one more than a multiple of our totient, twenty. We find that seven times three is twenty-one, which is exactly one more than twenty. Therefore, our private key is three. We now have a pair of exponents: seven for locking and three for unlocking.
+
+Let us see how this works in practice. If you want to send me the number five as a secret message, you use the public key. You raise five to the power of the public exponent, seven, and then find the remainder when divided by thirty-three. Five raised to the seventh power is seventy-eight thousand, one hundred twenty-five. When we divide that by thirty-three, the remainder is fourteen. You can tell the whole world the number fourteen, and it will not reveal that your original message was five.
+
+To decrypt the message, I use my private key. I take the fourteen you sent me and raise it to my private power, which is three. Fourteen cubed is two thousand, seven hundred forty-four. When I divide two thousand, seven hundred forty-four by thirty-three, the remainder is exactly five. The original message is restored. This works because of Euler’s Theorem, which ensures that raising a number to these specific powers modulo thirty-three brings us back to the original value.
+
+The genius of this system is that knowing the public key—the numbers thirty-three and seven—does not easily reveal the private key, three. To find that three, a spy would need to know the secret totient, twenty. To find twenty, they have to know that thirty-three is the product of three and eleven. For small numbers, this is easy. However, in the real world, we use primes that are hundreds of digits long.
+
+This brings us to the heart of modern security: the hardness of factoring. It is very easy for a computer to multiply two massive prime numbers together. However, it is incredibly difficult for even the fastest supercomputer to take that resulting product and figure out which two primes created it. If the numbers are large enough, the calculation would take billions of years. Our entire global economy, from banking to private emails, rests on this one-way street: multiplication is easy, but factoring is hard.
+
+While we rely on this difficulty every day, mathematicians have not actually proven that factoring is hard in an absolute sense. There might be a shortcut we have not found yet, or a new kind of computer that makes it easy. Number theory is full of these types of patterns that seem solid but remain unproven. In our next lesson, we will explore these unsolved problems and the limits of what we know about the integers.
+
+## Key ideas
+
+- Public-key cryptography allows two parties to communicate securely without ever having met to agree on a shared secret.
+- The RSA algorithm uses a public exponent to encrypt a message and a mathematically related private exponent to decrypt it.
+- The relationship between the public and private exponents is governed by Euler's totient function and the properties of prime numbers.
+- The security of most modern encryption depends on the fact that multiplying two large primes is easy, while factoring their product is computationally nearly impossible.
+- If a fast method for factoring large integers were discovered, the foundation of modern digital security would be compromised.

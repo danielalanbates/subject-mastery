@@ -1,5 +1,63 @@
 {
-  "lessons": {},
+  "lessons": {
+    "christian-apologetics/m01-what-apologetics-is/l01-defending-and-explaining-christian-belief": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 150,
+      "words": 849
+    },
+    "christian-apologetics/m01-what-apologetics-is/l02-relationship-between-faith-and-reason": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 760
+    },
+    "christian-apologetics/m01-what-apologetics-is/l03-classical-evidential-and-presuppositional": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 75,
+      "words": 969
+    },
+    "christian-apologetics/m01-what-apologetics-is/l04-role-and-limits-of-argumentation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 102,
+      "words": 686
+    },
+    "christian-apologetics/m01-what-apologetics-is/l05-intellectual-humility-in-apologetic-practice": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 724
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

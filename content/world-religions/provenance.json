@@ -1,5 +1,50 @@
 {
-  "lessons": {},
+  "lessons": {
+    "world-religions/m01-defining-and-studying-religion/l01-academic-approaches-to-defining-religion": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 824
+    },
+    "world-religions/m01-defining-and-studying-religion/l02-beliefs-rituals-and-community-structure": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 73,
+      "words": 805
+    },
+    "world-religions/m01-defining-and-studying-religion/l03-sacred-texts-and-oral-traditions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 55,
+      "words": 721
+    },
+    "world-religions/m01-defining-and-studying-religion/l04-methodologies-for-respectful-religious": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 91,
+      "words": 822
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

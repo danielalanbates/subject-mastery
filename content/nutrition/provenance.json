@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "nutrition/m01-foundations-of-nutrients-and-energy/l01-defining-essential-nutrients": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 247,
+      "words": 817
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l02-measuring-energy-in-calories": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 92,
+      "words": 712
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l03-role-of-macronutrients": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 697,
+      "words": 739
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l04-energy-density-and-nutrient-density": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 853
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l05-units-of-measurement-in-nutrition": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 218,
+      "words": 903
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

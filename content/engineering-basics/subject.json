@@ -1,0 +1,394 @@
+{
+  "id": "engineering-basics",
+  "title": "Engineering Basics",
+  "tagline": "Forces, materials, circuits and how engineers design things that work.",
+  "description": "An introduction to engineering principles: units and estimation, statics, materials, structures, fluids, heat, dynamics, electricity, design and failure analysis.",
+  "category": "Engineering & Technology",
+  "color": "#4a5a66",
+  "modules": [
+    {
+      "id": "m01-foundations-of-engineering",
+      "title": "Foundations of Engineering",
+      "summary": "Understand the core philosophy of engineering design, quantitative analysis, and constraint management.",
+      "lessons": [
+        {
+          "id": "l01-defining-engineering-design-and-analysis",
+          "title": "Defining Engineering Design and Analysis",
+          "summary": "Learn how engineers combine mathematical analysis with creative design to solve physical problems."
+        },
+        {
+          "id": "l02-engineering-method-in-practice",
+          "title": "The Engineering Method in Practice",
+          "summary": "Explore the step-by-step problem-solving process that guides engineering projects from concept to reality."
+        },
+        {
+          "id": "l03-identifying-technical-and-economic",
+          "title": "Identifying Technical and Economic Constraints",
+          "summary": "Understand how physical limits, material costs, and regulatory rules define the boundary of feasible solutions."
+        },
+        {
+          "id": "l04-making-rough-engineering-estimates",
+          "title": "Making Rough Engineering Estimates",
+          "summary": "Master quick approximation techniques to evaluate whether an engineering concept is physically plausible."
+        },
+        {
+          "id": "l05-communicating-technical-decisions-clearly",
+          "title": "Communicating Technical Decisions Clearly",
+          "summary": "Learn how technical documentation and clear reasoning justify engineering choices to stakeholders."
+        }
+      ]
+    },
+    {
+      "id": "m02-units-and-dimensional-analysis",
+      "title": "Units and Dimensional Analysis",
+      "summary": "Master the International System of Units, conversion techniques, and order-of-magnitude estimation.",
+      "lessons": [
+        {
+          "id": "l01-metric-system-and-si-base-units",
+          "title": "The Metric System and SI Base Units",
+          "summary": "Understand the fundamental SI units for length, mass, time, and electric current."
+        },
+        {
+          "id": "l02-derived-units-and-dimensional-consistency",
+          "title": "Derived Units and Dimensional Consistency",
+          "summary": "Learn how compound units like newtons and joules are built from fundamental physical quantities."
+        },
+        {
+          "id": "l03-converting-units-with-precision",
+          "title": "Converting Units with Precision",
+          "summary": "Master conversion factors and dimensional tracking to prevent costly measurement errors."
+        },
+        {
+          "id": "l04-order-of-magnitude-estimation-techniques",
+          "title": "Order-of-Magnitude Estimation Techniques",
+          "summary": "Develop the skill to quickly estimate complex values using powers of ten."
+        },
+        {
+          "id": "l05-detecting-errors-through-dimensional",
+          "title": "Detecting Errors Through Dimensional Analysis",
+          "summary": "Use equation dimensions to check mathematical derivations and catch calculation mistakes."
+        }
+      ]
+    },
+    {
+      "id": "m03-statics-and-force-equilibrium",
+      "title": "Statics and Force Equilibrium",
+      "summary": "Learn how forces and moments interact to keep stationary objects in stable equilibrium.",
+      "lessons": [
+        {
+          "id": "l01-vectors-and-force-components",
+          "title": "Vectors and Force Components",
+          "summary": "Understand how to break down physical forces into directional vector components."
+        },
+        {
+          "id": "l02-moments-and-rotational-balance",
+          "title": "Moments and Rotational Balance",
+          "summary": "Learn how forces create rotational tendency around a pivot point."
+        },
+        {
+          "id": "l03-static-equilibrium-in-two-dimensions",
+          "title": "Static Equilibrium in Two Dimensions",
+          "summary": "Master the conditions where sum of forces and sum of moments equal zero."
+        },
+        {
+          "id": "l04-drawing-effective-free-body-diagrams",
+          "title": "Drawing Effective Free-Body Diagrams",
+          "summary": "Learn to isolate structural elements and sketch all applied and reactive forces."
+        },
+        {
+          "id": "l05-calculating-reaction-forces-in-supports",
+          "title": "Calculating Reaction Forces in Supports",
+          "summary": "Determine the support forces generated by pins, rollers, and fixed anchors."
+        }
+      ]
+    },
+    {
+      "id": "m04-materials-and-mechanics",
+      "title": "Materials and Mechanics",
+      "summary": "Explore stress, strain, elastic deformation, and the mechanical properties of structural materials.",
+      "lessons": [
+        {
+          "id": "l01-stress-and-internal-forces",
+          "title": "Stress and Internal Forces",
+          "summary": "Understand how external loads generate internal mechanical stress across a cross-sectional area."
+        },
+        {
+          "id": "l02-strain-and-material-deformation",
+          "title": "Strain and Material Deformation",
+          "summary": "Learn how materials stretch, compress, or shear under applied mechanical loads."
+        },
+        {
+          "id": "l03-hookes-law-and-elasticity",
+          "title": "Hooke's Law and Elasticity",
+          "summary": "Master the linear relationship between stress and strain within a material's elastic limit."
+        },
+        {
+          "id": "l04-structural-metals-and-structural-steel",
+          "title": "Structural Metals and Structural Steel",
+          "summary": "Examine why steel offers high tensile strength and predictable ductile behavior."
+        },
+        {
+          "id": "l05-concrete-wood-and-fiber-composites",
+          "title": "Concrete, Wood, and Fiber Composites",
+          "summary": "Compare anisotropic and composite materials for compressive and specialized structural applications."
+        }
+      ]
+    },
+    {
+      "id": "m05-beams-and-structural-systems",
+      "title": "Beams and Structural Systems",
+      "summary": "Analyze how structural members resist bending and transfer loads to maintain stability.",
+      "lessons": [
+        {
+          "id": "l01-types-of-loads-on-structures",
+          "title": "Types of Loads on Structures",
+          "summary": "Differentiate between dead loads, live loads, and dynamic environmental forces."
+        },
+        {
+          "id": "l02-bending-moments-and-shear-forces",
+          "title": "Bending Moments and Shear Forces",
+          "summary": "Understand internal shear forces and bending moments along a loaded beam."
+        },
+        {
+          "id": "l03-cross-sectional-geometry-and-inertia",
+          "title": "Cross-Sectional Geometry and Inertia",
+          "summary": "Learn how structural shape influences resistance to bending without adding unnecessary mass."
+        },
+        {
+          "id": "l04-how-trusses-distribute-forces",
+          "title": "How Trusses Distribute Forces",
+          "summary": "Analyze how triangular frameworks convert complex loads into simple axial tension and compression."
+        },
+        {
+          "id": "l05-why-bridges-and-buildings-stand-firm",
+          "title": "Why Bridges and Buildings Stand Firm",
+          "summary": "Synthesize structural principles to explain how complete buildings safely transfer loads to the ground."
+        }
+      ]
+    },
+    {
+      "id": "m06-fluid-mechanics-foundations",
+      "title": "Fluid Mechanics Foundations",
+      "summary": "Understand fluid pressure, buoyancy, flow dynamics in pipes, and fundamental pump operation.",
+      "lessons": [
+        {
+          "id": "l01-fluid-density-and-static-pressure",
+          "title": "Fluid Density and Static Pressure",
+          "summary": "Learn how fluid weight creates pressure that increases with depth in liquids and gases."
+        },
+        {
+          "id": "l02-pascals-principle-and-hydraulics",
+          "title": "Pascal's Principle and Hydraulics",
+          "summary": "Understand how enclosed fluids transmit pressure uniformly to amplify force."
+        },
+        {
+          "id": "l03-archimedes-principle-and-buoyancy",
+          "title": "Archimedes' Principle and Buoyancy",
+          "summary": "Calculate the buoyant force exerted on objects submerged in static fluids."
+        },
+        {
+          "id": "l04-fluid-flow-and-conservation-of-mass",
+          "title": "Fluid Flow and Conservation of Mass",
+          "summary": "Explore velocity, volumetric flow rate, and mass balance in fluid conduits."
+        },
+        {
+          "id": "l05-pipe-friction-and-basic-pump-concepts",
+          "title": "Pipe Friction and Basic Pump Concepts",
+          "summary": "Understand how mechanical pumps add energy to overcome friction losses in piping networks."
+        }
+      ]
+    },
+    {
+      "id": "m07-thermodynamics-and-heat-transfer",
+      "title": "Thermodynamics and Heat Transfer",
+      "summary": "Grasp the fundamental laws of energy conversion, thermal efficiency, and heat movement.",
+      "lessons": [
+        {
+          "id": "l01-energy-work-and-temperature",
+          "title": "Energy, Work, and Temperature",
+          "summary": "Define internal thermal energy, mechanical work, and the physical meaning of temperature."
+        },
+        {
+          "id": "l02-first-law-of-thermodynamics",
+          "title": "The First Law of Thermodynamics",
+          "summary": "Master the conservation of energy principle applied to closed thermal systems."
+        },
+        {
+          "id": "l03-heat-transfer-by-conduction-and-convection",
+          "title": "Heat Transfer by Conduction and Convection",
+          "summary": "Learn how thermal energy moves through solid materials and moving fluids."
+        },
+        {
+          "id": "l04-thermal-radiation-and-insulation",
+          "title": "Thermal Radiation and Insulation",
+          "summary": "Understand electromagnetic heat emission and strategies for minimizing heat loss."
+        },
+        {
+          "id": "l05-thermal-efficiency-and-the-second-law",
+          "title": "Thermal Efficiency and the Second Law",
+          "summary": "Explore why heat engines cannot achieve one hundred percent efficiency due to entropy."
+        }
+      ]
+    },
+    {
+      "id": "m08-dynamics-and-motion",
+      "title": "Dynamics and Motion",
+      "summary": "Study Newton's laws of motion, energy transformations, and the basics of mechanical vibration.",
+      "lessons": [
+        {
+          "id": "l01-kinematics-of-moving-bodies",
+          "title": "Kinematics of Moving Bodies",
+          "summary": "Describe displacement, velocity, and acceleration of objects over time."
+        },
+        {
+          "id": "l02-newtons-laws-in-dynamic-systems",
+          "title": "Newton's Laws in Dynamic Systems",
+          "summary": "Apply force equals mass times acceleration to analyze unbalanced physical systems."
+        },
+        {
+          "id": "l03-work-energy-and-power",
+          "title": "Work, Energy, and Power",
+          "summary": "Calculate kinetic energy, potential energy, and the rate of energy transfer over time."
+        },
+        {
+          "id": "l04-impulse-momentum-and-collisions",
+          "title": "Impulse, Momentum, and Collisions",
+          "summary": "Understand force applied over time and conservation of momentum during dynamic impacts."
+        },
+        {
+          "id": "l05-introduction-to-mechanical-vibration",
+          "title": "Introduction to Mechanical Vibration",
+          "summary": "Learn how mass and stiffness determine the natural oscillation frequency of physical structures."
+        }
+      ]
+    },
+    {
+      "id": "m09-fundamentals-of-electrical-engineering",
+      "title": "Fundamentals of Electrical Engineering",
+      "summary": "Gain clarity on electrical charge, current, voltage, resistance, and fundamental circuit laws.",
+      "lessons": [
+        {
+          "id": "l01-charge-voltage-and-current",
+          "title": "Charge, Voltage, and Current",
+          "summary": "Understand electric charge movement and the potential difference driving current flow."
+        },
+        {
+          "id": "l02-resistance-and-ohms-law",
+          "title": "Resistance and Ohm's Law",
+          "summary": "Master the direct mathematical relationship between voltage, current, and electrical resistance."
+        },
+        {
+          "id": "l03-direct-current-circuit-basics",
+          "title": "Direct Current Circuit Basics",
+          "summary": "Analyze series and parallel resistor circuits using basic conservation laws."
+        },
+        {
+          "id": "l04-power-dissipation-and-electrical-energy",
+          "title": "Power Dissipation and Electrical Energy",
+          "summary": "Calculate heat generation and energy consumption in electrical components."
+        },
+        {
+          "id": "l05-alternating-current-and-basic-components",
+          "title": "Alternating Current and Basic Components",
+          "summary": "Explore the behavior of alternating current, capacitors, and inductors in systems."
+        }
+      ]
+    },
+    {
+      "id": "m10-engineering-design-process",
+      "title": "The Engineering Design Process",
+      "summary": "Follow the structured path from defining user requirements to physical prototyping and failure analysis.",
+      "lessons": [
+        {
+          "id": "l01-defining-functional-requirements",
+          "title": "Defining Functional Requirements and Specifications",
+          "summary": "Translate customer needs into clear, measurable engineering performance metrics."
+        },
+        {
+          "id": "l02-conceptual-design-and-solution-generation",
+          "title": "Conceptual Design and Solution Generation",
+          "summary": "Brainstorm and select promising design concepts using structured evaluation criteria."
+        },
+        {
+          "id": "l03-rapid-prototyping-and-physical-models",
+          "title": "Rapid Prototyping and Physical Models",
+          "summary": "Build low-cost prototypes to quickly validate key functionality and design assumptions."
+        },
+        {
+          "id": "l04-verification-and-system-testing",
+          "title": "Verification and System Testing",
+          "summary": "Test physical systems against formal design specifications under realistic operating conditions."
+        },
+        {
+          "id": "l05-root-cause-and-failure-analysis",
+          "title": "Root Cause and Failure Analysis",
+          "summary": "Investigate system test failures systematically to improve performance and structural design."
+        }
+      ]
+    },
+    {
+      "id": "m11-safety-reliability-and-risk",
+      "title": "Safety, Reliability, and Risk",
+      "summary": "Learn how safety factors, risk assessments, and historical engineering failures shape modern safety standards.",
+      "lessons": [
+        {
+          "id": "l01-designing-with-factors-of-safety",
+          "title": "Designing with Factors of Safety",
+          "summary": "Understand how safety margins account for material variances and unexpected loads."
+        },
+        {
+          "id": "l02-reliability-engineering-and-redundancy",
+          "title": "Reliability Engineering and Redundancy",
+          "summary": "Design resilient systems using parallel components and backup pathways."
+        },
+        {
+          "id": "l03-quantitative-risk-assessment-methods",
+          "title": "Quantitative Risk Assessment Methods",
+          "summary": "Evaluate system risk by analyzing failure probability alongside consequence severity."
+        },
+        {
+          "id": "l04-structural-failures-and-lessons-learned",
+          "title": "Structural Failures and Lessons Learned",
+          "summary": "Analyze famous historical structural collapses to understand preventing cataclysmic errors."
+        },
+        {
+          "id": "l05-system-safety-and-risk-mitigation",
+          "title": "System Safety and Risk Mitigation",
+          "summary": "Implement active safety controls and operational procedures to mitigate identified hazards."
+        }
+      ]
+    },
+    {
+      "id": "m12-system-engineering-capstone",
+      "title": "System Engineering Capstone",
+      "summary": "Apply foundational engineering principles to design, evaluate, and test a simple mechanical system.",
+      "lessons": [
+        {
+          "id": "l01-translating-needs-into-system-architecture",
+          "title": "Translating Needs into System Architecture",
+          "summary": "Decompose a overall system requirement into simple mechanical, thermal, and electrical subsystems."
+        },
+        {
+          "id": "l02-modeling-system-subcomponents",
+          "title": "Modeling System Subcomponents and Interactions",
+          "summary": "Calculate forces, energy demands, and material constraints across all subsystem interfaces."
+        },
+        {
+          "id": "l03-trade-off-analysis-and-system-optimization",
+          "title": "Trade-Off Analysis and System Optimization",
+          "summary": "Balance performance, weight, safety factors, and cost to reach an optimal engineering compromise."
+        },
+        {
+          "id": "l04-developing-a-comprehensive-test-plan",
+          "title": "Developing a Comprehensive Test Plan",
+          "summary": "Draft a systematic testing protocol to evaluate complete system performance against constraints."
+        },
+        {
+          "id": "l05-evaluating-performance-against-design",
+          "title": "Evaluating Performance Against Design Requirements",
+          "summary": "Analyze experimental test data to confirm the final design meets all engineering criteria safely."
+        }
+      ]
+    }
+  ]
+}

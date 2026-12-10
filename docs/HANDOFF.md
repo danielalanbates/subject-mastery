@@ -1,54 +1,66 @@
-# Successor handoff: Subject Mastery, 2026-12-09 (v0.5.0 in progress)
+# Successor handoff: Subject Mastery, 2026-12-10
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Read AGENTS.md, docs/GOAL.md and docs/CONTRACT.md first. Published lesson IDs and voice ids are permanent.
-The 2026-11-30 handoff is archived at archive/2026-12-09/HANDOFF_2026-11-30.md. It is superseded.
+Read AGENTS.md, docs/GOAL.md and docs/CONTRACT.md first. Published lesson IDs and voice IDs are permanent.
+The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md and is superseded.
 
-## State
+## State (2026-12-10)
 
 | Part | State |
 |---|---|
-| Live website | v0.4.0 (16 subjects, 996 pages). Mathematics grows to 18 modules in v0.5.0 |
-| v0.5.0 content | 1,032 pages. Hadley and Trevor cover every page |
-| Player (v0.5.0) | Account › "Subject order for autoplay" (`web/js/subject-order.js`, pref `subjectOrder`). Speed up to 3x |
-| Voices | Hadley (default), Trevor, John (legacy). Easton and Harper installed and active in `pipeline/voices.json`, **not yet rendered** for the library |
-| Website PR | danielalanbates/website#29, branch `subjectmastery-v0.5.0`. **Do not merge** before the audio upload |
-| Audio upload | Blocked: `wrangler` needs `npx wrangler login` (a person must do it) |
-| Local Mac app | Retired 2026-12-10 (no local app for Subject Mastery). Sources in archive/2026-12-10-mac-app |
+| Live site | batesai.org/subjectmastery: v0.5.0 plus the Settings tab and autoplay turns. Repo `main` = aa0d6b9 (PR #5). Website `main` = 73ba7ec (PR #31) |
+| Published audio | `subjectmastery-audio`: Hadley 1,032, Trevor 1,032, John 756 (2,820 files, verified) |
+| Catalog | 16 available subjects, 28 planned (`content/catalog.json`, unchanged) |
+| Easton | 1,027 recordings rendered locally, not uploaded. 5 pages failed the audio check. Not in the site build |
+| Harper | 82 of 1,032 rendered. Stopped 2026-12-10 at Daniel's request to free CPU. Resume with `tools/render_rest.sh --voice harper <subjects>` |
+| Planned 28 subjects | Specs in `pipeline/subjects_planned.py`, outlines (12 modules each) and the written lessons are in the repo `content/`. 13 of 1,671 lessons written as of 2026-12-10 08:35. Writing continues in the local mirror `build/work-content` |
+| Autoplay | Subject order takes turns: one lesson from each listed subject, then the next. Manual Next stays in the current subject |
 
 ## Do next, in order
 
-1. Daniel runs `! npx wrangler login`. Then `SM_BUILD=$SM_BUILD tools/deploy_audio.sh $SM_BUILD/dist-v050` from the repo.
-2. Merge website PR #29 after the audio is live. Check the live catalog, one Mathematics lesson, and a 206 range on a recording.
-4. Render Easton for the whole library (`tools/render_rest.sh --voice easton <16 subjects>`, about 15–20 hours). Then Harper. Publish a subject once its voice has read at least 95%.
-5. Commit and open the PR for this repo's v0.5.0 branch, then tag the release once the audio and website are live.
-
-## Workspace (this Mac)
-
-| Path | Notes |
-|---|---|
-| `$SM_REPO` | Git clone (branch `main` at v0.4.0 plus local v0.5.0 changes) |
-| `$SM_WEBSITE` | Website clone, branch `subjectmastery-v0.5.0` |
-| `$SM_AUDIO_ROOT/<voice>/` | Masters: `hadley`, `trevor` complete. Keep off Google Drive |
-| `$SM_BUILD/` | Builds (`dist-v050`), logs, the Phonon environment `venvs/ptts` (ptts 0.8.0) |
-| Mac app | Not used. The 0.5.0 copy was moved to the build archive |
-
-Phonon voices load with the pinned repo `hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f` and the voice name, for example `TTS(REPO, device="metal", quant="f32", voice="Easton", …)`. Not with `31m-en-<name>`.
+1. **Keep the writer going** (resumable; free-tier quotas, about 20 lessons an hour at 2026-12-10 rates, so about 3 to 4 days for the 1,671 lessons):
+   `cd repo && SM_BUILD=$SM_BUILD SM_CONTENT_DIR=$SM_BUILD/work-content python3 -B pipeline/write_lessons.py <28 planned ids> --wait-hours 24`
+2. **Sync to the repo at each milestone** and keep the repo current:
+   `SM_WORK_CONTENT=$SM_BUILD/work-content python3 -B pipeline/sync_content.py push <subject ids>`
+   Then commit on a branch, open a PR, merge, and update the table in `docs/CONTENT_STATUS.md`. Planned content does not reach the site: `build.py` emits only available subjects (checked with `build.py --check`, 2026-12-10).
+3. **Narration after each subject's text is complete:** Hadley first. Trevor only when free disk allows: about 4 GB for 28 subjects, and free space must stay at or above 8 GB.
+4. **Review before publishing:** AGENTS.md requires validation and review before a subject becomes available. Expert review has not happened; drafts are AI-written and AI-reviewed. Say so in the release notes.
+5. **Then the depth pass on the 16 published subjects** (Daniel's choice: planned first, then depth).
+6. **Publishing a subject:** set its catalog status to `available`, run `build.py --check`, run a full build with `SM_AUDIO_ROOT` pointing at a folder that links only the published voices (hadley, trevor, john; see Hazards), verify that the data matches the live build apart from the new subject, then upload audio with `tools/deploy_audio.sh`, stage the website with `scripts/stage_subjectmastery.sh`, and open the website PR.
 
 ## Hazards
 
-- Google Drive stalls reads for minutes. Keep the checkout, masters and builds local.
-- Playwright needs its matching Chromium: `python3 -m playwright install chromium`. The subject-order test falls back to installed Chrome.
-- A killed or failed `render_rest.sh` ends the run; restart with absolute log paths (a relative redirect silently fails).
-- Never reuse another project's Cloudflare token. This project needs its own login.
+- **Mac resources.** The audio check (`asr_worker.py`, Whisper) runs about 300% CPU. Never run it alongside a Harper or Trevor render. Daniel has asked that the Mac not be overloaded; keep one heavy job at a time.
+- **Audio root for builds.** The registry marks Easton and Harper as active. If the build sees their partial renders it includes them, and the site would link audio that is not uploaded. Build with `SM_AUDIO_ROOT` pointing at a folder that contains only the published voices (`build/audio-published`, with symlinks to hadley, trevor and john).
+- **Disk.** Keep free space at or above 8 GB (`tools/render_rest.sh` waits for space).
+- **Google Drive stalls reads.** Work in the local mirror, not in Drive.
+- **Playwright** needs its matching Chromium. The subject-order test uses a larger listen backlog; its earlier failures came from the test server, not the player.
+- **Other projects share this Mac.** Some Python jobs belong to other projects (for example a `cg` project folder under the shared area, and the Qola work folder). Do not stop them without asking.
+
+## Decisions made 2026-12-10
+
+- Planned subjects come before the depth pass (Daniel).
+- Autoplay across listed subjects takes turns, one lesson per subject, wrapping to the first (Daniel). Manual Next stays in the current subject.
+- A Settings tab in the header links to Account, where subject order lives.
+
+## Workspace
+
+`$SM_ROOT` is the local SubjectMastery workspace folder. Its exact path is in docs/LOCAL_PATHS.md (gitignored).
+
+| Path | Notes |
+|---|---|
+| `$SM_ROOT/repo` | Git clone, `main` |
+| `$SM_ROOT/website` | Website clone (`public/subjectmastery` is staged from the build) |
+| `$SM_ROOT/audio/<voice>/` | Masters: hadley 1,032, trevor 1,032, john 756, easton 1,027, harper 82 (partial) |
+| `$SM_ROOT/build/` | `dist-v052` (live build), `work-content` (writing mirror), `audio-published` (published voices only), `logs/` |
+| Phonon environment | `build/venvs/ptts`. Load voices with the pinned repo `hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f` |
 
 ## Further paths
 
 | Path | Notes |
 |---|---|
-| Listening test | Nobody has heard Hadley, Trevor, Easton or Harper. Compare by ear (`voice-compare/` in the build) |
-| Planned subjects | 28 subjects remain planned in `content/catalog.json` (logic, AI, geology and others). Each needs outline, lessons, review, audio |
+| Listening test | Nobody has heard Hadley, Trevor, Easton or Harper. Compare by ear before choosing a default |
 | Cloud voices | Clearly better ones cost 90 to 480 USD (docs/VOICE.md). Daniel decides |
-| Own domain | subjectmastery.com is taken. Nothing bought |
+| Domain | subjectmastery.com is taken. Nothing bought |

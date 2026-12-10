@@ -1,0 +1,394 @@
+{
+  "id": "geography",
+  "title": "Geography",
+  "tagline": "Places, landscapes, populations and how people and environments interact.",
+  "description": "An introduction to geography as a discipline. It covers maps and spatial data, physical systems and landforms, population, cities, economic and cultural geography, and human-environment interaction.",
+  "category": "Social Sciences",
+  "color": "#2a7f62",
+  "modules": [
+    {
+      "id": "m01-foundations-of-geography",
+      "title": "Foundations of Geography",
+      "summary": "Learners explore the core concepts of space, place, and the dual nature of physical and human geography.",
+      "lessons": [
+        {
+          "id": "l01-geographic-perspective",
+          "title": "The Geographic Perspective",
+          "summary": "Understand how geographers view the world through spatial relationships and patterns."
+        },
+        {
+          "id": "l02-concepts-of-location-and-distance",
+          "title": "Concepts of Location and Distance",
+          "summary": "Distinguish between absolute and relative location and how distance affects human interaction."
+        },
+        {
+          "id": "l03-defining-regions-and-boundaries",
+          "title": "Defining Regions and Boundaries",
+          "summary": "Identify formal, functional, and perceptual regions and how they organize geographic knowledge."
+        },
+        {
+          "id": "l04-power-of-scale",
+          "title": "The Power of Scale",
+          "summary": "Analyze how geographic phenomena change when viewed at local, regional, and global levels."
+        },
+        {
+          "id": "l05-integrating-physical-and-human-geography",
+          "title": "Integrating Physical and Human Geography",
+          "summary": "Explore the holistic approach that connects natural environments with human activities."
+        }
+      ]
+    },
+    {
+      "id": "m02-maps-and-spatial-data",
+      "title": "Maps and Spatial Data",
+      "summary": "Learners master the tools used to represent the Earth and analyze spatial information.",
+      "lessons": [
+        {
+          "id": "l01-language-of-cartography",
+          "title": "The Language of Cartography",
+          "summary": "Identify the essential elements of a map including scale, symbols, and legends."
+        },
+        {
+          "id": "l02-coordinates-and-global-positioning",
+          "title": "Coordinates and Global Positioning",
+          "summary": "Understand how latitude and longitude create a precise grid for locating points on Earth."
+        },
+        {
+          "id": "l03-map-projections-and-distortion",
+          "title": "Map Projections and Distortion",
+          "summary": "Explain why all flat maps distort the Earth and how different projections serve specific purposes."
+        },
+        {
+          "id": "l04-interpreting-satellite-imagery",
+          "title": "Interpreting Satellite Imagery",
+          "summary": "Learn how remote sensing captures data about the Earth's surface from space."
+        },
+        {
+          "id": "l05-geographic-information-systems",
+          "title": "Geographic Information Systems",
+          "summary": "Understand how digital layers of data are used to solve complex spatial problems."
+        }
+      ]
+    },
+    {
+      "id": "m03-earths-physical-systems",
+      "title": "Earths Physical Systems",
+      "summary": "Learners examine the global processes that govern climate and the movement of air and water.",
+      "lessons": [
+        {
+          "id": "l01-solar-radiation-and-seasons",
+          "title": "Solar Radiation and Seasons",
+          "summary": "Understand how Earth's tilt and orbit drive global energy patterns and seasonal changes."
+        },
+        {
+          "id": "l02-atmospheric-circulation-and-wind",
+          "title": "Atmospheric Circulation and Wind",
+          "summary": "Explore the global pressure belts and wind patterns that distribute heat around the planet."
+        },
+        {
+          "id": "l03-ocean-currents-and-heat-transfer",
+          "title": "Ocean Currents and Heat Transfer",
+          "summary": "Analyze how the movement of ocean water regulates regional and global temperatures."
+        },
+        {
+          "id": "l04-global-climate-classification",
+          "title": "Global Climate Classification",
+          "summary": "Identify the major climate zones and the factors that determine their characteristics."
+        },
+        {
+          "id": "l05-extreme-weather-and-climate-variability",
+          "title": "Extreme Weather and Climate Variability",
+          "summary": "Understand the geographic causes and patterns of storms, droughts, and cycles like El Niño."
+        }
+      ]
+    },
+    {
+      "id": "m04-landforms-and-landscapes",
+      "title": "Landforms and Landscapes",
+      "summary": "Learners study the internal and external forces that shape the Earth's surface features.",
+      "lessons": [
+        {
+          "id": "l01-plate-tectonics-and-earth-structure",
+          "title": "Plate Tectonics and Earth Structure",
+          "summary": "Understand how the movement of lithospheric plates creates mountains, volcanoes, and trenches."
+        },
+        {
+          "id": "l02-weathering-and-mass-wasting",
+          "title": "Weathering and Mass Wasting",
+          "summary": "Explore how rocks break down and move downslope under the influence of gravity."
+        },
+        {
+          "id": "l03-fluvial-processes-and-river-systems",
+          "title": "Fluvial Processes and River Systems",
+          "summary": "Analyze how running water shapes the landscape through erosion, transport, and deposition."
+        },
+        {
+          "id": "l04-glacial-and-coastal-landforms",
+          "title": "Glacial and Coastal Landforms",
+          "summary": "Identify the unique features created by moving ice and the action of waves and tides."
+        },
+        {
+          "id": "l05-mountain-building-and-volcanism",
+          "title": "Mountain Building and Volcanism",
+          "summary": "Understand the constructive forces that elevate the Earth's crust and create new land."
+        }
+      ]
+    },
+    {
+      "id": "m05-biogeography",
+      "title": "Biogeography",
+      "summary": "Learners investigate the spatial distribution of plants and animals and the factors that influence biodiversity.",
+      "lessons": [
+        {
+          "id": "l01-principles-of-ecosystem-distribution",
+          "title": "Principles of Ecosystem Distribution",
+          "summary": "Understand the biological and physical factors that determine where species can survive."
+        },
+        {
+          "id": "l02-tropical-and-subtropical-biomes",
+          "title": "Tropical and Subtropical Biomes",
+          "summary": "Explore the characteristics and locations of rainforests, savannas, and deserts."
+        },
+        {
+          "id": "l03-temperate-and-boreal-biomes",
+          "title": "Temperate and Boreal Biomes",
+          "summary": "Identify the features of deciduous forests, grasslands, and the northern taiga."
+        },
+        {
+          "id": "l04-arid-and-polar-biomes",
+          "title": "Arid and Polar Biomes",
+          "summary": "Analyze how life adapts to the extreme conditions of deserts and tundra regions."
+        },
+        {
+          "id": "l05-island-biogeography-and-biodiversity",
+          "title": "Island Biogeography and Biodiversity",
+          "summary": "Understand how isolation and area size affect species richness and evolution."
+        }
+      ]
+    },
+    {
+      "id": "m06-population-geography",
+      "title": "Population Geography",
+      "summary": "Learners analyze how human populations are distributed and how they change over time.",
+      "lessons": [
+        {
+          "id": "l01-global-population-distribution",
+          "title": "Global Population Distribution",
+          "summary": "Identify the physical and human factors that explain why people live where they do."
+        },
+        {
+          "id": "l02-measuring-density-and-growth",
+          "title": "Measuring Density and Growth",
+          "summary": "Understand the different ways to calculate population density and rates of natural increase."
+        },
+        {
+          "id": "l03-demographic-transition-model",
+          "title": "The Demographic Transition Model",
+          "summary": "Analyze the stages of population change as societies move from high to low birth and death rates."
+        },
+        {
+          "id": "l04-patterns-of-human-migration",
+          "title": "Patterns of Human Migration",
+          "summary": "Explore the push and pull factors that drive internal and international movement."
+        },
+        {
+          "id": "l05-population-policies-and-future-trends",
+          "title": "Population Policies and Future Trends",
+          "summary": "Understand how governments influence population growth and the challenges of aging societies."
+        }
+      ]
+    },
+    {
+      "id": "m07-urban-geography",
+      "title": "Urban Geography",
+      "summary": "Learners examine the internal structure of cities and the global process of urbanization.",
+      "lessons": [
+        {
+          "id": "l01-origin-and-evolution-of-cities",
+          "title": "The Origin and Evolution of Cities",
+          "summary": "Understand the historical conditions that led to the first urban settlements and their growth."
+        },
+        {
+          "id": "l02-models-of-urban-structure",
+          "title": "Models of Urban Structure",
+          "summary": "Analyze how land use is organized within cities using concentric, sector, and nuclei models."
+        },
+        {
+          "id": "l03-central-place-theory",
+          "title": "Central Place Theory",
+          "summary": "Understand the hierarchy of settlements and how cities provide services to surrounding areas."
+        },
+        {
+          "id": "l04-urban-sprawl-and-suburbanization",
+          "title": "Urban Sprawl and Suburbanization",
+          "summary": "Explore the causes and consequences of low-density growth on the edges of cities."
+        },
+        {
+          "id": "l05-sustainable-cities-and-new-urbanism",
+          "title": "Sustainable Cities and New Urbanism",
+          "summary": "Identify modern planning strategies aimed at creating walkable, efficient, and green urban spaces."
+        }
+      ]
+    },
+    {
+      "id": "m08-economic-geography",
+      "title": "Economic Geography",
+      "summary": "Learners explore how humans earn a living and how wealth is distributed across the globe.",
+      "lessons": [
+        {
+          "id": "l01-primary-sector-and-agriculture",
+          "title": "Primary Sector and Agriculture",
+          "summary": "Understand the geography of farming, fishing, and mining and their role in the global economy."
+        },
+        {
+          "id": "l02-industrial-location-and-manufacturing",
+          "title": "Industrial Location and Manufacturing",
+          "summary": "Analyze the factors that determine where factories are built and how industry shifts over time."
+        },
+        {
+          "id": "l03-service-economy-and-globalization",
+          "title": "The Service Economy and Globalization",
+          "summary": "Explore the rise of the tertiary sector and the interconnectedness of global markets."
+        },
+        {
+          "id": "l04-measuring-economic-development",
+          "title": "Measuring Economic Development",
+          "summary": "Understand indicators like GNI and the Human Development Index to compare standards of living."
+        },
+        {
+          "id": "l05-global-trade-and-supply-chains",
+          "title": "Global Trade and Supply Chains",
+          "summary": "Analyze how goods move across borders and the spatial logic of modern production."
+        }
+      ]
+    },
+    {
+      "id": "m09-cultural-geography",
+      "title": "Cultural Geography",
+      "summary": "Learners investigate how culture shapes landscapes and how identities are expressed spatially.",
+      "lessons": [
+        {
+          "id": "l01-components-of-cultural-identity",
+          "title": "Components of Cultural Identity",
+          "summary": "Understand the traits, complexes, and regions that define human cultures."
+        },
+        {
+          "id": "l02-geography-of-language",
+          "title": "Geography of Language",
+          "summary": "Explore how languages diffuse, evolve, and sometimes face extinction across space."
+        },
+        {
+          "id": "l03-spatial-patterns-of-religion",
+          "title": "Spatial Patterns of Religion",
+          "summary": "Analyze the origins, spread, and impact of major world religions on the landscape."
+        },
+        {
+          "id": "l04-cultural-landscapes-and-sense-of-place",
+          "title": "Cultural Landscapes and Sense of Place",
+          "summary": "Understand how human values and beliefs leave a visible imprint on the physical environment."
+        },
+        {
+          "id": "l05-globalization-and-cultural-homogenization",
+          "title": "Globalization and Cultural Homogenization",
+          "summary": "Examine the tension between global cultural trends and the preservation of local traditions."
+        }
+      ]
+    },
+    {
+      "id": "m10-political-geography",
+      "title": "Political Geography",
+      "summary": "Learners study the organization of political space and the nature of territorial conflicts.",
+      "lessons": [
+        {
+          "id": "l01-concept-of-the-state",
+          "title": "The Concept of the State",
+          "summary": "Understand the requirements for sovereignty and the historical development of the nation-state."
+        },
+        {
+          "id": "l02-types-of-borders-and-boundaries",
+          "title": "Types of Borders and Boundaries",
+          "summary": "Distinguish between physical, geometric, and cultural boundaries and how they are established."
+        },
+        {
+          "id": "l03-geopolitics-and-global-power",
+          "title": "Geopolitics and Global Power",
+          "summary": "Explore theories regarding the strategic importance of geographic locations in international relations."
+        },
+        {
+          "id": "l04-supranationalism-and-international",
+          "title": "Supranationalism and International Organizations",
+          "summary": "Analyze how states cooperate through groups like the UN and EU to achieve common goals."
+        },
+        {
+          "id": "l05-resource-conflicts-and-territorial-disputes",
+          "title": "Resource Conflicts and Territorial Disputes",
+          "summary": "Understand how the distribution of land and resources leads to political tension and negotiation."
+        }
+      ]
+    },
+    {
+      "id": "m11-human-environment-interaction",
+      "title": "Human Environment Interaction",
+      "summary": "Learners examine the complex relationship between human societies and their natural surroundings.",
+      "lessons": [
+        {
+          "id": "l01-environmental-determinism-and-possibilism",
+          "title": "Environmental Determinism and Possibilism",
+          "summary": "Understand the historical debate over how much the environment controls human culture."
+        },
+        {
+          "id": "l02-natural-hazards-and-human-vulnerability",
+          "title": "Natural Hazards and Human Vulnerability",
+          "summary": "Analyze why certain populations are more at risk from natural disasters than others."
+        },
+        {
+          "id": "l03-resource-management-and-scarcity",
+          "title": "Resource Management and Scarcity",
+          "summary": "Explore the geographic challenges of managing renewable and non-renewable resources."
+        },
+        {
+          "id": "l04-climate-change-and-human-adaptation",
+          "title": "Climate Change and Human Adaptation",
+          "summary": "Understand how societies are responding to shifting climate patterns and rising sea levels."
+        },
+        {
+          "id": "l05-path-to-sustainable-development",
+          "title": "The Path to Sustainable Development",
+          "summary": "Identify strategies for balancing economic growth with environmental protection for future generations."
+        }
+      ]
+    },
+    {
+      "id": "m12-regional-case-study",
+      "title": "Regional Case Study",
+      "summary": "Learners apply geographic principles to a comprehensive study of the Mediterranean Basin.",
+      "lessons": [
+        {
+          "id": "l01-defining-the-mediterranean-basin",
+          "title": "Defining the Mediterranean Basin",
+          "summary": "Identify the physical and cultural boundaries that define this unique world region."
+        },
+        {
+          "id": "l02-physical-geography-of-the-mediterranean",
+          "title": "Physical Geography of the Mediterranean",
+          "summary": "Analyze the specific climate and tectonic forces that shape the Mediterranean landscape."
+        },
+        {
+          "id": "l03-historical-crossroads-and-cultural-exchange",
+          "title": "Historical Crossroads and Cultural Exchange",
+          "summary": "Explore how the region's geography facilitated the movement of people, ideas, and goods."
+        },
+        {
+          "id": "l04-modern-economic-and-political-challenges",
+          "title": "Modern Economic and Political Challenges",
+          "summary": "Understand the contemporary issues of tourism, migration, and trade within the region."
+        },
+        {
+          "id": "l05-environmental-pressures-in-the-region",
+          "title": "Environmental Pressures in the Region",
+          "summary": "Analyze the impact of urbanization and water scarcity on the Mediterranean ecosystem."
+        }
+      ]
+    }
+  ]
+}

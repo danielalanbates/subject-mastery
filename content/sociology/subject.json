@@ -1,0 +1,399 @@
+{
+  "id": "sociology",
+  "title": "Sociology",
+  "tagline": "How societies are organized: groups, institutions, culture and change.",
+  "description": "An introduction to the study of society. It covers sociological theory and methods, culture, socialization, groups and organizations, deviance, stratification, and the major social institutions.",
+  "category": "Social Sciences",
+  "color": "#8a3b6b",
+  "modules": [
+    {
+      "id": "m01-sociological-perspective",
+      "title": "The Sociological Perspective",
+      "summary": "Learners will understand how sociology examines the relationship between individual lives and larger social structures through classical theoretical lenses.",
+      "lessons": [
+        {
+          "id": "l01-sociological-imagination",
+          "title": "The Sociological Imagination",
+          "summary": "Understand how to connect personal biography with historical and social forces as defined by C. Wright Mills."
+        },
+        {
+          "id": "l02-durkheim-and-social-facts",
+          "title": "Durkheim and Social Facts",
+          "summary": "Explore how Emile Durkheim established sociology by studying external social forces that influence individual behavior."
+        },
+        {
+          "id": "l03-marx-and-class-conflict",
+          "title": "Marx and Class Conflict",
+          "summary": "Examine Karl Marx's analysis of the struggle between the bourgeoisie and the proletariat in capitalist societies."
+        },
+        {
+          "id": "l04-weber-and-rationalization",
+          "title": "Weber and Rationalization",
+          "summary": "Analyze Max Weber's theories on the rise of bureaucracy and the influence of ideas on economic development."
+        },
+        {
+          "id": "l05-modern-theoretical-paradigms",
+          "title": "Modern Theoretical Paradigms",
+          "summary": "Distinguish between functionalism, conflict theory, and symbolic interactionism as frameworks for viewing society."
+        }
+      ]
+    },
+    {
+      "id": "m02-sociological-research-methods",
+      "title": "Sociological Research Methods",
+      "summary": "Learners will understand the systematic ways sociologists collect and analyze data to test theories about social life.",
+      "lessons": [
+        {
+          "id": "l01-scientific-method-in-sociology",
+          "title": "The Scientific Method in Sociology",
+          "summary": "Identify the steps of the research process from hypothesis formation to data interpretation."
+        },
+        {
+          "id": "l02-surveys-and-quantitative-analysis",
+          "title": "Surveys and Quantitative Analysis",
+          "summary": "Understand how researchers use standardized questionnaires to identify patterns across large populations."
+        },
+        {
+          "id": "l03-interviews-and-qualitative-depth",
+          "title": "Interviews and Qualitative Depth",
+          "summary": "Learn how open-ended conversations provide deep insight into the subjective meanings people give to their lives."
+        },
+        {
+          "id": "l04-ethnography-and-participant-observation",
+          "title": "Ethnography and Participant Observation",
+          "summary": "Explore the method of immersing oneself in a social setting to observe behavior in its natural context."
+        },
+        {
+          "id": "l05-comparative-and-historical-research",
+          "title": "Comparative and Historical Research",
+          "summary": "Understand how sociologists compare different societies or time periods to identify causes of social phenomena."
+        },
+        {
+          "id": "l06-ethics-in-human-subject-research",
+          "title": "Ethics in Human Subject Research",
+          "summary": "Examine the moral principles and institutional protections required when conducting research on people."
+        }
+      ]
+    },
+    {
+      "id": "m03-culture-and-society",
+      "title": "Culture and Society",
+      "summary": "Learners will understand the shared symbols, values, and norms that constitute a society's way of life.",
+      "lessons": [
+        {
+          "id": "l01-elements-of-culture",
+          "title": "Elements of Culture",
+          "summary": "Identify the building blocks of culture including language, symbols, and material objects."
+        },
+        {
+          "id": "l02-values-norms-and-sanctions",
+          "title": "Values Norms and Sanctions",
+          "summary": "Understand how societies establish standards of desirability and enforce rules of conduct."
+        },
+        {
+          "id": "l03-subcultures-and-countercultures",
+          "title": "Subcultures and Countercultures",
+          "summary": "Distinguish between groups that exist within a dominant culture and those that actively oppose it."
+        },
+        {
+          "id": "l04-ethnocentrism-and-cultural-relativism",
+          "title": "Ethnocentrism and Cultural Relativism",
+          "summary": "Analyze the tension between judging other cultures by one's own standards versus understanding them on their own terms."
+        },
+        {
+          "id": "l05-cultural-change-and-lag",
+          "title": "Cultural Change and Lag",
+          "summary": "Explore how material culture often changes faster than the nonmaterial beliefs and values that support it."
+        }
+      ]
+    },
+    {
+      "id": "m04-socialization-and-the-self",
+      "title": "Socialization and the Self",
+      "summary": "Learners will understand the lifelong process through which individuals develop their human potential and learn culture.",
+      "lessons": [
+        {
+          "id": "l01-nature-versus-nurture",
+          "title": "Nature Versus Nurture",
+          "summary": "Evaluate the debate over the relative importance of biological inheritance and social environment in human development."
+        },
+        {
+          "id": "l02-social-self",
+          "title": "The Social Self",
+          "summary": "Understand George Herbert Mead's theory on how the self emerges through social interaction and role-taking."
+        },
+        {
+          "id": "l03-agents-of-socialization",
+          "title": "Agents of Socialization",
+          "summary": "Examine the roles of family, school, peer groups, and mass media in shaping the individual."
+        },
+        {
+          "id": "l04-socialization-through-the-life-course",
+          "title": "Socialization Through the Life Course",
+          "summary": "Analyze how social expectations and roles change from childhood through adolescence, adulthood, and old age."
+        },
+        {
+          "id": "l05-resocialization-and-total-institutions",
+          "title": "Resocialization and Total Institutions",
+          "summary": "Explore how environments like prisons or the military radically alter an individual's personality and behavior."
+        }
+      ]
+    },
+    {
+      "id": "m05-groups-and-organizations",
+      "title": "Groups and Organizations",
+      "summary": "Learners will understand how social interaction is structured within small groups and large formal organizations.",
+      "lessons": [
+        {
+          "id": "l01-primary-and-secondary-groups",
+          "title": "Primary and Secondary Groups",
+          "summary": "Distinguish between intimate, long-term relationships and impersonal, goal-oriented associations."
+        },
+        {
+          "id": "l02-group-dynamics-and-conformity",
+          "title": "Group Dynamics and Conformity",
+          "summary": "Analyze how group size and leadership styles influence individual behavior and decision-making."
+        },
+        {
+          "id": "l03-formal-organizations-and-bureaucracy",
+          "title": "Formal Organizations and Bureaucracy",
+          "summary": "Identify the characteristics of bureaucratic structures and their impact on efficiency and alienation."
+        },
+        {
+          "id": "l04-strength-of-weak-ties",
+          "title": "The Strength of Weak Ties",
+          "summary": "Understand Mark Granovetter's theory on how distant acquaintances provide access to unique information and opportunities."
+        },
+        {
+          "id": "l05-social-networks-and-digital-space",
+          "title": "Social Networks and Digital Space",
+          "summary": "Examine how modern technology reshapes the way social connections are formed and maintained."
+        }
+      ]
+    },
+    {
+      "id": "m06-deviance-and-social-control",
+      "title": "Deviance and Social Control",
+      "summary": "Learners will understand how societies define, monitor, and react to violations of social norms.",
+      "lessons": [
+        {
+          "id": "l01-defining-deviance",
+          "title": "Defining Deviance",
+          "summary": "Understand that deviance is a social construction that varies across time, place, and culture."
+        },
+        {
+          "id": "l02-functionalist-perspectives-on-deviance",
+          "title": "Functionalist Perspectives on Deviance",
+          "summary": "Explore how deviance can clarify social boundaries and encourage social unity or change."
+        },
+        {
+          "id": "l03-labeling-theory-and-stigma",
+          "title": "Labeling Theory and Stigma",
+          "summary": "Analyze how being publicly identified as deviant can lead to a self-fulfilling prophecy and social exclusion."
+        },
+        {
+          "id": "l04-conflict-theory-and-justice",
+          "title": "Conflict Theory and Justice",
+          "summary": "Examine how power dynamics influence which behaviors are criminalized and how laws are enforced."
+        },
+        {
+          "id": "l05-sociology-of-punishment",
+          "title": "The Sociology of Punishment",
+          "summary": "Evaluate the different social purposes of the criminal justice system, from retribution to rehabilitation."
+        }
+      ]
+    },
+    {
+      "id": "m07-social-stratification",
+      "title": "Social Stratification",
+      "summary": "Learners will understand the hierarchical ranking of categories of people in a society and its consequences.",
+      "lessons": [
+        {
+          "id": "l01-systems-of-stratification",
+          "title": "Systems of Stratification",
+          "summary": "Compare different ways societies organize inequality, including slavery, caste, and class systems."
+        },
+        {
+          "id": "l02-class-status-and-power",
+          "title": "Class Status and Power",
+          "summary": "Analyze Max Weber's multidimensional approach to social standing beyond mere economic wealth."
+        },
+        {
+          "id": "l03-social-mobility-and-life-chances",
+          "title": "Social Mobility and Life Chances",
+          "summary": "Understand the factors that allow or prevent individuals from moving between different social layers."
+        },
+        {
+          "id": "l04-poverty-and-welfare-systems",
+          "title": "Poverty and Welfare Systems",
+          "summary": "Examine the causes of poverty and the sociological debates surrounding social safety nets."
+        },
+        {
+          "id": "l05-global-inequality",
+          "title": "Global Inequality",
+          "summary": "Explore the disparities in wealth and resources between high-income and low-income nations."
+        }
+      ]
+    },
+    {
+      "id": "m08-race-and-ethnicity",
+      "title": "Race and Ethnicity",
+      "summary": "Learners will understand race and ethnicity as social constructs that shape life outcomes and group relations.",
+      "lessons": [
+        {
+          "id": "l01-social-construction-of-race",
+          "title": "The Social Construction of Race",
+          "summary": "Understand how racial categories are created and maintained by social and political forces rather than biology."
+        },
+        {
+          "id": "l02-prejudice-and-discrimination",
+          "title": "Prejudice and Discrimination",
+          "summary": "Distinguish between individual attitudes and the actual unequal treatment of different groups."
+        },
+        {
+          "id": "l03-patterns-of-intergroup-relations",
+          "title": "Patterns of Intergroup Relations",
+          "summary": "Analyze the spectrum of group interactions from pluralism and assimilation to segregation and genocide."
+        },
+        {
+          "id": "l04-institutional-racism-and-privilege",
+          "title": "Institutional Racism and Privilege",
+          "summary": "Examine how systemic biases are embedded in the operation of social institutions like housing and education."
+        },
+        {
+          "id": "l05-ethnic-identity-in-modernity",
+          "title": "Ethnic Identity in Modernity",
+          "summary": "Explore how individuals navigate multiple ethnic identities in increasingly diverse societies."
+        }
+      ]
+    },
+    {
+      "id": "m09-gender-and-sexuality",
+      "title": "Gender and Sexuality",
+      "summary": "Learners will understand how societies construct and enforce expectations based on sex and gender.",
+      "lessons": [
+        {
+          "id": "l01-sex-and-gender-distinction",
+          "title": "Sex and Gender Distinction",
+          "summary": "Differentiate between biological characteristics and the social roles assigned to men and women."
+        },
+        {
+          "id": "l02-gender-socialization",
+          "title": "Gender Socialization",
+          "summary": "Understand how individuals learn to perform gender through interaction with social institutions."
+        },
+        {
+          "id": "l03-gender-pay-gap",
+          "title": "The Gender Pay Gap",
+          "summary": "Analyze the sociological factors, such as occupational segregation, that contribute to economic disparities between genders."
+        },
+        {
+          "id": "l04-theoretical-perspectives-on-gender",
+          "title": "Theoretical Perspectives on Gender",
+          "summary": "Compare feminist theories with functionalist and conflict approaches to gender inequality."
+        },
+        {
+          "id": "l05-sociology-of-sexuality",
+          "title": "Sociology of Sexuality",
+          "summary": "Examine how sexual identities and behaviors are shaped by social norms and historical context."
+        }
+      ]
+    },
+    {
+      "id": "m10-family-and-kinship",
+      "title": "Family and Kinship",
+      "summary": "Learners will understand the evolving structure and function of the family as a primary social institution.",
+      "lessons": [
+        {
+          "id": "l01-defining-family-and-kinship",
+          "title": "Defining Family and Kinship",
+          "summary": "Explore the various ways societies define relatedness and domestic arrangements."
+        },
+        {
+          "id": "l02-diverse-family-structures",
+          "title": "Diverse Family Structures",
+          "summary": "Analyze the rise of single-parent households, cohabitation, and same-sex families in contemporary society."
+        },
+        {
+          "id": "l03-marriage-and-divorce-trends",
+          "title": "Marriage and Divorce Trends",
+          "summary": "Understand the social factors that influence why people marry and why marriages end."
+        },
+        {
+          "id": "l04-work-and-family-balance",
+          "title": "Work and Family Balance",
+          "summary": "Examine the 'second shift' and the challenges of managing professional and domestic responsibilities."
+        },
+        {
+          "id": "l05-future-of-the-family",
+          "title": "The Future of the Family",
+          "summary": "Evaluate how technological and economic changes are reshaping the concept of the family unit."
+        }
+      ]
+    },
+    {
+      "id": "m11-religion-education-and-economy",
+      "title": "Religion Education and Economy",
+      "summary": "Learners will understand how major social institutions organize human activity and distribute resources.",
+      "lessons": [
+        {
+          "id": "l01-sociological-perspectives-on-religion",
+          "title": "Sociological Perspectives on Religion",
+          "summary": "Analyze religion as a source of social solidarity, social control, and meaning."
+        },
+        {
+          "id": "l02-secularization-and-religious-pluralism",
+          "title": "Secularization and Religious Pluralism",
+          "summary": "Examine the debate over the declining influence of religion versus the growth of diverse spiritual expressions."
+        },
+        {
+          "id": "l03-functions-and-conflicts-in-education",
+          "title": "Functions and Conflicts in Education",
+          "summary": "Understand how schools transmit knowledge while also reproducing social inequalities."
+        },
+        {
+          "id": "l04-hidden-curriculum",
+          "title": "The Hidden Curriculum",
+          "summary": "Explore the unstated lessons schools teach about authority, competition, and social norms."
+        },
+        {
+          "id": "l05-economic-systems-and-work",
+          "title": "Economic Systems and Work",
+          "summary": "Compare capitalism and socialism and examine how the nature of work changes in post-industrial societies."
+        }
+      ]
+    },
+    {
+      "id": "m12-social-change-and-globalization",
+      "title": "Social Change and Globalization",
+      "summary": "Learners will understand the processes that transform social structures and the interconnectedness of the modern world.",
+      "lessons": [
+        {
+          "id": "l01-theories-of-social-change",
+          "title": "Theories of Social Change",
+          "summary": "Identify the drivers of change including technology, ideas, and demographic shifts."
+        },
+        {
+          "id": "l02-social-movements-and-activism",
+          "title": "Social Movements and Activism",
+          "summary": "Analyze how organized groups work to promote or resist social and political change."
+        },
+        {
+          "id": "l03-modernization-and-development",
+          "title": "Modernization and Development",
+          "summary": "Examine the transition from traditional to modern societies and the critiques of modernization theory."
+        },
+        {
+          "id": "l04-globalization-and-cultural-hybridity",
+          "title": "Globalization and Cultural Hybridity",
+          "summary": "Understand how the global flow of goods and information creates both homogenization and new cultural forms."
+        },
+        {
+          "id": "l05-environmental-sociology",
+          "title": "Environmental Sociology",
+          "summary": "Explore the relationship between social systems and the natural environment in an era of climate change."
+        }
+      ]
+    }
+  ]
+}

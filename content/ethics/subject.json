@@ -1,0 +1,394 @@
+{
+  "id": "ethics",
+  "title": "Ethics",
+  "tagline": "Major moral theories and how they apply to real decisions.",
+  "description": "An introduction to moral philosophy. It covers the major ethical theories, how they apply to contested questions, and how to reason carefully about moral disagreement.",
+  "category": "Humanities",
+  "color": "#4f3a7a",
+  "modules": [
+    {
+      "id": "m01-nature-of-ethics",
+      "title": "The Nature of Ethics",
+      "summary": "Learners will understand the scope of moral inquiry and how to distinguish normative claims from descriptive facts.",
+      "lessons": [
+        {
+          "id": "l01-defining-the-moral-domain",
+          "title": "Defining the Moral Domain",
+          "summary": "Learners will understand how to identify moral questions as distinct from matters of etiquette, law, or personal taste."
+        },
+        {
+          "id": "l02-descriptive-versus-normative-inquiry",
+          "title": "Descriptive Versus Normative Inquiry",
+          "summary": "Learners will understand the difference between describing how people do behave and prescribing how they ought to behave."
+        },
+        {
+          "id": "l03-role-of-moral-intuitions",
+          "title": "The Role of Moral Intuitions",
+          "summary": "Learners will understand how initial moral reactions serve as data for deeper ethical reflection and systematic reasoning."
+        },
+        {
+          "id": "l04-constructing-a-moral-argument",
+          "title": "Constructing a Moral Argument",
+          "summary": "Learners will understand how to build a logical case for an ethical conclusion using premises and evidence."
+        },
+        {
+          "id": "l05-objectivity-and-moral-truth",
+          "title": "Objectivity and Moral Truth",
+          "summary": "Learners will understand the central debate regarding whether moral facts exist independently of human opinion."
+        }
+      ]
+    },
+    {
+      "id": "m02-relativism-and-universalism",
+      "title": "Relativism and Universalism",
+      "summary": "Learners will understand the arguments for cultural relativism and the challenges posed by universal moral claims.",
+      "lessons": [
+        {
+          "id": "l01-case-for-cultural-relativism",
+          "title": "The Case for Cultural Relativism",
+          "summary": "Learners will understand the perspective that moral rightness is determined by the traditions and beliefs of specific cultures."
+        },
+        {
+          "id": "l02-challenges-to-moral-relativism",
+          "title": "Challenges to Moral Relativism",
+          "summary": "Learners will understand the logical difficulties and social consequences that arise when rejecting universal moral standards."
+        },
+        {
+          "id": "l03-subjectivism-and-individual-opinion",
+          "title": "Subjectivism and Individual Opinion",
+          "summary": "Learners will understand the view that morality is a matter of personal preference rather than social or objective fact."
+        },
+        {
+          "id": "l04-seeking-universal-moral-claims",
+          "title": "Seeking Universal Moral Claims",
+          "summary": "Learners will understand the search for foundational values that are shared across all human societies and historical eras."
+        },
+        {
+          "id": "l05-pluralism-and-moral-tolerance",
+          "title": "Pluralism and Moral Tolerance",
+          "summary": "Learners will understand how to respect diverse viewpoints while maintaining a commitment to core ethical principles."
+        }
+      ]
+    },
+    {
+      "id": "m03-divine-command-and-natural-law",
+      "title": "Divine Command and Natural Law",
+      "summary": "Learners will understand how religious traditions ground morality in divine will or the inherent order of nature.",
+      "lessons": [
+        {
+          "id": "l01-divine-command-theory",
+          "title": "Divine Command Theory",
+          "summary": "Learners will understand the view that an action is morally right because it is commanded by a deity."
+        },
+        {
+          "id": "l02-euthyphro-dilemma",
+          "title": "The Euthyphro Dilemma",
+          "summary": "Learners will understand the classic philosophical challenge regarding the relationship between God's will and the nature of goodness."
+        },
+        {
+          "id": "l03-foundations-of-natural-law",
+          "title": "Foundations of Natural Law",
+          "summary": "Learners will understand the theory that morality is built into the structure of the world and accessible through human reason."
+        },
+        {
+          "id": "l04-doctrine-of-double-effect",
+          "title": "The Doctrine of Double Effect",
+          "summary": "Learners will understand the principle used to evaluate actions that have both a good and a harmful result."
+        },
+        {
+          "id": "l05-secular-and-sacred-intersections",
+          "title": "Secular and Sacred Intersections",
+          "summary": "Learners will understand how religious ethical frameworks interact with and influence secular moral discourse."
+        }
+      ]
+    },
+    {
+      "id": "m04-kantian-ethics-and-deontology",
+      "title": "Kantian Ethics and Deontology",
+      "summary": "Learners will understand the ethics of duty and the importance of acting according to universalizable principles.",
+      "lessons": [
+        {
+          "id": "l01-duty-and-the-good-will",
+          "title": "Duty and the Good Will",
+          "summary": "Learners will understand why Kant believes the moral worth of an action depends on the intention behind it."
+        },
+        {
+          "id": "l02-categorical-imperative",
+          "title": "The Categorical Imperative",
+          "summary": "Learners will understand the test of universalizability as a way to determine our moral obligations."
+        },
+        {
+          "id": "l03-respect-for-persons",
+          "title": "Respect for Persons",
+          "summary": "Learners will understand the requirement to treat humanity as an end in itself rather than a mere means to an end."
+        },
+        {
+          "id": "l04-autonomy-and-moral-agency",
+          "title": "Autonomy and Moral Agency",
+          "summary": "Learners will understand the role of self-governance and rational choice in establishing moral responsibility."
+        },
+        {
+          "id": "l05-criticisms-of-rigid-deontology",
+          "title": "Criticisms of Rigid Deontology",
+          "summary": "Learners will understand the common objections to Kantian ethics, including the problem of conflicting duties."
+        }
+      ]
+    },
+    {
+      "id": "m05-consequentialism-and-utilitarianism",
+      "title": "Consequentialism and Utilitarianism",
+      "summary": "Learners will understand the ethical framework that evaluates actions based on their ability to produce the best outcomes.",
+      "lessons": [
+        {
+          "id": "l01-principle-of-utility",
+          "title": "The Principle of Utility",
+          "summary": "Learners will understand the core utilitarian goal of maximizing happiness and minimizing suffering for the greatest number."
+        },
+        {
+          "id": "l02-bentham-and-quantitative-hedonism",
+          "title": "Bentham and Quantitative Hedonism",
+          "summary": "Learners will understand Jeremy Bentham's method for calculating the total pleasure and pain produced by an action."
+        },
+        {
+          "id": "l03-mill-and-higher-pleasures",
+          "title": "Mill and Higher Pleasures",
+          "summary": "Learners will understand John Stuart Mill's distinction between physical pleasures and more refined intellectual satisfactions."
+        },
+        {
+          "id": "l04-act-versus-rule-utilitarianism",
+          "title": "Act Versus Rule Utilitarianism",
+          "summary": "Learners will understand the difference between evaluating individual acts and evaluating general rules based on their consequences."
+        },
+        {
+          "id": "l05-demandingness-objection",
+          "title": "The Demandingness Objection",
+          "summary": "Learners will understand the critique that utilitarianism requires too much personal sacrifice for the sake of the global good."
+        }
+      ]
+    },
+    {
+      "id": "m06-virtue-ethics",
+      "title": "Virtue Ethics",
+      "summary": "Learners will understand the focus on character development and the pursuit of human flourishing.",
+      "lessons": [
+        {
+          "id": "l01-aristotle-and-eudaimonia",
+          "title": "Aristotle and Eudaimonia",
+          "summary": "Learners will understand the concept of flourishing as the ultimate goal of human life and moral practice."
+        },
+        {
+          "id": "l02-doctrine-of-the-mean",
+          "title": "The Doctrine of the Mean",
+          "summary": "Learners will understand how virtue is found in the balance between the extremes of excess and deficiency."
+        },
+        {
+          "id": "l03-developing-moral-character",
+          "title": "Developing Moral Character",
+          "summary": "Learners will understand the role of habituation and practice in acquiring the virtues necessary for a good life."
+        },
+        {
+          "id": "l04-practical-wisdom-and-phronesis",
+          "title": "Practical Wisdom and Phronesis",
+          "summary": "Learners will understand the importance of situational judgment in applying general virtues to complex real-world scenarios."
+        },
+        {
+          "id": "l05-modern-virtue-ethics",
+          "title": "Modern Virtue Ethics",
+          "summary": "Learners will understand the contemporary revival of character-based ethics as an alternative to duty and consequence-based theories."
+        }
+      ]
+    },
+    {
+      "id": "m07-contractualism-and-fairness",
+      "title": "Contractualism and Fairness",
+      "summary": "Learners will understand morality as a system of rules that rational individuals would agree to for mutual benefit.",
+      "lessons": [
+        {
+          "id": "l01-social-contract-tradition",
+          "title": "The Social Contract Tradition",
+          "summary": "Learners will understand the historical roots of the idea that moral rules arise from social cooperation."
+        },
+        {
+          "id": "l02-hobbes-and-the-state-of-nature",
+          "title": "Hobbes and the State of Nature",
+          "summary": "Learners will understand the argument that morality is a necessary tool for escaping a life of constant conflict."
+        },
+        {
+          "id": "l03-rawls-and-the-original-position",
+          "title": "Rawls and the Original Position",
+          "summary": "Learners will understand the thought experiment of designing a fair society from behind a veil of ignorance."
+        },
+        {
+          "id": "l04-scanlon-and-justifiable-rules",
+          "title": "Scanlon and Justifiable Rules",
+          "summary": "Learners will understand the view that morality consists of rules that no one could reasonably reject."
+        },
+        {
+          "id": "l05-critiques-of-contract-theory",
+          "title": "Critiques of Contract Theory",
+          "summary": "Learners will understand the limitations of contractualism regarding those who cannot participate in the bargain, such as animals."
+        }
+      ]
+    },
+    {
+      "id": "m08-applied-ethics-of-life",
+      "title": "Applied Ethics of Life",
+      "summary": "Learners will understand the primary moral arguments surrounding abortion and end-of-life care.",
+      "lessons": [
+        {
+          "id": "l01-moral-status-of-fetuses",
+          "title": "The Moral Status of Fetuses",
+          "summary": "Learners will understand the differing philosophical positions on when a developing human life acquires moral rights."
+        },
+        {
+          "id": "l02-bodily-autonomy-and-rights",
+          "title": "Bodily Autonomy and Rights",
+          "summary": "Learners will understand the arguments that prioritize a person's right to control their own body in the context of pregnancy."
+        },
+        {
+          "id": "l03-euthanasia-and-assisted-dying",
+          "title": "Euthanasia and Assisted Dying",
+          "summary": "Learners will understand the ethical distinctions between active intervention and the withdrawal of life-sustaining treatment."
+        },
+        {
+          "id": "l04-sanctity-of-life",
+          "title": "The Sanctity of Life",
+          "summary": "Learners will understand the view that human life has an intrinsic value that must be protected regardless of its quality."
+        },
+        {
+          "id": "l05-quality-of-life-assessments",
+          "title": "Quality of Life Assessments",
+          "summary": "Learners will understand how medical ethics balances the preservation of life with the prevention of suffering."
+        }
+      ]
+    },
+    {
+      "id": "m09-animals-and-the-environment",
+      "title": "Animals and the Environment",
+      "summary": "Learners will understand our moral obligations toward nonhuman beings and the natural world.",
+      "lessons": [
+        {
+          "id": "l01-moral-status-of-animals",
+          "title": "Moral Status of Animals",
+          "summary": "Learners will understand the arguments for including sentient animals within the circle of moral concern."
+        },
+        {
+          "id": "l02-speciesism-and-equal-consideration",
+          "title": "Speciesism and Equal Consideration",
+          "summary": "Learners will understand the critique of favoring human interests solely on the basis of species membership."
+        },
+        {
+          "id": "l03-anthropocentrism-versus-ecocentrism",
+          "title": "Anthropocentrism Versus Ecocentrism",
+          "summary": "Learners will understand the debate over whether nature has value in itself or only in its usefulness to humans."
+        },
+        {
+          "id": "l04-obligations-to-future-generations",
+          "title": "Obligations to Future Generations",
+          "summary": "Learners will understand the ethical challenges of accounting for the interests of people who do not yet exist."
+        },
+        {
+          "id": "l05-climate-change-and-responsibility",
+          "title": "Climate Change and Responsibility",
+          "summary": "Learners will understand the ethics of collective action and the distribution of burdens in addressing environmental harm."
+        }
+      ]
+    },
+    {
+      "id": "m10-justice-and-global-poverty",
+      "title": "Justice and Global Poverty",
+      "summary": "Learners will understand the ethical dimensions of wealth distribution, property rights, and international aid.",
+      "lessons": [
+        {
+          "id": "l01-theories-of-distributive-justice",
+          "title": "Theories of Distributive Justice",
+          "summary": "Learners will understand the different ways societies can fairly allocate resources and opportunities."
+        },
+        {
+          "id": "l02-libertarianism-and-property-rights",
+          "title": "Libertarianism and Property Rights",
+          "summary": "Learners will understand the emphasis on individual liberty and the right to the fruits of one's own labor."
+        },
+        {
+          "id": "l03-duty-to-aid",
+          "title": "The Duty to Aid",
+          "summary": "Learners will understand the moral arguments for why wealthy individuals and nations should assist those in extreme poverty."
+        },
+        {
+          "id": "l04-cosmopolitanism-versus-nationalism",
+          "title": "Cosmopolitanism Versus Nationalism",
+          "summary": "Learners will understand the debate over whether our moral duties are stronger toward our fellow citizens than toward strangers."
+        },
+        {
+          "id": "l05-structural-injustice-and-responsibility",
+          "title": "Structural Injustice and Responsibility",
+          "summary": "Learners will understand how to evaluate moral responsibility for harms caused by complex social and economic systems."
+        }
+      ]
+    },
+    {
+      "id": "m11-ethics-of-emerging-technology",
+      "title": "Ethics of Emerging Technology",
+      "summary": "Learners will understand the moral implications of privacy, automation, and human enhancement.",
+      "lessons": [
+        {
+          "id": "l01-privacy-in-the-digital-age",
+          "title": "Privacy in the Digital Age",
+          "summary": "Learners will understand the ethical importance of controlling personal information in an era of mass data collection."
+        },
+        {
+          "id": "l02-algorithmic-bias-and-fairness",
+          "title": "Algorithmic Bias and Fairness",
+          "summary": "Learners will understand how moral values are embedded in software and the risks of automated discrimination."
+        },
+        {
+          "id": "l03-responsibility-for-autonomous-systems",
+          "title": "Responsibility for Autonomous Systems",
+          "summary": "Learners will understand the challenge of assigning accountability when machines make decisions without direct human input."
+        },
+        {
+          "id": "l04-human-enhancement-and-bioethics",
+          "title": "Human Enhancement and Bioethics",
+          "summary": "Learners will understand the moral questions raised by technologies that aim to improve human physical or cognitive abilities."
+        },
+        {
+          "id": "l05-persuasive-technology-and-autonomy",
+          "title": "Persuasive Technology and Autonomy",
+          "summary": "Learners will understand the ethics of digital design intended to influence user behavior and its impact on free choice."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-in-moral-reasoning",
+      "title": "Capstone in Moral Reasoning",
+      "summary": "Learners will understand how to synthesize ethical theories to navigate complex real-world disagreements.",
+      "lessons": [
+        {
+          "id": "l01-identifying-moral-conflict",
+          "title": "Identifying Moral Conflict",
+          "summary": "Learners will understand how to recognize when a difficult case involves a clash between fundamental ethical values."
+        },
+        {
+          "id": "l02-applying-multiple-frameworks",
+          "title": "Applying Multiple Frameworks",
+          "summary": "Learners will understand how to use different ethical theories to gain a comprehensive view of a moral problem."
+        },
+        {
+          "id": "l03-art-of-moral-persuasion",
+          "title": "The Art of Moral Persuasion",
+          "summary": "Learners will understand how to communicate their ethical reasoning clearly while remaining open to counterarguments."
+        },
+        {
+          "id": "l04-navigating-deep-disagreement",
+          "title": "Navigating Deep Disagreement",
+          "summary": "Learners will understand strategies for maintaining civil discourse and mutual respect when moral worldviews collide."
+        },
+        {
+          "id": "l05-final-case-study-analysis",
+          "title": "Final Case Study Analysis",
+          "summary": "Learners will understand how to perform a complete ethical analysis of a complex, contemporary moral dilemma."
+        }
+      ]
+    }
+  ]
+}

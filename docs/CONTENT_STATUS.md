@@ -4,6 +4,44 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesa
 
 _Updated 2026-12-09 for v0.5.0. Sixteen subjects are available, 1,032 pages, every page recorded in Hadley and Trevor (the default and second voices, see docs/VOICE.md). John (Piper) is a legacy voice covering the first twelve subjects. Mathematics grew from 12 to 18 modules with 36 new pages (Haiku review pass, provenance records `expert_review`). Easton and Harper are installed and active in pipeline/voices.json but have no library recordings yet. The Hand-reviewed column for subjects before v0.5.0 is carried over from the 2026-11-30 table: its review log (build/logs/hand_reviewed.txt) is not in this workspace. Every written lesson has a review record in its subject's provenance.json; dates, method and results are in docs/EXPERT_REVIEW.md._
 
+## Planned subjects in progress (2026-12-10)
+
+All 28 planned subjects have a spec (`pipeline/subjects_planned.py`) and an outline (`content/<subject>/subject.json`, 12 modules each). They stay `planned` in the catalog and are not in the site build until every lesson is written, validated, reviewed and narrated (AGENTS.md). Written lessons are drafted by free models, then reviewed and revised by a second model; none of them has had expert or human review yet.
+
+| Subject | Modules | Lessons written | Hand-reviewed | Hadley | Trevor |
+|---|---|---|---|---|---|
+| Logic | 12 | 5/60 | 0 | 0 | 0 |
+| Artificial Intelligence | 12 | 5/60 | 0 | 0 | 0 |
+| Geology | 12 | 3/60 | 0 | 0 | 0 |
+| Environmental Science | 12 | 0/60 | 0 | 0 | 0 |
+| Medicine Basics | 12 | 0/59 | 0 | 0 | 0 |
+| Nutrition | 12 | 0/60 | 0 | 0 | 0 |
+| Public Health | 12 | 0/60 | 0 | 0 | 0 |
+| Sociology | 12 | 0/61 | 0 | 0 | 0 |
+| Political Science | 12 | 0/57 | 0 | 0 | 0 |
+| Law Basics | 12 | 0/60 | 0 | 0 | 0 |
+| Geography | 12 | 0/60 | 0 | 0 | 0 |
+| Linguistics | 12 | 0/59 | 0 | 0 | 0 |
+| Accounting | 12 | 0/60 | 0 | 0 | 0 |
+| Finance | 12 | 0/60 | 0 | 0 | 0 |
+| Business Management | 12 | 0/61 | 0 | 0 | 0 |
+| Ancient Civilizations | 12 | 0/60 | 0 | 0 | 0 |
+| Ethics | 12 | 0/60 | 0 | 0 | 0 |
+| Literature | 12 | 0/60 | 0 | 0 | 0 |
+| Art History | 12 | 0/59 | 0 | 0 | 0 |
+| Music Theory | 12 | 0/59 | 0 | 0 | 0 |
+| Rhetoric & Writing | 12 | 0/59 | 0 | 0 | 0 |
+| Latin | 12 | 0/60 | 0 | 0 | 0 |
+| Koine Greek | 12 | 0/60 | 0 | 0 | 0 |
+| Biblical Hebrew | 12 | 0/62 | 0 | 0 | 0 |
+| Christian Apologetics | 12 | 0/60 | 0 | 0 | 0 |
+| World Religions | 12 | 0/55 | 0 | 0 | 0 |
+| Engineering Basics | 12 | 0/60 | 0 | 0 | 0 |
+| Electronics | 12 | 0/60 | 0 | 0 | 0 |
+| **All 28** | 336 | 13/1671 | 0 | 0 | 0 |
+
+Run: `write_lessons.py` in the local mirror `build/work-content` (module-major order, resumable, quota waits up to 24 h). Push to the repo with `SM_WORK_CONTENT=<mirror> python3 pipeline/sync_content.py push <subject ids>`.
+
 <!-- STATUS-TABLE -->
 | Subject | Modules | Lessons written | With audio | Hadley | Trevor | Easton | Harper | John | Audio minutes | Hand-reviewed | Draft models |
 |---|---|---|---|---|---|---|---|---|---|---|---|

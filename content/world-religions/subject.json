@@ -1,0 +1,369 @@
+{
+  "id": "world-religions",
+  "title": "World Religions",
+  "tagline": "The beliefs, practices and histories of the world's major religions.",
+  "description": "A respectful survey of the world's major religious traditions and some of the smaller ones. Each is described in its own terms, with its texts, practices, history and internal diversity.",
+  "category": "Theology & Religion",
+  "color": "#7a6a2a",
+  "modules": [
+    {
+      "id": "m01-defining-and-studying-religion",
+      "title": "Defining and Studying Religion",
+      "summary": "Learners will understand the core academic approaches to defining religion, analyzing its components, and studying diverse traditions objectively.",
+      "lessons": [
+        {
+          "id": "l01-academic-approaches-to-defining-religion",
+          "title": "Academic Approaches to Defining Religion",
+          "summary": "Learners will understand how scholars define religion through functional, substantive, and family-resemblance lenses."
+        },
+        {
+          "id": "l02-beliefs-rituals-and-community-structure",
+          "title": "Beliefs, Rituals, and Community Structure",
+          "summary": "Learners will understand how religious traditions balance internal doctrines, ritual actions, and social organization."
+        },
+        {
+          "id": "l03-sacred-texts-and-oral-traditions",
+          "title": "Sacred Texts and Oral Traditions",
+          "summary": "Learners will understand how religious knowledge is preserved, transmitted, and interpreted through written and spoken media."
+        },
+        {
+          "id": "l04-methodologies-for-respectful-religious",
+          "title": "Methodologies for Respectful Religious Studies",
+          "summary": "Learners will understand how to apply empathetic, non-evaluative methods when analyzing religions in their own terms."
+        }
+      ]
+    },
+    {
+      "id": "m02-foundations-of-hinduism",
+      "title": "Foundations of Hinduism",
+      "summary": "Learners will understand the historical development, foundational texts, core philosophical concepts, and major traditions of Hinduism.",
+      "lessons": [
+        {
+          "id": "l01-vedas-and-early-vedic-rituals",
+          "title": "The Vedas and Early Vedic Rituals",
+          "summary": "Learners will understand the structure of the ancient Vedas and the central role of sacrificial ritual in early Indian tradition."
+        },
+        {
+          "id": "l02-philosophical-insights-of-the-upanishads",
+          "title": "Philosophical Insights of the Upanishads",
+          "summary": "Learners will understand the shift toward internal contemplation and the concepts of Brahman and Atman in the Upanishads."
+        },
+        {
+          "id": "l03-understanding-karma-dharma-and-moksha",
+          "title": "Understanding Karma, Dharma, and Moksha",
+          "summary": "Learners will understand how moral duty, cosmic action, and liberation shape the Hindu spiritual worldview."
+        },
+        {
+          "id": "l04-paths-of-devotion-in-bhakti-traditions",
+          "title": "Paths of Devotion in Bhakti Traditions",
+          "summary": "Learners will understand how emotional, personal devotion to deities transformed Hindu practice and poetry."
+        },
+        {
+          "id": "l05-major-denominations-of-modern-hinduism",
+          "title": "Major Denominations of Modern Hinduism",
+          "summary": "Learners will understand the distinct belief systems and practices of Vaishnavism, Shaivism, Shaktism, and Smartism."
+        }
+      ]
+    },
+    {
+      "id": "m03-buddhist-core-and-traditions",
+      "title": "Buddhist Core and Traditions",
+      "summary": "Learners will understand the foundational doctrines of Buddhism and how distinct traditions developed across Asia.",
+      "lessons": [
+        {
+          "id": "l01-life-of-the-buddha-and-awakening",
+          "title": "The Life of the Buddha and Awakening",
+          "summary": "Learners will understand the traditional narrative of Siddhartha Gautama's search for enlightenment and initial teaching."
+        },
+        {
+          "id": "l02-four-noble-truths-explained",
+          "title": "The Four Noble Truths Explained",
+          "summary": "Learners will understand the core Buddhist diagnosis of suffering, its origin, its cessation, and the path forward."
+        },
+        {
+          "id": "l03-walking-the-eightfold-path",
+          "title": "Walking the Eightfold Path",
+          "summary": "Learners will understand the practical components of wisdom, ethical conduct, and mental discipline in Buddhist practice."
+        },
+        {
+          "id": "l04-theravada-and-monastic-traditions",
+          "title": "Theravada and Monastic Traditions",
+          "summary": "Learners will understand the preserved teachings, scriptural focus, and monastic emphasis of Theravada Buddhism."
+        },
+        {
+          "id": "l05-mahayana-philosophy-and-the-bodhisattva",
+          "title": "Mahayana Philosophy and the Bodhisattva Ideal",
+          "summary": "Learners will understand how Mahayana introduced expanded scriptures, emptiness philosophy, and the ideal of universal liberation."
+        },
+        {
+          "id": "l06-vajrayana-rituals-and-esoteric-practice",
+          "title": "Vajrayana Rituals and Esoteric Practice",
+          "summary": "Learners will understand the distinctive ritual techniques, tantric practices, and lineages of Vajrayana Buddhism."
+        }
+      ]
+    },
+    {
+      "id": "m04-sacred-history-and-practices-of-judaism",
+      "title": "Sacred History and Practices of Judaism",
+      "summary": "Learners will understand the historical development, textual tradition, ritual cycles, and modern diversity of Jewish life.",
+      "lessons": [
+        {
+          "id": "l01-concept-of-covenant-in-hebrew-scripture",
+          "title": "The Concept of Covenant in Hebrew Scripture",
+          "summary": "Learners will understand how the biblical idea of covenant established a reciprocal relationship between God and the Jewish people."
+        },
+        {
+          "id": "l02-torah-talmud-and-rabbinic-interpretation",
+          "title": "Torah, Talmud, and Rabbinic Interpretation",
+          "summary": "Learners will understand how oral law and rabbinic debate expanded written scriptural command into lived practice."
+        },
+        {
+          "id": "l03-weekly-sabbath-and-sacred-calendar",
+          "title": "Weekly Sabbath and Sacred Calendar Observances",
+          "summary": "Learners will understand the cyclical rhythm of Jewish ritual life through Shabbat and major annual holidays."
+        },
+        {
+          "id": "l04-jewish-diaspora-and-historical-dispersion",
+          "title": "Jewish Diaspora and Historical Dispersion",
+          "summary": "Learners will understand how global displacement shaped diverse Jewish cultural streams, including Ashkenazi and Sephardic traditions."
+        },
+        {
+          "id": "l05-modern-movements-from-orthodox-to-reform",
+          "title": "Modern Movements from Orthodox to Reform",
+          "summary": "Learners will understand the distinct theological and practical approaches of contemporary Jewish movements."
+        }
+      ]
+    },
+    {
+      "id": "m05-core-beliefs-and-history-of-christianity",
+      "title": "Core Beliefs and History of Christianity",
+      "summary": "Learners will understand the origin, foundational doctrines, scriptural canon, and main institutional branches of Christianity.",
+      "lessons": [
+        {
+          "id": "l01-historical-context-of-jesus-of-nazareth",
+          "title": "Historical Context of Jesus of Nazareth",
+          "summary": "Learners will understand the first-century Judean background in which Jesus lived, taught, and gathered followers."
+        },
+        {
+          "id": "l02-creation-of-the-christian-bible-and-canon",
+          "title": "Creation of the Christian Bible and Canon",
+          "summary": "Learners will understand how the early Church selected and authorized the Old and New Testaments as sacred scripture."
+        },
+        {
+          "id": "l03-core-doctrines-of-trinity-and-incarnation",
+          "title": "Core Doctrines of Trinity and Incarnation",
+          "summary": "Learners will understand how classical Christian theology articulates the nature of God, Jesus Christ, and salvation."
+        },
+        {
+          "id": "l04-eastern-orthodox-theology-and-worship",
+          "title": "Eastern Orthodox Theology and Worship",
+          "summary": "Learners will understand the liturgical traditions, mystical theology, and governance structure of Eastern Orthodoxy."
+        },
+        {
+          "id": "l05-western-catholic-and-protestant-traditions",
+          "title": "Western Catholic and Protestant Traditions",
+          "summary": "Learners will understand the historic rift between Roman Catholicism and Protestant denominations regarding authority and grace."
+        }
+      ]
+    },
+    {
+      "id": "m06-islamic-faith-and-life",
+      "title": "Islamic Faith and Life",
+      "summary": "Learners will understand the textual origin, central pillars, internal divisions, and ethical frameworks of Islam.",
+      "lessons": [
+        {
+          "id": "l01-revelation-and-structure-of-the-quran",
+          "title": "Revelation and Structure of the Quran",
+          "summary": "Learners will understand the transmission of the Quran to the Prophet Muhammad and its textual organization."
+        },
+        {
+          "id": "l02-practice-of-the-five-pillars-of-islam",
+          "title": "Practice of the Five Pillars of Islam",
+          "summary": "Learners will understand the fundamental obligations that shape daily devotion and community identity for Muslims."
+        },
+        {
+          "id": "l03-origins-of-sunni-and-shia-denominations",
+          "title": "Origins of Sunni and Shia Denominations",
+          "summary": "Learners will understand the historical succession debate that led to distinct Sunni and Shia theological identities."
+        },
+        {
+          "id": "l04-sharia-law-and-ethical-frameworks",
+          "title": "Sharia Law and Ethical Frameworks",
+          "summary": "Learners will understand how jurisprudence and jurisprudence sources guide Islamic morality, legal reasoning, and daily conduct."
+        },
+        {
+          "id": "l05-sufism-and-mystical-dimensions-of-islam",
+          "title": "Sufism and Mystical Dimensions of Islam",
+          "summary": "Learners will understand how Sufi practitioners cultivate direct interior experience of God through poetry and ritual."
+        }
+      ]
+    },
+    {
+      "id": "m07-foundations-of-sikhism",
+      "title": "Foundations of Sikhism",
+      "summary": "Learners will understand the history, divine lineage, primary scripture, and communal values of the Sikh tradition.",
+      "lessons": [
+        {
+          "id": "l01-life-and-teachings-of-guru-nanak",
+          "title": "Life and Teachings of Guru Nanak",
+          "summary": "Learners will understand Guru Nanak's vision of divine unity, social equality, and rejection of caste barriers."
+        },
+        {
+          "id": "l02-lineage-of-ten-human-gurus",
+          "title": "The Lineage of Ten Human Gurus",
+          "summary": "Learners will understand how the succession of ten human Gurus shaped early Sikh history and community structures."
+        },
+        {
+          "id": "l03-authority-of-the-guru-granth-sahib",
+          "title": "Authority of the Guru Granth Sahib",
+          "summary": "Learners will understand why the eternal scriptural Guru holds supreme spiritual authority in Sikhism."
+        },
+        {
+          "id": "l04-khalsa-and-the-five-ks",
+          "title": "The Khalsa and the Five Ks",
+          "summary": "Learners will understand the establishment of the Khalsa order and the symbolic meaning of its five physical markers."
+        },
+        {
+          "id": "l05-community-practice-and-the-langar",
+          "title": "Community Practice and the Langar",
+          "summary": "Learners will understand how worship in the Gurdwara and the free community meal express radical hospitality and service."
+        }
+      ]
+    },
+    {
+      "id": "m08-chinese-religious-traditions",
+      "title": "Chinese Religious Traditions",
+      "summary": "Learners will understand Confucianism, Daoism, and ancestor veneration as distinct yet deeply integrated Chinese worldviews.",
+      "lessons": [
+        {
+          "id": "l01-ancestor-veneration-and-traditional",
+          "title": "Ancestor Veneration and Traditional Cosmology",
+          "summary": "Learners will understand the foundational concepts of qi, yin and yang, and honor paid to ancestral spirits."
+        },
+        {
+          "id": "l02-confucian-ethics-and-social-harmony",
+          "title": "Confucian Ethics and Social Harmony",
+          "summary": "Learners will understand how Confucius emphasized filial piety, ritual propriety, and moral leadership to cultivate order."
+        },
+        {
+          "id": "l03-daoist-philosophy-and-living-in-flow",
+          "title": "Daoist Philosophy and Living in Flow",
+          "summary": "Learners will understand Laozi's concepts of the Dao, natural non-action, and harmony with the cosmic order."
+        },
+        {
+          "id": "l04-syncretic-harmony-of-three-teachings",
+          "title": "The Syncretic Harmony of Three Teachings",
+          "summary": "Learners will understand how Confucianism, Daoism, and Buddhism mutually influenced and coexisted in Chinese culture."
+        }
+      ]
+    },
+    {
+      "id": "m09-indigenous-sacred-traditions",
+      "title": "Indigenous Sacred Traditions",
+      "summary": "Learners will understand the diversity, oral preservation, and land-centered spiritualities of global Indigenous communities.",
+      "lessons": [
+        {
+          "id": "l01-diversity-of-indigenous-worldviews",
+          "title": "Diversity of Indigenous Worldviews",
+          "summary": "Learners will understand the distinct features and vast geographic diversity of Indigenous spiritual traditions."
+        },
+        {
+          "id": "l02-oral-traditions-and-sacred-storytelling",
+          "title": "Oral Traditions and Sacred Storytelling",
+          "summary": "Learners will understand how sacred memory, law, and history are preserved through spoken narratives and art."
+        },
+        {
+          "id": "l03-sacred-land-and-reciprocal-environmental",
+          "title": "Sacred Land and Reciprocal Environmental Ethics",
+          "summary": "Learners will understand how Indigenous spiritualities view the natural world as living and interconnected."
+        },
+        {
+          "id": "l04-rituals-of-renewal-and-community-belonging",
+          "title": "Rituals of Renewal and Community Belonging",
+          "summary": "Learners will understand the role of communal ceremonies in maintaining social balance and sacred order."
+        }
+      ]
+    },
+    {
+      "id": "m10-secular-worldviews-and-new-religious",
+      "title": "Secular Worldviews and New Religious Movements",
+      "summary": "Learners will understand non-religious perspectives, contemporary secularization, and modern emerging religious expressions.",
+      "lessons": [
+        {
+          "id": "l01-history-of-secularism-and-humanism",
+          "title": "The History of Secularism and Humanism",
+          "summary": "Learners will understand how Enlightenment philosophy shaped modern secular governance and non-religious ethical systems."
+        },
+        {
+          "id": "l02-agnosticism-atheism-and-non-affiliation",
+          "title": "Agnosticism, Atheism, and Non-Affiliation",
+          "summary": "Learners will understand the spectrum of non-belief and the growing global demographic of religiously unaffiliated people."
+        },
+        {
+          "id": "l03-emergence-of-new-religious-movements",
+          "title": "Emergence of New Religious Movements",
+          "summary": "Learners will understand the sociological factors that give rise to modern religions and alternative spiritual groups."
+        },
+        {
+          "id": "l04-modern-spiritualities-and-individual-seeking",
+          "title": "Modern Spiritualities and Individual Seeking",
+          "summary": "Learners will understand how contemporary individuals construct custom spiritual practices outside traditional institutions."
+        }
+      ]
+    },
+    {
+      "id": "m11-religion-and-society",
+      "title": "Religion and Society",
+      "summary": "Learners will understand how religious beliefs interact with law, politics, gender roles, and artistic expression globally.",
+      "lessons": [
+        {
+          "id": "l01-religious-freedom-law-and-governance",
+          "title": "Religious Freedom, Law, and Governance",
+          "summary": "Learners will understand how states balance religious liberty, legal regulation, and church-state separation."
+        },
+        {
+          "id": "l02-intersection-of-religion-and-political-power",
+          "title": "Intersection of Religion and Political Power",
+          "summary": "Learners will understand how religious movements influence, challenge, or align with political authority and social movements."
+        },
+        {
+          "id": "l03-gender-roles-and-feminist-religious-critique",
+          "title": "Gender Roles and Feminist Religious Critique",
+          "summary": "Learners will understand how patriarchal traditions and feminist reformations shape women's status across world religions."
+        },
+        {
+          "id": "l04-sacred-art-architecture-and-expressions",
+          "title": "Sacred Art, Architecture, and Expressions",
+          "summary": "Learners will understand how material culture, music, and sacred spaces communicate theology and community identity."
+        }
+      ]
+    },
+    {
+      "id": "m12-comparative-religion-and-global-dialogue",
+      "title": "Comparative Religion and Global Dialogue",
+      "summary": "Learners will understand how to compare traditions responsibly, recognizing common human questions and irreconcilable differences.",
+      "lessons": [
+        {
+          "id": "l01-principles-of-fair-comparative-study",
+          "title": "Principles of Fair Comparative Study",
+          "summary": "Learners will understand how to avoid reductionism and biased categories when comparing different faiths."
+        },
+        {
+          "id": "l02-universal-themes-across-sacred-traditions",
+          "title": "Universal Themes Across Sacred Traditions",
+          "summary": "Learners will understand shared concerns across religions, such as ethics, ultimate reality, and human mortality."
+        },
+        {
+          "id": "l03-key-differences-and-unbridgeable-divergences",
+          "title": "Key Differences and Unbridgeable Divergences",
+          "summary": "Learners will understand fundamental theological disagreement regarding salvation, divinity, and human nature."
+        },
+        {
+          "id": "l04-history-and-future-of-interfaith-dialogue",
+          "title": "History and Future of Interfaith Dialogue",
+          "summary": "Learners will understand the formal initiatives and practical challenges of building mutual understanding between traditions."
+        }
+      ]
+    }
+  ]
+}

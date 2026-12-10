@@ -1,0 +1,404 @@
+{
+  "id": "biblical-hebrew",
+  "title": "Biblical Hebrew",
+  "tagline": "The language of the Hebrew Bible, from alphabet to reading.",
+  "description": "An introduction to the Hebrew of the Hebrew Bible. It covers the consonants and vowels, nouns, verbs and their stems, and reading from public-domain texts.",
+  "category": "Languages",
+  "color": "#4f6f2a",
+  "modules": [
+    {
+      "id": "m01-consonants-and-transliteration",
+      "title": "The Consonants and Transliteration",
+      "summary": "Learners will understand how to recognize, pronounce, and transliterate the twenty-two Hebrew consonants in transliterated form.",
+      "lessons": [
+        {
+          "id": "l01-aleph-bet-structure-and-sound-system",
+          "title": "The Aleph-Bet Structure and Sound System",
+          "summary": "Learners will understand the phonetic organization and basic sound classifications of the Hebrew consonant system."
+        },
+        {
+          "id": "l02-guttural-consonants",
+          "title": "The Guttural Consonants",
+          "summary": "Learners will understand the unique phonetic behavior and grammatical restrictions of the five guttural letters."
+        },
+        {
+          "id": "l03-begad-kepat-letters-and-dagesh-lene",
+          "title": "The BeGaD KePaT Letters and Dagesh Lene",
+          "summary": "Learners will understand how the insertion of a dagesh lene alters the pronunciation of six specific consonants."
+        },
+        {
+          "id": "l04-final-form-consonants-and-similar-letters",
+          "title": "Final Form Consonants and Similar Letters",
+          "summary": "Learners will understand how to distinguish look-alike consonants and identify the five letters that change shape at word endings."
+        },
+        {
+          "id": "l05-standardized-transliteration-conventions",
+          "title": "Standardized Transliteration Conventions",
+          "summary": "Learners will understand how academic systems map Hebrew consonants onto Latin characters for clear pronunciation."
+        }
+      ]
+    },
+    {
+      "id": "m02-vowels-pointing-and-syllabification",
+      "title": "Vowels, Pointing, and Syllabification",
+      "summary": "Learners will understand how the Masoretic vowel system works and how to divide words into proper spoken syllables.",
+      "lessons": [
+        {
+          "id": "l01-masoretic-pointing-system",
+          "title": "The Masoretic Pointing System",
+          "summary": "Learners will understand the historical development and basic visual signs of the Niqqud vowel system."
+        },
+        {
+          "id": "l02-long-and-short-vowel-classes",
+          "title": "Long and Short Vowel Classes",
+          "summary": "Learners will understand the distinction between long, short, and reduced vowel categories in spoken Hebrew."
+        },
+        {
+          "id": "l03-matres-lectionis-consonantal-vowels",
+          "title": "Matres Lectionis Consonantal Vowels",
+          "summary": "Learners will understand how certain consonants function as vowel indicators in written Hebrew words."
+        },
+        {
+          "id": "l04-open-and-closed-syllables",
+          "title": "Open and Closed Syllables",
+          "summary": "Learners will understand the structural rules governing open and closed syllables in Hebrew word formation."
+        },
+        {
+          "id": "l05-vocal-and-silent-shewa",
+          "title": "The Vocal and Silent Shewa",
+          "summary": "Learners will understand how to differentiate between a silent syllable breaker and a vocal quick vowel sign."
+        },
+        {
+          "id": "l06-word-stress-and-accentuation-patterns",
+          "title": "Word Stress and Accentuation Patterns",
+          "summary": "Learners will understand default word stress patterns and how primary accents influence vowel length."
+        }
+      ]
+    },
+    {
+      "id": "m03-nouns-gender-number-and-articles",
+      "title": "Nouns, Gender, Number, and Articles",
+      "summary": "Learners will understand how Hebrew nouns express gender, number, and definiteness through affixes and prefixes.",
+      "lessons": [
+        {
+          "id": "l01-masculine-and-feminine-noun-patterns",
+          "title": "Masculine and Feminine Noun Patterns",
+          "summary": "Learners will understand standard lexical endings that identify masculine and feminine nouns."
+        },
+        {
+          "id": "l02-singular-plural-and-dual-forms",
+          "title": "Singular, Plural, and Dual Forms",
+          "summary": "Learners will understand how noun stems inflect to express singular, plural, and natural pair dual quantities."
+        },
+        {
+          "id": "l03-definite-article-and-dagesh-forte",
+          "title": "The Definite Article and Dagesh Forte",
+          "summary": "Learners will understand how the prefixed article attaches to words and doubles the initial consonant."
+        },
+        {
+          "id": "l04-irregular-and-segholate-noun-formations",
+          "title": "Irregular and Segholate Noun Formations",
+          "summary": "Learners will understand sound changes in common irregular nouns and accent-shifting segholate patterns."
+        },
+        {
+          "id": "l05-conjunction-waw-prefixed-to-nouns",
+          "title": "The Conjunction Waw Prefixed to Nouns",
+          "summary": "Learners will understand how the conjunction meaning and changes its vowel sound depending on initial consonants."
+        }
+      ]
+    },
+    {
+      "id": "m04-adjectives-and-noun-phrases",
+      "title": "Adjectives and Noun Phrases",
+      "summary": "Learners will understand how adjectives function in descriptive, predicate, and independent noun roles within phrases.",
+      "lessons": [
+        {
+          "id": "l01-attributive-adjectives-and-definiteness",
+          "title": "Attributive Adjectives and Definiteness Agreement",
+          "summary": "Learners will understand how attributive adjectives match their governing nouns in gender, number, and definiteness."
+        },
+        {
+          "id": "l02-predicate-adjectives-and-implied-verbs",
+          "title": "Predicate Adjectives and Implied Verbs",
+          "summary": "Learners will understand how predicate adjectives form complete verbless clauses while agreeing in gender and number."
+        },
+        {
+          "id": "l03-substantive-adjectives-as-nouns",
+          "title": "Substantive Adjectives as Nouns",
+          "summary": "Learners will understand how an independent adjective functions as a noun within a sentence."
+        },
+        {
+          "id": "l04-demonstrative-pronouns-and-adjectives",
+          "title": "Demonstrative Pronouns and Adjectives",
+          "summary": "Learners will understand how words like this and that operate in both demonstrative noun and modifier roles."
+        },
+        {
+          "id": "l05-comparative-and-superlative-formations",
+          "title": "Comparative and Superlative Formations",
+          "summary": "Learners will understand how biblical Hebrew uses prepositions and context to express comparative degrees."
+        }
+      ]
+    },
+    {
+      "id": "m05-qal-stem-perfect-and-imperfect",
+      "title": "The Qal Stem Perfect and Imperfect",
+      "summary": "Learners will understand the core Qal verbal stem, contrasting completed perfect aspect with incomplete imperfect aspect.",
+      "lessons": [
+        {
+          "id": "l01-triliteral-roots-and-verbal-stems",
+          "title": "Triliteral Roots and Verbal Stems",
+          "summary": "Learners will understand the three-consonant root system that forms the foundation of all Hebrew verbs."
+        },
+        {
+          "id": "l02-qal-perfect-conjugation",
+          "title": "The Qal Perfect Conjugation",
+          "summary": "Learners will understand how suffix conjugations denote completed action in the Qal simple active stem."
+        },
+        {
+          "id": "l03-qal-imperfect-conjugation",
+          "title": "The Qal Imperfect Conjugation",
+          "summary": "Learners will understand how prefix conjugations signal uncompleted, ongoing, or future action in Qal."
+        },
+        {
+          "id": "l04-imperative-and-volitional-forms",
+          "title": "Imperative and Volitional Forms",
+          "summary": "Learners will understand command forms, jussives, and cohortatives derived from the imperfect verb stem."
+        },
+        {
+          "id": "l05-infinitive-absolute-and-construct",
+          "title": "Infinitive Absolute and Construct",
+          "summary": "Learners will understand how non-finite verbal nouns function as verbal complements or emphatic modifiers."
+        }
+      ]
+    },
+    {
+      "id": "m06-derived-verbal-stems-overview",
+      "title": "Derived Verbal Stems Overview",
+      "summary": "Learners will understand how modifying the root structure creates derived verbal stems with passive, intensive, or causative meanings.",
+      "lessons": [
+        {
+          "id": "l01-passive-niphal-stem",
+          "title": "The Passive Niphal Stem",
+          "summary": "Learners will understand how the Niphal stem expresses passive voice or reflexive action relative to Qal."
+        },
+        {
+          "id": "l02-intensive-active-piel-stem",
+          "title": "The Intensive Active Piel Stem",
+          "summary": "Learners will understand how doubling the middle root consonant creates intensive or causative active meanings in Piel."
+        },
+        {
+          "id": "l03-intensive-passive-pual-stem",
+          "title": "The Intensive Passive Pual Stem",
+          "summary": "Learners will understand how internal vowel changes mark the passive counterpart to the intensive Piel stem."
+        },
+        {
+          "id": "l04-causative-active-hiphil-stem",
+          "title": "The Causative Active Hiphil Stem",
+          "summary": "Learners will understand how a prefixed letter forms causative active action across perfect and imperfect tenses."
+        },
+        {
+          "id": "l05-causative-passive-hophal-stem",
+          "title": "The Causative Passive Hophal Stem",
+          "summary": "Learners will understand how the Hophal stem signals that the subject receives a caused action."
+        },
+        {
+          "id": "l06-reflexive-hitpael-stem",
+          "title": "The Reflexive Hitpael Stem",
+          "summary": "Learners will understand how prefixed markers and middle consonant doubling express intensive reflexive action."
+        }
+      ]
+    },
+    {
+      "id": "m07-pronouns-and-pronominal-suffixes",
+      "title": "Pronouns and Pronominal Suffixes",
+      "summary": "Learners will understand independent pronouns and how possessive and object suffixes attach directly to nouns, verbs, and prepositions.",
+      "lessons": [
+        {
+          "id": "l01-independent-personal-pronouns",
+          "title": "Independent Personal Pronouns",
+          "summary": "Learners will understand the forms and subject roles of standalone personal pronouns like I, you, and he."
+        },
+        {
+          "id": "l02-pronominal-suffixes-on-singular-nouns",
+          "title": "Pronominal Suffixes on Singular Nouns",
+          "summary": "Learners will understand how attached possessive endings express ownership on singular nouns."
+        },
+        {
+          "id": "l03-pronominal-suffixes-on-plural-nouns",
+          "title": "Pronominal Suffixes on Plural Nouns",
+          "summary": "Learners will understand how modified suffix forms attach to plural nouns to indicate possession."
+        },
+        {
+          "id": "l04-direct-object-suffixes-on-verbs",
+          "title": "Direct Object Suffixes on Verbs",
+          "summary": "Learners will understand how object pronouns attach directly to the end of conjugated verb forms."
+        },
+        {
+          "id": "l05-pronominal-suffixes-on-prepositions",
+          "title": "Pronominal Suffixes on Prepositions",
+          "summary": "Learners will understand how common prepositions combine with suffixes to express direct personal relationships."
+        }
+      ]
+    },
+    {
+      "id": "m08-prepositions-and-the-construct-chain",
+      "title": "Prepositions and the Construct Chain",
+      "summary": "Learners will understand how prepositional relationships and possessive noun chains express close grammatical dependencies.",
+      "lessons": [
+        {
+          "id": "l01-inseparable-and-independent-prepositions",
+          "title": "Inseparable and Independent Prepositions",
+          "summary": "Learners will understand how single-letter prepositions attach directly to words versus standalone prepositional phrases."
+        },
+        {
+          "id": "l02-absolute-and-construct-states",
+          "title": "The Absolute and Construct States",
+          "summary": "Learners will understand how a noun alters its vowel structure when bound to a following governing noun."
+        },
+        {
+          "id": "l03-vowel-reduction-in-construct-chains",
+          "title": "Vowel Reduction in Construct Chains",
+          "summary": "Learners will understand phonetic contraction patterns that occur when nouns link together in sequence."
+        },
+        {
+          "id": "l04-definiteness-rules-in-construct-relationship",
+          "title": "Definiteness Rules in Construct Relationship",
+          "summary": "Learners will understand how the definiteness of the final noun determines the definiteness of the entire construct phrase."
+        },
+        {
+          "id": "l05-complex-multi-noun-construct-chains",
+          "title": "Complex Multi-Noun Construct Chains",
+          "summary": "Learners will understand how three or more nouns chain together to express compound relationships."
+        }
+      ]
+    },
+    {
+      "id": "m09-waw-consecutive-and-narrative-time",
+      "title": "The Waw-Consecutive and Narrative Time",
+      "summary": "Learners will understand how the inverted verbal construction drives narrative progression in classical Biblical Hebrew prose.",
+      "lessons": [
+        {
+          "id": "l01-mechanics-of-waw-consecutive-imperfect",
+          "title": "The Mechanics of Waw-Consecutive Imperfect",
+          "summary": "Learners will understand how prefixing a modified waw converts an imperfect form into a sequential past narrative verb."
+        },
+        {
+          "id": "l02-mechanics-of-waw-consecutive-perfect",
+          "title": "The Mechanics of Waw-Consecutive Perfect",
+          "summary": "Learners will understand how prefixing a waw to a perfect verb converts its aspect to a future or habitual sequence."
+        },
+        {
+          "id": "l03-past-narrative-progression-in-historical",
+          "title": "Past Narrative Progression in Historical Texts",
+          "summary": "Learners will understand how Hebrew prose chains sequential events using consecutive verb forms."
+        },
+        {
+          "id": "l04-disjunctive-waw-and-non-sequential-action",
+          "title": "Disjunctive Waw and Non-Sequential Action",
+          "summary": "Learners will understand how non-consecutive waw structures introduce background information, contrasts, or parenthetical notes."
+        },
+        {
+          "id": "l05-distinguishing-conjunctions-from-sequential",
+          "title": "Distinguishing Conjunctions from Sequential Indicators",
+          "summary": "Learners will understand contextual and vocal clues that separate simple conjunctions from aspect-shifting consecutive markers."
+        }
+      ]
+    },
+    {
+      "id": "m10-clause-types-and-word-order",
+      "title": "Clause Types and Word Order",
+      "summary": "Learners will understand how word order, sentence structure, and particle placements shape meaning in prose and poetry.",
+      "lessons": [
+        {
+          "id": "l01-standard-verb-subject-object-word-order",
+          "title": "Standard Verb-Subject-Object Word Order",
+          "summary": "Learners will understand the default word order of active Hebrew verbal clauses."
+        },
+        {
+          "id": "l02-nominal-and-verbless-clauses",
+          "title": "Nominal and Verbless Clauses",
+          "summary": "Learners will understand how sentences without explicit verbs link subjects to predicates through alignment."
+        },
+        {
+          "id": "l03-fronting-and-topicalization-for-emphasis",
+          "title": "Fronting and Topicalization for Emphasis",
+          "summary": "Learners will understand how shifting a noun to the front of a sentence signals focus or contrast."
+        },
+        {
+          "id": "l04-relative-clauses-and-particle-markers",
+          "title": "Relative Clauses and Particle Markers",
+          "summary": "Learners will understand how relative pronouns and direct object markers establish relationships between clauses."
+        },
+        {
+          "id": "l05-negation-particles-and-conditional",
+          "title": "Negation Particles and Conditional Statements",
+          "summary": "Learners will understand how negative words and conditional particles alter clause semantics."
+        }
+      ]
+    },
+    {
+      "id": "m11-reading-genesis-one-in-transliteration",
+      "title": "Reading Genesis One in Transliteration",
+      "summary": "Learners will understand how to apply grammatical rules to read and analyze selected verses from Genesis chapter one.",
+      "lessons": [
+        {
+          "id": "l01-genesis-one-verses-one-to-two-syntax",
+          "title": "Genesis One Verses One to Two Syntax",
+          "summary": "Learners will understand the grammatical parsing and transliterated reading of the opening creation verses."
+        },
+        {
+          "id": "l02-creation-refrains-and-command-verbs",
+          "title": "Creation Refrains and Command Verbs",
+          "summary": "Learners will understand how volitional verbs and jussive commands function in the repeated creation refrains."
+        },
+        {
+          "id": "l03-naming-and-separation-clause-formations",
+          "title": "Naming and Separation Clause Formations",
+          "summary": "Learners will understand the construct chains and prepositional phrases used in naming and dividing elements."
+        },
+        {
+          "id": "l04-sequential-narrative-verbs-in-creation-days",
+          "title": "Sequential Narrative Verbs in Creation Days",
+          "summary": "Learners will understand the flow of waw-consecutive verbs tracking the progression of creation days."
+        },
+        {
+          "id": "l05-comparing-literal-and-literary-translations",
+          "title": "Comparing Literal and Literary Translations",
+          "summary": "Learners will understand how public-domain translations represent structural features of the underlying Hebrew text."
+        }
+      ]
+    },
+    {
+      "id": "m12-grammar-lexicons-and-reference-tools",
+      "title": "Grammar, Lexicons, and Reference Tools",
+      "summary": "Learners will understand how to use scholarly tools responsibly to continue analyzing biblical Hebrew texts independently.",
+      "lessons": [
+        {
+          "id": "l01-navigating-root-based-hebrew-lexicons",
+          "title": "Navigating Root-Based Hebrew Lexicons",
+          "summary": "Learners will understand how to look up words by their three-consonant roots in standard reference lexicons."
+        },
+        {
+          "id": "l02-parsing-weak-root-variations-responsibly",
+          "title": "Parsing Weak Root Variations Responsibly",
+          "summary": "Learners will understand how missing or weak consonants affect root identification in reference tools."
+        },
+        {
+          "id": "l03-utilizing-grammatical-paradigms",
+          "title": "Utilizing Grammatical Paradigms and Reference Grammars",
+          "summary": "Learners will understand how to navigate advanced reference grammars to clarify rare syntactical forms."
+        },
+        {
+          "id": "l04-evaluating-scholarly-interpretations",
+          "title": "Evaluating Scholarly Interpretations Neutrally",
+          "summary": "Learners will understand how to evaluate differing grammatical theories while respecting diverse traditions."
+        },
+        {
+          "id": "l05-developing-an-ongoing-reading-method",
+          "title": "Developing an Ongoing Reading Method",
+          "summary": "Learners will understand a structured workflow for reading, parsing, and analyzing biblical passages independently."
+        }
+      ]
+    }
+  ]
+}

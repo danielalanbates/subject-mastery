@@ -1,0 +1,394 @@
+{
+  "id": "public-health",
+  "title": "Public Health",
+  "tagline": "Epidemiology, prevention and the health of whole populations.",
+  "description": "An introduction to population health. It covers epidemiology and how it measures disease, causation in populations, infectious disease control, vaccines, prevention, and the social and policy side of health.",
+  "category": "Health & Medicine",
+  "color": "#1c6e8c",
+  "modules": [
+    {
+      "id": "m01-foundations-of-public-health",
+      "title": "Foundations of Public Health",
+      "summary": "Learners will understand the core principles of population health, the history of the field, and the fundamental shift from individual care to collective prevention.",
+      "lessons": [
+        {
+          "id": "l01-defining-the-population-health-perspective",
+          "title": "Defining the Population Health Perspective",
+          "summary": "Learners will understand how public health focuses on groups rather than individual patients."
+        },
+        {
+          "id": "l02-three-levels-of-prevention",
+          "title": "The Three Levels of Prevention",
+          "summary": "Learners will distinguish between primary, secondary, and tertiary prevention strategies in health interventions."
+        },
+        {
+          "id": "l03-sanitation-and-the-great-stink",
+          "title": "Sanitation and the Great Stink",
+          "summary": "Learners will explore how early infrastructure and waste management revolutionized urban survival."
+        },
+        {
+          "id": "l04-evolution-of-modern-public-health",
+          "title": "Evolution of Modern Public Health",
+          "summary": "Learners will trace the transition from infectious disease control to the management of chronic conditions."
+        },
+        {
+          "id": "l05-public-health-vs-clinical-medicine",
+          "title": "Public Health vs Clinical Medicine",
+          "summary": "Learners will identify the distinct roles and collaborative opportunities between healthcare providers and public health officials."
+        }
+      ]
+    },
+    {
+      "id": "m02-epidemiology-fundamentals",
+      "title": "Epidemiology Fundamentals",
+      "summary": "Learners will master the basic tools used to track disease frequency and distribution within specific populations.",
+      "lessons": [
+        {
+          "id": "l01-counting-cases-with-incidence-and-prevalence",
+          "title": "Counting Cases with Incidence and Prevalence",
+          "summary": "Learners will understand the difference between new cases and the total burden of disease."
+        },
+        {
+          "id": "l02-comparing-groups-with-rates-and-ratios",
+          "title": "Comparing Groups with Rates and Ratios",
+          "summary": "Learners will use mathematical ratios to compare health outcomes across different demographic groups."
+        },
+        {
+          "id": "l03-observational-designs-in-cohort-studies",
+          "title": "Observational Designs in Cohort Studies",
+          "summary": "Learners will understand how following groups over time helps identify potential causes of disease."
+        },
+        {
+          "id": "l04-retrospective-analysis-in-case-control",
+          "title": "Retrospective Analysis in Case Control Studies",
+          "summary": "Learners will explore how looking backward from an illness helps identify past exposures."
+        },
+        {
+          "id": "l05-snapshots-of-health-in-cross-sectional",
+          "title": "Snapshots of Health in Cross Sectional Studies",
+          "summary": "Learners will understand the utility and limitations of assessing health status at a single point in time."
+        }
+      ]
+    },
+    {
+      "id": "m03-measuring-population-health",
+      "title": "Measuring Population Health",
+      "summary": "Learners will understand the metrics used to quantify the health status and life expectancy of entire nations.",
+      "lessons": [
+        {
+          "id": "l01-mortality-rates-and-standardized-measures",
+          "title": "Mortality Rates and Standardized Measures",
+          "summary": "Learners will understand how death rates are calculated and adjusted for age and population size."
+        },
+        {
+          "id": "l02-interpreting-life-expectancy-and-longevity",
+          "title": "Interpreting Life Expectancy and Longevity",
+          "summary": "Learners will explore what life expectancy figures actually reveal about a population's quality of life."
+        },
+        {
+          "id": "l03-quantifying-burden-with-disability-adjusted",
+          "title": "Quantifying Burden with Disability Adjusted Life Years",
+          "summary": "Learners will understand how to measure the impact of living with illness versus dying prematurely."
+        },
+        {
+          "id": "l04-vital-statistics-and-census-data-sources",
+          "title": "Vital Statistics and Census Data Sources",
+          "summary": "Learners will identify the primary sources of data used to track births, deaths, and demographic shifts."
+        },
+        {
+          "id": "l05-limitations-of-health-data-collection",
+          "title": "Limitations of Health Data Collection",
+          "summary": "Learners will recognize the challenges of data accuracy, reporting bias, and missing information in public records."
+        }
+      ]
+    },
+    {
+      "id": "m04-understanding-causality",
+      "title": "Understanding Causality",
+      "summary": "Learners will develop the critical thinking skills needed to determine if an exposure actually causes a health outcome.",
+      "lessons": [
+        {
+          "id": "l01-distinguishing-risk-factors-from-causes",
+          "title": "Distinguishing Risk Factors from Causes",
+          "summary": "Learners will understand that correlation between two variables does not prove one causes the other."
+        },
+        {
+          "id": "l02-applying-the-bradford-hill-criteria",
+          "title": "Applying the Bradford Hill Criteria",
+          "summary": "Learners will use a standardized framework to evaluate the strength of evidence for causal relationships."
+        },
+        {
+          "id": "l03-identifying-bias-in-population-research",
+          "title": "Identifying Bias in Population Research",
+          "summary": "Learners will recognize how systematic errors in study design can lead to incorrect conclusions."
+        },
+        {
+          "id": "l04-managing-confounding-variables-in-analysis",
+          "title": "Managing Confounding Variables in Analysis",
+          "summary": "Learners will understand how third-party factors can distort the relationship between an exposure and an outcome."
+        },
+        {
+          "id": "l05-limits-of-single-study-evidence",
+          "title": "The Limits of Single Study Evidence",
+          "summary": "Learners will understand why scientific consensus requires a body of evidence rather than one isolated finding."
+        }
+      ]
+    },
+    {
+      "id": "m05-infectious-disease-control",
+      "title": "Infectious Disease Control",
+      "summary": "Learners will understand the mechanics of how pathogens spread and the methods used to interrupt transmission.",
+      "lessons": [
+        {
+          "id": "l01-mechanics-of-outbreak-investigation",
+          "title": "Mechanics of Outbreak Investigation",
+          "summary": "Learners will understand the step-by-step process used to identify the source of a sudden disease cluster."
+        },
+        {
+          "id": "l02-strategies-for-effective-contact-tracing",
+          "title": "Strategies for Effective Contact Tracing",
+          "summary": "Learners will explore the methods and ethical considerations of identifying people exposed to an infectious agent."
+        },
+        {
+          "id": "l03-achieving-herd-immunity-through-population",
+          "title": "Achieving Herd Immunity through Population Resistance",
+          "summary": "Learners will understand how protecting a majority of people indirectly protects the most vulnerable."
+        },
+        {
+          "id": "l04-breaking-the-chain-of-infection",
+          "title": "Breaking the Chain of Infection",
+          "summary": "Learners will identify various points of intervention to stop a pathogen from moving from host to host."
+        },
+        {
+          "id": "l05-surveillance-systems-for-pathogen-tracking",
+          "title": "Surveillance Systems for Pathogen Tracking",
+          "summary": "Learners will understand how global networks monitor the emergence and movement of infectious diseases."
+        }
+      ]
+    },
+    {
+      "id": "m06-immunization-and-vaccines",
+      "title": "Immunization and Vaccines",
+      "summary": "Learners will understand the biological basis of vaccination and the public health success of immunization programs.",
+      "lessons": [
+        {
+          "id": "l01-biological-mechanisms-of-vaccine-protection",
+          "title": "Biological Mechanisms of Vaccine Protection",
+          "summary": "Learners will understand how vaccines train the immune system to recognize and fight specific pathogens."
+        },
+        {
+          "id": "l02-rigorous-systems-for-vaccine-safety",
+          "title": "Rigorous Systems for Vaccine Safety Monitoring",
+          "summary": "Learners will explore the continuous oversight processes that ensure vaccines remain safe after approval."
+        },
+        {
+          "id": "l03-global-eradication-of-smallpox",
+          "title": "The Global Eradication of Smallpox",
+          "summary": "Learners will analyze the historical campaign that led to the first total elimination of a human disease."
+        },
+        {
+          "id": "l04-public-trust-and-vaccine-communication",
+          "title": "Public Trust and Vaccine Communication",
+          "summary": "Learzers will understand the importance of transparent communication in maintaining high immunization rates."
+        },
+        {
+          "id": "l05-emerging-technologies-in-vaccine-development",
+          "title": "Emerging Technologies in Vaccine Development",
+          "summary": "Learners will explore how new platforms like mRNA are changing the speed of response to new threats."
+        }
+      ]
+    },
+    {
+      "id": "m07-chronic-disease-prevention",
+      "title": "Chronic Disease Prevention",
+      "summary": "Learners will understand the population-level strategies used to address lifestyle-related illnesses like heart disease and cancer.",
+      "lessons": [
+        {
+          "id": "l01-population-strategies-for-tobacco-control",
+          "title": "Population Strategies for Tobacco Control",
+          "summary": "Learners will analyze how taxation, advertising bans, and smoke-free laws reduced smoking rates."
+        },
+        {
+          "id": "l02-promoting-healthy-diets-through-policy",
+          "title": "Promoting Healthy Diets through Policy",
+          "summary": "Learners will explore how food labeling and school meal standards influence nutritional choices."
+        },
+        {
+          "id": "l03-designing-environments-for-physical-activity",
+          "title": "Designing Environments for Physical Activity",
+          "summary": "Learners will understand how urban planning and transit options impact daily movement levels."
+        },
+        {
+          "id": "l04-regulating-alcohol-consumption-for-public",
+          "title": "Regulating Alcohol Consumption for Public Safety",
+          "summary": "Learners will evaluate the effectiveness of availability limits and pricing on reducing alcohol-related harm."
+        },
+        {
+          "id": "l05-shift-toward-noncommunicable-disease",
+          "title": "The Shift toward Noncommunicable Disease Prevention",
+          "summary": "Learners will understand why chronic diseases now represent the largest burden of global health."
+        }
+      ]
+    },
+    {
+      "id": "m08-environmental-health",
+      "title": "Environmental Health",
+      "summary": "Learners will understand how the physical world, from the air we breathe to the buildings we inhabit, shapes our health.",
+      "lessons": [
+        {
+          "id": "l01-ensuring-safe-water-and-sanitation-systems",
+          "title": "Ensuring Safe Water and Sanitation Systems",
+          "summary": "Learners will understand the infrastructure required to prevent waterborne diseases in modern society."
+        },
+        {
+          "id": "l02-managing-air-quality-and-respiratory-health",
+          "title": "Managing Air Quality and Respiratory Health",
+          "summary": "Learners will explore the health impacts of particulate matter and the policies used to reduce pollution."
+        },
+        {
+          "id": "l03-impact-of-the-built-environment-on-health",
+          "title": "Impact of the Built Environment on Health",
+          "summary": "Learners will understand how housing quality and neighborhood design contribute to long-term wellness."
+        },
+        {
+          "id": "l04-toxic-exposures-and-lead-poisoning",
+          "title": "Toxic Exposures and Lead Poisoning Prevention",
+          "summary": "Learners will analyze the historical and ongoing efforts to remove heavy metals from the human environment."
+        },
+        {
+          "id": "l05-occupational-health-and-workplace-safety",
+          "title": "Occupational Health and Workplace Safety",
+          "summary": "Learners will understand the role of regulation in protecting workers from injury and chemical exposure."
+        }
+      ]
+    },
+    {
+      "id": "m09-social-determinants-of-health",
+      "title": "Social Determinants of Health",
+      "summary": "Learners will understand how social and economic conditions create disparities in health outcomes.",
+      "lessons": [
+        {
+          "id": "l01-link-between-income-and-wellness",
+          "title": "The Link between Income and Wellness",
+          "summary": "Learners will understand how poverty limits health choices and increases exposure to stressors."
+        },
+        {
+          "id": "l02-educational-attainment-as-a-health-driver",
+          "title": "Educational Attainment as a Health Driver",
+          "summary": "Learners will explore the correlation between schooling levels and long-term health literacy and outcomes."
+        },
+        {
+          "id": "l03-housing-stability-and-neighborhood-effects",
+          "title": "Housing Stability and Neighborhood Effects",
+          "summary": "Learners will understand how where a person lives determines their access to health-promoting resources."
+        },
+        {
+          "id": "l04-root-causes-of-health-inequities",
+          "title": "Root Causes of Health Inequities",
+          "summary": "Learners will analyze how systemic factors lead to different health outcomes for different demographic groups."
+        },
+        {
+          "id": "l05-community-empowerment-and-health-advocacy",
+          "title": "Community Empowerment and Health Advocacy",
+          "summary": "Learners will understand how local engagement can address specific social barriers to health."
+        }
+      ]
+    },
+    {
+      "id": "m10-health-systems-and-policy",
+      "title": "Health Systems and Policy",
+      "summary": "Learners will understand the organizational and economic structures that deliver health services to populations.",
+      "lessons": [
+        {
+          "id": "l01-models-of-health-care-financing",
+          "title": "Models of Health Care Financing",
+          "summary": "Learners will compare how different countries pay for their healthcare systems."
+        },
+        {
+          "id": "l02-principles-of-health-insurance-and-risk",
+          "title": "Principles of Health Insurance and Risk",
+          "summary": "Learners will understand how pooling risk allows for the management of unpredictable health costs."
+        },
+        {
+          "id": "l03-economic-tradeoffs-in-resource-allocation",
+          "title": "Economic Tradeoffs in Resource Allocation",
+          "summary": "Learners will explore how societies decide which health services to prioritize with limited budgets."
+        },
+        {
+          "id": "l04-legislative-frameworks-for-public-health",
+          "title": "Legislative Frameworks for Public Health Policy",
+          "summary": "Learners will understand how laws are used to implement health protections at the local and national levels."
+        },
+        {
+          "id": "l05-comparing-global-health-care-delivery",
+          "title": "Comparing Global Health Care Delivery Systems",
+          "summary": "Learners will identify the strengths and weaknesses of various international health system models."
+        }
+      ]
+    },
+    {
+      "id": "m11-global-health-and-emergencies",
+      "title": "Global Health and Emergencies",
+      "summary": "Learners will understand the challenges of managing health threats that cross international borders.",
+      "lessons": [
+        {
+          "id": "l01-preparing-for-pandemics-and-large-scale",
+          "title": "Preparing for Pandemics and Large Scale Threats",
+          "summary": "Learners will understand the readiness protocols required to handle global infectious outbreaks."
+        },
+        {
+          "id": "l02-international-cooperation-and-health",
+          "title": "International Cooperation and Health Governance",
+          "summary": "Learners will explore the role of organizations like the WHO in coordinating global health responses."
+        },
+        {
+          "id": "l03-humanitarian-response-in-crisis-zones",
+          "title": "Humanitarian Response in Crisis Zones",
+          "summary": "Learners will understand the unique public health challenges posed by war, displacement, and natural disasters."
+        },
+        {
+          "id": "l04-global-surveillance-of-emerging-pathogens",
+          "title": "Global Surveillance of Emerging Pathogens",
+          "summary": "Learners will explore how scientists track new diseases before they become global threats."
+        },
+        {
+          "id": "l05-ethics-of-resource-allocation-in-emergencies",
+          "title": "Ethics of Resource Allocation in Emergencies",
+          "summary": "Learners will analyze the difficult choices made when life-saving supplies are scarce during a crisis."
+        }
+      ]
+    },
+    {
+      "id": "m12-evaluating-public-health",
+      "title": "Evaluating Public Health",
+      "summary": "Learners will synthesize their knowledge to critically assess health claims and the impact of public policies.",
+      "lessons": [
+        {
+          "id": "l01-critiquing-public-health-research-claims",
+          "title": "Critiquing Public Health Research Claims",
+          "summary": "Learners will apply their knowledge of epidemiology to evaluate the validity of new health headlines."
+        },
+        {
+          "id": "l02-balancing-civil-liberties-and-collective",
+          "title": "Balancing Civil Liberties and Collective Safety",
+          "summary": "Learners will explore the ethical tension between individual freedom and mandatory health measures."
+        },
+        {
+          "id": "l03-cost-benefit-analysis-of-health",
+          "title": "Cost Benefit Analysis of Health Interventions",
+          "summary": "Learners will understand how to measure the economic efficiency of public health programs."
+        },
+        {
+          "id": "l04-communicating-uncertainty-to-the-public",
+          "title": "Communicating Uncertainty to the Public",
+          "summary": "Learners will understand the importance of being honest about what is unknown during evolving health crises."
+        },
+        {
+          "id": "l05-future-directions-in-evidence-based-policy",
+          "title": "Future Directions in Evidence Based Policy",
+          "summary": "Learners will explore how data-driven decision-making will shape the next century of public health."
+        }
+      ]
+    }
+  ]
+}

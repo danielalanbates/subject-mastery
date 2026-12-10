@@ -1,0 +1,394 @@
+{
+  "id": "artificial-intelligence",
+  "title": "Artificial Intelligence",
+  "tagline": "Search, learning, neural networks and the ideas behind modern AI.",
+  "description": "A college-level introduction to artificial intelligence. It moves from search and logic-based systems through machine learning and neural networks to language models, evaluation, and the social questions AI raises.",
+  "category": "Mathematics & Computing",
+  "color": "#0b5f8a",
+  "modules": [
+    {
+      "id": "m01-defining-artificial-intelligence",
+      "title": "Defining Artificial Intelligence",
+      "summary": "Learners will understand the fundamental definitions of AI, its historical evolution, and the philosophical questions surrounding machine intelligence.",
+      "lessons": [
+        {
+          "id": "l01-defining-intelligence-and-machines",
+          "title": "Defining Intelligence and Machines",
+          "summary": "This lesson explores the various ways researchers define artificial intelligence and how these definitions have shifted over time."
+        },
+        {
+          "id": "l02-turing-test-and-imitation",
+          "title": "The Turing Test and Imitation",
+          "summary": "Learners will examine Alan Turing's famous proposal for measuring machine intelligence and its lasting influence on the field."
+        },
+        {
+          "id": "l03-early-era-of-logic",
+          "title": "The Early Era of Logic",
+          "summary": "This lesson covers the history of symbolic AI and the early attempts to replicate human reasoning through formal logic."
+        },
+        {
+          "id": "l04-rise-of-connectionism",
+          "title": "The Rise of Connectionism",
+          "summary": "Learners will understand the shift from rule-based systems to neural networks inspired by the biological brain."
+        },
+        {
+          "id": "l05-moving-goalposts-of-ai",
+          "title": "The Moving Goalposts of AI",
+          "summary": "This lesson explains the AI effect, where once-difficult tasks are no longer considered intelligence once they are solved by computers."
+        }
+      ]
+    },
+    {
+      "id": "m02-search-and-problem-solving",
+      "title": "Search and Problem Solving",
+      "summary": "Learners will master the techniques used by computers to navigate complex possibilities and find optimal solutions to structured problems.",
+      "lessons": [
+        {
+          "id": "l01-mapping-problems-as-state-spaces",
+          "title": "Mapping Problems as State Spaces",
+          "summary": "This lesson introduces the concept of representing real-world problems as a series of connected states and transitions."
+        },
+        {
+          "id": "l02-uninformed-search-strategies",
+          "title": "Uninformed Search Strategies",
+          "summary": "Learners will compare breadth-first and depth-first search methods for exploring problem spaces without prior knowledge."
+        },
+        {
+          "id": "l03-heuristics-and-informed-search",
+          "title": "Heuristics and Informed Search",
+          "summary": "This lesson explains how rules of thumb and estimates help algorithms find solutions more efficiently than brute force."
+        },
+        {
+          "id": "l04-logic-of-a-star",
+          "title": "The Logic of A Star",
+          "summary": "Learners will understand the mechanics of the A-star algorithm and how it balances path cost with estimated distance to a goal."
+        },
+        {
+          "id": "l05-game-trees-and-minimax-strategy",
+          "title": "Game Trees and Minimax Strategy",
+          "summary": "This lesson covers how AI systems look ahead in competitive games to choose moves that minimize potential losses."
+        }
+      ]
+    },
+    {
+      "id": "m03-knowledge-and-reasoning",
+      "title": "Knowledge and Reasoning",
+      "summary": "Learners will understand how AI systems represent human knowledge and use logical inference to handle uncertainty.",
+      "lessons": [
+        {
+          "id": "l01-representing-knowledge-with-symbols",
+          "title": "Representing Knowledge with Symbols",
+          "summary": "This lesson explores how computers store facts and relationships using symbolic representations."
+        },
+        {
+          "id": "l02-rule-based-expert-systems",
+          "title": "Rule Based Expert Systems",
+          "summary": "Learners will examine the design of systems that use 'if-then' rules to mimic the decision-making of human specialists."
+        },
+        {
+          "id": "l03-inference-and-logical-deduction",
+          "title": "Inference and Logical Deduction",
+          "summary": "This lesson explains how AI systems derive new information from existing facts using formal logical steps."
+        },
+        {
+          "id": "l04-reasoning-under-uncertainty",
+          "title": "Reasoning Under Uncertainty",
+          "summary": "Learners will understand why perfect logic fails in the real world and how systems handle missing or noisy data."
+        },
+        {
+          "id": "l05-probability-and-bayesian-thinking",
+          "title": "Probability and Bayesian Thinking",
+          "summary": "This lesson introduces the use of probability to update beliefs and make predictions based on evidence."
+        }
+      ]
+    },
+    {
+      "id": "m04-foundations-of-machine-learning",
+      "title": "Foundations of Machine Learning",
+      "summary": "Learners will grasp the core paradigms of machine learning and the essential process of training models on data.",
+      "lessons": [
+        {
+          "id": "l01-learning-from-labeled-data",
+          "title": "Learning from Labeled Data",
+          "summary": "This lesson defines supervised learning and how models learn to map inputs to specific outputs."
+        },
+        {
+          "id": "l02-finding-patterns-without-labels",
+          "title": "Finding Patterns Without Labels",
+          "summary": "Learners will explore unsupervised learning and how algorithms discover hidden structures in raw data."
+        },
+        {
+          "id": "l03-learning-through-trial-and-error",
+          "title": "Learning Through Trial and Error",
+          "summary": "This lesson introduces reinforcement learning as a method for agents to learn optimal behaviors through feedback."
+        },
+        {
+          "id": "l04-training-and-testing-data-splits",
+          "title": "Training and Testing Data Splits",
+          "summary": "Learners will understand why data must be divided to ensure a model can generalize to new, unseen information."
+        },
+        {
+          "id": "l05-problem-of-overfitting",
+          "title": "The Problem of Overfitting",
+          "summary": "This lesson explains why models sometimes memorize training data instead of learning useful general patterns."
+        }
+      ]
+    },
+    {
+      "id": "m05-linear-models-and-optimization",
+      "title": "Linear Models and Optimization",
+      "summary": "Learners will understand the mathematical heart of AI: fitting models to data by minimizing error through optimization.",
+      "lessons": [
+        {
+          "id": "l01-fitting-lines-to-data-points",
+          "title": "Fitting Lines to Data Points",
+          "summary": "This lesson explains linear regression as the simplest form of predictive modeling."
+        },
+        {
+          "id": "l02-measuring-error-with-loss-functions",
+          "title": "Measuring Error with Loss Functions",
+          "summary": "Learners will understand how loss functions quantify the difference between a model's prediction and the truth."
+        },
+        {
+          "id": "l03-mechanics-of-gradient-descent",
+          "title": "The Mechanics of Gradient Descent",
+          "summary": "This lesson describes the iterative process of adjusting model parameters to find the lowest point of error."
+        },
+        {
+          "id": "l04-adjusting-parameters-for-better-fit",
+          "title": "Adjusting Parameters for Better Fit",
+          "summary": "Learners will explore how weights and biases are tuned during the optimization process."
+        },
+        {
+          "id": "l05-scaling-optimization-for-complex-tasks",
+          "title": "Scaling Optimization for Complex Tasks",
+          "summary": "This lesson explains how basic optimization principles are adapted for large-scale machine learning problems."
+        }
+      ]
+    },
+    {
+      "id": "m06-artificial-neural-networks",
+      "title": "Artificial Neural Networks",
+      "summary": "Learners will understand the architecture of neural networks and the algorithms that allow them to learn complex functions.",
+      "lessons": [
+        {
+          "id": "l01-mathematical-model-of-neurons",
+          "title": "The Mathematical Model of Neurons",
+          "summary": "This lesson explains the perceptron and how individual units process and pass on information."
+        },
+        {
+          "id": "l02-layers-and-network-architecture",
+          "title": "Layers and Network Architecture",
+          "summary": "Learners will understand how input, hidden, and output layers work together to process information."
+        },
+        {
+          "id": "l03-activation-functions-and-non-linearity",
+          "title": "Activation Functions and Non Linearity",
+          "summary": "This lesson explains why non-linear functions are necessary for networks to solve complex, real-world problems."
+        },
+        {
+          "id": "l04-intuition-of-backpropagation",
+          "title": "The Intuition of Backpropagation",
+          "summary": "Learners will understand how error signals are sent backward through a network to update its internal weights."
+        },
+        {
+          "id": "l05-training-deep-neural-networks",
+          "title": "Training Deep Neural Networks",
+          "summary": "This lesson covers the challenges and techniques involved in training networks with many layers."
+        }
+      ]
+    },
+    {
+      "id": "m07-specialized-deep-learning-architectures",
+      "title": "Specialized Deep Learning Architectures",
+      "summary": "Learners will explore how neural networks are customized to handle specific types of data like images and sequences.",
+      "lessons": [
+        {
+          "id": "l01-processing-visual-data-with-convolutions",
+          "title": "Processing Visual Data with Convolutions",
+          "summary": "This lesson explains how convolutional layers identify spatial patterns and features in images."
+        },
+        {
+          "id": "l02-recurrent-networks-for-sequential-data",
+          "title": "Recurrent Networks for Sequential Data",
+          "summary": "Learners will understand how networks with memory process data that changes over time, such as audio or text."
+        },
+        {
+          "id": "l03-mechanism-of-neural-attention",
+          "title": "The Mechanism of Neural Attention",
+          "summary": "This lesson describes how models learn to focus on the most relevant parts of an input sequence."
+        },
+        {
+          "id": "l04-transformer-architecture-explained",
+          "title": "The Transformer Architecture Explained",
+          "summary": "Learners will understand the breakthrough design that allows for parallel processing of entire sequences."
+        },
+        {
+          "id": "l05-modern-computer-vision-applications",
+          "title": "Modern Computer Vision Applications",
+          "summary": "This lesson explores how deep learning enables tasks like object detection and image segmentation as of the mid-2020s."
+        }
+      ]
+    },
+    {
+      "id": "m08-large-language-models",
+      "title": "Large Language Models",
+      "summary": "Learners will understand how modern AI systems process human language and the factors that influence their behavior.",
+      "lessons": [
+        {
+          "id": "l01-predicting-the-next-token",
+          "title": "Predicting the Next Token",
+          "summary": "This lesson explains the core objective of language modeling: calculating the probability of the next word or character."
+        },
+        {
+          "id": "l02-word-embeddings-and-semantic-space",
+          "title": "Word Embeddings and Semantic Space",
+          "summary": "Learners will explore how words are converted into numerical vectors that capture their meanings and relationships."
+        },
+        {
+          "id": "l03-pretraining-on-massive-datasets",
+          "title": "Pretraining on Massive Datasets",
+          "summary": "This lesson covers how models acquire general knowledge by processing vast amounts of text from the internet."
+        },
+        {
+          "id": "l04-fine-tuning-and-human-feedback",
+          "title": "Fine Tuning and Human Feedback",
+          "summary": "Learners will understand how raw models are refined to follow instructions and align with human preferences."
+        },
+        {
+          "id": "l05-emergent-behaviors-in-language-models",
+          "title": "Emergent Behaviors in Language Models",
+          "summary": "This lesson discusses how increasing the scale of models leads to unexpected capabilities in reasoning and translation."
+        }
+      ]
+    },
+    {
+      "id": "m09-advanced-reinforcement-learning",
+      "title": "Advanced Reinforcement Learning",
+      "summary": "Learners will dive deeper into how autonomous agents learn to make sequences of decisions in dynamic environments.",
+      "lessons": [
+        {
+          "id": "l01-rewards-and-objective-functions",
+          "title": "Rewards and Objective Functions",
+          "summary": "This lesson explains how to design mathematical goals that encourage desired behaviors in an agent."
+        },
+        {
+          "id": "l02-policies-and-value-functions",
+          "title": "Policies and Value Functions",
+          "summary": "Learners will understand the difference between an agent's strategy and its estimation of long-term success."
+        },
+        {
+          "id": "l03-exploration-versus-exploitation-tradeoff",
+          "title": "The Exploration Versus Exploitation Tradeoff",
+          "summary": "This lesson explores the challenge of balancing the search for new strategies with the use of known successful ones."
+        },
+        {
+          "id": "l04-deep-reinforcement-learning-successes",
+          "title": "Deep Reinforcement Learning Successes",
+          "summary": "Learners will examine how combining neural networks with reinforcement learning led to breakthroughs in complex games."
+        },
+        {
+          "id": "l05-agents-in-complex-environments",
+          "title": "Agents in Complex Environments",
+          "summary": "This lesson discusses the difficulties of applying reinforcement learning to real-world robotics and simulations."
+        }
+      ]
+    },
+    {
+      "id": "m10-evaluation-and-performance-metrics",
+      "title": "Evaluation and Performance Metrics",
+      "summary": "Learners will learn how to rigorously measure the performance, reliability, and fairness of AI systems.",
+      "lessons": [
+        {
+          "id": "l01-accuracy-precision-and-recall",
+          "title": "Accuracy Precision and Recall",
+          "summary": "This lesson defines the standard metrics used to evaluate classification models beyond simple correct-guess percentages."
+        },
+        {
+          "id": "l02-role-of-standard-benchmarks",
+          "title": "The Role of Standard Benchmarks",
+          "summary": "Learners will understand how standardized tests allow researchers to compare different AI models fairly."
+        },
+        {
+          "id": "l03-limitations-of-current-testing-methods",
+          "title": "Limitations of Current Testing Methods",
+          "summary": "This lesson explores why high scores on benchmarks do not always translate to real-world competence."
+        },
+        {
+          "id": "l04-measuring-fairness-and-bias",
+          "title": "Measuring Fairness and Bias",
+          "summary": "Learners will examine mathematical approaches to identifying and mitigating disparate impacts in AI predictions."
+        },
+        {
+          "id": "l05-robustness-in-real-world-scenarios",
+          "title": "Robustness in Real World Scenarios",
+          "summary": "This lesson explains how models can fail when faced with unexpected inputs or adversarial attacks."
+        }
+      ]
+    },
+    {
+      "id": "m11-ethics-safety-and-society",
+      "title": "Ethics Safety and Society",
+      "summary": "Learners will analyze the societal implications of AI, from individual privacy to global governance and labor markets.",
+      "lessons": [
+        {
+          "id": "l01-privacy-and-data-rights",
+          "title": "Privacy and Data Rights",
+          "summary": "This lesson discusses the ethical challenges of using personal data to train and deploy AI systems."
+        },
+        {
+          "id": "l02-algorithmic-transparency-and-explainability",
+          "title": "Algorithmic Transparency and Explainability",
+          "summary": "Learners will explore the 'black box' problem and the efforts to make AI decision-making understandable to humans."
+        },
+        {
+          "id": "l03-labor-displacement-and-economic-impact",
+          "title": "Labor Displacement and Economic Impact",
+          "summary": "This lesson examines how AI automation affects different job sectors and the broader economy as of the mid-2020s."
+        },
+        {
+          "id": "l04-safety-risks-and-misuse-scenarios",
+          "title": "Safety Risks and Misuse Scenarios",
+          "summary": "Learners will analyze potential dangers ranging from misinformation to the dual-use nature of AI technologies."
+        },
+        {
+          "id": "l05-global-governance-and-regulation-debates",
+          "title": "Global Governance and Regulation Debates",
+          "summary": "This lesson presents the different international approaches to creating laws and standards for AI development."
+        }
+      ]
+    },
+    {
+      "id": "m12-future-of-ai",
+      "title": "The Future of AI",
+      "summary": "Learners will synthesize their knowledge to understand the current boundaries of AI and how to stay informed in a changing field.",
+      "lessons": [
+        {
+          "id": "l01-current-capabilities-and-hard-limits",
+          "title": "Current Capabilities and Hard Limits",
+          "summary": "This lesson summarizes what AI can reliably achieve today and where it still fundamentally struggles."
+        },
+        {
+          "id": "l02-quest-for-general-intelligence",
+          "title": "The Quest for General Intelligence",
+          "summary": "Learners will explore the theoretical concept of Artificial General Intelligence and the different paths toward it."
+        },
+        {
+          "id": "l03-open-questions-in-ai-research",
+          "title": "Open Questions in AI Research",
+          "summary": "This lesson highlights the major unsolved problems that current researchers are actively investigating."
+        },
+        {
+          "id": "l04-human-ai-collaboration-models",
+          "title": "Human AI Collaboration Models",
+          "summary": "Learners will understand how AI is being integrated into human workflows as a tool rather than a replacement."
+        },
+        {
+          "id": "l05-strategies-for-continuous-learning",
+          "title": "Strategies for Continuous Learning",
+          "summary": "This final lesson provides a roadmap for staying updated with AI advancements in a rapidly evolving landscape."
+        }
+      ]
+    }
+  ]
+}

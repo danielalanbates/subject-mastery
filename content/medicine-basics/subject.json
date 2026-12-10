@@ -1,0 +1,389 @@
+{
+  "id": "medicine-basics",
+  "title": "Medicine Basics",
+  "tagline": "How disease works, how doctors diagnose, and how treatments are tested.",
+  "description": "A general introduction to disease and medicine. It explains infection, chronic disease and genetics, how diagnosis and tests work, how treatments are developed and tested, and how to judge medical evidence.",
+  "category": "Health & Medicine",
+  "color": "#b0303a",
+  "modules": [
+    {
+      "id": "m01-defining-health-and-disease",
+      "title": "Defining Health and Disease",
+      "summary": "Learners will understand the fundamental definitions of health and the primary categories of disease causation including injury and lifestyle.",
+      "lessons": [
+        {
+          "id": "l01-spectrum-of-human-health",
+          "title": "The Spectrum of Human Health",
+          "summary": "Learners will understand the distinction between optimal physiological function and the presence of pathological disease."
+        },
+        {
+          "id": "l02-mechanisms-of-cellular-injury",
+          "title": "Mechanisms of Cellular Injury",
+          "summary": "Learners will understand how external stressors and internal failures cause damage at the microscopic level."
+        },
+        {
+          "id": "l03-biological-and-environmental-stressors",
+          "title": "Biological and Environmental Stressors",
+          "summary": "Learners will understand how physical trauma, toxins, and environmental factors disrupt bodily systems."
+        },
+        {
+          "id": "l04-impact-of-lifestyle-on-health",
+          "title": "Impact of Lifestyle on Health",
+          "summary": "Learners will understand how daily habits and behavioral choices influence the long-term development of disease."
+        },
+        {
+          "id": "l05-homeostasis-and-physiological-balance",
+          "title": "Homeostasis and Physiological Balance",
+          "summary": "Learners will understand the mechanisms the body uses to maintain stability in the face of changing conditions."
+        }
+      ]
+    },
+    {
+      "id": "m02-immunity-and-inflammation",
+      "title": "Immunity and Inflammation",
+      "summary": "Learners will understand how the immune system identifies threats and uses inflammation to protect the body.",
+      "lessons": [
+        {
+          "id": "l01-innate-immune-response",
+          "title": "The Innate Immune Response",
+          "summary": "Learners will understand the body's first line of defense and its immediate reaction to foreign invaders."
+        },
+        {
+          "id": "l02-adaptive-immunity-and-memory",
+          "title": "Adaptive Immunity and Memory",
+          "summary": "Learners will understand how the body learns to recognize specific pathogens and builds long-term protection."
+        },
+        {
+          "id": "l03-process-of-acute-inflammation",
+          "title": "The Process of Acute Inflammation",
+          "summary": "Learners will understand the biological signals that cause redness, heat, and swelling during the healing process."
+        },
+        {
+          "id": "l04-chronic-inflammation-and-tissue-damage",
+          "title": "Chronic Inflammation and Tissue Damage",
+          "summary": "Learners will understand the negative consequences when the immune response fails to shut down after an injury."
+        },
+        {
+          "id": "l05-distinguishing-viral-and-bacterial-responses",
+          "title": "Distinguishing Viral and Bacterial Responses",
+          "summary": "Learners will understand why the immune system employs different strategies depending on the type of infection."
+        }
+      ]
+    },
+    {
+      "id": "m03-infectious-diseases",
+      "title": "Infectious Diseases",
+      "summary": "Learners will understand the diversity of pathogens and the fundamental differences between antibiotics and antivirals.",
+      "lessons": [
+        {
+          "id": "l01-diversity-of-pathogenic-microorganisms",
+          "title": "Diversity of Pathogenic Microorganisms",
+          "summary": "Learners will understand the basic differences between bacteria, viruses, fungi, and parasites."
+        },
+        {
+          "id": "l02-mechanisms-of-pathogen-transmission",
+          "title": "Mechanisms of Pathogen Transmission",
+          "summary": "Learners will understand the various ways germs spread from person to person or through the environment."
+        },
+        {
+          "id": "l03-bacterial-growth-and-antibiotic-action",
+          "title": "Bacterial Growth and Antibiotic Action",
+          "summary": "Learners will understand how bacteria multiply and how specific drugs disrupt their life cycles."
+        },
+        {
+          "id": "l04-viral-replication-and-antiviral-strategies",
+          "title": "Viral Replication and Antiviral Strategies",
+          "summary": "Learners will understand how viruses hijack cells and how medicine attempts to block their reproduction."
+        },
+        {
+          "id": "l05-challenge-of-antimicrobial-resistance",
+          "title": "The Challenge of Antimicrobial Resistance",
+          "summary": "Learners will understand why some pathogens evolve to survive treatments and the implications for modern medicine."
+        }
+      ]
+    },
+    {
+      "id": "m04-chronic-disease",
+      "title": "Chronic Disease",
+      "summary": "Learners will understand the biology of long-term conditions like heart disease, diabetes, and cancer.",
+      "lessons": [
+        {
+          "id": "l01-pathophysiology-of-heart-disease",
+          "title": "Pathophysiology of Heart Disease",
+          "summary": "Learners will understand how blood vessel changes and muscle fatigue lead to cardiovascular issues."
+        },
+        {
+          "id": "l02-understanding-diabetes-and-metabolism",
+          "title": "Understanding Diabetes and Metabolism",
+          "summary": "Learners will understand the role of insulin and how the body struggles to regulate blood sugar."
+        },
+        {
+          "id": "l03-biology-of-cancer-development",
+          "title": "The Biology of Cancer Development",
+          "summary": "Learners will understand how genetic mutations lead to uncontrolled cell growth and tumor formation."
+        },
+        {
+          "id": "l04-distinguishing-risk-factors-from-causes",
+          "title": "Distinguishing Risk Factors from Causes",
+          "summary": "Learners will understand the difference between things that increase disease probability and the actual triggers of illness."
+        },
+        {
+          "id": "l05-managing-long-term-health-conditions",
+          "title": "Managing Long Term Health Conditions",
+          "summary": "Learners will understand the shift in medical focus from curing an illness to maintaining quality of life."
+        }
+      ]
+    },
+    {
+      "id": "m05-genetics-and-disease",
+      "title": "Genetics and Disease",
+      "summary": "Learners will understand how inherited traits and environmental interactions influence health outcomes.",
+      "lessons": [
+        {
+          "id": "l01-fundamentals-of-inherited-conditions",
+          "title": "Fundamentals of Inherited Conditions",
+          "summary": "Learners will understand how specific traits are passed through generations and can lead to disease."
+        },
+        {
+          "id": "l02-gene-and-environment-interactions",
+          "title": "Gene and Environment Interactions",
+          "summary": "Learners will understand how lifestyle and surroundings can influence which genes are expressed."
+        },
+        {
+          "id": "l03-chromosomal-abnormalities-and-health",
+          "title": "Chromosomal Abnormalities and Health",
+          "summary": "Learners will understand how structural changes in DNA can impact physical and cognitive development."
+        },
+        {
+          "id": "l04-principles-of-genetic-screening",
+          "title": "Principles of Genetic Screening",
+          "summary": "Learners will understand the general methods used to identify genetic predispositions before symptoms appear."
+        }
+      ]
+    },
+    {
+      "id": "m06-how-doctors-diagnose",
+      "title": "How Doctors Diagnose",
+      "summary": "Learners will understand the systematic process of gathering information to identify a patient's condition.",
+      "lessons": [
+        {
+          "id": "l01-art-of-medical-history",
+          "title": "The Art of Medical History",
+          "summary": "Learners will understand how clinicians use patient interviews to uncover vital clues about an illness."
+        },
+        {
+          "id": "l02-components-of-the-physical-examination",
+          "title": "Components of the Physical Examination",
+          "summary": "Learners will understand the role of observation, palpation, and auscultation in assessing health."
+        },
+        {
+          "id": "l03-formulating-a-differential-diagnosis",
+          "title": "Formulating a Differential Diagnosis",
+          "summary": "Learners will understand how doctors create and narrow down a list of possible causes for symptoms."
+        },
+        {
+          "id": "l04-sensitivity-and-specificity-in-testing",
+          "title": "Sensitivity and Specificity in Testing",
+          "summary": "Learners will understand the statistical measures that determine how reliable a medical test is."
+        },
+        {
+          "id": "l05-understanding-false-positives-and-negatives",
+          "title": "Understanding False Positives and Negatives",
+          "summary": "Learners will understand why tests sometimes give incorrect results and how doctors account for these errors."
+        }
+      ]
+    },
+    {
+      "id": "m07-imaging-and-laboratory-tests",
+      "title": "Imaging and Laboratory Tests",
+      "summary": "Learners will understand how scans and blood work provide a window into the body's internal state.",
+      "lessons": [
+        {
+          "id": "l01-common-blood-chemistry-panels",
+          "title": "Common Blood Chemistry Panels",
+          "summary": "Learners will understand what standard laboratory tests reveal about organ function and blood health."
+        },
+        {
+          "id": "l02-principles-of-medical-imaging",
+          "title": "Principles of Medical Imaging",
+          "summary": "Learners will understand the different uses for X-rays, ultrasound, and magnetic resonance imaging."
+        },
+        {
+          "id": "l03-interpreting-the-reference-range",
+          "title": "Interpreting the Reference Range",
+          "summary": "Learners will understand how 'normal' values are determined and why they vary between individuals."
+        },
+        {
+          "id": "l04-biopsies-and-pathological-analysis",
+          "title": "Biopsies and Pathological Analysis",
+          "summary": "Learners will understand how examining tissue samples under a microscope helps confirm a diagnosis."
+        },
+        {
+          "id": "l05-role-of-functional-testing",
+          "title": "The Role of Functional Testing",
+          "summary": "Learners will understand tests that measure how well an organ performs under stress or over time."
+        }
+      ]
+    },
+    {
+      "id": "m08-medical-treatments",
+      "title": "Medical Treatments",
+      "summary": "Learners will understand the broad categories of medical intervention and how they affect the body.",
+      "lessons": [
+        {
+          "id": "l01-pharmacokinetics-and-drug-action",
+          "title": "Pharmacokinetics and Drug Action",
+          "summary": "Learners will understand how the body processes medication and how drugs interact with cellular targets."
+        },
+        {
+          "id": "l02-principles-of-surgical-intervention",
+          "title": "Principles of Surgical Intervention",
+          "summary": "Learners will understand the general goals of surgery, from repairing injury to removing diseased tissue."
+        },
+        {
+          "id": "l03-medical-devices-and-prosthetics",
+          "title": "Medical Devices and Prosthetics",
+          "summary": "Learners will understand how technology like pacemakers and artificial joints support or replace bodily functions."
+        },
+        {
+          "id": "l04-therapeutic-approaches-and-rehabilitation",
+          "title": "Therapeutic Approaches and Rehabilitation",
+          "summary": "Learners will understand the role of physical and psychological therapies in the recovery process."
+        },
+        {
+          "id": "l05-balancing-benefits-and-side-effects",
+          "title": "Balancing Benefits and Side Effects",
+          "summary": "Learners will understand the clinical trade-offs involved in choosing one treatment over another."
+        }
+      ]
+    },
+    {
+      "id": "m09-how-treatments-are-tested",
+      "title": "How Treatments Are Tested",
+      "summary": "Learners will understand the rigorous process used to ensure medical treatments are safe and effective.",
+      "lessons": [
+        {
+          "id": "l01-gold-standard-clinical-trial",
+          "title": "The Gold Standard Clinical Trial",
+          "summary": "Learners will understand the importance of randomization and blinding in medical research."
+        },
+        {
+          "id": "l02-power-of-the-placebo",
+          "title": "The Power of the Placebo",
+          "summary": "Learners will understand why researchers compare new treatments against inactive substances."
+        },
+        {
+          "id": "l03-phases-of-drug-development",
+          "title": "Phases of Drug Development",
+          "summary": "Learners will understand the progression from laboratory testing to large-scale human trials."
+        },
+        {
+          "id": "l04-regulatory-oversight-and-safety-monitoring",
+          "title": "Regulatory Oversight and Safety Monitoring",
+          "summary": "Learners will understand how government agencies review data before allowing a drug on the market."
+        },
+        {
+          "id": "l05-ethical-considerations-in-human-research",
+          "title": "Ethical Considerations in Human Research",
+          "summary": "Learners will understand the rules that protect the rights and safety of clinical trial participants."
+        }
+      ]
+    },
+    {
+      "id": "m10-medical-evidence",
+      "title": "Medical Evidence",
+      "summary": "Learners will understand how to evaluate health information and distinguish high-quality data from noise.",
+      "lessons": [
+        {
+          "id": "l01-hierarchy-of-evidence",
+          "title": "The Hierarchy of Evidence",
+          "summary": "Learners will understand why some types of medical studies are more reliable than others."
+        },
+        {
+          "id": "l02-understanding-systematic-reviews",
+          "title": "Understanding Systematic Reviews",
+          "summary": "Learners will understand how scientists combine data from many studies to reach a consensus."
+        },
+        {
+          "id": "l03-reading-medical-headlines-critically",
+          "title": "Reading Medical Headlines Critically",
+          "summary": "Learners will understand how to spot sensationalized health news and look for the underlying facts."
+        },
+        {
+          "id": "l04-statistical-significance-versus-clinical",
+          "title": "Statistical Significance versus Clinical Relevance",
+          "summary": "Learners will understand that a mathematical finding in a study may not always matter for a patient."
+        },
+        {
+          "id": "l05-limits-of-single-studies",
+          "title": "The Limits of Single Studies",
+          "summary": "Learners will understand why medical knowledge requires repeated confirmation rather than a single discovery."
+        }
+      ]
+    },
+    {
+      "id": "m11-health-systems-and-ethics",
+      "title": "Health Systems and Ethics",
+      "summary": "Learners will understand the moral principles and organizational structures that govern healthcare.",
+      "lessons": [
+        {
+          "id": "l01-principle-of-informed-consent",
+          "title": "The Principle of Informed Consent",
+          "summary": "Learners will understand the right of patients to be fully educated before agreeing to a procedure."
+        },
+        {
+          "id": "l02-patient-confidentiality-and-privacy",
+          "title": "Patient Confidentiality and Privacy",
+          "summary": "Learners will understand the ethical and legal requirements for protecting sensitive medical information."
+        },
+        {
+          "id": "l03-access-and-equity-in-healthcare",
+          "title": "Access and Equity in Healthcare",
+          "summary": "Learners will understand the challenges of distributing medical resources fairly across a population."
+        },
+        {
+          "id": "l04-evolving-doctor-patient-relationship",
+          "title": "The Evolving Doctor Patient Relationship",
+          "summary": "Learners will understand how communication and shared decision-making have changed over time."
+        },
+        {
+          "id": "l05-ethical-dilemmas-in-modern-medicine",
+          "title": "Ethical Dilemmas in Modern Medicine",
+          "summary": "Learners will understand the complex choices involved in end-of-life care and new technologies."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-thinking",
+      "title": "Capstone Thinking",
+      "summary": "Learners will understand how to apply medical concepts to their own lives and when to seek professional help.",
+      "lessons": [
+        {
+          "id": "l01-critical-thinking-in-personal-health",
+          "title": "Critical Thinking in Personal Health",
+          "summary": "Learners will understand how to use their knowledge to ask better questions during medical visits."
+        },
+        {
+          "id": "l02-recognizing-when-to-see-a-clinician",
+          "title": "Recognizing When to See a Clinician",
+          "summary": "Learners will understand how to monitor non-urgent symptoms and when to schedule a professional evaluation."
+        },
+        {
+          "id": "l03-identifying-medical-emergencies",
+          "title": "Identifying Medical Emergencies",
+          "summary": "Learners will understand that chest pain, signs of stroke, or trouble breathing require immediate emergency services."
+        },
+        {
+          "id": "l04-navigating-the-healthcare-consultation",
+          "title": "Navigating the Healthcare Consultation",
+          "summary": "Learners will understand how to effectively communicate their history and concerns to a medical team."
+        },
+        {
+          "id": "l05-synthesizing-medicine-basics",
+          "title": "Synthesizing Medicine Basics",
+          "summary": "Learners will understand how the various parts of the course fit together to form a complete picture of health."
+        }
+      ]
+    }
+  ]
+}

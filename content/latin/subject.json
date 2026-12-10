@@ -1,0 +1,394 @@
+{
+  "id": "latin",
+  "title": "Latin",
+  "tagline": "The language of Rome, the church and centuries of scholarship.",
+  "description": "An introduction to Latin grammar and reading. It covers pronunciation, the case system, verbs, and the subjunctive, with graded reading from public-domain Roman authors.",
+  "category": "Languages",
+  "color": "#8a2d1f",
+  "modules": [
+    {
+      "id": "m01-latin-alphabet-and-pronunciation",
+      "title": "Latin Alphabet and Pronunciation",
+      "summary": "You will understand the fundamentals of the Latin alphabet, vowel lengths, and the key distinctions between Classical and Ecclesiastical pronunciation systems.",
+      "lessons": [
+        {
+          "id": "l01-latin-alphabet-and-vowel-sounds",
+          "title": "The Latin Alphabet and Vowel Sounds",
+          "summary": "You will understand the basic Latin alphabet and how short and long vowels are spoken in context."
+        },
+        {
+          "id": "l02-consonants-and-diphthongs-in-classical-latin",
+          "title": "Consonants and Diphthongs in Classical Latin",
+          "summary": "You will understand how classical speakers pronounced hard consonants and paired vowel combinations."
+        },
+        {
+          "id": "l03-stress-and-accentuation-rules",
+          "title": "Stress and Accentuation Rules",
+          "summary": "You will understand the rules governing syllable accentuation in Classical Latin words."
+        },
+        {
+          "id": "l04-ecclesiastical-pronunciation-patterns",
+          "title": "Ecclesiastical Pronunciation Patterns",
+          "summary": "You will understand how Church Latin alters consonant and vowel sounds compared to the Classical standard."
+        },
+        {
+          "id": "l05-comparing-classical-and-ecclesiastical",
+          "title": "Comparing Classical and Ecclesiastical Traditions",
+          "summary": "You will understand how to switch fluidly between Classical and Ecclesiastical spoken styles."
+        }
+      ]
+    },
+    {
+      "id": "m02-nouns-cases-and-first-declension",
+      "title": "Nouns, Cases, and First Declension",
+      "summary": "You will understand how Latin uses noun cases to signal grammatical function, alongside the patterns of the first declension.",
+      "lessons": [
+        {
+          "id": "l01-introduction-to-grammatical-cases",
+          "title": "Introduction to Grammatical Cases",
+          "summary": "You will understand the core roles of nominative, genitive, dative, accusative, and ablative cases in Latin sentences."
+        },
+        {
+          "id": "l02-nominative-and-accusative-functions",
+          "title": "Nominative and Accusative Functions",
+          "summary": "You will understand how subject and direct object relationships determine noun endings."
+        },
+        {
+          "id": "l03-genitive-and-dative-functions",
+          "title": "Genitive and Dative Functions",
+          "summary": "You will understand how possession and indirect objects are expressed through specific case endings."
+        },
+        {
+          "id": "l04-first-declension-nouns",
+          "title": "First Declension Nouns",
+          "summary": "You will understand the full paradigm of feminine nouns ending in -a and their case forms."
+        },
+        {
+          "id": "l05-sentence-construction-with-first-declension",
+          "title": "Sentence Construction with First Declension",
+          "summary": "You will understand how to combine first-declension nouns with simple verbs to build complete thoughts."
+        }
+      ]
+    },
+    {
+      "id": "m03-second-declension-and-adjective-agreement",
+      "title": "Second Declension and Adjective Agreement",
+      "summary": "You will understand second-declension masculine and neuter nouns, as well as the rules for aligning adjectives with noun gender, number, and case.",
+      "lessons": [
+        {
+          "id": "l01-second-declension-masculine-nouns",
+          "title": "Second Declension Masculine Nouns",
+          "summary": "You will understand the endings and patterns of masculine nouns ending in -us and -er."
+        },
+        {
+          "id": "l02-second-declension-neuter-nouns",
+          "title": "Second Declension Neuter Nouns",
+          "summary": "You will understand the specific nominative and accusative patterns unique to neuter nouns."
+        },
+        {
+          "id": "l03-first-and-second-declension-adjectives",
+          "title": "First and Second Declension Adjectives",
+          "summary": "You will understand how three-termination adjectives modify nouns across genders."
+        },
+        {
+          "id": "l04-rules-of-gender-number-and-case-agreement",
+          "title": "Rules of Gender Number and Case Agreement",
+          "summary": "You will understand how adjectives match their corresponding nouns regardless of declension class."
+        },
+        {
+          "id": "l05-substantive-adjectives-and-prepositional",
+          "title": "Substantive Adjectives and Prepositional Phrases",
+          "summary": "You will understand how adjectives can act as standalone nouns and how prepositions govern noun cases."
+        }
+      ]
+    },
+    {
+      "id": "m04-present-tense-verbs-and-conjugations",
+      "title": "Present Tense Verbs and Conjugations",
+      "summary": "You will understand the four main verb conjugations in the present active indicative, personal endings, and the irregular verb 'to be'.",
+      "lessons": [
+        {
+          "id": "l01-principal-parts-and-verb-stems",
+          "title": "Principal Parts and Verb Stems",
+          "summary": "You will understand how to identify a verb's conjugation class using its principal parts."
+        },
+        {
+          "id": "l02-personal-endings-in-present-active",
+          "title": "Personal Endings in Present Active",
+          "summary": "You will understand how subject pronouns are embedded directly into verb endings."
+        },
+        {
+          "id": "l03-first-and-second-conjugations",
+          "title": "The First and Second Conjugations",
+          "summary": "You will understand the present tense conjugation patterns for long-A and long-E verbs."
+        },
+        {
+          "id": "l04-third-and-fourth-conjugations",
+          "title": "The Third and Fourth Conjugations",
+          "summary": "You will understand how short-E, I-stem, and long-I verbs form their present indicative tenses."
+        },
+        {
+          "id": "l05-irregular-verb-sum",
+          "title": "The Irregular Verb Sum",
+          "summary": "You will understand the present tense forms and uses of the essential verb meaning 'to be'."
+        }
+      ]
+    },
+    {
+      "id": "m05-third-declension-nouns-and-irregular",
+      "title": "Third Declension Nouns and Irregular Patterns",
+      "summary": "You will understand the flexible noun forms of the third declension, including consonant stems, I-stems, and key irregular nouns.",
+      "lessons": [
+        {
+          "id": "l01-consonant-stem-masculine-and-feminine-nouns",
+          "title": "Consonant Stem Masculine and Feminine Nouns",
+          "summary": "You will understand how third-declension stem bases differ from their nominative singular forms."
+        },
+        {
+          "id": "l02-third-declension-neuter-nouns",
+          "title": "Third Declension Neuter Nouns",
+          "summary": "You will understand the case endings and rule of neuters in the third declension."
+        },
+        {
+          "id": "l03-third-declension-i-stem-nouns",
+          "title": "Third Declension I-Stem Nouns",
+          "summary": "You will understand the criteria for identifying I-stem nouns and their distinctive genitive plural endings."
+        },
+        {
+          "id": "l04-irregular-third-declension-nouns",
+          "title": "Irregular Third Declension Nouns",
+          "summary": "You will understand common irregular nouns like vis, bos, and iter that depart from standard paradigms."
+        },
+        {
+          "id": "l05-third-declension-adjectives",
+          "title": "Third Declension Adjectives",
+          "summary": "You will understand how third-declension adjectives align with nouns of any declension class."
+        }
+      ]
+    },
+    {
+      "id": "m06-imperfect-future-and-perfect-tenses",
+      "title": "Imperfect Future and Perfect Tenses",
+      "summary": "You will understand the formation and time concepts of the imperfect, future, and perfect active indicative tenses in Latin.",
+      "lessons": [
+        {
+          "id": "l01-imperfect-tense",
+          "title": "The Imperfect Tense",
+          "summary": "You will understand how to express ongoing, repeated, or attempted action in past time."
+        },
+        {
+          "id": "l02-future-tense-across-conjugations",
+          "title": "The Future Tense Across Conjugations",
+          "summary": "You will understand the two distinct future tense formation patterns used across the four verb conjugations."
+        },
+        {
+          "id": "l03-perfect-active-indicative",
+          "title": "The Perfect Active Indicative",
+          "summary": "You will understand how completed past actions are formed using the third principal part."
+        },
+        {
+          "id": "l04-irregular-verb-tenses",
+          "title": "Irregular Verb Tenses",
+          "summary": "You will understand the imperfect, future, and perfect forms of sum and possum."
+        },
+        {
+          "id": "l05-expressing-time-in-latin",
+          "title": "Expressing Time in Latin",
+          "summary": "You will understand how accusative and ablative cases convey duration of time and time when events occur."
+        }
+      ]
+    },
+    {
+      "id": "m07-pronouns-and-demonstratives",
+      "title": "Pronouns and Demonstratives",
+      "summary": "You will understand personal, possessive, reflexive, relative, and demonstrative pronouns and how they structure Latin sentences.",
+      "lessons": [
+        {
+          "id": "l01-personal-and-possessive-pronouns",
+          "title": "Personal and Possessive Pronouns",
+          "summary": "You will understand how Latin uses first, second, and third person pronouns and possessive adjectives."
+        },
+        {
+          "id": "l02-reflexive-pronouns-and-adjectives",
+          "title": "Reflexive Pronouns and Adjectives",
+          "summary": "You will understand how to refer back to the subject of a sentence using sui and suus."
+        },
+        {
+          "id": "l03-demonstratives-hic-ille-and-iste",
+          "title": "Demonstratives Hic Ille and Iste",
+          "summary": "You will understand how to express 'this', 'that', and 'that of yours' with appropriate spatial and emotional nuances."
+        },
+        {
+          "id": "l04-intensive-pronoun-ipse-and-identity-pronoun",
+          "title": "The Intensive Pronoun Ipse and Identity Pronoun Idem",
+          "summary": "You will understand how to emphasize subjects and express identity using ipse and idem."
+        },
+        {
+          "id": "l05-relative-pronoun-and-relative-clauses",
+          "title": "The Relative Pronoun and Relative Clauses",
+          "summary": "You will understand how qui, quae, quod links relative clauses to antecedent nouns."
+        }
+      ]
+    },
+    {
+      "id": "m08-infinitives-indirect-statement",
+      "title": "Infinitives Indirect Statement and Subordinate Clauses",
+      "summary": "You will understand active and passive infinitives, the construction of indirect statement, and basic subordinate clause structures.",
+      "lessons": [
+        {
+          "id": "l01-present-active-and-passive-infinitives",
+          "title": "Present Active and Passive Infinitives",
+          "summary": "You will understand how to form and translate complementary infinitives in all conjugations."
+        },
+        {
+          "id": "l02-accusative-with-infinitive-construction",
+          "title": "The Accusative with Infinitive Construction",
+          "summary": "You will understand how Latin reports speech, thoughts, and perceptions indirectly using subject accusatives and infinitives."
+        },
+        {
+          "id": "l03-tense-relationships-in-indirect-statement",
+          "title": "Tense Relationships in Indirect Statement",
+          "summary": "You will understand how present, past, and future infinitives indicate relative time in indirect speech."
+        },
+        {
+          "id": "l04-causal-and-temporal-clauses",
+          "title": "Causal and Temporal Clauses",
+          "summary": "You will understand how subordinate conjunctions like quod, quia, postquam, and cum establish cause and timing."
+        },
+        {
+          "id": "l05-concessive-and-comparative-clauses",
+          "title": "Concessive and Comparative Clauses",
+          "summary": "You will understand how to introduce contrast and comparisons using quamquam, etsi, and ut."
+        }
+      ]
+    },
+    {
+      "id": "m09-participles-and-the-ablative-absolute",
+      "title": "Participles and the Ablative Absolute",
+      "summary": "You will understand verbal adjectives, their temporal aspects, and the syntactically independent ablative absolute construction.",
+      "lessons": [
+        {
+          "id": "l01-present-active-and-perfect-passive",
+          "title": "Present Active and Perfect Passive Participles",
+          "summary": "You will understand how to form and decline verbal adjectives that describe ongoing or completed actions."
+        },
+        {
+          "id": "l02-future-participles-and-the-gerundive",
+          "title": "Future Participles and the Gerundive",
+          "summary": "You will understand how to express upcoming actions and necessity using future active participles and gerundives."
+        },
+        {
+          "id": "l03-translating-participles-in-context",
+          "title": "Translating Participles in Context",
+          "summary": "You will understand how to expand participial phrases into fluent temporal, causal, or concessive English clauses."
+        },
+        {
+          "id": "l04-ablative-absolute-structure",
+          "title": "The Ablative Absolute Structure",
+          "summary": "You will understand how a noun and participle in the ablative case function as an independent clause."
+        },
+        {
+          "id": "l05-advanced-ablative-absolute-variations",
+          "title": "Advanced Ablative Absolute Variations",
+          "summary": "You will understand how noun-noun and noun-adjective pairs form concise ablative absolutes without a participle."
+        }
+      ]
+    },
+    {
+      "id": "m10-subjunctive-mood-clauses-and-conditionals",
+      "title": "The Subjunctive Mood Clauses and Conditionals",
+      "summary": "You will understand the subjunctive mood, its primary sequence of tenses, purpose and result clauses, and conditional statements.",
+      "lessons": [
+        {
+          "id": "l01-forms-of-the-present-and-imperfect",
+          "title": "Forms of the Present and Imperfect Subjunctive",
+          "summary": "You will understand how to form the present and imperfect subjunctive active across all conjugations."
+        },
+        {
+          "id": "l02-sequence-of-tenses",
+          "title": "The Sequence of Tenses",
+          "summary": "You will understand how main clause verbs dictate the tense selection of subordinate subjunctive verbs."
+        },
+        {
+          "id": "l03-purpose-and-result-clauses",
+          "title": "Purpose and Result Clauses",
+          "summary": "You will understand how to introduce intent with ut or ne and outcome with ut and signal words like tam."
+        },
+        {
+          "id": "l04-indirect-commands-and-fear-clauses",
+          "title": "Indirect Commands and Fear Clauses",
+          "summary": "You will understand how verbs of asking, ordering, and fearing govern subjunctive subordinate structures."
+        },
+        {
+          "id": "l05-real-and-unreal-conditional-sentences",
+          "title": "Real and Unreal Conditional Sentences",
+          "summary": "You will understand how indicative and subjunctive moods construct present, past, and future condition statements."
+        }
+      ]
+    },
+    {
+      "id": "m11-reading-latin-prose-in-original-context",
+      "title": "Reading Latin Prose in Original Context",
+      "summary": "You will understand how to analyze complex Latin sentence architecture through authentic unadapted excerpts from Caesar and Cicero.",
+      "lessons": [
+        {
+          "id": "l01-strategies-for-parsing-complex-latin",
+          "title": "Strategies for Parsing Complex Latin Sentences",
+          "summary": "You will understand how to systematically deconstruct Latin word order, main verbs, and subordinate clauses."
+        },
+        {
+          "id": "l02-reading-caesar-the-gallic-war",
+          "title": "Reading Caesar The Gallic War",
+          "summary": "You will understand how Caesar uses clear, concise narrative prose in passages from Commentarii de Bello Gallico."
+        },
+        {
+          "id": "l03-analyzing-caesars-grammatical-structures",
+          "title": "Analyzing Caesars Grammatical Structures",
+          "summary": "You will understand how indirect statements and ablative absolutes function within military commentary."
+        },
+        {
+          "id": "l04-reading-cicero-the-orations",
+          "title": "Reading Cicero The Orations",
+          "summary": "You will understand the rhetorical cadence and periodic sentence style in excerpts from In Catilinam."
+        },
+        {
+          "id": "l05-analyzing-ciceros-rhetorical-devices",
+          "title": "Analyzing Ciceros Rhetorical Devices",
+          "summary": "You will understand how Cicero employs subjunctive clauses, questions, and parallel structures for persuasion."
+        }
+      ]
+    },
+    {
+      "id": "m12-latins-legacy-in-english-law-and-church",
+      "title": "Latins Legacy in English Law and Church",
+      "summary": "You will understand how Latin shaped modern English vocabulary, legal terminology, and ecclesiastical traditions across the centuries.",
+      "lessons": [
+        {
+          "id": "l01-latin-etymology-and-english-derivatives",
+          "title": "Latin Etymology and English Derivatives",
+          "summary": "You will understand how Latin prefixes, roots, and suffixes form a major portion of modern English vocabulary."
+        },
+        {
+          "id": "l02-latin-in-modern-scientific-and-medical",
+          "title": "Latin in Modern Scientific and Medical Terminology",
+          "summary": "You will understand how Classical Latin roots provide standardized nomenclature for biology, medicine, and taxonomy."
+        },
+        {
+          "id": "l03-latin-maxims-and-terminology-in-legal",
+          "title": "Latin Maxims and Terminology in Legal Systems",
+          "summary": "You will understand key legal phrases like habeas corpus, mens rea, and stare decisis in their historical context."
+        },
+        {
+          "id": "l04-medieval-latin-and-church-tradition",
+          "title": "Medieval Latin and Church Tradition",
+          "summary": "You will understand how Ecclesiastical Latin evolved through liturgical texts, hymns, and theological scholarship."
+        },
+        {
+          "id": "l05-preserving-and-practicing-latin-today",
+          "title": "Preserving and Practicing Latin Today",
+          "summary": "You will understand methods for reading, speaking, and continuing lifelong study of original Latin texts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "lessons": {
+    "geology/m01-earth-as-a-system/l01-layered-planet": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 68,
+      "words": 895
+    },
+    "geology/m01-earth-as-a-system/l02-probing-the-interior": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 99,
+      "words": 893
+    },
+    "geology/m01-earth-as-a-system/l03-solid-mantle": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 32,
+      "words": 876
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-geology-20261210-074326.json"
+  }
+}

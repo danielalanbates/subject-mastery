@@ -1,0 +1,27 @@
+# Probing the Interior
+
+If you want to know whether a watermelon is ripe, you do not slice it open right away. You knock on its rind and listen to the sound that echoes back. For over a century, geologists have used a very similar trick to explore the deep interior of our planet. We cannot drill to Earth's core. The deepest hole ever drilled, the Kola Superdeep Borehole in Russia, reached just over twelve kilometers down. That is roughly one-fifth of one percent of the distance to Earth's center. To peer through thousands of kilometers of solid rock and molten metal, scientists rely on the energy released by earthquakes.
+
+When an earthquake ruptures a fault, it generates several types of seismic waves. Surface waves, such as Rayleigh waves and Love waves, ripple along the exterior of the planet like ripples on a pond. Because their energy stays near the surface, they tell us little about the deep interior. To probe the deep Earth, geologists focus on body waves, which travel straight through the interior of the planet. Body waves come in two main forms: primary waves, or P-waves, and secondary waves, or S-waves.
+
+P-waves are compressional waves. They push and pull rock particles in the exact same direction that the wave is moving, much like a sound wave traveling through air or a toy spring expanding and contracting. Because all materials can be compressed, P-waves can travel through solids, liquids, and gases. They are also the fastest seismic waves, moving through surface crustal rock at roughly six kilometers per second.
+
+S-waves are shear waves. They shake rock particles from side to side, perpendicular to the direction the wave travels. Think of shaking a heavy rope up and down to send a wave along its length. Shear waves require structural rigidity, which is a material's ability to resist being bent or twisted. Solid rock has high rigidity, so S-waves pass through it easily, though at roughly sixty percent of the speed of P-waves. Liquids and gases have zero shear strength. They flow rather than snap back. Consequently, S-waves cannot travel through liquids at all.
+
+As seismic waves travel deeper into Earth, their speed changes based on the density and elasticity of the surrounding rock. Higher pressures at depth squeeze rock into denser, more rigid forms, causing waves to accelerate through the mantle. Global networks of seismographs record these wave arrivals around the world. By plotting arrival times against distance, scientists create travel-time curves. These curves allow geologists to pinpoint earthquake locations and map changes in wave speed at different depths.
+
+Seismic waves rarely travel in straight paths. When a wave hits a boundary between two rock layers with different properties, it can bounce off the boundary, called reflection, or bend across it, called refraction. In 1909, Croatian seismologist Andrija Mohorovičić observed that seismic waves from a regional earthquake arrived at distant stations faster than expected. He realized the waves had bent downward into a deeper, denser layer where they moved much faster before curving back up to the surface. This boundary between Earth's crust and the underlying mantle is known as the Mohorovičić discontinuity, or simply the Moho.
+
+Deeper still, seismic waves reveal Earth's core through distinct shadow zones. Beyond an angle of one hundred and four degrees from an earthquake epicenter, S-waves disappear completely. In 1906, British geologist Richard Dixon Oldham realized that a giant liquid sphere at the center of the planet was blocking shear waves entirely. This liquid layer is Earth's outer core.
+
+P-waves also cast a shadow zone, between one hundred and four degrees and one hundred and forty degrees from an epicenter. As P-waves cross from the solid rock of the lower mantle into the liquid outer core, their velocity drops sharply. This sudden drop in speed refracts the waves steeply downward, leaving a ring around the globe where no direct P-waves arrive. In 1936, Danish seismologist Inge Lehmann analyzed subtle P-wave arrivals inside this shadow zone. She realized that as P-waves pass deeper into the center, their velocity increases again as they enter a dense, solid inner core.
+
+Today, geologists use vast global seismograph networks and supercomputers to process millions of travel-time records. This process, called seismic tomography, builds three-dimensional maps of Earth's interior, similar to a medical CT scan. Seismic tomography shows cold, dense tectonic plates sinking deep into the mantle and warm, buoyant plumes rising toward the surface. With these tools, Earth's hidden depths come into clear focus. In our next lesson, we will examine the largest of these hidden regions: the dynamic, solid mantle.
+
+## Key ideas
+
+- Body waves, divided into compressional P-waves and shear S-waves, travel through Earth's interior and provide critical data about internal structures.
+- Surface waves travel only along Earth's exterior, whereas body wave speeds depend on the density and elasticity of interior rock.
+- S-waves cannot pass through liquids, creating a shadow zone beyond one hundred and four degrees that proves Earth's outer core is liquid.
+- A sharp drop in P-wave velocity at the core-mantle boundary forms a P-wave shadow zone, while a velocity increase deeper down reveals a solid inner core.
+- Geologists use global seismograph networks, travel-time curves, and seismic tomography to construct three-dimensional depth profiles of Earth's interior.

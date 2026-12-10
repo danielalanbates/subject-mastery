@@ -1,0 +1,394 @@
+{
+  "id": "christian-apologetics",
+  "title": "Christian Apologetics",
+  "tagline": "The classic arguments and evidence offered for the Christian faith.",
+  "description": "A college-level survey of the arguments Christian thinkers have offered for their faith, presented as their advocates would state them, together with the main objections and responses.",
+  "category": "Theology & Religion",
+  "color": "#2b4a7a",
+  "modules": [
+    {
+      "id": "m01-what-apologetics-is",
+      "title": "What Apologetics Is",
+      "summary": "Learners will understand the definition, scope, and methodology of defending Christian belief through faith, reason, and logical argument.",
+      "lessons": [
+        {
+          "id": "l01-defending-and-explaining-christian-belief",
+          "title": "Defending and Explaining Christian Belief",
+          "summary": "Learners will understand the biblical and classical origins of apologetics as both defensive reasoning and persuasive explanation."
+        },
+        {
+          "id": "l02-relationship-between-faith-and-reason",
+          "title": "The Relationship Between Faith and Reason",
+          "summary": "Learners will examine how faith and rationality interact within classical Christian thought and modern philosophy."
+        },
+        {
+          "id": "l03-classical-evidential-and-presuppositional",
+          "title": "Classical Evidential and Presuppositional Approaches",
+          "summary": "Learners will compare the primary methodologies used by apologists to structure arguments for religious truth."
+        },
+        {
+          "id": "l04-role-and-limits-of-argumentation",
+          "title": "The Role and Limits of Argumentation",
+          "summary": "Learners will analyze what logical argument can and cannot achieve in religious conviction and intellectual persuasion."
+        },
+        {
+          "id": "l05-intellectual-humility-in-apologetic-practice",
+          "title": "Intellectual Humility in Apologetic Practice",
+          "summary": "Learners will understand the ethical requirements of engaging in debate with integrity, accuracy, and respect."
+        }
+      ]
+    },
+    {
+      "id": "m02-arguments-for-gods-existence",
+      "title": "Arguments for God's Existence",
+      "summary": "Learners will evaluate classical cosmological and teleological arguments alongside their major philosophical objections.",
+      "lessons": [
+        {
+          "id": "l01-kalam-cosmological-argument",
+          "title": "The Kalam Cosmological Argument",
+          "summary": "Learners will explore the premise that whatever begins to exist has a cause and its application to the universe."
+        },
+        {
+          "id": "l02-leibnizian-contingency-and-ultimate",
+          "title": "Leibnizian Contingency and Ultimate Explanation",
+          "summary": "Learners will examine the argument from contingent existence to a necessary origin of being."
+        },
+        {
+          "id": "l03-fine-tuning-and-teleological-arguments",
+          "title": "Fine-Tuning and Teleological Arguments",
+          "summary": "Learners will assess physical constants in cosmology as evidence for intentional cosmic design."
+        },
+        {
+          "id": "l04-biological-design-and-evolutionary",
+          "title": "Biological Design and Evolutionary Objections",
+          "summary": "Learners will analyze arguments from biological complexity and responses based on evolutionary theory."
+        },
+        {
+          "id": "l05-philosophical-objections-to-natural-theology",
+          "title": "Philosophical Objections to Natural Theology",
+          "summary": "Learners will evaluate critiques by David Hume and Immanuel Kant regarding arguments from nature to God."
+        }
+      ]
+    },
+    {
+      "id": "m03-moral-argument-and-evil",
+      "title": "The Moral Argument and Evil",
+      "summary": "Learners will analyze the moral argument for God and the theoretical and practical responses to the problem of evil.",
+      "lessons": [
+        {
+          "id": "l01-objective-morality-and-divine-foundations",
+          "title": "Objective Morality and Divine Foundations",
+          "summary": "Learners will examine the claim that objective moral values and duties require a transcendent grounding."
+        },
+        {
+          "id": "l02-logical-problem-of-evil",
+          "title": "The Logical Problem of Evil",
+          "summary": "Learners will analyze the objection that an all-powerful, all-good God is logically incompatible with suffering."
+        },
+        {
+          "id": "l03-free-will-defense",
+          "title": "The Free Will Defense",
+          "summary": "Learners will evaluate Alvin Plantinga's response to the logical problem of evil using human agency."
+        },
+        {
+          "id": "l04-evidential-problem-of-evil",
+          "title": "The Evidential Problem of Evil",
+          "summary": "Learners will study the argument that the amount and severity of suffering makes God's existence improbable."
+        },
+        {
+          "id": "l05-skepticism-and-greater-good-theodicies",
+          "title": "Skepticism and Greater Good Theodicies",
+          "summary": "Learners will explore theoretical explanations for why God might permit suffering and the limits of human perspective."
+        }
+      ]
+    },
+    {
+      "id": "m04-reliability-of-the-new-testament",
+      "title": "Reliability of the New Testament",
+      "summary": "Learners will examine textual manuscript traditions, historical methodology, and consensus conclusions about the New Testament.",
+      "lessons": [
+        {
+          "id": "l01-manuscript-evidence-and-textual-criticism",
+          "title": "Manuscript Evidence and Textual Criticism",
+          "summary": "Learners will explore how ancient manuscript copies are cataloged, evaluated, and reconstructed by scholars."
+        },
+        {
+          "id": "l02-dating-the-new-testament-texts",
+          "title": "Dating the New Testament Texts",
+          "summary": "Learners will examine the historical evidence and academic arguments surrounding the composition dates of the Gospels and Epistles."
+        },
+        {
+          "id": "l03-historical-criteria-for-authenticity",
+          "title": "Historical Criteria for Authenticity",
+          "summary": "Learners will understand the analytical criteria historians use to judge the reliability of ancient written records."
+        },
+        {
+          "id": "l04-literary-genre-of-the-gospels",
+          "title": "Literary Genre of the Gospels",
+          "summary": "Learners will evaluate how understanding Greco-Roman biography informs the historical interpretation of the Gospels."
+        },
+        {
+          "id": "l05-scholarly-consensus-and-contemporary-debates",
+          "title": "Scholarly Consensus and Contemporary Debates",
+          "summary": "Learners will distinguish points of broad agreement among secular and religious historians from ongoing academic debates."
+        }
+      ]
+    },
+    {
+      "id": "m05-resurrection-of-jesus",
+      "title": "The Resurrection of Jesus",
+      "summary": "Learners will study the historical arguments, minimal facts approach, and competing hypotheses regarding the resurrection of Jesus.",
+      "lessons": [
+        {
+          "id": "l01-minimal-facts-approach",
+          "title": "The Minimal Facts Approach",
+          "summary": "Learners will examine historical methodologies that rely on data accepted by a broad consensus of critical scholars."
+        },
+        {
+          "id": "l02-empty-tomb-and-post-mortem-appearances",
+          "title": "The Empty Tomb and Post-Mortem Appearances",
+          "summary": "Learners will evaluate the historical evidence and counter-arguments regarding the disappearance of Jesus' body and early sightings."
+        },
+        {
+          "id": "l03-naturalistic-explanations-and-critiques",
+          "title": "Naturalistic Explanations and Critiques",
+          "summary": "Learners will analyze alternative hypotheses such as hallucination, wrong tomb, or swoon theories alongside their objections."
+        },
+        {
+          "id": "l04-origin-of-early-christian-belief",
+          "title": "The Origin of Early Christian Belief",
+          "summary": "Learners will investigate how the rapid emergence of resurrection claims within early Second Temple Judaism is explained."
+        },
+        {
+          "id": "l05-philosophical-presuppositions-in-historical",
+          "title": "Philosophical Presuppositions in Historical Inquiry",
+          "summary": "Learners will examine how anti-supernatural assumptions influence historical judgments on miraculous events."
+        }
+      ]
+    },
+    {
+      "id": "m06-miracles-and-natural-law",
+      "title": "Miracles and Natural Law",
+      "summary": "Learners will analyze philosophical definitions of miracles and the debates surrounding Hume's famous critique of miraculous claims.",
+      "lessons": [
+        {
+          "id": "l01-defining-miracles-in-philosophical-thought",
+          "title": "Defining Miracles in Philosophical Thought",
+          "summary": "Learners will explore how miracles are conceptualized relative to natural laws and divine agency."
+        },
+        {
+          "id": "l02-david-humes-argument-against-miracles",
+          "title": "David Hume's Argument Against Miracles",
+          "summary": "Learners will examine Hume's claim that testimony can never establish a miracle against uniform human experience."
+        },
+        {
+          "id": "l03-epistemological-responses-to-hume",
+          "title": "Epistemological Responses to Hume",
+          "summary": "Learners will evaluate critiques of Hume's argument, including charges of circular reasoning and misplaced probability."
+        },
+        {
+          "id": "l04-probability-theory-and-rare-events",
+          "title": "Probability Theory and Rare Events",
+          "summary": "Learners will apply Bayesian probability to testimony, background evidence, and historical miracle claims."
+        },
+        {
+          "id": "l05-contemporary-debates-on-miraculous-reports",
+          "title": "Contemporary Debates on Miraculous Reports",
+          "summary": "Learners will assess how modern philosophers and scholars evaluate contemporary claims of extraordinary phenomena."
+        }
+      ]
+    },
+    {
+      "id": "m07-science-and-faith",
+      "title": "Science and Faith",
+      "summary": "Learners will evaluate the historical conflict thesis and examine contemporary models of interaction between science and theology.",
+      "lessons": [
+        {
+          "id": "l01-history-of-the-conflict-thesis",
+          "title": "The History of the Conflict Thesis",
+          "summary": "Learners will investigate the origin of the view that science and religion are in perpetual warfare and its historical revisions."
+        },
+        {
+          "id": "l02-models-of-interaction-between-disciplines",
+          "title": "Models of Interaction Between Disciplines",
+          "summary": "Learners will compare independence, dialogue, integration, and conflict frameworks for relating science and theology."
+        },
+        {
+          "id": "l03-divine-action-and-laws-of-nature",
+          "title": "Divine Action and Laws of Nature",
+          "summary": "Learners will explore philosophical accounts of how divine activity interacts with deterministic and indeterministic physics."
+        },
+        {
+          "id": "l04-creation-models-and-scientific-theories",
+          "title": "Creation Models and Scientific Theories",
+          "summary": "Learners will examine different theological perspectives on cosmic origins, evolution, and biblical interpretation."
+        },
+        {
+          "id": "l05-limits-of-scientific-explanation",
+          "title": "The Limits of Scientific Explanation",
+          "summary": "Learners will analyze what scientific methodology can explain and where philosophical or theological questions begin."
+        }
+      ]
+    },
+    {
+      "id": "m08-religious-experience-and-pluralism",
+      "title": "Religious Experience and Pluralism",
+      "summary": "Learners will investigate the epistemological weight of religious experience and how apologists navigate competing world religious claims.",
+      "lessons": [
+        {
+          "id": "l01-epistemology-of-religious-experience",
+          "title": "The Epistemology of Religious Experience",
+          "summary": "Learners will assess whether personal religious experiences provide rational justification for religious belief."
+        },
+        {
+          "id": "l02-reformed-epistemology-and-basic-beliefs",
+          "title": "Reformed Epistemology and Basic Beliefs",
+          "summary": "Learners will study Alvin Plantinga's thesis that belief in God can be rational without propositional evidence."
+        },
+        {
+          "id": "l03-evaluating-competing-truth-claims",
+          "title": "Evaluating Competing Truth Claims",
+          "summary": "Learners will explore criteria for comparing exclusive claims made by different global religious traditions."
+        },
+        {
+          "id": "l04-religious-pluralism-and-exclusivism",
+          "title": "Religious Pluralism and Exclusivism",
+          "summary": "Learners will examine philosophical frameworks regarding the truth value and salvific status of non-Christian religions."
+        },
+        {
+          "id": "l05-problem-of-divine-hiddenness",
+          "title": "The Problem of Divine Hiddenness",
+          "summary": "Learners will analyze the argument that if God existed, divine reality would be clear to all reasonable seekers."
+        }
+      ]
+    },
+    {
+      "id": "m09-christian-ethics-and-public-life",
+      "title": "Christian Ethics and Public Life",
+      "summary": "Learners will examine Christian moral theory, human rights grounds, and fair participation in modern pluralistic public discourse.",
+      "lessons": [
+        {
+          "id": "l01-foundations-of-christian-moral-philosophy",
+          "title": "Foundations of Christian Moral Philosophy",
+          "summary": "Learners will analyze how Christian theology grounds concepts of virtue, duty, and human flourishing."
+        },
+        {
+          "id": "l02-human-dignity-and-the-image-of-god",
+          "title": "Human Dignity and the Image of God",
+          "summary": "Learners will evaluate the claim that universal human rights depend historically and philosophically on theological concepts."
+        },
+        {
+          "id": "l03-natural-law-in-public-discourse",
+          "title": "Natural Law in Public Discourse",
+          "summary": "Learners will explore how natural law traditions offer common ethical ground between religious and secular thinkers."
+        },
+        {
+          "id": "l04-christian-engagement-in-pluralistic",
+          "title": "Christian Engagement in Pluralistic Societies",
+          "summary": "Learners will examine how religious arguments are presented fairly and persuasively in democratic contexts."
+        },
+        {
+          "id": "l05-secular-critiques-of-religious-morality",
+          "title": "Secular Critiques of Religious Morality",
+          "summary": "Learners will analyze common objections to Christian ethics regarding liberty, autonomy, and social progress."
+        }
+      ]
+    },
+    {
+      "id": "m10-responding-to-objections",
+      "title": "Responding to Objections",
+      "summary": "Learners will study Christian responses to major atheist arguments, scientism, and secular critiques of religious belief.",
+      "lessons": [
+        {
+          "id": "l01-critiques-from-new-atheism",
+          "title": "Critiques from New Atheism",
+          "summary": "Learners will evaluate popular contemporary atheist arguments regarding the harm and irrationality of belief."
+        },
+        {
+          "id": "l02-scientism-and-the-limits-of-empiricism",
+          "title": "Scientism and the Limits of Empiricism",
+          "summary": "Learners will analyze the claim that physical science is the sole source of genuine knowledge."
+        },
+        {
+          "id": "l03-psychological-and-evolutionary-reductionism",
+          "title": "Psychological and Evolutionary Reductionism",
+          "summary": "Learners will examine theories asserting that religious belief is purely an evolutionary or psychological byproduct."
+        },
+        {
+          "id": "l04-meaningfulness-of-secular-worldviews",
+          "title": "The Meaningfulness of Secular Worldviews",
+          "summary": "Learners will assess how secular humanism constructs purpose, ethics, and hope without reference to the divine."
+        },
+        {
+          "id": "l05-postmodern-critiques-of-metanarratives",
+          "title": "Postmodern Critiques of Metanarratives",
+          "summary": "Learners will study responses to skepticism regarding objective truth claims and overarching worldviews."
+        }
+      ]
+    },
+    {
+      "id": "m11-apologetics-in-history",
+      "title": "Apologetics in History",
+      "summary": "Learners will trace the development of Christian defensive thought through key figures including Augustine, Aquinas, Pascal, and Lewis.",
+      "lessons": [
+        {
+          "id": "l01-augustine-and-early-church-defense",
+          "title": "Augustine and Early Church Defense",
+          "summary": "Learners will examine Augustine's integration of Neoplatonism, history, and Christian theology in defending the faith."
+        },
+        {
+          "id": "l02-thomas-aquinas-and-medieval-synthesis",
+          "title": "Thomas Aquinas and Medieval Synthesis",
+          "summary": "Learners will study Aquinas' Five Ways and his systematic distinction between natural and revealed theology."
+        },
+        {
+          "id": "l03-blaise-pascal-and-existential-apologetics",
+          "title": "Blaise Pascal and Existential Apologetics",
+          "summary": "Learners will explore Pascal's focus on human paradox, Wager, and appeals to the human heart."
+        },
+        {
+          "id": "l04-c-s-lewis-and-twentieth-century-defense",
+          "title": "C.S. Lewis and Twentieth-Century Defense",
+          "summary": "Learners will analyze Lewis' use of reason, imagination, and moral intuition in popular intellectual apologetics."
+        },
+        {
+          "id": "l05-historical-shifts-in-method-and-scope",
+          "title": "Historical Shifts in Method and Scope",
+          "summary": "Learners will trace how apologetic focus shifted from ancient civic defense to medieval synthesis and modern science."
+        }
+      ]
+    },
+    {
+      "id": "m12-argument-evaluation-and-charity",
+      "title": "Argument Evaluation and Charity",
+      "summary": "Learners will synthesize their knowledge to judge argument strength, avoid fallacies, and practice charitable engagement.",
+      "lessons": [
+        {
+          "id": "l01-assessing-validity-soundness-and-cumulative",
+          "title": "Assessing Validity Soundness and Cumulative Cases",
+          "summary": "Learners will master criteria for evaluating formal logic and building cumulative arguments for worldviews."
+        },
+        {
+          "id": "l02-identifying-fallacies-in-theological-debates",
+          "title": "Identifying Fallacies in Theological Debates",
+          "summary": "Learners will learn to spot straw man arguments, begging the question, and ad hominem fallacies on all sides."
+        },
+        {
+          "id": "l03-principle-of-charity-in-disagreement",
+          "title": "The Principle of Charity in Disagreement",
+          "summary": "Learners will understand how to state opposing viewpoints in their strongest form before offering critiques."
+        },
+        {
+          "id": "l04-constructive-dialogue-across-worldview",
+          "title": "Constructive Dialogue Across Worldview Divides",
+          "summary": "Learners will analyze strategies for productive, non-adversarial conversation on foundational philosophical questions."
+        },
+        {
+          "id": "l05-integrating-intellectual-rigor-with-personal",
+          "title": "Integrating Intellectual Rigor with Personal Character",
+          "summary": "Learners will reflect on balancing logical precision with empathy, self-awareness, and respectful discourse."
+        }
+      ]
+    }
+  ]
+}

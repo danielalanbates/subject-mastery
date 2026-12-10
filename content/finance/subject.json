@@ -1,0 +1,394 @@
+{
+  "id": "finance",
+  "title": "Finance",
+  "tagline": "Time value of money, risk, markets and how companies and households invest.",
+  "description": "An introduction to finance. It covers the time value of money, bonds and interest rates, risk and return, diversification, valuation, capital budgeting, financial markets, and personal finance concepts.",
+  "category": "Business",
+  "color": "#0f6b4f",
+  "modules": [
+    {
+      "id": "m01-foundations-of-financial-systems",
+      "title": "Foundations of Financial Systems",
+      "summary": "Learners will understand how finance facilitates the movement of value across time and manages the inherent relationship between risk and reward.",
+      "lessons": [
+        {
+          "id": "l01-moving-value-across-time",
+          "title": "Moving Value Across Time",
+          "summary": "Understand how saving and borrowing allow individuals and firms to shift consumption and investment between the present and the future."
+        },
+        {
+          "id": "l02-essential-role-of-risk",
+          "title": "The Essential Role of Risk",
+          "summary": "Explore why every financial decision involves uncertainty and how risk must be compensated with potential return."
+        },
+        {
+          "id": "l03-how-financial-markets-function",
+          "title": "How Financial Markets Function",
+          "summary": "Understand the mechanism of exchanges and how they provide liquidity to the global economy."
+        },
+        {
+          "id": "l04-intermediaries-and-capital-flow",
+          "title": "Intermediaries and Capital Flow",
+          "summary": "Learn how banks and brokers connect those with excess capital to those who need it for productive use."
+        },
+        {
+          "id": "l05-purpose-of-financial-systems",
+          "title": "The Purpose of Financial Systems",
+          "summary": "Understand how efficient financial systems drive economic growth by allocating resources to their most effective uses."
+        }
+      ]
+    },
+    {
+      "id": "m02-time-value-of-money",
+      "title": "Time Value of Money",
+      "summary": "Learners will master the mathematical principles that determine why a dollar today is worth more than a dollar tomorrow.",
+      "lessons": [
+        {
+          "id": "l01-power-of-compound-interest",
+          "title": "The Power of Compound Interest",
+          "summary": "Understand how interest earned on interest leads to exponential growth over long periods."
+        },
+        {
+          "id": "l02-calculating-future-and-present-value",
+          "title": "Calculating Future and Present Value",
+          "summary": "Learn to discount future cash flows to determine their equivalent value in today's terms."
+        },
+        {
+          "id": "l03-valuing-multiple-cash-flows",
+          "title": "Valuing Multiple Cash Flows",
+          "summary": "Understand how to value a series of payments, such as annuities, using consistent discount rates."
+        },
+        {
+          "id": "l04-effective-versus-nominal-rates",
+          "title": "Effective Versus Nominal Rates",
+          "summary": "Learn how the frequency of compounding changes the actual interest paid or earned on an account."
+        },
+        {
+          "id": "l05-solving-for-time-and-rates",
+          "title": "Solving for Time and Rates",
+          "summary": "Understand how to determine the necessary growth rate or time period required to reach a specific financial goal."
+        }
+      ]
+    },
+    {
+      "id": "m03-interest-rates-and-bonds",
+      "title": "Interest Rates and Bonds",
+      "summary": "Learners will understand the mechanics of debt securities and how their values fluctuate in response to market interest rates.",
+      "lessons": [
+        {
+          "id": "l01-characteristics-of-debt-securities",
+          "title": "Characteristics of Debt Securities",
+          "summary": "Understand the basic structure of bonds including face value, coupon rates, and maturity dates."
+        },
+        {
+          "id": "l02-inverse-relationship",
+          "title": "The Inverse Relationship",
+          "summary": "Learn why bond prices fall when market interest rates rise and vice versa."
+        },
+        {
+          "id": "l03-understanding-yield-to-maturity",
+          "title": "Understanding Yield to Maturity",
+          "summary": "Understand the total expected return of a bond if held until its final payment date."
+        },
+        {
+          "id": "l04-interest-rate-risk-factors",
+          "title": "Interest Rate Risk Factors",
+          "summary": "Explore how the time remaining until maturity affects a bond's sensitivity to rate changes."
+        },
+        {
+          "id": "l05-credit-risk-and-default-premiums",
+          "title": "Credit Risk and Default Premiums",
+          "summary": "Understand how the likelihood of a borrower failing to pay influences the interest rate they must offer."
+        }
+      ]
+    },
+    {
+      "id": "m04-quantifying-risk-and-return",
+      "title": "Quantifying Risk and Return",
+      "summary": "Learners will understand how to measure financial performance and the volatility associated with different assets.",
+      "lessons": [
+        {
+          "id": "l01-measuring-historical-performance",
+          "title": "Measuring Historical Performance",
+          "summary": "Learn how to calculate average annual returns to assess past investment results."
+        },
+        {
+          "id": "l02-expected-return-and-probability",
+          "title": "Expected Return and Probability",
+          "summary": "Understand how to forecast potential future returns based on different economic scenarios."
+        },
+        {
+          "id": "l03-variance-and-standard-deviation",
+          "title": "Variance and Standard Deviation",
+          "summary": "Learn the statistical tools used to measure the volatility and riskiness of a financial asset."
+        },
+        {
+          "id": "l04-fundamental-risk-return-tradeoff",
+          "title": "The Fundamental Risk Return Tradeoff",
+          "summary": "Understand why investors require higher potential returns to compensate for taking on higher levels of uncertainty."
+        },
+        {
+          "id": "l05-real-versus-nominal-returns",
+          "title": "Real Versus Nominal Returns",
+          "summary": "Learn to adjust investment returns for the effects of inflation to see actual purchasing power gains."
+        }
+      ]
+    },
+    {
+      "id": "m05-power-of-diversification",
+      "title": "The Power of Diversification",
+      "summary": "Learners will understand how combining different assets can reduce overall risk without necessarily sacrificing return.",
+      "lessons": [
+        {
+          "id": "l01-systematic-versus-unsystematic-risk",
+          "title": "Systematic Versus Unsystematic Risk",
+          "summary": "Understand the difference between risks that affect the whole market and risks specific to a single company."
+        },
+        {
+          "id": "l02-correlation-and-portfolio-variance",
+          "title": "Correlation and Portfolio Variance",
+          "summary": "Learn how the way assets move together determines the total risk of a combined portfolio."
+        },
+        {
+          "id": "l03-efficient-frontier-concept",
+          "title": "The Efficient Frontier Concept",
+          "summary": "Understand how to identify the mix of assets that provides the highest return for a given level of risk."
+        },
+        {
+          "id": "l04-beta-and-market-sensitivity",
+          "title": "Beta and Market Sensitivity",
+          "summary": "Learn how to measure an individual asset's volatility relative to the broader market."
+        },
+        {
+          "id": "l05-capital-asset-pricing-model",
+          "title": "The Capital Asset Pricing Model",
+          "summary": "Understand the standard framework for determining the required return on an asset based on its market risk."
+        }
+      ]
+    },
+    {
+      "id": "m06-principles-of-equity-valuation",
+      "title": "Principles of Equity Valuation",
+      "summary": "Learners will understand the fundamental methods used to estimate the intrinsic value of a company's stock.",
+      "lessons": [
+        {
+          "id": "l01-ownership-and-common-stock",
+          "title": "Ownership and Common Stock",
+          "summary": "Understand the rights of equity holders and their residual claim on a company's assets."
+        },
+        {
+          "id": "l02-dividend-discount-model",
+          "title": "The Dividend Discount Model",
+          "summary": "Learn how to value a stock based on the present value of all its future expected dividends."
+        },
+        {
+          "id": "l03-growth-rates-and-terminal-value",
+          "title": "Growth Rates and Terminal Value",
+          "summary": "Understand how assumptions about a company's long-term growth impact its current valuation."
+        },
+        {
+          "id": "l04-price-to-earnings-multiples",
+          "title": "Price to Earnings Multiples",
+          "summary": "Learn how to use relative valuation metrics to compare the pricing of different companies."
+        },
+        {
+          "id": "l05-discounted-cash-flow-analysis",
+          "title": "Discounted Cash Flow Analysis",
+          "summary": "Understand the comprehensive framework of valuing a business based on its projected free cash flows."
+        }
+      ]
+    },
+    {
+      "id": "m07-capital-budgeting-decisions",
+      "title": "Capital Budgeting Decisions",
+      "summary": "Learners will understand how corporations decide which long-term projects and investments to pursue.",
+      "lessons": [
+        {
+          "id": "l01-net-present-value-rule",
+          "title": "Net Present Value Rule",
+          "summary": "Learn why the Net Present Value is the primary tool for determining if a project creates value."
+        },
+        {
+          "id": "l02-internal-rate-of-return",
+          "title": "Internal Rate of Return",
+          "summary": "Understand how to calculate the percentage return a project is expected to generate."
+        },
+        {
+          "id": "l03-payback-period-and-its-limits",
+          "title": "Payback Period and Its Limits",
+          "summary": "Explore the simple method of measuring how long it takes to recoup an investment and its drawbacks."
+        },
+        {
+          "id": "l04-incremental-cash-flow-analysis",
+          "title": "Incremental Cash Flow Analysis",
+          "summary": "Learn to identify which specific costs and revenues should be included in a project evaluation."
+        },
+        {
+          "id": "l05-comparing-mutually-exclusive-projects",
+          "title": "Comparing Mutually Exclusive Projects",
+          "summary": "Understand how to choose between multiple viable projects when only one can be selected."
+        }
+      ]
+    },
+    {
+      "id": "m08-corporate-capital-structure",
+      "title": "Corporate Capital Structure",
+      "summary": "Learners will understand how firms balance debt and equity to fund their operations and minimize costs.",
+      "lessons": [
+        {
+          "id": "l01-debt-versus-equity-financing",
+          "title": "Debt Versus Equity Financing",
+          "summary": "Understand the advantages and disadvantages of borrowing money versus selling ownership stakes."
+        },
+        {
+          "id": "l02-weighted-average-cost-of-capital",
+          "title": "Weighted Average Cost of Capital",
+          "summary": "Learn how to calculate the average rate a company pays to all its security holders to finance its assets."
+        },
+        {
+          "id": "l03-financial-leverage-and-risk",
+          "title": "Financial Leverage and Risk",
+          "summary": "Understand how using debt can magnify both potential returns for shareholders and the risk of bankruptcy."
+        },
+        {
+          "id": "l04-optimal-capital-structure-theory",
+          "title": "Optimal Capital Structure Theory",
+          "summary": "Explore the theoretical balance between the tax benefits of debt and the costs of financial distress."
+        },
+        {
+          "id": "l05-dividend-policy-and-retained-earnings",
+          "title": "Dividend Policy and Retained Earnings",
+          "summary": "Understand how companies decide whether to pay out profits to shareholders or reinvest them in the business."
+        }
+      ]
+    },
+    {
+      "id": "m09-financial-markets-and-institutions",
+      "title": "Financial Markets and Institutions",
+      "summary": "Learners will understand the infrastructure of the financial world and how prices are formed through interaction.",
+      "lessons": [
+        {
+          "id": "l01-primary-and-secondary-markets",
+          "title": "Primary and Secondary Markets",
+          "summary": "Understand the difference between the initial sale of securities and the subsequent trading between investors."
+        },
+        {
+          "id": "l02-role-of-commercial-banks",
+          "title": "The Role of Commercial Banks",
+          "summary": "Learn how banks manage deposits and provide loans while managing their own liquidity and risk."
+        },
+        {
+          "id": "l03-investment-banks-and-underwriting",
+          "title": "Investment Banks and Underwriting",
+          "summary": "Understand how specialized firms help corporations and governments raise capital through public offerings."
+        },
+        {
+          "id": "l04-price-discovery-and-liquidity",
+          "title": "Price Discovery and Liquidity",
+          "summary": "Explore how the interaction of many buyers and sellers results in a market price that reflects available information."
+        },
+        {
+          "id": "l05-regulation-and-market-integrity",
+          "title": "Regulation and Market Integrity",
+          "summary": "Understand the role of oversight in maintaining fair markets and protecting participants from fraud."
+        }
+      ]
+    },
+    {
+      "id": "m10-efficiency-and-behavioral-finance",
+      "title": "Efficiency and Behavioral Finance",
+      "summary": "Learners will understand the debate between rational market theories and the psychological realities of investor behavior.",
+      "lessons": [
+        {
+          "id": "l01-efficient-market-hypothesis",
+          "title": "The Efficient Market Hypothesis",
+          "summary": "Understand the theory that asset prices reflect all available information at any given time."
+        },
+        {
+          "id": "l02-forms-of-market-efficiency",
+          "title": "Forms of Market Efficiency",
+          "summary": "Learn the distinctions between weak, semi-strong, and strong versions of market efficiency."
+        },
+        {
+          "id": "l03-cognitive-biases-in-finance",
+          "title": "Cognitive Biases in Finance",
+          "summary": "Understand how mental shortcuts like overconfidence and loss aversion lead to suboptimal financial decisions."
+        },
+        {
+          "id": "l04-market-anomalies-and-bubbles",
+          "title": "Market Anomalies and Bubbles",
+          "summary": "Explore historical instances where market prices deviated significantly from fundamental values."
+        },
+        {
+          "id": "l05-limits-to-arbitrage",
+          "title": "Limits to Arbitrage",
+          "summary": "Understand why rational investors cannot always correct mispricings in the market immediately."
+        }
+      ]
+    },
+    {
+      "id": "m11-personal-finance-foundations",
+      "title": "Personal Finance Foundations",
+      "summary": "Learners will understand how to apply core financial principles to manage their own resources and long-term security.",
+      "lessons": [
+        {
+          "id": "l01-budgeting-and-cash-flow-management",
+          "title": "Budgeting and Cash Flow Management",
+          "summary": "Understand how to track income and expenses to ensure savings goals are met."
+        },
+        {
+          "id": "l02-emergency-funds-and-liquidity",
+          "title": "Emergency Funds and Liquidity",
+          "summary": "Learn the importance of maintaining accessible cash to protect against unexpected financial shocks."
+        },
+        {
+          "id": "l03-retirement-account-structures",
+          "title": "Retirement Account Structures",
+          "summary": "Understand the general benefits of tax-advantaged accounts for long-term wealth accumulation."
+        },
+        {
+          "id": "l04-impact-of-inflation-on-purchasing-power",
+          "title": "Impact of Inflation on Purchasing Power",
+          "summary": "Understand how the rising cost of living erodes the value of cash over decades."
+        },
+        {
+          "id": "l05-insurance-and-risk-management",
+          "title": "Insurance and Risk Management",
+          "summary": "Learn how to use insurance to transfer large, catastrophic risks away from the individual."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-financial-thinking",
+      "title": "Capstone Financial Thinking",
+      "summary": "Learners will synthesize the course material into a coherent framework for making clear-headed financial decisions.",
+      "lessons": [
+        {
+          "id": "l01-thinking-in-probabilities",
+          "title": "Thinking in Probabilities",
+          "summary": "Understand how to move away from binary thinking and assess decisions based on ranges of outcomes."
+        },
+        {
+          "id": "l02-importance-of-time-horizons",
+          "title": "The Importance of Time Horizons",
+          "summary": "Learn how the length of time you plan to hold an asset dictates the appropriate level of risk."
+        },
+        {
+          "id": "l03-opportunity-cost-in-every-decision",
+          "title": "Opportunity Cost in Every Decision",
+          "summary": "Understand that the cost of any financial choice is the value of the next best alternative foregone."
+        },
+        {
+          "id": "l04-maintaining-long-term-discipline",
+          "title": "Maintaining Long Term Discipline",
+          "summary": "Explore strategies for sticking to a financial plan during periods of market volatility and emotional stress."
+        },
+        {
+          "id": "l05-synthesizing-financial-wisdom",
+          "title": "Synthesizing Financial Wisdom",
+          "summary": "Understand how to combine valuation, risk assessment, and behavioral awareness into a unified worldview."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "law-basics",
+  "title": "Law Basics",
+  "tagline": "How legal systems work: contracts, torts, property, criminal and constitutional law.",
+  "description": "A general introduction to law. It covers legal systems and courts, legal reasoning, contracts, torts, property, criminal law, constitutional rights, and business and employment law.",
+  "category": "Social Sciences",
+  "color": "#5c4b2e",
+  "modules": [
+    {
+      "id": "m01-foundations-and-sources-of-law",
+      "title": "Foundations and Sources of Law",
+      "summary": "Learners will understand the origins of legal authority and the differences between common law and civil law systems.",
+      "lessons": [
+        {
+          "id": "l01-concept-of-the-rule-of-law",
+          "title": "The Concept of the Rule of Law",
+          "summary": "This lesson explains why law exists to provide order and predictability within a society."
+        },
+        {
+          "id": "l02-primary-sources-of-legal-authority",
+          "title": "Primary Sources of Legal Authority",
+          "summary": "Learners will identify how constitutions, statutes, and administrative regulations create binding rules."
+        },
+        {
+          "id": "l03-common-law-and-civil-law-systems",
+          "title": "Common Law and Civil Law Systems",
+          "summary": "This lesson compares the judge-made law of the English tradition with the code-based systems of Continental Europe."
+        },
+        {
+          "id": "l04-hierarchy-of-laws",
+          "title": "The Hierarchy of Laws",
+          "summary": "Learners will understand how federal and state laws interact and which authority prevails in a conflict."
+        },
+        {
+          "id": "l05-state-versus-federal-jurisdictions",
+          "title": "State versus Federal Jurisdictions",
+          "summary": "This lesson clarifies the division of power between national and local governments in the United States."
+        }
+      ]
+    },
+    {
+      "id": "m02-court-system-and-procedure",
+      "title": "The Court System and Procedure",
+      "summary": "Learners will understand how cases move through the judiciary and the roles of various legal participants.",
+      "lessons": [
+        {
+          "id": "l01-structure-of-the-court-system",
+          "title": "Structure of the Court System",
+          "summary": "This lesson maps the progression from trial courts to appellate courts and supreme courts."
+        },
+        {
+          "id": "l02-subject-matter-and-personal-jurisdiction",
+          "title": "Subject Matter and Personal Jurisdiction",
+          "summary": "Learners will understand the requirements a court must meet to legally hear a specific case."
+        },
+        {
+          "id": "l03-anatomy-of-a-lawsuit",
+          "title": "The Anatomy of a Lawsuit",
+          "summary": "This lesson outlines the stages of civil litigation from the initial complaint through discovery."
+        },
+        {
+          "id": "l04-judges-juries-and-the-trial-process",
+          "title": "Judges Juries and the Trial Process",
+          "summary": "Learners will identify the distinct responsibilities of the finder of fact and the arbiter of law."
+        },
+        {
+          "id": "l05-standards-and-burdens-of-proof",
+          "title": "Standards and Burdens of Proof",
+          "summary": "This lesson explains the different evidentiary thresholds required in civil and criminal proceedings."
+        }
+      ]
+    },
+    {
+      "id": "m03-legal-reasoning-and-interpretation",
+      "title": "Legal Reasoning and Interpretation",
+      "summary": "Learners will understand how lawyers analyze cases and interpret the meaning of written laws.",
+      "lessons": [
+        {
+          "id": "l01-doctrine-of-stare-decisis",
+          "title": "The Doctrine of Stare Decisis",
+          "summary": "This lesson explains how past judicial decisions create binding precedent for future cases."
+        },
+        {
+          "id": "l02-reading-and-briefing-a-case",
+          "title": "Reading and Briefing a Case",
+          "summary": "Learners will learn to identify the facts, issues, and legal holdings within a judicial opinion."
+        },
+        {
+          "id": "l03-methods-of-statutory-interpretation",
+          "title": "Methods of Statutory Interpretation",
+          "summary": "This lesson explores how courts use text, intent, and purpose to clarify ambiguous legislation."
+        },
+        {
+          "id": "l04-analogical-reasoning-in-law",
+          "title": "Analogical Reasoning in Law",
+          "summary": "Learners will understand how to apply existing legal rules to new and slightly different factual scenarios."
+        },
+        {
+          "id": "l05-distinguishing-cases-and-overruling",
+          "title": "Distinguishing Cases and Overruling Precedent",
+          "summary": "This lesson describes the circumstances under which a court may deviate from prior rulings."
+        }
+      ]
+    },
+    {
+      "id": "m04-contract-formation",
+      "title": "Contract Formation",
+      "summary": "Learners will understand the essential elements required to create a legally binding agreement.",
+      "lessons": [
+        {
+          "id": "l01-essential-elements-of-a-contract",
+          "title": "Essential Elements of a Contract",
+          "summary": "This lesson introduces the core requirements of mutual assent and legal enforceability."
+        },
+        {
+          "id": "l02-offer-and-acceptance",
+          "title": "Offer and Acceptance",
+          "summary": "Learners will understand the mechanics of how two parties reach a meeting of the minds."
+        },
+        {
+          "id": "l03-requirement-of-consideration",
+          "title": "The Requirement of Consideration",
+          "summary": "This lesson explains why a contract must involve an exchange of value to be valid."
+        },
+        {
+          "id": "l04-capacity-and-legality",
+          "title": "Capacity and Legality",
+          "summary": "Learners will identify who is legally allowed to enter contracts and what subjects are prohibited."
+        },
+        {
+          "id": "l05-written-versus-oral-agreements",
+          "title": "Written versus Oral Agreements",
+          "summary": "This lesson covers the Statute of Frauds and when a contract must be in writing to be enforced."
+        }
+      ]
+    },
+    {
+      "id": "m05-contract-performance-and-remedies",
+      "title": "Contract Performance and Remedies",
+      "summary": "Learners will understand what happens when a contract is broken and how courts resolve disputes.",
+      "lessons": [
+        {
+          "id": "l01-interpreting-contractual-language",
+          "title": "Interpreting Contractual Language",
+          "summary": "This lesson explains the rules courts use to determine the meaning of disputed terms."
+        },
+        {
+          "id": "l02-breach-of-contract",
+          "title": "Breach of Contract",
+          "summary": "Learners will distinguish between material breaches and minor deviations from an agreement."
+        },
+        {
+          "id": "l03-common-defenses-to-enforcement",
+          "title": "Common Defenses to Enforcement",
+          "summary": "This lesson explores how fraud, duress, or unconscionability can invalidate a contract."
+        },
+        {
+          "id": "l04-monetary-damages-and-equitable-remedies",
+          "title": "Monetary Damages and Equitable Remedies",
+          "summary": "Learners will understand how courts compensate injured parties through money or specific performance."
+        },
+        {
+          "id": "l05-excuses-for-nonperformance",
+          "title": "Excuses for Nonperformance",
+          "summary": "This lesson covers legal justifications for failing to perform, such as impossibility or frustration of purpose."
+        }
+      ]
+    },
+    {
+      "id": "m06-law-of-torts",
+      "title": "The Law of Torts",
+      "summary": "Learners will understand civil liability for injuries and damages caused by wrongful acts.",
+      "lessons": [
+        {
+          "id": "l01-introduction-to-civil-wrongs",
+          "title": "Introduction to Civil Wrongs",
+          "summary": "This lesson distinguishes tort law from criminal law and contract law."
+        },
+        {
+          "id": "l02-four-elements-of-negligence",
+          "title": "The Four Elements of Negligence",
+          "summary": "Learners will understand duty, breach, causation, and damages as the foundation of injury claims."
+        },
+        {
+          "id": "l03-intentional-torts",
+          "title": "Intentional Torts",
+          "summary": "This lesson covers specific wrongs like battery, assault, and defamation where intent is required."
+        },
+        {
+          "id": "l04-strict-liability-and-product-safety",
+          "title": "Strict Liability and Product Safety",
+          "summary": "Learners will understand when a party is held liable for damages regardless of their level of care."
+        },
+        {
+          "id": "l05-affirmative-defenses-in-tort-law",
+          "title": "Affirmative Defenses in Tort Law",
+          "summary": "This lesson explains how assumption of risk and comparative negligence can reduce or bar recovery."
+        }
+      ]
+    },
+    {
+      "id": "m07-property-law",
+      "title": "Property Law",
+      "summary": "Learners will understand the legal rights associated with owning and possessing land and objects.",
+      "lessons": [
+        {
+          "id": "l01-real-versus-personal-property",
+          "title": "Real versus Personal Property",
+          "summary": "This lesson defines the legal distinction between land and movable assets."
+        },
+        {
+          "id": "l02-ownership-interests-and-estates",
+          "title": "Ownership Interests and Estates",
+          "summary": "Learners will understand different levels of ownership, from absolute rights to temporary leases."
+        },
+        {
+          "id": "l03-rights-of-possession-and-adverse-possession",
+          "title": "Rights of Possession and Adverse Possession",
+          "summary": "This lesson explains how physical control of property can lead to legal ownership over time."
+        },
+        {
+          "id": "l04-easements-and-land-use-restrictions",
+          "title": "Easements and Land Use Restrictions",
+          "summary": "Learners will understand how others may have limited rights to use or cross someone else's land."
+        },
+        {
+          "id": "l05-intellectual-property-basics",
+          "title": "Intellectual Property Basics",
+          "summary": "This lesson introduces the legal protections for intangible creations like inventions and art."
+        }
+      ]
+    },
+    {
+      "id": "m08-criminal-law-and-process",
+      "title": "Criminal Law and Process",
+      "summary": "Learners will understand the elements of crimes and the constitutional protections afforded to defendants.",
+      "lessons": [
+        {
+          "id": "l01-actus-reus-and-mens-rea",
+          "title": "Actus Reus and Mens Rea",
+          "summary": "This lesson explains the requirement of both a physical act and a specific mental state for a crime."
+        },
+        {
+          "id": "l02-categorizing-crimes",
+          "title": "Categorizing Crimes",
+          "summary": "Learners will distinguish between felonies, misdemeanors, and crimes that do not require intent."
+        },
+        {
+          "id": "l03-defenses-to-criminal-liability",
+          "title": "Defenses to Criminal Liability",
+          "summary": "This lesson covers legal justifications such as self-defense, necessity, and insanity."
+        },
+        {
+          "id": "l04-constitutional-protections-for-the-accused",
+          "title": "Constitutional Protections for the Accused",
+          "summary": "Learners will understand rights regarding search and seizure, self-incrimination, and legal counsel."
+        },
+        {
+          "id": "l05-criminal-litigation-cycle",
+          "title": "The Criminal Litigation Cycle",
+          "summary": "This lesson tracks a case from arrest and arraignment through plea bargaining and sentencing."
+        }
+      ]
+    },
+    {
+      "id": "m09-constitutional-law",
+      "title": "Constitutional Law",
+      "summary": "Learners will understand the framework of the United States government and the limits of its power.",
+      "lessons": [
+        {
+          "id": "l01-separation-of-powers",
+          "title": "Separation of Powers",
+          "summary": "This lesson explains the distinct roles and checks of the legislative, executive, and judicial branches."
+        },
+        {
+          "id": "l02-federalism-and-state-sovereignty",
+          "title": "Federalism and State Sovereignty",
+          "summary": "Learners will understand how the Constitution divides authority between national and state governments."
+        },
+        {
+          "id": "l03-power-of-judicial-review",
+          "title": "The Power of Judicial Review",
+          "summary": "This lesson explains how courts determine the constitutionality of laws, as established in Marbury v. Madison."
+        },
+        {
+          "id": "l04-due-process-of-law",
+          "title": "Due Process of Law",
+          "summary": "Learners will understand the requirements for fair procedures and the protection of fundamental liberties."
+        },
+        {
+          "id": "l05-commerce-clause",
+          "title": "The Commerce Clause",
+          "summary": "This lesson explores the primary source of federal power to regulate economic activity."
+        }
+      ]
+    },
+    {
+      "id": "m10-civil-rights-and-equal-protection",
+      "title": "Civil Rights and Equal Protection",
+      "summary": "Learners will understand the legal protections against discrimination and the scope of individual liberties.",
+      "lessons": [
+        {
+          "id": "l01-equal-protection-clause",
+          "title": "The Equal Protection Clause",
+          "summary": "This lesson explains the constitutional requirement that governments treat similarly situated people equally."
+        },
+        {
+          "id": "l02-standards-of-judicial-scrutiny",
+          "title": "Standards of Judicial Scrutiny",
+          "summary": "Learners will understand how courts evaluate the legality of laws that treat groups differently."
+        },
+        {
+          "id": "l03-modern-anti-discrimination-statutes",
+          "title": "Modern Anti-Discrimination Statutes",
+          "summary": "This lesson covers the impact of the Civil Rights Act on private conduct and employment."
+        },
+        {
+          "id": "l04-freedom-of-speech-and-expression",
+          "title": "Freedom of Speech and Expression",
+          "summary": "Learners will understand the broad protections of the First Amendment and its narrow exceptions."
+        },
+        {
+          "id": "l05-freedom-of-religion",
+          "title": "Freedom of Religion",
+          "summary": "This lesson explains the Establishment Clause and the Free Exercise Clause of the First Amendment."
+        }
+      ]
+    },
+    {
+      "id": "m11-business-and-employment-law",
+      "title": "Business and Employment Law",
+      "summary": "Learners will understand the legal structures of commerce and the rights of workers.",
+      "lessons": [
+        {
+          "id": "l01-agency-and-fiduciary-duties",
+          "title": "Agency and Fiduciary Duties",
+          "summary": "This lesson explains the legal relationship when one person acts on behalf of another."
+        },
+        {
+          "id": "l02-choosing-a-business-entity",
+          "title": "Choosing a Business Entity",
+          "summary": "Learners will compare sole proprietorships, partnerships, and corporations."
+        },
+        {
+          "id": "l03-corporate-veil",
+          "title": "The Corporate Veil",
+          "summary": "This lesson explains limited liability and the rare circumstances where owners are held personally responsible."
+        },
+        {
+          "id": "l04-employment-at-will",
+          "title": "Employment at Will",
+          "summary": "Learners will understand the default legal rule for hiring and firing in the United States."
+        },
+        {
+          "id": "l05-workplace-protections-and-labor-law",
+          "title": "Workplace Protections and Labor Law",
+          "summary": "This lesson covers federal laws regarding wages, safety, and the right to organize."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-in-legal-thinking",
+      "title": "Capstone in Legal Thinking",
+      "summary": "Learners will synthesize their knowledge and understand the professional and ethical context of the law.",
+      "lessons": [
+        {
+          "id": "l01-thinking-like-a-lawyer",
+          "title": "Thinking Like a Lawyer",
+          "summary": "This lesson teaches how to synthesize rules and facts to predict legal outcomes."
+        },
+        {
+          "id": "l02-limits-of-general-information",
+          "title": "The Limits of General Information",
+          "summary": "Learners will understand why general legal knowledge is not a substitute for specific legal advice."
+        },
+        {
+          "id": "l03-legal-ethics-and-professional-responsibility",
+          "title": "Legal Ethics and Professional Responsibility",
+          "summary": "This lesson introduces the ethical duties lawyers owe to their clients and the justice system."
+        },
+        {
+          "id": "l04-globalization-and-international-law",
+          "title": "Globalization and International Law",
+          "summary": "Learners will explore how domestic legal principles interact with international treaties and norms."
+        },
+        {
+          "id": "l05-future-of-the-legal-profession",
+          "title": "The Future of the Legal Profession",
+          "summary": "This lesson discusses how technology and evolving social needs are changing the practice of law."
+        }
+      ]
+    }
+  ]
+}

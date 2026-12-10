@@ -7,6 +7,8 @@ Standing state (v0.5.0, 2026-12-09): 16 subjects, 1,032 pages, Hadley and Trevor
 voice ids are permanent; growth is additive. Nothing here overrides the license rules in
 docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and structure only).
 
+Update 2026-12-10: the 28 planned subjects are specified (pipeline/subjects_planned.py) and outlined (12 modules each). Lesson writing is running (13 of 1,671 written by 08:35). Order of work: planned subjects first, then depth on the 16 published subjects (Daniel's choice). Autoplay across the subject order takes turns (one lesson per subject).
+
 | # | Pathway | What it adds | Gate to publish | Status |
 |---|---|---|---|---|
 | 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |

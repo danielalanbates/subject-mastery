@@ -1,0 +1,394 @@
+{
+  "id": "logic",
+  "title": "Logic",
+  "tagline": "Valid reasoning, fallacies, propositional and predicate logic.",
+  "description": "An introduction to valid reasoning. It covers arguments and validity, propositional and predicate logic, proof, common fallacies, and the basics of inductive and causal reasoning.",
+  "category": "Mathematics & Computing",
+  "color": "#5a4a9a",
+  "modules": [
+    {
+      "id": "m01-arguments-and-validity",
+      "title": "Arguments and Validity",
+      "summary": "Learners will understand the core components of logical arguments and how deductive validity differs from inductive strength.",
+      "lessons": [
+        {
+          "id": "l01-defining-premises-and-conclusions",
+          "title": "Defining Premises and Conclusions",
+          "summary": "Learners will understand how to identify claims that support a final conclusion in spoken and written arguments."
+        },
+        {
+          "id": "l02-deductive-validity-versus-soundness",
+          "title": "Deductive Validity Versus Soundness",
+          "summary": "Learners will understand what makes a deductive argument valid and when a valid argument is also sound."
+        },
+        {
+          "id": "l03-inductive-strength-and-cogency",
+          "title": "Inductive Strength and Cogency",
+          "summary": "Learners will understand how inductive arguments offer probabilistic support rather than strict certainty."
+        },
+        {
+          "id": "l04-recognizing-implicit-assumptions",
+          "title": "Recognizing Implicit Assumptions",
+          "summary": "Learners will understand how unstated premises function within everyday deductive and inductive arguments."
+        },
+        {
+          "id": "l05-distinguishing-arguments-from-non-arguments",
+          "title": "Distinguishing Arguments from Non Arguments",
+          "summary": "Learners will understand how to differentiate logical arguments from explanations, reports, and opinions."
+        }
+      ]
+    },
+    {
+      "id": "m02-propositional-logic",
+      "title": "Propositional Logic",
+      "summary": "Learners will understand how simple statements combine through logical connectives and how truth tables evaluate truth value combinations.",
+      "lessons": [
+        {
+          "id": "l01-atomic-statements-and-connectives",
+          "title": "Atomic Statements and Connectives",
+          "summary": "Learners will understand how simple propositions combine using 'and', 'or', 'not', and 'if then'."
+        },
+        {
+          "id": "l02-building-truth-tables",
+          "title": "Building Truth Tables",
+          "summary": "Learners will understand how to construct step-by-step truth tables for compound logical statements."
+        },
+        {
+          "id": "l03-tautologies-contradictions-and-contingencies",
+          "title": "Tautologies Contradictions and Contingencies",
+          "summary": "Learners will understand how to classify statements by whether they are always true, always false, or context dependent."
+        },
+        {
+          "id": "l04-determining-logical-equivalence",
+          "title": "Determining Logical Equivalence",
+          "summary": "Learners will understand how two differently worded statements can share the exact same truth conditions."
+        },
+        {
+          "id": "l05-testing-argument-forms-with-truth-tables",
+          "title": "Testing Argument Forms with Truth Tables",
+          "summary": "Learners will understand how to use full truth tables to evaluate whether a propositional argument is valid."
+        }
+      ]
+    },
+    {
+      "id": "m03-natural-deduction",
+      "title": "Natural Deduction",
+      "summary": "Learners will understand how to construct formal step-by-step proofs using basic inference rules.",
+      "lessons": [
+        {
+          "id": "l01-modus-ponens-and-modus-tollens",
+          "title": "Modus Ponens and Modus Tollens",
+          "summary": "Learners will understand how conditional statements allow for direct affirmation and negation in arguments."
+        },
+        {
+          "id": "l02-hypothetical-and-disjunctive-syllogisms",
+          "title": "Hypothetical and Disjunctive Syllogisms",
+          "summary": "Learners will understand how to chain conditional claims and eliminate options using disjunctions."
+        },
+        {
+          "id": "l03-conjunction-and-addition-rules",
+          "title": "Conjunction and Addition Rules",
+          "summary": "Learners will understand how to join independent true claims and introduce disjunctions legally in proofs."
+        },
+        {
+          "id": "l04-subproofs-and-temporary-assumptions",
+          "title": "Subproofs and Temporary Assumptions",
+          "summary": "Learners will understand how to introduce temporary hypotheses to prove complex logical claims step by step."
+        },
+        {
+          "id": "l05-deriving-complex-proofs",
+          "title": "Deriving Complex Proofs",
+          "summary": "Learners will understand how to combine multiple rules of inference to solve multi-step propositional proofs."
+        }
+      ]
+    },
+    {
+      "id": "m04-checking-arguments",
+      "title": "Checking Arguments",
+      "summary": "Learners will understand strategies for testing validity, including indirect proofs, conditional proofs, and counterexamples.",
+      "lessons": [
+        {
+          "id": "l01-method-of-conditional-proof",
+          "title": "The Method of Conditional Proof",
+          "summary": "Learners will understand how to prove 'if then' conclusions by assuming the antecedent in a subproof."
+        },
+        {
+          "id": "l02-reductio-ad-absurdum",
+          "title": "Reductio ad Absurdum",
+          "summary": "Learners will understand how to establish a claim by proving that its negation leads to a contradiction."
+        },
+        {
+          "id": "l03-constructing-invalidity-counterexamples",
+          "title": "Constructing Invalidity Counterexamples",
+          "summary": "Learners will understand how to demonstrate argument invalidity by inventing scenario models where premises are true and the conclusion is false."
+        },
+        {
+          "id": "l04-quick-validity-checks",
+          "title": "Quick Validity Checks",
+          "summary": "Learners will understand shortcut techniques like refutation trees to evaluate complex arguments quickly."
+        },
+        {
+          "id": "l05-identifying-formal-fallacies",
+          "title": "Identifying Formal Fallacies",
+          "summary": "Learners will understand how common structural errors like affirming the consequent undermine valid reasoning."
+        }
+      ]
+    },
+    {
+      "id": "m05-predicate-logic",
+      "title": "Predicate Logic",
+      "summary": "Learners will understand how to analyze the internal structure of statements using predicates, individuals, and quantifiers.",
+      "lessons": [
+        {
+          "id": "l01-predicates-individuals-and-domains",
+          "title": "Predicates Individuals and Domains",
+          "summary": "Learners will understand how to express properties of specific subjects within a defined domain of discourse."
+        },
+        {
+          "id": "l02-universal-quantifiers",
+          "title": "Universal Quantifiers",
+          "summary": "Learners will understand how to translate claims about 'for every' individual into predicate logic notation."
+        },
+        {
+          "id": "l03-existential-quantifiers",
+          "title": "Existential Quantifiers",
+          "summary": "Learners will understand how to express claims asserting that 'there is some' individual with specific properties."
+        },
+        {
+          "id": "l04-translating-complex-english-sentences",
+          "title": "Translating Complex English Sentences",
+          "summary": "Learners will understand how to convert nuanced natural language sentences into precise quantified logic statements."
+        },
+        {
+          "id": "l05-domain-restrictions-and-categorical-claims",
+          "title": "Domain Restrictions and Categorical Claims",
+          "summary": "Learners will understand how quantifiers represent categorical claims like 'all A are B' or 'some A are not B'."
+        }
+      ]
+    },
+    {
+      "id": "m06-quantified-reasoning",
+      "title": "Quantified Reasoning",
+      "summary": "Learners will understand how to perform formal proofs and handle relational predicates with nested quantifiers.",
+      "lessons": [
+        {
+          "id": "l01-negating-universal-and-existential",
+          "title": "Negating Universal and Existential Quantifiers",
+          "summary": "Learners will understand how logical negation transforms 'for every' into 'there is some' and vice versa."
+        },
+        {
+          "id": "l02-universal-instantiation-and-generalization",
+          "title": "Universal Instantiation and Generalization",
+          "summary": "Learners will understand the rules for stripping and applying universal quantifiers in natural deduction proofs."
+        },
+        {
+          "id": "l03-existential-instantiation-and-generalization",
+          "title": "Existential Instantiation and Generalization",
+          "summary": "Learners will understand the rules for working with existential instances without introducing scope errors."
+        },
+        {
+          "id": "l04-multiple-and-nested-quantifiers",
+          "title": "Multiple and Nested Quantifiers",
+          "summary": "Learners will understand how order matters when statements involve multiple quantifiers like 'for every X there is some Y'."
+        },
+        {
+          "id": "l05-expressing-relations-and-identity",
+          "title": "Expressing Relations and Identity",
+          "summary": "Learners will understand how predicate logic models multi-place relations and statements of identity."
+        }
+      ]
+    },
+    {
+      "id": "m07-informal-fallacies-i",
+      "title": "Informal Fallacies I",
+      "summary": "Learners will understand how to identify and dismantle common fallacies of relevance and presumption in public debate.",
+      "lessons": [
+        {
+          "id": "l01-ad-hominem-attacks",
+          "title": "Ad Hominem Attacks",
+          "summary": "Learners will understand how personal attacks misdirect attention away from the logical merits of an argument."
+        },
+        {
+          "id": "l02-straw-man-fallacy",
+          "title": "The Straw Man Fallacy",
+          "summary": "Learners will understand how misrepresenting an opponent's position creates an artificially weak target."
+        },
+        {
+          "id": "l03-false-dilemma",
+          "title": "The False Dilemma",
+          "summary": "Learners will understand how restricting options to two extremes hides viable middle-ground alternatives."
+        },
+        {
+          "id": "l04-appeal-to-ignorance",
+          "title": "Appeal to Ignorance",
+          "summary": "Learners will understand why claiming a statement is true simply because it has not been proven false is flawed."
+        },
+        {
+          "id": "l05-begging-the-question",
+          "title": "Begging the Question",
+          "summary": "Learners will understand how circular reasoning assumes the truth of the conclusion within its own premises."
+        }
+      ]
+    },
+    {
+      "id": "m08-informal-fallacies-ii",
+      "title": "Informal Fallacies II",
+      "summary": "Learners will understand how to spot structural errors in causal, generalization, and emotional arguments.",
+      "lessons": [
+        {
+          "id": "l01-slippery-slope-arguments",
+          "title": "Slippery Slope Arguments",
+          "summary": "Learners will understand how claiming an unstoppable chain reaction without evidence undermines sound reasoning."
+        },
+        {
+          "id": "l02-hasty-generalizations",
+          "title": "Hasty Generalizations",
+          "summary": "Learners will understand the fallacy of drawing broad conclusions from unrepresentatively small sample sizes."
+        },
+        {
+          "id": "l03-equivocation-and-ambiguity",
+          "title": "Equivocation and Ambiguity",
+          "summary": "Learners will understand how shifting the meaning of a key term mid-argument invalidates the conclusion."
+        },
+        {
+          "id": "l04-post-hoc-ergo-propter-hoc",
+          "title": "Post Hoc Ergo Propter Hoc",
+          "summary": "Learners will understand why assuming sequence implies causation leads to faulty causal claims."
+        },
+        {
+          "id": "l05-misuse-of-authority-and-emotion",
+          "title": "Misuse of Authority and Emotion",
+          "summary": "Learners will understand how improper appeals to popular sentiment or illegitimate authority obscure logical evidence."
+        }
+      ]
+    },
+    {
+      "id": "m09-inductive-reasoning-and-probability",
+      "title": "Inductive Reasoning and Probability",
+      "summary": "Learners will understand how probabilistic reasoning, sample evaluation, and Bayesian updates inform non-deductive arguments.",
+      "lessons": [
+        {
+          "id": "l01-evaluating-inductive-strength",
+          "title": "Evaluating Inductive Strength",
+          "summary": "Learners will understand how to measure the likelihood of conclusions supported by observational premises."
+        },
+        {
+          "id": "l02-samples-and-representative-data",
+          "title": "Samples and Representative Data",
+          "summary": "Learners will understand how sample size and selection bias impact the reliability of inductive generalizations."
+        },
+        {
+          "id": "l03-base-rate-fallacy",
+          "title": "The Base Rate Fallacy",
+          "summary": "Learners will understand why ignoring background probabilities distorts accurate assessment of risk and likelihood."
+        },
+        {
+          "id": "l04-bayes-theorem-in-plain-words",
+          "title": "Bayes Theorem in Plain Words",
+          "summary": "Learners will understand how to update initial beliefs systematically when presented with new empirical evidence."
+        },
+        {
+          "id": "l05-expected-value-and-decision-trees",
+          "title": "Expected Value and Decision Trees",
+          "summary": "Learners will understand how probability and utility combine to guide rational decision-making under uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "m10-causal-reasoning",
+      "title": "Causal Reasoning",
+      "summary": "Learners will understand how to evaluate causal claims using Mill's methods, controlled experiments, and confounding variable analysis.",
+      "lessons": [
+        {
+          "id": "l01-distinguishing-correlation-from-causation",
+          "title": "Distinguishing Correlation from Causation",
+          "summary": "Learners will understand why two events occurring together does not prove that one caused the other."
+        },
+        {
+          "id": "l02-mills-methods-of-agreement-and-difference",
+          "title": "Mills Methods of Agreement and Difference",
+          "summary": "Learners will understand how systematic comparison isolates necessary and sufficient causes of events."
+        },
+        {
+          "id": "l03-mills-method-of-concomitant-variations",
+          "title": "Mills Method of Concomitant Variations",
+          "summary": "Learners will understand how tracking quantitative changes between variables helps identify potential causal relationships."
+        },
+        {
+          "id": "l04-controlled-comparisons-and-experiments",
+          "title": "Controlled Comparisons and Experiments",
+          "summary": "Learners will understand how control groups and randomization isolate true causal mechanisms from noise."
+        },
+        {
+          "id": "l05-confounding-variables-and-common-causes",
+          "title": "Confounding Variables and Common Causes",
+          "summary": "Learners will understand how unmeasured third factors can create deceptive relationships between variables."
+        }
+      ]
+    },
+    {
+      "id": "m11-formal-systems-and-their-limits",
+      "title": "Formal Systems and Their Limits",
+      "summary": "Learners will understand the theoretical foundations of formal logical systems and the scope of Gödel's incompleteness theorems.",
+      "lessons": [
+        {
+          "id": "l01-syntax-versus-semantics",
+          "title": "Syntax Versus Semantics",
+          "summary": "Learners will understand the difference between formal symbol manipulation and meaningful logical interpretation."
+        },
+        {
+          "id": "l02-consistency-and-soundness-of-systems",
+          "title": "Consistency and Soundness of Systems",
+          "summary": "Learners will understand what it means for an entire formal system to be free of internal contradictions."
+        },
+        {
+          "id": "l03-completeness-of-logical-systems",
+          "title": "Completeness of Logical Systems",
+          "summary": "Learners will understand how a formal system guarantees that all valid truths can be derived as theorems."
+        },
+        {
+          "id": "l04-outline-of-g-dels-incompleteness",
+          "title": "The Outline of Gödels Incompleteness",
+          "summary": "Learners will understand why any sufficiently powerful consistent formal system contains truths it cannot prove."
+        },
+        {
+          "id": "l05-implications-of-logical-limits",
+          "title": "Implications of Logical Limits",
+          "summary": "Learners will understand what mathematical and philosophical boundaries Gödel's results place on formal reasoning."
+        }
+      ]
+    },
+    {
+      "id": "m12-evaluating-everyday-arguments",
+      "title": "Evaluating Everyday Arguments",
+      "summary": "Learners will understand how to apply complete logical analysis to reconstruct and evaluate complex real-world debates.",
+      "lessons": [
+        {
+          "id": "l01-reconstructing-real-world-arguments",
+          "title": "Reconstructing Real World Arguments",
+          "summary": "Learners will understand how to translate unstructured media reports and speeches into standardized logical form."
+        },
+        {
+          "id": "l02-mapping-argument-structure",
+          "title": "Mapping Argument Structure",
+          "summary": "Learners will understand how to diagram multi-layered arguments with main conclusions and sub-arguments."
+        },
+        {
+          "id": "l03-evaluating-public-policy-debates",
+          "title": "Evaluating Public Policy Debates",
+          "summary": "Learners will understand how to critique policy arguments by checking both validity and premise plausibility."
+        },
+        {
+          "id": "l04-spotting-fallacies-in-the-wild",
+          "title": "Spotting Fallacies in the Wild",
+          "summary": "Learners will understand how to detect subtle fallacies hidden in everyday commentary and advertising."
+        },
+        {
+          "id": "l05-constructing-rigorous-counterarguments",
+          "title": "Constructing Rigorous Counterarguments",
+          "summary": "Learners will understand how to build persuasive, sound counterarguments using formal and informal logical principles."
+        }
+      ]
+    }
+  ]
+}

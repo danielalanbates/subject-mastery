@@ -1,0 +1,394 @@
+{
+  "id": "electronics",
+  "title": "Electronics",
+  "tagline": "Current, voltage, components and the circuits inside every device.",
+  "description": "An introduction to electronic circuits: charge, current and voltage, resistors, capacitors and inductors, diodes and transistors, amplifiers, digital logic, and signals.",
+  "category": "Engineering & Technology",
+  "color": "#1e7a6e",
+  "modules": [
+    {
+      "id": "m01-electric-charge-current-and-voltage",
+      "title": "Electric Charge, Current, and Voltage",
+      "summary": "Learner will understand the foundational physical quantities that govern electrical behavior and how they interact in circuits.",
+      "lessons": [
+        {
+          "id": "l01-nature-of-electric-charge",
+          "title": "The Nature of Electric Charge",
+          "summary": "Learner will understand how subatomic particles create electric charges and drive fundamental electrical forces."
+        },
+        {
+          "id": "l02-electric-current-and-charge-flow",
+          "title": "Electric Current and Charge Flow",
+          "summary": "Learner will understand how free charge carriers move through conductors to form measurable electric current in amperes."
+        },
+        {
+          "id": "l03-potential-difference-and-voltage",
+          "title": "Potential Difference and Voltage",
+          "summary": "Learner will understand electrical potential energy per unit charge as the pushing force behind electric circuits."
+        },
+        {
+          "id": "l04-water-analogy-for-circuits",
+          "title": "The Water Analogy for Circuits",
+          "summary": "Learner will understand how fluid flow models charge movement and where this physical metaphor reaches its limits."
+        },
+        {
+          "id": "l05-measuring-electrical-quantities",
+          "title": "Measuring Electrical Quantities",
+          "summary": "Learner will understand standard SI units for charge, current, and voltage and how standard meters interact with circuits."
+        }
+      ]
+    },
+    {
+      "id": "m02-resistance-and-ohms-law",
+      "title": "Resistance and Ohm's Law",
+      "summary": "Learner will understand how materials oppose current flow and how to calculate voltage, current, and resistance in basic networks.",
+      "lessons": [
+        {
+          "id": "l01-electrical-resistance-and-conductors",
+          "title": "Electrical Resistance and Conductors",
+          "summary": "Learner will understand how atomic lattice structures impede electron movement and determine physical resistance."
+        },
+        {
+          "id": "l02-applying-ohms-law",
+          "title": "Applying Ohm's Law",
+          "summary": "Learner will understand how to calculate unknown circuit parameters using the proportional relationship between voltage, current, and resistance."
+        },
+        {
+          "id": "l03-resistors-connected-in-series",
+          "title": "Resistors Connected in Series",
+          "summary": "Learner will understand how voltage divides across multiple components arranged along a single conductive path."
+        },
+        {
+          "id": "l04-resistors-connected-in-parallel",
+          "title": "Resistors Connected in Parallel",
+          "summary": "Learner will understand how current splits across multiple simultaneous branches and reduces total circuit resistance."
+        },
+        {
+          "id": "l05-electrical-power-dissipation",
+          "title": "Electrical Power Dissipation",
+          "summary": "Learner will understand how current through a resistor converts electrical energy into thermal dissipation."
+        }
+      ]
+    },
+    {
+      "id": "m03-kirchhoffs-circuit-laws",
+      "title": "Kirchhoff's Circuit Laws",
+      "summary": "Learner will understand charge and energy conservation principles through formal rules used to analyze circuit networks.",
+      "lessons": [
+        {
+          "id": "l01-kirchhoffs-current-law-and-junctions",
+          "title": "Kirchhoff's Current Law and Junctions",
+          "summary": "Learner will understand how charge conservation dictates that total current entering a circuit node equals current leaving it."
+        },
+        {
+          "id": "l02-kirchhoffs-voltage-law-and-loops",
+          "title": "Kirchhoff's Voltage Law and Loops",
+          "summary": "Learner will understand how energy conservation dictates that voltage rises and drops sum to zero around any closed loop."
+        },
+        {
+          "id": "l03-combining-equivalent-resistor-networks",
+          "title": "Combining Equivalent Resistor Networks",
+          "summary": "Learner will understand how to simplify complex series-parallel circuit arrangements into single equivalent resistances."
+        },
+        {
+          "id": "l04-analyzing-a-single-loop-circuit",
+          "title": "Analyzing a Single-Loop Circuit",
+          "summary": "Learner will understand how to systematically solve for unknown voltage drops and currents in a single circuit loop."
+        },
+        {
+          "id": "l05-analyzing-multi-loop-circuit-networks",
+          "title": "Analyzing Multi-Loop Circuit Networks",
+          "summary": "Learner will understand how to construct and solve simultaneous equations for circuits containing multiple interconnected loops."
+        }
+      ]
+    },
+    {
+      "id": "m04-capacitors-and-inductors",
+      "title": "Capacitors and Inductors",
+      "summary": "Learner will understand how reactive electronic components temporarily store and release energy in electric and magnetic fields.",
+      "lessons": [
+        {
+          "id": "l01-capacitance-and-electric-field-energy",
+          "title": "Capacitance and Electric Field Energy",
+          "summary": "Learner will understand how conductive plates separated by a dielectric store energy within an electric field."
+        },
+        {
+          "id": "l02-charging-and-discharging-capacitors",
+          "title": "Charging and Discharging Capacitors",
+          "summary": "Learner will understand the exponential time behavior of voltage and current when a capacitor charges or discharges through a resistor."
+        },
+        {
+          "id": "l03-inductance-and-magnetic-field-energy",
+          "title": "Inductance and Magnetic Field Energy",
+          "summary": "Learner will understand how wire coils store energy in magnetic fields and oppose changes in current magnitude."
+        },
+        {
+          "id": "l04-transient-responses-in-inductive-circuits",
+          "title": "Transient Responses in Inductive Circuits",
+          "summary": "Learner will understand how current and voltage evolve over time during the energizing and de-energizing of an inductor."
+        },
+        {
+          "id": "l05-comparing-energy-storage-mechanisms",
+          "title": "Comparing Energy Storage Mechanisms",
+          "summary": "Learner will understand the distinct characteristics and complementary roles of capacitive and inductive energy storage."
+        }
+      ]
+    },
+    {
+      "id": "m05-alternating-current-fundamentals",
+      "title": "Alternating Current Fundamentals",
+      "summary": "Learner will understand the characteristics and principles governing time-varying alternating current signals.",
+      "lessons": [
+        {
+          "id": "l01-comparing-direct-and-alternating-current",
+          "title": "Comparing Direct and Alternating Current",
+          "summary": "Learner will understand key differences between steady unidirectional current and periodically reversing alternating current."
+        },
+        {
+          "id": "l02-frequency-period-and-wavelength",
+          "title": "Frequency, Period, and Wavelength",
+          "summary": "Learner will understand how time duration and cycle repetition rates define the behavior of alternating waveforms."
+        },
+        {
+          "id": "l03-peak-amplitude-and-rms-voltage",
+          "title": "Peak Amplitude and RMS Voltage",
+          "summary": "Learner will understand peak wave measurements and how root-mean-square values express equivalent direct-current power delivery."
+        },
+        {
+          "id": "l04-phase-differences-and-waveform-alignment",
+          "title": "Phase Differences and Waveform Alignment",
+          "summary": "Learner will understand how temporal offsets between sinusoidal signals create phase shifts in voltage and current."
+        },
+        {
+          "id": "l05-introduction-to-reactance-and-impedance",
+          "title": "Introduction to Reactance and Impedance",
+          "summary": "Learner will understand how capacitive and inductive components resist alternating current depending on signal frequency."
+        }
+      ]
+    },
+    {
+      "id": "m06-semiconductor-diodes",
+      "title": "Semiconductor Diodes",
+      "summary": "Learner will understand how semiconductor P-N junctions restrict current to a single direction and manipulate signals.",
+      "lessons": [
+        {
+          "id": "l01-semiconductor-physics-and-doping",
+          "title": "Semiconductor Physics and Doping",
+          "summary": "Learner will understand how introducing impurities into crystalline silicon alters electron and hole conductivity."
+        },
+        {
+          "id": "l02-p-n-junction-barrier",
+          "title": "The P-N Junction Barrier",
+          "summary": "Learner will understand how joining P-type and N-type semiconductors establishes a permanent internal depletion region."
+        },
+        {
+          "id": "l03-forward-and-reverse-diode-biasing",
+          "title": "Forward and Reverse Diode Biasing",
+          "summary": "Learner will understand how externally applied voltages allow or block current flow through a diode junction."
+        },
+        {
+          "id": "l04-diode-rectification-circuits",
+          "title": "Diode Rectification Circuits",
+          "summary": "Learner will understand how diode arrangements convert alternating current waveforms into unidirectional direct current."
+        },
+        {
+          "id": "l05-light-emitting-diodes-and-optoelectronics",
+          "title": "Light-Emitting Diodes and Optoelectronics",
+          "summary": "Learner will understand how electron recombination in specialized P-N junctions converts electrical current into light energy."
+        }
+      ]
+    },
+    {
+      "id": "m07-transistors-for-switching-and-amplification",
+      "title": "Transistors for Switching and Amplification",
+      "summary": "Learner will understand how three-terminal semiconductor devices use small control signals to regulate larger currents.",
+      "lessons": [
+        {
+          "id": "l01-transistor-as-an-electronic-valve",
+          "title": "The Transistor as an Electronic Valve",
+          "summary": "Learner will understand the core concept of controlling large power streams using low-power electronic input signals."
+        },
+        {
+          "id": "l02-bipolar-junction-transistor-fundamentals",
+          "title": "Bipolar Junction Transistor Fundamentals",
+          "summary": "Learner will understand how base currents control larger collector-to-emitter currents inside NPN and PNP devices."
+        },
+        {
+          "id": "l03-field-effect-transistor-fundamentals",
+          "title": "Field-Effect Transistor Fundamentals",
+          "summary": "Learner will understand how gate voltage controls current conduction between source and drain terminals in MOSFETs."
+        },
+        {
+          "id": "l04-operating-transistors-as-electronic-switches",
+          "title": "Operating Transistors as Electronic Switches",
+          "summary": "Learner will understand how driving transistors between cutoff and saturation states turns load circuits on and off."
+        },
+        {
+          "id": "l05-operating-transistors-as-linear-amplifiers",
+          "title": "Operating Transistors as Linear Amplifiers",
+          "summary": "Learner will understand how biasing transistors in their active region magnifies small time-varying input signals."
+        }
+      ]
+    },
+    {
+      "id": "m08-operational-amplifier-foundations",
+      "title": "Operational Amplifier Foundations",
+      "summary": "Learner will understand the properties, configurations, and functional applications of ideal high-gain integrated amplifiers.",
+      "lessons": [
+        {
+          "id": "l01-characteristics-of-ideal-operational",
+          "title": "Characteristics of Ideal Operational Amplifiers",
+          "summary": "Learner will understand theoretical op-amp properties including infinite open-loop gain, infinite input impedance, and zero output impedance."
+        },
+        {
+          "id": "l02-negative-feedback-and-stability",
+          "title": "Negative Feedback and Stability",
+          "summary": "Learner will understand how returning a portion of the output signal to the inverting input stabilizes system gain."
+        },
+        {
+          "id": "l03-inverting-and-non-inverting-amplifiers",
+          "title": "Inverting and Non-Inverting Amplifiers",
+          "summary": "Learner will understand how basic resistor feedback networks set precise voltage gain with or without phase inversion."
+        },
+        {
+          "id": "l04-voltage-followers-and-signal-buffering",
+          "title": "Voltage Followers and Signal Buffering",
+          "summary": "Learner will understand how unity-gain buffers isolate high-impedance signal sources from low-impedance loads."
+        },
+        {
+          "id": "l05-summing-and-difference-amplifiers",
+          "title": "Summing and Difference Amplifiers",
+          "summary": "Learner will understand how op-amp circuits mathematically add or subtract multiple analog input signals."
+        }
+      ]
+    },
+    {
+      "id": "m09-digital-electronics-and-logic-gates",
+      "title": "Digital Electronics and Logic Gates",
+      "summary": "Learner will understand how discrete voltage states represent binary numbers and execute fundamental logical operations.",
+      "lessons": [
+        {
+          "id": "l01-logic-levels-and-binary-representation",
+          "title": "Logic Levels and Binary Representation",
+          "summary": "Learner will understand how continuous voltage ranges map to discrete high and low binary numbers zero and one."
+        },
+        {
+          "id": "l02-fundamental-logic-gates",
+          "title": "Fundamental Logic Gates",
+          "summary": "Learner will understand the truth tables and basic functions of AND, OR, and NOT digital logic gates."
+        },
+        {
+          "id": "l03-combinational-logic-networks",
+          "title": "Combinational Logic Networks",
+          "summary": "Learner will understand how building multi-gate circuits with NAND, NOR, and XOR gates yields complex logical decisions."
+        },
+        {
+          "id": "l04-binary-arithmetic-circuits",
+          "title": "Binary Arithmetic Circuits",
+          "summary": "Learner will understand how adder circuits utilize logic gates to perform mathematical addition on binary numbers."
+        },
+        {
+          "id": "l05-sequential-logic-and-digital-memory",
+          "title": "Sequential Logic and Digital Memory",
+          "summary": "Learner will understand how feedback within logic circuits enables flip-flops to store single bits of state data."
+        }
+      ]
+    },
+    {
+      "id": "m10-sensors-and-signal-processing",
+      "title": "Sensors and Signal Processing",
+      "summary": "Learner will understand how physical environmental parameters are sensed, conditioned, and digitized for processing.",
+      "lessons": [
+        {
+          "id": "l01-transducers-and-physical-sensing",
+          "title": "Transducers and Physical Sensing",
+          "summary": "Learner will understand how specialized components convert physical inputs like temperature or light into electrical signals."
+        },
+        {
+          "id": "l02-analog-signal-conditioning",
+          "title": "Analog Signal Conditioning",
+          "summary": "Learner will understand how active filters and amplifiers clean and scale raw sensor signals prior to processing."
+        },
+        {
+          "id": "l03-analog-to-digital-conversion-mechanics",
+          "title": "Analog-to-Digital Conversion Mechanics",
+          "summary": "Learner will understand how continuous analog voltages are converted into multi-bit digital numerical representations."
+        },
+        {
+          "id": "l04-sampling-rate-and-resolution",
+          "title": "Sampling Rate and Resolution",
+          "summary": "Learner will understand how sampling frequency limitations and bit depth affect the fidelity of digitized signals."
+        },
+        {
+          "id": "l05-digital-to-analog-signal-reconstruction",
+          "title": "Digital-to-Analog Signal Reconstruction",
+          "summary": "Learner will understand how processed binary data streams are converted back into smooth continuous analog voltages."
+        }
+      ]
+    },
+    {
+      "id": "m11-power-electronics-and-energy-storage",
+      "title": "Power Electronics and Energy Storage",
+      "summary": "Learner will understand power regulation methods, battery technologies, and important safety boundaries in energy management.",
+      "lessons": [
+        {
+          "id": "l01-linear-voltage-regulators",
+          "title": "Linear Voltage Regulators",
+          "summary": "Learner will understand how linear regulators maintain steady output voltage by dissipating excess energy as heat."
+        },
+        {
+          "id": "l02-switching-power-converters",
+          "title": "Switching Power Converters",
+          "summary": "Learner will understand how high-frequency switching regulators step voltage up or down with high energy efficiency."
+        },
+        {
+          "id": "l03-battery-chemistries-and-storage",
+          "title": "Battery Chemistries and Storage",
+          "summary": "Learner will understand how electrochemical cells store energy and deliver continuous direct current under load."
+        },
+        {
+          "id": "l04-battery-charging-and-protection",
+          "title": "Battery Charging and Protection",
+          "summary": "Learner will understand how regulated voltage and current profiles extend battery lifecycle and prevent overcharging."
+        },
+        {
+          "id": "l05-high-voltage-hazards-and-professional",
+          "title": "High-Voltage Hazards and Professional Boundaries",
+          "summary": "Learner will understand why working on household mains electricity or high-voltage equipment requires qualified professional handling."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-device-deconstruction",
+      "title": "Capstone Device Deconstruction",
+      "summary": "Learner will understand how basic electronic building blocks integrate into a complete operational consumer device.",
+      "lessons": [
+        {
+          "id": "l01-system-architecture-of-a-smart-thermostat",
+          "title": "System Architecture of a Smart Thermostat",
+          "summary": "Learner will understand how power, sensing, logic, and output control sub-systems interface within a single device."
+        },
+        {
+          "id": "l02-power-management-and-distribution",
+          "title": "Power Management and Distribution",
+          "summary": "Learner will understand how incoming raw energy is stepped down, regulated, and routed to internal low-voltage components."
+        },
+        {
+          "id": "l03-sensor-signal-processing-pipeline",
+          "title": "Sensor Signal Processing Pipeline",
+          "summary": "Learner will understand how environmental sensor readings flow from raw physical inputs into processed digital signals."
+        },
+        {
+          "id": "l04-microcontroller-logic-and-driver-actuation",
+          "title": "Microcontroller Logic and Driver Actuation",
+          "summary": "Learner will understand how digital processing units use transistors to switch external electrical loads safely."
+        },
+        {
+          "id": "l05-tracing-complete-circuit-pathways",
+          "title": "Tracing Complete Circuit Pathways",
+          "summary": "Learner will understand how to follow signal flow and analyze functional blocks across an entire modern electronic schematic."
+        }
+      ]
+    }
+  ]
+}

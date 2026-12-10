@@ -1,0 +1,394 @@
+{
+  "id": "environmental-science",
+  "title": "Environmental Science",
+  "tagline": "Ecosystems, resources, climate and how human activity shapes the planet.",
+  "description": "A survey of how Earth's systems work and how people affect them. It covers ecology, cycles of matter, energy and water, biodiversity, pollution, climate science and environmental policy.",
+  "category": "Natural Sciences",
+  "color": "#2e7d4f",
+  "modules": [
+    {
+      "id": "m01-systems-and-sustainability",
+      "title": "Systems and Sustainability",
+      "summary": "Learners will explore the foundational principles of environmental systems, energy flow, and the core definitions of sustainability.",
+      "lessons": [
+        {
+          "id": "l01-defining-environmental-science",
+          "title": "Defining Environmental Science and Sustainability",
+          "summary": "Understand the interdisciplinary nature of the field and the three pillars of sustainable development."
+        },
+        {
+          "id": "l02-systems-thinking-and-feedback-loops",
+          "title": "Systems Thinking and Feedback Loops",
+          "summary": "Learn how positive and negative feedback loops govern the stability of natural environments."
+        },
+        {
+          "id": "l03-thermodynamics-and-energy-flow",
+          "title": "Thermodynamics and Energy Flow",
+          "summary": "Examine how the laws of thermodynamics dictate the movement of energy through biological systems."
+        },
+        {
+          "id": "l04-matter-cycling-and-conservation-laws",
+          "title": "Matter Cycling and Conservation Laws",
+          "summary": "Understand that matter is finite and must be recycled within the Earth's closed system."
+        },
+        {
+          "id": "l05-measuring-the-human-ecological-footprint",
+          "title": "Measuring the Human Ecological Footprint",
+          "summary": "Explore the metrics used to quantify human demand on the planet's regenerative capacity."
+        }
+      ]
+    },
+    {
+      "id": "m02-ecology-basics",
+      "title": "Ecology Basics",
+      "summary": "Learners will understand how organisms interact with one another and their physical environment to form complex ecosystems.",
+      "lessons": [
+        {
+          "id": "l01-population-dynamics-and-growth-models",
+          "title": "Population Dynamics and Growth Models",
+          "summary": "Study how birth rates, death rates, and carrying capacity determine population sizes over time."
+        },
+        {
+          "id": "l02-community-interactions-and-ecological-niches",
+          "title": "Community Interactions and Ecological Niches",
+          "summary": "Explore how species coexist through competition, predation, and specialized roles within a habitat."
+        },
+        {
+          "id": "l03-trophic-levels-and-food-webs",
+          "title": "Trophic Levels and Food Webs",
+          "summary": "Trace the path of energy from primary producers to apex predators in diverse ecosystems."
+        },
+        {
+          "id": "l04-biodiversity-and-ecosystem-services",
+          "title": "Biodiversity and Ecosystem Services",
+          "summary": "Identify the various types of biodiversity and the essential services they provide to humanity."
+        },
+        {
+          "id": "l05-ecological-succession-and-resilience",
+          "title": "Ecological Succession and Resilience",
+          "summary": "Understand how ecosystems recover from disturbances and transition through different stages of development."
+        }
+      ]
+    },
+    {
+      "id": "m03-biogeochemical-cycles",
+      "title": "Biogeochemical Cycles",
+      "summary": "Learners will trace the movement of essential elements through the biosphere and the impact of human intervention.",
+      "lessons": [
+        {
+          "id": "l01-global-hydrologic-cycle",
+          "title": "The Global Hydrologic Cycle",
+          "summary": "Follow the movement of water through evaporation, precipitation, and infiltration across the globe."
+        },
+        {
+          "id": "l02-carbon-cycle-and-biological-pumps",
+          "title": "Carbon Cycle and Biological Pumps",
+          "summary": "Examine how carbon moves between the atmosphere, oceans, and living organisms."
+        },
+        {
+          "id": "l03-nitrogen-fixation-and-nutrient-loading",
+          "title": "Nitrogen Fixation and Nutrient Loading",
+          "summary": "Understand the biological and industrial processes that make nitrogen available to life."
+        },
+        {
+          "id": "l04-phosphorus-and-sulfur-cycles",
+          "title": "Phosphorus and Sulfur Cycles",
+          "summary": "Explore the slower geological cycles of minerals essential for DNA and protein synthesis."
+        },
+        {
+          "id": "l05-human-alteration-of-global-cycles",
+          "title": "Human Alteration of Global Cycles",
+          "summary": "Analyze how industrial activities and fertilizers have disrupted the natural balance of elemental cycling."
+        }
+      ]
+    },
+    {
+      "id": "m04-energy-resources",
+      "title": "Energy Resources",
+      "summary": "Learners will evaluate the various sources of energy used by modern society and the trade-offs associated with each.",
+      "lessons": [
+        {
+          "id": "l01-fossil-fuel-formation-and-extraction",
+          "title": "Fossil Fuel Formation and Extraction",
+          "summary": "Understand the geological origins and the environmental costs of coal, oil, and natural gas."
+        },
+        {
+          "id": "l02-nuclear-power-and-safety-tradeoffs",
+          "title": "Nuclear Power and Safety Tradeoffs",
+          "summary": "Evaluate the benefits of low-carbon nuclear energy against the risks of waste and accidents."
+        },
+        {
+          "id": "l03-hydroelectric-and-geothermal-energy",
+          "title": "Hydroelectric and Geothermal Energy",
+          "summary": "Explore the mechanics and geographic limitations of using water and Earth's heat for power."
+        },
+        {
+          "id": "l04-wind-and-solar-photovoltaic-power",
+          "title": "Wind and Solar Photovoltaic Power",
+          "summary": "Examine the rapid growth and technological challenges of harvesting intermittent renewable energy."
+        },
+        {
+          "id": "l05-energy-return-on-investment-concepts",
+          "title": "Energy Return on Investment Concepts",
+          "summary": "Learn to calculate the net energy gained from different sources after accounting for extraction costs."
+        }
+      ]
+    },
+    {
+      "id": "m05-water-resources",
+      "title": "Water Resources",
+      "summary": "Learners will investigate the availability of freshwater and the challenges of maintaining water quality and supply.",
+      "lessons": [
+        {
+          "id": "l01-global-freshwater-distribution-and-scarcity",
+          "title": "Global Freshwater Distribution and Scarcity",
+          "summary": "Identify where Earth's usable water is located and why many regions face chronic shortages."
+        },
+        {
+          "id": "l02-groundwater-hydrology-and-aquifer-depletion",
+          "title": "Groundwater Hydrology and Aquifer Depletion",
+          "summary": "Understand the mechanics of underground water storage and the consequences of over-pumping."
+        },
+        {
+          "id": "l03-point-and-nonpoint-source-pollution",
+          "title": "Point and Nonpoint Source Pollution",
+          "summary": "Distinguish between direct discharge and diffuse runoff as sources of water contamination."
+        },
+        {
+          "id": "l04-wastewater-treatment-and-pathogen-control",
+          "title": "Wastewater Treatment and Pathogen Control",
+          "summary": "Examine the engineering processes used to clean water for human use and environmental release."
+        },
+        {
+          "id": "l05-watershed-management-and-restoration",
+          "title": "Watershed Management and Restoration",
+          "summary": "Explore holistic strategies for protecting entire river basins and coastal estuaries."
+        }
+      ]
+    },
+    {
+      "id": "m06-soil-and-land-use",
+      "title": "Soil and Land Use",
+      "summary": "Learners will study the importance of soil health and the environmental impacts of different land management strategies.",
+      "lessons": [
+        {
+          "id": "l01-soil-profile-and-formation-processes",
+          "title": "Soil Profile and Formation Processes",
+          "summary": "Understand the biological and geological factors that create productive soil horizons."
+        },
+        {
+          "id": "l02-erosion-mechanics-and-conservation-tillage",
+          "title": "Erosion Mechanics and Conservation Tillage",
+          "summary": "Analyze the causes of soil loss and the agricultural techniques used to prevent it."
+        },
+        {
+          "id": "l03-industrial-agriculture-and-green-revolution",
+          "title": "Industrial Agriculture and Green Revolution",
+          "summary": "Evaluate the high-yield methods of modern farming and their long-term environmental impacts."
+        },
+        {
+          "id": "l04-sustainable-farming-and-organic-methods",
+          "title": "Sustainable Farming and Organic Methods",
+          "summary": "Explore alternative agricultural practices that prioritize soil health and ecological balance."
+        },
+        {
+          "id": "l05-urbanization-and-land-use-planning",
+          "title": "Urbanization and Land Use Planning",
+          "summary": "Examine the environmental consequences of urban sprawl and the benefits of smart growth."
+        }
+      ]
+    },
+    {
+      "id": "m07-biodiversity-loss",
+      "title": "Biodiversity Loss",
+      "summary": "Learners will analyze the drivers of species extinction and the strategies used to conserve biological diversity.",
+      "lessons": [
+        {
+          "id": "l01-drivers-of-the-sixth-mass-extinction",
+          "title": "Drivers of the Sixth Mass Extinction",
+          "summary": "Identify the primary human activities currently causing an accelerated rate of species loss."
+        },
+        {
+          "id": "l02-habitat-fragmentation-and-island",
+          "title": "Habitat Fragmentation and Island Biogeography",
+          "summary": "Understand how breaking up natural landscapes reduces the viability of wildlife populations."
+        },
+        {
+          "id": "l03-invasive-species-and-ecosystem-disruption",
+          "title": "Invasive Species and Ecosystem Disruption",
+          "summary": "Examine how non-native species can outcompete locals and collapse existing food webs."
+        },
+        {
+          "id": "l04-endangered-species-act-and-legal-protections",
+          "title": "Endangered Species Act and Legal Protections",
+          "summary": "Explore the legal frameworks used to protect individual species and their critical habitats."
+        },
+        {
+          "id": "l05-restoration-ecology-and-wildlife-corridors",
+          "title": "Restoration Ecology and Wildlife Corridors",
+          "summary": "Learn about active efforts to repair damaged ecosystems and reconnect isolated habitats."
+        }
+      ]
+    },
+    {
+      "id": "m08-pollution",
+      "title": "Pollution",
+      "summary": "Learners will examine the types, sources, and health effects of chemical and physical pollutants in the environment.",
+      "lessons": [
+        {
+          "id": "l01-primary-and-secondary-air-pollutants",
+          "title": "Primary and Secondary Air Pollutants",
+          "summary": "Distinguish between pollutants emitted directly and those formed through atmospheric reactions."
+        },
+        {
+          "id": "l02-particulate-matter-and-human-health",
+          "title": "Particulate Matter and Human Health",
+          "summary": "Understand the respiratory and cardiovascular risks associated with inhaling fine particles."
+        },
+        {
+          "id": "l03-plastic-waste-and-marine-ecosystems",
+          "title": "Plastic Waste and Marine Ecosystems",
+          "summary": "Trace the lifecycle of plastics from production to their accumulation in the world's oceans."
+        },
+        {
+          "id": "l04-toxicology-and-dose-response-curves",
+          "title": "Toxicology and Dose Response Curves",
+          "summary": "Learn how scientists determine the safety levels and toxicity of various chemical substances."
+        },
+        {
+          "id": "l05-bioaccumulation-and-biomagnification",
+          "title": "Bioaccumulation and Biomagnification of Toxins",
+          "summary": "Explore how certain chemicals increase in concentration as they move up the food chain."
+        }
+      ]
+    },
+    {
+      "id": "m09-climate-science",
+      "title": "Climate Science",
+      "summary": "Learners will understand the physical basis of the greenhouse effect and the evidence for modern climate change.",
+      "lessons": [
+        {
+          "id": "l01-physics-of-the-greenhouse-effect",
+          "title": "Physics of the Greenhouse Effect",
+          "summary": "Explain how specific atmospheric gases trap infrared radiation to warm the planet."
+        },
+        {
+          "id": "l02-paleoclimatology-and-historical-temperature",
+          "title": "Paleoclimatology and Historical Temperature Records",
+          "summary": "Review the methods used to reconstruct Earth's climate history over millions of years."
+        },
+        {
+          "id": "l03-modern-observations-of-climate-change",
+          "title": "Modern Observations of Climate Change",
+          "summary": "Analyze current data on global temperatures, ice melt, and ocean heat content."
+        },
+        {
+          "id": "l04-climate-modeling-and-future-projections",
+          "title": "Climate Modeling and Future Projections",
+          "summary": "Understand how computer models simulate future scenarios based on different emission levels."
+        },
+        {
+          "id": "l05-positive-and-negative-feedback-loops",
+          "title": "Positive and Negative Feedback Loops",
+          "summary": "Examine how melting ice and changing clouds can accelerate or dampen global warming."
+        }
+      ]
+    },
+    {
+      "id": "m10-climate-impacts-and-adaptation",
+      "title": "Climate Impacts and Adaptation",
+      "summary": "Learners will evaluate the consequences of a warming climate and the options available for mitigation and adaptation.",
+      "lessons": [
+        {
+          "id": "l01-sea-level-rise-and-coastal-vulnerability",
+          "title": "Sea Level Rise and Coastal Vulnerability",
+          "summary": "Assess the risks to global coastlines from thermal expansion and melting land ice."
+        },
+        {
+          "id": "l02-extreme-weather-and-agricultural-shifts",
+          "title": "Extreme Weather and Agricultural Shifts",
+          "summary": "Explore how changing climate patterns affect the frequency of storms and food security."
+        },
+        {
+          "id": "l03-carbon-capture-and-sequestration",
+          "title": "Carbon Capture and Sequestration Technologies",
+          "summary": "Evaluate the technical and economic feasibility of removing CO2 from the atmosphere."
+        },
+        {
+          "id": "l04-renewable-energy-transition-costs",
+          "title": "Renewable Energy Transition Costs",
+          "summary": "Analyze the financial and infrastructure requirements for shifting away from fossil fuels."
+        },
+        {
+          "id": "l05-urban-adaptation-and-infrastructure",
+          "title": "Urban Adaptation and Infrastructure Resilience",
+          "summary": "Identify strategies for making cities more resilient to heatwaves and flooding."
+        }
+      ]
+    },
+    {
+      "id": "m11-environmental-policy-and-economics",
+      "title": "Environmental Policy and Economics",
+      "summary": "Learners will explore how economic tools and government regulations are used to address environmental challenges.",
+      "lessons": [
+        {
+          "id": "l01-externalities-and-market-failure-concepts",
+          "title": "Externalities and Market Failure Concepts",
+          "summary": "Understand why markets often fail to account for the environmental costs of production."
+        },
+        {
+          "id": "l02-command-and-control-versus-market-incentives",
+          "title": "Command and Control versus Market Incentives",
+          "summary": "Compare direct regulation with market-based approaches like cap-and-trade or carbon taxes."
+        },
+        {
+          "id": "l03-environmental-justice-and-equity",
+          "title": "Environmental Justice and Equity",
+          "summary": "Examine the disproportionate impact of pollution and climate change on marginalized communities."
+        },
+        {
+          "id": "l04-international-environmental-agreements",
+          "title": "International Environmental Agreements and Treaties",
+          "summary": "Review the history and effectiveness of global pacts like the Montreal and Paris Agreements."
+        },
+        {
+          "id": "l05-cost-benefit-analysis-in-regulation",
+          "title": "Cost Benefit Analysis in Regulation",
+          "summary": "Learn how policymakers weigh the economic costs of environmental rules against their benefits."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone",
+      "title": "Capstone",
+      "summary": "Learners will synthesize their knowledge to evaluate environmental choices and the power of collective action.",
+      "lessons": [
+        {
+          "id": "l01-evaluating-personal-consumption-patterns",
+          "title": "Evaluating Personal Consumption Patterns",
+          "summary": "Analyze the impact of individual lifestyle choices on global environmental trends."
+        },
+        {
+          "id": "l02-corporate-sustainability-and-greenwashing",
+          "title": "Corporate Sustainability and Greenwashing",
+          "summary": "Learn to distinguish between genuine corporate environmental progress and deceptive marketing."
+        },
+        {
+          "id": "l03-community-action-and-local-governance",
+          "title": "Community Action and Local Governance",
+          "summary": "Explore how local initiatives can drive significant environmental and policy changes."
+        },
+        {
+          "id": "l04-global-cooperation-for-planetary-boundaries",
+          "title": "Global Cooperation for Planetary Boundaries",
+          "summary": "Understand the necessity of international collaboration to stay within Earth's safe operating limits."
+        },
+        {
+          "id": "l05-synthesizing-solutions-for-a-sustainable",
+          "title": "Synthesizing Solutions for a Sustainable Future",
+          "summary": "Integrate scientific, economic, and social perspectives to propose holistic environmental solutions."
+        }
+      ]
+    }
+  ]
+}

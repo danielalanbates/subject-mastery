@@ -2,7 +2,7 @@
   "id": "mathematics",
   "title": "Mathematics",
   "tagline": "Algebra, functions and proof, building toward calculus and beyond.",
-  "description": "Entry-level college mathematics made for listening, from college algebra through precalculus. It builds number sense and algebra, then equations, functions and their graphs described in words, polynomials, exponentials and logarithms and trigonometry, and ends with systems, sequences, counting and probability and an introduction to proof. Every expression is spoken in words and every worked example is walked through step by step.",
+  "description": "Entry-level college mathematics made for listening, from college algebra through precalculus. It builds number sense and algebra, then equations, functions and their graphs described in words, polynomials, exponentials and logarithms and trigonometry, systems, sequences, counting and probability and an introduction to proof. The later modules go on to sets, relations and functions, combinatorics, graph theory, number theory and cryptography, logic and quantifiers, and induction, recursion and growth. Every expression is spoken in words and every worked example is walked through step by step.",
   "category": "Mathematics & Computing",
   "color": "#cf222e",
   "modules": [
@@ -417,6 +417,228 @@
           "id": "l05-where-mathematics-goes-next",
           "title": "Where Mathematics Goes Next",
           "summary": "How the ideas of this course lead on to calculus, statistics and abstract mathematics, and what each of those fields studies, without yet learning their methods."
+        }
+      ]
+    },
+    {
+      "id": "m13-sets-relations-and-functions",
+      "title": "Sets, Relations and Functions",
+      "summary": "The language discrete mathematics is written in: sets, ways of combining them, relations between things, and a precise look at functions.",
+      "lessons": [
+        {
+          "id": "l01-what-sets-are",
+          "title": "What Sets Are",
+          "summary": "What a set is and how mathematicians write one down: membership, the empty set, subsets, equality of sets, and everyday examples from numbers to playlists, with listening habits for keeping track of abstract collections by ear."
+        },
+        {
+          "id": "l02-combining-sets",
+          "title": "Combining Sets",
+          "summary": "Union, intersection, difference and complement, shown with Venn diagrams you can picture; De Morgan's laws in words, and why combining conditions the careful way prevents double counting."
+        },
+        {
+          "id": "l03-relations",
+          "title": "Relations",
+          "summary": "Ordered pairs and relations as sets of pairs; the properties reflexive, symmetric, antisymmetric and transitive, tested on familiar relations like equality, ancestry and divisibility."
+        },
+        {
+          "id": "l04-equivalence-and-order",
+          "title": "Equivalence and Order",
+          "summary": "Equivalence relations and the partitions they carve out, illustrated by clock arithmetic and fractions; partial orders, Hasse diagrams you can imagine, and maximal versus greatest elements."
+        },
+        {
+          "id": "l05-functions-in-depth",
+          "title": "Functions in Depth",
+          "summary": "Domain, codomain and range made precise; injective, surjective and bijective functions; inverses and composition, and why one-to-one correspondence is the gold standard for saying two collections have the same size."
+        },
+        {
+          "id": "l06-infinity-and-counting",
+          "title": "Infinity and Counting",
+          "summary": "Finite versus infinite sets; countable sets including the integers and rationals; Cantor's diagonal argument showing the reals are strictly bigger, and what that means for the limits of listing things."
+        }
+      ]
+    },
+    {
+      "id": "m14-counting-and-combinatorics",
+      "title": "Counting and Combinatorics",
+      "summary": "Systematic counting: the rules that keep counts honest, the classic selections and arrangements, and the theorems that organize them.",
+      "lessons": [
+        {
+          "id": "l01-product-and-sum-rules",
+          "title": "The Product and Sum Rules",
+          "summary": "The two workhorses of counting: multiplying independent choices and adding disjoint cases; tree diagrams by ear, and the habit of checking whether order matters before counting anything."
+        },
+        {
+          "id": "l02-permutations",
+          "title": "Permutations",
+          "summary": "Arrangements where order matters: factorials, permutations of distinct objects, permutations with repeated items such as anagrams, and circular arrangements."
+        },
+        {
+          "id": "l03-combinations",
+          "title": "Combinations",
+          "summary": "Selections where order does not matter: the choose notation, computing combinations, committee and lottery examples, and the symmetry that makes choosing r the same as leaving out the rest."
+        },
+        {
+          "id": "l04-binomial-theorem",
+          "title": "The Binomial Theorem",
+          "summary": "Pascal's triangle and what each row counts; the binomial theorem for expanding powers, and how the coefficients answer real counting questions."
+        },
+        {
+          "id": "l05-pigeonhole-principle",
+          "title": "The Pigeonhole Principle",
+          "summary": "If there are more pigeons than holes, some hole holds two: the simplest existence proof in mathematics, with surprising applications from birthdays to network addresses, plus the generalized form."
+        },
+        {
+          "id": "l06-inclusion-exclusion",
+          "title": "Inclusion-Exclusion",
+          "summary": "Counting unions without double counting: the two- and three-set formulas, derangements as a showcase, and the principle behind the sieve methods of number theory."
+        }
+      ]
+    },
+    {
+      "id": "m15-graph-theory",
+      "title": "Graph Theory",
+      "summary": "Networks of vertices and edges: the vocabulary, the classic traversals, trees, and the coloring problems that model real scheduling.",
+      "lessons": [
+        {
+          "id": "l01-what-is-a-graph",
+          "title": "What Is a Graph",
+          "summary": "Vertices, edges, directed and undirected graphs; degree, the handshaking lemma, and modelling friendships, roads and the internet as graphs you can hold in your head."
+        },
+        {
+          "id": "l02-paths-and-connectivity",
+          "title": "Paths and Connectivity",
+          "summary": "Walks, paths, cycles and connected components; shortest paths by intuition, breadth-first search as a story, and what disconnected graphs tell you."
+        },
+        {
+          "id": "l03-euler-tours-and-hamiltonian-cycles",
+          "title": "Euler Tours and Hamiltonian Cycles",
+          "summary": "Konigsberg's bridges and Euler's parity test for traversable graphs; Hamiltonian cycles and why they are easy to state but hard to find, with the traveling salesperson problem as motivation."
+        },
+        {
+          "id": "l04-trees",
+          "title": "Trees",
+          "summary": "Minimally connected graphs: why a tree on n vertices always has n minus one edges; rooted trees and family-tree language; spanning trees and why networks love them."
+        },
+        {
+          "id": "l05-planar-graphs",
+          "title": "Planar Graphs",
+          "summary": "Drawings without crossings: Euler's polyhedron formula, why the five-utilities puzzle is impossible, and Kuratowski's forbidden pair in plain words."
+        },
+        {
+          "id": "l06-graph-coloring",
+          "title": "Graph Coloring",
+          "summary": "Coloring maps and schedules with few colors: chromatic number, bipartite graphs as the two-color case, greedy coloring, and the four-color theorem as a landmark."
+        }
+      ]
+    },
+    {
+      "id": "m16-number-theory-and-cryptography",
+      "title": "Number Theory and Cryptography",
+      "summary": "The integers under a microscope, from divisibility to the theorems that keep secrets on the internet.",
+      "lessons": [
+        {
+          "id": "l01-divisibility-and-primes",
+          "title": "Divisibility and Primes",
+          "summary": "Divides, quotients and remainders; prime numbers, Euclid's proof that there are infinitely many, and the sieve of Eratosthenes as an audible procedure."
+        },
+        {
+          "id": "l02-modular-arithmetic",
+          "title": "Modular Arithmetic",
+          "summary": "Clock arithmetic made rigorous: congruences, arithmetic modulo n, and how remainders turn wild numbers into tame tables."
+        },
+        {
+          "id": "l03-gcd-and-euclid",
+          "title": "GCD and Euclid's Algorithm",
+          "summary": "Greatest common divisors; Euclid's algorithm step by step with a worked example you can follow by ear; Bezout's identity and least common multiples."
+        },
+        {
+          "id": "l04-fermat-and-euler",
+          "title": "Fermat and Euler",
+          "summary": "Fermat's little theorem and Euler's totient function with the ideas behind them; how these theorems shrink huge powers down to size."
+        },
+        {
+          "id": "l05-public-key-cryptography",
+          "title": "Public-Key Cryptography",
+          "summary": "How two strangers agree on a secret in public: the key-exchange idea, RSA at concept level with tiny numbers, and why factoring hardness is the whole foundation."
+        },
+        {
+          "id": "l06-unsolved-problems",
+          "title": "Unsolved Problems",
+          "summary": "Goldbach, twin primes and the Riemann hypothesis in plain language: what each one asks, why amateurs can understand them, and what counts as progress."
+        }
+      ]
+    },
+    {
+      "id": "m17-logic-and-quantifiers",
+      "title": "Logic and Quantifiers",
+      "summary": "Formal reasoning past the basics: connectives, quantifiers, valid argument forms, Boolean algebra, and where logic meets circuits.",
+      "lessons": [
+        {
+          "id": "l01-connectives-and-truth-tables",
+          "title": "Connectives and Truth Tables",
+          "summary": "Not, and, or, if-then and if-and-only-if as truth functions; tautologies and contradictions; translating between English sentences and symbols without losing meaning."
+        },
+        {
+          "id": "l02-predicates-and-quantifiers",
+          "title": "Predicates and Quantifiers",
+          "summary": "For-all and there-exists: scope, nested quantifiers and why their order matters, with everyday examples that trip people up."
+        },
+        {
+          "id": "l03-valid-argument-forms",
+          "title": "Valid Argument Forms",
+          "summary": "Modus ponens, modus tollens, hypothetical syllogism and disjunctive syllogism; common fallacies by name so you can spot them in the wild."
+        },
+        {
+          "id": "l04-boolean-algebra",
+          "title": "Boolean Algebra",
+          "summary": "The algebra of true and false: duality, De Morgan's laws in circuit form, and simplifying expressions the way hardware designers do."
+        },
+        {
+          "id": "l05-logic-gates-and-circuits",
+          "title": "Logic Gates and Circuits",
+          "summary": "From truth tables to hardware: AND, OR, NOT and XOR gates, half and full adders described so you can picture the flow, and why computers are logic made physical."
+        },
+        {
+          "id": "l06-paradoxes-and-limits",
+          "title": "Paradoxes and Limits",
+          "summary": "Self-reference that breaks naive reasoning: the liar, Russell's barber, and a glimpse of Godel's discovery that no system proves everything true about arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "m18-induction-recursion-and-growth",
+      "title": "Induction, Recursion and Growth",
+      "summary": "Proving infinite families of claims, defining things in terms of themselves, and measuring how fast processes grow.",
+      "lessons": [
+        {
+          "id": "l01-weak-induction",
+          "title": "Weak Induction",
+          "summary": "Domino reasoning made rigorous: base case plus inductive step, with classic sums proved aloud and the habit of naming exactly what is being assumed."
+        },
+        {
+          "id": "l02-strong-induction",
+          "title": "Strong Induction",
+          "summary": "Assuming everything before, not just the previous case: prime factorization exists, postages you can make, and when strong induction is the right tool."
+        },
+        {
+          "id": "l03-structural-induction",
+          "title": "Structural Induction",
+          "summary": "Induction over trees, formulas and other built structures: why it works, how it differs from numerical induction, and where computer scientists use it daily."
+        },
+        {
+          "id": "l04-recursive-definitions",
+          "title": "Recursive Definitions",
+          "summary": "Factorial, Fibonacci and friends defined in terms of themselves; base cases that stop the spiral; the Ackermann function as a warning about growth."
+        },
+        {
+          "id": "l05-invariants-and-termination",
+          "title": "Invariants and Termination",
+          "summary": "Loop invariants: the statement that never changes while everything else does; using invariants to argue a procedure is correct and that it finishes."
+        },
+        {
+          "id": "l06-big-o-and-growth",
+          "title": "Big-O and Growth",
+          "summary": "Comparing growth rates the honest way: Big-O, Big-Omega and Big-Theta in plain language, the hierarchy from constant to exponential, and why the fastest-growing term wins."
         }
       ]
     }

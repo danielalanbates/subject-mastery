@@ -19,6 +19,9 @@
 //   the same point in the page, and remembers the choice. A page the chosen voice
 //   has not recorded yet plays its default voice and says so.
 // - Inside a Study Plan run the next page comes from the plan instead of the path.
+// - Account settings can list subjects in an autoplay order (js/subject-order.js). Pages of
+//   a listed subject autoplay even with Autoplay off, and when a subject runs out playback
+//   moves to the resume point of the next listed subject.
 
 import { h, clear, formatTime, formatMinutes, isTypingTarget } from '../dom.js';
 import { icon, STATUS_LABEL, STATUS_ICON } from '../icons.js';
@@ -26,6 +29,7 @@ import { button, iconButton, breadcrumbs, errorState, toggle } from '../componen
 import { href } from '../router.js';
 import { getSubject, getLesson } from '../data.js';
 import { neighbor, topicOfLesson, lessonOrdinal } from '../tree.js';
+import { inSubjectOrder, resumeInOrder } from '../subject-order.js';
 import { renderMarkdown, speechBlocks, chunkForSpeech } from '../markdown.js';
 import { createAudioEngine, createSpeechEngine, speechSupported } from '../player.js';
 import { RATES } from '../prefs.js';
@@ -495,6 +499,19 @@ export async function renderLesson(ctx, route) {
       return;
     }
     if (nextKey) { ctx.navigate(href.lesson(nextKey), { autoplay }); return; }
+    // The subject is over. In the learner's subject order, carry on with the next listed subject.
+    const order = ctx.prefs.get().subjectOrder;
+    if (inSubjectOrder(order, index.id)) {
+      const found = await resumeInOrder(order, order.indexOf(index.id) + 1, { load: getSubject, progress: ctx.store.all() });
+      if (found) {
+        ctx.toast.show({ message: `Up next in your subject order: ${found.title}.` });
+        ctx.navigate(href.lesson(found.key), { autoplay });
+        return;
+      }
+      ctx.toast.show({ message: 'You have reached the end of your subject order.' });
+      ctx.navigate(href.topic(topicKey || index.id));
+      return;
+    }
     const where = topicKey ? index.nodes.get(topicKey).title : index.title;
     ctx.toast.show({ message: `You reached the end of “${where}”.` });
     ctx.navigate(href.topic(topicKey || index.id));
@@ -547,7 +564,8 @@ export async function renderLesson(ctx, route) {
     if (finished) return;
     finished = true;
     if (!ctx.isDone(ctx.store.status(key)) || ctx.store.status(key) === 'known') ctx.store.setStatus(key, 'completed');
-    if (inPlan || ctx.prefs.get().autoplayNext) {
+    const prefs = ctx.prefs.get();
+    if (inPlan || prefs.autoplayNext || inSubjectOrder(prefs.subjectOrder, index.id)) {
       goNext({ autoplay: true });
     } else {
       ctx.toast.show({ message: 'Page complete.' });

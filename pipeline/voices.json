@@ -75,38 +75,44 @@
       "minSubjectCoverage": 0.95
     },
     {
-      "id": "john",
-      "engine": "piper",
-      "model": "en_US-john-medium",
-      "status": "legacy",
-      "name": "John",
+      "id": "easton",
+      "engine": "phonon",
+      "model": "31m-en-easton",
+      "status": "active",
+      "name": "Easton",
       "gender": "male",
       "accent": "US English",
-      "style": "Classic: steady and measured",
-      "engineName": "Piper TTS",
-      "engineUrl": "https://github.com/OHF-Voice/piper1-gpl",
-      "engineLicence": "GPL-3.0-or-later",
-      "credit": "Voice by Bryce Beattie, trained on public-domain LibriVox audiobook recordings (fine-tuned from his Kristin voice)",
-      "licence": "public domain",
-      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
-      "sitePrefix": "audio/",
-      "hash": "v1",
-      "normaliser": 1,
+      "style": "Punchy and close",
+      "engineName": "Phonon 31m",
+      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
+      "engineLicence": "Apache-2.0",
+      "credit": "The Easton voice from Gradium's Phonon voice catalogue.",
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
+      "normaliser": 2,
       "settings": {
-        "lengthScale": 1.15,
-        "sentenceSilence": 0.3
+        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
+        "voice": "Easton",
+        "quant": "f32",
+        "temperature": 0.3,
+        "lang": "en",
+        "rewrites": "none"
       },
-      "encode": {
-        "sampleRate": 22050,
-        "bitrate": "40k",
-        "filter": "loudnorm=I=-19:TP=-1.5:LRA=11"
+      "runtime": {
+        "device": "metal",
+        "threads": 4,
+        "seed": 20261129
+      },
+      "check": {
+        "asr": "base.en",
+        "attempts": 3
       }
     },
     {
       "id": "harper",
       "engine": "phonon",
       "model": "31m-en-harper",
-      "status": "candidate",
+      "status": "active",
       "name": "Harper",
       "gender": "female",
       "accent": "US English",
@@ -134,6 +140,34 @@
       "check": {
         "asr": "base.en",
         "attempts": 3
+      }
+    },
+    {
+      "id": "john",
+      "engine": "piper",
+      "model": "en_US-john-medium",
+      "status": "legacy",
+      "name": "John",
+      "gender": "male",
+      "accent": "US English",
+      "style": "Classic: steady and measured",
+      "engineName": "Piper TTS",
+      "engineUrl": "https://github.com/OHF-Voice/piper1-gpl",
+      "engineLicence": "GPL-3.0-or-later",
+      "credit": "Voice by Bryce Beattie, trained on public-domain LibriVox audiobook recordings (fine-tuned from his Kristin voice)",
+      "licence": "public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
+      "sitePrefix": "audio/",
+      "hash": "v1",
+      "normaliser": 1,
+      "settings": {
+        "lengthScale": 1.15,
+        "sentenceSilence": 0.3
+      },
+      "encode": {
+        "sampleRate": 22050,
+        "bitrate": "40k",
+        "filter": "loudnorm=I=-19:TP=-1.5:LRA=11"
       }
     },
     {
@@ -257,40 +291,6 @@
       "settings": {
         "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
         "voice": "Miles",
-        "quant": "f32",
-        "temperature": 0.3,
-        "lang": "en",
-        "rewrites": "none"
-      },
-      "runtime": {
-        "device": "metal",
-        "threads": 4,
-        "seed": 20261129
-      },
-      "check": {
-        "asr": "base.en",
-        "attempts": 3
-      }
-    },
-    {
-      "id": "easton",
-      "engine": "phonon",
-      "model": "31m-en-easton",
-      "status": "candidate",
-      "name": "Easton",
-      "gender": "male",
-      "accent": "US English",
-      "style": "Punchy and close",
-      "engineName": "Phonon 31m",
-      "engineUrl": "https://huggingface.co/gradium/phonon-31m-en",
-      "engineLicence": "Apache-2.0",
-      "credit": "The Easton voice from Gradium's Phonon voice catalogue.",
-      "licence": "Apache-2.0",
-      "licenceUrl": "https://huggingface.co/gradium/phonon-voices",
-      "normaliser": 2,
-      "settings": {
-        "repo": "hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f",
-        "voice": "Easton",
         "quant": "f32",
         "temperature": 0.3,
         "lang": "en",

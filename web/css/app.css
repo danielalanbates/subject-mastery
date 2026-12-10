@@ -1038,6 +1038,7 @@ kbd {
 .plan-group .dot { display: none; }
 .group-text { min-width: 0; }
 .group-text p { margin: 0; }
+.order-num { font-weight: 700; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
 .group-title { font-weight: 650; overflow-wrap: anywhere; }
 .times { color: var(--accent); font-weight: 800; }
 .group-tools { grid-column: 1 / -1; display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; }

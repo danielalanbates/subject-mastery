@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-Every part of the system (content pipeline, web player, server API, .app) agrees on
+Every part of the system (content pipeline, web player, server API) agrees on
 this file. Change it here first, then in code.
 
 ## Product
@@ -196,7 +196,7 @@ Absent = not started. Each record: `{ status, position (seconds, float), updated
 - **Always** stored in `localStorage` key `sm.progress.v1` = `{ "<key>": {status, position, updatedAt} }`.
 - When signed in, synced with the server; **last-write-wins on `updatedAt`** per key, except
   a `completed`/`known` record is never downgraded to `in_progress` by a merely-newer position save.
-- Prefs in `localStorage` `sm.prefs.v1` = `{ rate: 1, autoplayNext: true, voice: null }` (`voice` from v4). Every page shows the player and the text together; the Audio/Text/Both toggle was removed 2026-12-09.
+- Prefs in `localStorage` `sm.prefs.v1` = `{ rate: 1, autoplayNext: true, voice: null, subjectOrder: [] }` (`voice` from v4). `rate` runs from 0.75× to 3× (options 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3; added 2026-12-09, the old ceiling was 2×). `subjectOrder` (added 2026-12-09, local only, optional, safe to omit): subject ids that autoplay one after another, in this order; `[]` = off. Pages of a listed subject autoplay even when `autoplayNext` is off; when a listed subject runs out, playback moves to the resume point of the next listed subject (known or completed pages skipped). Set in Account › Subject order for autoplay. Every page shows the player and the text together; the Audio/Text/Both toggle was removed 2026-12-09.
 
 ## Site API (Cloudflare Pages Functions on batesai.org, D1 binding `DB`)
 

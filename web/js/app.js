@@ -16,6 +16,7 @@ import { normalizeProfile, PROFILE_KEY } from './profile.js';
 import { normalizePlan, nextAssignment, PLAN_KEY, PLAN_RUN_KEY } from './plan.js';
 import { knowledge, resumeKey, subjectOf } from './tree.js';
 import { getCatalog, getSubject, getSearchIndex } from './data.js';
+import { resumeInOrder } from './subject-order.js';
 
 import { renderCatalog } from './screens/catalog.js';
 import { renderTopic } from './screens/topic.js';
@@ -443,6 +444,17 @@ const ctx = {
     if (!key) { toast.show({ message: 'No pages are ready in this topic yet.' }); return; }
     planRun.stop();
     ctx.navigate(href.lesson(key), { autoplay: true });
+  },
+  /** Start the learner's subject order (Account settings) at the first listed subject with something left. */
+  async playSubjectOrder() {
+    const order = prefs.get().subjectOrder;
+    const found = await resumeInOrder(order, 0, { load: getSubject, progress: store.all() });
+    if (!found) {
+      toast.show({ message: order.length ? 'Nothing left to play in your subject order.' : 'Choose subjects and their order in Account first.' });
+      return;
+    }
+    planRun.stop();
+    ctx.navigate(href.lesson(found.key), { autoplay: true });
   },
   async startPlan() {
     const key = await planRun.start();

@@ -39,6 +39,11 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+# The default listen backlog (5) drops connections when Chrome loads the ES modules in parallel,
+# which made reloads come up empty on some runs. A larger backlog keeps the fixture reliable.
+http.server.ThreadingHTTPServer.request_queue_size = 128
+
+
 def serve(root):
     handler = functools.partial(Quiet, directory=root)
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler)

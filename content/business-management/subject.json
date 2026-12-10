@@ -1,0 +1,399 @@
+{
+  "id": "business-management",
+  "title": "Business Management",
+  "tagline": "Strategy, organizations, operations and leading people.",
+  "description": "An introduction to management. It covers the functions of management, organizational structure, strategy, operations, human resources, leadership, decision making, and organizational change.",
+  "category": "Business",
+  "color": "#4d5a6b",
+  "modules": [
+    {
+      "id": "m01-foundations-of-management",
+      "title": "Foundations of Management",
+      "summary": "Learners will understand the core functions of planning, organizing, leading, and controlling within an organizational context.",
+      "lessons": [
+        {
+          "id": "l01-defining-management-and-organizational-goals",
+          "title": "Defining Management and Organizational Goals",
+          "summary": "This lesson explains how management coordinates resources to achieve specific collective objectives."
+        },
+        {
+          "id": "l02-four-functions-of-management",
+          "title": "The Four Functions of Management",
+          "summary": "Learners will explore the cycle of planning, organizing, leading, and controlling as a framework for managerial work."
+        },
+        {
+          "id": "l03-efficiency-versus-effectiveness",
+          "title": "Efficiency versus Effectiveness in Organizations",
+          "summary": "This lesson distinguishes between doing things right and doing the right things to achieve success."
+        },
+        {
+          "id": "l04-managerial-roles-and-skills",
+          "title": "Managerial Roles and Skills",
+          "summary": "Learners will identify the technical, human, and conceptual skills required at different levels of an organization."
+        },
+        {
+          "id": "l05-evolution-of-management-theory",
+          "title": "Evolution of Management Theory",
+          "summary": "This lesson provides historical context on how management thought has shifted from scientific to humanistic approaches."
+        }
+      ]
+    },
+    {
+      "id": "m02-organizational-structure",
+      "title": "Organizational Structure",
+      "summary": "Learners will understand how firms arrange their internal resources and reporting lines to execute strategy.",
+      "lessons": [
+        {
+          "id": "l01-vertical-and-horizontal-specialization",
+          "title": "Vertical and Horizontal Specialization",
+          "summary": "This lesson explains how tasks are divided and how authority is distributed across different levels."
+        },
+        {
+          "id": "l02-functional-and-divisional-structures",
+          "title": "Functional and Divisional Structures",
+          "summary": "Learners will compare organizing by specialized expertise versus organizing by product, market, or geography."
+        },
+        {
+          "id": "l03-matrix-organizational-form",
+          "title": "The Matrix Organizational Form",
+          "summary": "This lesson examines the benefits and complexities of reporting to multiple managers across different dimensions."
+        },
+        {
+          "id": "l04-span-of-control-and-hierarchy",
+          "title": "Span of Control and Hierarchy",
+          "summary": "Learners will understand how the number of subordinates per manager affects organizational shape and speed."
+        },
+        {
+          "id": "l05-centralization-versus-decentralization",
+          "title": "Centralization versus Decentralization",
+          "summary": "This lesson explores the trade-offs between top-down control and empowered local decision-making."
+        }
+      ]
+    },
+    {
+      "id": "m03-strategic-management",
+      "title": "Strategic Management",
+      "summary": "Learners will understand how organizations analyze their environment to build and sustain a competitive advantage.",
+      "lessons": [
+        {
+          "id": "l01-concept-of-competitive-advantage",
+          "title": "Concept of Competitive Advantage",
+          "summary": "This lesson defines how a firm creates superior value compared to its rivals in a market."
+        },
+        {
+          "id": "l02-analyzing-industry-forces-with-porter",
+          "title": "Analyzing Industry Forces with Porter",
+          "summary": "Learners will use the five forces model to evaluate the attractiveness and profitability of an industry."
+        },
+        {
+          "id": "l03-internal-analysis-and-swot-framework",
+          "title": "Internal Analysis and SWOT Framework",
+          "summary": "This lesson explains how to assess internal strengths and weaknesses against external opportunities and threats."
+        },
+        {
+          "id": "l04-limits-of-strategic-planning-models",
+          "title": "Limits of Strategic Planning Models",
+          "summary": "Learners will understand why static models may fail in volatile environments and the need for emergent strategy."
+        },
+        {
+          "id": "l05-generic-strategies-for-market-positioning",
+          "title": "Generic Strategies for Market Positioning",
+          "summary": "This lesson covers the fundamental choices between cost leadership, differentiation, and focus strategies."
+        }
+      ]
+    },
+    {
+      "id": "m04-business-models-and-value",
+      "title": "Business Models and Value",
+      "summary": "Learners will understand the logic of how a firm creates, delivers, and captures economic value.",
+      "lessons": [
+        {
+          "id": "l01-defining-the-business-model",
+          "title": "Defining the Business Model",
+          "summary": "This lesson explains the conceptual blueprint that links strategy to operational execution."
+        },
+        {
+          "id": "l02-customer-segments-and-value-propositions",
+          "title": "Customer Segments and Value Propositions",
+          "summary": "Learners will understand how to match specific product benefits to the needs of distinct buyer groups."
+        },
+        {
+          "id": "l03-revenue-streams-and-cost-structures",
+          "title": "Revenue Streams and Cost Structures",
+          "summary": "This lesson examines the financial mechanics of how money enters and leaves a business entity."
+        },
+        {
+          "id": "l04-creating-and-capturing-economic-value",
+          "title": "Creating and Capturing Economic Value",
+          "summary": "Learners will explore the difference between the value provided to customers and the profit retained by the firm."
+        },
+        {
+          "id": "l05-business-model-innovation-and-adaptation",
+          "title": "Business Model Innovation and Adaptation",
+          "summary": "This lesson discusses how firms modify their core logic to respond to changing market conditions."
+        }
+      ]
+    },
+    {
+      "id": "m05-operations-and-process-management",
+      "title": "Operations and Process Management",
+      "summary": "Learners will understand how inputs are transformed into outputs through efficient production and supply chain systems.",
+      "lessons": [
+        {
+          "id": "l01-production-systems-and-workflow-design",
+          "title": "Production Systems and Workflow Design",
+          "summary": "This lesson introduces the basic types of manufacturing and service delivery processes."
+        },
+        {
+          "id": "l02-principles-of-quality-management",
+          "title": "Principles of Quality Management",
+          "summary": "Learners will understand the methodologies used to ensure products meet consistent standards and customer expectations."
+        },
+        {
+          "id": "l03-supply-chain-coordination-and-logistics",
+          "title": "Supply Chain Coordination and Logistics",
+          "summary": "This lesson explains how firms manage the flow of materials and information from suppliers to customers."
+        },
+        {
+          "id": "l04-lean-thinking-and-waste-reduction",
+          "title": "Lean Thinking and Waste Reduction",
+          "summary": "Learners will explore the philosophy of maximizing value by eliminating non-value-adding activities."
+        },
+        {
+          "id": "l05-inventory-management-and-just-in-time",
+          "title": "Inventory Management and Just In Time",
+          "summary": "This lesson covers the strategies for balancing stock levels with production demand to minimize costs."
+        }
+      ]
+    },
+    {
+      "id": "m06-marketing-management",
+      "title": "Marketing Management",
+      "summary": "Learners will understand how to identify customer needs and communicate value through the marketing mix.",
+      "lessons": [
+        {
+          "id": "l01-market-segmentation-and-targeting",
+          "title": "Market Segmentation and Targeting",
+          "summary": "This lesson explains how to divide a broad market into manageable groups and choose which to serve."
+        },
+        {
+          "id": "l02-brand-positioning-and-differentiation",
+          "title": "Brand Positioning and Differentiation",
+          "summary": "Learners will understand how to create a unique identity for a product in the mind of the consumer."
+        },
+        {
+          "id": "l03-product-and-price-mix",
+          "title": "The Product and Price Mix",
+          "summary": "This lesson examines the decisions regarding product features and the strategies for setting prices."
+        },
+        {
+          "id": "l04-distribution-channels-and-promotion",
+          "title": "Distribution Channels and Promotion",
+          "summary": "Learners will explore how products reach the market and how firms communicate with their audience."
+        },
+        {
+          "id": "l05-customer-relationship-management",
+          "title": "Customer Relationship Management Fundamentals",
+          "summary": "This lesson discusses the importance of long-term customer retention and lifetime value."
+        }
+      ]
+    },
+    {
+      "id": "m07-human-resource-management",
+      "title": "Human Resource Management",
+      "summary": "Learners will understand the processes for acquiring, developing, and motivating an organization's workforce.",
+      "lessons": [
+        {
+          "id": "l01-strategic-human-resource-planning",
+          "title": "Strategic Human Resource Planning",
+          "summary": "This lesson explains how to align staffing needs with the long-term goals of the organization."
+        },
+        {
+          "id": "l02-recruitment-and-selection-processes",
+          "title": "Recruitment and Selection Processes",
+          "summary": "Learners will understand the methods for attracting and choosing the right candidates for specific roles."
+        },
+        {
+          "id": "l03-performance-appraisal-and-feedback-systems",
+          "title": "Performance Appraisal and Feedback Systems",
+          "summary": "This lesson covers how to evaluate employee contributions and provide constructive guidance for improvement."
+        },
+        {
+          "id": "l04-compensation-and-benefit-structures",
+          "title": "Compensation and Benefit Structures",
+          "summary": "Learners will explore how organizations design reward systems to attract and retain talent."
+        },
+        {
+          "id": "l05-content-theories-of-motivation",
+          "title": "Content Theories of Motivation",
+          "summary": "This lesson examines internal factors and needs that drive individual behavior in the workplace."
+        },
+        {
+          "id": "l06-process-theories-of-motivation",
+          "title": "Process Theories of Motivation",
+          "summary": "Learners will understand the cognitive processes that determine how much effort employees exert."
+        }
+      ]
+    },
+    {
+      "id": "m08-leadership-and-team-dynamics",
+      "title": "Leadership and Team Dynamics",
+      "summary": "Learners will understand how to influence individuals and groups to achieve shared organizational goals.",
+      "lessons": [
+        {
+          "id": "l01-trait-and-behavioral-leadership-theories",
+          "title": "Trait and Behavioral Leadership Theories",
+          "summary": "This lesson explores whether leaders are born with specific qualities or if leadership is a set of learned behaviors."
+        },
+        {
+          "id": "l02-contingency-and-situational-leadership",
+          "title": "Contingency and Situational Leadership Models",
+          "summary": "Learners will understand how the effectiveness of a leadership style depends on the specific context and task."
+        },
+        {
+          "id": "l03-transformational-and-transactional-styles",
+          "title": "Transformational and Transactional Styles",
+          "summary": "This lesson distinguishes between leading through inspiration and leading through exchange and rewards."
+        },
+        {
+          "id": "l04-stages-of-team-development",
+          "title": "Stages of Team Development",
+          "summary": "Learners will explore the progression of groups from initial formation to high-performance functioning."
+        },
+        {
+          "id": "l05-managing-conflict-within-groups",
+          "title": "Managing Conflict within Groups",
+          "summary": "This lesson provides strategies for identifying and resolving disagreements to maintain team productivity."
+        }
+      ]
+    },
+    {
+      "id": "m09-managerial-decision-making",
+      "title": "Managerial Decision Making",
+      "summary": "Learners will understand the processes and pitfalls involved in making choices under conditions of risk and uncertainty.",
+      "lessons": [
+        {
+          "id": "l01-rational-and-administrative-decision-models",
+          "title": "Rational and Administrative Decision Models",
+          "summary": "This lesson compares ideal logical decision-making with the reality of bounded rationality."
+        },
+        {
+          "id": "l02-data-driven-decision-making-processes",
+          "title": "Data Driven Decision Making Processes",
+          "summary": "Learners will understand how to use quantitative evidence to support and validate business choices."
+        },
+        {
+          "id": "l03-managing-risk-and-uncertainty",
+          "title": "Managing Risk and Uncertainty",
+          "summary": "This lesson explores techniques for assessing potential outcomes when information is incomplete."
+        },
+        {
+          "id": "l04-cognitive-biases-in-business-decisions",
+          "title": "Cognitive Biases in Business Decisions",
+          "summary": "Learners will identify common mental shortcuts that can lead to systematic errors in judgment."
+        },
+        {
+          "id": "l05-group-decision-making-and-consensus",
+          "title": "Group Decision Making and Consensus",
+          "summary": "This lesson examines the advantages and disadvantages of making decisions collectively rather than individually."
+        }
+      ]
+    },
+    {
+      "id": "m10-organizational-culture-and-change",
+      "title": "Organizational Culture and Change",
+      "summary": "Learners will understand how shared values shape behavior and how to manage transitions within a firm.",
+      "lessons": [
+        {
+          "id": "l01-elements-of-organizational-culture",
+          "title": "Elements of Organizational Culture",
+          "summary": "This lesson defines the visible and invisible components that make up a company's internal environment."
+        },
+        {
+          "id": "l02-lewin-three-step-change-model",
+          "title": "Lewin Three Step Change Model",
+          "summary": "Learners will understand the fundamental process of unfreezing, changing, and refreezing organizational habits."
+        },
+        {
+          "id": "l03-kotter-eight-step-process-for-change",
+          "title": "Kotter Eight Step Process for Change",
+          "summary": "This lesson provides a comprehensive framework for leading large-scale organizational transformations."
+        },
+        {
+          "id": "l04-identifying-and-overcoming-resistance",
+          "title": "Identifying and Overcoming Resistance",
+          "summary": "Learners will explore why employees resist change and how managers can address their concerns."
+        },
+        {
+          "id": "l05-sustaining-cultural-change-over-time",
+          "title": "Sustaining Cultural Change over Time",
+          "summary": "This lesson discusses how to embed new practices into the long-term identity of the organization."
+        }
+      ]
+    },
+    {
+      "id": "m11-ethics-governance-and-responsibility",
+      "title": "Ethics Governance and Responsibility",
+      "summary": "Learners will understand the moral and legal frameworks that guide corporate behavior and accountability.",
+      "lessons": [
+        {
+          "id": "l01-ethical-frameworks-for-business-decisions",
+          "title": "Ethical Frameworks for Business Decisions",
+          "summary": "This lesson introduces philosophical lenses used to evaluate the rightness of corporate actions."
+        },
+        {
+          "id": "l02-corporate-governance-and-board-oversight",
+          "title": "Corporate Governance and Board Oversight",
+          "summary": "Learners will understand the systems by which companies are directed and controlled to protect owners."
+        },
+        {
+          "id": "l03-stakeholder-theory-and-engagement",
+          "title": "Stakeholder Theory and Engagement",
+          "summary": "This lesson explores the interests of all parties affected by a firm, beyond just the shareholders."
+        },
+        {
+          "id": "l04-corporate-social-responsibility-models",
+          "title": "Corporate Social Responsibility Models",
+          "summary": "Learners will examine how firms integrate social and environmental concerns into their business operations."
+        },
+        {
+          "id": "l05-compliance-and-regulatory-environments",
+          "title": "Compliance and Regulatory Environments",
+          "summary": "This lesson covers the importance of adhering to laws and industry standards to maintain a license to operate."
+        }
+      ]
+    },
+    {
+      "id": "m12-integrated-organizational-management",
+      "title": "Integrated Organizational Management",
+      "summary": "Learners will understand how to synthesize various management functions to lead a cohesive and high-performing organization.",
+      "lessons": [
+        {
+          "id": "l01-aligning-strategy-with-structure",
+          "title": "Aligning Strategy with Structure",
+          "summary": "This lesson explains how to ensure the organization's design supports its long-term competitive goals."
+        },
+        {
+          "id": "l02-balancing-short-and-long-term-goals",
+          "title": "Balancing Short and Long Term Goals",
+          "summary": "Learners will explore the tension between meeting immediate financial targets and investing in future growth."
+        },
+        {
+          "id": "l03-managing-interdepartmental-dependencies",
+          "title": "Managing Interdepartmental Dependencies",
+          "summary": "This lesson covers how to coordinate activities across different functions to prevent silos and friction."
+        },
+        {
+          "id": "l04-performance-measurement-and-balanced",
+          "title": "Performance Measurement and Balanced Scorecards",
+          "summary": "Learners will understand how to use a mix of financial and non-financial metrics to track organizational health."
+        },
+        {
+          "id": "l05-navigating-global-management-challenges",
+          "title": "Navigating Global Management Challenges",
+          "summary": "This final lesson discusses the complexities of managing across different cultures, legal systems, and markets."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "id": "rhetoric-and-writing",
+  "title": "Rhetoric & Writing",
+  "tagline": "How to argue, persuade and write clearly.",
+  "description": "A practical course in argument, persuasion and clear writing. It covers the rhetorical situation, classical appeals, structuring arguments, evidence, style, revision and speaking.",
+  "category": "Humanities",
+  "color": "#5b6b1f",
+  "modules": [
+    {
+      "id": "m01-rhetorical-situation",
+      "title": "The Rhetorical Situation",
+      "summary": "Learners will understand how to analyze the fundamental components of any communication event including audience, purpose, and context.",
+      "lessons": [
+        {
+          "id": "l01-defining-rhetoric-beyond-persuasion",
+          "title": "Defining Rhetoric Beyond Persuasion",
+          "summary": "Learners will understand rhetoric as the strategic art of finding the best available means of communication for any situation."
+        },
+        {
+          "id": "l02-identifying-your-primary-purpose",
+          "title": "Identifying Your Primary Purpose",
+          "summary": "Learners will understand how to clarify whether their goal is to inform, persuade, entertain, or call to action."
+        },
+        {
+          "id": "l03-analyzing-audience-needs",
+          "title": "Analyzing Audience Needs",
+          "summary": "Learners will understand how to evaluate the beliefs, knowledge, and expectations of their specific listeners or readers."
+        },
+        {
+          "id": "l04-navigating-social-and-physical-context",
+          "title": "Navigating Social And Physical Context",
+          "summary": "Learners will understand how the timing and setting of a message influence its reception and effectiveness."
+        },
+        {
+          "id": "l05-rhetorical-triangle",
+          "title": "The Rhetorical Triangle",
+          "summary": "Learners will understand the dynamic relationship between the speaker, the subject, and the audience."
+        }
+      ]
+    },
+    {
+      "id": "m02-three-appeals",
+      "title": "The Three Appeals",
+      "summary": "Learners will understand how to balance credibility, emotion, and logic to build a persuasive case.",
+      "lessons": [
+        {
+          "id": "l01-establishing-ethos-and-credibility",
+          "title": "Establishing Ethos And Credibility",
+          "summary": "Learners will understand how to project authority and trustworthy character through their writing and speech."
+        },
+        {
+          "id": "l02-using-pathos-to-connect",
+          "title": "Using Pathos To Connect",
+          "summary": "Learners will understand how to evoke specific emotions in an audience to make an argument more resonant."
+        },
+        {
+          "id": "l03-constructing-logos-with-reason",
+          "title": "Constructing Logos With Reason",
+          "summary": "Learners will understand how to use facts, statistics, and logical structures to support their claims."
+        },
+        {
+          "id": "l04-balancing-the-three-appeals",
+          "title": "Balancing The Three Appeals",
+          "summary": "Learners will understand how to integrate ethos, pathos, and logos effectively without over-relying on one."
+        },
+        {
+          "id": "l05-identifying-logical-fallacies",
+          "title": "Identifying Logical Fallacies",
+          "summary": "Learners will understand how to recognize and avoid common errors in reasoning that weaken an argument."
+        }
+      ]
+    },
+    {
+      "id": "m03-five-canons",
+      "title": "The Five Canons",
+      "summary": "Learners will understand the classical framework for preparing and delivering a successful piece of rhetoric.",
+      "lessons": [
+        {
+          "id": "l01-invention-and-finding-ideas",
+          "title": "Invention And Finding Ideas",
+          "summary": "Learners will understand how to use systematic inquiry to discover what to say about a given topic."
+        },
+        {
+          "id": "l02-arrangement-and-structural-flow",
+          "title": "Arrangement And Structural Flow",
+          "summary": "Learners will understand how to organize their points in a sequence that maximizes clarity and impact."
+        },
+        {
+          "id": "l03-style-and-language-choice",
+          "title": "Style And Language Choice",
+          "summary": "Learners will understand how to select words and figures of speech that suit their specific audience."
+        },
+        {
+          "id": "l04-memory-and-internalizing-content",
+          "title": "Memory And Internalizing Content",
+          "summary": "Learners will understand techniques for mastering their material so they can speak naturally without reading."
+        },
+        {
+          "id": "l05-delivery-and-physical-presence",
+          "title": "Delivery And Physical Presence",
+          "summary": "Learners will understand how to use voice and body language to enhance the meaning of their words."
+        }
+      ]
+    },
+    {
+      "id": "m04-toulmin-model",
+      "title": "The Toulmin Model",
+      "summary": "Learners will understand how to construct robust arguments using claims, evidence, and underlying warrants.",
+      "lessons": [
+        {
+          "id": "l01-making-specific-claims",
+          "title": "Making Specific Claims",
+          "summary": "Learners will understand how to craft debatable and focused assertions that form the core of an argument."
+        },
+        {
+          "id": "l02-supporting-claims-with-evidence",
+          "title": "Supporting Claims With Evidence",
+          "summary": "Learners will understand how to select the right data and examples to ground their assertions."
+        },
+        {
+          "id": "l03-explaining-the-warrant",
+          "title": "Explaining The Warrant",
+          "summary": "Learners will understand how to articulate the logical connection that links their evidence to their claim."
+        },
+        {
+          "id": "l04-using-qualifiers-for-nuance",
+          "title": "Using Qualifiers For Nuance",
+          "summary": "Learners will understand how to limit the scope of their claims to make them more accurate and defensible."
+        },
+        {
+          "id": "l05-addressing-potential-rebuttals",
+          "title": "Addressing Potential Rebuttals",
+          "summary": "Learners will understand how to anticipate and respond to opposing viewpoints within their own argument."
+        }
+      ]
+    },
+    {
+      "id": "m05-evidence-and-sources",
+      "title": "Evidence And Sources",
+      "summary": "Learners will understand how to find, evaluate, and ethically integrate external information into their work.",
+      "lessons": [
+        {
+          "id": "l01-judging-source-credibility",
+          "title": "Judging Source Credibility",
+          "summary": "Learners will understand how to distinguish between reliable research and biased or inaccurate information."
+        },
+        {
+          "id": "l02-integrating-quotes-seamlessly",
+          "title": "Integrating Quotes Seamlessly",
+          "summary": "Learners will understand how to blend external voices with their own writing using signal phrases."
+        },
+        {
+          "id": "l03-citing-sources-fairly",
+          "title": "Citing Sources Fairly",
+          "summary": "Learners will understand the principles of attribution to give credit and build their own ethos."
+        },
+        {
+          "id": "l04-avoiding-plagiarism",
+          "title": "Avoiding Plagiarism",
+          "summary": "Learners will understand the ethical and practical boundaries between original thought and borrowed ideas."
+        },
+        {
+          "id": "l05-summarizing-and-paraphrasing",
+          "title": "Summarizing And Paraphrasing",
+          "summary": "Learners will understand how to restate complex ideas in their own words while maintaining the original meaning."
+        }
+      ]
+    },
+    {
+      "id": "m06-clarity-and-style",
+      "title": "Clarity And Style",
+      "summary": "Learners will understand how to refine their prose to be direct, energetic, and easy to follow.",
+      "lessons": [
+        {
+          "id": "l01-writing-with-active-verbs",
+          "title": "Writing With Active Verbs",
+          "summary": "Learners will understand how to use the active voice to create clearer and more engaging sentences."
+        },
+        {
+          "id": "l02-cutting-wordy-clutter",
+          "title": "Cutting Wordy Clutter",
+          "summary": "Learners will understand how to identify and remove unnecessary phrases that obscure their meaning."
+        },
+        {
+          "id": "l03-mastering-sentence-variety",
+          "title": "Mastering Sentence Variety",
+          "summary": "Learners will understand how to mix short and long sentences to maintain reader interest."
+        },
+        {
+          "id": "l04-choosing-precise-language",
+          "title": "Choosing Precise Language",
+          "summary": "Learners will understand how to replace vague nouns and verbs with specific, concrete alternatives."
+        },
+        {
+          "id": "l05-power-of-parallelism",
+          "title": "The Power Of Parallelism",
+          "summary": "Learners will understand how to use repetitive grammatical structures to create rhythm and emphasis."
+        }
+      ]
+    },
+    {
+      "id": "m07-paragraphs-and-organization",
+      "title": "Paragraphs And Organization",
+      "summary": "Learners will understand how to build cohesive units of thought that guide the reader through a logical progression.",
+      "lessons": [
+        {
+          "id": "l01-crafting-strong-topic-sentences",
+          "title": "Crafting Strong Topic Sentences",
+          "summary": "Learners will understand how to use the first sentence of a paragraph to signal its main idea."
+        },
+        {
+          "id": "l02-ensuring-paragraph-unity",
+          "title": "Ensuring Paragraph Unity",
+          "summary": "Learners will understand how to keep each paragraph focused on a single, well-developed point."
+        },
+        {
+          "id": "l03-using-effective-transitions",
+          "title": "Using Effective Transitions",
+          "summary": "Learners will understand how to use bridge words and phrases to connect ideas between paragraphs."
+        },
+        {
+          "id": "l04-creating-cohesion-and-coherence",
+          "title": "Creating Cohesion And Coherence",
+          "summary": "Learners will understand how to link sentences internally so the reader never loses the thread of the argument."
+        },
+        {
+          "id": "l05-designing-effective-introductions",
+          "title": "Designing Effective Introductions",
+          "summary": "Learners will understand how to hook the reader's attention while clearly stating the thesis."
+        }
+      ]
+    },
+    {
+      "id": "m08-writing-for-different-audiences",
+      "title": "Writing For Different Audiences",
+      "summary": "Learners will understand how to adapt their tone and format for academic, professional, and public settings.",
+      "lessons": [
+        {
+          "id": "l01-conventions-of-academic-essays",
+          "title": "Conventions Of Academic Essays",
+          "summary": "Learners will understand the formal requirements of scholarly writing and objective inquiry."
+        },
+        {
+          "id": "l02-drafting-professional-reports",
+          "title": "Drafting Professional Reports",
+          "summary": "Learners will understand how to present data and recommendations clearly for workplace stakeholders."
+        },
+        {
+          "id": "l03-writing-for-the-public",
+          "title": "Writing For The Public",
+          "summary": "Learners will understand how to translate complex ideas for a general audience in articles or blog posts."
+        },
+        {
+          "id": "l04-adjusting-tone-for-context",
+          "title": "Adjusting Tone For Context",
+          "summary": "Learners will understand how to shift between formal, semi-formal, and casual voices as needed."
+        },
+        {
+          "id": "l05-digital-rhetoric-and-social-media",
+          "title": "Digital Rhetoric And Social Media",
+          "summary": "Learners will understand how to apply rhetorical principles to short-form and interactive online platforms."
+        }
+      ]
+    },
+    {
+      "id": "m09-persuasive-writing-techniques",
+      "title": "Persuasive Writing Techniques",
+      "summary": "Learners will understand advanced strategies for influencing opinions and framing complex debates.",
+      "lessons": [
+        {
+          "id": "l01-framing-the-issue",
+          "title": "Framing The Issue",
+          "summary": "Learners will understand how to define the terms of a debate to influence how an audience perceives it."
+        },
+        {
+          "id": "l02-art-of-concession",
+          "title": "The Art Of Concession",
+          "summary": "Learners will understand how to acknowledge valid opposing points to build trust and nuance."
+        },
+        {
+          "id": "l03-refuting-counterarguments-respectfully",
+          "title": "Refuting Counterarguments Respectfully",
+          "summary": "Learners will understand how to systematically address and dismantle opposing views without being dismissive."
+        },
+        {
+          "id": "l04-using-metaphor-and-analogy",
+          "title": "Using Metaphor And Analogy",
+          "summary": "Learners will understand how to explain difficult concepts by comparing them to familiar ideas."
+        },
+        {
+          "id": "l05-creating-a-call-to-action",
+          "title": "Creating A Call To Action",
+          "summary": "Learners will understand how to conclude an argument by motivating the audience to take a specific step."
+        }
+      ]
+    },
+    {
+      "id": "m10-revision-and-feedback",
+      "title": "Revision And Feedback",
+      "summary": "Learners will understand how to treat writing as a process of drafting, critiquing, and refining.",
+      "lessons": [
+        {
+          "id": "l01-separating-drafting-from-editing",
+          "title": "Separating Drafting From Editing",
+          "summary": "Learners will understand why they should generate ideas freely before switching to a critical mindset."
+        },
+        {
+          "id": "l02-global-revision-strategies",
+          "title": "Global Revision Strategies",
+          "summary": "Learners will understand how to reorganize and rethink the big-picture structure of their work."
+        },
+        {
+          "id": "l03-local-editing-and-polishing",
+          "title": "Local Editing And Polishing",
+          "summary": "Learners will understand how to fine-tune sentences and correct grammar in the final stages."
+        },
+        {
+          "id": "l04-seeking-and-using-feedback",
+          "title": "Seeking And Using Feedback",
+          "summary": "Learners will understand how to interpret peer critiques to improve their own writing."
+        },
+        {
+          "id": "l05-proofreading-for-final-polish",
+          "title": "Proofreading For Final Polish",
+          "summary": "Learners will understand how to catch minor errors that can undermine their professional ethos."
+        }
+      ]
+    },
+    {
+      "id": "m11-speaking-and-presenting",
+      "title": "Speaking And Presenting",
+      "summary": "Learners will understand how to translate their written rhetorical skills into effective oral communication.",
+      "lessons": [
+        {
+          "id": "l01-structuring-spoken-arguments",
+          "title": "Structuring Spoken Arguments",
+          "summary": "Learners will understand how to adapt logical structures for the ear rather than the eye."
+        },
+        {
+          "id": "l02-vocal-variety-and-pacing",
+          "title": "Vocal Variety And Pacing",
+          "summary": "Learners will understand how to use tone, volume, and speed to keep an audience engaged."
+        },
+        {
+          "id": "l03-designing-visual-aids",
+          "title": "Designing Visual Aids",
+          "summary": "Learners will understand how to use slides and props to support rather than distract from their message."
+        },
+        {
+          "id": "l04-art-of-active-listening",
+          "title": "The Art Of Active Listening",
+          "summary": "Learners will understand how to engage with audience questions and feedback thoughtfully."
+        },
+        {
+          "id": "l05-managing-presentation-anxiety",
+          "title": "Managing Presentation Anxiety",
+          "summary": "Learners will understand physical and mental techniques for staying calm and focused while speaking."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-project",
+      "title": "Capstone Project",
+      "summary": "Learners will understand how to synthesize all previous lessons into one complete, polished rhetorical argument.",
+      "lessons": [
+        {
+          "id": "l01-selecting-a-research-question",
+          "title": "Selecting A Research Question",
+          "summary": "Learners will understand how to narrow a broad interest into a specific, manageable topic for argument."
+        },
+        {
+          "id": "l02-building-the-argument-outline",
+          "title": "Building The Argument Outline",
+          "summary": "Learners will understand how to map out their claims, evidence, and appeals before writing."
+        },
+        {
+          "id": "l03-drafting-the-full-argument",
+          "title": "Drafting The Full Argument",
+          "summary": "Learners will understand how to combine research and style into a cohesive first draft."
+        },
+        {
+          "id": "l04-final-refinement-and-reflection",
+          "title": "Final Refinement And Reflection",
+          "summary": "Learners will understand how to apply final edits and assess their own growth as a rhetorician."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "id": "political-science",
+  "title": "Political Science",
+  "tagline": "Power, government, political systems and how public decisions are made.",
+  "description": "An introduction to politics. It covers the state, political systems and constitutions, elections and parties, public opinion, political economy, federalism, and international relations.",
+  "category": "Social Sciences",
+  "color": "#3b4f8a",
+  "modules": [
+    {
+      "id": "m01-foundations-of-political-power",
+      "title": "Foundations of Political Power",
+      "summary": "Learners will understand the fundamental concepts of power, authority, and the philosophical origins of the social contract.",
+      "lessons": [
+        {
+          "id": "l01-power-authority-and-legitimacy",
+          "title": "Power Authority and Legitimacy",
+          "summary": "Understand the distinctions between raw power, recognized authority, and the sources of political legitimacy."
+        },
+        {
+          "id": "l02-hobbes-and-the-leviathan",
+          "title": "Hobbes and the Leviathan",
+          "summary": "Understand Thomas Hobbes's argument for absolute sovereignty as a solution to the state of nature."
+        },
+        {
+          "id": "l03-locke-and-limited-government",
+          "title": "Locke and Limited Government",
+          "summary": "Understand John Locke's theory of natural rights and the justification for consensual, limited rule."
+        },
+        {
+          "id": "l04-rousseau-and-the-general-will",
+          "title": "Rousseau and the General Will",
+          "summary": "Understand Jean-Jacques Rousseau's concept of collective sovereignty and the pursuit of the common good."
+        },
+        {
+          "id": "l05-comparing-social-contract-traditions",
+          "title": "Comparing Social Contract Traditions",
+          "summary": "Understand the key disagreements and lasting impacts of the three major social contract theorists."
+        }
+      ]
+    },
+    {
+      "id": "m02-concept-of-the-state",
+      "title": "The Concept of the State",
+      "summary": "Learners will understand the definition of sovereignty and the historical evolution of the modern nation-state.",
+      "lessons": [
+        {
+          "id": "l01-defining-sovereignty-and-statehood",
+          "title": "Defining Sovereignty and Statehood",
+          "summary": "Understand the legal and political requirements for an entity to be recognized as a sovereign state."
+        },
+        {
+          "id": "l02-historical-origins-of-modern-states",
+          "title": "Historical Origins of Modern States",
+          "summary": "Understand how war, taxation, and bureaucracy led to the development of centralized European states."
+        },
+        {
+          "id": "l03-evolution-of-the-nation-state",
+          "title": "Evolution of the Nation State",
+          "summary": "Understand the intersection of cultural identity and political boundaries in the formation of nation-states."
+        },
+        {
+          "id": "l04-state-capacity-and-fragility",
+          "title": "State Capacity and Fragility",
+          "summary": "Understand why some states successfully provide public goods while others struggle to maintain order."
+        }
+      ]
+    },
+    {
+      "id": "m03-political-systems-and-regimes",
+      "title": "Political Systems and Regimes",
+      "summary": "Learners will understand the characteristics of different government types and the processes of regime change.",
+      "lessons": [
+        {
+          "id": "l01-principles-of-liberal-democracy",
+          "title": "Principles of Liberal Democracy",
+          "summary": "Understand the essential components of democratic governance, including competition, participation, and liberty."
+        },
+        {
+          "id": "l02-varieties-of-authoritarian-rule",
+          "title": "Varieties of Authoritarian Rule",
+          "summary": "Understand how absolute monarchies, military juntas, and one-party states maintain political control."
+        },
+        {
+          "id": "l03-characteristics-of-hybrid-regimes",
+          "title": "Characteristics of Hybrid Regimes",
+          "summary": "Understand the nature of illiberal democracies that combine democratic forms with autocratic practices."
+        },
+        {
+          "id": "l04-theories-of-democratic-transition",
+          "title": "Theories of Democratic Transition",
+          "summary": "Understand the economic and social factors that lead countries to shift from autocracy to democracy."
+        },
+        {
+          "id": "l05-democratic-backsliding-and-consolidation",
+          "title": "Democratic Backsliding and Consolidation",
+          "summary": "Understand how democratic institutions are either strengthened over time or gradually eroded."
+        }
+      ]
+    },
+    {
+      "id": "m04-constitutions-and-rule-of-law",
+      "title": "Constitutions and Rule of Law",
+      "summary": "Learners will understand how legal frameworks structure government power and protect individual rights.",
+      "lessons": [
+        {
+          "id": "l01-purpose-of-written-constitutions",
+          "title": "The Purpose of Written Constitutions",
+          "summary": "Understand why states adopt fundamental laws to define the scope and limits of government."
+        },
+        {
+          "id": "l02-separation-of-powers-doctrine",
+          "title": "Separation of Powers Doctrine",
+          "summary": "Understand the functional division of government into legislative, executive, and judicial branches."
+        },
+        {
+          "id": "l03-checks-and-balances-in-practice",
+          "title": "Checks and Balances in Practice",
+          "summary": "Understand the mechanisms through which different branches of government limit each other's power."
+        },
+        {
+          "id": "l04-judicial-review-and-legal-supremacy",
+          "title": "Judicial Review and Legal Supremacy",
+          "summary": "Understand the role of courts in interpreting constitutions and upholding the rule of law."
+        },
+        {
+          "id": "l05-principles-of-constitutional-design",
+          "title": "Principles of Constitutional Design",
+          "summary": "Understand how different institutional arrangements affect political stability and representation."
+        }
+      ]
+    },
+    {
+      "id": "m05-electoral-systems-and-outcomes",
+      "title": "Electoral Systems and Outcomes",
+      "summary": "Learners will understand how different voting rules translate preferences into political representation.",
+      "lessons": [
+        {
+          "id": "l01-plurality-and-majoritarian-voting",
+          "title": "Plurality and Majoritarian Voting",
+          "summary": "Understand the mechanics and consequences of 'first-past-the-post' electoral systems."
+        },
+        {
+          "id": "l02-proportional-representation-systems",
+          "title": "Proportional Representation Systems",
+          "summary": "Understand how party-list systems aim to match seats in the legislature to the share of votes."
+        },
+        {
+          "id": "l03-mixed-and-alternative-electoral-designs",
+          "title": "Mixed and Alternative Electoral Designs",
+          "summary": "Understand hybrid systems that attempt to balance local representation with overall proportionality."
+        },
+        {
+          "id": "l04-duvergers-law-and-party-systems",
+          "title": "Duvergers Law and Party Systems",
+          "summary": "Understand the relationship between electoral rules and the number of viable political parties."
+        },
+        {
+          "id": "l05-redistricting-and-gerrymandering-effects",
+          "title": "Redistricting and Gerrymandering Effects",
+          "summary": "Understand how the drawing of electoral boundaries can influence election results and fairness."
+        }
+      ]
+    },
+    {
+      "id": "m06-parties-and-interest-groups",
+      "title": "Parties and Interest Groups",
+      "summary": "Learners will understand the role of organized groups in mobilizing citizens and influencing policy.",
+      "lessons": [
+        {
+          "id": "l01-functions-of-political-parties",
+          "title": "Functions of Political Parties",
+          "summary": "Understand how parties aggregate interests, recruit candidates, and organize government."
+        },
+        {
+          "id": "l02-typology-of-party-systems",
+          "title": "Typology of Party Systems",
+          "summary": "Understand the differences between two-party, multi-party, and dominant-party systems."
+        },
+        {
+          "id": "l03-logic-of-collective-action",
+          "title": "The Logic of Collective Action",
+          "summary": "Understand why some groups successfully organize for their interests while others face the free-rider problem."
+        },
+        {
+          "id": "l04-interest-groups-and-lobbying-tactics",
+          "title": "Interest Groups and Lobbying Tactics",
+          "summary": "Understand the methods used by organized interests to influence legislative and executive decisions."
+        },
+        {
+          "id": "l05-social-movements-and-political-change",
+          "title": "Social Movements and Political Change",
+          "summary": "Understand how informal groups use protest and advocacy to shift the political agenda."
+        }
+      ]
+    },
+    {
+      "id": "m07-public-opinion-and-voting",
+      "title": "Public Opinion and Voting",
+      "summary": "Learners will understand how individuals form political views and the factors that drive voter behavior.",
+      "lessons": [
+        {
+          "id": "l01-political-socialization-and-view-formation",
+          "title": "Political Socialization and View Formation",
+          "summary": "Understand how family, education, and environment shape an individual's political identity."
+        },
+        {
+          "id": "l02-measuring-opinion-through-polling",
+          "title": "Measuring Opinion Through Polling",
+          "summary": "Understand the methodology of scientific polling and how it captures the public mood."
+        },
+        {
+          "id": "l03-determinants-of-voter-turnout",
+          "title": "Determinants of Voter Turnout",
+          "summary": "Understand the institutional and psychological factors that encourage or discourage voting."
+        },
+        {
+          "id": "l04-rational-choice-and-sociological-voting",
+          "title": "Rational Choice and Sociological Voting",
+          "summary": "Understand the different models used to explain why citizens choose specific candidates."
+        },
+        {
+          "id": "l05-limits-and-biases-in-polling",
+          "title": "Limits and Biases in Polling",
+          "summary": "Understand the technical and social challenges that can lead to inaccurate polling data."
+        }
+      ]
+    },
+    {
+      "id": "m08-political-economy",
+      "title": "Political Economy",
+      "summary": "Learners will understand the relationship between government policy, economic systems, and social welfare.",
+      "lessons": [
+        {
+          "id": "l01-markets-and-government-intervention",
+          "title": "Markets and Government Intervention",
+          "summary": "Understand the debate over the appropriate level of state involvement in the economy."
+        },
+        {
+          "id": "l02-comparing-varieties-of-capitalism",
+          "title": "Comparing Varieties of Capitalism",
+          "summary": "Understand the differences between liberal market economies and coordinated market economies."
+        },
+        {
+          "id": "l03-development-of-welfare-states",
+          "title": "The Development of Welfare States",
+          "summary": "Understand the different models of social safety nets and how they are funded."
+        },
+        {
+          "id": "l04-fiscal-and-monetary-policy-basics",
+          "title": "Fiscal and Monetary Policy Basics",
+          "summary": "Understand how governments use spending and interest rates to manage economic cycles."
+        },
+        {
+          "id": "l05-globalization-and-national-economies",
+          "title": "Globalization and National Economies",
+          "summary": "Understand how international trade and capital flows constrain domestic political choices."
+        }
+      ]
+    },
+    {
+      "id": "m09-federalism-and-local-government",
+      "title": "Federalism and Local Government",
+      "summary": "Learners will understand how political power is distributed geographically within a state.",
+      "lessons": [
+        {
+          "id": "l01-unitary-versus-federal-systems",
+          "title": "Unitary versus Federal Systems",
+          "summary": "Understand the distinction between centralized authority and shared sovereignty between levels of government."
+        },
+        {
+          "id": "l02-division-of-powers-and-subsidiarity",
+          "title": "Division of Powers and Subsidiarity",
+          "summary": "Understand the principle of handling political issues at the most immediate or local level possible."
+        },
+        {
+          "id": "l03-fiscal-federalism-and-resource-allocation",
+          "title": "Fiscal Federalism and Resource Allocation",
+          "summary": "Understand how tax revenue and spending responsibilities are shared across different tiers of government."
+        },
+        {
+          "id": "l04-dynamics-of-subnational-politics",
+          "title": "Dynamics of Subnational Politics",
+          "summary": "Understand the unique political challenges faced by provinces, states, and municipalities."
+        }
+      ]
+    },
+    {
+      "id": "m10-international-relations-basics",
+      "title": "International Relations Basics",
+      "summary": "Learners will understand the primary theories used to explain the behavior of states in the global system.",
+      "lessons": [
+        {
+          "id": "l01-anarchy-and-the-international-system",
+          "title": "Anarchy and the International System",
+          "summary": "Understand the implications of a global system without a central governing authority."
+        },
+        {
+          "id": "l02-realism-and-the-balance-of-power",
+          "title": "Realism and the Balance of Power",
+          "summary": "Understand the theory that states act primarily to maximize their security and power."
+        },
+        {
+          "id": "l03-liberalism-and-international-institutions",
+          "title": "Liberalism and International Institutions",
+          "summary": "Understand how cooperation, trade, and international law can mitigate global conflict."
+        },
+        {
+          "id": "l04-constructivism-and-shared-norms",
+          "title": "Constructivism and Shared Norms",
+          "summary": "Understand how ideas, identities, and social interactions shape international outcomes."
+        },
+        {
+          "id": "l05-security-dilemmas-and-cooperation",
+          "title": "Security Dilemmas and Cooperation",
+          "summary": "Understand why states often struggle to trust one another even when peace is mutually beneficial."
+        }
+      ]
+    },
+    {
+      "id": "m11-comparative-politics-and-development",
+      "title": "Comparative Politics and Development",
+      "summary": "Learners will understand why political outcomes vary across countries and the challenges of development.",
+      "lessons": [
+        {
+          "id": "l01-comparative-method-in-science",
+          "title": "The Comparative Method in Science",
+          "summary": "Understand how political scientists use cross-national comparisons to test theories."
+        },
+        {
+          "id": "l02-measuring-state-capacity-and-strength",
+          "title": "Measuring State Capacity and Strength",
+          "summary": "Understand the metrics used to evaluate how effectively a government implements its policies."
+        },
+        {
+          "id": "l03-economic-development-and-democratization",
+          "title": "Economic Development and Democratization",
+          "summary": "Understand the complex relationship between a country's wealth and its political system."
+        },
+        {
+          "id": "l04-institutional-barriers-to-development",
+          "title": "Institutional Barriers to Development",
+          "summary": "Understand how corruption and weak legal frameworks can hinder national progress."
+        },
+        {
+          "id": "l05-ethnic-conflict-and-political-stability",
+          "title": "Ethnic Conflict and Political Stability",
+          "summary": "Understand how diverse societies manage identity-based tensions through political institutions."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-evaluating-political-claims",
+      "title": "Capstone Evaluating Political Claims",
+      "summary": "Learners will understand how to apply political science tools to evaluate institutions and arguments fairly.",
+      "lessons": [
+        {
+          "id": "l01-analyzing-political-arguments-and-evidence",
+          "title": "Analyzing Political Arguments and Evidence",
+          "summary": "Understand how to distinguish between empirical evidence and normative claims in political discourse."
+        },
+        {
+          "id": "l02-evaluating-institutional-performance-fairly",
+          "title": "Evaluating Institutional Performance Fairly",
+          "summary": "Understand how to assess whether a political institution is meeting its stated objectives."
+        },
+        {
+          "id": "l03-identifying-bias-in-political-analysis",
+          "title": "Identifying Bias in Political Analysis",
+          "summary": "Understand how to recognize partisan framing and maintain analytical neutrality."
+        },
+        {
+          "id": "l04-synthesizing-global-political-trends",
+          "title": "Synthesizing Global Political Trends",
+          "summary": "Understand how to connect foundational theories to contemporary events in the political world."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "koine-greek",
+  "title": "Koine Greek",
+  "tagline": "The Greek of the New Testament and the early church.",
+  "description": "An introduction to the Greek of the New Testament. It covers the alphabet, nouns, the verb system, participles, and reading from public-domain texts.",
+  "category": "Languages",
+  "color": "#1f5e8a",
+  "modules": [
+    {
+      "id": "m01-alphabet-and-pronunciation",
+      "title": "The Alphabet and Pronunciation",
+      "summary": "Learners will understand the Greek alphabet, basic sound system, and standard rules for transliterating Greek words into English script.",
+      "lessons": [
+        {
+          "id": "l01-vowel-system-and-diphthongs",
+          "title": "Vowel System and Diphthongs",
+          "summary": "Learners will understand the seven Greek vowels, distinctions between long and short sounds, and how diphthongs are pronounced."
+        },
+        {
+          "id": "l02-consonant-groups-and-breathing-marks",
+          "title": "Consonant Groups and Breathing Marks",
+          "summary": "Learners will understand consonant classifications and the functions of smooth and rough breathing marks."
+        },
+        {
+          "id": "l03-syllabification-and-accentuation-basics",
+          "title": "Syllabification and Accentuation Basics",
+          "summary": "Learners will understand how Greek words are divided into syllables and the purpose of the three accent marks."
+        },
+        {
+          "id": "l04-standard-transliteration-system",
+          "title": "The Standard Transliteration System",
+          "summary": "Learners will understand how individual Greek letters and combinations map directly into standard Latin letters."
+        },
+        {
+          "id": "l05-transliterating-essential-biblical",
+          "title": "Transliterating Essential Biblical Vocabulary",
+          "summary": "Learners will understand how to read, spell, and pronounce foundational New Testament words in transliterated form."
+        }
+      ]
+    },
+    {
+      "id": "m02-first-and-second-declension-nouns",
+      "title": "First and Second Declension Nouns",
+      "summary": "Learners will understand grammatical gender, case functions, and how first and second declension nouns interact with the definite article.",
+      "lessons": [
+        {
+          "id": "l01-inflection-and-the-five-cases",
+          "title": "Inflection and the Five Cases",
+          "summary": "Learners will understand the primary functions of the nominative, genitive, dative, accusative, and vocative cases."
+        },
+        {
+          "id": "l02-definite-article-system",
+          "title": "The Definite Article System",
+          "summary": "Learners will understand how the article indicates gender, number, and case across different noun patterns."
+        },
+        {
+          "id": "l03-second-declension-masculine-and-neuter-nouns",
+          "title": "Second Declension Masculine and Neuter Nouns",
+          "summary": "Learners will understand the noun endings and declension rules for standard masculine and neuter words."
+        },
+        {
+          "id": "l04-first-declension-feminine-nouns",
+          "title": "First Declension Feminine Nouns",
+          "summary": "Learners will understand alpha and eta stem variations in first declension feminine noun paradigms."
+        },
+        {
+          "id": "l05-parsing-nouns-in-sentences",
+          "title": "Parsing Nouns in Sentences",
+          "summary": "Learners will understand how to identify case, gender, and number to determine the grammatical role of nouns."
+        }
+      ]
+    },
+    {
+      "id": "m03-present-and-imperfect-tenses",
+      "title": "Present and Imperfect Tenses",
+      "summary": "Learners will understand how verbal aspect operates in the present and imperfect active indicative tenses using primary and secondary endings.",
+      "lessons": [
+        {
+          "id": "l01-verbal-aspect-and-present-active-indicative",
+          "title": "Verbal Aspect and Present Active Indicative",
+          "summary": "Learners will understand continuous action in the present tense and the primary active personal endings."
+        },
+        {
+          "id": "l02-contract-verbs-in-the-present-tense",
+          "title": "Contract Verbs in the Present Tense",
+          "summary": "Learners will understand how alpha, epsilon, and omicron stem vowels merge with standard personal endings."
+        },
+        {
+          "id": "l03-secondary-endings-and-the-past-augment",
+          "title": "Secondary Endings and the Past Augment",
+          "summary": "Learners will understand how prefixing an epsilon augment creates past-tense forms in the indicative mood."
+        },
+        {
+          "id": "l04-imperfect-active-indicative",
+          "title": "Imperfect Active Indicative",
+          "summary": "Learners will understand how ongoing past action is formed and translated using secondary active endings."
+        },
+        {
+          "id": "l05-building-active-verb-paradigms",
+          "title": "Building Active Verb Paradigms",
+          "summary": "Learners will understand how to construct and parse present and imperfect active verb forms systematically."
+        }
+      ]
+    },
+    {
+      "id": "m04-aorist-and-future-tenses",
+      "title": "The Aorist and Future Tenses",
+      "summary": "Learners will understand the aspectual distinctions between summary past action in the aorist and expected action in the future tense.",
+      "lessons": [
+        {
+          "id": "l01-future-active-indicative",
+          "title": "Future Active Indicative",
+          "summary": "Learners will understand how inserting the sigma tense marker modifies verb stems for future time."
+        },
+        {
+          "id": "l02-first-aorist-active-indicative",
+          "title": "First Aorist Active Indicative",
+          "summary": "Learners will understand undefined past aspect built with the alpha-sigma tense formative and secondary endings."
+        },
+        {
+          "id": "l03-second-aorist-active-indicative",
+          "title": "Second Aorist Active Indicative",
+          "summary": "Learners will understand stem-change patterns in strong aorist verbs without the traditional tense marker."
+        },
+        {
+          "id": "l04-liquid-verbs-in-future-and-aorist",
+          "title": "Liquid Verbs in Future and Aorist",
+          "summary": "Learners will understand how stems ending in liquids or nasals modify standard future and aorist formations."
+        },
+        {
+          "id": "l05-aspectual-distinctions-in-past-tenses",
+          "title": "Aspectual Distinctions in Past Tenses",
+          "summary": "Learners will understand the crucial semantic difference between imperfect continuous aspect and aorist simple aspect."
+        }
+      ]
+    },
+    {
+      "id": "m05-third-declension-nouns-and-adjectives",
+      "title": "Third Declension Nouns and Adjectives",
+      "summary": "Learners will understand consonant-stem noun endings and how adjectives agree with nouns in gender, number, and case.",
+      "lessons": [
+        {
+          "id": "l01-introduction-to-third-declension-stems",
+          "title": "Introduction to Third Declension Stems",
+          "summary": "Learners will understand how consonant stems interact with third declension case endings."
+        },
+        {
+          "id": "l02-common-third-declension-patterns",
+          "title": "Common Third Declension Patterns",
+          "summary": "Learners will understand dental, velar, and labial stem changes occurring in third declension nouns."
+        },
+        {
+          "id": "l03-first-and-second-declension-adjectives",
+          "title": "First and Second Declension Adjectives",
+          "summary": "Learners will understand three-termination adjective patterns that follow first and second declension noun endings."
+        },
+        {
+          "id": "l04-third-declension-and-irregular-adjectives",
+          "title": "Third Declension and Irregular Adjectives",
+          "summary": "Learners will understand mixed declension adjectives and common irregular patterns used in the New Testament."
+        },
+        {
+          "id": "l05-attributive-and-predicate-positions",
+          "title": "Attributive and Predicate Positions",
+          "summary": "Learners will understand how word order and article placement distinguish descriptive attributes from predicate assertions."
+        }
+      ]
+    },
+    {
+      "id": "m06-pronouns-and-prepositions",
+      "title": "Pronouns and Prepositions",
+      "summary": "Learners will understand personal, demonstrative, and relative pronouns, along with prepositional syntax and case governance.",
+      "lessons": [
+        {
+          "id": "l01-personal-and-possessive-pronouns",
+          "title": "Personal and Possessive Pronouns",
+          "summary": "Learners will understand the forms and functions of first, second, and third person pronouns."
+        },
+        {
+          "id": "l02-demonstrative-pronouns",
+          "title": "Demonstrative Pronouns",
+          "summary": "Learners will understand how demonstrative words function as pointers and independent substantives."
+        },
+        {
+          "id": "l03-prepositions-and-case-governance",
+          "title": "Prepositions and Case Governance",
+          "summary": "Learners will understand how prepositions alter their meaning depending on whether they govern genitive, dative, or accusative cases."
+        },
+        {
+          "id": "l04-compound-verbs-with-prepositional-prefixes",
+          "title": "Compound Verbs with Prepositional Prefixes",
+          "summary": "Learners will understand how attaching prepositions to verb stems modifies baseline verbal meaning."
+        },
+        {
+          "id": "l05-reflexive-and-reciprocal-pronouns",
+          "title": "Reflexive and Reciprocal Pronouns",
+          "summary": "Learners will understand self-referential and mutual interaction pronouns in original sentence structures."
+        }
+      ]
+    },
+    {
+      "id": "m07-middle-and-passive-voices",
+      "title": "Middle and Passive Voices",
+      "summary": "Learners will understand primary and secondary middle-passive endings, deponent verbs, and voice semantics in Koine Greek.",
+      "lessons": [
+        {
+          "id": "l01-primary-middle-passive-endings",
+          "title": "Primary Middle-Passive Endings",
+          "summary": "Learners will understand present middle and passive indicative forms that share a single set of inflections."
+        },
+        {
+          "id": "l02-distinguishing-middle-and-passive-meaning",
+          "title": "Distinguishing Middle and Passive Meaning",
+          "summary": "Learners will understand the conceptual difference between subject involvement in the middle voice and external action in the passive."
+        },
+        {
+          "id": "l03-future-and-aorist-passive-systems",
+          "title": "Future and Aorist Passive Systems",
+          "summary": "Learners will understand the distinct theta-eta tense formative used to build passive forms in the future and aorist."
+        },
+        {
+          "id": "l04-deponent-verbs-and-lexical-patterns",
+          "title": "Deponent Verbs and Lexical Patterns",
+          "summary": "Learners will understand verbs that use middle or passive forms while carrying active translation meanings."
+        },
+        {
+          "id": "l05-parsing-voice-in-complex-sentences",
+          "title": "Parsing Voice in Complex Sentences",
+          "summary": "Learners will understand how to accurately parse and translate active, middle, and passive verbs in context."
+        }
+      ]
+    },
+    {
+      "id": "m08-participles-and-common-constructions",
+      "title": "Participles and Common Constructions",
+      "summary": "Learners will understand verbal adjectives, including tense, aspect, adverbial uses, and adjectival constructions.",
+      "lessons": [
+        {
+          "id": "l01-present-active-participles",
+          "title": "Present Active Participles",
+          "summary": "Learners will understand how present participles express continuous action taking place at the same time as the main verb."
+        },
+        {
+          "id": "l02-aorist-active-participles",
+          "title": "Aorist Active Participles",
+          "summary": "Learners will understand how aorist participles express summary action typically prior to the main verb."
+        },
+        {
+          "id": "l03-adverbial-and-temporal-participles",
+          "title": "Adverbial and Temporal Participles",
+          "summary": "Learners will understand how circumstances like cause, condition, means, and timing are expressed by participles."
+        },
+        {
+          "id": "l04-adjectival-and-substantival-participles",
+          "title": "Adjectival and Substantival Participles",
+          "summary": "Learners will understand how adding the article transforms a participle into a descriptive adjective or noun."
+        },
+        {
+          "id": "l05-periphrastic-verb-formations",
+          "title": "Periphrastic Verb Formations",
+          "summary": "Learners will understand how auxiliary verbs combine with participles to form multi-word verb expressions."
+        }
+      ]
+    },
+    {
+      "id": "m09-subjunctive-and-imperative-moods",
+      "title": "The Subjunctive and Imperative Moods",
+      "summary": "Learners will understand non-indicative moods expressing contingency, probability, commands, and prohibitions.",
+      "lessons": [
+        {
+          "id": "l01-form-and-function-of-the-subjunctive",
+          "title": "Form and Function of the Subjunctive",
+          "summary": "Learners will understand how lengthened stem vowels signal possibility, intention, or contingency."
+        },
+        {
+          "id": "l02-subjunctive-syntax-in-clauses",
+          "title": "Subjunctive Syntax in Clauses",
+          "summary": "Learners will understand purpose clauses built with specialized conjunctions and conditional statements using contingent markers."
+        },
+        {
+          "id": "l03-imperative-mood-formations",
+          "title": "Imperative Mood Formations",
+          "summary": "Learners will understand second and third person command forms across present and aorist verbal stems."
+        },
+        {
+          "id": "l04-prohibitions-and-exhortations",
+          "title": "Prohibitions and Exhortations",
+          "summary": "Learners will understand how negative particles pair with subjunctive or imperative forms to express prohibitions."
+        },
+        {
+          "id": "l05-overview-of-the-rare-optative-mood",
+          "title": "Overview of the Rare Optative Mood",
+          "summary": "Learners will understand the classical optative mood as it occasionally appears in Koine expressions of wishing."
+        }
+      ]
+    },
+    {
+      "id": "m10-relative-clauses-and-advanced-syntax",
+      "title": "Relative Clauses and Advanced Syntax",
+      "summary": "Learners will understand relative clauses, genitive absolute constructions, and complex sentence architecture.",
+      "lessons": [
+        {
+          "id": "l01-relative-pronouns-and-clauses",
+          "title": "Relative Pronouns and Clauses",
+          "summary": "Learners will understand how relative pronouns agree with antecedents in gender and number while deriving case from their own clause."
+        },
+        {
+          "id": "l02-genitive-absolute-construction",
+          "title": "The Genitive Absolute Construction",
+          "summary": "Learners will understand independent background clauses built using genitive nouns and matching participles."
+        },
+        {
+          "id": "l03-infinitives-and-indirect-discourse",
+          "title": "Infinitives and Indirect Discourse",
+          "summary": "Learners will understand complementary infinitives, accusative-subject structures, and reporting indirect speech."
+        },
+        {
+          "id": "l04-conditional-sentence-classes",
+          "title": "Conditional Sentence Classes",
+          "summary": "Learners will understand the structure and logical implications of first, second, third, and fourth class conditions."
+        },
+        {
+          "id": "l05-discourse-markers-and-conjunctions",
+          "title": "Discourse Markers and Conjunctions",
+          "summary": "Learners will understand how logical connectors structure narrative flow and logical arguments across paragraphs."
+        }
+      ]
+    },
+    {
+      "id": "m11-reading-short-passages-from-john",
+      "title": "Reading Short Passages from John",
+      "summary": "Learners will understand how to translate and analyze foundational selections from the Gospel of John with word-for-word accuracy.",
+      "lessons": [
+        {
+          "id": "l01-prologue-in-john-one",
+          "title": "The Prologue in John One",
+          "summary": "Learners will understand the grammatical structure and vocabulary of the opening verses of John's prologue."
+        },
+        {
+          "id": "l02-witness-terminology-in-john-one",
+          "title": "Witness Terminology in John One",
+          "summary": "Learners will understand participial phrases and testimony vocabulary in the narrative of John the Baptist."
+        },
+        {
+          "id": "l03-key-statements-in-john-three",
+          "title": "Key Statements in John Three",
+          "summary": "Learners will understand causal clauses, verbal patterns, and core theological expressions in John chapter three."
+        },
+        {
+          "id": "l04-dialogue-syntax-in-john-four",
+          "title": "Dialogue Syntax in John Four",
+          "summary": "Learners will understand conversational Greek structures and metaphorical language in the narrative of the Samaritan woman."
+        },
+        {
+          "id": "l05-allegorical-grammar-in-john-fifteen",
+          "title": "Allegorical Grammar in John Fifteen",
+          "summary": "Learners will understand metaphoric verb patterns and conditional statements in the vine and branches discourse."
+        }
+      ]
+    },
+    {
+      "id": "m12-impact-and-exegetical-tools",
+      "title": "Impact and Exegetical Tools",
+      "summary": "Learners will understand how Koine Greek shaped the New Testament, how to use scholarly tools, and how translation choices affect interpretation.",
+      "lessons": [
+        {
+          "id": "l01-historical-context-of-hellenistic-greek",
+          "title": "Historical Context of Hellenistic Greek",
+          "summary": "Learners will understand the historical transition from classical dialect to the shared Hellenistic language of the Mediterranean."
+        },
+        {
+          "id": "l02-navigating-greek-lexicons-and-concordances",
+          "title": "Navigating Greek Lexicons and Concordances",
+          "summary": "Learners will understand how to look up root entries, entry nuances, and lexical frequency statistics using standard tools."
+        },
+        {
+          "id": "l03-understanding-the-textual-apparatus",
+          "title": "Understanding the Textual Apparatus",
+          "summary": "Learners will understand how scholarly footnotes record ancient manuscript variations neutrally across textual traditions."
+        },
+        {
+          "id": "l04-comparing-historical-english-translations",
+          "title": "Comparing Historical English Translations",
+          "summary": "Learners will understand formal and dynamic translation approaches in landmark English versions."
+        },
+        {
+          "id": "l05-synthesizing-grammar-for-exegesis",
+          "title": "Synthesizing Grammar for Exegesis",
+          "summary": "Learners will understand how to integrate lexical knowledge, syntactical parsing, and context for sound text interpretation."
+        }
+      ]
+    }
+  ]
+}

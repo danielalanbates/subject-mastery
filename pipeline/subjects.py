@@ -797,3 +797,7 @@ The urinary system, fluid balance, reproduction and development: the kidneys and
                     "separate subjects: review chemistry and cell biology only as far as each body system needs it.",
     },
 }
+
+# The 28 planned subjects (catalog status "planned") live in subjects_planned.py.
+from subjects_planned import PLANNED as _PLANNED  # noqa: E402
+SUBJECTS.update(_PLANNED)

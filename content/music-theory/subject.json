@@ -1,0 +1,389 @@
+{
+  "id": "music-theory",
+  "title": "Music Theory",
+  "tagline": "Notes, scales, harmony, rhythm and form, explained for the ear.",
+  "description": "An introduction to the grammar of Western music. It covers pitch, scales and keys, intervals, rhythm, chords and harmony, melody, form, and modal and twentieth-century approaches.",
+  "category": "Arts",
+  "color": "#3a6fa0",
+  "modules": [
+    {
+      "id": "m01-sound-and-pitch",
+      "title": "Sound and Pitch",
+      "summary": "Learners will understand the physical properties of sound and how the chromatic scale organizes pitch.",
+      "lessons": [
+        {
+          "id": "l01-vibration-frequency-and-pitch",
+          "title": "Vibration Frequency and Pitch",
+          "summary": "Understand how the speed of sound vibrations determines the highness or lowness of a musical note."
+        },
+        {
+          "id": "l02-magic-of-the-octave",
+          "title": "The Magic of the Octave",
+          "summary": "Explore why doubling a frequency creates a note that sounds like the same pitch at a higher level."
+        },
+        {
+          "id": "l03-twelve-half-steps",
+          "title": "The Twelve Half Steps",
+          "summary": "Learn how the chromatic scale divides the octave into twelve equal intervals."
+        },
+        {
+          "id": "l04-naming-the-same-sound-twice",
+          "title": "Naming the Same Sound Twice",
+          "summary": "Understand enharmonic spellings and why a note like C sharp can also be called D flat."
+        },
+        {
+          "id": "l05-equal-temperament-and-tuning",
+          "title": "Equal Temperament and Tuning",
+          "summary": "Discover how modern instruments are tuned to allow playing in every possible key."
+        }
+      ]
+    },
+    {
+      "id": "m02-scales-and-keys",
+      "title": "Scales and Keys",
+      "summary": "Learners will master the construction of major and minor scales and their organization into keys.",
+      "lessons": [
+        {
+          "id": "l01-major-scale-pattern",
+          "title": "The Major Scale Pattern",
+          "summary": "Learn the specific sequence of whole and half steps that creates a major scale."
+        },
+        {
+          "id": "l02-three-minor-scales",
+          "title": "The Three Minor Scales",
+          "summary": "Understand the differences between natural, harmonic, and melodic minor scales."
+        },
+        {
+          "id": "l03-circle-of-fifths",
+          "title": "The Circle of Fifths",
+          "summary": "Visualize how keys are related to one another through the addition of sharps and flats."
+        },
+        {
+          "id": "l04-relative-and-parallel-keys",
+          "title": "Relative and Parallel Keys",
+          "summary": "Distinguish between keys that share the same notes and keys that share the same starting pitch."
+        },
+        {
+          "id": "l05-scale-degrees-and-solfege",
+          "title": "Scale Degrees and Solfege",
+          "summary": "Identify the functional names of each note in a scale from the tonic to the leading tone."
+        }
+      ]
+    },
+    {
+      "id": "m03-intervals",
+      "title": "Intervals",
+      "summary": "Learners will identify the distance between two notes and the emotional quality of those distances.",
+      "lessons": [
+        {
+          "id": "l01-measuring-musical-distance",
+          "title": "Measuring Musical Distance",
+          "summary": "Learn to name intervals by their generic size and specific quality."
+        },
+        {
+          "id": "l02-perfect-and-major-intervals",
+          "title": "Perfect and Major Intervals",
+          "summary": "Identify the foundational intervals found within the major scale."
+        },
+        {
+          "id": "l03-minor-diminished-and-augmented",
+          "title": "Minor Diminished and Augmented",
+          "summary": "Understand how to modify interval sizes to create different harmonic colors."
+        },
+        {
+          "id": "l04-art-of-inversion",
+          "title": "The Art of Inversion",
+          "summary": "Learn what happens to an interval's name and sound when the notes are flipped."
+        },
+        {
+          "id": "l05-consonance-and-dissonance",
+          "title": "Consonance and Dissonance",
+          "summary": "Distinguish between stable sounds that rest and unstable sounds that require resolution."
+        }
+      ]
+    },
+    {
+      "id": "m04-rhythm-and-meter",
+      "title": "Rhythm and Meter",
+      "summary": "Learners will understand how time is organized through pulse, grouping, and emphasis.",
+      "lessons": [
+        {
+          "id": "l01-pulse-and-note-values",
+          "title": "Pulse and Note Values",
+          "summary": "Understand the relationship between the steady beat and different durations of sound."
+        },
+        {
+          "id": "l02-simple-and-compound-meters",
+          "title": "Simple and Compound Meters",
+          "summary": "Learn to distinguish between beats that divide into two parts and those that divide into three."
+        },
+        {
+          "id": "l03-time-signatures-and-accents",
+          "title": "Time Signatures and Accents",
+          "summary": "Understand how music is grouped into measures using patterns of strong and weak beats."
+        },
+        {
+          "id": "l04-syncopation-and-offbeats",
+          "title": "Syncopation and Offbeats",
+          "summary": "Explore how emphasizing the weak parts of a beat creates rhythmic drive."
+        },
+        {
+          "id": "l05-polyrhythms-and-hemiola",
+          "title": "Polyrhythms and Hemiola",
+          "summary": "Understand how multiple rhythmic patterns can coexist simultaneously."
+        }
+      ]
+    },
+    {
+      "id": "m05-chords",
+      "title": "Chords",
+      "summary": "Learners will understand how to build and identify the primary building blocks of harmony.",
+      "lessons": [
+        {
+          "id": "l01-building-major-and-minor-triads",
+          "title": "Building Major and Minor Triads",
+          "summary": "Learn to construct three-note chords using specific intervals of thirds."
+        },
+        {
+          "id": "l02-diminished-and-augmented-triads",
+          "title": "Diminished and Augmented Triads",
+          "summary": "Understand the construction and unique tension of altered three-note chords."
+        },
+        {
+          "id": "l03-triad-inversions-and-bass",
+          "title": "Triad Inversions and Bass",
+          "summary": "Explore how changing the lowest note of a chord alters its stability and sound."
+        },
+        {
+          "id": "l04-introduction-to-seventh-chords",
+          "title": "Introduction to Seventh Chords",
+          "summary": "Learn how adding a fourth note to a triad creates richer harmonic possibilities."
+        },
+        {
+          "id": "l05-dominant-seventh-chord",
+          "title": "The Dominant Seventh Chord",
+          "summary": "Understand the unique role of the major-minor seventh chord in creating musical direction."
+        }
+      ]
+    },
+    {
+      "id": "m06-harmony-and-function",
+      "title": "Harmony and Function",
+      "summary": "Learners will understand how chords relate to one another within a key to create progression.",
+      "lessons": [
+        {
+          "id": "l01-three-primary-functions",
+          "title": "The Three Primary Functions",
+          "summary": "Identify the roles of the tonic, subdominant, and dominant chords in a key."
+        },
+        {
+          "id": "l02-roman-numeral-analysis",
+          "title": "Roman Numeral Analysis",
+          "summary": "Learn the universal system for labeling chords based on their scale degree."
+        },
+        {
+          "id": "l03-authentic-and-plagal-cadences",
+          "title": "Authentic and Plagal Cadences",
+          "summary": "Understand the harmonic formulas used to bring a musical thought to a close."
+        },
+        {
+          "id": "l04-half-and-deceptive-cadences",
+          "title": "Half and Deceptive Cadences",
+          "summary": "Explore how composers create suspense or surprise by avoiding expected resolutions."
+        },
+        {
+          "id": "l05-functional-substitutions",
+          "title": "Functional Substitutions",
+          "summary": "Learn how secondary chords can stand in for primary ones to add variety."
+        }
+      ]
+    },
+    {
+      "id": "m07-voice-leading",
+      "title": "Voice Leading",
+      "summary": "Learners will understand the principles of moving smoothly from one chord to the next.",
+      "lessons": [
+        {
+          "id": "l01-principles-of-smooth-motion",
+          "title": "Principles of Smooth Motion",
+          "summary": "Understand why moving individual voices by small steps creates a pleasing sound."
+        },
+        {
+          "id": "l02-independence-of-voices",
+          "title": "Independence of Voices",
+          "summary": "Learn why avoiding parallel fifths and octaves helps maintain distinct musical lines."
+        },
+        {
+          "id": "l03-resolving-tendency-notes",
+          "title": "Resolving Tendency Notes",
+          "summary": "Identify notes that have a strong 'desire' to move to a specific next pitch."
+        },
+        {
+          "id": "l04-common-tone-connections",
+          "title": "Common Tone Connections",
+          "summary": "Understand how keeping shared notes in the same voice creates harmonic glue."
+        }
+      ]
+    },
+    {
+      "id": "m08-melody-and-phrase",
+      "title": "Melody and Phrase",
+      "summary": "Learners will understand how small melodic ideas grow into complete musical sentences.",
+      "lessons": [
+        {
+          "id": "l01-motives-and-melodic-cells",
+          "title": "Motives and Melodic Cells",
+          "summary": "Identify the smallest recognizable fragments that form the basis of a melody."
+        },
+        {
+          "id": "l02-phrase-structure-and-length",
+          "title": "Phrase Structure and Length",
+          "summary": "Understand how musical ideas are grouped into breath-like segments."
+        },
+        {
+          "id": "l03-period-form",
+          "title": "The Period Form",
+          "summary": "Learn how an 'antecedent' phrase and a 'consequent' phrase create a complete statement."
+        },
+        {
+          "id": "l04-sequence-and-variation",
+          "title": "Sequence and Variation",
+          "summary": "Explore how repeating a melody at different pitch levels develops a theme."
+        },
+        {
+          "id": "l05-melodic-contour-and-range",
+          "title": "Melodic Contour and Range",
+          "summary": "Understand how the physical shape and span of a melody affect its emotional impact."
+        }
+      ]
+    },
+    {
+      "id": "m09-form",
+      "title": "Form",
+      "summary": "Learners will identify the large-scale architecture of musical compositions by ear.",
+      "lessons": [
+        {
+          "id": "l01-binary-and-ternary-structures",
+          "title": "Binary and Ternary Structures",
+          "summary": "Distinguish between two-part and three-part musical forms."
+        },
+        {
+          "id": "l02-theme-and-variations",
+          "title": "Theme and Variations",
+          "summary": "Understand how a single idea can be transformed through different musical treatments."
+        },
+        {
+          "id": "l03-rondo-form",
+          "title": "The Rondo Form",
+          "summary": "Identify the structure where a primary theme keeps returning after contrasting sections."
+        },
+        {
+          "id": "l04-sonata-allegro-form",
+          "title": "Sonata Allegro Form",
+          "summary": "Explore the sophisticated three-part drama of exposition, development, and recapitulation."
+        },
+        {
+          "id": "l05-compound-and-hybrid-forms",
+          "title": "Compound and Hybrid Forms",
+          "summary": "Learn how composers mix different formal structures to create complex works."
+        }
+      ]
+    },
+    {
+      "id": "m10-modes-and-other-systems",
+      "title": "Modes and Other Systems",
+      "summary": "Learners will explore scales and tonal systems beyond the standard major and minor.",
+      "lessons": [
+        {
+          "id": "l01-church-modes",
+          "title": "The Church Modes",
+          "summary": "Understand the unique flavors of Dorian, Phrygian, and Lydian scales."
+        },
+        {
+          "id": "l02-mixolydian-and-aeolian",
+          "title": "Mixolydian and Aeolian",
+          "summary": "Explore the modes most commonly found in folk, rock, and jazz music."
+        },
+        {
+          "id": "l03-pentatonic-scales",
+          "title": "The Pentatonic Scales",
+          "summary": "Learn the five-note scales that form the basis of music across many cultures."
+        },
+        {
+          "id": "l04-blues-scale",
+          "title": "The Blues Scale",
+          "summary": "Understand how 'blue notes' and specific inflections create the blues sound."
+        },
+        {
+          "id": "l05-symmetrical-scales",
+          "title": "Symmetrical Scales",
+          "summary": "Explore the dreamlike quality of whole-tone and octatonic scales."
+        }
+      ]
+    },
+    {
+      "id": "m11-twentieth-century-approaches",
+      "title": "Twentieth Century Approaches",
+      "summary": "Learners will understand the breakdown of traditional tonality and the rise of new systems.",
+      "lessons": [
+        {
+          "id": "l01-impressionism-and-planing",
+          "title": "Impressionism and Planing",
+          "summary": "Understand how composers like Debussy used chords for color rather than function."
+        },
+        {
+          "id": "l02-rise-of-atonality",
+          "title": "The Rise of Atonality",
+          "summary": "Explore music that intentionally avoids having a central home key or tonic."
+        },
+        {
+          "id": "l03-twelve-tone-serialism",
+          "title": "Twelve Tone Serialism",
+          "summary": "Learn the system of organizing all twelve chromatic notes into a fixed row."
+        },
+        {
+          "id": "l04-pandiatonism-and-polytonality",
+          "title": "Pandiatonism and Polytonality",
+          "summary": "Understand the sound of using multiple keys or non-functional diatonic notes simultaneously."
+        },
+        {
+          "id": "l05-minimalism-and-process",
+          "title": "Minimalism and Process",
+          "summary": "Explore how simple repetitive patterns create complex textures over time."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone",
+      "title": "Capstone",
+      "summary": "Learners will apply their theoretical knowledge to analyze and understand music through listening.",
+      "lessons": [
+        {
+          "id": "l01-active-listening-strategies",
+          "title": "Active Listening Strategies",
+          "summary": "Develop techniques for focusing the ear on specific theoretical elements in real time."
+        },
+        {
+          "id": "l02-identifying-progressions-by-ear",
+          "title": "Identifying Progressions by Ear",
+          "summary": "Practice recognizing common harmonic movements without looking at a score."
+        },
+        {
+          "id": "l03-structural-analysis-of-songs",
+          "title": "Structural Analysis of Songs",
+          "summary": "Learn to map out the form and key changes of a piece just by listening."
+        },
+        {
+          "id": "l04-connecting-theory-to-performance",
+          "title": "Connecting Theory to Performance",
+          "summary": "Understand how knowing the 'why' behind the music improves how one plays or sings."
+        },
+        {
+          "id": "l05-future-of-music-theory",
+          "title": "The Future of Music Theory",
+          "summary": "Reflect on how theory continues to evolve with new technology and global influences."
+        }
+      ]
+    }
+  ]
+}

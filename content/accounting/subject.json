@@ -1,0 +1,394 @@
+{
+  "id": "accounting",
+  "title": "Accounting",
+  "tagline": "Recording, reporting and reading the financial life of a business.",
+  "description": "An introduction to financial accounting and its uses. It covers recording transactions, the three main financial statements, key judgments such as inventory and depreciation, analysis, and management accounting.",
+  "category": "Business",
+  "color": "#2d5a2d",
+  "modules": [
+    {
+      "id": "m01-foundations-of-accounting",
+      "title": "The Foundations of Accounting",
+      "summary": "Learners will understand the fundamental purpose of accounting and the core equation that keeps every business in balance.",
+      "lessons": [
+        {
+          "id": "l01-purpose-of-financial-information",
+          "title": "The Purpose of Financial Information",
+          "summary": "Learners will understand why businesses track financial data and how it serves as the language of commerce."
+        },
+        {
+          "id": "l02-internal-and-external-users",
+          "title": "Internal and External Users",
+          "summary": "Learners will identify the different groups, from managers to investors, who rely on accounting reports for decision-making."
+        },
+        {
+          "id": "l03-fundamental-accounting-equation",
+          "title": "The Fundamental Accounting Equation",
+          "summary": "Learners will understand the relationship between assets, liabilities, and owner equity."
+        },
+        {
+          "id": "l04-balancing-the-equation",
+          "title": "Balancing the Equation",
+          "summary": "Learners will see how every business transaction affects at least two parts of the accounting equation while keeping it equal."
+        },
+        {
+          "id": "l05-accounting-standards-and-frameworks",
+          "title": "Accounting Standards and Frameworks",
+          "summary": "Learners will understand the roles of GAAP and IFRS in providing a consistent global structure for financial reporting."
+        }
+      ]
+    },
+    {
+      "id": "m02-recording-business-transactions",
+      "title": "Recording Business Transactions",
+      "summary": "Learners will master the double-entry system and the process of documenting daily business activities.",
+      "lessons": [
+        {
+          "id": "l01-logic-of-debits-and-credits",
+          "title": "The Logic of Debits and Credits",
+          "summary": "Learners will understand debits and credits as simple left-side and right-side entries rather than positive or negative values."
+        },
+        {
+          "id": "l02-journalizing-business-events",
+          "title": "Journalizing Business Events",
+          "summary": "Learners will understand how to record transactions chronologically in a general journal."
+        },
+        {
+          "id": "l03-posting-to-the-general-ledger",
+          "title": "Posting to the General Ledger",
+          "summary": "Learners will understand how to transfer journal entries into specific accounts to track individual balances."
+        },
+        {
+          "id": "l04-chart-of-accounts",
+          "title": "The Chart of Accounts",
+          "summary": "Learners will understand how businesses organize and categorize their various accounts for clear reporting."
+        },
+        {
+          "id": "l05-preparing-a-trial-balance",
+          "title": "Preparing a Trial Balance",
+          "summary": "Learners will understand how to verify that total debits equal total credits before moving to financial statements."
+        }
+      ]
+    },
+    {
+      "id": "m03-adjusting-process",
+      "title": "The Adjusting Process",
+      "summary": "Learners will understand how to update accounts at the end of a period to ensure accuracy and proper timing.",
+      "lessons": [
+        {
+          "id": "l01-accrual-versus-cash-basis",
+          "title": "Accrual versus Cash Basis",
+          "summary": "Learners will understand the difference between recording transactions when cash moves versus when economic events occur."
+        },
+        {
+          "id": "l02-adjusting-for-accrued-expenses",
+          "title": "Adjusting for Accrued Expenses",
+          "summary": "Learners will understand how to record costs that have been incurred but not yet paid in cash."
+        },
+        {
+          "id": "l03-adjusting-for-accrued-revenue",
+          "title": "Adjusting for Accrued Revenue",
+          "summary": "Learners will understand how to record income that has been earned but not yet billed or collected."
+        },
+        {
+          "id": "l04-handling-deferrals-and-prepayments",
+          "title": "Handling Deferrals and Prepayments",
+          "summary": "Learners will understand how to account for cash received or paid in advance of the actual business activity."
+        },
+        {
+          "id": "l05-allocating-costs-through-depreciation",
+          "title": "Allocating Costs through Depreciation",
+          "summary": "Learners will understand the basic concept of spreading the cost of a long-term asset over its useful life."
+        }
+      ]
+    },
+    {
+      "id": "m04-income-statement",
+      "title": "The Income Statement",
+      "summary": "Learners will understand how to measure a company's financial performance over a specific period of time.",
+      "lessons": [
+        {
+          "id": "l01-components-of-revenue",
+          "title": "Components of Revenue",
+          "summary": "Learners will understand what constitutes earned income and how it is recognized in the accounts."
+        },
+        {
+          "id": "l02-categorizing-business-expenses",
+          "title": "Categorizing Business Expenses",
+          "summary": "Learners will understand the different types of costs a business incurs to generate its revenue."
+        },
+        {
+          "id": "l03-matching-principle",
+          "title": "The Matching Principle",
+          "summary": "Learners will understand why expenses must be recorded in the same period as the revenue they helped create."
+        },
+        {
+          "id": "l04-calculating-gross-and-net-profit",
+          "title": "Calculating Gross and Net Profit",
+          "summary": "Learners will understand the different levels of profitability from core operations to the final bottom line."
+        },
+        {
+          "id": "l05-reporting-comprehensive-income",
+          "title": "Reporting Comprehensive Income",
+          "summary": "Learners will understand how certain gains and losses outside of normal operations are disclosed."
+        }
+      ]
+    },
+    {
+      "id": "m05-balance-sheet",
+      "title": "The Balance Sheet",
+      "summary": "Learners will understand how to report a company's financial position at a specific point in time.",
+      "lessons": [
+        {
+          "id": "l01-classifying-current-and-noncurrent-assets",
+          "title": "Classifying Current and Noncurrent Assets",
+          "summary": "Learners will understand how to distinguish between assets intended for quick conversion to cash and those for long-term use."
+        },
+        {
+          "id": "l02-defining-liabilities-and-obligations",
+          "title": "Defining Liabilities and Obligations",
+          "summary": "Learners will understand how to categorize short-term and long-term debts owed to outside parties."
+        },
+        {
+          "id": "l03-understanding-owners-equity",
+          "title": "Understanding Owners Equity",
+          "summary": "Learners will understand the residual interest in the company belonging to the shareholders or owners."
+        },
+        {
+          "id": "l04-measuring-working-capital",
+          "title": "Measuring Working Capital",
+          "summary": "Learners will understand how to assess a company's short-term liquidity by comparing current assets to current liabilities."
+        },
+        {
+          "id": "l05-importance-of-statement-format",
+          "title": "The Importance of Statement Format",
+          "summary": "Learners will understand how the layout of the balance sheet helps users quickly assess financial health."
+        }
+      ]
+    },
+    {
+      "id": "m06-statement-of-cash-flows",
+      "title": "The Statement of Cash Flows",
+      "summary": "Learners will understand how to track the actual movement of cash into and out of a business.",
+      "lessons": [
+        {
+          "id": "l01-cash-versus-accounting-profit",
+          "title": "Cash versus Accounting Profit",
+          "summary": "Learners will understand why a profitable company can still run out of cash and why these two metrics differ."
+        },
+        {
+          "id": "l02-operating-activities-and-cash-flow",
+          "title": "Operating Activities and Cash Flow",
+          "summary": "Learners will understand how cash is generated and used by the core day-to-day business functions."
+        },
+        {
+          "id": "l03-investing-activities-and-growth",
+          "title": "Investing Activities and Growth",
+          "summary": "Learners will understand how cash is used for buying equipment or selling long-term investments."
+        },
+        {
+          "id": "l04-financing-activities-and-capital",
+          "title": "Financing Activities and Capital",
+          "summary": "Learners will understand how cash moves between the company and its lenders or shareholders."
+        },
+        {
+          "id": "l05-reconciling-the-cash-balance",
+          "title": "Reconciling the Cash Balance",
+          "summary": "Learners will understand how to connect the net change in cash to the beginning and ending balances on the balance sheet."
+        }
+      ]
+    },
+    {
+      "id": "m07-inventory-and-cost-management",
+      "title": "Inventory and Cost Management",
+      "summary": "Learners will understand how businesses value the goods they sell and the impact of different costing methods.",
+      "lessons": [
+        {
+          "id": "l01-determining-inventory-costs",
+          "title": "Determining Inventory Costs",
+          "summary": "Learners will understand which costs are included in the value of inventory held for sale."
+        },
+        {
+          "id": "l02-first-in-first-out-method",
+          "title": "First In First Out Method",
+          "summary": "Learners will understand the assumption that the oldest items in stock are sold first."
+        },
+        {
+          "id": "l03-last-in-first-out-method",
+          "title": "Last In First Out Method",
+          "summary": "Learners will understand the assumption that the newest items in stock are sold first and its tax implications."
+        },
+        {
+          "id": "l04-weighted-average-costing",
+          "title": "Weighted Average Costing",
+          "summary": "Learners will understand how to value inventory by averaging the cost of all units available for sale."
+        },
+        {
+          "id": "l05-impact-of-inventory-on-profit",
+          "title": "Impact of Inventory on Profit",
+          "summary": "Learners will understand how choosing an inventory method changes the reported cost of goods sold and net income."
+        }
+      ]
+    },
+    {
+      "id": "m08-receivables-and-payables",
+      "title": "Receivables and Payables",
+      "summary": "Learners will understand how to manage and estimate the value of money owed to and by the business.",
+      "lessons": [
+        {
+          "id": "l01-valuing-accounts-receivable",
+          "title": "Valuing Accounts Receivable",
+          "summary": "Learners will understand how to record sales made on credit and track customer balances."
+        },
+        {
+          "id": "l02-estimating-uncollectible-accounts",
+          "title": "Estimating Uncollectible Accounts",
+          "summary": "Learners will understand how to use the allowance method to account for customers who may not pay."
+        },
+        {
+          "id": "l03-writing-off-bad-debt",
+          "title": "Writing Off Bad Debt",
+          "summary": "Learners will understand the process of removing specific uncollectible amounts from the accounting records."
+        },
+        {
+          "id": "l04-managing-accounts-payable",
+          "title": "Managing Accounts Payable",
+          "summary": "Learners will understand how to track and time payments to vendors for goods and services received."
+        },
+        {
+          "id": "l05-notes-receivable-and-interest",
+          "title": "Notes Receivable and Interest",
+          "summary": "Learners will understand how to account for formal promissory notes and the interest income they generate."
+        }
+      ]
+    },
+    {
+      "id": "m09-long-lived-assets",
+      "title": "Long Lived Assets",
+      "summary": "Learners will understand how to account for the purchase, use, and disposal of significant physical and intangible assets.",
+      "lessons": [
+        {
+          "id": "l01-capitalizing-versus-expensing",
+          "title": "Capitalizing versus Expensing",
+          "summary": "Learners will understand the criteria for deciding whether a cost should be recorded as an asset or an immediate expense."
+        },
+        {
+          "id": "l02-straight-line-depreciation-methods",
+          "title": "Straight Line Depreciation Methods",
+          "summary": "Learners will understand how to allocate asset costs evenly over their expected useful life."
+        },
+        {
+          "id": "l03-accelerated-depreciation-and-taxes",
+          "title": "Accelerated Depreciation and Taxes",
+          "summary": "Learners will understand methods that record higher depreciation in the early years of an asset's life."
+        },
+        {
+          "id": "l04-disposal-of-fixed-assets",
+          "title": "Disposal of Fixed Assets",
+          "summary": "Learners will understand how to record the sale, trade-in, or retirement of equipment and calculate gains or losses."
+        },
+        {
+          "id": "l05-asset-impairment-and-intangibles",
+          "title": "Asset Impairment and Intangibles",
+          "summary": "Learners will understand how to account for non-physical assets like patents and what happens when an asset's value drops permanently."
+        }
+      ]
+    },
+    {
+      "id": "m10-financial-statement-analysis",
+      "title": "Financial Statement Analysis",
+      "summary": "Learners will understand how to use ratios to evaluate a company's health and compare it to competitors.",
+      "lessons": [
+        {
+          "id": "l01-measuring-liquidity-and-solvency",
+          "title": "Measuring Liquidity and Solvency",
+          "summary": "Learners will understand ratios that test a company's ability to meet its short-term and long-term obligations."
+        },
+        {
+          "id": "l02-evaluating-profitability-ratios",
+          "title": "Evaluating Profitability Ratios",
+          "summary": "Learners will understand how to measure how efficiently a company generates profit relative to its sales and assets."
+        },
+        {
+          "id": "l03-analyzing-leverage-and-risk",
+          "title": "Analyzing Leverage and Risk",
+          "summary": "Learners will understand how to assess the extent to which a company relies on debt to fund its operations."
+        },
+        {
+          "id": "l04-efficiency-and-turnover-ratios",
+          "title": "Efficiency and Turnover Ratios",
+          "summary": "Learners will understand how to measure how quickly a company collects cash and sells its inventory."
+        },
+        {
+          "id": "l05-market-value-ratios",
+          "title": "Market Value Ratios",
+          "summary": "Learners will understand how investors use accounting data to determine if a stock price is reasonable."
+        }
+      ]
+    },
+    {
+      "id": "m11-management-accounting-foundations",
+      "title": "Management Accounting Foundations",
+      "summary": "Learners will understand how accounting data is used internally to plan, budget, and control business operations.",
+      "lessons": [
+        {
+          "id": "l01-fixed-and-variable-costs",
+          "title": "Fixed and Variable Costs",
+          "summary": "Learners will understand how different types of costs behave when production or sales volume changes."
+        },
+        {
+          "id": "l02-calculating-the-break-even-point",
+          "title": "Calculating the Break Even Point",
+          "summary": "Learners will understand how to determine the exact level of sales needed to cover all business costs."
+        },
+        {
+          "id": "l03-contribution-margin-analysis",
+          "title": "Contribution Margin Analysis",
+          "summary": "Learners will understand how to calculate the profit generated by each unit sold after covering variable costs."
+        },
+        {
+          "id": "l04-creating-an-operating-budget",
+          "title": "Creating an Operating Budget",
+          "summary": "Learners will understand the process of forecasting future revenues and expenses to guide business activities."
+        },
+        {
+          "id": "l05-variance-analysis-and-control",
+          "title": "Variance Analysis and Control",
+          "summary": "Learners will understand how to compare actual results to the budget to identify and correct performance issues."
+        }
+      ]
+    },
+    {
+      "id": "m12-interpreting-the-financial-story",
+      "title": "Interpreting the Financial Story",
+      "summary": "Learners will understand how to synthesize all financial reports to form a complete picture of a company's reality.",
+      "lessons": [
+        {
+          "id": "l01-reading-the-annual-report",
+          "title": "Reading the Annual Report",
+          "summary": "Learners will understand how to navigate a formal 10-K or annual report to find the most critical data."
+        },
+        {
+          "id": "l02-footnotes-and-disclosures",
+          "title": "Footnotes and Disclosures",
+          "summary": "Learners will understand how to find vital context and accounting policies hidden in the fine print."
+        },
+        {
+          "id": "l03-limitations-of-financial-statements",
+          "title": "Limitations of Financial Statements",
+          "summary": "Learners will understand what the numbers cannot tell you, such as brand value or employee morale."
+        },
+        {
+          "id": "l04-identifying-financial-red-flags",
+          "title": "Identifying Financial Red Flags",
+          "summary": "Learners will understand how to spot inconsistencies or aggressive accounting that may signal trouble."
+        },
+        {
+          "id": "l05-synthesizing-the-financial-narrative",
+          "title": "Synthesizing the Financial Narrative",
+          "summary": "Learners will understand how to combine all three statements to explain a company's past and predict its future."
+        }
+      ]
+    }
+  ]
+}

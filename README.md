@@ -47,7 +47,6 @@ Lessons are original AI-assisted texts with review provenance. Further expert co
 | Personal profile | Customize your name, photo/initials/emoji, bio, accent, banner and featured subjects. |
 | Estimated IQ | The requested display starts at 100 and increases with learning. It is explicitly a playful learning score, not a measured or clinical IQ. |
 | Save your progress | Browser storage works without an account. Google sign-in on batesai.org syncs progress, profile and Study Plan across devices. Export/reset controls are on the Account page. |
-| Mac beta | A self-contained Swift .app bundles the site and recordings, runs a loopback server, and keeps local progress between launches. |
 
 ## Run locally
 
@@ -58,7 +57,7 @@ python3 -B pipeline/build.py
 python3 -m http.server 8765 --bind 127.0.0.1 --directory ~/Downloads/subject-mastery-build/dist
 ```
 
-Open `http://127.0.0.1:8765/`. Without recordings, lessons use browser speech. This basic server is fine for reading; the Mac app or a host with HTTP Range support is better for audio seeking.
+Open `http://127.0.0.1:8765/`. Without recordings, lessons use browser speech. This basic server is fine for reading; a host with HTTP Range support is better for audio seeking.
 
 | Environment variable | Purpose |
 |---|---|
@@ -69,11 +68,10 @@ Open `http://127.0.0.1:8765/`. Without recordings, lessons use browser speech. T
 | `SM_PHONON_PYTHON`, `SM_ASR_PYTHON`, `HF_HOME` | Python environments for the Phonon engine and the speech-recognition listener, and where their models download (docs/VOICE.md) |
 | `SM_VOICES_DIR`, `SM_PIPER_PYTHON` | Piper voice models and Python environment (the legacy John voice) |
 | `SM_SECRETS_FILE` | Ignored JSON credential file, or use provider environment variables |
-| `SM_APP_SITE` | Verified static build to bundle in the Mac beta |
 
 The downloadable release includes a ready-built site with recordings. Serve its extracted directory with any static host supporting HTTP Range requests. Only batesai.org has the account API; other hosts run locally without syncing.
 
-## Check and build the Mac beta
+## Check the build
 
 ```sh
 node --test web/tests/*.test.mjs
@@ -86,8 +84,6 @@ python3 -B web/tests/e2e_playwright.py ~/Downloads/subject-mastery-build/fixture
 python3 -B web/tests/e2e_goal.py --dist ~/Downloads/subject-mastery-build/dist
 python3 -B web/tests/make_fixture.py <work>/fixture-v4 --voices && python3 -B web/tests/e2e_voices.py <work>/fixture-v4 ~/Downloads/subject-mastery-build/fixture-dist <work>/screens-voices
 python3 -B web/tests/e2e_math_plan.py ~/Downloads/subject-mastery-build/dist ~/Downloads/subject-mastery-build/screens-math
-# macOS + Xcode command-line tools, archives the previous app and installs once:
-SM_APP_SITE=~/Downloads/subject-mastery-build/dist bash app/build_app.sh
 ```
 
 `tools/verify.sh` runs the player tests, the pipeline tests (ten-minute recording gate, voices, audio check), the content contract and the privacy scan on your own machine. Nothing runs on GitHub's servers: the workflow file is manual-only. Browser tests run headlessly and silently in isolated contexts and use mocked accounts. The Mathematics plan test uses a silent test voice to verify recording-to-speech transitions; it does not assess pronunciation. Validation details are in [docs/VALIDATION.md](docs/VALIDATION.md).
@@ -100,7 +96,6 @@ SM_APP_SITE=~/Downloads/subject-mastery-build/dist bash app/build_app.sh
 | `content/` | Catalog, nested subject trees, Markdown lessons and per-page provenance |
 | `pipeline/` | Free-tier drafting/review, local narration, static build and validation |
 | `site-integration/` | batesai.org API snapshots, migrations and integration checks |
-| `app/` | Swift beta app, loopback server and app build script |
 | `docs/` | Goal, contract, source references, content review, validation and successor handoff |
 | `tools/` | Local verification, privacy scan, expert-review workflow, audio deployment |
 | `archive/` | Retired approaches and dated setup/deployment records |

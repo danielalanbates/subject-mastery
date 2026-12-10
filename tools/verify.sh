@@ -4,7 +4,7 @@
 #
 # The checks every change must pass, run on this machine (no GitHub compute): player unit tests,
 # pipeline tests (ten-minute gate, voices, audio check, normaliser), the content contract and the
-# privacy scan. Browser suites are separate (README "Check and build the Mac beta").
+# privacy scan. Browser suites are separate (README "Check the build").
 #   tools/verify.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."

@@ -9,7 +9,7 @@ docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and struc
 
 | # | Pathway | What it adds | Gate to publish | Status |
 |---|---|---|---|---|
-| 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, Mac beta, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |
+| 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |
 | 2 | Second-voice rollout | Hadley/Trevor recordings for the 12 published subjects; Voice picker appears per subject at 95% coverage | Same as 1, per subject | Rendering in progress |
 | 3 | Deepen existing subjects | New lessons appended inside current topic trees | Full pipeline: draft, expert review, provenance, contract check, narration | Open; needs subject prioritization |
 | 4 | New subjects | 17th subject and beyond (outlines, lessons, review, narration) | Same as 3 | Open; product decision |

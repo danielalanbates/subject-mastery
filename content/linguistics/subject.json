@@ -1,0 +1,389 @@
+{
+  "id": "linguistics",
+  "title": "Linguistics",
+  "tagline": "How language works: sounds, words, grammar, meaning and change.",
+  "description": "An introduction to the scientific study of language. It covers phonetics and phonology, morphology, syntax, semantics and pragmatics, acquisition, variation and change.",
+  "category": "Social Sciences",
+  "color": "#6b4fa0",
+  "modules": [
+    {
+      "id": "m01-what-language-is",
+      "title": "What Language Is",
+      "summary": "Learners will understand the defining characteristics of human language and how it differs from other communication systems.",
+      "lessons": [
+        {
+          "id": "l01-design-features-of-language",
+          "title": "Design Features of Language",
+          "summary": "Learners will identify the unique properties like displacement and productivity that separate human speech from animal signals."
+        },
+        {
+          "id": "l02-language-versus-speech",
+          "title": "Language Versus Speech",
+          "summary": "Learners will distinguish between the abstract mental system of language and the physical modalities of speech and sign."
+        },
+        {
+          "id": "l03-descriptive-perspective",
+          "title": "The Descriptive Perspective",
+          "summary": "Learners will recognize why linguists study how people actually speak rather than enforcing arbitrary rules of correctness."
+        },
+        {
+          "id": "l04-universal-grammar-foundations",
+          "title": "Universal Grammar Foundations",
+          "summary": "Learners will explore the concept of an innate biological blueprint that underlies all human linguistic diversity."
+        }
+      ]
+    },
+    {
+      "id": "m02-phonetics",
+      "title": "Phonetics",
+      "summary": "Learners will understand the physical production of speech sounds and the system used to transcribe them.",
+      "lessons": [
+        {
+          "id": "l01-anatomy-of-speech",
+          "title": "The Anatomy of Speech",
+          "summary": "Learners will identify the parts of the vocal tract used to modulate airflow into distinct sounds."
+        },
+        {
+          "id": "l02-articulating-consonants",
+          "title": "Articulating Consonants",
+          "summary": "Learners will categorize consonants based on where and how the airflow is obstructed in the mouth."
+        },
+        {
+          "id": "l03-vowel-quality-and-space",
+          "title": "Vowel Quality and Space",
+          "summary": "Learners will understand how tongue height and backness create the distinct sounds of different vowels."
+        },
+        {
+          "id": "l04-international-phonetic-alphabet-outline",
+          "title": "International Phonetic Alphabet Outline",
+          "summary": "Learners will grasp the logic of a one-to-one mapping between sounds and symbols for universal transcription."
+        },
+        {
+          "id": "l05-suprasegmentals-and-stress",
+          "title": "Suprasegmentals and Stress",
+          "summary": "Learners will examine features like length, pitch, and volume that span across multiple individual sounds."
+        }
+      ]
+    },
+    {
+      "id": "m03-phonology",
+      "title": "Phonology",
+      "summary": "Learners will understand how sounds function as a system within a specific language's mental grammar.",
+      "lessons": [
+        {
+          "id": "l01-phonemes-and-allophones",
+          "title": "Phonemes and Allophones",
+          "summary": "Learners will distinguish between sounds that change word meaning and those that are just predictable variations."
+        },
+        {
+          "id": "l02-minimal-pairs-and-contrast",
+          "title": "Minimal Pairs and Contrast",
+          "summary": "Learners will use pairs of words to determine which sounds are distinct categories in a speaker's mind."
+        },
+        {
+          "id": "l03-phonological-rules",
+          "title": "Phonological Rules",
+          "summary": "Learners will analyze how sounds influence their neighbors through processes like assimilation and deletion."
+        },
+        {
+          "id": "l04-syllables-and-phonotactics",
+          "title": "Syllables and Phonotactics",
+          "summary": "Learners will understand the internal structure of syllables and the rules governing allowed sound sequences."
+        },
+        {
+          "id": "l05-tone-and-intonation",
+          "title": "Tone and Intonation",
+          "summary": "Learners will explore how pitch changes can distinguish words or convey grammatical meaning."
+        }
+      ]
+    },
+    {
+      "id": "m04-morphology",
+      "title": "Morphology",
+      "summary": "Learners will understand how words are built from smaller meaningful units called morphemes.",
+      "lessons": [
+        {
+          "id": "l01-morphemes-and-word-parts",
+          "title": "Morphemes and Word Parts",
+          "summary": "Learners will identify free and bound morphemes as the smallest building blocks of meaning."
+        },
+        {
+          "id": "l02-inflectional-morphology",
+          "title": "Inflectional Morphology",
+          "summary": "Learners will understand how languages mark grammatical categories like tense and number without changing word class."
+        },
+        {
+          "id": "l03-derivational-morphology",
+          "title": "Derivational Morphology",
+          "summary": "Learners will see how new words are created by adding affixes that change a word's meaning or category."
+        },
+        {
+          "id": "l04-morphological-processes",
+          "title": "Morphological Processes",
+          "summary": "Learners will explore diverse ways of forming words including compounding, reduplication, and internal change."
+        },
+        {
+          "id": "l05-morphological-typology",
+          "title": "Morphological Typology",
+          "summary": "Learners will compare how different languages package information into words, from isolating to polysynthetic types."
+        }
+      ]
+    },
+    {
+      "id": "m05-syntax-i",
+      "title": "Syntax I",
+      "summary": "Learners will understand the hierarchical structure of sentences and how words group into phrases.",
+      "lessons": [
+        {
+          "id": "l01-lexical-categories",
+          "title": "Lexical Categories",
+          "summary": "Learners will identify parts of speech based on their behavior and distribution rather than just their meaning."
+        },
+        {
+          "id": "l02-phrase-structure-rules",
+          "title": "Phrase Structure Rules",
+          "summary": "Learners will understand the internal logic that dictates how heads and complements form larger phrases."
+        },
+        {
+          "id": "l03-constituency-tests",
+          "title": "Constituency Tests",
+          "summary": "Learners will apply linguistic tests like substitution and movement to prove that certain words form a single unit."
+        },
+        {
+          "id": "l04-visualizing-tree-diagrams",
+          "title": "Visualizing Tree Diagrams",
+          "summary": "Learners will learn to represent the hierarchical relationships of a sentence using branching tree structures."
+        },
+        {
+          "id": "l05-structural-ambiguity",
+          "title": "Structural Ambiguity",
+          "summary": "Learners will analyze how a single string of words can have multiple meanings based on different underlying structures."
+        }
+      ]
+    },
+    {
+      "id": "m06-syntax-ii",
+      "title": "Syntax II",
+      "summary": "Learners will understand advanced syntactic operations like movement and the variation across different languages.",
+      "lessons": [
+        {
+          "id": "l01-movement-and-transformations",
+          "title": "Movement and Transformations",
+          "summary": "Learners will understand how deep structures are transformed into surface structures through operations like question formation."
+        },
+        {
+          "id": "l02-agreement-and-features",
+          "title": "Agreement and Features",
+          "summary": "Learners will examine how grammatical features like person and number are shared across different parts of a sentence."
+        },
+        {
+          "id": "l03-case-and-theta-roles",
+          "title": "Case and Theta Roles",
+          "summary": "Learners will understand how languages track who is doing what to whom through marking and semantic roles."
+        },
+        {
+          "id": "l04-cross-linguistic-variation",
+          "title": "Cross Linguistic Variation",
+          "summary": "Learners will explore how different languages vary in their basic word order and structural parameters."
+        },
+        {
+          "id": "l05-binding-and-anaphora",
+          "title": "Binding and Anaphora",
+          "summary": "Learners will understand the structural rules that determine what a pronoun can or cannot refer to."
+        }
+      ]
+    },
+    {
+      "id": "m07-semantics",
+      "title": "Semantics",
+      "summary": "Learners will understand how meaning is constructed at the level of individual words and whole sentences.",
+      "lessons": [
+        {
+          "id": "l01-lexical-semantics",
+          "title": "Lexical Semantics",
+          "summary": "Learners will explore the relationships between word meanings, including synonymy, antonymy, and hyponymy."
+        },
+        {
+          "id": "l02-principle-of-compositionality",
+          "title": "The Principle of Compositionality",
+          "summary": "Learners will understand how the meaning of a complex expression is determined by its parts and their arrangement."
+        },
+        {
+          "id": "l03-sense-and-reference",
+          "title": "Sense and Reference",
+          "summary": "Learners will distinguish between the mental concept of a word and the actual things it points to in the world."
+        },
+        {
+          "id": "l04-truth-conditions",
+          "title": "Truth Conditions",
+          "summary": "Learners will understand the semantic approach that defines a sentence's meaning by the conditions under which it is true."
+        },
+        {
+          "id": "l05-entailment-and-presupposition",
+          "title": "Entailment and Presupposition",
+          "summary": "Learners will analyze the logical relationships where the truth of one sentence guarantees the truth of another."
+        }
+      ]
+    },
+    {
+      "id": "m08-pragmatics",
+      "title": "Pragmatics",
+      "summary": "Learners will understand how context and social intentions influence the interpretation of language.",
+      "lessons": [
+        {
+          "id": "l01-context-and-deixis",
+          "title": "Context and Deixis",
+          "summary": "Learners will identify words like 'here' and 'now' that require situational context to be understood."
+        },
+        {
+          "id": "l02-gricean-maxims",
+          "title": "Gricean Maxims",
+          "summary": "Learners will explore the cooperative principles that allow listeners to infer meaning beyond what is literally said."
+        },
+        {
+          "id": "l03-implicature-and-inference",
+          "title": "Implicature and Inference",
+          "summary": "Learners will understand how speakers convey hidden meanings by intentionally flouting conversational norms."
+        },
+        {
+          "id": "l04-speech-act-theory",
+          "title": "Speech Act Theory",
+          "summary": "Learners will recognize that speaking is a form of action, used to make promises, requests, or declarations."
+        },
+        {
+          "id": "l05-politeness-and-face",
+          "title": "Politeness and Face",
+          "summary": "Learners will examine how social distance and the desire to be liked influence our linguistic choices."
+        }
+      ]
+    },
+    {
+      "id": "m09-language-acquisition",
+      "title": "Language Acquisition",
+      "summary": "Learners will understand the stages and theories regarding how humans acquire their first language.",
+      "lessons": [
+        {
+          "id": "l01-first-year",
+          "title": "The First Year",
+          "summary": "Learners will trace the development of speech perception and babbling in infants before their first words."
+        },
+        {
+          "id": "l02-stages-of-development",
+          "title": "Stages of Development",
+          "summary": "Learners will follow the progression from the one-word stage to the rapid explosion of complex grammar."
+        },
+        {
+          "id": "l03-critical-period",
+          "title": "The Critical Period",
+          "summary": "Learners will evaluate the evidence for a biological window during which language must be acquired for native fluency."
+        },
+        {
+          "id": "l04-nativist-perspectives",
+          "title": "Nativist Perspectives",
+          "summary": "Learners will understand the argument that children are born with an innate capacity for language structure."
+        },
+        {
+          "id": "l05-usage-based-perspectives",
+          "title": "Usage Based Perspectives",
+          "summary": "Learners will explore the view that language is learned through general cognitive processes and social interaction."
+        }
+      ]
+    },
+    {
+      "id": "m10-language-variation",
+      "title": "Language Variation",
+      "summary": "Learners will understand how language differs across regions, social groups, and different contexts.",
+      "lessons": [
+        {
+          "id": "l01-dialects-and-accents",
+          "title": "Dialects and Accents",
+          "summary": "Learners will distinguish between regional variations in pronunciation and variations in grammar or vocabulary."
+        },
+        {
+          "id": "l02-sociolects-and-class",
+          "title": "Sociolects and Class",
+          "summary": "Learners will understand how social factors like socioeconomic status and ethnicity correlate with linguistic patterns."
+        },
+        {
+          "id": "l03-standardization-and-ideology",
+          "title": "Standardization and Ideology",
+          "summary": "Learners will analyze how certain varieties of language gain prestige while others are unfairly stigmatized."
+        },
+        {
+          "id": "l04-gender-and-interaction",
+          "title": "Gender and Interaction",
+          "summary": "Learners will explore the research on how gender identity influences communicative styles and expectations."
+        },
+        {
+          "id": "l05-register-and-style",
+          "title": "Register and Style",
+          "summary": "Learners will understand how speakers adjust their language based on the formality of the situation."
+        }
+      ]
+    },
+    {
+      "id": "m11-language-change",
+      "title": "Language Change",
+      "summary": "Learners will understand the mechanisms that cause languages to evolve and diverge over time.",
+      "lessons": [
+        {
+          "id": "l01-mechanisms-of-sound-change",
+          "title": "Mechanisms of Sound Change",
+          "summary": "Learners will examine how systematic shifts in pronunciation can transform the sound system of a language."
+        },
+        {
+          "id": "l02-grammaticalization",
+          "title": "Grammaticalization",
+          "summary": "Learners will understand the process by which words for objects or actions evolve into grammatical markers."
+        },
+        {
+          "id": "l03-comparative-method",
+          "title": "The Comparative Method",
+          "summary": "Learners will learn how linguists compare modern languages to reconstruct lost ancestral languages."
+        },
+        {
+          "id": "l04-language-families",
+          "title": "Language Families",
+          "summary": "Learners will explore the tree model of language relationships and the major language families of the world."
+        },
+        {
+          "id": "l05-contact-and-creolization",
+          "title": "Contact and Creolization",
+          "summary": "Learners will see how languages merge and create new systems when different speech communities interact."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone",
+      "title": "Capstone",
+      "summary": "Learners will understand the importance of linguistic diversity and the methods used to document the world's languages.",
+      "lessons": [
+        {
+          "id": "l01-linguistic-fieldwork",
+          "title": "Linguistic Fieldwork",
+          "summary": "Learners will understand the tools and ethical considerations involved in describing a previously undocumented language."
+        },
+        {
+          "id": "l02-language-endangerment",
+          "title": "Language Endangerment",
+          "summary": "Learners will examine why half of the world's languages are at risk of disappearing within a century."
+        },
+        {
+          "id": "l03-revitalization-strategies",
+          "title": "Revitalization Strategies",
+          "summary": "Learners will explore how communities are working to bring endangered languages back into daily use."
+        },
+        {
+          "id": "l04-value-of-diversity",
+          "title": "The Value of Diversity",
+          "summary": "Learners will synthesize why linguistic variety is crucial for understanding the full potential of the human mind."
+        },
+        {
+          "id": "l05-future-of-linguistics",
+          "title": "The Future of Linguistics",
+          "summary": "Learners will identify how linguistic knowledge is applied in technology, medicine, and social justice today."
+        }
+      ]
+    }
+  ]
+}

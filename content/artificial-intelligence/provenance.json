@@ -1,0 +1,67 @@
+{
+  "lessons": {
+    "artificial-intelligence/m01-defining-artificial-intelligence/l01-defining-intelligence-and-machines": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 39,
+      "words": 723
+    },
+    "artificial-intelligence/m01-defining-artificial-intelligence/l02-turing-test-and-imitation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 636,
+      "words": 842
+    },
+    "artificial-intelligence/m01-defining-artificial-intelligence/l03-early-era-of-logic": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 16,
+      "words": 883
+    },
+    "artificial-intelligence/m01-defining-artificial-intelligence/l04-rise-of-connectionism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 459,
+      "words": 921
+    },
+    "artificial-intelligence/m01-defining-artificial-intelligence/l05-moving-goalposts-of-ai": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 640,
+      "words": 827
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-artificial-intelligence-20261210-074303.json"
+  }
+}

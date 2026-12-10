@@ -1,0 +1,394 @@
+{
+  "id": "literature",
+  "title": "Literature",
+  "tagline": "Reading the great works of world literature and how stories mean.",
+  "description": "A guided reading course through major works of world literature, from Homer to the twentieth century, with tools for close reading and attention to form, genre and historical context.",
+  "category": "Humanities",
+  "color": "#7a2e3f",
+  "modules": [
+    {
+      "id": "m01-foundations-of-literary-analysis",
+      "title": "Foundations of Literary Analysis",
+      "summary": "Learners will understand the fundamental tools of literary analysis, including genre, voice, and the practice of close reading.",
+      "lessons": [
+        {
+          "id": "l01-defining-literature-and-literary-merit",
+          "title": "Defining Literature and Literary Merit",
+          "summary": "Learners will understand the criteria used to distinguish literary works from other forms of writing."
+        },
+        {
+          "id": "l02-mechanics-of-genre",
+          "title": "The Mechanics of Genre",
+          "summary": "Learners will understand the defining characteristics of prose, poetry, and drama."
+        },
+        {
+          "id": "l03-voice-and-narrative-perspective",
+          "title": "Voice and Narrative Perspective",
+          "summary": "Learners will understand how the choice of narrator shapes the reader's experience of a story."
+        },
+        {
+          "id": "l04-art-of-close-reading",
+          "title": "The Art of Close Reading",
+          "summary": "Learners will understand how to perform a detailed analysis of a text's specific language and imagery."
+        },
+        {
+          "id": "l05-form-and-structure-in-text",
+          "title": "Form and Structure in Text",
+          "summary": "Learners will understand how the organizational patterns of a work contribute to its overall meaning."
+        }
+      ]
+    },
+    {
+      "id": "m02-epic-tradition",
+      "title": "The Epic Tradition",
+      "summary": "Learners will understand the origins of the epic tradition through the works of Homer and the mechanics of oral storytelling.",
+      "lessons": [
+        {
+          "id": "l01-oral-tradition-and-mnemonic-verse",
+          "title": "Oral Tradition and Mnemonic Verse",
+          "summary": "Learners will understand how the oral tradition shaped the structure and themes of early Greek epics."
+        },
+        {
+          "id": "l02-heroic-code-in-homer",
+          "title": "The Heroic Code in Homer",
+          "summary": "Learners will understand the values of honor and glory that define the Homeric hero."
+        },
+        {
+          "id": "l03-divine-intervention-and-human-agency",
+          "title": "Divine Intervention and Human Agency",
+          "summary": "Learners will understand the complex relationship between the Olympian gods and human fate."
+        },
+        {
+          "id": "l04-journey-and-homecoming-in-odyssey",
+          "title": "Journey and Homecoming in Odyssey",
+          "summary": "Learners will understand the narrative structure of the homecoming journey in the Odyssey."
+        },
+        {
+          "id": "l05-epic-similes-and-formal-epithets",
+          "title": "Epic Similes and Formal Epithets",
+          "summary": "Learners will understand the use of specific linguistic devices in classical epic poetry."
+        }
+      ]
+    },
+    {
+      "id": "m03-greek-drama-and-performance",
+      "title": "Greek Drama and Performance",
+      "summary": "Learners will understand the structure and social function of Greek tragedy and comedy in the ancient world.",
+      "lessons": [
+        {
+          "id": "l01-origins-of-the-athenian-theater",
+          "title": "Origins of the Athenian Theater",
+          "summary": "Learners will understand the ritual and civic origins of the Athenian theatrical tradition."
+        },
+        {
+          "id": "l02-sophocles-and-the-tragic-flaw",
+          "title": "Sophocles and the Tragic Flaw",
+          "summary": "Learners will understand the concept of the tragic flaw through the character of Oedipus."
+        },
+        {
+          "id": "l03-dramatic-irony-and-the-chorus",
+          "title": "Dramatic Irony and the Chorus",
+          "summary": "Learners will understand how dramatic irony and the chorus function in Greek performance."
+        },
+        {
+          "id": "l04-aristophanes-and-old-comedy",
+          "title": "Aristophanes and Old Comedy",
+          "summary": "Learners will understand the use of satire and social critique in the comedies of Aristophanes."
+        },
+        {
+          "id": "l05-aristotles-poetics-and-catharsis",
+          "title": "Aristotle’s Poetics and Catharsis",
+          "summary": "Learners will understand Aristotle's influential theories on the emotional effects of tragedy."
+        }
+      ]
+    },
+    {
+      "id": "m04-classical-and-medieval-masterworks",
+      "title": "Classical and Medieval Masterworks",
+      "summary": "Learners will understand the transition from classical Roman epic to the allegorical masterpieces of the Middle Ages.",
+      "lessons": [
+        {
+          "id": "l01-virgil-and-the-roman-epic",
+          "title": "Virgil and the Roman Epic",
+          "summary": "Learners will understand how Virgil adapted the Homeric model to create a Roman national epic."
+        },
+        {
+          "id": "l02-allegory-in-the-middle-ages",
+          "title": "Allegory in the Middle Ages",
+          "summary": "Learners will understand the medieval practice of reading texts for spiritual and moral allegories."
+        },
+        {
+          "id": "l03-dantes-inferno-and-symbolic-retribution",
+          "title": "Dante’s Inferno and Symbolic Retribution",
+          "summary": "Learners will understand the moral geography and symbolic punishments within Dante's Inferno."
+        },
+        {
+          "id": "l04-purgatory-and-paradise-in-outline",
+          "title": "Purgatory and Paradise in Outline",
+          "summary": "Learners will understand the spiritual progression of the soul in the Divine Comedy."
+        },
+        {
+          "id": "l05-vernacular-literature-and-national-identity",
+          "title": "Vernacular Literature and National Identity",
+          "summary": "Learners will understand the significance of writing major literary works in common vernacular languages."
+        }
+      ]
+    },
+    {
+      "id": "m05-renaissance-drama-and-shakespeare",
+      "title": "Renaissance Drama and Shakespeare",
+      "summary": "Learners will understand the linguistic innovations and dramatic structures of William Shakespeare and his contemporaries.",
+      "lessons": [
+        {
+          "id": "l01-elizabethan-and-jacobean-stage",
+          "title": "The Elizabethan and Jacobean Stage",
+          "summary": "Learners will understand how the physical layout of the Elizabethan stage influenced playwriting."
+        },
+        {
+          "id": "l02-shakespeares-verse-and-prose",
+          "title": "Shakespeare’s Verse and Prose",
+          "summary": "Learners will understand Shakespeare's creative use of iambic pentameter and poetic wordplay."
+        },
+        {
+          "id": "l03-character-interiority-in-hamlet",
+          "title": "Character Interiority in Hamlet",
+          "summary": "Learners will understand the development of complex psychological interiority in Shakespearean tragedy."
+        },
+        {
+          "id": "l04-tragic-structure-and-fatal-flaws",
+          "title": "Tragic Structure and Fatal Flaws",
+          "summary": "Learners will understand the structural elements that define a major Renaissance tragedy."
+        },
+        {
+          "id": "l05-power-and-politics-in-history",
+          "title": "Power and Politics in History",
+          "summary": "Learners will understand the representation of political authority and kingship in history plays."
+        }
+      ]
+    },
+    {
+      "id": "m06-rise-of-the-novel",
+      "title": "The Rise of the Novel",
+      "summary": "Learners will understand how the novel emerged as a distinct genre through satire and early realism.",
+      "lessons": [
+        {
+          "id": "l01-cervantes-and-the-first-novel",
+          "title": "Cervantes and the First Novel",
+          "summary": "Learners will understand how Cervantes parodied the traditions of chivalric romance in Don Quixote."
+        },
+        {
+          "id": "l02-picaresque-narrative-and-social-satire",
+          "title": "Picaresque Narrative and Social Satire",
+          "summary": "Learners will understand the episodic structure and social satire of the picaresque novel."
+        },
+        {
+          "id": "l03-defoe-and-the-birth-of-realism",
+          "title": "Defoe and the Birth of Realism",
+          "summary": "Learners will understand the development of formal realism through the detailed prose of Daniel Defoe."
+        },
+        {
+          "id": "l04-epistolary-novels-and-private-lives",
+          "title": "Epistolary Novels and Private Lives",
+          "summary": "Learners will understand how the epistolary form allowed for the exploration of private emotional lives."
+        },
+        {
+          "id": "l05-rise-of-the-middle-class",
+          "title": "The Rise of the Middle Class",
+          "summary": "Learners will understand the economic and social factors that led to the rise of the novel."
+        }
+      ]
+    },
+    {
+      "id": "m07-romanticism-and-the-self",
+      "title": "Romanticism and the Self",
+      "summary": "Learners will understand the Romantic emphasis on nature, emotion, and the individual imagination.",
+      "lessons": [
+        {
+          "id": "l01-romantic-revolt-against-reason",
+          "title": "The Romantic Revolt Against Reason",
+          "summary": "Learners will understand the Romantic reaction against the rationalism of the Enlightenment."
+        },
+        {
+          "id": "l02-wordsworth-and-the-language-of-nature",
+          "title": "Wordsworth and the Language of Nature",
+          "summary": "Learners will understand Wordsworth's theory of poetry as the spontaneous overflow of powerful feelings."
+        },
+        {
+          "id": "l03-keats-and-negative-capability",
+          "title": "Keats and Negative Capability",
+          "summary": "Learners will understand Keats's concept of negative capability and the importance of sensory beauty."
+        },
+        {
+          "id": "l04-mary-shelley-and-the-gothic-sublime",
+          "title": "Mary Shelley and the Gothic Sublime",
+          "summary": "Learners will understand the themes of the sublime and scientific overreach in the Gothic novel."
+        },
+        {
+          "id": "l05-lyric-i-and-subjectivity",
+          "title": "The Lyric I and Subjectivity",
+          "summary": "Learners will understand the central role of the subjective self in Romantic lyric poetry."
+        }
+      ]
+    },
+    {
+      "id": "m08-nineteenth-century-social-novel",
+      "title": "The Nineteenth Century Social Novel",
+      "summary": "Learners will understand how nineteenth-century novelists used fiction to explore complex social worlds and human psychology.",
+      "lessons": [
+        {
+          "id": "l01-jane-austen-and-irony",
+          "title": "Jane Austen and Irony",
+          "summary": "Learners will understand Jane Austen's use of irony to critique social manners and marriage."
+        },
+        {
+          "id": "l02-dickens-and-urban-industrialism",
+          "title": "Dickens and Urban Industrialism",
+          "summary": "Learners will understand how Charles Dickens used the novel to address the hardships of industrial society."
+        },
+        {
+          "id": "l03-tolstoy-and-the-panoramic-novel",
+          "title": "Tolstoy and the Panoramic Novel",
+          "summary": "Learners will understand the intersection of individual lives and historical forces in the work of Tolstoy."
+        },
+        {
+          "id": "l04-realism-and-naturalism-in-fiction",
+          "title": "Realism and Naturalism in Fiction",
+          "summary": "Learners will understand the literary movements of realism and naturalism in the late nineteenth century."
+        },
+        {
+          "id": "l05-serial-publication-and-victorian-readers",
+          "title": "Serial Publication and Victorian Readers",
+          "summary": "Learners will understand how the format of serial publication influenced the pacing of Victorian novels."
+        }
+      ]
+    },
+    {
+      "id": "m09-modernism-and-the-fragmented-mind",
+      "title": "Modernism and the Fragmented Mind",
+      "summary": "Learners will understand the radical experiments in form and consciousness that defined the Modernist movement.",
+      "lessons": [
+        {
+          "id": "l01-break-with-victorian-tradition",
+          "title": "The Break with Victorian Tradition",
+          "summary": "Learners will understand how the trauma of the First World War led to a break with literary tradition."
+        },
+        {
+          "id": "l02-woolf-and-stream-of-consciousness",
+          "title": "Woolf and Stream of Consciousness",
+          "summary": "Learners will understand the technique of stream of consciousness in the novels of Virginia Woolf."
+        },
+        {
+          "id": "l03-james-joyce-and-mythic-parallel",
+          "title": "James Joyce and Mythic Parallel",
+          "summary": "Learners will understand how James Joyce used ancient myth to structure modern narratives."
+        },
+        {
+          "id": "l04-epiphanies-and-momentary-truths",
+          "title": "Epiphanies and Momentary Truths",
+          "summary": "Learners will understand the Modernist focus on internal epiphanies rather than external plot."
+        },
+        {
+          "id": "l05-fragmentation-and-allusion-in-poetry",
+          "title": "Fragmentation and Allusion in Poetry",
+          "summary": "Learners will understand the use of fragmentation and dense allusion in Modernist poetry."
+        }
+      ]
+    },
+    {
+      "id": "m10-twentieth-century-world-literature",
+      "title": "Twentieth Century World Literature",
+      "summary": "Learners will understand the diverse global perspectives and stylistic innovations of postcolonial and magic realist literature.",
+      "lessons": [
+        {
+          "id": "l01-postcolonial-voices-and-resistance",
+          "title": "Postcolonial Voices and Resistance",
+          "summary": "Learners will understand how writers from former colonies challenge and rewrite imperial histories."
+        },
+        {
+          "id": "l02-magic-realism-in-latin-america",
+          "title": "Magic Realism in Latin America",
+          "summary": "Learners will understand the integration of the supernatural into everyday life in magic realism."
+        },
+        {
+          "id": "l03-achebe-and-the-african-novel",
+          "title": "Achebe and the African Novel",
+          "summary": "Learners will understand the significance of Chinua Achebe's perspective on African history and culture."
+        },
+        {
+          "id": "l04-diaspora-and-hybrid-identities",
+          "title": "Diaspora and Hybrid Identities",
+          "summary": "Learners will understand how literature explores the complexities of migration and cultural identity."
+        },
+        {
+          "id": "l05-global-modernity-and-local-tradition",
+          "title": "Global Modernity and Local Tradition",
+          "summary": "Learners will understand the interaction between global literary movements and local cultural traditions."
+        }
+      ]
+    },
+    {
+      "id": "m11-poetry-across-the-ages",
+      "title": "Poetry Across the Ages",
+      "summary": "Learners will understand the formal elements of poetry, including meter, rhyme, and the evolution of poetic forms.",
+      "lessons": [
+        {
+          "id": "l01-evolution-of-the-sonnet",
+          "title": "The Evolution of the Sonnet",
+          "summary": "Learners will understand the structural variations of the sonnet from the Renaissance to the present."
+        },
+        {
+          "id": "l02-meter-and-rhythmic-patterns",
+          "title": "Meter and Rhythmic Patterns",
+          "summary": "Learners will understand the basic patterns of meter and rhythm in English verse."
+        },
+        {
+          "id": "l03-imagery-and-metaphor-in-verse",
+          "title": "Imagery and Metaphor in Verse",
+          "summary": "Learners will understand how poets use imagery and metaphor to create layers of meaning."
+        },
+        {
+          "id": "l04-rise-of-free-verse",
+          "title": "The Rise of Free Verse",
+          "summary": "Learners will understand the historical shift from fixed poetic forms to free verse."
+        },
+        {
+          "id": "l05-sound-and-sense-in-poetry",
+          "title": "Sound and Sense in Poetry",
+          "summary": "Learners will understand the role of sound patterns like alliteration and assonance in poetry."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-in-literary-theory",
+      "title": "Capstone in Literary Theory",
+      "summary": "Learners will understand how to compare literary traditions and evaluate the ways texts generate meaning.",
+      "lessons": [
+        {
+          "id": "l01-how-literary-works-mean",
+          "title": "How Literary Works Mean",
+          "summary": "Learners will understand the various theoretical frameworks used to interpret literary texts."
+        },
+        {
+          "id": "l02-comparative-literature-methodologies",
+          "title": "Comparative Literature Methodologies",
+          "summary": "Learners will understand the methods for comparing works across different cultures and eras."
+        },
+        {
+          "id": "l03-role-of-the-canon",
+          "title": "The Role of the Canon",
+          "summary": "Learners will understand the historical debates surrounding the selection of essential literary works."
+        },
+        {
+          "id": "l04-intertextuality-and-influence",
+          "title": "Intertextuality and Influence",
+          "summary": "Learners will understand how texts interact with and influence one another through intertextuality."
+        },
+        {
+          "id": "l05-synthesizing-literary-analysis",
+          "title": "Synthesizing Literary Analysis",
+          "summary": "Learners will understand how to combine various analytical techniques into a cohesive literary argument."
+        }
+      ]
+    }
+  ]
+}

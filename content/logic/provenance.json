@@ -1,0 +1,65 @@
+{
+  "lessons": {
+    "logic/m01-arguments-and-validity/l01-defining-premises-and-conclusions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 30,
+      "words": 806
+    },
+    "logic/m01-arguments-and-validity/l02-deductive-validity-versus-soundness": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 17,
+      "words": 894
+    },
+    "logic/m01-arguments-and-validity/l03-inductive-strength-and-cogency": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 27,
+      "words": 748
+    },
+    "logic/m01-arguments-and-validity/l04-recognizing-implicit-assumptions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 15,
+      "words": 763
+    },
+    "logic/m01-arguments-and-validity/l05-distinguishing-arguments-from-non-arguments": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 20,
+      "words": 937
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.5-flash",
+    "raw": "outline-raw-logic-20261210-074033.json"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "id": "art-history",
+  "title": "Art History",
+  "tagline": "Painting, sculpture and architecture from the caves to the modern era.",
+  "description": "A survey of Western and world art and architecture, from prehistory to contemporary movements, with tools for looking at works and reading their historical context.",
+  "category": "Humanities",
+  "color": "#a0456a",
+  "modules": [
+    {
+      "id": "m01-visual-analysis-and-foundations",
+      "title": "Visual Analysis and Foundations",
+      "summary": "Learners will master the fundamental vocabulary and methods used to describe and interpret visual art across history.",
+      "lessons": [
+        {
+          "id": "l01-formal-elements-of-art",
+          "title": "The Formal Elements of Art",
+          "summary": "Understand how line, shape, color, and texture form the building blocks of any visual composition."
+        },
+        {
+          "id": "l02-principles-of-composition-and-design",
+          "title": "Principles of Composition and Design",
+          "summary": "Learn how artists use balance, rhythm, and focal points to guide the viewer's eye."
+        },
+        {
+          "id": "l03-understanding-medium-and-technique",
+          "title": "Understanding Medium and Technique",
+          "summary": "Identify the physical materials of art, from oil on canvas to fresco and bronze casting."
+        },
+        {
+          "id": "l04-decoding-iconography-and-symbolism",
+          "title": "Decoding Iconography and Symbolism",
+          "summary": "Discover how to interpret the hidden meanings and cultural signs embedded within an image."
+        },
+        {
+          "id": "l05-historical-and-social-context",
+          "title": "Historical and Social Context",
+          "summary": "Explore why the time and place of an artwork's creation are essential to its meaning."
+        }
+      ]
+    },
+    {
+      "id": "m02-prehistoric-art-and-origins",
+      "title": "Prehistoric Art and Origins",
+      "summary": "Learners will examine the earliest known creative expressions and the challenges of interpreting art without written records.",
+      "lessons": [
+        {
+          "id": "l01-first-images-in-caves",
+          "title": "The First Images in Caves",
+          "summary": "Analyze the animal paintings of Lascaux and Altamira to understand early human observation."
+        },
+        {
+          "id": "l02-portable-sculpture-and-fertility-figures",
+          "title": "Portable Sculpture and Fertility Figures",
+          "summary": "Examine the Venus of Willendorf and the significance of small-scale prehistoric carvings."
+        },
+        {
+          "id": "l03-megalithic-architecture-and-stonehenge",
+          "title": "Megalithic Architecture and Stonehenge",
+          "summary": "Understand the engineering and ritual purposes behind massive stone structures from the Neolithic era."
+        },
+        {
+          "id": "l04-interpreting-the-archaeological-record",
+          "title": "Interpreting the Archaeological Record",
+          "summary": "Learn the methods and limitations of reconstructing meaning for cultures without written language."
+        }
+      ]
+    },
+    {
+      "id": "m03-ancient-egypt-and-mesopotamia",
+      "title": "Ancient Egypt and Mesopotamia",
+      "summary": "Learners will explore how the first great civilizations used art to project power and ensure eternal life.",
+      "lessons": [
+        {
+          "id": "l01-ziggurats-and-mesopotamian-power",
+          "title": "Ziggurats and Mesopotamian Power",
+          "summary": "Analyze how the Sumerians and Akkadians used monumental architecture to bridge the gap between gods and kings."
+        },
+        {
+          "id": "l02-eternal-egyptian-canon",
+          "title": "The Eternal Egyptian Canon",
+          "summary": "Understand the strict mathematical rules that governed the representation of the human figure for millennia."
+        },
+        {
+          "id": "l03-pyramids-and-mortuary-architecture",
+          "title": "Pyramids and Mortuary Architecture",
+          "summary": "Explore the evolution of the tomb from simple mastabas to the Great Pyramids of Giza."
+        },
+        {
+          "id": "l04-sculpture-of-the-old-kingdom",
+          "title": "Sculpture of the Old Kingdom",
+          "summary": "Compare the idealized statues of pharaohs with the more naturalistic depictions of lower-status scribes."
+        },
+        {
+          "id": "l05-new-kingdom-innovation-and-amarna",
+          "title": "New Kingdom Innovation and Amarna",
+          "summary": "Examine the radical stylistic shift during the reign of Akhenaten and the beauty of Nefertiti."
+        }
+      ]
+    },
+    {
+      "id": "m04-greek-art-and-idealism",
+      "title": "Greek Art and Idealism",
+      "summary": "Learners will trace the development of the human form and architectural harmony in Ancient Greece.",
+      "lessons": [
+        {
+          "id": "l01-geometric-and-archaic-foundations",
+          "title": "Geometric and Archaic Foundations",
+          "summary": "Trace the evolution from stylized pottery patterns to the rigid Kouros statues."
+        },
+        {
+          "id": "l02-classical-revolution-in-sculpture",
+          "title": "The Classical Revolution in Sculpture",
+          "summary": "Understand how the invention of contrapposto brought a sense of life and movement to stone."
+        },
+        {
+          "id": "l03-parthenon-and-architectural-orders",
+          "title": "The Parthenon and Architectural Orders",
+          "summary": "Identify the Doric, Ionic, and Corinthian styles through the lens of the Athenian Acropolis."
+        },
+        {
+          "id": "l04-high-classical-proportion",
+          "title": "High Classical Proportion",
+          "summary": "Analyze Polykleitos and the search for the perfect mathematical ratio in the human body."
+        },
+        {
+          "id": "l05-hellenistic-emotion-and-drama",
+          "title": "Hellenistic Emotion and Drama",
+          "summary": "Explore the shift from calm idealism to the intense theatricality of the Laocoön and Winged Victory."
+        }
+      ]
+    },
+    {
+      "id": "m05-roman-art-and-engineering",
+      "title": "Roman Art and Engineering",
+      "summary": "Learners will understand how Rome adapted Greek aesthetics to serve a vast, practical, and diverse empire.",
+      "lessons": [
+        {
+          "id": "l01-roman-portraiture-and-verism",
+          "title": "Roman Portraiture and Verism",
+          "summary": "Learn how Roman sculptors used hyper-realism to convey the wisdom and authority of elders."
+        },
+        {
+          "id": "l02-engineering-the-roman-arch",
+          "title": "Engineering the Roman Arch",
+          "summary": "Analyze how the arch allowed for the construction of massive structures like the Colosseum."
+        },
+        {
+          "id": "l03-pantheon-and-the-dome",
+          "title": "The Pantheon and the Dome",
+          "summary": "Explore the technical mastery required to create the largest unreinforced concrete dome in the world."
+        },
+        {
+          "id": "l04-narrative-relief-and-propaganda",
+          "title": "Narrative Relief and Propaganda",
+          "summary": "Examine how the Column of Trajan used visual storytelling to celebrate imperial military victories."
+        },
+        {
+          "id": "l05-domestic-life-and-pompeian-murals",
+          "title": "Domestic Life and Pompeian Murals",
+          "summary": "Discover the four styles of Roman wall painting found in the preserved villas of Pompeii."
+        }
+      ]
+    },
+    {
+      "id": "m06-byzantine-and-medieval-art",
+      "title": "Byzantine and Medieval Art",
+      "summary": "Learners will follow the transition from classical naturalism to the spiritual and symbolic art of the Middle Ages.",
+      "lessons": [
+        {
+          "id": "l01-early-christian-symbolism",
+          "title": "Early Christian Symbolism",
+          "summary": "Understand how early believers used hidden signs in catacombs to communicate their faith."
+        },
+        {
+          "id": "l02-byzantine-icons-and-mosaics",
+          "title": "Byzantine Icons and Mosaics",
+          "summary": "Explore the golden, ethereal world of San Vitale and the spiritual function of the icon."
+        },
+        {
+          "id": "l03-romanesque-pilgrimage-and-portals",
+          "title": "Romanesque Pilgrimage and Portals",
+          "summary": "Analyze the heavy, defensive architecture and the terrifying Last Judgment carvings of the pilgrimage roads."
+        },
+        {
+          "id": "l04-gothic-cathedrals-and-light",
+          "title": "Gothic Cathedrals and Light",
+          "summary": "Understand how flying buttresses allowed for the soaring heights and stained glass of Chartres."
+        },
+        {
+          "id": "l05-art-of-manuscript-illumination",
+          "title": "The Art of Manuscript Illumination",
+          "summary": "Examine the intricate beauty and labor involved in creating hand-painted books like the Book of Kells."
+        }
+      ]
+    },
+    {
+      "id": "m07-renaissance-revolution",
+      "title": "The Renaissance Revolution",
+      "summary": "Learners will study the rebirth of classical learning and the scientific innovations that transformed European art.",
+      "lessons": [
+        {
+          "id": "l01-giotto-and-the-dawn-of-naturalism",
+          "title": "Giotto and the Dawn of Naturalism",
+          "summary": "See how Giotto broke from Byzantine tradition to paint figures with weight and human emotion."
+        },
+        {
+          "id": "l02-brunelleschi-and-linear-perspective",
+          "title": "Brunelleschi and Linear Perspective",
+          "summary": "Understand the mathematical system that allowed artists to create a perfect illusion of three-dimensional space."
+        },
+        {
+          "id": "l03-leonardo-and-the-mystery-of-sfumato",
+          "title": "Leonardo and the Mystery of Sfumato",
+          "summary": "Analyze the smoky blending techniques and psychological depth of the Mona Lisa."
+        },
+        {
+          "id": "l04-michelangelo-and-the-heroic-body",
+          "title": "Michelangelo and the Heroic Body",
+          "summary": "Examine the muscular power and divine scale of the David and the Sistine Chapel ceiling."
+        },
+        {
+          "id": "l05-raphael-and-high-renaissance-harmony",
+          "title": "Raphael and High Renaissance Harmony",
+          "summary": "Understand the peak of balanced composition through the School of Athens."
+        },
+        {
+          "id": "l06-venetian-color-and-titian",
+          "title": "Venetian Color and Titian",
+          "summary": "Explore the rich, painterly style of Venice that prioritized light and color over rigid drawing."
+        }
+      ]
+    },
+    {
+      "id": "m08-baroque-and-dutch-painting",
+      "title": "Baroque and Dutch Painting",
+      "summary": "Learners will analyze the era of dramatic light, intense emotion, and the rise of middle-class art markets.",
+      "lessons": [
+        {
+          "id": "l01-caravaggio-and-the-shadow",
+          "title": "Caravaggio and the Shadow",
+          "summary": "Understand how tenebrism created a theatrical sense of drama in religious painting."
+        },
+        {
+          "id": "l02-bernini-and-baroque-spectacle",
+          "title": "Bernini and Baroque Spectacle",
+          "summary": "Explore how sculpture became dynamic and immersive in the works of Gian Lorenzo Bernini."
+        },
+        {
+          "id": "l03-vel-zquez-and-the-spanish-court",
+          "title": "Velázquez and the Spanish Court",
+          "summary": "Analyze the complex layers of reality and representation in the masterpiece Las Meninas."
+        },
+        {
+          "id": "l04-rembrandt-and-the-inner-life",
+          "title": "Rembrandt and the Inner Life",
+          "summary": "Examine the psychological honesty and thick impasto of Rembrandt’s self-portraits."
+        },
+        {
+          "id": "l05-vermeer-and-the-quiet-interior",
+          "title": "Vermeer and the Quiet Interior",
+          "summary": "Discover the meticulous light and domestic stillness of the Dutch Golden Age."
+        }
+      ]
+    },
+    {
+      "id": "m09-long-nineteenth-century",
+      "title": "The Long Nineteenth Century",
+      "summary": "Learners will trace the conflict between tradition and emotion through Neoclassicism, Romanticism, and Realism.",
+      "lessons": [
+        {
+          "id": "l01-neoclassicism-and-the-enlightenment",
+          "title": "Neoclassicism and the Enlightenment",
+          "summary": "Analyze how Jacques-Louis David used Roman themes to inspire revolutionary civic virtue."
+        },
+        {
+          "id": "l02-romanticism-and-the-sublime",
+          "title": "Romanticism and the Sublime",
+          "summary": "Explore the awe and terror of nature in the works of Turner, Friedrich, and Goya."
+        },
+        {
+          "id": "l03-rise-of-realism",
+          "title": "The Rise of Realism",
+          "summary": "Understand why Gustave Courbet’s focus on ordinary workers was considered a political provocation."
+        },
+        {
+          "id": "l04-photography-and-the-new-image",
+          "title": "Photography and the New Image",
+          "summary": "Examine how the invention of the camera forced painters to rethink the purpose of art."
+        }
+      ]
+    },
+    {
+      "id": "m10-impressionism-and-post-impressionism",
+      "title": "Impressionism and Post-Impressionism",
+      "summary": "Learners will see how artists broke away from the Academy to explore pure color and subjective experience.",
+      "lessons": [
+        {
+          "id": "l01-monet-and-the-fleeting-moment",
+          "title": "Monet and the Fleeting Moment",
+          "summary": "Understand the Impressionist goal of capturing the changing effects of light and atmosphere."
+        },
+        {
+          "id": "l02-degas-and-the-modern-gaze",
+          "title": "Degas and the Modern Gaze",
+          "summary": "Analyze the unusual compositions and urban subjects of the ballet and the racetrack."
+        },
+        {
+          "id": "l03-seurat-and-optical-mixing",
+          "title": "Seurat and Optical Mixing",
+          "summary": "Explore the scientific approach of Pointillism and the structure of color dots."
+        },
+        {
+          "id": "l04-van-gogh-and-expressive-color",
+          "title": "Van Gogh and Expressive Color",
+          "summary": "Learn how color and brushwork became tools for communicating intense personal emotion."
+        },
+        {
+          "id": "l05-c-zanne-and-modern-structure",
+          "title": "Cézanne and Modern Structure",
+          "summary": "Discover how the analysis of geometric forms laid the groundwork for 20th-century abstraction."
+        }
+      ]
+    },
+    {
+      "id": "m11-modern-and-contemporary-art",
+      "title": "Modern and Contemporary Art",
+      "summary": "Learners will navigate the radical movements that dismantled traditional representation in the 20th and 21st centuries.",
+      "lessons": [
+        {
+          "id": "l01-picasso-and-the-cubist-fragment",
+          "title": "Picasso and the Cubist Fragment",
+          "summary": "Understand how Cubism rejected the single perspective to show multiple viewpoints at once."
+        },
+        {
+          "id": "l02-kandinsky-and-pure-abstraction",
+          "title": "Kandinsky and Pure Abstraction",
+          "summary": "Explore the spiritual and musical inspirations behind art that has no recognizable subject."
+        },
+        {
+          "id": "l03-duchamp-and-the-readymade",
+          "title": "Duchamp and the Readymade",
+          "summary": "Analyze the moment when the artist’s idea became more important than their physical craft."
+        },
+        {
+          "id": "l04-abstract-expressionism-and-action",
+          "title": "Abstract Expressionism and Action",
+          "summary": "Examine Jackson Pollock’s drip paintings and the concept of the canvas as an event."
+        },
+        {
+          "id": "l05-pop-art-and-consumer-culture",
+          "title": "Pop Art and Consumer Culture",
+          "summary": "Understand how Andy Warhol turned everyday commercial objects into high art."
+        },
+        {
+          "id": "l06-postmodernism-and-global-pluralism",
+          "title": "Postmodernism and Global Pluralism",
+          "summary": "Explore the diverse voices and media that define the art of our current moment."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone-art-and-society",
+      "title": "Capstone: Art and Society",
+      "summary": "Learners will synthesize their knowledge to evaluate the role of art in the human experience and the modern world.",
+      "lessons": [
+        {
+          "id": "l01-evolving-definition-of-art",
+          "title": "The Evolving Definition of Art",
+          "summary": "Reflect on how the concept of 'art' has shifted from religious craft to intellectual commodity."
+        },
+        {
+          "id": "l02-art-as-a-tool-for-power",
+          "title": "Art as a Tool for Power",
+          "summary": "Analyze how governments and individuals use visual culture to persuade, protest, and rule."
+        },
+        {
+          "id": "l03-museum-and-the-canon",
+          "title": "The Museum and the Canon",
+          "summary": "Question how institutions decide which works are preserved and which are forgotten."
+        },
+        {
+          "id": "l04-art-in-the-digital-age",
+          "title": "Art in the Digital Age",
+          "summary": "Consider the future of art in a world of virtual reality, AI, and infinite reproduction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "nutrition",
+  "title": "Nutrition",
+  "tagline": "Nutrients, digestion, energy balance and the evidence behind healthy eating.",
+  "description": "An introduction to human nutrition. It covers the macronutrients and micronutrients, digestion, energy balance, diet patterns, and how to judge nutrition evidence and claims.",
+  "category": "Health & Medicine",
+  "color": "#7c8a1e",
+  "modules": [
+    {
+      "id": "m01-foundations-of-nutrients-and-energy",
+      "title": "Foundations of Nutrients and Energy",
+      "summary": "Learners will understand how the body converts food into measurable energy and the basic categories of essential nutrients.",
+      "lessons": [
+        {
+          "id": "l01-defining-essential-nutrients",
+          "title": "Defining Essential Nutrients",
+          "summary": "Understand the six classes of nutrients the body requires to function and why they are considered essential."
+        },
+        {
+          "id": "l02-measuring-energy-in-calories",
+          "title": "Measuring Energy in Calories",
+          "summary": "Learn how the calorie functions as a unit of heat energy and how it is measured in food."
+        },
+        {
+          "id": "l03-role-of-macronutrients",
+          "title": "The Role of Macronutrients",
+          "summary": "Explore the broad functions of carbohydrates, proteins, and fats in providing fuel and structure."
+        },
+        {
+          "id": "l04-energy-density-and-nutrient-density",
+          "title": "Energy Density and Nutrient Density",
+          "summary": "Understand the relationship between the volume of food and the concentration of nutrients or calories it provides."
+        },
+        {
+          "id": "l05-units-of-measurement-in-nutrition",
+          "title": "Units of Measurement in Nutrition",
+          "summary": "Master the metric units used to quantify nutrients, including grams, milligrams, and micrograms."
+        }
+      ]
+    },
+    {
+      "id": "m02-carbohydrates-and-fiber",
+      "title": "Carbohydrates and Fiber",
+      "summary": "Learners will understand the chemical structure of carbohydrates and how they influence blood sugar and digestive health.",
+      "lessons": [
+        {
+          "id": "l01-simple-sugars-and-complex-starches",
+          "title": "Simple Sugars and Complex Starches",
+          "summary": "Distinguish between monosaccharides, disaccharides, and the long chains of glucose found in starches."
+        },
+        {
+          "id": "l02-biological-role-of-glucose",
+          "title": "The Biological Role of Glucose",
+          "summary": "Understand how the body prioritizes glucose as a primary fuel source for the brain and muscles."
+        },
+        {
+          "id": "l03-dietary-fiber-and-health-outcomes",
+          "title": "Dietary Fiber and Health Outcomes",
+          "summary": "Explore the differences between soluble and insoluble fiber and their roles in digestion."
+        },
+        {
+          "id": "l04-understanding-the-glycemic-index",
+          "title": "Understanding the Glycemic Index",
+          "summary": "Learn how the glycemic index measures blood sugar response and the factors that influence these values."
+        },
+        {
+          "id": "l05-carbohydrate-metabolism-and-storage",
+          "title": "Carbohydrate Metabolism and Storage",
+          "summary": "Understand how the body stores excess glucose as glycogen and the limits of that storage."
+        }
+      ]
+    },
+    {
+      "id": "m03-proteins-and-amino-acids",
+      "title": "Proteins and Amino Acids",
+      "summary": "Learners will understand the structural complexity of proteins and how the body determines its daily protein requirements.",
+      "lessons": [
+        {
+          "id": "l01-building-blocks-of-amino-acids",
+          "title": "Building Blocks of Amino Acids",
+          "summary": "Understand the chemical structure of amino acids and how they link to form functional proteins."
+        },
+        {
+          "id": "l02-essential-versus-nonessential-amino-acids",
+          "title": "Essential Versus Nonessential Amino Acids",
+          "summary": "Distinguish between the amino acids the body can synthesize and those that must be consumed."
+        },
+        {
+          "id": "l03-protein-quality-and-complementary-sources",
+          "title": "Protein Quality and Complementary Sources",
+          "summary": "Learn how different food sources provide varying profiles of amino acids."
+        },
+        {
+          "id": "l04-determining-individual-protein-requirements",
+          "title": "Determining Individual Protein Requirements",
+          "summary": "Explore the factors, such as age and activity level, that influence general protein needs."
+        },
+        {
+          "id": "l05-physiological-functions-of-proteins",
+          "title": "Physiological Functions of Proteins",
+          "summary": "Understand the diverse roles of proteins in enzyme production, immune function, and tissue repair."
+        }
+      ]
+    },
+    {
+      "id": "m04-lipids-and-essential-fats",
+      "title": "Lipids and Essential Fats",
+      "summary": "Learners will understand the different types of dietary fats and their specific roles in cellular and cardiovascular health.",
+      "lessons": [
+        {
+          "id": "l01-structure-of-saturated-and-unsaturated-fats",
+          "title": "Structure of Saturated and Unsaturated Fats",
+          "summary": "Understand the chemical differences between solid saturated fats and liquid unsaturated oils."
+        },
+        {
+          "id": "l02-impact-of-trans-fats",
+          "title": "The Impact of Trans Fats",
+          "summary": "Explore the history of hydrogenated fats and the scientific consensus on their health effects."
+        },
+        {
+          "id": "l03-essential-fatty-acids-and-omega-ratios",
+          "title": "Essential Fatty Acids and Omega Ratios",
+          "summary": "Learn about alpha-linolenic and linoleic acids and why they are vital for human health."
+        },
+        {
+          "id": "l04-cholesterol-functions-and-transport",
+          "title": "Cholesterol Functions and Transport",
+          "summary": "Understand the role of cholesterol in cell membranes and how lipoproteins transport it through the blood."
+        },
+        {
+          "id": "l05-dietary-fats-and-heart-health",
+          "title": "Dietary Fats and Heart Health",
+          "summary": "Examine the evidence regarding different types of fat and their long-term impact on the cardiovascular system."
+        }
+      ]
+    },
+    {
+      "id": "m05-world-of-vitamins",
+      "title": "The World of Vitamins",
+      "summary": "Learners will understand the metabolic roles of vitamins and the consequences of insufficient or excessive intake.",
+      "lessons": [
+        {
+          "id": "l01-characteristics-of-fat-soluble-vitamins",
+          "title": "Characteristics of Fat Soluble Vitamins",
+          "summary": "Understand how vitamins A, D, E, and K are absorbed, stored, and transported in the body."
+        },
+        {
+          "id": "l02-roles-of-water-soluble-vitamins",
+          "title": "Roles of Water Soluble Vitamins",
+          "summary": "Explore the unique absorption and excretion patterns of Vitamin C and the B-vitamin complex."
+        },
+        {
+          "id": "l03-metabolic-functions-of-b-vitamins",
+          "title": "Metabolic Functions of B Vitamins",
+          "summary": "Learn how B vitamins act as coenzymes to facilitate energy release from macronutrients."
+        },
+        {
+          "id": "l04-antioxidant-vitamins-and-cellular-health",
+          "title": "Antioxidant Vitamins and Cellular Health",
+          "summary": "Understand how certain vitamins protect cells from oxidative stress and free radical damage."
+        },
+        {
+          "id": "l05-managing-vitamin-deficiency-and-toxicity",
+          "title": "Managing Vitamin Deficiency and Toxicity",
+          "summary": "Explore the physiological signs of vitamin shortages and the risks associated with over-supplementation."
+        }
+      ]
+    },
+    {
+      "id": "m06-minerals-and-hydration",
+      "title": "Minerals and Hydration",
+      "summary": "Learners will understand the importance of inorganic elements and water in maintaining physiological homeostasis.",
+      "lessons": [
+        {
+          "id": "l01-major-minerals-and-bone-health",
+          "title": "Major Minerals and Bone Health",
+          "summary": "Understand the roles of calcium, phosphorus, and magnesium in maintaining skeletal integrity."
+        },
+        {
+          "id": "l02-trace-minerals-and-oxygen-transport",
+          "title": "Trace Minerals and Oxygen Transport",
+          "summary": "Learn about the vital functions of iron, zinc, and iodine in small concentrations."
+        },
+        {
+          "id": "l03-electrolytes-and-fluid-balance",
+          "title": "Electrolytes and Fluid Balance",
+          "summary": "Explore how sodium and potassium regulate the movement of water across cell membranes."
+        },
+        {
+          "id": "l04-physiology-of-hydration",
+          "title": "The Physiology of Hydration",
+          "summary": "Understand how the body signals thirst and regulates water excretion to maintain balance."
+        },
+        {
+          "id": "l05-bioavailability-of-dietary-minerals",
+          "title": "Bioavailability of Dietary Minerals",
+          "summary": "Learn how food components like phytates or oxalates can inhibit or enhance mineral absorption."
+        }
+      ]
+    },
+    {
+      "id": "m07-digestion-and-the-microbiome",
+      "title": "Digestion and the Microbiome",
+      "summary": "Learners will understand the mechanical and chemical journey of food through the digestive tract.",
+      "lessons": [
+        {
+          "id": "l01-mechanical-and-chemical-digestion-processes",
+          "title": "Mechanical and Chemical Digestion Processes",
+          "summary": "Understand how the mouth and stomach begin the breakdown of food through physical and acid action."
+        },
+        {
+          "id": "l02-enzymes-and-nutrient-breakdown",
+          "title": "Enzymes and Nutrient Breakdown",
+          "summary": "Learn about the specific enzymes produced by the pancreas and small intestine to dismantle macronutrients."
+        },
+        {
+          "id": "l03-absorption-in-the-small-intestine",
+          "title": "Absorption in the Small Intestine",
+          "summary": "Explore the structure of the villi and how nutrients enter the bloodstream and lymph system."
+        },
+        {
+          "id": "l04-large-intestine-and-microbiome",
+          "title": "The Large Intestine and Microbiome",
+          "summary": "Understand the role of the colon in water reabsorption and the trillions of bacteria residing there."
+        },
+        {
+          "id": "l05-factors-influencing-gut-health",
+          "title": "Factors Influencing Gut Health",
+          "summary": "Examine how diet and lifestyle impact the diversity and function of the gut microbiota."
+        }
+      ]
+    },
+    {
+      "id": "m08-energy-balance-and-metabolism",
+      "title": "Energy Balance and Metabolism",
+      "summary": "Learners will understand the complex factors that influence energy expenditure and weight regulation.",
+      "lessons": [
+        {
+          "id": "l01-components-of-basal-metabolic-rate",
+          "title": "Components of Basal Metabolic Rate",
+          "summary": "Understand the energy required to maintain basic life functions at rest."
+        },
+        {
+          "id": "l02-thermic-effect-of-food-and-activity",
+          "title": "Thermic Effect of Food and Activity",
+          "summary": "Learn how digestion and physical movement contribute to total daily energy expenditure."
+        },
+        {
+          "id": "l03-hormonal-regulation-of-hunger",
+          "title": "Hormonal Regulation of Hunger",
+          "summary": "Explore how hormones like leptin and ghrelin signal satiety and hunger to the brain."
+        },
+        {
+          "id": "l04-complexity-of-body-weight-regulation",
+          "title": "Complexity of Body Weight Regulation",
+          "summary": "Understand why weight change is not a simple mathematical equation and involves biological feedback loops."
+        },
+        {
+          "id": "l05-metabolic-adaptation-to-energy-changes",
+          "title": "Metabolic Adaptation to Energy Changes",
+          "summary": "Learn how the body adjusts its metabolic rate in response to prolonged changes in energy intake."
+        }
+      ]
+    },
+    {
+      "id": "m09-evaluating-dietary-patterns",
+      "title": "Evaluating Dietary Patterns",
+      "summary": "Learners will compare common eating patterns using scientific evidence rather than anecdotal claims.",
+      "lessons": [
+        {
+          "id": "l01-evidence-for-the-mediterranean-pattern",
+          "title": "Evidence for the Mediterranean Pattern",
+          "summary": "Examine the research supporting a diet rich in unsaturated fats, legumes, and whole grains."
+        },
+        {
+          "id": "l02-mechanisms-of-low-carbohydrate-diets",
+          "title": "Mechanisms of Low Carbohydrate Diets",
+          "summary": "Understand the physiological shift toward fat oxidation in reduced-carbohydrate eating patterns."
+        },
+        {
+          "id": "l03-plant-forward-patterns-and-longevity",
+          "title": "Plant Forward Patterns and Longevity",
+          "summary": "Explore the evidence regarding diets that emphasize plant-derived foods for chronic disease prevention."
+        },
+        {
+          "id": "l04-comparing-global-dietary-guidelines",
+          "title": "Comparing Global Dietary Guidelines",
+          "summary": "Analyze how different nations translate nutrition science into public food recommendations."
+        },
+        {
+          "id": "l05-cultural-contexts-of-eating-patterns",
+          "title": "Cultural Contexts of Eating Patterns",
+          "summary": "Understand how heritage and environment shape sustainable and healthy dietary habits."
+        }
+      ]
+    },
+    {
+      "id": "m10-interpreting-nutrition-science",
+      "title": "Interpreting Nutrition Science",
+      "summary": "Learners will develop the skills to critically evaluate nutrition research and commercial claims.",
+      "lessons": [
+        {
+          "id": "l01-observational-studies-versus-clinical-trials",
+          "title": "Observational Studies Versus Clinical Trials",
+          "summary": "Understand the difference between finding correlations and establishing causation in nutrition."
+        },
+        {
+          "id": "l02-deciphering-nutrition-facts-labels",
+          "title": "Deciphering Nutrition Facts Labels",
+          "summary": "Learn to navigate the standardized information provided on packaged foods to make informed choices."
+        },
+        {
+          "id": "l03-evaluating-supplement-claims-and-safety",
+          "title": "Evaluating Supplement Claims and Safety",
+          "summary": "Explore the regulatory landscape of supplements and how to spot unsupported marketing claims."
+        },
+        {
+          "id": "l04-identifying-bias-in-nutrition-research",
+          "title": "Identifying Bias in Nutrition Research",
+          "summary": "Understand how funding sources and study design can influence the outcomes of nutrition science."
+        },
+        {
+          "id": "l05-understanding-statistical-significance",
+          "title": "Understanding Statistical Significance in Diet",
+          "summary": "Learn what it means for a study result to be significant and how to judge its practical relevance."
+        }
+      ]
+    },
+    {
+      "id": "m11-nutrition-through-the-lifespan",
+      "title": "Nutrition Through the Lifespan",
+      "summary": "Learners will understand how nutritional requirements shift from gestation through older adulthood.",
+      "lessons": [
+        {
+          "id": "l01-nutritional-demands-of-pregnancy",
+          "title": "Nutritional Demands of Pregnancy",
+          "summary": "Understand the increased need for specific nutrients like folate and iron during fetal development."
+        },
+        {
+          "id": "l02-growth-and-development-in-childhood",
+          "title": "Growth and Development in Childhood",
+          "summary": "Explore the nutritional priorities for supporting rapid physical and cognitive growth in youth."
+        },
+        {
+          "id": "l03-physiological-changes-in-older-adults",
+          "title": "Physiological Changes in Older Adults",
+          "summary": "Learn how aging affects nutrient absorption, muscle mass maintenance, and hydration needs."
+        },
+        {
+          "id": "l04-food-access-and-socioeconomic-factors",
+          "title": "Food Access and Socioeconomic Factors",
+          "summary": "Understand how income, geography, and education impact the ability to follow nutritional evidence."
+        },
+        {
+          "id": "l05-public-policy-and-food-environments",
+          "title": "Public Policy and Food Environments",
+          "summary": "Examine how government subsidies and food marketing influence societal eating habits."
+        }
+      ]
+    },
+    {
+      "id": "m12-synthesis-and-future-directions",
+      "title": "Synthesis and Future Directions",
+      "summary": "Learners will integrate the course concepts and identify the current boundaries of nutritional knowledge.",
+      "lessons": [
+        {
+          "id": "l01-integrating-evidence-across-nutrients",
+          "title": "Integrating Evidence Across Nutrients",
+          "summary": "Understand how individual nutrients interact within a whole-diet context."
+        },
+        {
+          "id": "l02-current-areas-of-scientific-disagreement",
+          "title": "Current Areas of Scientific Disagreement",
+          "summary": "Explore topics where the evidence is currently conflicting or insufficient for a consensus."
+        },
+        {
+          "id": "l03-future-of-personalized-nutrition",
+          "title": "The Future of Personalized Nutrition",
+          "summary": "Learn about the emerging field of nutrigenomics and the potential for individualized dietary guidance."
+        },
+        {
+          "id": "l04-sustainable-food-systems-and-health",
+          "title": "Sustainable Food Systems and Health",
+          "summary": "Understand the intersection between human nutritional needs and the environmental impact of food production."
+        },
+        {
+          "id": "l05-applying-nutrition-science-to-life",
+          "title": "Applying Nutrition Science to Life",
+          "summary": "Synthesize the course material into a framework for lifelong critical thinking about food and health."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "ancient-civilizations",
+  "title": "Ancient Civilizations",
+  "tagline": "Mesopotamia, Egypt, Greece, Rome, India and China in depth.",
+  "description": "A survey of the major ancient civilizations, from the first cities to the late Roman world, with attention to how historians and archaeologists know what they know.",
+  "category": "History",
+  "color": "#9a6a1f",
+  "modules": [
+    {
+      "id": "m01-foundations-of-ancient-history",
+      "title": "Foundations of Ancient History",
+      "summary": "Learners will understand the methodologies of archaeology and the transition from nomadic life to the first urban centers.",
+      "lessons": [
+        {
+          "id": "l01-tools-of-the-historian",
+          "title": "The Tools of the Historian",
+          "summary": "Understand how scholars synthesize archaeological evidence, inscriptions, and literary sources to reconstruct the past."
+        },
+        {
+          "id": "l02-methods-of-archaeological-discovery",
+          "title": "Methods of Archaeological Discovery",
+          "summary": "Explore how excavation techniques and material remains reveal the daily lives of ancient peoples."
+        },
+        {
+          "id": "l03-dating-the-ancient-past",
+          "title": "Dating the Ancient Past",
+          "summary": "Learn the difference between absolute and relative dating and the significance of the Neolithic transition."
+        },
+        {
+          "id": "l04-neolithic-revolution",
+          "title": "The Neolithic Revolution",
+          "summary": "Examine how the shift to agriculture and animal domestication enabled the first permanent settlements."
+        },
+        {
+          "id": "l05-rise-of-the-first-cities",
+          "title": "The Rise of the First Cities",
+          "summary": "Analyze the social and economic factors that led to the emergence of complex urban societies."
+        }
+      ]
+    },
+    {
+      "id": "m02-mesopotamia-and-the-fertile-crescent",
+      "title": "Mesopotamia and the Fertile Crescent",
+      "summary": "Learners will understand the development of writing, law, and irrigation in the cradle of civilization.",
+      "lessons": [
+        {
+          "id": "l01-sumerian-city-states-and-cuneiform",
+          "title": "Sumerian City States and Cuneiform",
+          "summary": "Understand the origins of the world's first writing system and the organization of Sumerian society."
+        },
+        {
+          "id": "l02-akkadian-empire",
+          "title": "The Akkadian Empire",
+          "summary": "Examine the rise of Sargon and the creation of the first multi-ethnic territorial state."
+        },
+        {
+          "id": "l03-hammurabi-and-the-babylonian-law",
+          "title": "Hammurabi and the Babylonian Law",
+          "summary": "Analyze the significance of written legal codes in maintaining social order and royal authority."
+        },
+        {
+          "id": "l04-irrigation-and-environmental-management",
+          "title": "Irrigation and Environmental Management",
+          "summary": "Understand how the control of the Tigris and Euphrates rivers shaped Mesopotamian politics."
+        },
+        {
+          "id": "l05-assyrian-military-machine",
+          "title": "The Assyrian Military Machine",
+          "summary": "Explore the administrative and military innovations that allowed the Assyrians to dominate the Near East."
+        }
+      ]
+    },
+    {
+      "id": "m03-gift-of-the-nile",
+      "title": "The Gift of the Nile",
+      "summary": "Learners will understand the unique stability of Egyptian civilization and the role of the pharaoh as a divine ruler.",
+      "lessons": [
+        {
+          "id": "l01-geography-and-the-annual-flood",
+          "title": "Geography and the Annual Flood",
+          "summary": "Understand how the predictable cycles of the Nile River influenced Egyptian worldviews and agriculture."
+        },
+        {
+          "id": "l02-divine-kingship-and-the-pharaoh",
+          "title": "Divine Kingship and the Pharaoh",
+          "summary": "Examine the religious and political role of the pharaoh as the mediator between gods and men."
+        },
+        {
+          "id": "l03-pyramids-of-the-old-kingdom",
+          "title": "Pyramids of the Old Kingdom",
+          "summary": "Analyze the architectural evolution and the massive mobilization of labor required for monumental tombs."
+        },
+        {
+          "id": "l04-religious-life-and-the-afterlife",
+          "title": "Religious Life and the Afterlife",
+          "summary": "Explore the complex rituals of mummification and the Egyptian concept of the soul's journey."
+        },
+        {
+          "id": "l05-imperial-expansion-in-the-new-kingdom",
+          "title": "Imperial Expansion in the New Kingdom",
+          "summary": "Understand the shift toward military conquest and international diplomacy during the era of Ramses and Thutmose."
+        }
+      ]
+    },
+    {
+      "id": "m04-indus-valley-civilization",
+      "title": "The Indus Valley Civilization",
+      "summary": "Learners will understand the sophisticated urban planning and trade networks of the Harappan culture.",
+      "lessons": [
+        {
+          "id": "l01-urban-planning-at-mohenjo-daro",
+          "title": "Urban Planning at Mohenjo Daro",
+          "summary": "Understand the advanced grid systems and sanitation infrastructure of ancient Indus cities."
+        },
+        {
+          "id": "l02-trade-networks-and-economic-life",
+          "title": "Trade Networks and Economic Life",
+          "summary": "Examine the evidence for maritime trade between the Indus Valley and Mesopotamia."
+        },
+        {
+          "id": "l03-mystery-of-the-indus-script",
+          "title": "The Mystery of the Indus Script",
+          "summary": "Analyze the challenges of interpreting an undeciphered writing system and what it suggests about administration."
+        },
+        {
+          "id": "l04-social-structure-and-material-culture",
+          "title": "Social Structure and Material Culture",
+          "summary": "Explore the relative lack of monumental palaces and what it implies about Indus social hierarchy."
+        },
+        {
+          "id": "l05-theories-of-decline-and-disappearance",
+          "title": "Theories of Decline and Disappearance",
+          "summary": "Evaluate the environmental and migratory theories regarding the end of the Indus civilization around 1900 BCE."
+        }
+      ]
+    },
+    {
+      "id": "m05-early-dynastic-china",
+      "title": "Early Dynastic China",
+      "summary": "Learners will understand the foundations of Chinese political philosophy and the significance of bronze technology.",
+      "lessons": [
+        {
+          "id": "l01-yellow-river-settlements",
+          "title": "The Yellow River Settlements",
+          "summary": "Understand the geographic origins of Chinese civilization and the early Erlitou culture."
+        },
+        {
+          "id": "l02-shang-dynasty-and-oracle-bones",
+          "title": "Shang Dynasty and Oracle Bones",
+          "summary": "Examine the use of divination and the earliest forms of Chinese writing on bone and shell."
+        },
+        {
+          "id": "l03-zhou-conquest",
+          "title": "The Zhou Conquest",
+          "summary": "Analyze the transition from the Shang to the Zhou and the establishment of feudal structures."
+        },
+        {
+          "id": "l04-mandate-of-heaven",
+          "title": "The Mandate of Heaven",
+          "summary": "Understand the ideological concept used to justify the rise and fall of Chinese dynasties."
+        },
+        {
+          "id": "l05-bronze-craftsmanship-and-ritual",
+          "title": "Bronze Craftsmanship and Ritual",
+          "summary": "Explore the technical mastery of bronze casting and its importance in ancestral worship."
+        }
+      ]
+    },
+    {
+      "id": "m06-world-of-the-greek-city-states",
+      "title": "The World of the Greek City States",
+      "summary": "Learners will understand the diversity of Greek political systems and the birth of Western philosophy.",
+      "lessons": [
+        {
+          "id": "l01-rise-of-the-polis",
+          "title": "The Rise of the Polis",
+          "summary": "Understand the development of the independent city-state as the primary unit of Greek identity."
+        },
+        {
+          "id": "l02-spartan-society-and-military-discipline",
+          "title": "Spartan Society and Military Discipline",
+          "summary": "Examine the unique social engineering and educational system of the Spartan state."
+        },
+        {
+          "id": "l03-athenian-democracy-and-civic-life",
+          "title": "Athenian Democracy and Civic Life",
+          "summary": "Analyze the institutions of the world's first democracy and the limits of its citizenship."
+        },
+        {
+          "id": "l04-greek-philosophy-and-rational-inquiry",
+          "title": "Greek Philosophy and Rational Inquiry",
+          "summary": "Explore the shift from mythological explanations to the logical investigations of Socrates, Plato, and Aristotle."
+        },
+        {
+          "id": "l05-legacy-of-the-persian-wars",
+          "title": "The Legacy of the Persian Wars",
+          "summary": "Understand how the conflict with Persia forged a sense of Greek unity and led to the Golden Age."
+        }
+      ]
+    },
+    {
+      "id": "m07-persian-empire",
+      "title": "The Persian Empire",
+      "summary": "Learners will understand the administrative innovations and religious tolerance of the Achaemenid Empire.",
+      "lessons": [
+        {
+          "id": "l01-cyrus-the-great-and-achaemenid-origins",
+          "title": "Cyrus the Great and Achaemenid Origins",
+          "summary": "Understand the rise of the Persians and Cyrus's policy of religious and cultural tolerance."
+        },
+        {
+          "id": "l02-satrapy-system-of-administration",
+          "title": "The Satrapy System of Administration",
+          "summary": "Examine how Darius the Great organized a vast empire through provincial governors and standardized taxes."
+        },
+        {
+          "id": "l03-royal-road-and-communication",
+          "title": "The Royal Road and Communication",
+          "summary": "Analyze the infrastructure that allowed for rapid communication and trade across the empire."
+        },
+        {
+          "id": "l04-zoroastrianism-and-persian-religion",
+          "title": "Zoroastrianism and Persian Religion",
+          "summary": "Explore the dualistic faith of the Persians and its influence on later monotheistic religions."
+        },
+        {
+          "id": "l05-persian-contact-with-the-west",
+          "title": "Persian Contact with the West",
+          "summary": "Understand the complex relationship of conflict and cultural exchange between Persia and the Greek world."
+        }
+      ]
+    },
+    {
+      "id": "m08-roman-republic",
+      "title": "The Roman Republic",
+      "summary": "Learners will understand the evolution of Roman governance and the internal tensions caused by rapid expansion.",
+      "lessons": [
+        {
+          "id": "l01-foundations-of-roman-government",
+          "title": "The Foundations of Roman Government",
+          "summary": "Understand the balance of power between the Senate, the consuls, and the popular assemblies."
+        },
+        {
+          "id": "l02-punic-wars-and-expansion",
+          "title": "The Punic Wars and Expansion",
+          "summary": "Examine the struggle with Carthage and how victory transformed Rome into a Mediterranean power."
+        },
+        {
+          "id": "l03-social-conflict-and-the-gracchi",
+          "title": "Social Conflict and the Gracchi",
+          "summary": "Analyze the internal strife between the land-owning elite and the landless plebeians."
+        },
+        {
+          "id": "l04-rise-of-military-strongmen",
+          "title": "The Rise of Military Strongmen",
+          "summary": "Explore how generals like Marius and Sulla shifted soldiers' loyalty from the state to themselves."
+        },
+        {
+          "id": "l05-collapse-of-republican-institutions",
+          "title": "The Collapse of Republican Institutions",
+          "summary": "Understand the final crisis of the Republic leading to the civil wars of Caesar and Pompey."
+        }
+      ]
+    },
+    {
+      "id": "m09-roman-empire",
+      "title": "The Roman Empire",
+      "summary": "Learners will understand the transition to autocratic rule and the daily realities of life under the Pax Romana.",
+      "lessons": [
+        {
+          "id": "l01-augustus-and-the-principate",
+          "title": "Augustus and the Principate",
+          "summary": "Understand how Octavian established the imperial system while maintaining the facade of the Republic."
+        },
+        {
+          "id": "l02-governing-the-provinces-and-romanization",
+          "title": "Governing the Provinces and Romanization",
+          "summary": "Examine how Roman law, language, and architecture spread throughout Europe and the Mediterranean."
+        },
+        {
+          "id": "l03-trade-and-economy-in-the-empire",
+          "title": "Trade and Economy in the Empire",
+          "summary": "Analyze the integration of the Mediterranean economy and the importance of the grain supply."
+        },
+        {
+          "id": "l04-daily-life-in-the-roman-city",
+          "title": "Daily Life in the Roman City",
+          "summary": "Explore the social hierarchy, public entertainment, and living conditions of ordinary Romans."
+        },
+        {
+          "id": "l05-crisis-of-the-third-century",
+          "title": "The Crisis of the Third Century",
+          "summary": "Understand the period of civil war, economic collapse, and plague that nearly destroyed the empire."
+        }
+      ]
+    },
+    {
+      "id": "m10-ancient-india-beyond-the-indus",
+      "title": "Ancient India Beyond the Indus",
+      "summary": "Learners will understand the development of Vedic culture and the unification of India under the Mauryans.",
+      "lessons": [
+        {
+          "id": "l01-vedic-age-and-social-stratification",
+          "title": "The Vedic Age and Social Stratification",
+          "summary": "Understand the origins of the caste system and the religious texts of the Indo-Aryans."
+        },
+        {
+          "id": "l02-rise-of-the-mauryan-empire",
+          "title": "The Rise of the Mauryan Empire",
+          "summary": "Examine the unification of northern India by Chandragupta Maurya following Alexander's departure."
+        },
+        {
+          "id": "l03-ashoka-the-great-and-buddhism",
+          "title": "Ashoka the Great and Buddhism",
+          "summary": "Analyze the reign of Ashoka and his efforts to govern through the principles of non-violence."
+        },
+        {
+          "id": "l04-trade-and-the-silk-road-connections",
+          "title": "Trade and the Silk Road Connections",
+          "summary": "Explore India's role as a hub for trade between the Roman Empire and Han China."
+        },
+        {
+          "id": "l05-golden-age-of-the-gupta",
+          "title": "The Golden Age of the Gupta",
+          "summary": "Understand the flourishing of Sanskrit literature, mathematics, and science in the later ancient period."
+        }
+      ]
+    },
+    {
+      "id": "m11-civilizations-of-the-ancient-americas",
+      "title": "Civilizations of the Ancient Americas",
+      "summary": "Learners will understand the unique cultural and urban developments of the Olmec, Maya, and Andean societies.",
+      "lessons": [
+        {
+          "id": "l01-olmec-mother-culture",
+          "title": "The Olmec Mother Culture",
+          "summary": "Understand the foundational influence of the Olmecs on later Mesoamerican civilizations."
+        },
+        {
+          "id": "l02-mayan-mathematics-and-astronomy",
+          "title": "Mayan Mathematics and Astronomy",
+          "summary": "Examine the sophisticated calendar systems and writing developed in the Mayan city-states."
+        },
+        {
+          "id": "l03-urbanism-at-teotihuacan",
+          "title": "Urbanism at Teotihuacan",
+          "summary": "Analyze the layout and influence of one of the largest pre-Columbian cities in the Americas."
+        },
+        {
+          "id": "l04-chavin-and-early-andean-societies",
+          "title": "Chavin and Early Andean Societies",
+          "summary": "Explore the religious and artistic traditions that emerged in the high Andes of South America."
+        },
+        {
+          "id": "l05-moche-and-nazca-traditions",
+          "title": "The Moche and Nazca Traditions",
+          "summary": "Understand the coastal civilizations of Peru known for their pottery and massive geoglyphs."
+        }
+      ]
+    },
+    {
+      "id": "m12-comparative-history-and-legacy",
+      "title": "Comparative History and Legacy",
+      "summary": "Learners will understand the recurring patterns of state formation and the causes of societal collapse.",
+      "lessons": [
+        {
+          "id": "l01-common-patterns-in-state-formation",
+          "title": "Common Patterns in State Formation",
+          "summary": "Compare how different ancient societies developed centralized power and social hierarchies."
+        },
+        {
+          "id": "l02-role-of-writing-and-literacy",
+          "title": "The Role of Writing and Literacy",
+          "summary": "Analyze how different writing systems served the needs of administration and religion."
+        },
+        {
+          "id": "l03-environmental-factors-in-societal-collapse",
+          "title": "Environmental Factors in Societal Collapse",
+          "summary": "Examine the role of climate change and resource depletion in the fall of ancient civilizations."
+        },
+        {
+          "id": "l04-continuity-and-the-medieval-transition",
+          "title": "Continuity and the Medieval Transition",
+          "summary": "Understand how ancient institutions and ideas survived into the post-classical world."
+        },
+        {
+          "id": "l05-assessing-the-heritage-of-antiquity",
+          "title": "Assessing the Heritage of Antiquity",
+          "summary": "Reflect on how the study of the ancient world continues to shape modern identity and politics."
+        }
+      ]
+    }
+  ]
+}

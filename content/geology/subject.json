@@ -1,0 +1,394 @@
+{
+  "id": "geology",
+  "title": "Geology",
+  "tagline": "Rocks, plate tectonics, deep time and the forces that shape the Earth.",
+  "description": "An introduction to the solid Earth. It covers minerals and rocks, the rock cycle, deep time, plate tectonics, earthquakes and volcanoes, and the surface processes that shape landscapes.",
+  "category": "Natural Sciences",
+  "color": "#7a5230",
+  "modules": [
+    {
+      "id": "m01-earth-as-a-system",
+      "title": "Earth as a System",
+      "summary": "Learners will explore the internal structure of the Earth and how seismic waves reveal the hidden layers of the crust, mantle, and core.",
+      "lessons": [
+        {
+          "id": "l01-layered-planet",
+          "title": "The Layered Planet",
+          "summary": "Understand the distinction between the chemical layers and the mechanical layers that make up our world."
+        },
+        {
+          "id": "l02-probing-the-interior",
+          "title": "Probing the Interior",
+          "summary": "Learn how the speed and path of seismic waves allow scientists to see through the Earth's solid and liquid layers."
+        },
+        {
+          "id": "l03-solid-mantle",
+          "title": "The Solid Mantle",
+          "summary": "Discover the properties of the thickest layer of the Earth and how it flows like a very slow liquid."
+        },
+        {
+          "id": "l04-core-and-magnetism",
+          "title": "The Core and Magnetism",
+          "summary": "Explore the liquid outer core and solid inner core and their roles in generating Earth's protective magnetic field."
+        },
+        {
+          "id": "l05-earth-as-a-heat-engine",
+          "title": "Earth as a Heat Engine",
+          "summary": "Understand how internal heat from the core drives the movement of the planet's surface through convection."
+        }
+      ]
+    },
+    {
+      "id": "m02-minerals",
+      "title": "Minerals",
+      "summary": "Learners will identify the building blocks of rocks by examining crystal structures and the physical properties of common minerals.",
+      "lessons": [
+        {
+          "id": "l01-defining-a-mineral",
+          "title": "Defining a Mineral",
+          "summary": "Learn the five criteria that distinguish a mineral from other substances found in nature."
+        },
+        {
+          "id": "l02-architecture-of-crystals",
+          "title": "The Architecture of Crystals",
+          "summary": "Understand how the internal arrangement of atoms determines the external shape and symmetry of a crystal."
+        },
+        {
+          "id": "l03-physical-identification-properties",
+          "title": "Physical Identification Properties",
+          "summary": "Master the use of hardness, luster, and streak to identify unknown mineral specimens."
+        },
+        {
+          "id": "l04-silicate-family",
+          "title": "The Silicate Family",
+          "summary": "Explore the most common group of minerals that make up the vast majority of the Earth's crust."
+        },
+        {
+          "id": "l05-carbonates-and-ores",
+          "title": "Carbonates and Ores",
+          "summary": "Identify non-silicate minerals that are essential for industrial resources and the carbon cycle."
+        }
+      ]
+    },
+    {
+      "id": "m03-igneous-rocks",
+      "title": "Igneous Rocks",
+      "summary": "Learners will understand how molten rock cools to form igneous textures and how composition determines rock types.",
+      "lessons": [
+        {
+          "id": "l01-magma-and-lava-origins",
+          "title": "Magma and Lava Origins",
+          "summary": "Understand how temperature and pressure changes melt solid rock into liquid magma."
+        },
+        {
+          "id": "l02-intrusive-giants-and-plutons",
+          "title": "Intrusive Giants and Plutons",
+          "summary": "Learn how slow cooling deep underground creates coarse-grained rocks like salt-and-pepper granite."
+        },
+        {
+          "id": "l03-extrusive-rocks-and-glass",
+          "title": "Extrusive Rocks and Glass",
+          "summary": "Discover how rapid cooling at the surface creates fine-grained basalt or smooth volcanic glass."
+        },
+        {
+          "id": "l04-classifying-igneous-compositions",
+          "title": "Classifying Igneous Compositions",
+          "summary": "Distinguish between light-colored felsic rocks and dark, heavy mafic rocks."
+        },
+        {
+          "id": "l05-bowens-reaction-series",
+          "title": "Bowen's Reaction Series",
+          "summary": "Understand the specific order in which minerals crystallize from a cooling body of magma."
+        }
+      ]
+    },
+    {
+      "id": "m04-sedimentary-rocks",
+      "title": "Sedimentary Rocks",
+      "summary": "Learners will discover how the breakdown of existing rocks leads to the formation of sedimentary layers and ancient environments.",
+      "lessons": [
+        {
+          "id": "l01-weathering-and-rock-breakdown",
+          "title": "Weathering and Rock Breakdown",
+          "summary": "Explore the physical and chemical processes that turn solid mountains into sand and clay."
+        },
+        {
+          "id": "l02-transport-and-erosion",
+          "title": "Transport and Erosion",
+          "summary": "Learn how water, wind, and ice move sediment across the landscape to new locations."
+        },
+        {
+          "id": "l03-lithification-and-cementation",
+          "title": "Lithification and Cementation",
+          "summary": "Understand how loose sediment is buried and glued together to form solid rock over millions of years."
+        },
+        {
+          "id": "l04-clastic-and-chemical-rocks",
+          "title": "Clastic and Chemical Rocks",
+          "summary": "Distinguish between rocks made of fragments, like sandstone, and those precipitated from water, like limestone."
+        },
+        {
+          "id": "l05-reading-sedimentary-structures",
+          "title": "Reading Sedimentary Structures",
+          "summary": "Learn to interpret mudcracks and ripples to reconstruct environments from hundreds of millions of years ago."
+        }
+      ]
+    },
+    {
+      "id": "m05-metamorphic-rocks",
+      "title": "Metamorphic Rocks",
+      "summary": "Learners will examine how extreme heat and pressure transform existing rocks into new metamorphic forms within the rock cycle.",
+      "lessons": [
+        {
+          "id": "l01-agents-of-metamorphism",
+          "title": "Agents of Metamorphism",
+          "summary": "Understand how heat, pressure, and chemically active fluids change a rock without melting it."
+        },
+        {
+          "id": "l02-foliation-and-tectonic-pressure",
+          "title": "Foliation and Tectonic Pressure",
+          "summary": "Learn how directed pressure creates the striped or layered appearance found in rocks like slate and schist."
+        },
+        {
+          "id": "l03-contact-metamorphism",
+          "title": "Contact Metamorphism",
+          "summary": "Discover how the intense heat of nearby magma bakes surrounding rocks into non-foliated forms like marble."
+        },
+        {
+          "id": "l04-metamorphic-grade",
+          "title": "Metamorphic Grade",
+          "summary": "Track the intensity of geologic change by identifying index minerals that form at specific temperatures."
+        },
+        {
+          "id": "l05-continuous-rock-cycle",
+          "title": "The Continuous Rock Cycle",
+          "summary": "Synthesize how any rock type can be transformed into any other through geologic processes."
+        }
+      ]
+    },
+    {
+      "id": "m06-deep-time",
+      "title": "Deep Time",
+      "summary": "Learners will master the methods used to determine the relative and absolute ages of Earth's four billion year history.",
+      "lessons": [
+        {
+          "id": "l01-principles-of-relative-dating",
+          "title": "Principles of Relative Dating",
+          "summary": "Use logic to determine the sequence of geologic events by looking at how layers are stacked."
+        },
+        {
+          "id": "l02-unconformities-and-missing-time",
+          "title": "Unconformities and Missing Time",
+          "summary": "Identify the gaps in the rock record where erosion has erased millions of years of history."
+        },
+        {
+          "id": "l03-radiometric-dating",
+          "title": "Radiometric Dating",
+          "summary": "Understand how the steady decay of isotopes provides an absolute clock for the age of the Earth."
+        },
+        {
+          "id": "l04-geologic-time-scale",
+          "title": "The Geologic Time Scale",
+          "summary": "Navigate the major eons and eras that divide the last four billion six hundred million years."
+        },
+        {
+          "id": "l05-fossils-and-biostratigraphy",
+          "title": "Fossils and Biostratigraphy",
+          "summary": "Learn how the succession of ancient life helps geologists correlate rock layers across different continents."
+        }
+      ]
+    },
+    {
+      "id": "m07-plate-tectonics-evidence",
+      "title": "Plate Tectonics Evidence",
+      "summary": "Learners will evaluate the historical and physical evidence that proves the continents are in constant motion.",
+      "lessons": [
+        {
+          "id": "l01-continental-drift",
+          "title": "Continental Drift",
+          "summary": "Examine the early evidence from fossils and mountain ranges that suggested the continents were once joined."
+        },
+        {
+          "id": "l02-mapping-the-ocean-floor",
+          "title": "Mapping the Ocean Floor",
+          "summary": "Discover the mid-ocean ridges and deep trenches that were hidden before the mid-twentieth century."
+        },
+        {
+          "id": "l03-seafloor-spreading",
+          "title": "Seafloor Spreading",
+          "summary": "Understand how new crust is created at ridges and moves outward like a conveyor belt."
+        },
+        {
+          "id": "l04-magnetic-stripes",
+          "title": "Magnetic Stripes",
+          "summary": "Learn how the flipping of Earth's magnetic field is recorded in the rocks of the ocean floor."
+        },
+        {
+          "id": "l05-modern-plate-measurements",
+          "title": "Modern Plate Measurements",
+          "summary": "See how satellite technology confirms that continents move several centimeters every year."
+        }
+      ]
+    },
+    {
+      "id": "m08-plate-boundaries",
+      "title": "Plate Boundaries",
+      "summary": "Learners will analyze the different ways tectonic plates interact to create mountains, ocean basins, and volcanic arcs.",
+      "lessons": [
+        {
+          "id": "l01-divergent-boundaries",
+          "title": "Divergent Boundaries",
+          "summary": "Explore how plates pulling apart create rift valleys and new ocean basins."
+        },
+        {
+          "id": "l02-subduction-and-trenches",
+          "title": "Subduction and Trenches",
+          "summary": "Understand what happens when an oceanic plate dives beneath another plate into the mantle."
+        },
+        {
+          "id": "l03-continental-collisions",
+          "title": "Continental Collisions",
+          "summary": "Learn how the collision of two landmasses creates massive mountain ranges like the Himalayas."
+        },
+        {
+          "id": "l04-transform-faults",
+          "title": "Transform Faults",
+          "summary": "Examine the boundaries where plates slide past each other horizontally, such as the San Andreas Fault."
+        },
+        {
+          "id": "l05-engine-of-motion",
+          "title": "The Engine of Motion",
+          "summary": "Analyze the debate over whether slab pull or ridge push is the primary driver of plate movement."
+        }
+      ]
+    },
+    {
+      "id": "m09-earthquakes",
+      "title": "Earthquakes",
+      "summary": "Learners will investigate the mechanics of faults and how the release of stored energy produces seismic waves.",
+      "lessons": [
+        {
+          "id": "l01-elastic-rebound-theory",
+          "title": "Elastic Rebound Theory",
+          "summary": "Understand how rocks store energy like a rubber band before snapping to cause an earthquake."
+        },
+        {
+          "id": "l02-anatomy-of-a-fault",
+          "title": "Anatomy of a Fault",
+          "summary": "Distinguish between normal, reverse, and strike-slip faults based on their movement."
+        },
+        {
+          "id": "l03-measuring-magnitude",
+          "title": "Measuring Magnitude",
+          "summary": "Learn the difference between the energy released in a quake and the intensity of the shaking felt."
+        },
+        {
+          "id": "l04-earthquake-hazards",
+          "title": "Earthquake Hazards",
+          "summary": "Explore the dangers of ground liquefaction and how buildings can be designed to survive shaking."
+        },
+        {
+          "id": "l05-tsunami-generation",
+          "title": "Tsunami Generation",
+          "summary": "Understand how vertical movement on the seafloor displaces massive amounts of water."
+        }
+      ]
+    },
+    {
+      "id": "m10-volcanoes",
+      "title": "Volcanoes",
+      "summary": "Learners will explore the diverse types of volcanic eruptions and the hazards they pose to human populations.",
+      "lessons": [
+        {
+          "id": "l01-viscosity-and-gas",
+          "title": "Viscosity and Gas",
+          "summary": "Learn why the thickness of magma determines if a volcano will flow peacefully or explode violently."
+        },
+        {
+          "id": "l02-shield-volcanoes",
+          "title": "Shield Volcanoes",
+          "summary": "Explore the broad, gently sloping mountains formed by runny basaltic lava flows."
+        },
+        {
+          "id": "l03-composite-cones",
+          "title": "Composite Cones",
+          "summary": "Understand the dangerous, steep-sided volcanoes that produce ash clouds and pyroclastic flows."
+        },
+        {
+          "id": "l04-calderas-and-supervolcanoes",
+          "title": "Calderas and Supervolcanoes",
+          "summary": "Investigate the massive craters formed when a volcano collapses into its empty magma chamber."
+        },
+        {
+          "id": "l05-volcanic-monitoring",
+          "title": "Volcanic Monitoring",
+          "summary": "Discover the tools geologists use to listen to the movement of magma and predict future eruptions."
+        }
+      ]
+    },
+    {
+      "id": "m11-surface-processes",
+      "title": "Surface Processes",
+      "summary": "Learners will study how water, ice, and wind sculpt the Earth's surface over thousands of years.",
+      "lessons": [
+        {
+          "id": "l01-rivers-and-floodplains",
+          "title": "Rivers and Floodplains",
+          "summary": "Understand how running water carves valleys and deposits fertile soil in flat basins."
+        },
+        {
+          "id": "l02-groundwater-and-aquifers",
+          "title": "Groundwater and Aquifers",
+          "summary": "Explore the hidden world of water stored in rock pores and the formation of limestone caves."
+        },
+        {
+          "id": "l03-glaciers-and-ice-ages",
+          "title": "Glaciers and Ice Ages",
+          "summary": "Learn how massive sheets of ice have reshaped the landscape during the last two million years."
+        },
+        {
+          "id": "l04-wind-and-deserts",
+          "title": "Wind and Deserts",
+          "summary": "Discover how air currents move vast amounts of sand and create unique erosional features."
+        },
+        {
+          "id": "l05-coastal-dynamics",
+          "title": "Coastal Dynamics",
+          "summary": "Examine how waves and tides constantly reshape the boundary between land and sea."
+        }
+      ]
+    },
+    {
+      "id": "m12-capstone",
+      "title": "Capstone",
+      "summary": "Learners will apply their knowledge to interpret complex geologic histories and plan for natural hazards.",
+      "lessons": [
+        {
+          "id": "l01-reading-a-landscape",
+          "title": "Reading a Landscape",
+          "summary": "Synthesize clues from rock types and structures to tell the story of a region's deep past."
+        },
+        {
+          "id": "l02-geologic-mapping",
+          "title": "Geologic Mapping",
+          "summary": "Learn how to visualize three-dimensional rock structures using two-dimensional maps and cross-sections."
+        },
+        {
+          "id": "l03-hazard-planning",
+          "title": "Hazard Planning",
+          "summary": "Understand how geology informs where we build cities to minimize the risk from landslides and floods."
+        },
+        {
+          "id": "l04-geology-and-climate",
+          "title": "Geology and Climate",
+          "summary": "Explore how the long-term carbon cycle in rocks regulates the Earth's temperature over millions of years."
+        },
+        {
+          "id": "l05-future-of-geology",
+          "title": "The Future of Geology",
+          "summary": "Reflect on the remaining mysteries of the deep Earth and the role of geology in a sustainable future."
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md a
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.5.1 (Settings tab, autoplay turns, Study Plan autoplay, banner removed). Repo `main` = 175a52d (PR #8). Website `main` = fa9dbc2e (PR #32) |
+| Live site | batesai.org/subjectmastery: v0.6.0 (adds the Easton voice, 1,027 of 1,032 pages). Repo `main` is the v0.6.0 merge commit. Website pinned to v0.6.0 |
 | Published audio | `subjectmastery-audio`: Hadley 1,032, Trevor 1,032, John 756 (2,820 files, verified) |
 | Catalog | 16 available subjects, 28 planned (`content/catalog.json`, unchanged) |
 | Easton | 1,027 recordings rendered locally, not uploaded. 5 pages failed the audio check. Not in the site build |

@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "koine-greek/m01-alphabet-and-pronunciation/l01-vowel-system-and-diphthongs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 93,
+      "words": 748
+    },
+    "koine-greek/m01-alphabet-and-pronunciation/l02-consonant-groups-and-breathing-marks": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 137,
+      "words": 833
+    },
+    "koine-greek/m01-alphabet-and-pronunciation/l03-syllabification-and-accentuation-basics": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 139,
+      "words": 803
+    },
+    "koine-greek/m01-alphabet-and-pronunciation/l04-standard-transliteration-system": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 17,
+      "words": 791
+    },
+    "koine-greek/m01-alphabet-and-pronunciation/l05-transliterating-essential-biblical": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 25,
+      "words": 832
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

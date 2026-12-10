@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "biblical-hebrew/m01-consonants-and-transliteration/l01-aleph-bet-structure-and-sound-system": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 52,
+      "words": 768
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l02-guttural-consonants": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 88,
+      "words": 842
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l03-begad-kepat-letters-and-dagesh-lene": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 95,
+      "words": 763
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l04-final-form-consonants-and-similar-letters": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 70,
+      "words": 749
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l05-standardized-transliteration-conventions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 13,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 792
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

@@ -1,5 +1,50 @@
 {
-  "lessons": {},
+  "lessons": {
+    "linguistics/m01-what-language-is/l01-design-features-of-language": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 121,
+      "words": 870
+    },
+    "linguistics/m01-what-language-is/l02-language-versus-speech": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 808
+    },
+    "linguistics/m01-what-language-is/l03-descriptive-perspective": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 863
+    },
+    "linguistics/m01-what-language-is/l04-universal-grammar-foundations": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 858
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

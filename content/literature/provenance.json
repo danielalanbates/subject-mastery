@@ -1,5 +1,61 @@
 {
-  "lessons": {},
+  "lessons": {
+    "literature/m01-foundations-of-literary-analysis/l01-defining-literature-and-literary-merit": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 814
+    },
+    "literature/m01-foundations-of-literary-analysis/l02-mechanics-of-genre": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 847
+    },
+    "literature/m01-foundations-of-literary-analysis/l03-voice-and-narrative-perspective": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 13,
+      "words": 727
+    },
+    "literature/m01-foundations-of-literary-analysis/l04-art-of-close-reading": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 771
+    },
+    "literature/m01-foundations-of-literary-analysis/l05-form-and-structure-in-text": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 765
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

@@ -1,5 +1,65 @@
 {
-  "lessons": {},
+  "lessons": {
+    "environmental-science/m01-systems-and-sustainability/l01-defining-environmental-science": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 473,
+      "words": 796
+    },
+    "environmental-science/m01-systems-and-sustainability/l02-systems-thinking-and-feedback-loops": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 688
+    },
+    "environmental-science/m01-systems-and-sustainability/l03-thermodynamics-and-energy-flow": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 121,
+      "words": 714
+    },
+    "environmental-science/m01-systems-and-sustainability/l04-matter-cycling-and-conservation-laws": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 713,
+      "words": 696
+    },
+    "environmental-science/m01-systems-and-sustainability/l05-measuring-the-human-ecological-footprint": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 175,
+      "words": 685
+    }
+  },
   "outline": {
     "date": "2026-12-10",
     "hand_reviewed": false,

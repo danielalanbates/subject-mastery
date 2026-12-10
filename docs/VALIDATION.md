@@ -5,6 +5,31 @@ help@batesai.org · https://batesai.org
 
 The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.2.0.md`.
 
+
+## Release record: v0.5.0, 2026-12-09 (in progress, not yet released)
+
+| Check | Result |
+|---|---|
+| Content | Mathematics grows from 12 to 18 modules (36 new lessons m13–m18). All 36 read in full; 9 corrected (a wrong Ackermann digit count, a De Morgan typo, a Gödel date, a PMOS/NMOS naming error, speakability fixes). Corrections recorded in provenance as AI review, not expert review |
+| Build | `build.py` OK: 16 subjects, 1,032 lessons, 1,032 with Hadley and Trevor audio (574 min for Mathematics). `dist-v050`, 6.4 GB |
+| Recordings | Hadley 1,032 and Trevor 1,032 masters in `$SM_AUDIO_ROOT`. Earlier render of Hadley stopped on a checker bug (zero ordinal, "0th"): fixed with `pipeline/tests/test_asr_check.py`, then resumed. Zero pages failed the audio check in the final runs |
+| Player unit tests | 108 of 108 (`node --test web/tests/*.test.mjs`) |
+| Pipeline tests | 25 of 25 |
+| `tools/verify.sh` | OK; privacy scan 0 findings over 1,220 files |
+| Browser: subject order (new) | 43 of 43, desktop and phone (`e2e_subject_order.py`) |
+| Browser: player | 96 of 96 (`e2e_playwright.py`, fixture) |
+| Browser: voices | 88 of 88 (`e2e_voices.py`, fixture, Chromium at both widths) |
+| Browser: goal | 150 of 150 on the real `dist-v050` build (`e2e_goal.py`) |
+| Browser: Mathematics plan | passes at 1280 and 390. Test updated: Mathematics now has recordings, so the last page is finished by seeking, not by waiting for speech. The old "speech page" case is no longer in the library (every available subject has recordings) |
+| Website | PR danielalanbates/website#29 staged (`scripts/stage_subjectmastery.sh`), website tests 19 of 19. **Not merged.** |
+| Mac app | Version 0.5.0, build 20261209.1934, installed; the previous copy archived to `archive/app-20261209-193504`. The one-time self-test did NOT complete (`app/verify_app.sh --direct` got no result in 120 s). I quit the process I started. Needs a manual `app/verify_app.sh` run |
+
+Not done in this release, and why:
+
+- **Audio upload to `subjectmastery-audio`**: needs a Cloudflare login (`wrangler` is not logged in here). Until it runs, the website PR must not merge.
+- **Easton and Harper**: installed and active in `pipeline/voices.json`, but no library render yet (about 15–20 hours each on this Mac).
+- **Listening test**: still nobody has heard Hadley or Trevor.
+
 ## Validation record: v0.4.0 (16 subjects + always-both player), 2026-12-09 — released
 
 Shipped: PR danielalanbates/website#28 merged (merge commit c69ff83c); live at https://batesai.org/subjectmastery/ with 16 available subjects and 996 lessons. Hadley is the default voice with Trevor second; John remains for the 12 subjects it recorded. Every lesson page shows the player and the text together (Audio/Text tabs removed 2026-12-09).

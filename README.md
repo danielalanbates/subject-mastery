@@ -5,22 +5,26 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.3.0:** 756 available lessons in twelve subjects, every one recorded (about 86 hours). Calculus and Physics are new. The player can now offer **several narration voices per page**: two new high-quality voices, Hadley and Trevor, are being recorded across the whole library and arrive one subject at a time; each of their recordings is heard back by speech recognition, segment by segment, before it is published ([how](docs/VOICE.md)). Every lesson has been read in full by an expert AI reviewer, and every correction was independently re-checked before it was applied. Four more subjects (Statistics, Philosophy, Astronomy, Anatomy & Physiology: 240 lessons) are drafted and expert-reviewed, and will be published once they are narrated.
+**Version 0.5.0:** 1,032 available lessons in 16 subjects, every one recorded in two high-quality voices, Hadley (default) and Trevor (about 97 hours of narration per voice). Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. Any page can be heard in a different voice; the choice is remembered.
 
-| Subject | Available pages | Recorded hours (John) |
+| Subject | Available pages | Recorded hours |
 |---|---:|---:|
-| Economics | 61 | 7.2 |
-| Biology | 61 | 7.4 |
-| World History | 63 | 7.9 |
-| Biblical Studies & Theology | 65 | 7.5 |
-| Mathematics | 66 | 7.4 |
-| Calculus | 59 | 6.9 |
-| Computer Science | 60 | 6.4 |
-| Physics | 58 | 6.5 |
-| Chemistry | 63 | 6.8 |
-| Psychology | 68 | 7.6 |
-| US History | 66 | 7.7 |
-| Church History | 66 | 7.2 |
+| Economics | 61 | 5.9 |
+| Biology | 61 | 6.0 |
+| World History | 63 | 6.5 |
+| Biblical Studies & Theology | 65 | 6.2 |
+| Mathematics | 102 | 9.6 |
+| Calculus | 59 | 5.6 |
+| Statistics | 60 | 5.7 |
+| Computer Science | 60 | 5.2 |
+| Physics | 58 | 5.4 |
+| Chemistry | 63 | 5.5 |
+| Astronomy | 60 | 5.2 |
+| Anatomy & Physiology | 60 | 5.8 |
+| Psychology | 68 | 6.2 |
+| US History | 66 | 6.4 |
+| Philosophy | 60 | 5.5 |
+| Church History | 66 | 6.0 |
 
 Lessons are original AI-assisted texts with review provenance. Further expert corrections are welcome. See [content status](docs/CONTENT_STATUS.md), [expert review](docs/EXPERT_REVIEW.md) and [Mathematics review](docs/MATH_REVIEW.md).
 
@@ -34,10 +38,11 @@ Lessons are original AI-assisted texts with review provenance. Further expert co
 |---|---|
 | Subject knowledge | A persistent subject bar and topic bar grow after each completed or known page. The fill uses the exact fraction, so a single page visibly moves the bar. |
 | Already Known | Skip from the top button, the bottom text button, the mini-player, or the K key. Each skip counts toward knowledge; an undo window protects accidental clicks. |
-| Continuous listening | One Play click starts a lesson. Finishing its audio completes the page and starts the next. Recordings are at most ten minutes at 1x. Device speech times are estimates. |
+| Continuous listening | One Play click starts a lesson. Finishing its audio completes the page and starts the next. Speed runs from 0.75x to 3x. Recordings are at most ten minutes at 1x. Device speech times are estimates. |
 | Choose your narrator | Where more than one voice has read a page, a Voice picker sits in the player. Changing it swaps the recording in place at the same point in the page and remembers the choice. A page your voice has not read yet plays in its default voice and says so. |
 | Search the library | Search titles, topics and summaries across every available subject from any screen. Results show each page's status and length. |
 | Resume or choose any page | Selecting a subject resumes at its first unfinished page; the full topic tree lets you start anywhere. |
+| Subject order | Account settings choose which subjects autoplay and their order. A subject picks up where you left off, and a finished subject carries on into the next one in your order. |
 | Study Plan | Drag subjects or nested topics into blocks on your profile. One block means one next unfinished lesson. Three Biology blocks then one Mathematics block play three consecutive Biology lessons, followed by Mathematics. Touch and keyboard controls are included. |
 | Personal profile | Customize your name, photo/initials/emoji, bio, accent, banner and featured subjects. |
 | Estimated IQ | The requested display starts at 100 and increases with learning. It is explicitly a playful learning score, not a measured or clinical IQ. |

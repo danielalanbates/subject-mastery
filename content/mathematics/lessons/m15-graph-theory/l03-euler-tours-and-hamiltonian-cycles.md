@@ -1,0 +1,25 @@
+# Euler Tours and Hamiltonian Cycles
+
+In the seventeen-thirties, the residents of Königsberg, Prussia, posed a famous puzzle. The city was divided by the Pregel River into four distinct land areas, connected by seven bridges. People wondered whether a stroller could take a walk through the city in such a way as to cross every single bridge exactly once and return to where they started. In 1736, the Swiss mathematician Leonhard Euler proved that no such route exists. In doing so, he did far more than solve a local riddle; he laid the foundation for modern graph theory.
+
+Euler recognized that the physical shapes of the islands and rivers were irrelevant to the problem. All that mattered were the connections. He represented each landmass as a vertex and each bridge as an edge connecting two vertices. In our previous lesson, we explored paths and connectivity. Euler focused on paths that visit every single edge in a graph. Today, we call a path that traverses every edge of a graph exactly once an Euler trail. If that path begins and ends at the same vertex, we call it an Euler tour, or an Euler circuit.
+
+To determine whether a graph contains an Euler tour, Euler developed a remarkably elegant test based on the degree of each vertex, which is the number of edges attached to it. Imagine walking through a graph along an Euler tour. Every time you enter a vertex along one edge, you must leave it along a different, unused edge. This means every visit consumes two edges connected to that vertex: one for arriving and one for departing. Because every edge in the graph must be used exactly once, every vertex must have an even degree.
+
+This insight gives us Euler's celebrated theorem. A connected graph has an Euler tour if and only if every single vertex has an even degree. But what if you want to start at one vertex and end at a different one? In that case, the starting vertex loses one edge when you leave for the first time, and the ending vertex gains one edge when you arrive for the last time. Thus, a connected graph has an Euler trail that is not a closed tour if and only if exactly two vertices have odd degrees, while all other vertices have even degrees.
+
+When Euler analyzed Königsberg, he counted the edges at each of the four vertices. The island in the middle had five bridges leading to it, while the other three landmasses each had three bridges. The degrees of the four vertices were five, three, three, and three. Because all four vertices had odd degrees—far more than the allowed maximum of two odd vertices—Euler proved definitively that crossing every bridge exactly once without repeating any bridge was impossible.
+
+Now, let us change the question slightly. What if, instead of visiting every edge exactly once, we want to visit every vertex exactly once? This shift sounds subtle, but it completely changes the mathematical landscape. A path that visits every vertex in a graph exactly once is called a Hamiltonian path, named after the nineteenth-century Irish mathematician Sir William Rowan Hamilton. If the path returns to its starting vertex, completing a closed loop through every vertex without repeating any except the start and end, it is called a Hamiltonian cycle.
+
+At first glance, finding a Hamiltonian cycle seems almost identical to finding an Euler tour. However, while Euler's problem depends only on counting degrees at individual vertices, Hamiltonian cycles have no such easy local test. A graph can have every vertex with an even degree and still have no Hamiltonian cycle at all. Checking whether a large, arbitrary graph contains a Hamiltonian cycle is one of the classic hard problems in computer science. There is no known quick formula or simple local condition to check.
+
+This difficulty leads directly to one of the most famous challenges in applied mathematics: the Traveling Salesperson Problem. Imagine a salesperson who must visit a set of cities connected by roads, where each road has a specific distance or cost. The goal is to find a Hamiltonian cycle that minimizes the total distance traveled. This problem arises everywhere, from delivery routing to circuit board manufacturing. As we will see, when graphs take on special structures—such as having no cycles at all—our analysis changes once again. Next time, we will examine those minimal, connected graphs known as trees.
+
+## Key ideas
+
+- An Euler tour is a closed walk that traverses every edge of a graph exactly once, which exists in a connected graph if and only if every vertex has an even degree.
+- An Euler trail allows different starting and ending vertices, requiring a connected graph to have exactly two vertices of odd degree.
+- A Hamiltonian cycle visits every vertex of a graph exactly once before returning to the start, focusing on node coverage rather than edge coverage.
+- Determining whether a graph has an Euler tour is computationally simple, whereas finding a Hamiltonian cycle is exceptionally difficult with no simple local parity test.
+- The Traveling Salesperson Problem builds on Hamiltonian cycles by seeking the path of minimum total distance or cost through all vertices.

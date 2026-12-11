@@ -127,7 +127,7 @@ def part_a(browser, base):
     page.goto(base + '#/')
     page.wait_for_selector('.subject-card')
     page.wait_for_timeout(400)
-    check('catalog: 2 available subject cards', page.locator('.subject-card').count() == 2)
+    check('catalog: 2 topic cards (one per category with available subjects)', page.locator('.subject-card').count() == 2)
     check('catalog: 8 planned subjects as chips', page.locator('.soon .chip').count() == 8)
     check('catalog: planned grouped by category', page.locator('.soon-group').count() == 5)
     check('catalog: account control is local-only link', page.locator('.account-local').count() == 1)

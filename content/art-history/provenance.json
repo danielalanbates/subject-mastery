@@ -56,6 +56,276 @@
       "revise": "skipped (review passed)",
       "seconds": 13,
       "words": 694
+    },
+    "art-history/m02-prehistoric-art-and-origins/l01-first-images-in-caves": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 53,
+      "words": 851
+    },
+    "art-history/m02-prehistoric-art-and-origins/l02-portable-sculpture-and-fertility-figures": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 55,
+      "words": 888
+    },
+    "art-history/m02-prehistoric-art-and-origins/l03-megalithic-architecture-and-stonehenge": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 703
+    },
+    "art-history/m02-prehistoric-art-and-origins/l04-interpreting-the-archaeological-record": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 812
+    },
+    "art-history/m03-ancient-egypt-and-mesopotamia/l01-ziggurats-and-mesopotamian-power": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 92,
+      "words": 822
+    },
+    "art-history/m03-ancient-egypt-and-mesopotamia/l02-eternal-egyptian-canon": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 40,
+      "words": 898
+    },
+    "art-history/m03-ancient-egypt-and-mesopotamia/l03-pyramids-and-mortuary-architecture": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 71,
+      "words": 784
+    },
+    "art-history/m03-ancient-egypt-and-mesopotamia/l04-sculpture-of-the-old-kingdom": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 97,
+      "words": 842
+    },
+    "art-history/m03-ancient-egypt-and-mesopotamia/l05-new-kingdom-innovation-and-amarna": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 65,
+      "words": 827
+    },
+    "art-history/m04-greek-art-and-idealism/l01-geometric-and-archaic-foundations": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 122,
+      "words": 808
+    },
+    "art-history/m04-greek-art-and-idealism/l02-classical-revolution-in-sculpture": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 77,
+      "words": 877
+    },
+    "art-history/m04-greek-art-and-idealism/l03-parthenon-and-architectural-orders": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 714,
+      "words": 725
+    },
+    "art-history/m04-greek-art-and-idealism/l04-high-classical-proportion": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 88,
+      "words": 840
+    },
+    "art-history/m04-greek-art-and-idealism/l05-hellenistic-emotion-and-drama": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 70,
+      "words": 870
+    },
+    "art-history/m05-roman-art-and-engineering/l01-roman-portraiture-and-verism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 781
+    },
+    "art-history/m05-roman-art-and-engineering/l02-engineering-the-roman-arch": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 377,
+      "words": 898
+    },
+    "art-history/m05-roman-art-and-engineering/l03-pantheon-and-the-dome": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 760
+    },
+    "art-history/m05-roman-art-and-engineering/l04-narrative-relief-and-propaganda": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 849
+    },
+    "art-history/m05-roman-art-and-engineering/l05-domestic-life-and-pompeian-murals": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 842
+    },
+    "art-history/m06-byzantine-and-medieval-art/l01-early-christian-symbolism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 105,
+      "words": 809
+    },
+    "art-history/m06-byzantine-and-medieval-art/l02-byzantine-icons-and-mosaics": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 118,
+      "words": 894
+    },
+    "art-history/m06-byzantine-and-medieval-art/l03-romanesque-pilgrimage-and-portals": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 111,
+      "words": 900
+    },
+    "art-history/m06-byzantine-and-medieval-art/l04-gothic-cathedrals-and-light": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 66,
+      "words": 752
+    },
+    "art-history/m06-byzantine-and-medieval-art/l05-art-of-manuscript-illumination": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 239,
+      "words": 811
     }
   },
   "outline": {

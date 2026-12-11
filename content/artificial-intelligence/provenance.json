@@ -56,6 +56,287 @@
       "revise": "skipped (review passed)",
       "seconds": 640,
       "words": 827
+    },
+    "artificial-intelligence/m02-search-and-problem-solving/l01-mapping-problems-as-state-spaces": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 934
+    },
+    "artificial-intelligence/m02-search-and-problem-solving/l02-uninformed-search-strategies": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 773
+    },
+    "artificial-intelligence/m02-search-and-problem-solving/l03-heuristics-and-informed-search": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 101,
+      "words": 726
+    },
+    "artificial-intelligence/m02-search-and-problem-solving/l04-logic-of-a-star": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 885
+    },
+    "artificial-intelligence/m02-search-and-problem-solving/l05-game-trees-and-minimax-strategy": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 60,
+      "words": 793
+    },
+    "artificial-intelligence/m03-knowledge-and-reasoning/l01-representing-knowledge-with-symbols": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 882
+    },
+    "artificial-intelligence/m03-knowledge-and-reasoning/l02-rule-based-expert-systems": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 819
+    },
+    "artificial-intelligence/m03-knowledge-and-reasoning/l03-inference-and-logical-deduction": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 829
+    },
+    "artificial-intelligence/m03-knowledge-and-reasoning/l04-reasoning-under-uncertainty": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 833
+    },
+    "artificial-intelligence/m03-knowledge-and-reasoning/l05-probability-and-bayesian-thinking": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 755
+    },
+    "artificial-intelligence/m04-foundations-of-machine-learning/l01-learning-from-labeled-data": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 32,
+      "words": 917
+    },
+    "artificial-intelligence/m04-foundations-of-machine-learning/l02-finding-patterns-without-labels": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 80,
+      "words": 782
+    },
+    "artificial-intelligence/m04-foundations-of-machine-learning/l03-learning-through-trial-and-error": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 50,
+      "words": 854
+    },
+    "artificial-intelligence/m04-foundations-of-machine-learning/l04-training-and-testing-data-splits": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 86,
+      "words": 922
+    },
+    "artificial-intelligence/m04-foundations-of-machine-learning/l05-problem-of-overfitting": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 48,
+      "words": 862
+    },
+    "artificial-intelligence/m05-linear-models-and-optimization/l01-fitting-lines-to-data-points": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 80,
+      "words": 845
+    },
+    "artificial-intelligence/m05-linear-models-and-optimization/l02-measuring-error-with-loss-functions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 81,
+      "words": 810
+    },
+    "artificial-intelligence/m05-linear-models-and-optimization/l03-mechanics-of-gradient-descent": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 833
+    },
+    "artificial-intelligence/m05-linear-models-and-optimization/l04-adjusting-parameters-for-better-fit": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 49,
+      "words": 828
+    },
+    "artificial-intelligence/m05-linear-models-and-optimization/l05-scaling-optimization-for-complex-tasks": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 707
+    },
+    "artificial-intelligence/m06-artificial-neural-networks/l01-mathematical-model-of-neurons": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 4,
+      "words": 857
+    },
+    "artificial-intelligence/m06-artificial-neural-networks/l02-layers-and-network-architecture": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 4,
+      "words": 817
+    },
+    "artificial-intelligence/m06-artificial-neural-networks/l03-activation-functions-and-non-linearity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 897
+    },
+    "artificial-intelligence/m06-artificial-neural-networks/l04-intuition-of-backpropagation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 879
+    },
+    "artificial-intelligence/m06-artificial-neural-networks/l05-training-deep-neural-networks": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 889
     }
   },
   "outline": {

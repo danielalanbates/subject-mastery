@@ -1,0 +1,24 @@
+# Essential Elements of a Contract
+
+Imagine you walk into a coffee shop and order a latte. You pay five dollars, and the barista hands you the drink. In that brief exchange, you have just participated in a legal contract. It seems simple, but beneath that transaction lies a complex framework of rules designed to ensure that when we make promises, we can rely on them. In our previous discussion, we looked at how judges interpret past cases to settle disputes. Now, we shift our focus to the rules that govern how those disputes arise in the first place: the law of contracts.
+
+At its core, a contract is a legally enforceable promise. It is the primary tool that keeps our economy and society functioning because it allows people to trade goods and services with the confidence that the law will back them up. While legal systems vary across the globe—and even from state to state within the United States—the fundamental requirements for a contract remain remarkably consistent. To move from a casual social agreement to a binding legal obligation, the law requires specific elements to be present.
+
+The first of these is mutual assent. This is often described as a meeting of the minds. It means that both parties have reached a genuine understanding of what they are agreeing to. If you think you are buying a car, but the seller thinks they are merely leasing it to you for a weekend, there is no true meeting of the minds. Without this shared understanding, the law generally refuses to enforce the agreement because one party did not truly consent to the same terms as the other.
+
+Mutual assent is usually demonstrated through a clear process of offer and acceptance. One party proposes a deal, and the other party agrees to it. However, this assent must be objective. Courts do not typically look into your private thoughts to see if you really wanted to enter the contract. Instead, they look at your outward actions. If a reasonable person observing your behavior would conclude that you intended to be bound by the agreement, the law will treat it as a valid contract, regardless of your secret reservations.
+
+Beyond mutual assent, the agreement must be legally enforceable. Not every promise is a contract. If you promise your friend you will help them move house on Saturday, but you decide to stay in bed instead, your friend cannot sue you for breach of contract. This is because the law distinguishes between social promises and legal obligations. For an agreement to be enforceable, there must be a clear intent to create a legal relationship. The law avoids policing every minor social interaction, reserving its power for agreements where the parties clearly intended to alter their legal positions.
+
+Let us look at a practical example. Imagine a homeowner hires a contractor to renovate a kitchen. They discuss the price, the specific materials, and the timeline for completion. Both parties sign a document outlining these details. Here, we see clear mutual assent: the contractor offers to do the work for a set price, and the homeowner accepts those terms. We also see the intent to be legally bound. Because these elements are present, the law will step in if one party fails to perform. If the contractor takes the money and never shows up, the homeowner has a valid claim for a remedy.
+
+It is important to note that the law of contracts is largely a creature of state law in the United States. While the principles are similar across the country, specific rules regarding what constitutes a valid agreement can shift depending on the jurisdiction. Some states might have unique requirements for certain types of contracts, such as those involving real estate or long-term employment. Despite these local variations, the bedrock principles of mutual assent and enforceability serve as the foundation for almost every commercial transaction you will encounter.
+
+As we move forward, we will dissect the specific mechanics of how these agreements begin. Specifically, we will look closely at the precise requirements for crafting a valid offer and the corresponding rules for providing a valid acceptance to ensure that your agreements are legally sound.
+
+## Key ideas
+
+- A contract is defined as a legally enforceable promise that allows individuals and businesses to rely on the commitments of others.
+- Mutual assent, often called a meeting of the minds, is the requirement that both parties agree to the same terms based on their outward, objective actions.
+- Courts use an objective standard to judge whether a contract exists, focusing on how a reasonable person would interpret the behavior of the parties involved.
+- Not all promises are legally binding, as the law distinguishes between casual social commitments and agreements where the parties clearly intend to create a legal relationship.

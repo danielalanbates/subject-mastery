@@ -1,0 +1,24 @@
+# Invention And Finding Ideas
+
+Imagine you are sitting at a blank desk with a blinking cursor on your screen. You have a deadline, and you have a topic, but your mind feels like a radio tuned only to static. This is the writer’s most common hurdle: the blank page. In our last lesson, we focused on spotting logical fallacies, which is a vital skill for evaluating arguments. But before you can evaluate an argument, you have to build one. This process of discovery is the first of the five canons of rhetoric, known as invention. In Latin, this is called inventio, which literally means to find or to come upon.
+
+Invention is not about waiting for a lightning bolt of inspiration. It is a systematic inquiry—a set of tools you use to dig into a subject until you find something worth saying. Think of it like mining. You do not just stare at the ground and hope for gold; you use specific, proven techniques to excavate the earth. By using these tools, you transform a vague topic into a structured argument, ensuring you have enough substance to support your claims before you ever write a single full sentence.
+
+One of the most effective methods for invention is the system of topoi, or common places. These are essentially lenses you apply to your topic to see it from different angles. For instance, you might look at a topic through the lens of cause and effect. If you are writing about the rise of remote work, you would ask: what caused this shift, and what are the long-term effects on office culture? By asking these questions, you move beyond surface-level observations. You start to see the connections that make for a compelling, logical argument.
+
+Another classic tool is the method of comparison. You compare your subject to something else to highlight its nature. If you are arguing for the importance of funding public parks, you might compare a city with green space to a city without it. You can also use the tool of definition. Ask yourself what your subject is, what it is not, and what it belongs to. If you are writing about digital privacy, define what that means in a modern context. Is it the right to be anonymous, or is it the right to control your own data? Defining your terms early prevents confusion and gives your argument a solid foundation.
+
+Let’s apply this to a concrete example. Suppose your topic is the implementation of a four-day workweek. If you use the lens of feasibility, you might ask: what are the logistical challenges for a hospital versus a software company? By testing your topic against this question, you quickly realize your argument needs to account for different industries. If you use the lens of value, you ask: does this improve human well-being or just corporate efficiency? Suddenly, you have multiple pathways for your argument. You are no longer staring at a blank screen; you are choosing which of these rich insights you want to develop first.
+
+It is important to remember that invention is not a linear process. You might start by brainstorming and realize your initial premise is weak, leading you to redefine your scope entirely. This is perfectly normal. Some people prefer to use mind maps, drawing lines between concepts to see where they intersect. Others prefer asking the classic journalistic questions: who, what, where, when, why, and how. The specific tool matters less than the act of questioning itself. The goal is to move from a topic that is too broad to handle, to a specific angle that you can defend with evidence.
+
+As you practice invention, you will find that it also helps you establish your ethos. When you have thoroughly investigated a topic, your writing reflects a depth of knowledge that readers naturally trust. You aren't just repeating common opinions; you are presenting a view that has been tested by your own inquiry. This preparation makes the subsequent stages of writing much smoother, because you aren't trying to figure out what you think while you are also trying to figure out how to arrange your points.
+
+Once you have gathered your raw materials and identified your primary claims, you have to decide how to organize them for the greatest impact. You have found your ideas, but now you must determine the most logical and persuasive way to present them to your audience. This brings us to the next canon of rhetoric, which is the study of how to arrange your thoughts into a coherent and effective structure.
+
+## Key ideas
+
+- Invention is the systematic process of discovering arguments and ideas rather than waiting for spontaneous inspiration.
+- Using topoi, or common places like cause and effect or comparison, helps writers view their topic from multiple angles.
+- The goal of invention is to move from a broad, unmanageable topic to a specific, defensible claim.
+- Thorough invention improves a writer's ethos by demonstrating a deep and thoughtful engagement with the subject matter.

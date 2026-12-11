@@ -1,0 +1,21 @@
+# Second Declension Masculine and Neuter Nouns
+
+Imagine looking at a toolbox where every single tool has a small colored tag telling you whether it is meant for turning, cutting, or measuring. In Koine Greek, noun endings act very much like those tags. They tell you immediately what job a word is doing inside a sentence. In our last lesson, we looked at how the definite article system pairs with these noun endings to signal gender, number, and case. Now, we are ready to open up the first major group of those tools by examining second declension masculine and neuter nouns in detail.
+
+Every noun in the second declension shares a common set of base structural patterns, but gender splits the path into two distinct streams. Think of masculine and neuter nouns as sharing the same neighborhood of endings, while keeping separate houses. The most common word for a human being or a person in Greek, anthropos, is a classic second declension masculine noun. Its lexical form ends in the letters o-s, which immediately tips us off to its gender and declension family. When we decline anthropos across the cases we learned previously, the endings modify that core base.
+
+Let us trace the masculine singular path using anthropos. In the nominative case, serving as the subject, it ends in o-s. In the genitive case, showing possession or source, it shifts to end in o-u, spelled with an omicron and an upsilon. For the dative case, indicating the indirect object or location, the ending becomes o-i, with an iota subscript beneath the omega if we were writing it traditionally, but spelled out as o-i in our transliteration. The accusative case, marking the direct object, ends in o-n, with an omicron and a nu.
+
+Now, let us look at how neuter nouns operate within this same second declension framework. A classic example is the word for gift, doron. Neuter nouns follow a special rule that you will find consistent across the entire Greek language. Their nominative and accusative forms are always identical. For doron, both the subject form and the direct object form end in o-n. Furthermore, whenever a neuter noun is plural in the nominative or accusative case, its ending is a short alpha. This means the plural subjects and direct objects of doron will both end in a.
+
+Let us put both genders side by side in the plural to see how they diverge. For our masculine noun anthropos, the nominative plural ending is o-i, written with an omicron and an iota, matching the masculine plural definite article. Its genitive plural is on, with a long omega and a nu, carrying a persistent accent that marks second declension nouns in this case. Its dative plural uses o-i-s, and its accusative plural uses o-u-s, with an omicron, upsilon, and sigma. For our neuter noun doron, the plural genitive also ends in on, and the dative plural ends in o-i-s, meaning the genitive and dative plural endings are identical across both masculine and neuter genders.
+
+As you practice reading and parsing these forms, remember that the accent marks you encounter on second declension nouns generally try to stay as close to the root as the syllable rules allow. This is called persistent accentuation. When the final vowel of an ending is short, like the iota in the dative plural or the omicron-sigma in the nominative singular, an acute accent on the penult can remain right where it is. When the final vowel is long, like the omega-nu in the genitive plural, that acute accent must shift to the final syllable.
+
+Understanding these patterns gives you the power to look at a sentence, spot a second declension ending, and instantly know whether a masculine word is acting as a subject or a neuter word is acting as a direct object. In our next lesson, we will cross over into the first declension to explore how feminine nouns manage their own unique set of case endings.
+
+## Key ideas
+- Second declension nouns are divided primarily into masculine and neuter genders while sharing several overlapping case endings.
+- Masculine second declension singular nouns typically feature nominative endings in o-s and genitive endings in o-u.
+- Neuter second declension nouns follow the universal Greek rule where nominative and accusative forms are identical.
+- Neuter plural nominative and accusative forms consistently end in a short alpha.

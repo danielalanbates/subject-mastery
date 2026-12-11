@@ -1,0 +1,24 @@
+# First and Second Declension Adjectives
+
+Imagine you are looking at a painting of a garden. If you describe it, you might call the roses red, the grass green, or the fountain large. In English, the word red stays the same whether it describes a rose, a fountain, or a path. Latin, however, works differently. Adjectives must change their form to match the noun they describe. This process of agreement is essential for clarity, and it brings us to the study of first and second declension adjectives.
+
+We are now expanding our focus to adjectives that borrow their endings from the nouns we already know. These are called three-termination adjectives because they provide three different forms to accommodate the three genders: masculine, feminine, and neuter. When you encounter these in a dictionary, you will see three forms listed, such as bonus, bona, bonum, meaning good.
+
+The first form, bonus, is the masculine nominative singular. It follows the second declension masculine pattern, ending in -us. The second form, bona, is the feminine nominative singular. It follows the first declension pattern, ending in -a. Finally, the third form, bonum, is the neuter nominative singular, which follows the second declension neuter pattern, ending in -um. By using these three forms, the adjective can wrap itself around any noun of the first or second declension, ensuring that the gender of the adjective matches the gender of the noun.
+
+Let us look at a concrete example. Suppose we want to say the good friend. If we choose the masculine noun amicus, we must use the masculine form of our adjective. We write bonus amicus. If we change the noun to the feminine amica, meaning female friend, the adjective must change its shape to match. We then write bona amica. If we speak of a gift, which is the neuter noun donum, we use the neuter adjective form to produce bonum donum. The adjective acts like a chameleon, shifting its ending to mirror the noun it modifies.
+
+This system provides a vital roadmap for the reader. Because Latin word order is flexible, you might find an adjective separated from its noun by several other words. If you see the word bona and the word amicus in the same sentence, you know immediately that bona cannot be describing amicus, because their endings do not match. The endings tell you which words belong together, acting as a grammatical glue that holds the sentence structure in place regardless of where the words are positioned.
+
+When you are parsing these, keep in mind that the adjective must also match the noun in number. If you are talking about many friends, you would use the plural form of the noun and the plural form of the adjective. For masculine nouns, the plural nominative ends in -i. Therefore, the good friends becomes boni amici. For feminine nouns, the plural nominative ends in -ae. So, the good female friends becomes bonae amicae. For neuter nouns, the plural nominative ends in -a, leading us to bona dona, or good gifts.
+
+It is helpful to think of these adjectives as having two distinct components. There is the base, which carries the meaning, and the ending, which carries the grammatical information. The base for our example, bon-, remains constant. The endings, like -us, -a, or -um, are the same ones you have already memorized for nouns. Once you recognize that the adjective is simply wearing the clothing of the declension to which the noun belongs, the task becomes much more intuitive. You are not learning entirely new systems, but rather applying the noun patterns you already know to a new category of words.
+
+As you practice, try reading aloud phrases like clarus poeta, meaning the famous poet, or magnum oppidum, meaning the large town. Notice how the sound of the ending creates a rhythmic connection between the noun and its modifier. This consistency in sound and structure is the hallmark of the Latin language. By mastering these three-termination adjectives, you are building the foundation for understanding how complex descriptions are constructed in classical literature. Once you feel comfortable identifying how these adjectives align with their nouns in the nominative case, you will be ready to explore the broader rules that govern how gender, number, and case must align across every part of a sentence.
+
+## Key ideas
+
+- Three-termination adjectives provide distinct forms for masculine, feminine, and neuter genders to match the nouns they modify.
+- These adjectives use first declension endings for feminine nouns and second declension endings for masculine and neuter nouns.
+- Adjective agreement is mandatory in Latin, requiring the adjective to match the noun in gender, number, and case.
+- Because adjectives mirror the endings of their nouns, these forms act as markers that clarify which words belong together in a sentence regardless of word order.

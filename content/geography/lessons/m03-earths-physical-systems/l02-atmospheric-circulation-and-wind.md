@@ -1,0 +1,25 @@
+# Atmospheric Circulation and Wind
+
+Imagine standing on a beach on a summer afternoon. You feel a cool, steady breeze blowing off the water toward the land. At midnight, the breeze reverses, blowing from the land back out to sea. These local breezes are small-scale expressions of a massive, planetary engine. While our last lesson focused on how solar radiation hits the Earth, this lesson explores how the atmosphere acts as a giant heat-distribution system, moving energy from the scorching equator toward the freezing poles.
+
+The fundamental driver of this movement is the relationship between temperature, density, and pressure. Warm air is less dense than cold air, so it rises. When it rises, it leaves behind an area of low surface pressure. Conversely, cold air is dense and heavy; it sinks, creating an area of high surface pressure. Because nature seeks equilibrium, air naturally flows from areas of high pressure to areas of low pressure. This movement is what we feel as wind. On a global scale, this creates a series of predictable belts of pressure and wind that wrap around the planet.
+
+The sun’s intensity is strongest at the equator, but the precise location of this peak heating migrates throughout the year as the Earth tilts. This intense heating warms the surface air, causing it to rise high into the atmosphere. This equatorial region of low pressure is known as the Intertropical Convergence Zone. As this air ascends, it cools and spreads out toward the north and south. By the time this air reaches about thirty degrees latitude, it has cooled sufficiently to sink back down toward the surface. This sinking air creates a belt of high pressure known as the subtropical highs, or horse latitudes.
+
+This circulation loop is known as a Hadley Cell. It is the primary mechanism for moving heat away from the tropics. The surface winds created by the return flow from the subtropical high-pressure belt toward the equatorial Intertropical Convergence Zone are called the trade winds. Sailors for centuries relied on these steady, predictable currents to cross the Atlantic and Pacific oceans. Because of the Earth’s rotation, these winds do not blow in a straight line. They are deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, a phenomenon known as the Coriolis effect.
+
+Beyond the Hadley Cells, the atmosphere organizes itself into additional circulation loops. Between thirty and sixty degrees latitude, we find the Ferrel Cells. In this zone, the sinking air from the subtropical highs splits. Some air moves back toward the equator to feed the trade winds, while other air moves toward the poles at the surface. These poleward-moving surface winds are the westerlies, which blow from the west toward the east. This is why weather systems in the United States and Europe typically move from west to east across the continent.
+
+Finally, at the poles, we find the Polar Cells. Here, extremely cold, dense air sinks to form polar high-pressure areas. This air flows toward the lower latitudes, meeting the warmer westerlies near sixty degrees latitude. This boundary, where cold polar air meets warmer tropical air, is known as the polar front. It is a region of high instability and frequent storms. The interaction between these different cells dictates the global distribution of climates, turning some regions into lush rainforests and others into vast, arid deserts.
+
+These global pressure belts are not perfectly static rings. They shift north and south with the changing seasons, following the path of the sun. When the Northern Hemisphere tilts toward the sun in July, the entire system of belts migrates northward. In January, it shifts southward. This seasonal migration explains why some regions experience distinct wet and dry seasons. The atmosphere is constantly adjusting, seeking to balance the energy budget of the planet through this rhythmic dance of rising and sinking air.
+
+Understanding how these invisible currents of air redistribute heat is essential, but the atmosphere does not work alone. The oceans also play a massive role in moving heat across the globe, acting as a secondary, slower-moving conveyor belt that interacts intimately with the winds we have just explored.
+
+## Key ideas
+
+- Atmospheric circulation is driven by the uneven heating of the Earth, which creates pressure differences that force air to move from high-pressure zones to low-pressure zones.
+- The Intertropical Convergence Zone, the subtropical high-pressure belts, and the polar highs form the primary pressure systems that define global wind patterns.
+- The Coriolis effect, caused by the rotation of the planet, deflects global winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.
+- Global circulation is organized into three primary cells in each hemisphere—the Hadley, Ferrel, and Polar cells—which collectively transport heat from the equator toward the poles.
+- The seasonal migration of global pressure belts significantly influences regional climate variations and the timing of wet and dry seasons.

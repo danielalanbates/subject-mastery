@@ -1,0 +1,27 @@
+# Learning from Labeled Data
+
+Imagine you are teaching a child to identify different kinds of fruit. You do not explain the complex geometry of an apple or the cellular structure of a banana. Instead, you hold up an apple and say the word "apple." Then, you hold up a banana and say "banana." After doing this dozens of times with various examples, the child begins to grasp the underlying patterns. Eventually, when you show them a piece of fruit they have never seen before, they can correctly name it. This is essentially how supervised learning functions in artificial intelligence.
+
+In our previous lesson, we explored probability and Bayesian thinking, which gave us a framework for reasoning under uncertainty. That was about calculating the likelihood of outcomes based on existing information. Now, we shift our focus to machine learning, where the goal is to build systems that improve their performance through experience. The most common way to do this is through supervised learning, which relies on a foundation of labeled data.
+
+In this context, a label is simply the answer key provided by a human. If we want a machine to recognize photos of cats, we provide it with thousands of images, each accompanied by a tag that says "cat" or "not cat." This collection of input data—the images—and the corresponding output labels—the tags—is known as our training set. The machine’s job is to find a mathematical mapping that connects the input to the correct output. It is searching for the rules that define the difference between a cat and, say, a dog or a toaster.
+
+Supervised learning tasks generally fall into one of two categories: classification or regression. Classification is the process of predicting discrete categories, such as identifying if an image contains a cat or a dog. Regression, by contrast, involves predicting continuous values, such as estimating the exact market price of a house. In both cases, the machine learns by adjusting its internal parameters to map inputs to the desired outputs.
+
+Think of this mapping as a function. A function is a rule that takes an input and produces an output. In the early days of artificial intelligence, programmers had to write these rules by hand, explicitly telling the computer that a cat has whiskers or pointed ears. But hand-coded rules are fragile; they break the moment a cat is photographed from a strange angle or in dim lighting. Supervised learning changes this. Instead of us writing the rules, we show the machine the inputs and the outputs, and the machine discovers the patterns itself.
+
+Consider a simple example. Imagine we want to predict the price of a house based on its square footage. This is a regression task. We gather data on one hundred houses, recording the square footage for each and the final sale price. The square footage is our input, and the price is our label. We feed this into our model, which starts with a random guess about the relationship between size and price. The model then looks at the actual data and realizes its guess is off. It adjusts its internal logic to reduce the gap between its prediction and the actual sale price. It repeats this process over and over until it finds a pattern that fits the data well.
+
+The model does not understand what a house is, nor does it grasp the concept of money. It is simply performing a complex optimization task. It is trying to minimize the error between its prediction and the label provided by the human. By processing enough examples, the model develops a predictive capability that allows it to estimate the price of a house it has never seen before, provided the house is somewhat similar to the ones in our training set.
+
+This process is the backbone of many modern technologies. It is used in spam filters that learn to distinguish between legitimate emails and junk mail, and in medical diagnostic tools that identify patterns in scans to flag potential diseases. In every case, the success of the model depends entirely on the quality and the quantity of the labeled data. If the labels are inaccurate or if the data fails to represent the real world, the model will learn the wrong lessons.
+
+Supervised learning is powerful, but it is also labor-intensive. Labeling thousands or millions of data points requires significant human effort. This leads us to a critical question: what happens when we do not have an answer key? What if we have vast amounts of data but no humans to label it for us? We must look for ways to extract meaning from raw information without that external guide. In our next lesson, we will step away from labels and explore the fascinating world of finding patterns in data on our own.
+
+## Key ideas
+
+- Supervised learning is a machine learning paradigm where models learn to map inputs to specific outputs by training on a dataset that includes correct answers or labels.
+- The field is divided into classification, which predicts discrete categories, and regression, which predicts continuous numerical values.
+- The training process involves the model adjusting its internal parameters to minimize the difference between its predictions and the actual labels provided in the training data.
+- Rather than relying on human-written rules, supervised learning allows machines to discover the underlying patterns and relationships within data automatically.
+- The performance and reliability of a supervised model are heavily dependent on the quality, accuracy, and representativeness of the labeled training data.

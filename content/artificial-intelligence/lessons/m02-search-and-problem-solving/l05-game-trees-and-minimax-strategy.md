@@ -1,0 +1,24 @@
+# Game Trees and Minimax Strategy
+
+Imagine sitting across a wooden board, studying a game of Tic-Tac-Toe. You are trying to decide your next move. You do not just look at the board as it is right now. Your mind leaps forward. If you place your mark in the top-right corner, your opponent might block you in the center, leaving you with only one viable counter-move. Human players naturally reason this way, projecting futures and weighing consequences. In our last lesson, we saw how A-Star search helps a single agent navigate a static map efficiently. But what happens when the environment is no longer static, and an intelligent, reactive adversary is actively trying to defeat you?
+
+To solve this, artificial intelligence relies on a framework called game trees. A game tree is a model of all possible choices and counter-choices in a turn-based, two-player game. Think of it as an expanding inverted structure. The root at the top represents the current board state. Branching down from it is every possible move you can legally make. Branching down from those is every possible response your opponent can make, and so on, cascading downward until the game reaches an end state like a win, a loss, or a draw.
+
+In a game tree, your interests and your opponent's interests are directly opposed. You want to maximize your chances of winning, while your opponent wants to minimize them. This fundamental tug-of-war is managed by a foundational algorithm known as minimax. The minimax strategy works by evaluating the very bottom leaves of the tree first, where the game is already over. It then works its way backward up to the present moment, alternating perspectives at each level of the tree.
+
+Let us walk through a simplified example. Imagine a tiny game tree where you have two choices for your opening move. Choice A leads down a path where, after your opponent responds, you win the game, giving that outcome a high positive score. Choice B leads down a path where your opponent can force a loss for you, giving that outcome a negative score. Because you are the maximizing player, you look at the choices available to you and pick the one with the higher value.
+
+However, your opponent is a minimizing player. At their turn in the tree, they will deliberately choose the move that awards you the lowest possible score. Therefore, when you look ahead, you must assume your opponent will always play their absolute best counter-move. You evaluate your own options by anticipating their strategy. You calculate what they will do to counter your progress, and you choose the path where their best response still leaves you in the strongest possible position.
+
+This creates a recursive logic that can look deeply into the future. For a trivial game like Tic-Tac-Toe, the game tree is small enough that a computer can easily explore every single branch to the end, guaranteeing it will never lose. But as games grow more complex, the number of potential board states explodes exponentially. Checkers, chess, and Go feature state spaces so vast that exploring every branch to the end is physically impossible, even for the fastest modern supercomputers.
+
+To make minimax practical in complex games, computer scientists pair it with an optimization technique called alpha-beta pruning. Alpha-beta pruning skips looking down branches that mathematical reasoning proves cannot possibly influence the final decision. By tracking two threshold values representing the best choices found so far, the algorithm safely discards useless subsets of the game tree without altering the final mathematical choice.
+
+Even with pruning, games like chess remain too vast to solve completely to the end. Therefore, practical AI systems combine minimax and alpha-beta pruning with evaluation heuristics. Instead of searching all the way to the final checkmate, the computer stops searching after a fixed number of moves and uses a scoring function to estimate how favorable a mid-game board position is. It might count material advantages, like pieces remaining on the board, or positional strengths, like central control. By cutting off the search early and guessing the value of the frontier, the machine can make remarkably sophisticated decisions in real time.
+
+## Key ideas
+- Game trees map out all possible future moves and counter-moves in a competitive, turn-based environment.
+- The minimax strategy assumes that an opponent will always choose the move that minimizes your potential score.
+- Maximizing layers and minimizing layers alternate recursively to evaluate choices from both players' perspectives.
+- Alpha-beta pruning optimizes minimax by safely ignoring branches that cannot affect the final decision.
+- Because exhaustive search is impossible in complex games, systems use depth limits and heuristic evaluation functions to approximate the value of board states.

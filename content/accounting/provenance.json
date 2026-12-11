@@ -57,6 +57,283 @@
       "revise": "skipped (review passed)",
       "seconds": 69,
       "words": 808
+    },
+    "accounting/m02-recording-business-transactions/l01-logic-of-debits-and-credits": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 51,
+      "words": 718
+    },
+    "accounting/m02-recording-business-transactions/l02-journalizing-business-events": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 71,
+      "words": 830
+    },
+    "accounting/m02-recording-business-transactions/l03-posting-to-the-general-ledger": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 690
+    },
+    "accounting/m02-recording-business-transactions/l04-chart-of-accounts": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 711
+    },
+    "accounting/m02-recording-business-transactions/l05-preparing-a-trial-balance": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 892
+    },
+    "accounting/m03-adjusting-process/l01-accrual-versus-cash-basis": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 38,
+      "words": 821
+    },
+    "accounting/m03-adjusting-process/l02-adjusting-for-accrued-expenses": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 24,
+      "words": 847
+    },
+    "accounting/m03-adjusting-process/l03-adjusting-for-accrued-revenue": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 792
+    },
+    "accounting/m03-adjusting-process/l04-handling-deferrals-and-prepayments": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 774
+    },
+    "accounting/m03-adjusting-process/l05-allocating-costs-through-depreciation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 41,
+      "words": 904
+    },
+    "accounting/m04-income-statement/l01-components-of-revenue": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 831
+    },
+    "accounting/m04-income-statement/l02-categorizing-business-expenses": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 854
+    },
+    "accounting/m04-income-statement/l03-matching-principle": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 836
+    },
+    "accounting/m04-income-statement/l04-calculating-gross-and-net-profit": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 848
+    },
+    "accounting/m04-income-statement/l05-reporting-comprehensive-income": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 912
+    },
+    "accounting/m05-balance-sheet/l01-classifying-current-and-noncurrent-assets": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 731
+    },
+    "accounting/m05-balance-sheet/l02-defining-liabilities-and-obligations": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 90,
+      "words": 726
+    },
+    "accounting/m05-balance-sheet/l03-understanding-owners-equity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 84,
+      "words": 704
+    },
+    "accounting/m05-balance-sheet/l04-measuring-working-capital": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 658,
+      "words": 822
+    },
+    "accounting/m05-balance-sheet/l05-importance-of-statement-format": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 706,
+      "words": 889
+    },
+    "accounting/m06-statement-of-cash-flows/l01-cash-versus-accounting-profit": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 205,
+      "words": 869
+    },
+    "accounting/m06-statement-of-cash-flows/l02-operating-activities-and-cash-flow": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 122,
+      "words": 690
+    },
+    "accounting/m06-statement-of-cash-flows/l03-investing-activities-and-growth": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 82,
+      "words": 812
+    },
+    "accounting/m06-statement-of-cash-flows/l04-financing-activities-and-capital": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 787
+    },
+    "accounting/m06-statement-of-cash-flows/l05-reconciling-the-cash-balance": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 91,
+      "words": 969
     }
   },
   "outline": {

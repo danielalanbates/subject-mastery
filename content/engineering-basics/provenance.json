@@ -59,6 +59,230 @@
       "revise": "skipped (review passed)",
       "seconds": 81,
       "words": 743
+    },
+    "engineering-basics/m02-units-and-dimensional-analysis/l01-metric-system-and-si-base-units": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 757
+    },
+    "engineering-basics/m02-units-and-dimensional-analysis/l02-derived-units-and-dimensional-consistency": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 785
+    },
+    "engineering-basics/m02-units-and-dimensional-analysis/l03-converting-units-with-precision": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 14,
+      "words": 759
+    },
+    "engineering-basics/m02-units-and-dimensional-analysis/l04-order-of-magnitude-estimation-techniques": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 867
+    },
+    "engineering-basics/m02-units-and-dimensional-analysis/l05-detecting-errors-through-dimensional": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 74,
+      "words": 868
+    },
+    "engineering-basics/m03-statics-and-force-equilibrium/l01-vectors-and-force-components": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 796
+    },
+    "engineering-basics/m03-statics-and-force-equilibrium/l02-moments-and-rotational-balance": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 62,
+      "words": 802
+    },
+    "engineering-basics/m03-statics-and-force-equilibrium/l03-static-equilibrium-in-two-dimensions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 70,
+      "words": 933
+    },
+    "engineering-basics/m03-statics-and-force-equilibrium/l04-drawing-effective-free-body-diagrams": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 880
+    },
+    "engineering-basics/m03-statics-and-force-equilibrium/l05-calculating-reaction-forces-in-supports": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 840
+    },
+    "engineering-basics/m04-materials-and-mechanics/l01-stress-and-internal-forces": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 17,
+      "words": 1093
+    },
+    "engineering-basics/m04-materials-and-mechanics/l02-strain-and-material-deformation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1032
+    },
+    "engineering-basics/m04-materials-and-mechanics/l03-hookes-law-and-elasticity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 14,
+      "words": 993
+    },
+    "engineering-basics/m04-materials-and-mechanics/l04-structural-metals-and-structural-steel": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 1032
+    },
+    "engineering-basics/m04-materials-and-mechanics/l05-concrete-wood-and-fiber-composites": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 35,
+      "words": 820
+    },
+    "engineering-basics/m05-beams-and-structural-systems/l01-types-of-loads-on-structures": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 761
+    },
+    "engineering-basics/m05-beams-and-structural-systems/l02-bending-moments-and-shear-forces": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 9,
+      "words": 983
+    },
+    "engineering-basics/m05-beams-and-structural-systems/l03-cross-sectional-geometry-and-inertia": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 870
+    },
+    "engineering-basics/m05-beams-and-structural-systems/l04-how-trusses-distribute-forces": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 11,
+      "words": 797
+    },
+    "engineering-basics/m05-beams-and-structural-systems/l05-why-bridges-and-buildings-stand-firm": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 740
     }
   },
   "outline": {

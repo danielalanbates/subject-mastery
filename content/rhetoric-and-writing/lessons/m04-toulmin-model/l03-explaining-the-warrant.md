@@ -1,0 +1,24 @@
+# Explaining The Warrant
+
+Imagine you are standing in a courtroom. A lawyer stands up and says, "My client should be found innocent because he was in another city when the crime occurred." That is the claim. Then, she presents a hotel receipt and a signed witness statement from that city. That is the evidence. But if the lawyer stops there, she has left a gap. She assumes the jury understands why a hotel receipt in another city proves innocence. She hasn't explicitly stated the bridge between the evidence and the claim. In the Toulmin model, that bridge is called the warrant.
+
+In our last lesson, we focused on selecting strong evidence to support your claims. Yet, even the most rock-solid evidence can fail if your reader doesn't understand the logic you used to connect it to your point. A warrant is the underlying assumption or the logical principle that authorizes you to move from your data to your conclusion. It answers the question: how does this specific evidence actually prove this specific claim? It is the invisible glue that holds your argument together.
+
+Think of the warrant as a rule of thumb or a general belief that you share with your audience. If I claim that a specific candidate will be a poor mayor because they have never managed a municipal budget, my evidence is the candidate’s lack of experience with city finances. My warrant, however, is the unstated belief that experience in financial management is a necessary requirement for effective leadership in city government. If my audience disagrees with that fundamental belief, my argument will collapse, no matter how much evidence I provide.
+
+To identify a warrant, ask yourself what assumption must be true for your evidence to logically support your claim. Let’s try another example. Suppose you argue that a company should allow employees to work from home because productivity has increased by twenty percent since the policy began. Your claim is that remote work should continue. Your evidence is the twenty percent increase in productivity. The warrant is the assumption that increased productivity is the primary metric by which we should judge the success of a work arrangement. If your boss values office collaboration over raw output, your warrant fails because they do not share your core assumption.
+
+Writing a clear warrant is often about making the implicit explicit. When we write, we often skip the warrant because it feels obvious to us. We assume that because the connection makes sense in our own heads, our readers will automatically see it. This is a common trap. When you articulate your warrant, you are inviting your reader into your thought process. You are saying, here is the logic I am using, and here is why it justifies my conclusion.
+
+If you find that your argument feels shaky, don't immediately go out and find more evidence. Instead, look at your warrant. Ask yourself if you are relying on an assumption that your audience might reject. If you are, you have two choices. You can either provide additional support for the warrant itself—essentially turning your warrant into a secondary claim—or you can adjust your argument to better align with the values of your audience. A strong warrant doesn't just connect evidence to a claim; it builds a foundation of shared logic that makes your argument much harder to dismiss.
+
+Sometimes, a warrant is a general principle, like the idea that honesty is the best policy. Other times, it is a specific causal link, like the belief that rising temperatures will inevitably lead to shifting weather patterns. In academic writing, your warrants often rely on established theories, historical precedents, or logical consequences. By explicitly stating your warrant, you demonstrate that your argument is not just a collection of facts, but a reasoned position built on sound, transparent logic.
+
+When you master the art of the warrant, your writing gains a new level of coherence. Your readers will no longer feel like they are jumping across logical chasms to follow your points. Instead, they will walk across a sturdy, well-constructed bridge that you have built for them. As you continue to refine these logical connections, you will find that your arguments become more persuasive and much easier for your audience to follow. Of course, even the best-constructed arguments need to account for the complexities of the real world, which is why we will next look at how to use qualifiers to add necessary nuance to your claims.
+
+## Key ideas
+
+- The warrant is the logical bridge that explains how your specific evidence leads to your specific claim.
+- Warrants are often unstated assumptions, but making them explicit helps your audience understand your reasoning.
+- If an audience disagrees with your conclusion, they may be rejecting your warrant rather than your evidence.
+- You can strengthen an argument by explicitly stating the core principles or assumptions that justify your logic.

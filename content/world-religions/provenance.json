@@ -43,6 +43,241 @@
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 91,
       "words": 822
+    },
+    "world-religions/m02-foundations-of-hinduism/l01-vedas-and-early-vedic-rituals": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 726
+    },
+    "world-religions/m02-foundations-of-hinduism/l02-philosophical-insights-of-the-upanishads": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 697
+    },
+    "world-religions/m02-foundations-of-hinduism/l03-understanding-karma-dharma-and-moksha": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 695
+    },
+    "world-religions/m02-foundations-of-hinduism/l04-paths-of-devotion-in-bhakti-traditions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 722
+    },
+    "world-religions/m02-foundations-of-hinduism/l05-major-denominations-of-modern-hinduism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 712
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l01-life-of-the-buddha-and-awakening": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 810
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l02-four-noble-truths-explained": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 860
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l03-walking-the-eightfold-path": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 55,
+      "words": 836
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l04-theravada-and-monastic-traditions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 73,
+      "words": 794
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l05-mahayana-philosophy-and-the-bodhisattva": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 97,
+      "words": 871
+    },
+    "world-religions/m03-buddhist-core-and-traditions/l06-vajrayana-rituals-and-esoteric-practice": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 60,
+      "words": 859
+    },
+    "world-religions/m04-sacred-history-and-practices-of-judaism/l01-concept-of-covenant-in-hebrew-scripture": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 44,
+      "words": 860
+    },
+    "world-religions/m04-sacred-history-and-practices-of-judaism/l02-torah-talmud-and-rabbinic-interpretation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 23,
+      "words": 803
+    },
+    "world-religions/m04-sacred-history-and-practices-of-judaism/l03-weekly-sabbath-and-sacred-calendar": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 75,
+      "words": 827
+    },
+    "world-religions/m04-sacred-history-and-practices-of-judaism/l04-jewish-diaspora-and-historical-dispersion": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 19,
+      "words": 1003
+    },
+    "world-religions/m04-sacred-history-and-practices-of-judaism/l05-modern-movements-from-orthodox-to-reform": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 1059
+    },
+    "world-religions/m05-core-beliefs-and-history-of-christianity/l01-historical-context-of-jesus-of-nazareth": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 727
+    },
+    "world-religions/m05-core-beliefs-and-history-of-christianity/l02-creation-of-the-christian-bible-and-canon": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 777
+    },
+    "world-religions/m05-core-beliefs-and-history-of-christianity/l03-core-doctrines-of-trinity-and-incarnation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 814
+    },
+    "world-religions/m05-core-beliefs-and-history-of-christianity/l04-eastern-orthodox-theology-and-worship": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 753
+    },
+    "world-religions/m05-core-beliefs-and-history-of-christianity/l05-western-catholic-and-protestant-traditions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 801
     }
   },
   "outline": {

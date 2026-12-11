@@ -1,0 +1,24 @@
+# The Requirement of Consideration
+
+Imagine you have a neighbor who promises to give you his lawnmower for free. You are thrilled, and you clear space in your garage to store it. A week later, he changes his mind and decides to keep the mower. You feel let down, but can you sue him for breach of contract? In the eyes of the law, the answer is almost certainly no. Even if he made a clear promise, the agreement lacks a fundamental ingredient called consideration. Without it, a promise is merely a gift, not a legally binding contract.
+
+In our previous lesson, we looked at how an offer and an acceptance create the foundation of an agreement. Yet, even when two parties reach a mutual understanding, the law requires more before it will step in to enforce their promises. This requirement is consideration. In legal terms, consideration is the value that each party brings to the table. It is the price paid for the promise. It ensures that the law only enforces agreements that represent a genuine bargain rather than a one-sided favor.
+
+To satisfy the requirement of consideration, there must be a bargained-for exchange. This means that each party must suffer a legal detriment or receive a legal benefit. A legal detriment does not mean you have to lose money or suffer harm. Instead, it means you are giving up something you have a legal right to keep, or doing something you are not otherwise legally obligated to do. If you promise to pay someone one hundred dollars, you are suffering a detriment because you are parting with your money. In return, the other person provides a benefit, such as painting your fence. Because both sides have exchanged value, the deal is supported by consideration.
+
+Consideration acts as a filter that separates serious business transactions from casual social promises. If I promise to take you out to lunch on Friday, we have a mutual understanding, but there is no exchange of value. I am not gaining anything, and you are not giving up a legal right. Because there is no consideration, the law will not hold me liable if I decide to stay home instead. This protects the court system from being flooded with lawsuits over broken social commitments or broken gifts.
+
+It is important to note that courts generally do not care about the adequacy of the consideration. This is a crucial distinction. As long as the parties have agreed to exchange something of value, the court will not usually step in to decide if the deal was a good one. If you agree to sell a classic car worth fifty thousand dollars for only five hundred dollars, the contract is likely still valid. The law assumes that you are the best judge of your own interests. The requirement is simply that there is some value exchanged, not that the value must be equal or fair in a market sense.
+
+However, there are exceptions where consideration fails. One common example is a promise based on a past act. If you already mowed my lawn as a kind gesture, and I later promise to pay you fifty dollars for it, that promise is generally unenforceable. Because the act of mowing the lawn happened in the past, it cannot serve as the consideration for a new promise. The value must be exchanged as part of the bargain, not as a reward for something that has already occurred.
+
+Another area where consideration becomes tricky involves preexisting duties. If a contractor is already under a contract to build your house for a specific price, they cannot suddenly demand more money to finish the job they are already obligated to do. Since they are already legally bound to perform the work, their promise to "finish the job" provides no new value to you. Therefore, a promise to pay extra for the same work often lacks the necessary consideration to be a binding modification.
+
+While these principles generally apply across the United States, it is important to remember that state laws can vary on specific applications of contract rules. Always consult local regulations when analyzing the validity of an agreement. By understanding that a contract requires this mutual exchange of value, you can distinguish between a simple promise and a legally enforceable obligation. Once we have established that a valid bargain exists, we must next determine whether the people making that bargain have the legal power and right to enter into it.
+
+## Key ideas
+
+- Consideration is the essential legal requirement that both parties to a contract must exchange something of value.
+- A valid exchange requires a bargained-for detriment, where each party gives up a legal right or performs an act they were not already obligated to do.
+- Courts generally do not evaluate whether a bargain is fair, only that a mutual exchange of value actually took place.
+- Promises based on past actions or preexisting legal duties usually fail to provide the consideration necessary to create a binding contract.

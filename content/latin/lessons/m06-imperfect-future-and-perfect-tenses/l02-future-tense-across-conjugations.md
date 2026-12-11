@@ -1,0 +1,24 @@
+# The Future Tense Across Conjugations
+
+Imagine you are standing at the edge of a vast, ancient forum. You have already learned how to describe actions happening in the present, and in our last session, we explored how to cast those actions into the past using the imperfect tense. But language is not just a record of what was or what is; it is also a tool for anticipation. When a Roman orator looked toward the horizon of his own life, he needed a way to express what he would do, or what would happen to him. In Latin, the future tense provides exactly that bridge to the days yet to come.
+
+To form the future tense, we must first categorize our verbs into their respective conjugations. Latin verbs are divided into four main groups, and the future tense requires us to split these groups into two distinct camps. The first and second conjugations follow one pattern, while the third and fourth conjugations follow an entirely different one. Understanding this divide is the key to mastering the future tense across the entire language.
+
+Let us start with the first and second conjugations. These are the verbs that rely on a specific vowel marker to signal future time: the sound of "buh." If you take the present stem of a first conjugation verb, such as "amare," which means to love, you simply add the suffix "bo" to the stem. The word becomes "amabo," meaning "I will love." For the second conjugation, such as "monere," meaning to warn, you add "ebo" to the stem to get "monebo," or "I will warn." This "b" sound is the hallmark of the future tense for these two groups. You simply attach the personal endings—"o," "s," "t," "mus," "tis," and "nt"—after that characteristic "b" marker. It is a rhythmic, predictable process that carries a sense of steady momentum.
+
+However, once you cross the threshold into the third and fourth conjugations, the "b" marker disappears entirely. Latin speakers shift to a vowel-based system here. For the third conjugation, which includes verbs like "regere," meaning to rule, the tense marker is an "e" followed by the personal endings. You take the stem "reg," add "am" for the first person singular, and you get "regam," meaning "I will rule." For the other persons, the "a" shifts to an "e." So, you have "reges," "reget," "regemus," and so on. It feels quite different in the mouth, doesn't it? The sound is sharper, more agile, and lacks that heavy "b" sound found in the first two groups.
+
+The fourth conjugation follows a similar vowel-shifting logic. Think of the verb "audire," meaning to hear. Because this is a fourth conjugation verb, we use an "iam" suffix for the first person, resulting in "audiam," meaning "I will hear." The subsequent forms become "audies," "audiet," and "audient." You might notice that this pattern looks suspiciously like the present tense of some other verbs. That is a sharp observation. Context is your best friend here, as the specific vowel changes in the middle of the word will tell you exactly which tense you are reading.
+
+When you are practicing these, try saying them aloud to feel the shift in rhythm. "Amabo" and "monebo" have a grounded, heavy quality. "Regam" and "audiam" feel lighter, almost like they are rushing forward. By grouping them this way, you are not just memorizing arbitrary endings; you are learning the underlying architecture of Latin timing. The first and second conjugations use the "bo" sound as an anchor, while the third and fourth conjugations use vowel modification to push the action into the future.
+
+Mastering this distinction prevents the common frustration of mixing up conjugations. When you see a verb, your first step is always to identify its conjugation group. Once you know if it belongs to the "bo" camp or the "vowel-shift" camp, the future tense becomes a matter of applying the correct formula. You are no longer guessing; you are constructing. This systematic approach allows you to command the Latin verb with confidence, whether you are reading the grand speeches of Cicero or the simple narratives of early historians.
+
+Now that we have established how to project action forward into the future, we are ready to look at how Latin handles completed actions. In our next lesson, we will step away from the ongoing nature of the imperfect and the anticipation of the future to explore the perfect active indicative, which captures actions that have already reached their conclusion.
+
+## Key ideas
+
+- Latin verbs form the future tense using two distinct patterns based on their conjugation group.
+- The first and second conjugations use a "b" suffix, such as "bo" or "ebo," to indicate future time.
+- The third and fourth conjugations omit the "b" and instead use vowel changes and specific endings to signal the future.
+- Recognizing the conjugation of a verb is the essential first step in choosing the correct future tense formation pattern.

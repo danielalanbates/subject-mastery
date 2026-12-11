@@ -1,0 +1,25 @@
+# The Method of Conditional Proof
+
+Imagine you are trying to convince a friend that if they study for their history exam tonight, they will definitely pass the course. You don't know for sure if they will study, and you don't know for sure if they will pass. Yet, you are confident that the first event guarantees the second. In formal logic, we often want to prove these types of conditional statements—statements that follow the "if then" structure. Last time, we explored how to derive complex conclusions using the rules of natural deduction. Today, we refine that process by introducing the method of conditional proof, a powerful strategy designed specifically for proving statements that look like a conditional.
+
+The method of conditional proof is built on a simple but elegant insight. If you want to prove that some statement A implies some statement B, you can simply assume that A is true for a moment. Then, you use your existing premises to see if you can arrive at B. If you succeed, you have shown that B follows necessarily from A. Once you have reached that conclusion, you close your subproof and state the final conditional: if A, then B. This feels like a shortcut because you are essentially creating a temporary world where your assumption holds true, allowing you to bridge the gap between two ideas.
+
+Let us walk through a concrete example. Suppose we have two premises. The first premise is: if it rains, then the ground gets wet. The second premise is: if the ground gets wet, then the flowers will grow. We want to prove the conclusion: if it rains, then the flowers will grow. In standard natural deduction, this might involve several steps of chaining. Using the method of conditional proof, we start by assuming the antecedent of our conclusion. In this case, we assume it rains.
+
+Once we make this temporary assumption, it sits in our subproof as a new, working premise. Now, we apply our existing knowledge. We take our first premise, if it rains then the ground gets wet, and apply the rule of modus ponens. Since we have assumed it rains, we can now conclude that the ground gets wet. Next, we look at our second premise, if the ground gets wet then the flowers will grow. Because we have already established that the ground gets wet, we apply modus ponens again. This gives us the result that the flowers will grow.
+
+We have now reached our target, which is the consequent of our original conclusion. We started with the assumption that it rains, and through logical steps, we arrived at the fact that the flowers will grow. Because we reached this result within our subproof, we are now permitted to discharge the assumption. We wrap the entire process into one single statement: if it rains, then the flowers will grow. We have effectively proven a conditional statement by showing that the consequent is a necessary consequence of the antecedent.
+
+This technique is incredibly useful when you are faced with a long or complicated argument where the conclusion is a conditional. Without this method, you might spend a long time trying to manipulate your premises into the right shape. By assuming the antecedent, you give yourself a clear starting point and a clear destination. You are not just rearranging symbols; you are testing the strength of the relationship between two specific claims. You are essentially saying, let us see what happens if this condition is met, and if the logical path leads us to the result, then the link is valid.
+
+It is important to remember that the assumption you make for a conditional proof is only temporary. It exists only within the walls of your subproof. Once you have derived the final consequent and stated your conditional, the assumption is retired. You cannot use it to prove anything else outside of that specific subproof. This keeps your logic clean and prevents you from accidentally claiming that the antecedent is true in the real world. You are only claiming that the connection between the antecedent and the consequent is logically sound.
+
+As you practice this method, you will find it becomes second nature to look at a conclusion and ask if it can be broken down into an "if then" structure. If it can, the conditional proof is usually your most efficient path forward. It turns a daunting logical puzzle into a manageable series of steps. Mastering this technique prepares you for even more sophisticated strategies, such as when you need to prove a conclusion by showing that its opposite leads to a logical impossibility.
+
+## Key ideas
+
+- The method of conditional proof is a logical strategy used to prove statements that take the form of an "if then" conditional.
+- To use this method, you begin a subproof by assuming the antecedent of the conclusion is true.
+- You then use your provided premises to derive the consequent of the conclusion within the subproof.
+- Once the consequent is reached, you close the subproof and conclude that the conditional statement itself is proven true.
+- Assumptions made for a conditional proof are temporary and must be discharged once the final conditional statement is established.

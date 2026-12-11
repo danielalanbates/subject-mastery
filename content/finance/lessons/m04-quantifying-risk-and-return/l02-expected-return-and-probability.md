@@ -1,0 +1,23 @@
+# Expected Return and Probability
+
+Imagine you are standing at a crossroads, looking at three different paths for a potential investment. In our last lesson, we looked backward at historical performance to see how an asset performed in the past. But finance is inherently forward-looking. To make decisions today, we must look into the fog of the future. Since we cannot know exactly what will happen, we use probability to weigh potential outcomes. By assigning a percentage chance to different economic scenarios, we can calculate a single, weighted average: the expected return.
+
+Think of expected return not as a promise, but as a statistical anchor. It is the average outcome we would expect if we could repeat a specific investment scenario many times under identical conditions. To calculate it, we multiply each possible return by the probability of that return occurring, and then we sum those products together. This process forces us to acknowledge that the future is not a single point, but a range of possibilities. If you ignore the probability of a downturn, you are essentially betting that the world will only ever move in one direction.
+
+Let us walk through a concrete example. Suppose you are considering an investment in a startup company. You identify three distinct economic scenarios for the coming year: a boom, a steady growth period, and a recession. You estimate that there is a twenty percent chance of a boom, where the investment gains thirty percent. You estimate a fifty percent chance of steady growth, yielding a ten percent return. Finally, you estimate a thirty percent chance of a recession, which would result in a ten percent loss.
+
+To find the expected return, we translate these percentages into decimals. We multiply twenty percent, or zero point two, by thirty percent. That gives us six percent. Next, we multiply fifty percent, or zero point five, by ten percent, which gives us five percent. Finally, we multiply thirty percent, or zero point three, by negative ten percent, resulting in negative three percent. When we add these three results together—six percent plus five percent minus three percent—we arrive at an expected return of eight percent.
+
+This eight percent figure is our best estimate based on the scenarios we provided. It is important to remember that this is a weighted average, not a guaranteed outcome. In reality, the investment will likely return either thirty, ten, or negative ten percent. It will almost certainly never return exactly eight percent in any single year. The expected return provides a baseline for comparison, but it masks the underlying volatility. It tells us where the center of gravity lies, but it remains silent on how wide the swings might be.
+
+This is where the distinction between expected return and reality becomes vital. An investment with an expected return of eight percent might be very safe, or it might be a wild rollercoaster. If the outcomes are tightly clustered around that eight percent, the risk is relatively low. If the outcomes are spread far apart, such as massive gains balanced by massive losses, the risk is quite high. Probability helps us quantify the likelihood of each outcome, but it does not remove the sting of a potential loss.
+
+As you build your financial models, you will find that the quality of your expected return calculation is only as good as the scenarios you define. If you fail to account for a high-probability risk, your expected return will be artificially inflated. This is a common trap for analysts who become overly optimistic about the future. By rigorously defining probabilities, you create a more honest assessment of what an asset is truly worth in a world defined by uncertainty.
+
+Once you have established your expected return, you have taken the first major step toward understanding how an asset will behave over time. However, knowing the average is only half the battle. To truly understand the risk, we must measure how much the actual results might deviate from that expected average. In our next lesson, we will explore how to calculate that spread using variance and standard deviation.
+
+## Key ideas
+- Expected return is a weighted average of all possible outcomes, calculated by multiplying each potential return by its associated probability.
+- This calculation forces an investor to account for multiple economic scenarios rather than assuming a single, certain future.
+- While expected return provides a central point of reference, it does not reveal the range of potential outcomes or the level of volatility.
+- The accuracy of an expected return model depends entirely on the reasonableness of the assigned probabilities and the thoroughness of the defined scenarios.

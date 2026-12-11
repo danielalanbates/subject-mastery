@@ -1,0 +1,24 @@
+# Glacial and Coastal Landforms
+
+Imagine standing at the edge of a jagged cliff in Norway, looking down into a deep, narrow inlet where the water is dark and still. Or picture a vast, flat plain in the American Midwest, covered in rich soil that seems out of place against the surrounding bedrock. These features were not shaped by the gentle flow of a river, as we discussed in our last lesson. Instead, they are the signatures of two of the most powerful sculpting forces on Earth: moving ice and the relentless, rhythmic energy of the ocean.
+
+Glaciers are essentially rivers of ice. They form when snow accumulates over many years, compressing into dense ice that begins to move under its own immense weight. As this ice moves, it acts like a giant piece of sandpaper, grinding down the mountains and carving out deep, U-shaped valleys. This is a distinct contrast to the V-shaped valleys carved by rivers. A classic example is the fjord. When a glacier carves a valley toward the sea and then retreats, the rising ocean fills the deep trough, creating the steep-walled inlets we see in places like New Zealand, Chile, and Scandinavia.
+
+Beyond carving valleys, glaciers are master transporters. They pick up massive boulders and fine sediment, carrying them for hundreds of miles. When the glacier finally melts, it deposits this debris in a jumbled mess called a moraine. If you have ever hiked in a region that was once covered by ice, you might have noticed ridges of rocks and soil running along the landscape. Those are the terminal moraines, marking the furthest point the glacier reached before it began to shrink. These deposits are responsible for the fertile, flat landscapes that support much of the world's agriculture today.
+
+While glaciers work by grinding and dumping, the coast is shaped by a constant battle between energy and resistance. Waves are the primary engine here. They are created by wind blowing across the surface of the water, and when they strike the shoreline, they release a tremendous amount of kinetic energy. This energy can shatter rock, carve out sea caves, and eventually cause headlands to collapse into the sea. Over time, the irregular shape of a rocky coast is smoothed out as waves erode the projecting points and deposit sediment in the sheltered bays.
+
+The movement of sediment along the coast is a fascinating process called longshore drift. As waves hit the beach at an angle, they push sand and gravel forward, but when the water retreats, gravity pulls it straight back down the slope. This zigzag motion acts like a conveyor belt, moving sediment along the coastline over long distances. This process creates landforms like spits, which are narrow fingers of sand that extend from the shore into open water, and barrier islands, which act as long, thin shields protecting the mainland from the full force of the ocean.
+
+Tides also play a critical role, particularly in estuaries where freshwater meets the sea. The daily rise and fall of the tide dictates how sediment is deposited, often creating vast mudflats and salt marshes. These environments are incredibly dynamic. They are caught between the forces of the land and the sea, constantly changing shape as the tides shift the balance of sand and silt. Unlike the slow, grinding pace of a glacier, the coastal environment can be reshaped in a single powerful storm, demonstrating how quickly the Earth's surface can respond to energy transfer.
+
+When we observe these features, we are seeing a record of the Earth’s history written in ice and sand. Glaciers tell the story of past cooling periods and the massive movement of material across continents. Coastal landforms tell the story of the ongoing interaction between the atmosphere and the hydrosphere, a process that continues to reshape our maps every single day. Both systems show us that the Earth’s surface is never truly static. It is a canvas that is constantly being erased and redrawn by the forces of gravity, temperature, and fluid motion.
+
+As we move forward, we will look beneath the surface of these landscapes to understand the even more dramatic forces that push the Earth upward. We will shift our focus from the external sculpting of ice and water to the internal heat and pressure that drive mountain building and volcanic activity.
+
+## Key ideas
+
+- Glaciers carve distinct U-shaped valleys through the process of glacial erosion, which differs significantly from the V-shaped valleys created by river flow.
+- Moraines are ridges of unsorted sediment deposited by glaciers, acting as physical evidence of a glacier's past extent and movement.
+- Coastal landforms are primarily shaped by the energy of waves, which erode rocky headlands and transport sediment along the shore through longshore drift.
+- Tides influence the deposition of sediment in coastal areas, creating dynamic environments like spits, barrier islands, and tidal marshes that change frequently.

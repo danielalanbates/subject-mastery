@@ -1,0 +1,24 @@
+# Plate Tectonics and Earth Structure
+
+Imagine standing on a beach, watching the waves roll in. The ground beneath your feet feels permanent, solid, and unchanging. But beneath that thin crust of rock, the Earth is anything but still. Today, we move from the sky to the foundation of the planet itself. The Earth is structured like a massive, heat-driven engine, and the surface we walk on is a collection of giant, mobile rafts drifting on a sea of hot, semi-solid rock.
+
+To understand why the surface of the Earth looks the way it does, we must start with its internal anatomy. The Earth is divided into layers based on composition and physical properties. The outermost layer is the crust, which is cool and brittle. Beneath the crust lies the upper portion of the mantle. Together, the crust and this uppermost, rigid part of the mantle form the lithosphere. This lithosphere is not a single, unbroken shell; it is fractured into several massive pieces called tectonic plates. These plates rest upon the asthenosphere, a hotter, more plastic layer of the mantle that allows the plates to move.
+
+These plates are constantly in motion, driven by convection currents deep within the Earth. In this process, heat from the core causes mantle material to rise, cool, and eventually sink. This cycle acts like a slow-moving conveyor belt, pushing the plates above. As they drift, they grind, slide, or pull away from one another.
+
+When these massive plates interact, they create the dramatic landscapes we recognize as mountains, volcanoes, and deep-sea trenches. These interactions occur at plate boundaries, which function like the seams of a giant, spherical puzzle. At some seams, plates pull apart. This is a divergent boundary. As the plates move away from each other, magma rises from the mantle to fill the gap, creating new crust. You can see this process happening today along the Mid-Atlantic Ridge, an underwater mountain range that is slowly pushing the Americas away from Europe and Africa.
+
+At other seams, plates collide. This is a convergent boundary, and it is responsible for some of the most violent and spectacular landforms on Earth. When an oceanic plate, which is dense and thin, crashes into a thicker, lighter continental plate, the oceanic plate is forced downward into the mantle in a process called subduction. As that plate sinks, it melts, and the resulting magma rises to the surface to create chains of volcanoes. This is exactly how the Andes Mountains were formed along the western edge of South America. Just offshore, you would find a deep, narrow depression known as a trench, marking the exact spot where the plate begins its descent.
+
+Sometimes, two continental plates collide. Because both are too buoyant to sink into the mantle, they crumple and fold upward like two rugs pushed together on a slick floor. This is how the Himalayas were created. The collision between the Indian plate and the Eurasian plate continues today, pushing the world’s tallest peaks even higher. This constant folding and thrusting of the crust is the primary mechanism behind the grand scale of mountain building. It is a slow, relentless process that transforms the geography of our continents over millions of years.
+
+Finally, some plates simply slide past one another horizontally. We call these transform boundaries. Because the rocks are jagged and rough, they do not slide smoothly. Instead, they lock together, building up massive amounts of stress. When that stress eventually exceeds the strength of the rock, it snaps, releasing energy in the form of an earthquake. The San Andreas Fault in California is a classic example of this movement. While this action does not build mountain ranges in the same way as a collision, it fractures the landscape and alters the local topography in significant, often dangerous ways.
+
+The Earth is a dynamic system, and the landscapes we see are merely snapshots in a much longer, ongoing process of construction and destruction. The solid ground is a work in progress, constantly being shaped by the heat within and the movement of the plates above. Once these features are thrust upward or cracked open by tectonic forces, they immediately face a new set of challenges from the atmosphere and water.
+
+## Key ideas
+
+- The lithosphere consists of the crust and the uppermost rigid mantle, and it is divided into tectonic plates that drift over the plastic asthenosphere.
+- Divergent boundaries occur where plates move apart, allowing magma to rise and create new crust, which often forms mid-ocean ridges.
+- Convergent boundaries involve plates colliding, leading to the subduction of oceanic crust to form volcanoes and trenches, or the folding of continental crust to build mountain ranges.
+- Transform boundaries happen where plates slide horizontally past one another, causing the buildup and sudden release of stress that results in earthquakes.

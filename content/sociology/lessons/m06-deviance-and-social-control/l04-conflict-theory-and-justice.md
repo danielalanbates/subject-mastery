@@ -1,0 +1,24 @@
+# Conflict Theory and Justice
+
+Imagine two people caught shoplifting the same item. One is a wealthy executive acting on a dare. The other is a parent stealing to feed a hungry child. In an objective system, the act is identical. In reality, the outcome often depends on who stands before the judge. While labeling theory explores the stigma attached to individuals, conflict theory asks a deeper question. Why are some behaviors labeled criminal while others are overlooked?
+
+Conflict theory argues that society is not a cohesive system working toward a common good. Instead, it is a battleground where groups compete for resources and influence. From this perspective, laws are not neutral rules designed to protect everyone equally. They are tools used by those in power to maintain their status and control those with less. Karl Marx famously viewed the law as part of the superstructure of society. In this view, the state and its legal apparatus exist primarily to serve the interests of the ruling class, protecting their property and their position at the top of the social hierarchy.
+
+This influence extends to the legislative process itself. Political lobbying and corporate interests play a significant role in shaping which behaviors are criminalized and how sentencing policies are written. When powerful groups have a direct line to lawmakers, they can ensure that legislation reflects their priorities. This often results in a system that prioritizes the protection of capital over the needs of the community.
+
+Consider the distinction between street crime and white-collar crime. Street crimes, such as burglary or public intoxication, are highly visible and involve direct confrontation. These actions are aggressively policed and carry heavy social stigma. In contrast, white-collar crimes, such as corporate fraud or environmental violations, often cause far greater financial damage to the public. Yet, these acts are frequently treated as civil matters or handled through private settlements. Because the people who write the laws often share the same social circles as those who run large corporations, the definition of what constitutes a serious threat is skewed.
+
+This power dynamic influences how laws are enforced. Police officers, prosecutors, and judges exercise discretion when deciding which cases to prioritize. These decisions often mirror existing social hierarchies. If a neighborhood is heavily patrolled because it is perceived as dangerous, residents there will face more frequent interactions with law enforcement. This leads to higher arrest rates, which reinforces the perception that the area is a center of criminality. This creates a self-fulfilling cycle of surveillance.
+
+We must also consider legal consciousness. This term refers to how different social groups perceive, experience, and interact with the law. A person from a marginalized background may view the police as a source of threat rather than protection, based on their lived experience. Conversely, those with more social capital may view the legal system as a resource to be utilized. These differing perspectives shape how individuals engage with the justice system.
+
+The role of wealth in the legal process is equally critical. Justice is often an expensive commodity. A defendant with the means to hire a high-powered legal team has a vastly different experience than someone relying on an overburdened public defender. The ability to navigate the system or challenge evidence is tied to economic capital. When the legal process favors those with resources, it effectively criminalizes poverty. Today, mass incarceration serves as a stark example of how these systems can be used to control marginalized populations, removing them from the labor market and stripping them of political influence.
+
+Conflict theorists do not argue that all laws are merely instruments of oppression. Most societies require rules to function, and many laws protect the safety of the population. However, the conflict perspective provides a necessary lens for examining institutional bias. It forces us to ask who benefits when a law is passed and whose freedom is restricted when it is enforced. By understanding these dynamics, we see that the definition of justice is a reflection of the current distribution of power.
+
+## Key ideas
+
+- Conflict theory posits that laws are tools used by the ruling class to maintain their status and protect their interests.
+- Corporate influence and political lobbying directly shape criminal legislation and sentencing policies to favor the powerful.
+- Mass incarceration serves as a contemporary mechanism for controlling marginalized populations through the legal system.
+- Legal consciousness explains how different social groups perceive the law based on their unique experiences and social positions.

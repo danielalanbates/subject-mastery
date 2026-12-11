@@ -1,0 +1,24 @@
+# Building Major and Minor Triads
+
+Imagine you are standing in a crowded room where dozens of people are talking at once. It is a chaotic wall of sound. Suddenly, three people start speaking in perfect unison, their voices locking together to form a single, resonant tone. That is the feeling of a triad. While our previous lessons on rhythm and polyrhythms focused on the horizontal movement of time, today we shift our gaze to the vertical architecture of harmony. A triad is the most fundamental unit of Western music, a three-note chord built by stacking two intervals of a third.
+
+To understand how to build these structures, we must think in terms of musical thirds. If you start on a note and skip the very next note in the scale to land on the one after, you have traveled the distance of a third. By stacking two of these thirds on top of one another, you create a triad. The bottom note is called the root. The middle note is the third, sitting three scale steps above the root. The top note is the fifth, which sits five scale steps above the root. This simple three-note stack provides the harmonic foundation for almost every piece of music you know.
+
+Let us build a major triad starting on the note C. We begin with C as our root. To find our third, we count up to E, which is a major third above C. Next, we add our fifth, which is G. When you play C, E, and G together, you hear the bright, stable, and triumphant sound of a C major triad. This specific arrangement of intervals is the secret to the major sound. A major triad consists of a major third on the bottom and a minor third on top. That combination creates the open, happy quality we associate with major keys.
+
+Now, let us look at the minor triad. The recipe is slightly different, but the structure remains the same. We start again on C, but this time we lower the middle note by one half step. Instead of E natural, we use E flat. Our stack now consists of C, E flat, and G. By lowering that middle note, we have changed the internal intervals. We now have a minor third on the bottom and a major third on top. The result is a sound that feels introspective, melancholy, or serious. This is the C minor triad.
+
+The beauty of this system is its consistency. You can build these chords starting on any note of the chromatic scale. If you want to build a G major triad, you start on G, count up to B for your major third, and add D for your fifth. Because the interval relationships remain constant, the character of the chord remains the same regardless of which note you choose as your root. You are essentially moving a specific shape of sound up and down the keyboard or fretboard, maintaining the same distance between the notes to preserve the major or minor quality.
+
+Think of these triads as the primary colors of a painter’s palette. A major triad is like a bright, primary yellow, while a minor triad is like a deep, contemplative blue. When you start combining these chords in sequence, you begin to create the emotional landscape of a song. Most of the music you hear on the radio is built upon these simple, three-note foundations. Even complex jazz arrangements or sweeping orchestral scores rely on these basic building blocks to establish a sense of home or to create tension that demands resolution.
+
+As you practice building these, try to visualize the skips. You are effectively skipping every other note to create the stack. If you ever find yourself unsure of a chord, just go back to the root, find the third, and find the fifth. If the gap between the root and the third is four half steps, you are looking at a major triad. If that gap is three half steps, you are looking at a minor triad. Master this simple stacking process, and you will have the tools to decode the harmonic structure of any melody you encounter.
+
+While these major and minor triads provide the majority of our harmonic needs, they are not the only shapes available in the musical landscape. Sometimes, the intervals between our notes shift in ways that create a more unstable or mysterious sound. We have explored the stable, consonant world of major and minor, but there are other, more jagged edges to explore. In our next lesson, we will venture into the realm of diminished and augmented triads, where the familiar, balanced shapes we built today are pulled and stretched into new, more complex territories.
+
+## Key ideas
+
+- A triad is a three-note chord constructed by stacking two intervals of a third on top of a root note.
+- The major triad is built with a major third on the bottom and a minor third on top, producing a bright and stable sound.
+- The minor triad is built with a minor third on the bottom and a major third on top, creating a darker and more somber quality.
+- By changing the quality of the internal intervals, you can transform the emotional character of the chord while keeping the same root note.

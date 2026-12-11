@@ -1,0 +1,25 @@
+# Making Specific Claims
+
+Imagine you are standing at a dinner party, and someone says, "The education system is a disaster." You might nod politely, but you are likely left wondering what exactly they mean. Are they talking about primary schools or universities? Is the problem the funding, the curriculum, or perhaps the testing methods? Because the statement is so broad, it is essentially a dead end. It is not an argument; it is merely an opinion. To build a robust argument, you must move from vague complaints to precise, debatable assertions. This is the heart of the Toulmin model, a framework that helps us construct arguments that are not just loud, but structurally sound.
+
+In our previous lesson, we discussed delivery and physical presence, focusing on how your voice and body convey confidence. But even the most polished delivery will fail if the core of your message is hollow. A claim is the destination of your argument. It is the point you want your audience to accept. However, a claim is not just any sentence. To function within the Toulmin model, a claim must be specific and it must be debatable. It should be a statement that a reasonable person could disagree with, provided they have enough evidence to support their own perspective.
+
+A claim like "Reading is good for you" is not a strong starting point because it is a platitude. Almost no one disagrees with it, so there is nothing to argue. A better, more specific claim would be, "Public libraries should extend their operating hours into the late evening to better serve working-class students." This is a focused assertion. It targets a specific policy, identifies a specific group of beneficiaries, and provides a clear direction for the argument. It invites the audience to weigh the costs of staffing against the benefits of access.
+
+When you craft your claims, think of them as a contract with your reader. You are promising that if they follow your logic, they will arrive at your conclusion. If your claim is too broad, you will never be able to finish that contract because you will be chasing too many variables. A specific claim acts like a filter. It tells you exactly what kind of evidence you need to gather. If your claim is about library hours, you do not need to research the entire history of education. You only need to look at usage patterns and staffing costs.
+
+Let us look at another example. Consider the vague statement, "Social media is harmful." This is a massive umbrella that covers everything from cyberbullying to screen time to political polarization. A more specific, debatable claim would be, "Platforms should be legally required to disable infinite-scroll features for users under the age of eighteen to mitigate addictive design patterns." Notice the difference. We have narrowed the scope from all social media to specific design features. We have narrowed the audience to minors. We have proposed a specific action. This makes the argument manageable and invites a focused debate about regulation and digital ethics.
+
+Some writers fear that being specific makes their argument weaker or less important. They worry that by focusing on library hours or infinite scrolling, they lose the "big picture." In reality, the opposite is true. Specificity gives your argument weight. It shows that you have done the work of narrowing down a complex issue into something actionable. It demonstrates that you have thought about the practical realities of your position. When you make a specific claim, you are not avoiding the big picture; you are providing a concrete entry point into it.
+
+As you begin to draft your own claims, ask yourself three questions. First, is this claim narrow enough to be supported within the space I have? Second, is it something that a reasonable person could contest? Third, does it clearly state a position rather than just announcing a topic? If you can answer yes to all three, you are ready to move forward. Remember that a claim is just the beginning of the conversation. Once you have defined your position with precision, the next step is to anchor that claim in the world of facts and observations.
+
+Now that you have learned how to sharpen your focus and define your stance, we must turn our attention to the foundation that keeps that claim standing upright. In the next lesson, we will explore how to support your carefully crafted claims with credible, relevant evidence.
+
+## Key ideas
+
+- A claim must be specific and debatable to serve as the foundation of a robust argument.
+- Vague statements function as opinions or topics, but they lack the necessary focus to be effectively defended.
+- Specific claims act as a filter, helping you determine exactly what kind of evidence is required to support your position.
+- Framing a claim as a precise, actionable proposal invites a more meaningful and productive engagement with your audience.
+- Narrowing your scope does not weaken your argument; instead, it provides the clarity and depth needed to make a persuasive case.

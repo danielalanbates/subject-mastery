@@ -1,0 +1,27 @@
+# Building Blocks of Amino Acids
+
+Think of the last time you saw a bricklayer building a wall. They take individual bricks and mortar them together to create a sturdy, functional structure. In our previous lesson, we looked at how the body processes carbohydrates, breaking down complex starches into simple glucose to serve as our primary fuel source. But if carbohydrates are the fuel for the engine, proteins are the engine itself. To understand how our body builds tissues, enzymes, and hormones, we must look at the structural foundation of proteins: the amino acids.
+
+Every protein in your body is constructed from a specific, linear sequence of amino acids. While there are thousands of different proteins in the human body, they are all built from a relatively small set of just twenty standard amino acids. If you were to analyze an amino acid using advanced techniques like X-ray crystallography, you would see a consistent chemical architecture. At the center of every amino acid is a carbon atom. Attached to this central carbon are four distinct parts: a hydrogen atom, an amino group, a carboxylic acid group, and a side chain.
+
+The amino group and the carboxylic acid group are what give these molecules their name. The amino group contains nitrogen, which is the defining element that separates proteins from the carbohydrates and fats we have already studied. The carboxylic acid group provides the acidic chemical properties. These two parts are identical across all twenty amino acids. The true character of the molecule, however, lies in the fourth component: the side chain. Chemists call this the R-group. The R-group is the unique part of the molecule that changes from one amino acid to the next.
+
+We classify amino acids based on the chemical properties of these side chains. They may be nonpolar, which means they are hydrophobic or water-fearing. They may be polar uncharged, which are hydrophilic or water-loving. Finally, they may be acidic or basic, which gives them specific electrical charges. Because these side chains have different shapes and charges, they interact with each other in complex ways.
+
+These interactions drive the four levels of protein structure. The primary structure is the simple, linear sequence of amino acids. The secondary structure involves local folding into patterns like coils or sheets. The tertiary structure is the overall three-dimensional shape of a single polypeptide chain, driven by the interactions of the side chains. Finally, the quaternary structure occurs when multiple polypeptide chains come together to form a single, larger functional unit. This precise shape is what makes a protein functional. A protein is not just a string; it is a complex, folded machine.
+
+To link these amino acids together, the body uses a specific chemical bond called a peptide bond. This happens through a reaction where the carboxylic acid group of one amino acid joins with the amino group of the next. During this reaction, a molecule of water is released. This process repeats repeatedly, creating a long chain known as a polypeptide. Once this chain reaches a certain length and folds into its characteristic shape, it becomes a functional protein.
+
+Consider the example of hemoglobin, the protein in your red blood cells that carries oxygen. Hemoglobin is composed of four distinct polypeptide chains. Each chain folds into a specific shape that creates a pocket perfectly sized to hold an iron atom. If the sequence of amino acids is incorrect, or if the side chains do not interact properly to create that pocket, the protein cannot hold oxygen effectively. The structure of the protein dictates its biological job. Small changes in the sequence can alter the way the chain folds, which in turn changes how the protein functions in the body.
+
+The complexity of these structures is staggering. A single protein might contain hundreds of amino acids in a precise order. The body manages this assembly line with incredible speed and accuracy inside our cells. We do not simply ingest proteins and use them as they are. Our digestive system breaks dietary proteins down into their individual amino acid components, which then circulate in the blood. Our cells then reach into this pool of available building blocks. They select the exact ones needed to construct the specific proteins required at that moment.
+
+Understanding that all proteins are made of these twenty building blocks is the first step in recognizing why our dietary intake matters. We must ensure we have the right supply of these blocks available for our cells to use. However, not all amino acids are created equal in terms of our dietary needs. In our next lesson, we will explore why some of these building blocks must be obtained directly from the food we eat, while others can be manufactured by the body itself.
+
+## Key ideas
+
+- Proteins are complex molecules built from a sequence of twenty standard amino acids, all of which contain nitrogen.
+- Every amino acid shares a common structure consisting of a central carbon, an amino group, a carboxylic acid group, and a unique side chain.
+- Amino acids are classified by their side-chain properties, including nonpolar, polar uncharged, acidic, and basic groups.
+- Proteins achieve functionality through four levels of structural organization: primary, secondary, tertiary, and quaternary.
+- The unique chemical properties of the side chains cause amino acid chains to fold into specific three-dimensional shapes, which determines the protein's function.

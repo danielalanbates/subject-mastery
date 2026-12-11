@@ -1,0 +1,24 @@
+# Extrusive Rocks and Glass
+
+Imagine standing on a barren, black beach in Iceland. Beneath your boots, the ground is composed of tiny, dark, gritty particles that feel like coarse sand. If you were to pick up a larger rock from this same beach, you would notice it is dense, heavy, and uniformly dark, with no visible crystals to the naked eye. This is the world of extrusive igneous rocks. While our previous lesson explored the slow, deep cooling of magma within the crust to form giant, coarse-grained plutons, today we travel to the surface where the rules of geology change drastically because of one primary factor: the speed of cooling.
+
+When molten rock erupts from a volcano, we call it lava. Unlike magma trapped deep underground, which is insulated by miles of solid rock, lava is suddenly exposed to the relatively frigid temperatures of the atmosphere or the ocean. This transition is violent and abrupt. The heat is stripped away almost instantly. Because the lava loses its thermal energy so rapidly, the atoms within the melt do not have the time or the mobility to organize themselves into large, interlocking crystals. Instead, they freeze in place, locked into a chaotic, fine-grained arrangement.
+
+The most common product of this process is basalt. If you hold a piece of basalt, you are holding the most abundant volcanic rock on Earth. It is typically dark gray or black, heavy, and remarkably uniform. Under a magnifying glass, you might see tiny, pin-prick crystals, but to the naked eye, the rock appears smooth and dense. This fine-grained texture is known to geologists as an aphanitic texture, a term derived from the Greek word for invisible. The lack of large crystals is the definitive signature of a rock that cooled at the surface.
+
+However, sometimes the cooling process is even more extreme. Imagine lava erupting into a cold ocean or splashing against a frozen landscape. The temperature drop is so staggering that the atoms have zero time to arrange themselves into any kind of crystalline lattice whatsoever. The molten material essentially freezes in a state of suspended animation. The result is volcanic glass, or obsidian. Obsidian is not a mineral because its atoms are not arranged in an orderly, repeating pattern. It is a natural glass, characterized by a smooth, shiny luster and sharp, conchoidal fractures, which means it breaks in smooth, curved surfaces similar to the way thick glass shatters.
+
+The visual contrast between these two extrusive rocks is striking. Basalt is the workhorse of the volcanic world, building the massive shield volcanoes of Hawaii and the vast seafloor of our planet. Obsidian, by contrast, is a geological rarity that requires specific, rapid-cooling conditions to form. While they look different, they share a common history of surface birth. They are the direct descendants of a violent transition from a liquid melt to a solid stone.
+
+We can think of these textures as a clock. The slower the rock cools, the larger the crystals grow. Deep-seated rocks like granite, which we discussed in our last lesson, act as slow-motion records of cooling over thousands or even millions of years. Extrusive rocks like basalt act as high-speed snapshots. They capture the exact moment that the heat of the Earth met the cold of the surface. This creates a spectrum of textures ranging from the coarse, interlocking grains of the deep crust to the microscopic grains of the surface, and finally, to the complete absence of grains found in volcanic glass.
+
+Understanding these textures is the first step toward reading the story of a landscape. When you see a fine-grained rock, you know you are looking at a remnant of a volcanic event. When you see a glassy rock, you are seeing evidence of a rapid thermal shock. These observations allow geologists to reconstruct the environmental conditions of the past, even if those volcanoes have long since gone extinct.
+
+As we move forward, we will shift our focus from how these rocks look to what they are actually made of. We have learned how the speed of cooling dictates the texture of a rock, but the chemical recipe of the original melt is just as influential in determining the final rock type. In our next session, we will explore how we classify igneous rocks based on their specific chemical compositions and mineral content.
+
+## Key ideas
+
+- Extrusive igneous rocks form when lava cools rapidly at the surface, preventing the growth of large, visible crystals.
+- Aphanitic texture describes rocks with such fine grains that they are invisible to the naked eye, which is the hallmark of basalt.
+- Obsidian, or volcanic glass, forms when cooling is so instantaneous that the molten material freezes into a disordered, non-crystalline structure.
+- The texture of an igneous rock serves as a direct indicator of the cooling rate, allowing geologists to distinguish between surface eruptions and deep-seated intrusions.

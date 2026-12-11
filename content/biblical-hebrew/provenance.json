@@ -54,6 +54,239 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 105,
       "words": 792
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l01-masoretic-pointing-system": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 761
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l02-long-and-short-vowel-classes": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 696
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l03-matres-lectionis-consonantal-vowels": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 722
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l04-open-and-closed-syllables": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 9,
+      "words": 768
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l05-vocal-and-silent-shewa": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 839
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l06-word-stress-and-accentuation-patterns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 633
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l01-masculine-and-feminine-noun-patterns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 21,
+      "words": 842
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l02-singular-plural-and-dual-forms": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 126,
+      "words": 824
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l03-definite-article-and-dagesh-forte": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 75,
+      "words": 868
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l04-irregular-and-segholate-noun-formations": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 124,
+      "words": 809
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l05-conjunction-waw-prefixed-to-nouns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 149,
+      "words": 823
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l01-attributive-adjectives-and-definiteness": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 899
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l02-predicate-adjectives-and-implied-verbs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 42,
+      "words": 846
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l03-substantive-adjectives-as-nouns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 81,
+      "words": 857
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l04-demonstrative-pronouns-and-adjectives": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 917
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l05-comparative-and-superlative-formations": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 56,
+      "words": 845
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l01-triliteral-roots-and-verbal-stems": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 32,
+      "words": 919
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l02-qal-perfect-conjugation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 3,
+      "words": 872
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l03-qal-imperfect-conjugation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 85,
+      "words": 825
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l04-imperative-and-volitional-forms": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 114,
+      "words": 866
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l05-infinitive-absolute-and-construct": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 192,
+      "words": 725
     }
   },
   "outline": {

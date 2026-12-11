@@ -54,6 +54,283 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 20,
       "words": 937
+    },
+    "logic/m02-propositional-logic/l01-atomic-statements-and-connectives": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 93,
+      "words": 723
+    },
+    "logic/m02-propositional-logic/l02-building-truth-tables": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 785
+    },
+    "logic/m02-propositional-logic/l03-tautologies-contradictions-and-contingencies": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 772
+    },
+    "logic/m02-propositional-logic/l04-determining-logical-equivalence": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 62,
+      "words": 747
+    },
+    "logic/m02-propositional-logic/l05-testing-argument-forms-with-truth-tables": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 921
+    },
+    "logic/m03-natural-deduction/l01-modus-ponens-and-modus-tollens": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 808
+    },
+    "logic/m03-natural-deduction/l02-hypothetical-and-disjunctive-syllogisms": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 822
+    },
+    "logic/m03-natural-deduction/l03-conjunction-and-addition-rules": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 864
+    },
+    "logic/m03-natural-deduction/l04-subproofs-and-temporary-assumptions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 23,
+      "words": 890
+    },
+    "logic/m03-natural-deduction/l05-deriving-complex-proofs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 860
+    },
+    "logic/m04-checking-arguments/l01-method-of-conditional-proof": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 48,
+      "words": 864
+    },
+    "logic/m04-checking-arguments/l02-reductio-ad-absurdum": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 850
+    },
+    "logic/m04-checking-arguments/l03-constructing-invalidity-counterexamples": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 52,
+      "words": 874
+    },
+    "logic/m04-checking-arguments/l04-quick-validity-checks": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 790
+    },
+    "logic/m04-checking-arguments/l05-identifying-formal-fallacies": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 68,
+      "words": 745
+    },
+    "logic/m05-predicate-logic/l01-predicates-individuals-and-domains": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 58,
+      "words": 1014
+    },
+    "logic/m05-predicate-logic/l02-universal-quantifiers": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 138,
+      "words": 1000
+    },
+    "logic/m05-predicate-logic/l03-existential-quantifiers": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 23,
+      "words": 1010
+    },
+    "logic/m05-predicate-logic/l04-translating-complex-english-sentences": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 38,
+      "words": 836
+    },
+    "logic/m05-predicate-logic/l05-domain-restrictions-and-categorical-claims": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 55,
+      "words": 981
+    },
+    "logic/m06-quantified-reasoning/l01-negating-universal-and-existential": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 19,
+      "words": 703
+    },
+    "logic/m06-quantified-reasoning/l02-universal-instantiation-and-generalization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 10,
+      "words": 738
+    },
+    "logic/m06-quantified-reasoning/l03-existential-instantiation-and-generalization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 808
+    },
+    "logic/m06-quantified-reasoning/l04-multiple-and-nested-quantifiers": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 781
+    },
+    "logic/m06-quantified-reasoning/l05-expressing-relations-and-identity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 13,
+      "words": 850
     }
   },
   "outline": {

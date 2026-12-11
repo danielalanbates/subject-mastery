@@ -1,0 +1,24 @@
+# Interviews and Qualitative Depth
+
+Imagine you want to understand why a neighborhood gentrifies, or how a group of workers makes sense of sudden automation. If you hand out a survey with multiple choice boxes, you get numbers. You learn how many people feel anxious, or how many dollars their household incomes dropped. But numbers rarely tell you what that anxiety actually feels like, or how families rewrite their daily routines to cope. To grasp the texture of lived experience, sociologists turn to a different tool. They sit down and talk.
+
+In our last lesson, we looked at surveys and quantitative analysis, which let researchers map broad patterns across large populations using statistical data. Today, we turn from breadth to depth. We are exploring qualitative interviews, a method designed to capture the subjective meanings people assign to their own lives. While a survey might ask you to rank your job satisfaction from one to five, an in-depth interview invites you to describe, in your own words, what your work means to your identity, your family, and your sense of dignity.
+
+Qualitative interviews are rarely rigid question-and-answer sessions. Instead, sociologists usually use what they call semi-structured interview guides. The researcher enters the conversation with a list of core topics and open-ended questions, but the flow of the dialogue dictates the exact path. If a participant brings up an unexpected emotional turning point, the interviewer follows that thread. This flexibility allows researchers to discover categories and concepts they did not anticipate before entering the field.
+
+To see how this works in practice, think about a study on how young adults navigate the transition from college to the workforce. A quantitative researcher might correlate college majors with starting salaries. An interviewer, however, sits across from a recent graduate and listens to the nuanced narrative of dashed expectations, parental pressures, and shifting dreams. The researcher listens for the metaphors people use, the silences that signal painful subjects, and the contradictions in how individuals explain their choices.
+
+This brings us to the core strength of qualitative work: validity through depth. While qualitative interviews usually involve smaller sample sizes that cannot be generalized to an entire nation, they offer rich, contextualized insight into human motivation. People do not just experience social structures like class, gender, or race; they interpret them, resist them, and talk their way through them. An in-depth interview captures that interpretive work in real time.
+
+Conducting these conversations requires a distinct set of skills. Sociologists must build rapport and trust, especially when exploring sensitive topics like poverty, illness, or discrimination. They must practice active listening, setting aside their own assumptions to let the participant guide the meaning. Afterward, researchers transcribe every recorded word, immersing themselves in mountains of text. They code the transcripts, looking for recurring themes, shared idioms, and underlying cultural scripts that bind individual stories to wider social patterns.
+
+Of course, qualitative interviews come with their own challenges. Critics sometimes point out that people can misremember events, exaggerate, or present themselves in a socially desirable light. Sociologists are well aware of this. They do not treat interview transcripts as literal truths of what happened, but rather as valuable social documents showing how individuals construct their life stories. Interview data reveals the frameworks people use to make sense of their worlds.
+
+By pairing these intimate conversations with other methods, social scientists build a fuller picture of society. Yet talking to people is only one way to observe them in their natural habitats. Next, we will step out of the interview room and into the field to explore ethnography and participant observation, where researchers watch social life unfold where it happens.
+
+## Key ideas
+- Quantitative surveys capture breadth and statistical trends, whereas qualitative interviews provide deep insight into subjective meanings and lived experiences.
+- Sociologists typically use semi-structured interview guides with open-ended questions, allowing conversations to flow naturally and reveal unexpected themes.
+- In-depth interviews help researchers understand how individuals interpret social structures like class, race, and gender in their daily lives.
+- Analyzing qualitative data involves transcribing recordings, identifying recurring themes, and coding transcripts to uncover underlying cultural scripts.
+- While qualitative samples are typically too small for broad statistical generalization, they offer rich validity regarding human motivation and narrative construction.

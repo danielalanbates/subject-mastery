@@ -1,0 +1,25 @@
+# Cross Linguistic Variation
+
+If you have ever tried to translate a sentence word for word from English into Japanese, you have likely run into a wall. In English, we say, "I eat an apple." The subject comes first, the verb second, and the object third. If you use that exact same order in Japanese, you get something that sounds quite strange to a native speaker. In Japanese, the natural order is "I an apple eat." This difference is not a matter of one language being more logical than the other. Instead, it is a fundamental example of how human languages vary in their basic structural parameters.
+
+Linguists categorize languages based on the relative order of the subject, the verb, and the object. While there are six mathematically possible orders—subject-verb-object, subject-object-verb, verb-subject-object, verb-object-subject, object-verb-subject, and object-subject-verb—some are much more common than others. Subject-verb-object and subject-object-verb are the most frequent, while object-initial orders are quite rare. These patterns reflect deep-seated settings in the mental grammar of each language.
+
+Think of these structural parameters like a series of switches in the brain. When a child learns their first language, they are essentially flipping these switches into the correct position. One major parameter is head-directionality. In syntax, a phrase is built around a central word called the head. A complement is the phrase that completes the meaning of that head. In English, the head usually comes before its complement. For example, in the prepositional phrase "in the house," the preposition "in" is the head, and it precedes the object "the house." We call this head-initial.
+
+In contrast, Japanese is a head-final language. If you wanted to say "in the house" in Japanese, you would place the equivalent of "in" after the word for "house," creating a structure that translates to "house in." This parameter has a ripple effect. Joseph Greenberg observed that languages often show consistent patterns across different categories. Head-final languages like Japanese tend to use postpositions rather than prepositions, place the genitive before the noun, and place adjectives before the noun. Head-initial languages like English tend to do the opposite.
+
+Another way languages vary is through the null subject parameter, sometimes called the pro-drop parameter. In English, we are strictly required to include a subject pronoun. We must say, "It is raining," even though "it" does not refer to a specific object or person. In contrast, languages like Spanish or Italian allow for the subject to be dropped when the context is clear. In Spanish, you can say "llueve," which simply means "it rains." The information about the subject is encoded directly into the verb’s inflectional ending, making the pronoun redundant.
+
+We also see variation in how languages handle information structure. Some are subject-prominent, like English, where the grammatical subject is the primary anchor for the sentence. Others are topic-prominent, like Japanese or Mandarin Chinese. In these languages, the sentence is often organized around a topic—the information the speaker is talking about—rather than a grammatical subject. Furthermore, some Germanic languages, such as German or Dutch, employ a verb-second parameter. In these languages, the finite verb must occupy the second position in a main clause, regardless of what element comes first.
+
+These parameters explain why languages look so different while sharing the same underlying computational machinery. When we talk about movement—the process of shifting elements to form questions or passive sentences—different languages have different rules. Some languages move question words to the front, a process called wh-movement. Others leave the question word exactly where it would appear in a standard statement, known as wh-in-situ.
+
+By studying these variations, we see that language is a highly constrained system. While the surface variety is immense, the underlying parameters that govern word order and structural movement are limited. This is the beauty of universal grammar; it provides the blueprint, while individual languages choose the specific layout for their own house.
+
+## Key ideas
+
+- Cross-linguistic variation is driven by structural parameters, which are mental settings that dictate how a language organizes its phrases.
+- The head-directionality parameter determines whether a head precedes its complement, often correlating with other word-order patterns like the use of prepositions versus postpositions.
+- Languages vary in their prominence, with some focusing on the grammatical subject and others prioritizing the topic of the discourse.
+- The null subject parameter governs whether a language requires an explicit subject pronoun or allows it to be omitted when the verb's inflection provides enough information.
+- The verb-second parameter is a specific structural requirement found in many Germanic languages that dictates the fixed position of the verb in main clauses.

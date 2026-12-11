@@ -1,0 +1,24 @@
+# Adjusting for Accrued Revenue
+
+Imagine you run a consulting firm. You spend the entire month of November helping a client streamline their operations. You have finished all the work, and you have certainly earned your fee of five thousand dollars. However, your contract states that you will not send the invoice until the fifth of December. If you look at your books on November thirtieth, your cash account remains unchanged because no money has arrived. If you only tracked cash, your income statement would show zero revenue for your hard work in November. This would clearly misrepresent your firm’s performance during that period.
+
+In our previous lesson, we looked at accrued expenses, where we accounted for costs we had incurred but not yet paid. Accrued revenue is the flip side of that coin. It occurs when a business earns revenue by providing a service or delivering a product, but has not yet billed the customer or received payment. Under the accrual basis of accounting, which is required by both United States Generally Accepted Accounting Principles and International Financial Reporting Standards, we must record that revenue in the period it was earned, regardless of when the cash actually hits our bank account.
+
+To handle this, we use an adjusting journal entry at the end of the accounting period. Think of this entry as a bridge that connects the reality of work performed to the formal financial records. We need to increase two things: the amount of money customers owe us and the amount of revenue we have reported for the period.
+
+Let us go back to our consulting example. To record the five thousand dollars earned in November, we debit an asset account called Accounts Receivable. By debiting this asset, we are increasing the balance, reflecting the legal claim we now have against our client for payment. At the same time, we credit a revenue account, such as Service Revenue. This credit increases our total revenue for the month, accurately reflecting that we have indeed generated income. By making this entry, our financial statements now show the five thousand dollars as revenue for November, even though the cash will not arrive until December.
+
+This process is vital because it satisfies the revenue recognition principle. This principle states that revenue should be recorded when it is earned, which is usually when the service is provided or the good is delivered. Without this adjustment, your profit for November would be understated, and your total assets would not reflect the value of the payment you are rightfully owed. It is important to note that these examples are for educational purposes and do not constitute specific accounting advice, as individual business contracts and local tax regulations can add layers of complexity.
+
+Consider another scenario. Suppose you provide a monthly subscription service for data analysis. You provide the data on the last day of the month, but your billing cycle does not close until the tenth of the following month. If you provide one thousand dollars worth of data on the final day, you must record that one thousand dollars as revenue for the current month. You would debit Accounts Receivable for one thousand dollars and credit Service Revenue for one thousand dollars. When you eventually send the bill and receive the cash in the next month, you will then debit Cash and credit Accounts Receivable, effectively clearing the balance you created with your adjusting entry.
+
+Accrued revenue adjustments ensure that your financial statements tell a complete and honest story of your business activities. They prevent the timing of your billing cycles from distorting your actual performance. By recognizing income as soon as it is earned, you provide stakeholders with a clear view of your operational success. While these adjustments might seem like extra paperwork, they are the essential mechanics that make accrual accounting a reliable tool for measuring growth and profitability.
+
+Now that we have covered how to recognize revenue that has been earned but not yet billed, we need to look at the opposite situation. Sometimes, we receive cash from a customer before we have actually performed the work. Understanding how to handle these prepayments and deferrals will be the focus of our next lesson.
+
+## Key ideas
+
+- Accrued revenue represents income that has been earned through the delivery of goods or services but has not yet been billed or collected.
+- To record accrued revenue, you debit Accounts Receivable to increase your assets and credit a revenue account to reflect the income earned during the period.
+- This adjustment is required by the accrual basis of accounting to ensure that financial statements accurately reflect performance in the period the work actually occurred.
+- By recording accrued revenue, businesses avoid understating their profits and assets simply because of the timing of their billing cycles.

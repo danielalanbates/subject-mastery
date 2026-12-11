@@ -1,0 +1,25 @@
+# Common Argument Forms
+
+After two modules of rules and tables, it is time to collect the argument forms that appear again and again in real reasoning. Five of them are valid, and they are worth knowing by name, because recognising one of them in the wild lets you accept an argument at once. Two of them are invalid, and they are worth knowing by name too, because they are the mistakes people make most often, and recognising one lets you stop an argument in its tracks.
+
+The first valid form is modus ponens, which means the way that affirms. It says that if p then q, and p is true, therefore q is true. Let p stand for it is raining, and let q stand for the game is cancelled. If it is raining then the game is cancelled, and it is raining, therefore the game is cancelled. The truth table test shows no breaking row, and the indirect method reaches a contradiction, because p must be true and q must be false for the conclusion to fail, which would make the conditional false. Modus ponens is the workhorse of ordinary reasoning, and almost every chain of practical reasoning contains a step of this form.
+
+The second valid form is modus tollens, which means the way that denies. It says that if p then q, and not q is true, therefore not p is true. If it is raining then the game is cancelled, and the game is not cancelled, therefore it is not raining. The reasoning works backwards from the denial. If it were raining, the game would be cancelled, but the game is not cancelled, so it cannot be raining. Modus tollens is the form of the detective and the scientist, who reason from the absence of an expected result to the absence of its cause. Modus tollens denies the consequent, not the antecedent, and that difference is everything.
+
+The third valid form is hypothetical syllogism, which chains two conditionals together. It says that if p then q, and if q then r, therefore if p then r. If it is raining then the game is cancelled, and if the game is cancelled then the tickets are refunded, therefore if it is raining then the tickets are refunded. Each link is a conditional, and the chain carries the force from the first antecedent to the last consequent. You proved this form valid with the indirect method in the last lesson, and it is the form behind the sorites chains of the categorical module, now in propositional dress.
+
+The fourth valid form is disjunctive syllogism. It says that p or q, and not p, therefore q. Either the train leaves from platform one or it leaves from platform two, and it does not leave from platform one, therefore it leaves from platform two. The disjunction offers two options, the second premise removes one, and the conclusion takes the other. Notice that this form depends on the inclusive reading of or, but it works under the exclusive reading too, because removing one option leaves the other either way. It is the form of elimination, and it is how we reason whenever we narrow a list of suspects, causes, or explanations down to one.
+
+The fifth valid form is constructive dilemma, which is the form of a difficult choice. It says that if p then q, and if r then s, and either p or r, therefore either q or s. If it rains then the game is cancelled, and if the field is waterlogged then the game is postponed, and either it rains or the field is waterlogged, therefore either the game is cancelled or the game is postponed. The dilemma gives you two conditionals and a disjunction, and the conclusion is a disjunction of the two consequents.
+
+Now the two invalid forms, which are the mirror images of the first two valid ones. Affirming the consequent says that if p then q, and q is true, therefore p is true. If it is raining then the game is cancelled, and the game is cancelled, therefore it is raining. This is invalid, because the game might be cancelled for another reason, and the breaking row is the case where p is false and q is true. Denying the antecedent says that if p then q, and not p is true, therefore not q is true. If it is raining then the game is cancelled, and it is not raining, therefore the game is not cancelled. This is also invalid, because the game might be cancelled for another reason, and the breaking row is again the case where p is false and q is true.
+
+In our next lesson, we will begin natural deduction, where you will learn the rules of inference and how to prove that an argument is valid step by step, starting with the basic rules themselves.
+
+## Key ideas
+
+- Modus ponens says that if p then q, and p, therefore q, and it is valid.
+- Modus tollens says that if p then q, and not q, therefore not p, and it is valid, because it denies the consequent, not the antecedent.
+- Hypothetical syllogism chains two conditionals, and disjunctive syllogism eliminates one option of a disjunction, and constructive dilemma builds a disjunction from two conditionals.
+- Affirming the consequent and denying the antecedent are invalid, and both break on the row where the antecedent is false and the consequent is true.
+- Knowing these seven forms by name lets you accept a good argument at once and stop a bad one in its tracks.

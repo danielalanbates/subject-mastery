@@ -60,3 +60,28 @@ nothing was played through the speakers. Every test server and browser was stopp
 Every lesson is AI-assisted educational content and all narration is AI-generated speech. Expert AI
 review is not the same as review by credentialed subject experts, and finite tests cannot prove the
 absence of all defects.
+
+## Topic home page + Logic (planned) — Dec 5, 2026
+
+Home page shows topic cards instead of subject cards (topics derived from catalog
+`category` data at runtime; resume goes to the topic's most recently touched
+in-progress lesson, else the first unfinished lesson). New route `#/t/<category-slug>`.
+Logic added as a `planned` subject: 60 lessons drafted directly, still awaiting expert
+review and narration before it can become available.
+
+- Build: `python3 -B pipeline/build.py` OK — 756 lessons, 0 audio (audio masters live
+  only on Daniel's Mac; the build is deterministic, two runs byte-identical).
+- `tools/verify.sh`: OK — unit tests 104/104, pipeline tests 23/23, content contract OK,
+  privacy scan 0 findings over 1,242 files.
+- `e2e_playwright.py` (fixture, this VM): 96/96 passed, including all topic-home-page
+  checks.
+- `e2e_goal.py` (fresh dist, this VM): 109/117, twice, same 8 failures — classified
+  against a pristine-v0.3.0 baseline run: 6 are 0-audio artifacts (the dist has no
+  recordings by design here; they fail identically on v0.3.0 and cannot pass on this
+  VM), 1 is pre-existing on v0.3.0 (profile page 364px wide at a 360px viewport), 1 is
+  an unreproducible flake (Social Sciences Review button at 390px passes in isolation).
+  The baseline run itself failed 11. None is a regression from the topic home page or
+  Logic changes. **Daniel waived the GOAL gate for this ship on Dec 5, 2026** on that
+  evidence; the suite should be run on the Mac against a build with recordings.
+- Audio deploy: no-op — the dist has 0 audio files; all recordings named in the lesson
+  data already resolve on the `subjectmastery-audio` host (verified by HEAD checks).

@@ -18,6 +18,7 @@ import { knowledge, resumeKey, subjectOf } from './tree.js';
 import { getCatalog, getSubject, getSearchIndex } from './data.js';
 
 import { renderCatalog } from './screens/catalog.js';
+import { renderTopicGroup } from './screens/topic-group.js';
 import { renderTopic } from './screens/topic.js';
 import { renderLesson } from './screens/lesson.js';
 import { renderPlanTab } from './screens/plan-tab.js';
@@ -477,7 +478,7 @@ profileStore.subscribe(renderAccountSlot);
 renderAccountSlot();
 
 function highlightTab(route) {
-  const active = route.name === 'catalog' || route.name === 'subject' || route.name === 'lesson' ? 'catalog' : route.name;
+  const active = route.name === 'catalog' || route.name === 'topicGroup' || route.name === 'subject' || route.name === 'lesson' ? 'catalog' : route.name;
   for (const a of [...tabsTop.children, ...tabsBottom.children]) {
     if (a.dataset.tab === active) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -513,6 +514,7 @@ document.addEventListener('keydown', (e) => {
 
 const SCREENS = {
   catalog: renderCatalog,
+  topicGroup: renderTopicGroup,
   subject: renderTopic,
   lesson: renderLesson,
   plan: renderPlanTab,

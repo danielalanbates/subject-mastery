@@ -1,0 +1,310 @@
+{
+  "lessons": {
+    "logic/m01-what-logic-studies/l01-arguments-and-conclusions": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 844
+    },
+    "logic/m01-what-logic-studies/l02-validity-and-soundness": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 854
+    },
+    "logic/m01-what-logic-studies/l03-deduction-and-induction": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 832
+    },
+    "logic/m01-what-logic-studies/l04-strong-and-weak-arguments": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 842
+    },
+    "logic/m01-what-logic-studies/l05-why-logic-matters": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 863
+    },
+    "logic/m02-language-and-meaning/l01-uses-of-language": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 821
+    },
+    "logic/m02-language-and-meaning/l02-vagueness-and-ambiguity": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 820
+    },
+    "logic/m02-language-and-meaning/l03-definitions-that-work": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 801
+    },
+    "logic/m02-language-and-meaning/l04-emotive-language": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 809
+    },
+    "logic/m02-language-and-meaning/l05-meaning-and-reference": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 801
+    },
+    "logic/m03-fallacies-of-relevance/l01-appeals-to-force-and-pity": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 795
+    },
+    "logic/m03-fallacies-of-relevance/l02-appeals-to-the-people": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 846
+    },
+    "logic/m03-fallacies-of-relevance/l03-against-the-person": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 868
+    },
+    "logic/m03-fallacies-of-relevance/l04-straw-man-arguments": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 870
+    },
+    "logic/m03-fallacies-of-relevance/l05-red-herrings": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 843
+    },
+    "logic/m04-fallacies-of-weak-induction/l01-appeal-to-ignorance": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 980
+    },
+    "logic/m04-fallacies-of-weak-induction/l02-hasty-generalization": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 994
+    },
+    "logic/m04-fallacies-of-weak-induction/l03-false-cause": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 901
+    },
+    "logic/m04-fallacies-of-weak-induction/l04-slippery-slope": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 914
+    },
+    "logic/m04-fallacies-of-weak-induction/l05-weak-analogy": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 963
+    },
+    "logic/m05-fallacies-of-presumption/l01-begging-the-question": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 886
+    },
+    "logic/m05-fallacies-of-presumption/l02-complex-questions": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 831
+    },
+    "logic/m05-fallacies-of-presumption/l03-false-dichotomy": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 922
+    },
+    "logic/m05-fallacies-of-presumption/l04-equivocation-and-amphiboly": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 952
+    },
+    "logic/m05-fallacies-of-presumption/l05-composition-and-division": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 944
+    },
+    "logic/m06-categorical-propositions/l01-four-standard-forms": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 928
+    },
+    "logic/m06-categorical-propositions/l02-quality-quantity-and-distribution": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 950
+    },
+    "logic/m06-categorical-propositions/l03-square-of-opposition": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 993
+    },
+    "logic/m06-categorical-propositions/l04-conversion-and-obversion": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 971
+    },
+    "logic/m06-categorical-propositions/l05-existential-import": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 975
+    },
+    "logic/m07-categorical-syllogisms/l01-standard-form-syllogisms": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 764
+    },
+    "logic/m07-categorical-syllogisms/l02-mood-and-figure": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 839
+    },
+    "logic/m07-categorical-syllogisms/l03-rules-for-validity": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 848
+    },
+    "logic/m07-categorical-syllogisms/l04-venn-diagrams-in-words": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 833
+    },
+    "logic/m07-categorical-syllogisms/l05-enthymemes-and-sorites": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 820
+    },
+    "logic/m08-propositional-logic-basics/l01-simple-and-compound-statements": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 832
+    },
+    "logic/m08-propositional-logic-basics/l02-negation-and-conjunction": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 817
+    },
+    "logic/m08-propositional-logic-basics/l03-disjunction-and-the-conditional": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 796
+    },
+    "logic/m08-propositional-logic-basics/l04-biconditional": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 824
+    },
+    "logic/m08-propositional-logic-basics/l05-well-formed-formulas": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 777
+    },
+    "logic/m09-truth-tables/l01-building-a-truth-table": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 705
+    },
+    "logic/m09-truth-tables/l02-tautologies-and-contradictions": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 784
+    },
+    "logic/m09-truth-tables/l03-testing-argument-validity": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 771
+    },
+    "logic/m09-truth-tables/l04-indirect-truth-tables": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 823
+    },
+    "logic/m09-truth-tables/l05-common-argument-forms": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 816
+    },
+    "logic/m10-natural-deduction/l01-rules-of-inference": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 844
+    },
+    "logic/m10-natural-deduction/l02-rules-of-replacement": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 821
+    },
+    "logic/m10-natural-deduction/l03-conditional-proof": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 868
+    },
+    "logic/m10-natural-deduction/l04-indirect-proof": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 844
+    },
+    "logic/m10-natural-deduction/l05-proofs-as-discipline": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 807
+    },
+    "logic/m11-predicate-logic/l01-predicates-and-subjects": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 854
+    },
+    "logic/m11-predicate-logic/l02-universal-quantifiers": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 817
+    },
+    "logic/m11-predicate-logic/l03-existential-quantifiers": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 806
+    },
+    "logic/m11-predicate-logic/l04-translating-into-predicate-logic": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 820
+    },
+    "logic/m11-predicate-logic/l05-categorical-propositions-revisited": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 820
+    },
+    "logic/m12-quantifiers-and-beyond/l01-multiple-quantifiers": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 791
+    },
+    "logic/m12-quantifiers-and-beyond/l02-relations-and-identity": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 837
+    },
+    "logic/m12-quantifiers-and-beyond/l03-quantifier-inference-rules": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 745
+    },
+    "logic/m12-quantifiers-and-beyond/l04-modal-logic-in-brief": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 750
+    },
+    "logic/m12-quantifiers-and-beyond/l05-paradoxes-and-incompleteness": {
+      "date": "2026-12-03",
+      "draft": "Muse Spark (direct draft)",
+      "words": 815
+    }
+  },
+  "outline": {
+    "date": "2026-12-03",
+    "hand_reviewed": false,
+    "model": "Muse Spark (direct draft)",
+    "note": "Outline drafted 2026-11-17, merged 2026-12-03. Lessons to be drafted directly, then expert-reviewed."
+  }
+}

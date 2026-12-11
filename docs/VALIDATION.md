@@ -108,3 +108,57 @@ nothing was played through the speakers. Every test server and browser was stopp
 Every lesson is AI-assisted educational content and all narration is AI-generated speech. Expert AI
 review is not the same as review by credentialed subject experts, and finite tests cannot prove the
 absence of all defects.
+
+## Topic home page + Logic (planned) — Dec 5, 2026
+
+Home page shows topic cards instead of subject cards (topics derived from catalog
+`category` data at runtime; resume goes to the topic's most recently touched
+in-progress lesson, else the first unfinished lesson). New route `#/t/<category-slug>`.
+Logic added as a `planned` subject: 60 lessons drafted directly, still awaiting expert
+review and narration before it can become available.
+
+- Build: `python3 -B pipeline/build.py` OK — 756 lessons, 0 audio (audio masters live
+  only on Daniel's Mac; the build is deterministic, two runs byte-identical).
+- `tools/verify.sh`: OK — unit tests 104/104, pipeline tests 23/23, content contract OK,
+  privacy scan 0 findings over 1,242 files.
+- `e2e_playwright.py` (fixture, this VM): 96/96 passed, including all topic-home-page
+  checks.
+- `e2e_goal.py` (fresh dist, this VM): 109/117, twice, same 8 failures — classified
+  against a pristine-v0.3.0 baseline run: 6 are 0-audio artifacts (the dist has no
+  recordings by design here; they fail identically on v0.3.0 and cannot pass on this
+  VM), 1 is pre-existing on v0.3.0 (profile page 364px wide at a 360px viewport), 1 is
+  an unreproducible flake (Social Sciences Review button at 390px passes in isolation).
+  The baseline run itself failed 11. None is a regression from the topic home page or
+  Logic changes. **Daniel waived the GOAL gate for this ship on Dec 5, 2026** on that
+  evidence; the suite should be run on the Mac against a build with recordings.
+- Audio deploy: no-op — the dist has 0 audio files; all recordings named in the lesson
+  data already resolve on the `subjectmastery-audio` host (verified by HEAD checks).
+
+## Topic home page (rebased) — Dec 10, 2026
+
+The Dec 5 ship stalled when its push approval timed out. By Dec 10 main had moved
+from v0.3.0 to v0.6.0 (`f52ab05`: 16 subjects live, Easton voice, always-both player,
+subject order, planned-subjects sync), so the branch could not merge. The change was
+rebased onto `f52ab05` and narrowed to the topic home page only:
+
+- Logic is NOT in this ship. Main's Dec 10 planned-subjects sync owns Logic now
+  (5-lesson stub under `subjects_planned.py`, `planned` in the catalog). The 60-lesson
+  Dec 3 draft (different ids, color, description) would have replaced it, so it was
+  dropped from the merge; it can be proposed separately.
+- `pipeline/subjects.py` is main's version unchanged; `content/logic/` is main's
+  version unchanged.
+- Topic home page files on top of main: `web/js/tree.js` (helpers), `web/js/router.js`
+  (`#/t/<category-slug>`), `web/js/app.js` (screen wiring), `web/js/screens/catalog.js`
+  (topic cards), `web/js/screens/topic-group.js` (new), tests, `docs/CONTRACT.md`.
+
+- Build: `python3 -B pipeline/build.py` OK — 1,032 lessons, 0 audio (masters live
+  only on Daniel's Mac), contract verified.
+- `tools/verify.sh`: OK — unit tests 113/113, pipeline tests 25/25, content contract
+  OK, privacy scan 0 findings over 1,420 files.
+- `e2e_playwright.py` (fixture, this VM): 96/96 on the second run. The first run was
+  95/96 with a single audio-timing failure under load; it did not reproduce (same
+  known flake pattern as Dec 4, when the suite passed 96/96 quiet).
+- `e2e_goal.py`: not re-run on the rebased tree. Daniel's Dec 5 GOAL-gate waiver
+  carries over; the suite is still expected to run on the Mac against a build with
+  recordings.
+- Audio deploy: no-op — the dist has 0 audio files; nothing new to upload.

@@ -3,6 +3,7 @@
 //
 // Hash routes (CONTRACT v2 "Routes"):
 //   #/                    catalog
+//   #/t/<category-slug>   topic group: every subject in one catalog category
 //   #/s/<topicKey>        subject or topic tree   (topicKey = subject[/module…])
 //   #/l/<lessonKey>       lesson player           (lessonKey = subject/…/lesson)
 //   #/plan                Study Plan tab
@@ -12,7 +13,7 @@
 //   #/search?q=<text>     library-wide search (v3)
 // Pure: parseRoute() takes a hash string and validates every id before any fetch.
 
-import { isTopicKey, isLessonKey } from './tree.js';
+import { isTopicKey, isLessonKey, isSlug } from './tree.js';
 
 export const MAX_SEARCH_QUERY = 200;
 
@@ -44,6 +45,7 @@ export function parseRoute(hash) {
   if (!parts.length) return { name: 'catalog' };
   const [head, ...rest] = parts;
   const key = rest.join('/');
+  if (head === 't' && rest.length === 1 && isSlug(key)) return { name: 'topicGroup', slug: key };
   if (head === 's' && rest.length && isTopicKey(key)) return { name: 'subject', topicKey: key, subjectId: rest[0] };
   if (head === 'l' && isLessonKey(key)) return { name: 'lesson', lessonKey: key, subjectId: rest[0] };
   if (!rest.length && (head === 'plan' || head === 'profile' || head === 'account' || head === 'about')) return { name: head };
@@ -53,6 +55,7 @@ export function parseRoute(hash) {
 
 export const href = {
   catalog: () => '#/',
+  topicGroup: (slug) => `#/t/${slug}`,
   topic: (topicKey) => `#/s/${topicKey}`,
   lesson: (lessonKey) => `#/l/${lessonKey}`,
   plan: () => '#/plan',

@@ -2,16 +2,19 @@
 // help@batesai.org · https://batesai.org
 //
 // Catalog (#/): the one-line promise, a live sample of how a path looks, the
-// available subjects as cards with their knowledge %, "Continue where you left
-// off", the Study Plan shortcut, a search field for the whole library, and the
-// planned library grouped by field.
+// catalog categories as topic cards with their aggregate knowledge % and
+// "Continue where you left off", the Study Plan shortcut, a search field for
+// the whole library, and the planned library grouped by field.
+// A topic card resumes the topic's most recently touched in-progress lesson,
+// or starts at the first unfinished lesson of the first subject in catalog
+// order (lesson 1, entry-level college, when nothing is started).
 
 import { h, clear, formatMinutes, plural, redrawKeepingFocus } from '../dom.js';
 import { icon, STATUS_ICON } from '../icons.js';
 import { button, linkButton, progressBar, errorState, exactPct, monogram, searchBox } from '../components.js';
 import { href } from '../router.js';
 import { getAllSubjects } from '../data.js';
-import { knowledge, latestInProgress, resumeKey, safeColor, textKeys } from '../tree.js';
+import { knowledge, latestInProgress, resumeKey, safeColor, textKeys, groupByCategory, topicKnowledge, topicResumeKey } from '../tree.js';
 
 export async function renderCatalog(ctx) {
   let catalog;
@@ -28,6 +31,9 @@ export async function renderCatalog(ctx) {
   const available = catalog.subjects.filter((s) => s.status === 'available');
   const planned = catalog.subjects.filter((s) => s.status !== 'available');
   const indexes = new Map();
+  // Topics are the catalog categories, derived at runtime: a new subject or a
+  // new category appears automatically with no code change.
+  const groups = groupByCategory(available);
   const pages = available.reduce((n, s) => n + (Number(s.lessonCount) || 0), 0);
   const minutes = available.reduce((n, s) => n + (Number(s.minutes) || 0), 0);
 
@@ -71,9 +77,9 @@ export async function renderCatalog(ctx) {
     finder ? finder.form : null,
     h('section', { class: 'section', 'aria-labelledby': 'avail-h' },
       h('div', { class: 'section-head' },
-        h('h2', { id: 'avail-h' }, 'Start a subject'),
-        h('p', { class: 'muted' }, 'Pick one to begin at its first page, or carry on where you stopped.')),
-      available.length ? grid : h('p', { class: 'state' }, 'The first subjects are being recorded. Check back soon.')),
+        h('h2', { id: 'avail-h' }, 'Browse by topic'),
+        h('p', { class: 'muted' }, 'Pick a topic to carry on where you stopped, or begin at its first page.')),
+      groups.length ? grid : h('p', { class: 'state' }, 'The first subjects are being recorded. Check back soon.')),
     planned.length ? renderPlanned(planned) : null);
 
   /** Hero "Start learning": continue the most recent page, else the first subject's resume point. */
@@ -167,8 +173,20 @@ export async function renderCatalog(ctx) {
     redrawKeepingFocus(grid, () => {
       clear(grid);
       const progress = ctx.store.all();
-      for (const s of available) grid.append(subjectCard(ctx, s, indexes.get(s.id), progress));
+      for (const group of groups) {
+        const groupIndexes = group.subjects.map((s) => indexes.get(s.id)).filter(Boolean);
+        grid.append(topicCard(ctx, group, groupIndexes, progress, { onPlay: () => playTopicGroup(group) }));
+      }
     });
+  }
+
+  /** A topic's Continue/Start button: straight to its resume lesson, with autoplay. */
+  async function playTopicGroup(group) {
+    await subjectsLoaded;
+    const idxs = group.subjects.map((s) => indexes.get(s.id)).filter(Boolean);
+    const key = topicResumeKey(idxs, ctx.store.all());
+    if (!key) { ctx.toast.show({ message: 'No pages are ready in this topic yet.' }); return; }
+    ctx.navigate(href.lesson(key), { autoplay: true });
   }
 
   function drawAll() {
@@ -180,7 +198,7 @@ export async function renderCatalog(ctx) {
   }
   drawAll();
 
-  getAllSubjects(catalog).then((list) => {
+  const subjectsLoaded = getAllSubjects(catalog).then((list) => {
     for (const idx of list) indexes.set(idx.id, idx);
     drawSample();
     drawContinue();
@@ -199,7 +217,46 @@ function stat(value, label) {
   return h('div', { class: 'hero-stat' }, h('dt', null, label), h('dd', null, value));
 }
 
-function subjectCard(ctx, s, idx, progress) {
+function topicCard(ctx, group, groupIndexes, progress, { onPlay } = {}) {
+  // Accent colour from the first subject in catalog order.
+  const first = group.subjects[0];
+  const color = safeColor(first.color || (groupIndexes[0] && groupIndexes[0].color));
+  const pages = group.subjects.reduce((n, s) => n + (Number(s.lessonCount) || 0), 0);
+  const minutes = group.subjects.reduce((n, s) => n + (Number(s.minutes) || 0), 0);
+  // Knowledge and resume need every subject's index; until they load, the card
+  // shows a dash and its button loads them before playing (see playTopicGroup).
+  const complete = groupIndexes.length === group.subjects.length;
+  const k = complete ? topicKnowledge(groupIndexes, progress) : null;
+  const next = complete ? topicResumeKey(groupIndexes, progress) : null;
+  const started = k && (k.done > 0 || groupIndexes.some((idx) => idx.order.some((key) => progress[key])));
+  const allDone = k && k.total > 0 && k.done === k.total;
+  const label = !k ? 'Start' : allDone ? 'Review' : started ? 'Continue' : 'Start';
+  const nextLesson = next ? groupIndexes.map((idx) => idx.lessons.get(next)).find(Boolean) : null;
+  const stats = [];
+  stats.push(h('span', null, icon('book'), plural(group.subjects.length, 'subject')));
+  if (pages) stats.push(h('span', null, icon('list'), plural(pages, 'page')));
+  if (minutes) stats.push(h('span', null, icon('clock'), formatMinutes(minutes)));
+  return h('article', { class: 'card subject-card topic-card', style: { '--subject': color } },
+    h('div', { class: 'subject-card-head' },
+      monogram(group.category, color, 48),
+      h('div', { class: 'subject-card-titles' },
+        h('p', { class: 'eyebrow' }, 'Topic'),
+        h('h3', { class: 'card-title' }, h('a', { href: href.topicGroup(group.slug) }, group.category)))),
+    h('p', { class: 'card-tagline' }, group.subjects.map((s) => s.title).join(' · ')),
+    h('p', { class: 'card-stats' }, stats),
+    h('div', { class: 'knowledge' },
+      h('div', { class: 'knowledge-label' },
+        h('span', null, `${group.category} knowledge`),
+        h('span', { class: 'knowledge-pct' }, k ? `${k.pct}%` : '–')),
+      progressBar(k ? k.pct : 0, { label: `${group.category} knowledge`, color, exact: exactPct(k) })),
+    h('p', { class: 'card-next' }, nextLesson ? [h('span', { class: 'muted' }, started ? 'Up next: ' : 'Begins with: '), nextLesson.title]
+      : allDone ? [icon('check'), 'Every page known. Review any time.'] : ' '),
+    h('div', { class: 'card-actions' },
+      button(label, { kind: 'primary', iconName: 'play', 'data-fid': `play-topic-${group.slug}`, onClick: onPlay, 'aria-label': `${label} ${group.category}` }),
+      linkButton('Subjects', href.topicGroup(group.slug), { kind: 'ghost', 'data-fid': `topic-${group.slug}`, 'aria-label': `Subjects in ${group.category}` })));
+}
+
+export function subjectCard(ctx, s, idx, progress) {
   const color = safeColor(s.color || (idx && idx.color));
   const k = idx ? knowledge(idx, idx.id, progress) : null;
   const started = k && (k.done > 0 || idx.order.some((key) => progress[key]));

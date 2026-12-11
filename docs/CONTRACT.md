@@ -277,4 +277,7 @@ CREATE TABLE IF NOT EXISTS sm_plan    (user_id TEXT PRIMARY KEY, data TEXT NOT N
 Account deletion also clears `sm_profile` and `sm_plan`.
 
 ## Routes
-`#/` catalog · `#/s/<topicKey>` subject/topic tree · `#/l/<lessonKey>` player · `#/plan` Study Plan · `#/profile` profile + plan editor · `#/account` sign-in and data. v3 adds `#/search?q=<text>` library search (see `data/search.json`).
+`#/` catalog · `#/t/<category-slug>` topic group (every subject in one catalog category) · `#/s/<topicKey>` subject/topic tree · `#/l/<lessonKey>` player · `#/plan` Study Plan · `#/profile` profile + plan editor · `#/account` sign-in and data. v3 adds `#/search?q=<text>` library search (see `data/search.json`).
+
+## Topic home page
+The catalog screen groups available subjects by their catalog `category` ("topics"), derived from the catalog at runtime and never hardcoded, most subjects first then by category name; one card per topic shows the subjects ready, total pages and minutes, aggregate knowledge (done pages ÷ pages with text across the topic's available subjects), and a Continue/Start/Review button. The button resumes the topic's most recently touched in-progress lesson; with no in-progress lesson it starts at the first unfinished lesson of the first subject in catalog order; when every page in the topic is done it starts at the first lesson (review). `#/t/<category-slug>` (slug = category lowercased, non-alphanumerics to hyphens) lists the topic's subjects with the same subject cards, plus its planned subjects as coming soon.

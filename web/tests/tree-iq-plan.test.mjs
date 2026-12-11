@@ -2,7 +2,7 @@
 // Unit tests for tree.js, iq.js, plan.js, router.js, profile.js, docsync.js.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { indexSubject, knowledge, resumeKey, resumeOrFirst, neighbor, textKeys, latestInProgress, topicOfLesson, lessonOrdinal, isTopicKey, isLessonKey } from '../js/tree.js';
+import { indexSubject, knowledge, resumeKey, resumeOrFirst, neighbor, textKeys, latestInProgress, topicOfLesson, lessonOrdinal, isTopicKey, isLessonKey, categorySlug, groupByCategory, topicKnowledge, topicResumeKey } from '../js/tree.js';
 import { estimateIq, iqFromProgress } from '../js/iq.js';
 import { groupBlocks, insertBlock, moveRange, duplicateAt, removeRange, moveGroup, normalizePlan, nextAssignment, MAX_BLOCKS } from '../js/plan.js';
 import { parseRoute, href } from '../js/router.js';
@@ -39,6 +39,21 @@ const L = {
   dna: 'biology/m02-genetics/l01-dna',
 };
 const done = (status = 'completed', updatedAt = 1) => ({ status, position: 0, updatedAt });
+
+// A second small subject, for the topic (multi-subject) helpers.
+const ECON = {
+  id: 'economics', title: 'Economics', color: '#1f6feb',
+  modules: [
+    { id: 'm01-foundations', title: 'Foundations', lessons: [
+      { id: 'l01-scarcity', title: 'Scarcity', minutes: 8, hasAudio: true, hasText: true },
+      { id: 'l02-choice', title: 'Choice', minutes: 6, hasAudio: true, hasText: true },
+    ] },
+  ],
+};
+const E = {
+  scarcity: 'economics/m01-foundations/l01-scarcity',
+  choice: 'economics/m01-foundations/l02-choice',
+};
 
 // ---------------------------------------------------------------- tree
 
@@ -108,6 +123,67 @@ test('key validators', () => {
   assert.ok(!isTopicKey('biology//x'));
   assert.ok(isLessonKey(L.lipids));
   assert.ok(!isLessonKey('biology/m01'));
+});
+
+test('categorySlug and groupByCategory: derived from the catalog, most subjects first then by name', () => {
+  assert.equal(categorySlug('Mathematics & Computing'), 'mathematics-computing');
+  assert.equal(categorySlug('Health & Medicine'), 'health-medicine');
+  assert.equal(categorySlug('  Arts  '), 'arts');
+  assert.equal(categorySlug(''), '');
+  const subjects = [
+    { id: 'a', category: 'History' }, { id: 'b', category: 'Science' },
+    { id: 'c', category: 'History' }, { id: 'd' }, { id: 'e', category: 'Science' },
+    { id: 'f', category: 'Science' },
+  ];
+  assert.deepEqual(groupByCategory(subjects).map((g) => [g.category, g.slug, g.subjects.map((s) => s.id)]), [
+    ['Science', 'science', ['b', 'e', 'f']],
+    ['History', 'history', ['a', 'c']],
+    ['Other', 'other', ['d']],
+  ]);
+  assert.deepEqual(groupByCategory([]), []);
+});
+
+test('topicKnowledge aggregates done, total and minutes across subjects', () => {
+  const bio = indexSubject(BIO);
+  const econ = indexSubject(ECON);
+  assert.deepEqual(topicKnowledge([], {}), { done: 0, total: 0, pct: 0, minutesDone: 0, minutesTotal: 0 });
+  assert.deepEqual(topicKnowledge([null, undefined], {}), { done: 0, total: 0, pct: 0, minutesDone: 0, minutesTotal: 0 });
+  const p = { [L.life]: done('known'), [E.scarcity]: done('completed') };
+  const k = topicKnowledge([bio, econ], p);
+  assert.equal(k.done, 2);
+  assert.equal(k.total, 6);
+  assert.equal(k.pct, 33);
+  assert.equal(k.minutesDone, 6 + 8);
+  assert.equal(k.minutesTotal, 6 + 8 + 7 + 9 + 8 + 6);
+});
+
+test('topicResumeKey: latest in-progress lesson across subjects wins', () => {
+  const bio = indexSubject(BIO);
+  const econ = indexSubject(ECON);
+  const p = {
+    [L.life]: { status: 'in_progress', position: 1, updatedAt: 5 },
+    [E.choice]: { status: 'in_progress', position: 1, updatedAt: 9 },
+  };
+  assert.equal(topicResumeKey([bio, econ], p), E.choice);
+  assert.equal(topicResumeKey([econ, bio], p), E.choice);
+  // completed/known lessons are never the resume point
+  const p2 = { [L.life]: done('known'), [E.scarcity]: { status: 'in_progress', position: 1, updatedAt: 3 } };
+  assert.equal(topicResumeKey([bio, econ], p2), E.scarcity);
+});
+
+test('topicResumeKey: no progress starts at the first unfinished lesson of the first subject', () => {
+  const bio = indexSubject(BIO);
+  const econ = indexSubject(ECON);
+  assert.equal(topicResumeKey([bio, econ], {}), L.life);
+  assert.equal(topicResumeKey([bio, econ], { [L.life]: done('known') }), L.cell);
+  // first subject all done: the next subject's first unfinished lesson
+  const allBio = Object.fromEntries(textKeys(bio).map((key) => [key, done()]));
+  assert.equal(topicResumeKey([bio, econ], allBio), E.scarcity);
+  // everything done: back to the first lesson (review)
+  const all = { ...allBio, ...Object.fromEntries(textKeys(econ).map((key) => [key, done()])) };
+  assert.equal(topicResumeKey([bio, econ], all), L.life);
+  assert.equal(topicResumeKey([], {}), null);
+  assert.equal(topicResumeKey([null, undefined], {}), null);
 });
 
 // ---------------------------------------------------------------- IQ
@@ -202,6 +278,11 @@ test('parseRoute covers every v2 route and rejects bad ids', () => {
   assert.deepEqual(parseRoute('#/plan'), { name: 'plan' });
   assert.deepEqual(parseRoute('#/profile'), { name: 'profile' });
   assert.deepEqual(parseRoute('#/account'), { name: 'account' });
+  assert.deepEqual(parseRoute('#/t/social-sciences'), { name: 'topicGroup', slug: 'social-sciences' });
+  assert.deepEqual(parseRoute('#/t/mathematics-computing'), { name: 'topicGroup', slug: 'mathematics-computing' });
+  assert.equal(parseRoute('#/t/Social-Sciences').name, 'notfound');
+  assert.equal(parseRoute('#/t/').name, 'notfound');
+  assert.equal(href.topicGroup('social-sciences'), '#/t/social-sciences');
   assert.equal(parseRoute('#/l/biology/m01').name, 'notfound');
   assert.equal(parseRoute('#/s/../../etc').name, 'notfound');
   assert.equal(parseRoute('#/s/Biology').name, 'notfound');

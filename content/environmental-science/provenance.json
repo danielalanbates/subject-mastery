@@ -58,6 +58,290 @@
       "revise": "skipped (review passed)",
       "seconds": 175,
       "words": 685
+    },
+    "environmental-science/m02-ecology-basics/l01-population-dynamics-and-growth-models": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 91,
+      "words": 827
+    },
+    "environmental-science/m02-ecology-basics/l02-community-interactions-and-ecological-niches": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 62,
+      "words": 693
+    },
+    "environmental-science/m02-ecology-basics/l03-trophic-levels-and-food-webs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 117,
+      "words": 845
+    },
+    "environmental-science/m02-ecology-basics/l04-biodiversity-and-ecosystem-services": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 943
+    },
+    "environmental-science/m02-ecology-basics/l05-ecological-succession-and-resilience": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 59,
+      "words": 705
+    },
+    "environmental-science/m03-biogeochemical-cycles/l01-global-hydrologic-cycle": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 808
+    },
+    "environmental-science/m03-biogeochemical-cycles/l02-carbon-cycle-and-biological-pumps": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 808
+    },
+    "environmental-science/m03-biogeochemical-cycles/l03-nitrogen-fixation-and-nutrient-loading": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 768
+    },
+    "environmental-science/m03-biogeochemical-cycles/l04-phosphorus-and-sulfur-cycles": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 2899,
+      "words": 884
+    },
+    "environmental-science/m03-biogeochemical-cycles/l05-human-alteration-of-global-cycles": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 16,
+      "words": 815
+    },
+    "environmental-science/m04-energy-resources/l01-fossil-fuel-formation-and-extraction": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 29,
+      "words": 743
+    },
+    "environmental-science/m04-energy-resources/l02-nuclear-power-and-safety-tradeoffs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 22,
+      "words": 818
+    },
+    "environmental-science/m04-energy-resources/l03-hydroelectric-and-geothermal-energy": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 31,
+      "words": 734
+    },
+    "environmental-science/m04-energy-resources/l04-wind-and-solar-photovoltaic-power": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 53,
+      "words": 864
+    },
+    "environmental-science/m04-energy-resources/l05-energy-return-on-investment-concepts": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 850
+    },
+    "environmental-science/m05-water-resources/l01-global-freshwater-distribution-and-scarcity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 19,
+      "words": 880
+    },
+    "environmental-science/m05-water-resources/l02-groundwater-hydrology-and-aquifer-depletion": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 833
+    },
+    "environmental-science/m05-water-resources/l03-point-and-nonpoint-source-pollution": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 51,
+      "words": 800
+    },
+    "environmental-science/m05-water-resources/l04-wastewater-treatment-and-pathogen-control": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 79,
+      "words": 728
+    },
+    "environmental-science/m05-water-resources/l05-watershed-management-and-restoration": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 762
+    },
+    "environmental-science/m06-soil-and-land-use/l01-soil-profile-and-formation-processes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 110,
+      "words": 816
+    },
+    "environmental-science/m06-soil-and-land-use/l02-erosion-mechanics-and-conservation-tillage": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 740
+    },
+    "environmental-science/m06-soil-and-land-use/l03-industrial-agriculture-and-green-revolution": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 120,
+      "words": 677
+    },
+    "environmental-science/m06-soil-and-land-use/l04-sustainable-farming-and-organic-methods": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 94,
+      "words": 836
+    },
+    "environmental-science/m06-soil-and-land-use/l05-urbanization-and-land-use-planning": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 115,
+      "words": 822
     }
   },
   "outline": {

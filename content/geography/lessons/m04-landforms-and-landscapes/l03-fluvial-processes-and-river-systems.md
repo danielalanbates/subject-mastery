@@ -1,0 +1,24 @@
+# Fluvial Processes and River Systems
+
+Imagine standing at the edge of a mountain stream. You see clear, rushing water tumbling over smooth, rounded stones. This is not a static scene. Every second, that water is performing a sophisticated piece of geologic engineering. In our last lesson, we looked at how weathering and mass wasting break down rock into loose fragments. Today, we follow the next step in the cycle. We are looking at fluvial processes—the ways that running water picks up those fragments, moves them across the landscape, and eventually lays them down to build new land.
+
+A river is essentially a conveyor belt for the Earth’s surface. This system functions through three distinct stages: erosion, transport, and deposition. Erosion is the process of carving away the earth. When a river flows, it acts like sandpaper. It uses the rocks and sand it carries—called its sediment load—to scour the riverbed and banks. This is why canyons often have steep, narrow walls. The river is literally drilling downward into the crust, seeking a lower elevation.
+
+Transport is the method by which a river carries its cargo. Think of this as the river's energy budget. A fast, turbulent mountain stream has a high capacity; it can tumble boulders along the bottom, a process known as traction. Smaller particles, like sand and silt, might be bounced along the bed in a process called saltation. The finest particles, such as clay, are held in suspension, making the water look cloudy or brown. If you have ever seen a river swell after a heavy rain, you have witnessed this transport capacity in action. The water turns opaque because it is carrying a massive volume of material that would otherwise settle on the bottom.
+
+As the river reaches flatter ground, its speed drops. This brings us to the third stage: deposition. When the water loses velocity, it can no longer support the weight of its sediment. It begins to drop the heaviest materials first. This is how we get landforms like alluvial fans, which are fan-shaped deposits found where a steep mountain stream spills out onto a broad, flat valley floor. The water spreads out, slows down, and dumps its load of gravel and sand in a sudden, concentrated pile.
+
+The shape of a river’s path is also a direct result of these processes. You have likely noticed that rivers in flat areas rarely flow in a straight line. Instead, they meander, creating wide, sweeping curves. This happens because the water on the outside of a curve flows faster, causing erosion, while the water on the inside of the curve flows slower, allowing for deposition. Over thousands of years, these loops grow tighter. Sometimes, a river will cut through the neck of a loop during a flood, leaving behind a crescent-shaped body of water known as an oxbow lake.
+
+Consider the Mississippi River as a masterclass in these fluvial dynamics. As it meanders toward the Gulf of Mexico, it constantly reshapes its floodplains. During seasonal floods, the river spills over its banks. As the water leaves the main channel, it loses velocity instantly and drops its sediment load along the edges of the river. These deposits build up over time to form natural embankments called levees. This constant cycle of cutting, carrying, and depositing ensures that the river is never the same from one year to the next.
+
+It is important to remember that these processes are not just aesthetic; they are foundational to human civilization. The world’s earliest societies blossomed in river valleys because the annual deposition of rich, silty soil provided the perfect foundation for agriculture. We are essentially living on the leftovers of the river’s work. By understanding how water moves across the land, we gain insight into why certain regions are prone to flooding and why others remain stable for centuries.
+
+The power of water is immense, but it is not the only force that carves the continents. While rivers dominate the landscape in temperate and tropical zones, other powerful agents of change wait in the coldest corners of our globe and along our vast, shifting shorelines. As we move forward, we will leave the riverbeds behind to explore the slow, grinding power of glaciers and the relentless, rhythmic energy of the ocean tides.
+
+## Key ideas
+
+- Fluvial processes involve the continuous cycle of erosion, transportation, and deposition, which collectively reshape the Earth's surface features.
+- A river’s ability to move sediment, known as its transport capacity, is directly tied to the velocity and volume of the water flowing through the channel.
+- Deposition occurs when a river loses energy, creating distinct landforms like alluvial fans, floodplains, and oxbow lakes.
+- The constant interaction between erosion on the outside of river bends and deposition on the inside causes river channels to shift and meander over time.

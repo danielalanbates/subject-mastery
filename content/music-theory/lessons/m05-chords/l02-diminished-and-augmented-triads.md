@@ -1,0 +1,24 @@
+# Diminished and Augmented Triads
+
+Imagine you are standing on a perfectly level floor. That is the feeling of a major or minor triad—a sense of stability, a place where the music can rest. But now, imagine stepping onto a floor that is tilted, or perhaps one that is slightly elastic and unstable. You feel an immediate, physical need to move, to regain your balance. In the world of harmony, diminished and augmented triads are that tilted floor. They are chords that refuse to sit still, creating a unique, restless energy that pulls the listener toward a more stable destination.
+
+In our last lesson, we built major and minor triads by stacking two intervals of thirds. A major triad consists of a root, a major third, and a perfect fifth. A minor triad uses a root, a minor third, and a perfect fifth. Notice that in both cases, the distance from the bottom note to the top note is a perfect fifth. That perfect fifth acts as an anchor, providing a sense of consonant clarity. Diminished and augmented triads break this rule. They alter that fifth, shrinking it or stretching it, which fundamentally changes the character of the entire chord.
+
+Let us start with the diminished triad. To build one, you begin with a root, add a minor third, and then add a diminished fifth. If you take a C major triad—C, E, and G—and lower the top note by one half step to G flat, you have created a C diminished triad. The interval between C and G flat is a diminished fifth, often called a tritone. Because the fifth is "squashed," the chord sounds tight, tense, and somewhat claustrophobic. It feels like a question that demands an immediate answer.
+
+The augmented triad is the polar opposite. Instead of shrinking the fifth, we stretch it. You begin with a root, add a major third, and then add an augmented fifth. Take that same C major triad—C, E, and G—and raise the G by one half step to G sharp. The distance from C to G sharp is an augmented fifth. This creates an ethereal, shimmering, and highly unstable sound. It lacks the grounded quality of major or minor chords because the augmented fifth is so wide and dissonant that the ear struggles to find a clear center of gravity.
+
+These two types of chords appear frequently in classical, jazz, and even film music to create emotional shifts. A diminished triad often acts as a bridge, leading the ear toward a nearby stable chord. You might hear it in a suspenseful movie score, where it creates a sense of impending danger or mystery. An augmented triad, by contrast, has a magical, dreamlike quality. Because it is so symmetrical, it can sound almost suspended in time, disconnected from the standard rules of gravity that usually govern musical movement.
+
+Let us walk through a quick construction of these chords in a new key. Consider the note D as our root. To build a D diminished triad, we start with D, move up a minor third to F, and then move up another minor third to A flat. That interval from D to A flat is our diminished fifth. Now, for the augmented version, we start again at D, move up a major third to F sharp, and then move up another major third to A sharp. The interval from D to A sharp is our augmented fifth.
+
+The beauty of these altered triads is that they provide the color palette for musical tension. If major and minor chords are the walls and the floor of a house, diminished and augmented triads are the windows and the mirrors. They change how we perceive the space, bending the light of the harmony. They do not exist to be "comfortable"; they exist to drive the narrative of the music forward, pushing us to resolve that tension into something more familiar.
+
+As you begin to identify these by ear, look for that "tilted" sensation. A diminished triad will feel like it is sliding downward, while an augmented triad will feel like it is floating upward, trying to expand. Once you master the construction of these chords, you are no longer limited to the basic building blocks of harmony. You gain the ability to manipulate the listener’s expectations, creating moments of deep emotional contrast. Next, we will take these three-note structures and flip them, learning how to reorder the notes to create new textures while keeping the same harmonic identity.
+
+## Key ideas
+
+- Diminished triads are constructed by stacking a minor third and a diminished fifth, resulting in a sound that is tense and requires resolution.
+- Augmented triads are constructed by stacking a major third and an augmented fifth, creating a wide, shimmering, and highly unstable harmonic quality.
+- Altering the perfect fifth interval is the primary method for creating these "unstable" chords, which serve as essential tools for building musical suspense and motion.
+- While major and minor triads provide stability, diminished and augmented triads act as harmonic bridges that pull the listener toward new destinations.

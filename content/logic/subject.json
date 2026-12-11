@@ -1,0 +1,394 @@
+{
+  "id": "logic",
+  "title": "Logic",
+  "tagline": "Valid reasoning, fallacies, propositional and predicate logic.",
+  "description": "A complete introductory logic path at college level. It starts with arguments, language and fallacies, then teaches categorical logic, propositional logic with truth tables and natural deduction, and predicate logic with quantifiers, and ends with induction, modal ideas and the great limitative results, so the learner can tell a valid argument from a persuasive one.",
+  "category": "Mathematics & Computing",
+  "color": "#9333ea",
+  "modules": [
+    {
+      "id": "m01-what-logic-studies",
+      "title": "What Logic Studies",
+      "summary": "Learners will understand what logic is, what an argument is, and what makes one good.",
+      "lessons": [
+        {
+          "id": "l01-arguments-and-conclusions",
+          "title": "Arguments and Conclusions",
+          "summary": "Learners will understand how to pick premises and a conclusion out of ordinary speech."
+        },
+        {
+          "id": "l02-validity-and-soundness",
+          "title": "Validity and Soundness",
+          "summary": "Learners will understand validity, soundness and why truth alone is not enough."
+        },
+        {
+          "id": "l03-deduction-and-induction",
+          "title": "Deduction and Induction",
+          "summary": "Learners will understand the difference between deductive and inductive support."
+        },
+        {
+          "id": "l04-strong-and-weak-arguments",
+          "title": "Strong and Weak Arguments",
+          "summary": "Learners will understand strength, cogency and degrees of inductive support."
+        },
+        {
+          "id": "l05-why-logic-matters",
+          "title": "Why Logic Matters",
+          "summary": "Learners will understand what logic can and cannot do for thinking and discussion."
+        }
+      ]
+    },
+    {
+      "id": "m02-language-and-meaning",
+      "title": "Language and Meaning",
+      "summary": "Learners will understand how language can help or hinder clear reasoning.",
+      "lessons": [
+        {
+          "id": "l01-uses-of-language",
+          "title": "Uses of Language",
+          "summary": "Learners will understand the informative, expressive and directive uses of language."
+        },
+        {
+          "id": "l02-vagueness-and-ambiguity",
+          "title": "Vagueness and Ambiguity",
+          "summary": "Learners will understand vagueness, ambiguity and how each one breeds confusion."
+        },
+        {
+          "id": "l03-definitions-that-work",
+          "title": "Definitions That Work",
+          "summary": "Learners will understand what makes a definition clear, fair and useful."
+        },
+        {
+          "id": "l04-emotive-language",
+          "title": "Emotive Language",
+          "summary": "Learners will understand how loaded words steer judgment without giving reasons."
+        },
+        {
+          "id": "l05-meaning-and-reference",
+          "title": "Meaning and Reference",
+          "summary": "Learners will understand how words pick out things and why that can go wrong."
+        }
+      ]
+    },
+    {
+      "id": "m03-fallacies-of-relevance",
+      "title": "Fallacies of Relevance",
+      "summary": "Learners will understand the fallacies that distract rather than support a conclusion.",
+      "lessons": [
+        {
+          "id": "l01-appeals-to-force-and-pity",
+          "title": "Appeals to Force and Pity",
+          "summary": "Learners will understand why threats and pity are not reasons for a conclusion."
+        },
+        {
+          "id": "l02-appeals-to-the-people",
+          "title": "Appeals to the People",
+          "summary": "Learners will understand appeals to popularity and to tradition and their limits."
+        },
+        {
+          "id": "l03-against-the-person",
+          "title": "Against the Person",
+          "summary": "Learners will understand personal attacks and why they miss the argument."
+        },
+        {
+          "id": "l04-straw-man-arguments",
+          "title": "Straw Man Arguments",
+          "summary": "Learners will understand the straw man fallacy and how to answer the real argument."
+        },
+        {
+          "id": "l05-red-herrings",
+          "title": "Red Herrings",
+          "summary": "Learners will understand red herrings and missing the point in live discussion."
+        }
+      ]
+    },
+    {
+      "id": "m04-fallacies-of-weak-induction",
+      "title": "Fallacies of Weak Induction",
+      "summary": "Learners will understand the fallacies that offer too little evidence for their conclusions.",
+      "lessons": [
+        {
+          "id": "l01-appeal-to-ignorance",
+          "title": "Appeal to Ignorance",
+          "summary": "Learners will understand why not knowing otherwise is not evidence for a claim."
+        },
+        {
+          "id": "l02-hasty-generalization",
+          "title": "Hasty Generalization",
+          "summary": "Learners will understand how small or biased samples produce hasty generalizations."
+        },
+        {
+          "id": "l03-false-cause",
+          "title": "False Cause",
+          "summary": "Learners will understand false cause reasoning and the post hoc fallacy."
+        },
+        {
+          "id": "l04-slippery-slope",
+          "title": "Slippery Slope",
+          "summary": "Learners will understand when a slippery slope is a warning and when it is a fallacy."
+        },
+        {
+          "id": "l05-weak-analogy",
+          "title": "Weak Analogy",
+          "summary": "Learners will understand weak analogies and what makes an analogy strong."
+        }
+      ]
+    },
+    {
+      "id": "m05-fallacies-of-presumption",
+      "title": "Fallacies of Presumption",
+      "summary": "Learners will understand fallacies that assume what needs proving or force false choices.",
+      "lessons": [
+        {
+          "id": "l01-begging-the-question",
+          "title": "Begging the Question",
+          "summary": "Learners will understand circular reasoning and how to spot it."
+        },
+        {
+          "id": "l02-complex-questions",
+          "title": "Complex Questions",
+          "summary": "Learners will understand loaded questions that smuggle in an assumption."
+        },
+        {
+          "id": "l03-false-dichotomy",
+          "title": "False Dichotomy",
+          "summary": "Learners will understand false dichotomies and the middle options they hide."
+        },
+        {
+          "id": "l04-equivocation-and-amphiboly",
+          "title": "Equivocation and Amphiboly",
+          "summary": "Learners will understand equivocation, amphiboly and arguments that shift meaning."
+        },
+        {
+          "id": "l05-composition-and-division",
+          "title": "Composition and Division",
+          "summary": "Learners will understand the fallacies of composition and division."
+        }
+      ]
+    },
+    {
+      "id": "m06-categorical-propositions",
+      "title": "Categorical Propositions",
+      "summary": "Learners will understand the four standard categorical forms and their relations.",
+      "lessons": [
+        {
+          "id": "l01-four-standard-forms",
+          "title": "Four Standard Forms",
+          "summary": "Learners will understand the four standard forms of categorical propositions."
+        },
+        {
+          "id": "l02-quality-quantity-and-distribution",
+          "title": "Quality Quantity and Distribution",
+          "summary": "Learners will understand quality, quantity and which terms are distributed."
+        },
+        {
+          "id": "l03-square-of-opposition",
+          "title": "The Square of Opposition",
+          "summary": "Learners will understand the square of opposition and its immediate inferences."
+        },
+        {
+          "id": "l04-conversion-and-obversion",
+          "title": "Conversion and Obversion",
+          "summary": "Learners will understand conversion, obversion and contraposition."
+        },
+        {
+          "id": "l05-existential-import",
+          "title": "Existential Import",
+          "summary": "Learners will understand existential import and the modern square of opposition."
+        }
+      ]
+    },
+    {
+      "id": "m07-categorical-syllogisms",
+      "title": "Categorical Syllogisms",
+      "summary": "Learners will understand syllogisms, their mood and figure, and how to test them.",
+      "lessons": [
+        {
+          "id": "l01-standard-form-syllogisms",
+          "title": "Standard Form Syllogisms",
+          "summary": "Learners will understand the standard form of a categorical syllogism."
+        },
+        {
+          "id": "l02-mood-and-figure",
+          "title": "Mood and Figure",
+          "summary": "Learners will understand mood and figure and how they name a syllogism."
+        },
+        {
+          "id": "l03-rules-for-validity",
+          "title": "Rules for Validity",
+          "summary": "Learners will understand the rules that decide whether a syllogism is valid."
+        },
+        {
+          "id": "l04-venn-diagrams-in-words",
+          "title": "Venn Diagrams in Words",
+          "summary": "Learners will understand how Venn diagrams test syllogisms without seeing one."
+        },
+        {
+          "id": "l05-enthymemes-and-sorites",
+          "title": "Enthymemes and Sorites",
+          "summary": "Learners will understand enthymemes and sorites in ordinary reasoning."
+        }
+      ]
+    },
+    {
+      "id": "m08-propositional-logic-basics",
+      "title": "Propositional Logic Basics",
+      "summary": "Learners will understand compound statements and the five logical operators.",
+      "lessons": [
+        {
+          "id": "l01-simple-and-compound-statements",
+          "title": "Simple and Compound Statements",
+          "summary": "Learners will understand the difference between simple and compound statements."
+        },
+        {
+          "id": "l02-negation-and-conjunction",
+          "title": "Negation and Conjunction",
+          "summary": "Learners will understand negation and conjunction and their truth conditions."
+        },
+        {
+          "id": "l03-disjunction-and-the-conditional",
+          "title": "Disjunction and the Conditional",
+          "summary": "Learners will understand disjunction and the conditional and their truth conditions."
+        },
+        {
+          "id": "l04-biconditional",
+          "title": "The Biconditional",
+          "summary": "Learners will understand the biconditional and when two statements say the same thing."
+        },
+        {
+          "id": "l05-well-formed-formulas",
+          "title": "Well Formed Formulas",
+          "summary": "Learners will understand well-formed formulas and how to read complex statements."
+        }
+      ]
+    },
+    {
+      "id": "m09-truth-tables",
+      "title": "Truth Tables",
+      "summary": "Learners will understand how truth tables decide the status of statements and arguments.",
+      "lessons": [
+        {
+          "id": "l01-building-a-truth-table",
+          "title": "Building a Truth Table",
+          "summary": "Learners will understand how to build a truth table row by row."
+        },
+        {
+          "id": "l02-tautologies-and-contradictions",
+          "title": "Tautologies and Contradictions",
+          "summary": "Learners will understand tautologies, contradictions and contingent statements."
+        },
+        {
+          "id": "l03-testing-argument-validity",
+          "title": "Testing Argument Validity",
+          "summary": "Learners will understand how truth tables test whether an argument is valid."
+        },
+        {
+          "id": "l04-indirect-truth-tables",
+          "title": "Indirect Truth Tables",
+          "summary": "Learners will understand the indirect truth table method for testing validity."
+        },
+        {
+          "id": "l05-common-argument-forms",
+          "title": "Common Argument Forms",
+          "summary": "Learners will understand modus ponens, modus tollens and the other common valid forms."
+        }
+      ]
+    },
+    {
+      "id": "m10-natural-deduction",
+      "title": "Natural Deduction",
+      "summary": "Learners will understand how to prove validity step by step with rules of inference.",
+      "lessons": [
+        {
+          "id": "l01-rules-of-inference",
+          "title": "Rules of Inference",
+          "summary": "Learners will understand the basic rules of inference and how to apply them."
+        },
+        {
+          "id": "l02-rules-of-replacement",
+          "title": "Rules of Replacement",
+          "summary": "Learners will understand the rules of replacement and when each one applies."
+        },
+        {
+          "id": "l03-conditional-proof",
+          "title": "Conditional Proof",
+          "summary": "Learners will understand conditional proof and how it discharges an assumption."
+        },
+        {
+          "id": "l04-indirect-proof",
+          "title": "Indirect Proof",
+          "summary": "Learners will understand indirect proof and how a contradiction settles a claim."
+        },
+        {
+          "id": "l05-proofs-as-discipline",
+          "title": "Proofs as Discipline",
+          "summary": "Learners will understand how a finished proof shows validity beyond doubt."
+        }
+      ]
+    },
+    {
+      "id": "m11-predicate-logic",
+      "title": "Predicate Logic",
+      "summary": "Learners will understand predicates, quantifiers and translation into predicate notation.",
+      "lessons": [
+        {
+          "id": "l01-predicates-and-subjects",
+          "title": "Predicates and Subjects",
+          "summary": "Learners will understand predicates and how they combine with subjects."
+        },
+        {
+          "id": "l02-universal-quantifiers",
+          "title": "Universal Quantifiers",
+          "summary": "Learners will understand universal quantification and what 'for all' claims."
+        },
+        {
+          "id": "l03-existential-quantifiers",
+          "title": "Existential Quantifiers",
+          "summary": "Learners will understand existential quantification and what 'there exists' claims."
+        },
+        {
+          "id": "l04-translating-into-predicate-logic",
+          "title": "Translating into Predicate Logic",
+          "summary": "Learners will understand how to translate ordinary sentences into predicate notation."
+        },
+        {
+          "id": "l05-categorical-propositions-revisited",
+          "title": "Categorical Propositions Revisited",
+          "summary": "Learners will understand categorical propositions in predicate notation."
+        }
+      ]
+    },
+    {
+      "id": "m12-quantifiers-and-beyond",
+      "title": "Quantifiers and Beyond",
+      "summary": "Learners will understand multiple quantifiers, identity and the limits of logic.",
+      "lessons": [
+        {
+          "id": "l01-multiple-quantifiers",
+          "title": "Multiple Quantifiers",
+          "summary": "Learners will understand how the order of quantifiers changes what is claimed."
+        },
+        {
+          "id": "l02-relations-and-identity",
+          "title": "Relations and Identity",
+          "summary": "Learners will understand relational predicates and the identity relation."
+        },
+        {
+          "id": "l03-quantifier-inference-rules",
+          "title": "Quantifier Inference Rules",
+          "summary": "Learners will understand instantiation and generalization for quantifiers."
+        },
+        {
+          "id": "l04-modal-logic-in-brief",
+          "title": "Modal Logic in Brief",
+          "summary": "Learners will understand necessity and possibility in modal logic."
+        },
+        {
+          "id": "l05-paradoxes-and-incompleteness",
+          "title": "Paradoxes and Incompleteness",
+          "summary": "Learners will understand the liar paradox, Russell's paradox and Godel's theorems in plain words."
+        }
+      ]
+    }
+  ]
+}

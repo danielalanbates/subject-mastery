@@ -1,0 +1,27 @@
+# Why Logic Matters
+
+We began this module with a simple skill, taking an argument apart to find its premises and its conclusion. We then learned to judge deductive arguments by validity and soundness, to tell deduction from induction, and to judge inductive arguments by strength and cogency. That is a real body of knowledge, and it is worth asking what it is for. What can logic do for your thinking, and what can it not do. This lesson answers those questions, because a clear thinker should know both the power and the limits of the tools they use.
+
+The first thing logic can do is slow you down. Most poor thinking is fast thinking. Someone makes a claim, it feels right or wrong, and you accept it or reject it at once. Logic gives you a pause, a set of questions to ask before you decide. What is the conclusion. What are the premises. Does the conclusion follow. Are the premises true. Those four questions take only a moment to ask, and they often change the outcome. A claim that felt convincing may turn out to rest on a single doubtful premise. A claim that felt wrong may turn out to have a solid argument behind it.
+
+The second thing logic can do is make disagreements better. Many disagreements go in circles because the people involved are not disagreeing about the same thing. One person is disputing a premise, while the other is defending the connection between the premises and the conclusion, and neither notices the difference. Logic gives you a shared language for naming the disagreement. You can say that you accept the premises but deny that they support the conclusion, or that you accept the reasoning but doubt a premise.
+
+The third thing logic can do is protect you from being misled, including by yourself. Advertisements, political speeches, and online posts are full of arguments that look strong and are not. They lean on a true premise and a true conclusion, while the connection between them is missing. They offer a single vivid example as if it proved a general rule. They present a false choice, as if only two options existed when several are available. Once you can name these moves, they lose much of their force. You can still be persuaded, but you will be persuaded by reasons rather than by tricks of presentation.
+
+The fourth thing logic can do is improve the arguments you give, not only the arguments you receive. When you know what a good argument looks like, you can build one on purpose. You can state your conclusion clearly, choose premises your listener will accept, and make the connection between them explicit. You can notice when you are leaning on a premise you have not defended, and either defend it or soften your conclusion to match the evidence you actually have. That is a generous way to argue, because it respects your listener enough to show your work.
+
+These are real benefits, and they are worth the effort of study. But honesty requires us to name the limits as well, and there are several. The first limit is that logic cannot tell you whether a premise is true. A valid argument with false premises is unsound, but logic alone cannot show you which premises are false. For that you need observation, experiment, testimony, history, and the other sources of knowledge. Logic tells you what follows if the premises are true. It does not tell you whether they are true.
+
+The second limit is that logic cannot settle questions of value by itself. Whether a policy is fair, whether a work of art is beautiful, whether an action is right, these questions involve judgments about what matters, and those judgments are not settled by validity or strength alone. Logic can clarify the argument, expose a hidden assumption, or show that a conclusion does not follow. It cannot tell you what to care about. Two people can reason perfectly well and still disagree, because they start from different values.
+
+So what should you take from this module. Take the habit of finding the argument inside the speech, of asking for the premises and the conclusion, and of judging the connection between them before judging the conclusion itself. Take the distinction between validity and truth, and the reminder that a true conclusion does not make an argument valid, and a valid argument can have false premises. These habits will not make you right about everything. They will make you clearer about why you believe what you believe, and clearer about what would change your mind. That clarity is the real payoff of studying logic.
+
+The journey does not end here. Logic begins with arguments, but arguments are made of language, and language can help or hinder clear reasoning in ways that go beyond form and evidence. Words can be vague, ambiguous, or loaded with feeling. Definitions can be clear or confused. A single word can carry two meanings, and an argument can quietly shift from one to the other. In our next module, we will explore Uses of Language, and learn how the words we choose shape the arguments we make.
+
+## Key ideas
+
+- Logic slows thinking down in a useful way, giving you questions to ask before you accept or reject a claim.
+- Logic makes disagreements better by giving you a shared language for naming exactly where you differ.
+- Logic protects you from misleading arguments, including the weak arguments you may offer for your own views.
+- Logic improves the arguments you give, helping you state conclusions clearly and show your work.
+- Logic cannot tell you whether a premise is true or settle questions of value by itself.

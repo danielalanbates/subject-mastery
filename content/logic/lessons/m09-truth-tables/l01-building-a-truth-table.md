@@ -1,0 +1,21 @@
+# Building a Truth Table
+
+A truth table is a method for working out the truth value of a statement in every possible case, and it is the most reliable tool in propositional logic. It does not ask you to guess, and it does not ask you to trust your intuition. It asks you to list every combination of truth values for the letters, and then to work out the value of the whole statement for each combination, one operator at a time. If you can build a truth table, you can settle any question about a single statement, and with a small extension you can settle questions about whole arguments.
+
+The first step is to decide how many rows the table needs. Each letter can be true or false, so a statement with one letter has two rows, a statement with two letters has four rows, and a statement with three letters has eight rows. In general, each new letter doubles the number of rows. This is why truth tables are practical for small statements and impractical for large ones. A statement with ten letters would need more than a thousand rows, and logicians have faster methods for those cases, which you will meet later in this module.
+
+The second step is to list the combinations in a standard order, so that no combination is missed and none is repeated. For two letters, p and q, the standard order is true and true, then true and false, then false and true, then false and false. For three letters, p, q, and r, the order begins with all three true, then works down through the combinations in the same pattern, ending with all three false. The pattern is that the first letter stays true for the first half of the rows and false for the second half, the second letter alternates in blocks of half that size, and the last letter alternates every row. You do not need to memorize the pattern. You need only to check at the end that every combination appears exactly once.
+
+The third step is to work out the value of the whole statement for each row, starting with the innermost operators and working outward to the main operator. Take the statement p and not q. Let p stand for it is raining, and let q stand for the game is cancelled. The statement says that it is raining and the game is not cancelled. Work through the four rows in order. In the first row, p is true and q is true, so not q is false, and p and not q is false, because a conjunction needs both parts true. In the second row, p is true and q is false, so not q is true, and p and not q is true, because both parts are true. In the third row, p is false and q is true, so not q is false, and p and not q is false. In the fourth row, p is false and q is false, so not q is true, but p and not q is still false, because p is false. The whole statement is true in exactly one row, the second row, where it is raining and the game is not cancelled.
+
+Now try a conditional, if p then q, with the same letters. In the first row, p is true and q is true, so the conditional is true. In the second row, p is true and q is false, so the conditional is false, because this is the one row where the antecedent is true and the consequent is false. In the third row, p is false and q is true, so the conditional is true, because a false antecedent never breaks the promise. In the fourth row, p is false and q is false, so the conditional is true for the same reason. The conditional is true in three rows and false in one, and that one false row is the case that matters most when you test arguments.
+
+In our next lesson, we will use truth tables to sort statements into three kinds, tautologies, contradictions, and contingent statements, and we will learn what each kind tells you about the statement.
+
+## Key ideas
+
+- A truth table lists every combination of truth values for the letters, with two rows for one letter, four for two letters, and eight for three letters.
+- Combinations are listed in a standard order, true and true, then true and false, then false and true, then false and false, so that none is missed or repeated.
+- Fill in the table from the innermost operators outward, with the main operator last.
+- A conditional is false in exactly one row, where its antecedent is true and its consequent is false.
+- A truth table answers completely what a statement claims, showing every case where it is true and every case where it is false.

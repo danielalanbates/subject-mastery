@@ -796,4 +796,53 @@ The urinary system, fluid balance, reproduction and development: the kidneys and
                     "judgments to the listener, respectfully and without dismissing any view. Biology and Chemistry are "
                     "separate subjects: review chemistry and cell biology only as far as each body system needs it.",
     },
+    "logic": {
+        "title": "Logic",
+        "tagline": "Valid reasoning, fallacies, propositional and predicate logic.",
+        "description": ("A complete introductory logic path at college level. It starts with "
+                       "arguments, language and fallacies, then teaches categorical logic, "
+                       "propositional logic with truth tables and natural deduction, and predicate "
+                       "logic with quantifiers, and ends with induction, modal ideas and the great "
+                       "limitative results, so the learner can tell a valid argument from a "
+                       "persuasive one."),
+        "category": "Mathematics & Computing",
+        "color": "#9333ea",
+        "reference": """\
+Align scope and order with a standard introductory logic course (the chapter order of Hurley, A Concise Introduction to Logic, used as a reference only):
+Basic concepts: what logic studies; arguments, premises and conclusions; validity, soundness and strength; deduction and induction; the uses and limits of logic.
+Language: meaning and definition; the uses of language (informative, expressive, directive, ceremonial, performative); vagueness, ambiguity and equivocation; definitions by genus and difference, and the rules for good definitions.
+Fallacies: fallacies of relevance (appeal to force, to pity, to the people, against the person, accident, straw man, missing the point, red herring); fallacies of weak induction (appeal to unqualified authority, appeal to ignorance, hasty generalization, false cause, slippery slope, weak analogy); fallacies of presumption, ambiguity and illicit transference (begging the question, complex question, false dichotomy, equivocation, amphiboly, composition, division).
+Categorical propositions: the four standard forms; quality, quantity and distribution; the traditional square of opposition; conversion, obversion and contraposition; existential import and the modern square.
+Categorical syllogisms: the standard form; mood and figure; the rules for validity; Venn diagrams described in words; enthymemes and sorites; the Aristotelian standpoint and its limits.
+Propositional logic: simple and compound statements; the operators (negation, conjunction, disjunction, conditional, biconditional) and their truth conditions; well-formed formulas; truth tables for single statements and for argument forms.
+Propositional arguments: testing validity with truth tables; indirect truth tables; the method of assigning truth values; common argument forms (modus ponens, modus tollens, hypothetical syllogism, disjunctive syllogism, constructive dilemma).
+Natural deduction: the rules of inference; the rules of replacement; conditional proof and indirect proof; proofs as a disciplined way of showing validity.
+Predicate logic: singular and general propositions; predicates and the universe of discourse; the quantifiers (universal and existential); translation into predicate notation; categorical propositions in predicate logic.
+Quantifiers and relations: multiple quantifiers and their order; relational predicates; identity; definite descriptions; the rules for quantifier inference (universal and existential instantiation and generalization).
+Induction and probability: enumerative induction and its limits; analogical reasoning; Mill's methods of causal reasoning (agreement, difference, joint method, concomitant variation); probability in plain words and the limits of inductive support.
+Beyond the basics: modal logic in brief (necessity and possibility); the paradoxes (the liar, Russell's paradox, the sorites); Godel's incompleteness theorems in plain words; what logic can and cannot settle.
+""",
+        "guidance": ("Teach logic as a skill, not as a list of names: every rule must be shown "
+                       "working on an ordinary argument, step by step, in full sentences. Write every "
+                       "logical symbol in words, every time: 'not', 'and', 'or', 'if then', 'if and "
+                       "only if', 'for all', 'there exists'. Never type symbols such as the negation "
+                       "sign, the conjunction sign, the horseshoe, the triple bar, the universal or "
+                       "existential quantifier, or the turnstile. Describe truth tables row by row in "
+                       "words ('when the first statement is true and the second is false, the "
+                       "conditional is false') and describe Venn diagrams by naming which regions are "
+                       "shaded or marked. Use propositional letters other than a, and use x, y and z "
+                       "for variables, never a. Give the classical example arguments (Socrates is "
+                       "mortal, and the like) and then fresh everyday ones, and say plainly where the "
+                       "classical system has rivals (many-valued logic, intuitionism, relevance "
+                       "logic). Write every symbol and expression in words, every time, and never type "
+                       "symbols, equations, code, tables or abbreviations in capitals in the prose. "
+                       "The narrator's voice reads a lone letter a as the word 'a' (it says 'uh'), so "
+                       "never use a or capital A as the name of a variable, quantity, point, set or "
+                       "event; use other letters or the role name instead. Never put a colon between "
+                       "numbers, which the voice reads as a Bible verse. Write numbers of four or more "
+                       "digits that are not years with commas (1,250), because a bare 1250 is read as "
+                       "a year. When a fallacy is named, give the argument first and let the learner "
+                       "see the flaw before naming it; never diagnose a real person's argument as a "
+                       "fallacy without showing the reasoning."),
+    },
 }

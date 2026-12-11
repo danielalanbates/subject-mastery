@@ -107,6 +107,7 @@ class Subject:
         self.raw = raw
         self.id = raw['id']
         self.title = raw['title']
+        self.category = raw.get('category') or 'Other'
         self.lessons = walk(raw, [], [raw['id']])
         self.text = [l for l in self.lessons if l.get('hasText')]
         self.keys = [l['key'] for l in self.text]
@@ -332,6 +333,11 @@ def lesson_route(key):
     return '#/l/' + key
 
 
+def cat_slug(cat):
+    """The topic-group route slug for a catalog category (mirrors tree.js categorySlug)."""
+    return re.sub(r'[^a-z0-9]+', '-', cat.lower()).strip('-')
+
+
 # ---------------------------------------------------------------------------
 # Checks
 # ---------------------------------------------------------------------------
@@ -450,16 +456,24 @@ def g_known_every_page(r, subjects):
         bar = r.subject_bar()
         check(f'[{r.label}] Already Known on every {S.title} page ({len(S.keys)} pages) marks it known and advances; bar ends at 100%',
               not failures and not not_known and bar['pct'] == 100, json.dumps([failures[:3], not_known[:3], bar]))
-        # every page done: selecting the subject starts again at the beginning
+    # every page of every subject in a topic done: the topic card says Review
+    # and starts at the topic's first page (first subject in catalog order)
+    seen_cats = []
+    for S in subjects:
+        if S.category not in seen_cats:
+            seen_cats.append(S.category)
+    for cat in seen_cats:
+        cat_subjects = [S for S in subjects if S.category == cat]
+        first = cat_subjects[0]
         r.goto('#/', '.subject-card')
-        btn = r.page.get_by_role('button', name=f'Review {S.title}', exact=True)
+        btn = r.page.get_by_role('button', name=f'Review {cat}', exact=True)
         has_review = btn.count() == 1
         if has_review:
             btn.click()
             r.wait_hash_change('#/')
-        at_start = r.hash() == lesson_route(S.keys[0])
+        at_start = r.hash() == lesson_route(first.keys[0])
         r.pause_if_playing()
-        check(f'[{r.label}] {S.title} fully known: the subject button says Review and starts at the first page', has_review and at_start, r.hash())
+        check(f'[{r.label}] {cat} fully known: the topic button says Review and starts at the first page', has_review and at_start, r.hash())
     r.shot('known_every_page_done')
     return total
 
@@ -550,27 +564,36 @@ def g_topics(r, S):
         note(f'{S.title}: the published tree has one level of topics, so deeper sub-topics were checked only in the fixture e2e.')
 
 
-def g_resume(r, S):
-    """GOAL: selecting a subject resumes where the user left off (or the beginning); any page can be started."""
+def g_resume(r, S, subjects):
+    """GOAL: selecting a topic resumes where the user left off (or the beginning); any page can be started."""
+    cat = S.category
+    cat_subjects = [X for X in subjects if X.category == cat]
+    first = cat_subjects[0]
     r.fresh()
-    btn = r.page.get_by_role('button', name=f'Start {S.title}', exact=True)
-    check(f'[{r.label}] new learner: catalog button reads "Start {S.title}"', btn.count() == 1)
+    btn = r.page.get_by_role('button', name=f'Start {cat}', exact=True)
+    check(f'[{r.label}] new learner: topic button reads "Start {cat}"', btn.count() == 1)
     btn.click()
     r.wait_hash_change('#/')
     r.pause_if_playing()
-    check(f'[{r.label}] Start opens the first page of {S.title}', r.hash() == lesson_route(S.keys[0]), r.hash())
+    check(f'[{r.label}] Start opens the first page of {cat} ({first.title})', r.hash() == lesson_route(first.keys[0]), r.hash())
     for k in S.keys[:2]:
         r.goto(lesson_route(k), '.lesson-title-row')
         r.page.get_by_role('button', name='Already Known', exact=True).click()
         r.wait_hash_change(lesson_route(k))
     r.pause_if_playing()
     r.goto('#/', '.subject-card')
-    r.page.wait_for_function("(t) => !!document.querySelector(`[aria-label='Continue ${t}']`)", arg=S.title, timeout=8000)
+    r.page.wait_for_function("(t) => !!document.querySelector(`[aria-label='Continue ${t}']`)", arg=cat, timeout=8000)
     r.shot('resume_catalog_continue')
-    r.page.get_by_role('button', name=f'Continue {S.title}', exact=True).click()
+    r.page.get_by_role('button', name=f'Continue {cat}', exact=True).click()
     r.wait_hash_change('#/')
     r.pause_if_playing()
-    check(f'[{r.label}] Continue {S.title} resumes at the first unfinished page (page 3)', r.hash() == lesson_route(S.keys[2]), r.hash())
+    p = r.progress()
+    want = next((k for X in cat_subjects for k in X.keys if (p.get(k) or {}).get('status') != 'known'), first.keys[0])
+    check(f'[{r.label}] Continue {cat} resumes at the first unfinished page in the topic', r.hash() == lesson_route(want), r.hash())
+    # the topic's detail page lists its subjects with their own cards
+    r.goto(f'#/t/{cat_slug(cat)}', '.subject-card')
+    cards = r.page.locator('.topic-group .subject-card').count()
+    check(f'[{r.label}] topic page #/t/{cat_slug(cat)} lists the {len(cat_subjects)} subjects in {cat}', cards == len(cat_subjects), str(cards))
     # start anywhere: a page from the middle of the path, by its row
     mid = S.keys[len(S.keys) // 2]
     r.goto('#/s/' + S.id, '.lesson-link')
@@ -1091,7 +1114,7 @@ def main():
                     steps = [('kbar', lambda: g_kbar(r, A)), ('rise', lambda: g_rise(r, A)),
                              ('known', lambda: g_known_every_page(r, subjects if w >= 700 else subjects[:1])),
                              ('autoplay', lambda: g_autoplay(r, A)), ('topics', lambda: g_topics(r, A)),
-                             ('resume', lambda: g_resume(r, B)), ('plan', lambda: g_plan(r, A, B)),
+                             ('resume', lambda: g_resume(r, B, subjects)), ('plan', lambda: g_plan(r, A, B)),
                              ('profile', lambda: g_profile(r, subjects)), ('iq', lambda: g_iq(r, A)),
                              ('about', lambda: g_about(r, subjects))]
                     for group, fn in steps:

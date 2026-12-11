@@ -190,6 +190,75 @@ export function latestInProgress(progress, keys) {
   return best;
 }
 
+/**
+ * Slug for a catalog category ("Mathematics & Computing" -> "mathematics-computing").
+ * Used for the topic-group route (#/t/<slug>). Two categories that slug to the
+ * same string share a route; the first in catalog order wins (see renderTopicGroup).
+ */
+export function categorySlug(name) {
+  return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Group catalog subjects by their `category`, keeping catalog order inside each
+ * group. Groups are ordered most subjects first, then by category name — the same
+ * order as the "Coming to the library" section. Subjects without a category land
+ * in "Other". Returns [{ category, slug, subjects: [...] }].
+ * Derived from the catalog at runtime, so a new subject or category appears
+ * automatically with no code change.
+ */
+export function groupByCategory(subjects) {
+  const byCat = new Map();
+  for (const s of subjects || []) {
+    if (!s) continue;
+    const cat = (typeof s.category === 'string' && s.category.trim()) || 'Other';
+    if (!byCat.has(cat)) byCat.set(cat, []);
+    byCat.get(cat).push(s);
+  }
+  return [...byCat.entries()]
+    .map(([category, list]) => ({ category, slug: categorySlug(category), subjects: list }))
+    .sort((a, b) => b.subjects.length - a.subjects.length || a.category.localeCompare(b.category));
+}
+
+/**
+ * Aggregate knowledge across several subject indexes (catalog order).
+ * Same shape as knowledge(): { done, total, pct, minutesDone, minutesTotal }.
+ */
+export function topicKnowledge(indexes, progress) {
+  let done = 0;
+  let total = 0;
+  let minutesDone = 0;
+  let minutesTotal = 0;
+  for (const idx of indexes || []) {
+    if (!idx) continue;
+    const k = knowledge(idx, idx.id, progress);
+    done += k.done;
+    total += k.total;
+    minutesDone += k.minutesDone;
+    minutesTotal += k.minutesTotal;
+  }
+  return { done, total, pct: total ? Math.floor((done / total) * 100) : 0, minutesDone, minutesTotal };
+}
+
+/**
+ * Resume point for a whole topic (several subject indexes, catalog order): the
+ * most recently touched in-progress lesson anywhere in the topic; else the first
+ * unfinished lesson of the first subject that has one; else the first lesson of
+ * the first subject (review). Null when the topic has no subject index.
+ */
+export function topicResumeKey(indexes, progress) {
+  const list = (indexes || []).filter(Boolean);
+  if (!list.length) return null;
+  const allKeys = list.flatMap((idx) => textKeys(idx));
+  const recent = latestInProgress(progress, allKeys);
+  if (recent) return recent;
+  for (const idx of list) {
+    const k = resumeKey(idx, idx.id, progress);
+    if (k) return k;
+  }
+  return textKeys(list[0])[0] || null;
+}
+
 /** The deepest topic a lesson sits in (null when the lesson hangs directly off the subject). */
 export function topicOfLesson(index, lessonKey) {
   const l = index.lessons.get(lessonKey);

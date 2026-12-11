@@ -296,6 +296,39 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 10,
       "words": 817
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l03-prepositions-and-case-governance": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 9,
+      "words": 939
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l04-compound-verbs-with-prepositional-prefixes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 187,
+      "words": 689
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l05-reflexive-and-reciprocal-pronouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 734
     }
   },
   "outline": {

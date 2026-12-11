@@ -287,6 +287,74 @@
       "revise": "skipped (review passed)",
       "seconds": 192,
       "words": 725
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l01-passive-niphal-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 34,
+      "words": 809
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l02-intensive-active-piel-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 10,
+      "words": 830
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l03-intensive-passive-pual-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 59,
+      "words": 768
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l04-causative-active-hiphil-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 17,
+      "words": 796
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l05-causative-passive-hophal-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 8,
+      "words": 677
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l06-reflexive-hitpael-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 704
     }
   },
   "outline": {

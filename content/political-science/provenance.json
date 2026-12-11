@@ -322,6 +322,61 @@
       "revise": "skipped (review passed)",
       "seconds": 70,
       "words": 750
+    },
+    "political-science/m07-public-opinion-and-voting/l01-political-socialization-and-view-formation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 67,
+      "words": 768
+    },
+    "political-science/m07-public-opinion-and-voting/l02-measuring-opinion-through-polling": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 70,
+      "words": 689
+    },
+    "political-science/m07-public-opinion-and-voting/l03-determinants-of-voter-turnout": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 776
+    },
+    "political-science/m07-public-opinion-and-voting/l04-rational-choice-and-sociological-voting": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 90,
+      "words": 724
+    },
+    "political-science/m07-public-opinion-and-voting/l05-limits-and-biases-in-polling": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 792
     }
   },
   "outline": {

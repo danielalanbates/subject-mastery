@@ -283,6 +283,61 @@
       "revise": "skipped (review passed)",
       "seconds": 8,
       "words": 740
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l01-fluid-density-and-static-pressure": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 840
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l02-pascals-principle-and-hydraulics": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 9,
+      "words": 828
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l03-archimedes-principle-and-buoyancy": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 15,
+      "words": 751
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l04-fluid-flow-and-conservation-of-mass": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 750
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l05-pipe-friction-and-basic-pump-concepts": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 785
     }
   },
   "outline": {

@@ -326,6 +326,72 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 239,
       "words": 811
+    },
+    "art-history/m07-renaissance-revolution/l01-giotto-and-the-dawn-of-naturalism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 65,
+      "words": 924
+    },
+    "art-history/m07-renaissance-revolution/l02-brunelleschi-and-linear-perspective": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 91,
+      "words": 856
+    },
+    "art-history/m07-renaissance-revolution/l03-leonardo-and-the-mystery-of-sfumato": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 78,
+      "words": 854
+    },
+    "art-history/m07-renaissance-revolution/l04-michelangelo-and-the-heroic-body": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 815
+    },
+    "art-history/m07-renaissance-revolution/l05-raphael-and-high-renaissance-harmony": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 72,
+      "words": 830
+    },
+    "art-history/m07-renaissance-revolution/l06-venetian-color-and-titian": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 111,
+      "words": 883
     }
   },
   "outline": {

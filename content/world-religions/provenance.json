@@ -278,6 +278,61 @@
       "revise": "skipped (review passed)",
       "seconds": 7,
       "words": 801
+    },
+    "world-religions/m06-islamic-faith-and-life/l01-revelation-and-structure-of-the-quran": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 27,
+      "words": 841
+    },
+    "world-religions/m06-islamic-faith-and-life/l02-practice-of-the-five-pillars-of-islam": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 795
+    },
+    "world-religions/m06-islamic-faith-and-life/l03-origins-of-sunni-and-shia-denominations": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 878
+    },
+    "world-religions/m06-islamic-faith-and-life/l04-sharia-law-and-ethical-frameworks": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 846
+    },
+    "world-religions/m06-islamic-faith-and-life/l05-sufism-and-mystical-dimensions-of-islam": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 4,
+      "words": 843
     }
   },
   "outline": {

@@ -10,35 +10,35 @@ All 28 planned subjects have a spec (`pipeline/subjects_planned.py`) and an outl
 
 | Subject | Modules | Lessons written | Hand-reviewed | Hadley | Trevor |
 |---|---|---|---|---|---|
-| Logic | 12 | 30/60 | 0 | 0 | 0 |
-| Artificial Intelligence | 12 | 30/60 | 0 | 0 | 0 |
-| Geology | 12 | 30/60 | 0 | 0 | 0 |
-| Environmental Science | 12 | 30/60 | 0 | 0 | 0 |
-| Medicine Basics | 12 | 29/59 | 0 | 0 | 0 |
-| Nutrition | 12 | 30/60 | 0 | 0 | 0 |
-| Public Health | 12 | 30/60 | 0 | 0 | 0 |
-| Sociology | 12 | 31/61 | 0 | 0 | 0 |
-| Political Science | 12 | 29/57 | 0 | 0 | 0 |
-| Law Basics | 12 | 30/60 | 0 | 0 | 0 |
-| Geography | 12 | 30/60 | 0 | 0 | 0 |
-| Linguistics | 12 | 29/59 | 0 | 0 | 0 |
-| Accounting | 12 | 30/60 | 0 | 0 | 0 |
-| Finance | 12 | 30/60 | 0 | 0 | 0 |
-| Business Management | 12 | 30/61 | 0 | 0 | 0 |
-| Ancient Civilizations | 12 | 30/60 | 0 | 0 | 0 |
-| Ethics | 12 | 30/60 | 0 | 0 | 0 |
-| Literature | 12 | 30/60 | 0 | 0 | 0 |
-| Art History | 12 | 29/59 | 0 | 0 | 0 |
-| Music Theory | 12 | 30/59 | 0 | 0 | 0 |
-| Rhetoric & Writing | 12 | 30/59 | 0 | 0 | 0 |
-| Latin | 12 | 28/60 | 0 | 0 | 0 |
-| Koine Greek | 12 | 25/60 | 0 | 0 | 0 |
-| Biblical Hebrew | 12 | 26/62 | 0 | 0 | 0 |
-| Christian Apologetics | 12 | 25/60 | 0 | 0 | 0 |
-| World Religions | 12 | 25/55 | 0 | 0 | 0 |
-| Engineering Basics | 12 | 25/60 | 0 | 0 | 0 |
-| Electronics | 12 | 25/60 | 0 | 0 | 0 |
-| **All 28** | 336 | 806/1671 | 0 | 0 | 0 |
+| Logic | 12 | 35/60 | 0 | 0 | 0 |
+| Artificial Intelligence | 12 | 35/60 | 0 | 0 | 0 |
+| Geology | 12 | 35/60 | 0 | 0 | 0 |
+| Environmental Science | 12 | 35/60 | 0 | 0 | 0 |
+| Medicine Basics | 12 | 34/59 | 0 | 0 | 0 |
+| Nutrition | 12 | 35/60 | 0 | 0 | 0 |
+| Public Health | 12 | 35/60 | 0 | 0 | 0 |
+| Sociology | 12 | 36/61 | 0 | 0 | 0 |
+| Political Science | 12 | 34/57 | 0 | 0 | 0 |
+| Law Basics | 12 | 35/60 | 0 | 0 | 0 |
+| Geography | 12 | 35/60 | 0 | 0 | 0 |
+| Linguistics | 12 | 34/59 | 0 | 0 | 0 |
+| Accounting | 12 | 35/60 | 0 | 0 | 0 |
+| Finance | 12 | 35/60 | 0 | 0 | 0 |
+| Business Management | 12 | 36/61 | 0 | 0 | 0 |
+| Ancient Civilizations | 12 | 35/60 | 0 | 0 | 0 |
+| Ethics | 12 | 35/60 | 0 | 0 | 0 |
+| Literature | 12 | 35/60 | 0 | 0 | 0 |
+| Art History | 12 | 35/59 | 0 | 0 | 0 |
+| Music Theory | 12 | 34/59 | 0 | 0 | 0 |
+| Rhetoric & Writing | 12 | 35/59 | 0 | 0 | 0 |
+| Latin | 12 | 31/60 | 0 | 0 | 0 |
+| Koine Greek | 12 | 30/60 | 0 | 0 | 0 |
+| Biblical Hebrew | 12 | 32/62 | 0 | 0 | 0 |
+| Christian Apologetics | 12 | 30/60 | 0 | 0 | 0 |
+| World Religions | 12 | 30/55 | 0 | 0 | 0 |
+| Engineering Basics | 12 | 30/60 | 0 | 0 | 0 |
+| Electronics | 12 | 30/60 | 0 | 0 | 0 |
+| **All 28** | 336 | 946/1671 | 0 | 0 | 0 |
 
 Run: `write_lessons.py` in the local mirror `build/work-content` (module-major order, resumable, quota waits up to 24 h). Push to the repo with `SM_WORK_CONTENT=<mirror> python3 pipeline/sync_content.py push <subject ids>`.
 

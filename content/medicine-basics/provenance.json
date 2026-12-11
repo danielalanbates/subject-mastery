@@ -332,6 +332,61 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 62,
       "words": 955
+    },
+    "medicine-basics/m07-imaging-and-laboratory-tests/l01-common-blood-chemistry-panels": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 86,
+      "words": 803
+    },
+    "medicine-basics/m07-imaging-and-laboratory-tests/l02-principles-of-medical-imaging": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 161,
+      "words": 959
+    },
+    "medicine-basics/m07-imaging-and-laboratory-tests/l03-interpreting-the-reference-range": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 100,
+      "words": 899
+    },
+    "medicine-basics/m07-imaging-and-laboratory-tests/l04-biopsies-and-pathological-analysis": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 91,
+      "words": 910
+    },
+    "medicine-basics/m07-imaging-and-laboratory-tests/l05-role-of-functional-testing": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 899
     }
   },
   "outline": {

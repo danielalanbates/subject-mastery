@@ -331,6 +331,39 @@
       "revise": "skipped (review passed)",
       "seconds": 5,
       "words": 823
+    },
+    "latin/m07-pronouns-and-demonstratives/l01-personal-and-possessive-pronouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 44,
+      "words": 794
+    },
+    "latin/m07-pronouns-and-demonstratives/l02-reflexive-pronouns-and-adjectives": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 89,
+      "words": 837
+    },
+    "latin/m07-pronouns-and-demonstratives/l03-demonstratives-hic-ille-and-iste": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 55,
+      "words": 859
     }
   },
   "outline": {

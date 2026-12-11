@@ -333,6 +333,64 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 118,
       "words": 821
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l01-mechanical-and-chemical-digestion-processes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 856
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l02-enzymes-and-nutrient-breakdown": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 877
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l03-absorption-in-the-small-intestine": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 797
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l04-large-intestine-and-microbiome": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 110,
+      "words": 722
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l05-factors-influencing-gut-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 75,
+      "words": 683
     }
   },
   "outline": {

@@ -10,11 +10,11 @@ The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md a
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.6.0 (adds the Easton voice, 1,027 of 1,032 pages). Repo `main` is the v0.6.0 merge commit. Website pinned to v0.6.0 |
+| Live site | batesai.org/subjectmastery: v0.7.0 (adds the Harper voice, 1,032 of 1,032 pages; Easton 1,029 of 1,032). Website pinned to the v0.7.0 release |
 | Published audio | `subjectmastery-audio`: Hadley 1,032, Trevor 1,032, John 756 (2,820 files, verified) |
 | Catalog | 16 available subjects, 28 planned (`content/catalog.json`, unchanged) |
 | Easton | 1,027 recordings rendered locally, not uploaded. 5 pages failed the audio check. Not in the site build |
-| Harper | 82 of 1,032 rendered. Stopped 2026-12-10 at Daniel's request to free CPU. Resume with `tools/render_rest.sh --voice harper <subjects>` |
+| Harper | 1,032 of 1,032 rendered (2026-12-11). Resume any missing pages with `tools/render_rest.sh --voice harper <subjects>` |
 | Planned 28 subjects | Specs in `pipeline/subjects_planned.py`, outlines (12 modules each) and the written lessons are in the repo `content/`. 13 of 1,671 lessons written as of 2026-12-10 08:35. Writing continues in the local mirror `build/work-content` |
 | Autoplay | Subject order takes turns: one lesson from each listed subject, then the next. Manual Next stays in the current subject |
 
@@ -33,7 +33,7 @@ The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md a
 ## Hazards
 
 - **Mac resources.** The audio check (`asr_worker.py`, Whisper) runs about 300% CPU. Never run it alongside a Harper or Trevor render. Daniel has asked that the Mac not be overloaded; keep one heavy job at a time.
-- **Audio root for builds.** The registry marks Easton and Harper as active. If the build sees their partial renders it includes them, and the site would link audio that is not uploaded. Build with `SM_AUDIO_ROOT` pointing at a folder that contains only the published voices (`build/audio-published`, with symlinks to hadley, trevor and john).
+- **Audio root for builds.** The registry marks Easton and Harper as active. If the build sees their partial renders it includes them, and the site would link audio that is not uploaded. Build with `SM_AUDIO_ROOT` pointing at a folder that contains only the published voices (`build/audio-published`, with symlinks to hadley, trevor, john, easton and harper).
 - **Disk.** Keep free space at or above 8 GB (`tools/render_rest.sh` waits for space).
 - **Google Drive stalls reads.** Work in the local mirror, not in Drive.
 - **Playwright** needs its matching Chromium. The subject-order test uses a larger listen backlog; its earlier failures came from the test server, not the player.
@@ -53,7 +53,7 @@ The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md a
 |---|---|
 | `$SM_ROOT/repo` | Git clone, `main` |
 | `$SM_ROOT/website` | Website clone (`public/subjectmastery` is staged from the build) |
-| `$SM_ROOT/audio/<voice>/` | Masters: hadley 1,032, trevor 1,032, john 756, easton 1,027, harper 82 (partial) |
+| `$SM_ROOT/audio/<voice>/` | Masters: hadley 1,032, trevor 1,032, john 756, easton 1,029, harper 1,032 |
 | `$SM_ROOT/build/` | `dist-v052` (live build), `work-content` (writing mirror), `audio-published` (published voices only), `logs/` |
 | Phonon environment | `build/venvs/ptts`. Load voices with the pinned repo `hf://gradium/phonon-31m-en@92741c5b07d085ff840e26fea8ce43110b87852f` |
 

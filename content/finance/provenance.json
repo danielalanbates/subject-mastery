@@ -331,6 +331,61 @@
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 331,
       "words": 993
+    },
+    "finance/m07-capital-budgeting-decisions/l01-net-present-value-rule": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 1023
+    },
+    "finance/m07-capital-budgeting-decisions/l02-internal-rate-of-return": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 17,
+      "words": 1042
+    },
+    "finance/m07-capital-budgeting-decisions/l03-payback-period-and-its-limits": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 785
+    },
+    "finance/m07-capital-budgeting-decisions/l04-incremental-cash-flow-analysis": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 831
+    },
+    "finance/m07-capital-budgeting-decisions/l05-comparing-mutually-exclusive-projects": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 101,
+      "words": 746
     }
   },
   "outline": {

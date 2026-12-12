@@ -1,0 +1,25 @@
+# Crafting Strong Topic Sentences
+
+Imagine you are walking through a dense, unfamiliar forest. You have no map, and every direction looks identical. Suddenly, you spot a clear, well-marked trailhead sign. It tells you exactly where you are and where the path ahead will lead. In writing, your reader is that traveler, and your paragraph is the forest. If you do not provide a clear signpost at the very beginning, your reader will likely get lost in the thicket of your ideas. That signpost is your topic sentence.
+
+In our previous lesson, we explored the power of parallelism, which helps you create rhythm and clarity within your sentences. Now, we are shifting our focus to the architecture of your paragraphs. A paragraph is not just a random collection of sentences about a general subject. It is a single, cohesive unit of thought. To build that unit effectively, you must start with a topic sentence that signals the main idea. This sentence acts as a contract between you and your reader. It promises that everything following it will support or expand upon that specific claim.
+
+A strong topic sentence serves two primary functions. First, it introduces the central point of the paragraph. Second, it limits the scope of the discussion. If your topic sentence is too broad, your paragraph will quickly lose focus. If it is too narrow, you will struggle to find enough to say. Think of it as a funnel. You start with a clear, specific claim, and then you use the rest of the paragraph to provide the evidence, analysis, or explanation that supports that claim.
+
+Let’s look at a concrete example. Suppose you are writing an essay about the rise of remote work. A weak topic sentence might be, "Remote work is a very popular topic these days." This is a vague observation, not a claim. It doesn't tell the reader what aspect of remote work you are going to discuss. A stronger version would be, "The shift toward remote work has fundamentally altered how companies measure employee productivity." Now, your reader knows exactly what to expect. They know the paragraph will focus on productivity metrics, not on office culture or technology costs.
+
+When you craft these sentences, avoid the temptation to hide your main point in the middle or at the end of the paragraph. While there are creative exceptions in narrative writing, academic and professional prose thrives on clarity. By placing your topic sentence first, you allow your reader to process your argument immediately. It also helps you, the writer, stay on track. If you find yourself writing a sentence that does not relate back to that opening claim, you know that sentence belongs in a different paragraph.
+
+Consider another example. Imagine you are arguing that urban green spaces improve public health. A poor topic sentence might simply state, "There are many parks in this city." This is just a fact, not an argument. A strong topic sentence would be, "Integrating green spaces into urban planning significantly reduces stress levels among city residents." This sentence provides a clear point of view that you can now support with statistics, expert testimony, or observational evidence. It guides the reader through your logical progression without any guesswork.
+
+Sometimes, writers worry that a clear topic sentence makes their writing feel robotic or overly simplistic. This is a common misconception. Clarity is not the enemy of sophistication. In fact, the more complex your ideas are, the more your reader needs a clear anchor to hold onto. If your argument is nuanced and layered, your topic sentences are the essential threads that keep the entire essay from unraveling. They provide the structure that allows your reader to engage with your most challenging thoughts.
+
+As you begin your next draft, try this exercise. Before you write the body of your paragraph, write down your topic sentence in bold. Read it aloud. Does it make a specific, arguable claim? Does it define the boundaries of what you are about to discuss? If the answer is yes, you have built a solid foundation. If you find your paragraphs drifting, return to that topic sentence and refine it until it acts as the true anchor for your work. Once you have mastered these clear, directional sentences, you will be ready to ensure that every other sentence in your paragraph works in harmony to support your core idea.
+
+## Key ideas
+
+- A topic sentence serves as a signpost that defines the main idea and scope of a paragraph for the reader.
+- A strong topic sentence acts as a contract, promising that all subsequent sentences will support or explain the claim made at the start.
+- Using a specific, arguable claim in your topic sentence prevents your writing from becoming vague or losing its focus.
+- Placing the topic sentence at the beginning of the paragraph helps the reader navigate your logical progression efficiently.
+- You can test your paragraph's strength by checking if every supporting sentence relates directly back to the promise made in your topic sentence.

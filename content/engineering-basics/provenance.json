@@ -283,6 +283,116 @@
       "revise": "skipped (review passed)",
       "seconds": 8,
       "words": 740
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l01-fluid-density-and-static-pressure": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 840
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l02-pascals-principle-and-hydraulics": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 9,
+      "words": 828
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l03-archimedes-principle-and-buoyancy": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 15,
+      "words": 751
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l04-fluid-flow-and-conservation-of-mass": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 750
+    },
+    "engineering-basics/m06-fluid-mechanics-foundations/l05-pipe-friction-and-basic-pump-concepts": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 785
+    },
+    "engineering-basics/m07-thermodynamics-and-heat-transfer/l01-energy-work-and-temperature": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 55,
+      "words": 790
+    },
+    "engineering-basics/m07-thermodynamics-and-heat-transfer/l02-first-law-of-thermodynamics": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 48,
+      "words": 882
+    },
+    "engineering-basics/m07-thermodynamics-and-heat-transfer/l03-heat-transfer-by-conduction-and-convection": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 40,
+      "words": 881
+    },
+    "engineering-basics/m07-thermodynamics-and-heat-transfer/l04-thermal-radiation-and-insulation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 123,
+      "words": 917
+    },
+    "engineering-basics/m07-thermodynamics-and-heat-transfer/l05-thermal-efficiency-and-the-second-law": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 66,
+      "words": 910
     }
   },
   "outline": {

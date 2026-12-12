@@ -296,6 +296,94 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 10,
       "words": 817
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l03-prepositions-and-case-governance": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 9,
+      "words": 939
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l04-compound-verbs-with-prepositional-prefixes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 187,
+      "words": 689
+    },
+    "koine-greek/m06-pronouns-and-prepositions/l05-reflexive-and-reciprocal-pronouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 734
+    },
+    "koine-greek/m07-middle-and-passive-voices/l01-primary-middle-passive-endings": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 97,
+      "words": 755
+    },
+    "koine-greek/m07-middle-and-passive-voices/l02-distinguishing-middle-and-passive-meaning": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 869
+    },
+    "koine-greek/m07-middle-and-passive-voices/l03-future-and-aorist-passive-systems": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 32,
+      "words": 830
+    },
+    "koine-greek/m07-middle-and-passive-voices/l04-deponent-verbs-and-lexical-patterns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 764
+    },
+    "koine-greek/m07-middle-and-passive-voices/l05-parsing-voice-in-complex-sentences": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 76,
+      "words": 858
     }
   },
   "outline": {

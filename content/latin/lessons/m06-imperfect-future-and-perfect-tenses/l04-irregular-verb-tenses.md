@@ -1,0 +1,24 @@
+# Irregular Verb Tenses
+
+Imagine you are building a house. You have a standardized set of tools: a hammer, a saw, and a drill. These tools work the same way on every piece of wood you encounter. In Latin, regular verbs function just like those reliable tools. Whether they belong to the first, second, third, or fourth conjugation, they follow predictable patterns for the imperfect, future, and perfect tenses. However, when we encounter the verbs sum, meaning to be, and possum, meaning to be able, we find that our standard tools are not quite enough. These verbs are the irregular foundations of the language, and learning their non-standard forms is essential for reading Latin fluently.
+
+In our previous lesson, we mastered the perfect active indicative by adding specific endings to the perfect stem. For the verb sum, we must set aside those rules because it does not use a typical stem. To form the imperfect tense of sum, we use the base era and add our standard personal endings. So, we get eram, meaning I was; eras, you were; and erat, he, she, or it was. The plural forms follow the same logic: eramus, eratis, and erant. You will notice that these look very similar to the regular imperfect endings, but they are attached to that unique base.
+
+The future tense of sum is equally distinct. Instead of using the markers we see in regular conjugations, we use the base eri. It results in ero, I will be; eris, you will be; and erit, he, she, or it will be. The plural forms are erimus, eritis, and erunt. Because the base is so short, these forms are easy to memorize if you think of them as a variation of the present tense forms you already know.
+
+The perfect tense of sum is perhaps the most straightforward, even if it looks entirely different from the present. We use the stem fu. By adding the perfect endings—i, isti, it, imus, istis, and erunt—we create fui, I have been or I was; fuisti, you have been or you were; and fuit, he, she, or it has been or was. The plural forms are fuimus, fuistis, and fuerunt. You can see the pattern clearly here: the stem fu remains constant, and the endings are identical to those used for regular verbs in the perfect tense.
+
+Now, let us turn our attention to the verb possum, which is a compound of the adjective potis, meaning able, and the verb sum. Because possum is built upon sum, its forms are directly tied to the forms we just reviewed. When you see the word possum, think of it as potis plus sum. When the prefix pot meets a form of sum beginning with an s, the t assimilates to an s. This creates a double s sound, which is a common feature in Latin phonology that makes the word easier to pronounce. For example, in the imperfect, we take eram and add the prefix, resulting in poteram, I was able. The future follows the same pattern: potero, I will be able.
+
+The perfect tense of possum also relies on the perfect forms of sum. We take the perfect stem fu and combine it with the prefix pot. This gives us potui, I was able or I have been able. The rest of the paradigm follows the perfect tense of sum exactly: potuisti, potuit, potuimus, potuistis, and potuerunt. The beauty of these irregular verbs is that once you understand they are built upon the skeleton of sum, you do not have to memorize entirely new paradigms from scratch. You are simply applying the prefix pot to the verb forms you have already mastered.
+
+As you practice these, try reading sentences aloud to hear the rhythm of the verb endings. For instance, consider the phrase Caesar potuit, which means Caesar was able. By saying it aloud, you connect the grammatical logic to the sound of the language. These verbs appear constantly in Latin literature, acting as the structural supports for more complex thoughts. Mastering them now will prevent you from stumbling when you encounter them in longer, more intricate passages of prose.
+
+Understanding how these verbs function across different tenses will provide you with the necessary stability to begin placing your Latin sentences into their proper temporal contexts. As we move forward, we will leave behind the mechanics of verb formation to explore how these varied tenses interact with the specific ways Romans expressed time and duration in their writing.
+
+## Key ideas
+
+- The verb sum forms its imperfect and future tenses using the unique bases era and eri, while its perfect tense uses the stem fu.
+- The verb possum is a compound of the adjective potis and the verb sum, meaning that its forms are built by adding the prefix pot to the corresponding forms of sum.
+- When the prefix pot is attached to a form of sum beginning with s, the t assimilates to an s to create a double s sound for easier pronunciation.
+- Mastering the irregular patterns of sum and possum is vital because these verbs serve as the most frequent auxiliary components in Latin sentence structure.

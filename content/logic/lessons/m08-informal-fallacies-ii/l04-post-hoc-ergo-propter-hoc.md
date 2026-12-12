@@ -1,0 +1,24 @@
+# Post Hoc Ergo Propter Hoc
+
+Imagine you are watching a baseball game. The batter steps up to the plate, adjusts his batting gloves, and taps his cleats three times. On the very next pitch, he hits a home run. A fan in the stands might turn to his friend and say, "He only hit that home run because he tapped his cleats." If we take a step back, we realize that the physical act of tapping cleats has no mechanical influence on the flight of a baseball. This is a classic example of the fallacy known as Post Hoc Ergo Propter Hoc, a Latin phrase that translates to "after this, therefore because of this."
+
+In our last lesson, we looked at how ambiguity and equivocation can muddy our language and lead to confusion. Today, we turn our attention to a different kind of error: the mistake of assuming that because one event followed another, the first event must have caused the second. Humans are naturally inclined to look for patterns. Our brains want to make sense of the world, so when we see two events occur in close succession, we often leap to the conclusion that there is a causal link. However, simple sequence is not the same as causation. Just because event B happens after event A, it does not mean event A forced event B to happen.
+
+This fallacy is seductive because, in many cases, sequence is a necessary condition for causation. If you strike a match, the flame appears afterward. If you drop a glass, it shatters afterward. Because we see these legitimate cause-and-effect relationships every day, we start to assume that any sequence implies a causal connection. But we must be careful. Correlation, or the tendency of two things to happen together, is not synonymous with causation. If we fail to distinguish between the two, we risk building our worldview on coincidences rather than evidence.
+
+Consider a more serious example in the realm of public policy. Suppose a city council implements a new tax policy in January, and by July, the local unemployment rate happens to rise. A critic might argue that the tax policy caused the job losses. While it is possible the policy had an impact, the argument is logically flawed if the only evidence provided is the timeline. Perhaps a major local factory closed due to global market shifts, or perhaps there was a regional economic downturn unrelated to city taxes. By assuming the tax policy is the culprit simply because it came first, the critic ignores other potential variables and creates a faulty causal claim.
+
+To avoid this trap, we must ask ourselves if there is a plausible mechanism—a real, physical, or logical connection—that explains how the first event produces the second. In the baseball example, there is no physical mechanism connecting cleat-tapping to a home run. In the tax example, we would need to look at economic data, hiring patterns, and industry trends to see if the policy actually influenced business decisions. Without that deeper investigation, the sequence remains merely a sequence.
+
+The post hoc fallacy is particularly dangerous because it often blinds us to common causes. Sometimes, two events are not linked to each other at all, but rather both are the result of a third, unseen factor. If you notice that ice cream sales and sunburn cases both increase during the summer, you might mistakenly conclude that eating ice cream causes sunburns. In reality, both are caused by a common factor: the hot, sunny weather. The sequence of buying ice cream and then getting a sunburn is irrelevant because neither event causes the other.
+
+Recognizing this fallacy is a vital skill for any student of logic. It forces us to slow down and demand evidence before we accept a causal claim. It requires us to move past the superficial order of events and investigate the underlying mechanics of the world. By identifying when we are relying on mere timing rather than actual influence, we become much more effective at evaluating the arguments we encounter in daily life.
+
+As we become more skilled at spotting these flawed causal claims, we must also learn to navigate arguments that rely on the authority of others or the pull of our own sentiments. In our next lesson, we will examine how the misuse of authority and the appeal to emotion can derail logical discourse.
+
+## Key ideas
+
+- The Post Hoc Ergo Propter Hoc fallacy occurs when someone assumes that because one event followed another, the first must have caused the second.
+- Sequence is a necessary condition for causation, but it is not sufficient proof that a causal relationship exists.
+- To test a causal claim, one must look for a plausible mechanism connecting the two events rather than relying on the timing of their occurrence.
+- Many events that appear to be cause-and-effect are actually both the result of a hidden, common cause or are simply coincidental.

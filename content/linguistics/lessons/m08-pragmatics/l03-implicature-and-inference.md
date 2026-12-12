@@ -1,0 +1,26 @@
+# Implicature and Inference
+
+Imagine you walk into a kitchen and a friend says, “It’s cold in here.” You don’t reach for a thermometer. You reach for the window. The words literally describe temperature, but the speaker expects you to act. That gap between what is said and what is meant is the heart of implicature. The listener infers a request to close the window without any explicit command. This everyday moment shows how meaning rides on context, not just dictionary definitions.
+
+In the last lesson we explored the Gricean Maxims, the four conversational norms that guide cooperative talk. When a speaker follows those norms, the conversation runs smoothly. When a speaker deliberately breaks a maxim, the listener notices the breach and searches for a hidden meaning. That search is called inference, and the hidden meaning that results is an implicature. Grice called this the cooperative principle, and he argued that we assume each other is being cooperative unless evidence suggests otherwise.
+
+Flouting a maxim is not the same as violating it. A violation hides the breach, like lying. A flout makes the breach obvious, inviting the hearer to calculate an implicature. For example, if someone says, “War is war,” they flout the maxim of quantity by stating a tautology. The listener infers a resigned acceptance that war brings inevitable suffering. The speaker says something obviously true, so the hearer knows the point must be elsewhere.
+
+Consider irony, where a speaker flouts the maxim of quality. After a disastrous picnic, a friend says, “What a perfect day.” The literal meaning praises the weather, but the context shows the opposite. The hearer recognizes the mismatch and infers the speaker means the day was terrible. This inference relies on shared knowledge of the event and on the expectation that speakers are normally truthful. The irony works because the maxim of quality is conspicuously ignored, signaling a non-literal intent.
+
+Scalar implicature arises from the maxim of quantity. If a teacher says, “Some students passed the exam,” the word “some” logically allows the possibility that all passed. Yet the listener usually infers that not all passed, because if all had passed the teacher would have said “all.” The inference is cancellable: the teacher could add, “In fact, all of them passed,” without contradiction. This pattern shows how hearers enrich meaning by assuming the speaker is being as informative as required.
+
+In Japanese, the phrase “chotto…” literally means “a little,” but in a request it often functions as a polite refusal. A colleague may ask, “Can you finish the report tonight?” and the reply “Chotto muzukashii…” translates to “It’s a little difficult…” The implicature is a soft “no” without a direct denial. The listener infers the refusal from the hesitation and the cultural norm of indirectness. This illustrates how implicature can be conventionalized in a speech community.
+
+Grice distinguished generalized conversational implicatures from particularized ones. A generalized implicature, like the “some but not all” reading, arises without special context. A particularized implicature depends on a specific situation, such as the “cold in here” request to close a window. Both rely on the cooperative principle, but the latter needs the hearer to access unique contextual clues. Understanding this distinction helps analysts predict which inferences are default and which are context-bound.
+
+The inference process is rapid and largely unconscious. Listeners combine linguistic form, situational facts, and assumptions about the speaker’s goals. When a maxim is flouted, the hearer asks, “Why would a cooperative speaker say this?” The answer yields the implicature. Researchers have shown that even children as young as four can compute simple scalar implicatures, suggesting the mechanism is a core part of human pragmatic competence. This early emergence supports the view that pragmatic reasoning is not merely learned but also biologically prepared.
+
+We have seen how speakers exploit the maxims to convey meanings beyond the literal words. In the next lesson we will turn to speech act theory, which classifies the actions performed by utterances—such as promising, ordering, or apologizing—and shows how those actions depend on the same pragmatic machinery we have just explored. Understanding speech acts will let us see how implicature and illocutionary force work together in everyday interaction. This connection deepens our picture of language as a tool for doing things, not just describing them.
+
+## Key ideas
+- Implicature is a meaning that a speaker conveys by deliberately flouting a conversational maxim, prompting the hearer to infer the intended message.
+- Scalar implicatures such as “some” implying “not all” arise from the maxim of quantity and are cancellable without contradiction.
+- Particularized implicatures depend on specific contextual clues, whereas generalized implicatures are default inferences that need no special situation.
+- The inference process is fast, largely unconscious, and emerges early in development, showing that pragmatic reasoning is a core human capacity.
+- Speech act theory, the topic of the next lesson, builds on these mechanisms by categorizing the actions performed through utterances.

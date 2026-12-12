@@ -6,6 +6,13 @@ help@batesai.org · https://batesai.org
 Read AGENTS.md, docs/GOAL.md and docs/CONTRACT.md first. Published lesson IDs and voice IDs are permanent.
 The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md and is superseded.
 
+## Read first (2026-12-11, evening)
+
+- **Storage:** the only copy of the voice masters is `$SM_ROOT/audio/<voice>` -> links to the external x10 drive (plug it in before rendering or building). Published recordings are also on the audio host.
+- **Builds:** put `SM_DIST_DIR` on the same drive as the masters; recordings are then hard-linked and a build takes almost no space. Keep one current build. Sizes reported by `du` count clones and links in full.
+- **Lesson writers are stopped** at Daniel's request. Restart with `pipeline/write_lessons.py <planned ids> --wait-hours 24` (env `SM_BUILD`, `SM_CONTENT_DIR=$SM_BUILD/work-content`). `pipeline/llm.py` now also uses Antigravity (locked, keeps 50% of the weekly quota free).
+- **Open ideas, not built:** subject order and voice choices are per device (not synced to the account).
+
 ## State (2026-12-10)
 
 | Part | State |

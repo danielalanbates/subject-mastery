@@ -2,13 +2,14 @@
 # Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 # help@batesai.org · https://batesai.org
 """
-llm.py - one generate() function over a fallback chain of FREE LLM providers.
+llm.py - one generate() function over a fallback chain of LLM providers with no per-call charge.
 
-Providers, in default order (all free tiers; nothing here can spend money):
+Providers, in default order (free tiers or an included subscription quota; nothing here can spend money):
   1. Google Gemini      (GEMINI_API_KEY)        generativelanguage.googleapis.com
   2. Groq               (GROQ_API_KEY)          api.groq.com/openai/v1  (OpenAI-compatible)
-  3. GitHub Models      (`gh auth token`)       models.github.ai/inference
-  4. OpenRouter         (OPENROUTER_API_KEY)    ONLY ":free" models, price-checked at runtime
+  3. Antigravity CLI    (`agy`, signed in)      included quota, with a floor kept for other work
+  4. GitHub Models      (`gh auth token`)       models.github.ai/inference
+  5. OpenRouter         (OPENROUTER_API_KEY)    ONLY ":free" models, price-checked at runtime
 
 Keys are read at call time from
   ~/Library/Application Support/DaemonManager/secrets.json
@@ -78,15 +79,20 @@ OPENROUTER_MODELS = [
     "google/gemma-4-31b-it:free",
 ]
 
+AGY_MODELS = ["claude-sonnet-5-5-low"]
+AGY_REVIEWER = "claude-opus-5-5-low"  # second opinion on an agy draft when the free reviewers are used up
+
 CHAINS = {
     # long-form writing: strongest writers first
     "writer": [("gemini", m) for m in GEMINI_ALL]
-    + [("groq", "openai/gpt-oss-120b"), ("github", GITHUB_MODELS[0]), ("github", GITHUB_MODELS[1])]
+    + [("groq", "openai/gpt-oss-120b"), ("agy", AGY_MODELS[0]), ("github", GITHUB_MODELS[0]),
+       ("github", GITHUB_MODELS[1])]
     + [("openrouter", m) for m in OPENROUTER_MODELS],
     # independent review: a different model family from the writer first
     # (write_lessons excludes the drafting model, so a Groq draft is reviewed by the other Groq family, etc.)
     # OpenRouter's free nemotron-ultra took 290 s for one review on 2026-10-02, so it sits near the end.
-    "reviewer": [("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"), ("github", GITHUB_MODELS[0])]
+    "reviewer": [("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"), ("agy", AGY_MODELS[0]),
+                 ("github", GITHUB_MODELS[0])]
     + [("gemini", m) for m in GEMINI_ALL]
     + [("openrouter", OPENROUTER_MODELS[1]), ("openrouter", OPENROUTER_MODELS[0])],
 }
@@ -356,7 +362,64 @@ def _call_openrouter(model, system, prompt, max_tokens, temperature, timeout, js
                                max_tokens + 8000, temperature, timeout, False, extra)
 
 
-CALLERS = {"gemini": _call_gemini, "groq": _call_groq, "github": _call_github, "openrouter": _call_openrouter}
+# ---------------------------------------------------------------- Antigravity CLI
+AGY = os.path.expanduser(os.environ.get("SM_AGY", "~/.local/bin/agy"))
+# The CLI is an agent and its saved settings may auto-approve commands. Prompts here carry model-written text,
+# so every call is locked: sandboxed, no tool permissions, no trusted workspace, empty working folder.
+AGY_LOCK = json.dumps({"toolPermission": "strict", "allowNonWorkspaceAccess": False,
+                       "permissions": {"allow": []}, "trustedWorkspaces": []})
+# Percent of the shared "Claude and GPT models" quota that must remain; below it the pipeline leaves agy alone.
+AGY_FLOOR_5H = float(os.environ.get("SM_AGY_FLOOR_5H", "15"))
+AGY_FLOOR_WEEK = float(os.environ.get("SM_AGY_FLOOR_WEEK", "50"))
+_agy_quota = (0.0, False)  # (checked at, ok)
+
+
+def parse_agy_usage(text):
+    """{"Weekly": pct, "Five Hour": pct} remaining for the Claude and GPT group in `agy usage` output."""
+    rows = re.findall(r"^Claude and GPT models\s+(Weekly|Five Hour) Limit Remaining\s+(\d+(?:\.\d+)?)%", text, re.M)
+    return {k: float(v) for k, v in rows}
+
+
+def _agy_has_quota():
+    """Checked at most every 5 minutes. Unreadable usage output counts as no quota."""
+    global _agy_quota
+    if time.time() - _agy_quota[0] > 300:
+        try:
+            out = subprocess.run([AGY, "usage"], capture_output=True, text=True, timeout=60,
+                                 stdin=subprocess.DEVNULL).stdout
+        except (OSError, subprocess.SubprocessError):
+            out = ""
+        q = parse_agy_usage(out)
+        ok = q.get("Weekly", 0) >= AGY_FLOOR_WEEK and q.get("Five Hour", 0) >= AGY_FLOOR_5H
+        _log(f"agy quota remaining: {q or 'unreadable'} -> {'use' if ok else 'leave alone'}")
+        _agy_quota = (time.time(), ok)
+    return _agy_quota[1]
+
+
+def _call_agy(model, system, prompt, max_tokens, temperature, timeout, json_mode):
+    if not os.path.exists(AGY):
+        raise LLMError("agy unavailable")
+    if not _agy_has_quota():
+        raise LLMError("429 agy quota is at its floor")
+    cwd = os.path.join(BUILD, "tmp", "agy-empty")
+    os.makedirs(cwd, exist_ok=True)
+    text = (system + "\n\n" if system else "") + prompt + "\n\nReply with the requested text only. Do not use tools."
+    try:
+        p = subprocess.run([AGY, "--model", model, "--sandbox", "--disable-slash-commands", "--settings", AGY_LOCK,
+                            "--print", text], cwd=cwd, capture_output=True, text=True, timeout=timeout,
+                           stdin=subprocess.DEVNULL)
+    except subprocess.TimeoutExpired:
+        raise TimeoutError("agy timed out")
+    both = p.stdout + p.stderr
+    if p.returncode != 0 or "AGY_ERROR:" in both:
+        if "RESOURCE_EXHAUSTED" in both:
+            raise LLMError("429 agy quota exhausted")
+        raise LLMError(f"agy exit {p.returncode}: {(p.stderr or p.stdout).strip()[:200]}")
+    return p.stdout, {}
+
+
+CALLERS = {"gemini": _call_gemini, "groq": _call_groq, "agy": _call_agy, "github": _call_github,
+           "openrouter": _call_openrouter}
 
 
 # ---------------------------------------------------------------- error classification

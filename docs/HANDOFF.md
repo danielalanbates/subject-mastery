@@ -10,7 +10,7 @@ The 2026-12-09 handoff is archived at archive/2026-12-10/HANDOFF_2026-12-09.md a
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.7.0 (adds the Harper voice, 1,032 of 1,032 pages; Easton 1,029 of 1,032). Website pinned to the v0.7.0 release |
+| Live site | batesai.org/subjectmastery: v0.7.1 (autoplay follows the subject order from unlisted subjects too); previously v0.7.0 (adds the Harper voice, 1,032 of 1,032 pages; Easton 1,029 of 1,032). Website pinned to the v0.7.0 release |
 | Published audio | `subjectmastery-audio`: Hadley 1,032, Trevor 1,032, John 756 (2,820 files, verified) |
 | Catalog | 16 available subjects, 28 planned (`content/catalog.json`, unchanged) |
 | Easton | 1,027 recordings rendered locally, not uploaded. 5 pages failed the audio check. Not in the site build |

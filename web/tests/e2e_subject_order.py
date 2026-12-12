@@ -10,7 +10,8 @@ Checks, desktop 1280 and phone 390 for the settings card: choose subjects, arran
 arrows, remove one, survive a reload, "Play in this order" starts the first listed subject where it
 was left, and a finished subject (Already Known on its last page) carries on into the next listed
 subject. Also: with no order set, the same last page returns to the subject's page as before, and
-an unlisted subject keeps the Autoplay setting. Audio is muted and never audible (null sink).
+an unlisted subject joins the order when Autoplay is on
+and stays put when it is off. Audio is muted and never audible (null sink).
 Serves on 127.0.0.1 on a random port; exit 1 on any failure.
 """
 import functools
@@ -217,7 +218,28 @@ def run(browser, width, base, econ_keys, bio_keys):
     finish_recording(page)
     check(f'{tag}: listed subject autoplays with Autoplay off', hash_of(page) == '#/l/' + bio_keys[1], hash_of(page))
 
-    # ...while an unlisted subject does not.
+    # With Autoplay on, an unlisted subject hands over to the list (2026-12-11: it kept repeating its own subject).
+    page.goto(base + '#/plan')
+    page.wait_for_selector('#order-on-economics')
+    page.locator('label.switch', has_text='Autoplay the next page').click()
+    settle(page)
+    check(f'{tag}: Autoplay is back on', prefs(page).get('autoplayNext') is True)
+    page.locator('#order-on-biology').uncheck()
+    page.locator('#order-on-economics').check()
+    settle(page)
+    page.goto(base + '#/l/' + bio_keys[0])
+    page.wait_for_selector('.player')
+    finish_recording(page)
+    handed = hash_of(page)
+    check(f'{tag}: unlisted subject hands over to the listed one', handed.startswith('#/l/economics/'), handed)
+    page.goto(base + '#/plan')
+    page.wait_for_selector('#order-on-economics')
+    page.locator('#order-on-economics').uncheck()
+    page.locator('#order-on-biology').check()
+    page.locator('label.switch', has_text='Autoplay the next page').click()
+    settle(page)
+
+    # ...while an unlisted subject does not when Autoplay is off.
     page.goto(base + '#/plan')
     page.wait_for_selector('#order-on-economics')
     page.locator('#order-on-biology').uncheck()

@@ -22,7 +22,8 @@
 // - Account settings can list subjects in an autoplay order (js/subject-order.js). Pages of
 //   a listed subject autoplay even with Autoplay off. When a lesson finishes (or is marked known
 //   while playing), autoplay takes turns: the next listed subject's resume point, one lesson per
-//   subject. Manual Next stays inside the current subject. A subject that runs out is skipped.
+//   subject. With Autoplay on, a page of an unlisted subject hands over to the list the same way.
+//   Manual Next stays inside the current subject. A subject that runs out is skipped.
 
 import { h, clear, formatTime, formatMinutes, isTypingTarget } from '../dom.js';
 import { icon, STATUS_LABEL, STATUS_ICON } from '../icons.js';
@@ -501,9 +502,11 @@ export async function renderLesson(ctx, route) {
       return;
     }
     // Autoplay in the learner's subject order takes turns: one lesson from each listed subject.
+    // A page from a subject that is not on the list hands over to the list too (with Autoplay on), so the
+    // order is followed wherever the learner started.
     if (rotate && autoplay) {
-      const listed = ctx.prefs.get().subjectOrder;
-      if (inSubjectOrder(listed, index.id)) {
+      const { subjectOrder: listed, autoplayNext } = ctx.prefs.get();
+      if (inSubjectOrder(listed, index.id) || (autoplayNext && listed.length)) {
         const turn = await resumeInOrder(turnOrder(listed, index.id), 0, { load: getSubject, progress: ctx.store.all() });
         if (turn && turn.subjectId !== index.id) {
           ctx.toast.show({ message: `Up next in your subject order: ${turn.title}.` });

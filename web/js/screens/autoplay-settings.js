@@ -69,7 +69,7 @@ export function renderAutoplaySettings(ctx) {
     }
     orderSlot.append(
       h('h3', { id: 'order-h' }, 'Subject order for autoplay'),
-      h('p', { class: 'muted' }, 'Choose the subjects and arrange them. When a lesson finishes, autoplay moves to the next listed subject, so each subject plays one lesson per turn. Pages in these subjects autoplay even when Autoplay is off above. Each subject starts where you left off, and pages you have already completed or marked known are skipped.'),
+      h('p', { class: 'muted' }, 'Choose the subjects and arrange them. When a lesson finishes, autoplay moves to the next listed subject, so each subject plays one lesson per turn, even if you started in a subject that is not listed. To stay in one subject, clear the list. Pages in these subjects autoplay even when Autoplay is off above. Each subject starts where you left off, and pages you have already completed or marked known are skipped.'),
       ...body);
     if (pendingFocus) {
       const key = pendingFocus;

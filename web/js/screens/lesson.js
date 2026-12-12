@@ -40,6 +40,7 @@ import { voiceLine } from '../credits.js';
 import { safeLocalStorage } from '../progress.js';
 import {
   lessonNarrations, pickNarration, catalogVoices, voiceOptions, narrationName, scalePosition, createPositionLengths,
+  rotationVoice, createVoiceTurns,
 } from '../voices.js';
 
 const SAVE_EVERY_MS = 5000;
@@ -173,7 +174,11 @@ export async function renderLesson(ctx, route) {
 
   // ----- player -------------------------------------------------------------
   const narrations = lessonNarrations(lesson);
-  let narration = pickNarration(narrations, prefs.voice);
+  const voiceTurns = createVoiceTurns(safeLocalStorage());
+  const turnVoice = rotationVoice({
+    mode: prefs.voiceMode, list: prefs.voiceList, narrations, lessonKey: key, last: voiceTurns.get(),
+  });
+  let narration = pickNarration(narrations, turnVoice || prefs.voice);
   const failedVoices = new Set(); // recordings that would not load this visit
   const posLengths = createPositionLengths(safeLocalStorage());
   let pendingSwap = null; // { frac, play } while a newly chosen voice's recording loads
@@ -220,7 +225,13 @@ export async function renderLesson(ctx, route) {
       }
       if (!recorded) voiceSel.selectedIndex = -1;
     }
-    const want = ctx.prefs.get().voice;
+    const { voice, voiceMode } = ctx.prefs.get();
+    if (voiceMode !== 'one') {
+      voiceNote.hidden = !recorded;
+      voiceNote.textContent = voiceMode === 'random' ? 'Picking from your voices at random (Settings).' : 'Taking turns through your voices (Settings).';
+      return;
+    }
+    const want = voice;
     const wanted = want ? options.find((o) => o.id === want) : null;
     const fellBack = recorded && !!wanted && want !== narration.id;
     voiceNote.hidden = !fellBack;
@@ -360,7 +371,11 @@ export async function renderLesson(ctx, route) {
     const offs = [
       e.on('state', () => {
         updateControls();
-        if (!e.paused) ctx.store.markStarted(key);
+        if (!e.paused) {
+          ctx.store.markStarted(key);
+          // Rotation moves on from the voice actually heard, so browsing pages does not use up turns.
+          if (e.kind === 'audio' && narration && ctx.prefs.get().voiceMode !== 'one') voiceTurns.set(key, narration.id);
+        }
         else savePosition(true);
       }),
       e.on('time', () => { updateControls(); if (!e.paused) savePosition(); }),
@@ -435,7 +450,9 @@ export async function renderLesson(ctx, route) {
   if (voiceSel) {
     voiceSel.addEventListener('change', () => {
       const id = voiceSel.value;
-      ctx.prefs.set({ voice: id });
+      // Under rotation a pick here is for this page only; the list in Settings stays as it is.
+      if (ctx.prefs.get().voiceMode === 'one') ctx.prefs.set({ voice: id });
+      else voiceTurns.set(key, id);
       const next = narrations.find((n) => n.id === id);
       if (!next || (narration && next.id === narration.id && engine && engine.kind === 'audio')) { drawVoice(); return; }
       swapTo(next);

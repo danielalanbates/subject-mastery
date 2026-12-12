@@ -7,7 +7,9 @@
 // The listener's choice is prefs.voice (a voice id, or null for "automatic"). A page the
 // chosen voice has not recorded yet plays its default narration instead, so a new voice can
 // roll out page by page. Data from before v4 (only `audio` and `voice`) still works.
-// Pure functions plus one small localStorage helper; no DOM.
+// Rotation (prefs.voiceMode 'list' or 'random' with prefs.voiceList): each new page takes the next
+// of the listener's voices in their order, or a random one; a page keeps the voice it played with.
+// Pure functions plus two small localStorage helpers; no DOM.
 
 const VOICE_ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const VOICE_TAG_RE = /^[a-z0-9]+:[A-Za-z0-9_.-]{1,64}$/;
@@ -57,6 +59,58 @@ export function lessonNarrations(lesson) {
 export function pickNarration(narrations, preferredId) {
   if (!Array.isArray(narrations) || !narrations.length) return null;
   return narrations.find((n) => n.id === preferredId) || narrations[0];
+}
+
+export const VOICE_MODES = Object.freeze(['one', 'list', 'random']);
+export const MAX_VOICE_LIST = 20;
+
+/** A clean, de-duplicated list of voice ids in the listener's order. */
+export function normalizeVoiceList(list) {
+  if (!Array.isArray(list)) return [];
+  return [...new Set(list.filter(isVoiceId))].slice(0, MAX_VOICE_LIST);
+}
+
+/**
+ * The voice a page plays under rotation, or null when rotation is off or no listed voice has
+ * recorded it. `last` is `{ key, id }`, the page and voice last heard: that page keeps its voice.
+ */
+export function rotationVoice({ mode, list, narrations, lessonKey, last, rand = Math.random }) {
+  if (mode !== 'list' && mode !== 'random') return null;
+  const have = new Set((narrations || []).map((n) => n.id));
+  if (last && last.key === lessonKey && have.has(last.id)) return last.id;
+  const order = normalizeVoiceList(list);
+  const usable = order.filter((id) => have.has(id));
+  if (!usable.length) return null;
+  if (mode === 'random') {
+    const others = usable.length > 1 && last ? usable.filter((id) => id !== last.id) : usable;
+    return others[Math.min(others.length - 1, Math.floor(rand() * others.length))];
+  }
+  const at = last ? order.indexOf(last.id) : -1;
+  for (let step = 1; step <= order.length; step++) {
+    const id = order[(at + step) % order.length];
+    if (have.has(id)) return id;
+  }
+  return null;
+}
+
+export const VOICE_TURN_KEY = 'sm.voiceturn.v1';
+
+/** Remembers, on this device, the last page and voice heard, so rotation carries on from it. */
+export function createVoiceTurns(storage) {
+  return {
+    get() {
+      try {
+        const v = JSON.parse((storage && storage.getItem(VOICE_TURN_KEY)) || 'null');
+        return v && typeof v.key === 'string' && isVoiceId(v.id) ? { key: v.key, id: v.id } : null;
+      } catch {
+        return null;
+      }
+    },
+    set(key, id) {
+      if (typeof key !== 'string' || !key || !isVoiceId(id)) return;
+      try { if (storage) storage.setItem(VOICE_TURN_KEY, JSON.stringify({ key, id })); } catch { /* storage full or blocked */ }
+    },
+  };
 }
 
 const text = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');

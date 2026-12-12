@@ -6,7 +6,8 @@
 
 import { h, clear, plural } from '../dom.js';
 import { icon } from '../icons.js';
-import { button, avatar } from '../components.js';
+import { button, iconButton, avatar } from '../components.js';
+import { toggleSubject, moveSubject } from '../subject-order.js';
 import { summarize } from '../progress.js';
 import { RATES } from '../prefs.js';
 import { catalogVoices, voiceLabel } from '../voices.js';
@@ -95,15 +96,66 @@ export async function renderAccount(ctx) {
         h('option', { value: '', selected: !p.voice ? true : null }, 'Automatic (each page’s best voice)'),
         voices.map((v) => h('option', { value: v.id, selected: p.voice === v.id ? true : null }, voiceLabel(v))));
       voiceSel.addEventListener('change', () => ctx.prefs.set({ voice: voiceSel.value || null }));
+      const modeSel = h('select', { id: 'pref-voice-mode' },
+        [['one', 'One voice'], ['list', 'My voices, in order'], ['random', 'My voices, at random']]
+          .map(([v, label]) => h('option', { value: v, selected: p.voiceMode === v ? true : null }, label)));
+      modeSel.addEventListener('change', () => {
+        const patch = { voiceMode: modeSel.value };
+        if (modeSel.value !== 'one' && !ctx.prefs.get().voiceList.length) patch.voiceList = voices.map((v) => v.id);
+        setVoices(patch, 'pref-voice-mode');
+      });
       voiceRow = [
-        h('div', { class: 'field-row' }, h('label', { for: 'pref-voice' }, 'Narration voice'), voiceSel),
-        h('p', { class: 'muted small', id: 'pref-voice-hint' }, 'A page your voice has not recorded yet plays in its default voice. You can also change voice on any page.'),
+        h('div', { class: 'field-row' }, h('label', { for: 'pref-voice-mode' }, 'Voices'), modeSel),
+        ...(p.voiceMode === 'one' ? [
+          h('div', { class: 'field-row' }, h('label', { for: 'pref-voice' }, 'Narration voice'), voiceSel),
+          h('p', { class: 'muted small', id: 'pref-voice-hint' }, 'A page your voice has not recorded yet plays in its default voice. You can also change voice on any page.'),
+        ] : voiceChoices(p)),
       ];
     }
     prefsSlot.append(
       h('h2', { id: 'prefs-h' }, 'Listening preferences'),
       h('div', { class: 'field-row' }, h('label', { for: 'pref-rate' }, 'Speed'), rateSel),
       ...voiceRow);
+  }
+
+  /** Save a voice setting, redraw, and put keyboard focus back (on the fallback when the first is now disabled). */
+  function setVoices(patch, focusId, fallbackId) {
+    ctx.prefs.set(patch);
+    drawPrefs();
+    for (const id of [focusId, fallbackId]) {
+      const el = id && prefsSlot.querySelector(`#${id}`);
+      if (el && !el.disabled) { el.focus(); break; }
+    }
+  }
+
+  function voiceChoices(p) {
+    const list = p.voiceList.filter((id) => voices.some((v) => v.id === id));
+    const nameOf = new Map(voices.map((v) => [v.id, v.name]));
+    const out = [
+      h('fieldset', { class: 'field' },
+        h('legend', null, 'Use these voices'),
+        h('div', { class: 'checks' }, voices.map((v) => h('label', { class: 'check' },
+          h('input', { type: 'checkbox', id: `voice-on-${v.id}`, checked: list.includes(v.id) ? true : null,
+            onChange: () => setVoices({ voiceList: toggleSubject(ctx.prefs.get().voiceList, v.id) }, `voice-on-${v.id}`) }),
+          h('span', null, voiceLabel(v)))))),
+    ];
+    if (p.voiceMode === 'list' && list.length > 1) {
+      out.push(h('ol', { class: 'plan-groups order-list', 'aria-label': 'Voice order' }, list.map((id, i) => {
+        const name = nameOf.get(id);
+        const move = (dir) => setVoices({ voiceList: moveSubject(ctx.prefs.get().voiceList, id, dir) },
+          `voice-${dir < 0 ? 'up' : 'down'}-${id}`, `voice-${dir < 0 ? 'down' : 'up'}-${id}`);
+        return h('li', { class: 'plan-group' },
+          h('span', { class: 'order-num', 'aria-hidden': 'true' }, String(i + 1)),
+          h('div', { class: 'group-text' }, h('p', { class: 'group-title' }, name)),
+          h('div', { class: 'group-tools' },
+            iconButton('up', `Use ${name} earlier`, { id: `voice-up-${id}`, disabled: i === 0 ? true : null, onClick: () => move(-1) }),
+            iconButton('down', `Use ${name} later`, { id: `voice-down-${id}`, disabled: i === list.length - 1 ? true : null, onClick: () => move(1) })));
+      })));
+    }
+    out.push(h('p', { class: 'muted small' }, !list.length
+      ? 'Tick at least one voice. Until then each page plays its default voice.'
+      : p.voiceMode === 'random' ? 'Each new page picks one of these at random.' : 'Each new page uses the next voice in this order.'));
+    return out;
   }
 
   const confirmSlot = h('div', { class: 'confirm-slot' });

@@ -333,6 +333,119 @@
       "revise": "skipped (review passed)",
       "seconds": 613,
       "words": 757
+    },
+    "geography/m07-urban-geography/l01-origin-and-evolution-of-cities": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 746
+    },
+    "geography/m07-urban-geography/l02-models-of-urban-structure": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 76,
+      "words": 713
+    },
+    "geography/m07-urban-geography/l03-central-place-theory": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 811
+    },
+    "geography/m07-urban-geography/l04-urban-sprawl-and-suburbanization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 780
+    },
+    "geography/m07-urban-geography/l05-sustainable-cities-and-new-urbanism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 825
+    },
+    "geography/m08-economic-geography/l01-primary-sector-and-agriculture": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 782
+    },
+    "geography/m08-economic-geography/l02-industrial-location-and-manufacturing": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 823
+    },
+    "geography/m08-economic-geography/l03-service-economy-and-globalization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 829
+    },
+    "geography/m08-economic-geography/l04-measuring-economic-development": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 17,
+      "words": 812
+    },
+    "geography/m08-economic-geography/l05-global-trade-and-supply-chains": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 805
     }
   },
   "outline": {

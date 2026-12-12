@@ -334,6 +334,120 @@
       "revise": "skipped (review passed)",
       "seconds": 5,
       "words": 872
+    },
+    "rhetoric-and-writing/m07-paragraphs-and-organization/l01-crafting-strong-topic-sentences": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 833
+    },
+    "rhetoric-and-writing/m07-paragraphs-and-organization/l02-ensuring-paragraph-unity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 842
+    },
+    "rhetoric-and-writing/m07-paragraphs-and-organization/l03-using-effective-transitions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 820
+    },
+    "rhetoric-and-writing/m07-paragraphs-and-organization/l04-creating-cohesion-and-coherence": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 53,
+      "words": 874
+    },
+    "rhetoric-and-writing/m07-paragraphs-and-organization/l05-designing-effective-introductions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 851
+    },
+    "rhetoric-and-writing/m08-writing-for-different-audiences/l01-conventions-of-academic-essays": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 877
+    },
+    "rhetoric-and-writing/m08-writing-for-different-audiences/l02-drafting-professional-reports": {
+      "date": "2026-12-11",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 30,
+      "words": 858
+    },
+    "rhetoric-and-writing/m08-writing-for-different-audiences/l03-writing-for-the-public": {
+      "date": "2026-12-11",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 203,
+      "words": 827
+    },
+    "rhetoric-and-writing/m08-writing-for-different-audiences/l04-adjusting-tone-for-context": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 161,
+      "words": 843
+    },
+    "rhetoric-and-writing/m08-writing-for-different-audiences/l05-digital-rhetoric-and-social-media": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 65,
+      "words": 785
     }
   },
   "outline": {

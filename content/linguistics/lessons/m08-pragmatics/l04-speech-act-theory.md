@@ -1,0 +1,28 @@
+# Speech Act Theory
+
+Imagine you stand at a kitchen counter and say, “I now pronounce you husband and wife.” In that moment the words do more than convey information; they change a legal status. This simple scene shows that speaking can be an action, not just a description. Linguists call this a speech act, and the study of how utterances perform actions is known as speech act theory. The idea was first systematic by the philosopher J. L. Austin in the 1950s and later expanded by John Searle.
+
+In the last lesson we examined implicature, the way speakers imply meaning beyond what is literally said. Speech act theory asks a complementary question: what does the speaker actually do by uttering a sentence? When you say “It’s cold in here,” you may be stating a fact, but you may also be requesting that someone close a window. The utterance carries an illocutionary force, the intended action such as requesting, promising, or declaring.
+
+Austin distinguished three layers of any utterance. The locutionary act is the act of saying something with a particular sense and reference; it is the literal meaning of the words. The illocutionary act is what the speaker does in saying it, such as warning, promising, or naming. The perlocutionary effect is what the utterance achieves in the listener, for example persuading, frightening, or amusing them. These layers help us see that the same words can perform different actions in different contexts.
+
+A performative utterance is a sentence that itself performs the action it names. Classic examples include “I promise to call you,” “I apologize,” and “I name this ship the Enterprise.” For a performative to succeed, certain felicity conditions must hold: the speaker must have the appropriate authority, the circumstances must be suitable, and the participants must understand the convention. If any condition fails, the act misfires; the promise is void, the apology is empty, the naming has no legal force.
+
+Not all speech acts are performed directly. An indirect speech act uses a sentence form that typically serves one function to achieve another. When a diner asks, “Can you pass the salt?” the literal form is a question about ability, but the illocutionary force is a request. Listeners infer the request because the context makes the literal question unnecessary. This interplay between form and function is a central focus of speech act analysis.
+
+The same pattern appears across languages. In Spanish a speaker may say “¿Podrías pasarme la sal?” which literally asks “Could you pass me the salt?” yet functions as a polite request. In Japanese the phrase “塩を取ってくれますか” (shio o totte kuremasu ka) translates as “Will you take the salt for me?” and likewise serves as a request rather than a genuine inquiry. These examples show that indirectness is a universal pragmatic strategy, though the exact forms differ.
+
+Researchers also distinguish between direct and indirect speech acts in terms of conventionalization. Some indirect forms become so routine that they acquire a conventional illocutionary force of their own. For example, the English “Could you…?” pattern is now widely recognized as a polite request rather than a genuine ability question. This conventionalization blurs the line between literal meaning and intended action, a topic that continues to generate debate among pragmatic theorists.
+
+The theory also extends to institutional acts such as sentencing, baptizing, or declaring war. In these cases the speaker’s institutional role supplies the authority required by felicity conditions. A judge saying “I sentence you to five years” changes the legal reality because the courtroom context grants the necessary power. Without that institutional backdrop the same words would be a mere description, not an effective act. In practice this distinction guides legal drafting and ceremonial language.
+
+Speech act theory and implicature overlap but address different levels. Implicature concerns what a speaker suggests without saying it, relying on the cooperative principle. Speech act theory asks what conventional action the utterance counts as, given the surrounding conventions and felicity conditions. A single utterance can carry both an implicature and an illocutionary force; for instance, “You’re a great friend” may implicate gratitude while also performing the act of complimenting.
+
+Understanding speech acts equips us to see language as a toolbox for social action. We have identified the three layers of an utterance, the conditions that make performatives work, and the way speakers often cloak requests in questions. In the next lesson we will explore how speakers manage politeness and protect face, the social currency that shapes every interaction. Politeness strategies rely on the same speech act machinery we have just described, but they add a layer of concern for the listener’s self-image.
+
+## Key ideas
+- Speech act theory treats utterances as actions that perform functions such as promising, requesting, or declaring.
+- Every utterance can be analyzed at three levels: the locutionary act (literal meaning), the illocutionary act (intended force), and the perlocutionary effect (impact on the listener).
+- Performative sentences succeed only when felicity conditions—appropriate authority, suitable context, and shared convention—are satisfied.
+- Indirect speech acts use a conventional form (often a question) to carry a different illocutionary force, a pattern found across many languages.
+- Understanding speech acts sets the stage for studying politeness strategies, which manage the social face of participants.

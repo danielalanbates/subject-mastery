@@ -1,0 +1,27 @@
+# Continental Collisions
+
+Imagine you are standing in a vast, dry valley in the heart of Asia. To your north and south, the horizon is dominated by jagged, snow-dusted peaks that seem to scrape the very edge of the sky. These are the Himalayas, the highest mountain range on our planet. They are not the result of ancient volcanic fire or the steady accumulation of sediment. Instead, they are the scars of a titanic, ongoing collision. In our last lesson, we discussed subduction, where one plate dives beneath another into the mantle. But what happens when two massive, buoyant plates collide head-on, neither willing to sink?
+
+When we talk about continental crust, we are talking about thick, relatively light rock compared to the dense, iron-rich basalt of the ocean floor. Because continental crust is so buoyant, it acts like a stubborn cork in a bottle. It resists being pushed down into the hot, mantle. When an ocean basin eventually closes—meaning the seafloor between two continents is completely consumed by subduction—the two continents are pulled together by the momentum of the moving plates. Once they meet, the subduction process grinds to a halt. The two landmasses lock together in a permanent embrace.
+
+This event is what geologists call a continental collision. Because neither plate can subduct, the immense force of the converging plates has nowhere to go but up. The crust begins to crumple, fold, and thicken. Think of pushing two rugs together on a polished floor; the fabric bunches up, creating ridges and folds. On a planetary scale, this is exactly what happens to the crust. The rock is squeezed and pushed upward, lifting ancient seafloor sediments thousands of meters above sea level. This is why you can find fossils of marine creatures, such as ancient shellfish, near the summit of Mount Everest.
+
+The scale of this deformation is difficult to grasp. As the plates continue to push against each other, the crust can double in thickness. This thickening is not just a surface feature; the roots of these mountain ranges extend deep into the Earth. This is governed by the principle of isostasy, which describes how the buoyant crustal root floats in the denser mantle, much like the submerged portion of a massive iceberg supports the visible peak above the water.
+
+The pressure involved in this process is so intense that it fundamentally alters the rocks themselves. We call this regional metamorphism. The original sedimentary and igneous rocks are subjected to such extreme heat and pressure that they are transformed in the solid state into dense, foliated metamorphic rocks. You might recognize schist by its glittery, flaky appearance, caused by the alignment of mica minerals, or gneiss, which displays distinct, alternating light and dark bands of minerals. These rocks are stretched and folded while remaining solid, a testament to the immense, slow-moving forces of the Earth.
+
+During these collisions, we often find ophiolites. These are slivers of oceanic crust and upper mantle that have been scraped off the sinking plate and thrust onto the continent. They serve as a vital piece of evidence, acting as a direct remnant of the vanished ocean basin that once separated the two landmasses.
+
+The Himalayas serve as our primary modern example. About fifty million years ago, the Indian tectonic plate began slamming into the Eurasian plate. India is still moving northward today, shoving itself into Asia at a rate of several centimeters per year. This constant pressure keeps the mountains rising. However, this is not a smooth, continuous process. The plates catch on each other, building up massive amounts of elastic strain energy. When that energy is finally released, the ground shakes violently, which explains why this region is home to some of the most powerful earthquakes on Earth.
+
+While the Himalayas are the most famous example, they are merely the latest in a long history of continental collisions. If you look at the Appalachian Mountains in North America, you are looking at the roots of a range that was once as high as the Himalayas. These mountains were formed hundreds of millions of years ago when the ancient supercontinent of Gondwana collided with North America. Today, the peaks have been worn down by wind, rain, and ice, leaving behind only the deep, metamorphosed core of what was once a towering range.
+
+Continental collisions are the final act in the life cycle of an ocean basin. Once these plates weld together, the boundary between them becomes a suture zone—a jagged, scarred seam of rock that marks where two separate worlds became one. It is a slow, relentless process that reshapes the map of the world over tens of millions of years.
+
+## Key ideas
+
+- Continental collisions occur when two buoyant landmasses converge, preventing subduction and forcing the crust to thicken and rise.
+- The principle of isostasy explains how thick crustal roots provide the buoyancy necessary to support high mountain topography.
+- Regional metamorphism transforms rocks into foliated types like glittery schist or banded gneiss through intense heat and pressure in the solid state.
+- Ophiolites are slivers of oceanic crust and mantle that provide direct evidence of a closed ocean basin within a suture zone.
+- The suture zone is the permanent geological scar left behind after two continents have fully merged into a single landmass.

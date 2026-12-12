@@ -1,0 +1,28 @@
+# Drafting Professional Reports
+
+When a colleague emails you a three-page PDF titled “Quarter-One Sales Analysis,” you skim the headings, glance at the charts, and decide whether to read on. A clear report lets you grasp the numbers, their meaning, and the next steps in a minute. A cluttered one creates frustration and can hide critical information. This moment captures the core challenge of professional reporting: presenting data and recommendations so busy stakeholders can act quickly and confidently.
+
+A professional report shares some conventions with an academic essay—organized sections and evidence-based arguments—but its voice is different. The audience is a manager, a client, or a cross-functional team that needs actionable insight, not a professor grading a paper. Therefore the tone must be concise, the format must highlight key findings, and the recommendations must be framed as concrete decisions ready for implementation.
+
+Two essential components anchor every report. The executive summary is a brief paragraph—usually no more than one page—that distills purpose, main findings, and recommended actions. Think of it as a movie trailer that tells the audience what to expect and why they should keep watching. The recommendation section follows the analysis and states explicitly what the author suggests the organization do next; it is a feasible step that aligns with the organization’s goals, not a vague suggestion.
+
+A typical structure runs: title page, executive summary, introduction, methodology, results, discussion, recommendations, and appendices. Stakeholders often jump straight to the executive summary, then to the recommendations, and only dive into the results if they need to verify the logic. Because each section must stand on its own while supporting the overall argument, every paragraph should convey a single, clear idea that ties back to the central message.
+
+Imagine you are a data analyst at a manufacturing firm and have just completed a six-month survey of machine downtime. Your audience includes the plant manager, the maintenance supervisor, and the chief financial officer. In the executive summary you might write: “Machine downtime averaged twelve percent last quarter, a rise of three percent from the previous period. The primary cause is scheduled maintenance overruns. Implementing a predictive maintenance schedule could reduce downtime by up to five percent, saving approximately two hundred thousand dollars annually.” This single paragraph tells the problem, its magnitude, the cause, and the financial benefit of the proposed solution.
+
+In the results section, introduce each visual with a short narrative. For example: “Figure one shows downtime percentages by equipment type; the conveyor system accounts for forty percent of total lost production.” Pairing a visual with a brief explanation ensures that readers who skim still receive the essential message. Keep charts simple—avoid overloading a single graphic with too many data series—because simplicity aids comprehension.
+
+The recommendation section should follow a logical pattern: restate the key finding, present the recommended action, and justify it with evidence. A useful template is: “Because X has been identified as the primary driver of Y, we recommend Z, which is supported by A, B, and C.” In our manufacturing example you could write: “Because scheduled maintenance overruns account for the majority of downtime, we recommend adopting a predictive maintenance system that uses sensor data to schedule repairs before failures occur. This approach is supported by a pilot study at Plant B, which reduced downtime by four percent, and by industry benchmarks indicating a ten percent cost reduction for similar implementations.”
+
+Clarity also depends on language choice. Use active verbs—reduce, implement, monitor—rather than passive constructions. Active voice assigns responsibility and makes the recommendation feel immediate. Keep sentences short; aim for fifteen to twenty words on average. When presenting numbers, spell them out in a way that sounds natural: “approximately two hundred thousand dollars,” not “two hundred thousand dollars.” This practice improves the listening experience for anyone hearing the report read aloud.
+
+Tailor the report to its varied audience. The plant manager may care about operational feasibility, while the chief financial officer focuses on cost-benefit analysis. Brief side notes can address each concern directly, such as “(For finance: projected return on investment of eighteen percent over three years).” These targeted inserts show that you understand the distinct priorities of your stakeholders and increase the report’s persuasive power.
+
+Finally, treat the executive summary and recommendation sections as the most critical pieces. Write them first, then flesh out the supporting data. This reverse-engineering approach ensures that every later detail serves the central argument. When you finish, read the document aloud. If any paragraph feels redundant or any sentence drags, trim it. The goal is a report that a busy stakeholder can read in five minutes and walk away with a clear plan of action.
+
+## Key ideas
+- An executive summary condenses purpose, findings, and recommendations into a brief, stand-alone paragraph.
+- Recommendations must be specific, feasible actions linked directly to the data presented.
+- Use active voice, short sentences, and spoken-friendly number phrasing to enhance clarity for listeners.
+- Tailor sections of the report to the distinct concerns of different stakeholders, such as operations and finance.
+- Write the executive summary and recommendations first, then build the supporting analysis around them.

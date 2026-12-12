@@ -1,0 +1,24 @@
+# Reflexive Pronouns and Adjectives
+
+Imagine you are looking into a mirror. When you describe what you see, you naturally use words that point back to yourself. You say, "I see myself." In English, the word "myself" is a reflexive pronoun because it reflects the action of the verb back onto the subject. Latin possesses a similar system, but it is more precise and restricted than our own. In our last lesson, we explored standard personal pronouns like "I," "you," and "they." Today, we turn our attention to the reflexive pronoun and the reflexive possessive adjective, which allow us to refer back to the subject of a sentence with clarity and elegance.
+
+The most important rule to remember is that a true reflexive pronoun in Latin only refers back to the subject of its own clause. It never refers to someone else mentioned earlier in the sentence. The primary reflexive pronoun in Latin is "sui." You might notice something unique about "sui": it has no nominative form. This makes perfect sense when you think about it. Since a reflexive pronoun must refer back to a subject, it cannot be the subject itself. Therefore, it only appears in the genitive, dative, accusative, and ablative cases.
+
+Let us look at how "sui" functions in practice. If you want to say, "The soldier praises himself," you would use the accusative case of the reflexive pronoun. The Latin sentence would be "Miles se laudat." Here, "se" is the accusative form of "sui." Because "miles," or the soldier, is the subject, "se" acts as the object that receives the action performed by that same subject. If you used a personal pronoun like "eum" instead, the meaning would shift entirely. "Miles eum laudat" would mean "The soldier praises him," implying that the soldier is praising someone else entirely.
+
+For the first and second persons, Latin actually uses the same forms for reflexive and personal pronouns. If I say "Me video," I am saying "I see myself." If I say "Te vides," I am saying "You see yourself." The context of the verb and the subject makes it clear whether the pronoun is reflexive or not. However, the third person is special. It requires the distinct form "sui," "sibi," "se," "se." This third-person reflexive pronoun is gender-neutral and can be used for singular or plural subjects alike.
+
+Beyond the reflexive pronoun, we have the reflexive possessive adjective: "suus, sua, suum." Just like the pronoun, "suus" refers back to the subject. If a man says, "He loves his own daughter," he uses "suam" to show that the daughter belongs to him, the subject of the sentence. In Latin, this is "Filiam suam amat." If we used "eius," which is the genitive of the personal pronoun "is," the meaning would change to "He loves his daughter," where "his" refers to someone else's daughter. Using "suus" confirms that the possessor is the same person as the subject.
+
+Agreement is vital when using "suus." Because it is an adjective, it must match the noun it modifies in gender, number, and case. If our soldier loves his own spears, we would use "suas," which is the plural feminine accusative, to agree with "hastas," the Latin word for spears. The sentence becomes "Miles hastas suas amat." The adjective "suas" points directly back to the soldier, confirming that the spears belong to him.
+
+You might wonder what happens when you need to refer to a first or second person possessor. Latin uses the standard possessive adjectives we learned previously, such as "meus" for my or "tuus" for your. But when you are in the third person, "suus" becomes your primary tool for indicating that the object belongs to the subject. It is a powerful way to keep your sentences focused and avoid ambiguity. Without these reflexive forms, Latin prose would be cluttered with unnecessary clarifications.
+
+By mastering the reflexive, you gain the ability to write sentences that are concise and structurally sound. You can describe actions that subjects take upon themselves or possessions that they hold close. As you read Roman authors, watch for these reflexive markers; they are the signposts that tell you exactly who is doing what to whom. Now that we have covered how to point back to the subject, we are ready to move outward. In our next lesson, we will examine the demonstrative pronouns "hic," "ille," and "iste," which allow us to point toward people and things in the world around us.
+
+## Key ideas
+
+- A reflexive pronoun or adjective in Latin must refer back to the subject of the clause in which it appears.
+- The reflexive pronoun "sui" has no nominative form because it can never function as the subject of a sentence.
+- The third-person reflexive possessive adjective "suus, sua, suum" must agree in gender, number, and case with the noun it modifies, not with the subject it refers to.
+- Using "suus" instead of the genitive "eius" clearly indicates that the possessor of an object is the same person or thing acting as the subject of the sentence.

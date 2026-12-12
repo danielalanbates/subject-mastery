@@ -1,0 +1,23 @@
+# Personal and Possessive Pronouns
+
+When you tell a story about yourself, you rarely repeat your own name over and over. Instead, you use words like I, me, and my. These are personal and possessive pronouns. They act as placeholders for nouns, allowing us to communicate efficiently without sounding repetitive. In our last lesson, we looked at how nouns and adjectives function in the attributive and predicate positions. Now, we are shifting our focus to these essential pronouns, which function much like nouns but provide a different kind of precision in Koine Greek.
+
+In Greek, personal pronouns refer to specific people or things. They are categorized by person, just like in English. First person refers to the speaker, such as ego, meaning I. Second person refers to the person being spoken to, such as su, meaning you. Third person refers to someone or something else, like autos, meaning he, she, or it. A crucial feature of Greek personal pronouns is that they are inflected. They change their endings to indicate their case, number, and gender, just like the nouns we have already studied.
+
+Let us look at the first and second person pronouns. For the first person, the nominative is ego. The genitive is emou or the enclitic mou, meaning of me or my. The dative is emoi or moi, meaning to me. The accusative is eme or me, meaning me. The second person singular follows a similar pattern. The nominative is su, the genitive is sou, the dative is soi, and the accusative is se. When you see the genitive forms mou or sou, they often function as possessive pronouns. For instance, the phrase for the word of me simply translates to my.
+
+One unique aspect of Greek personal pronouns is the distinction between emphatic and unemphatic forms. An emphatic form is used when the speaker wants to draw special attention to the person. For example, using the full form emou is more emphatic than using the shortened form mou. You will often see these shortened forms attached to other words in a sentence. They are called enclitics, meaning they lean on the preceding word for their accentuation. Learning to spot these small, leaning words is a major step toward reading Greek fluently.
+
+The third person pronoun, autos, is perhaps the most versatile word in the Greek New Testament. It serves three distinct functions. First, it can function as a personal pronoun, meaning he, she, or it. Second, it can act as an intensive pronoun, meaning self, such as in the phrase he himself. Third, when it is used with a definite article, it functions as an adjective meaning same. Understanding which of these roles autos is playing requires you to look closely at the surrounding syntax and the position of the article.
+
+There is a precise rule for the third function. When the pronoun autos is used with a definite article and a noun, its position determines the meaning. If the article precedes autos and autos precedes the noun, such as in the phrase ho autos anthropos, the meaning is the same man. This is the attributive position. However, if the article precedes the noun and autos follows the noun, such as in the phrase ho anthropos autos, the meaning shifts to the man himself. In this case, the pronoun is acting as an intensive. These rules of word position are vital for interpreting pronouns correctly. Pronouns are not just labels; they are precision tools that define exactly who is doing what in a narrative.
+
+As you begin to memorize these paradigms, remember that their case is determined by their function in the clause, not by the noun they replace. If a pronoun is the subject of a sentence, it must be in the nominative case. If it is the object of a verb, it must be in the accusative case. This consistency makes Greek grammar remarkably logical once you master the basic forms. You are learning to see the skeletal structure of the language, which will eventually allow you to read complex theological arguments with confidence.
+
+## Key ideas
+
+- Personal pronouns function as placeholders for nouns and are categorized by person, including first, second, and third person.
+- Greek personal pronouns are inflected to show case, number, and gender, requiring you to parse them just as you would a noun.
+- The third person pronoun autos is uniquely flexible, functioning as a personal pronoun, an intensive pronoun, or the adjective same depending on its syntax.
+- The position of autos relative to the definite article and the noun determines whether it means the same or acts as an emphatic intensive.
+- Some pronouns act as enclitics, which are shortened forms that lean on the preceding word for their accentuation.

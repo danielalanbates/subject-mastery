@@ -1,0 +1,26 @@
+# Pharmacokinetics and Drug Action
+
+Imagine you take a single tablet of medication for a headache. Within an hour, the pain fades. It is easy to assume the pill simply dissolves and vanishes into your system to fix the problem. In reality, that tablet has just embarked on a complex, high-stakes journey through your body. To understand how a drug works, we must look at two distinct processes: what the body does to the drug, and what the drug does to the body.
+
+The first process is called pharmacokinetics. You can think of this as the body’s way of processing, moving, and eventually removing a substance. This journey is often summarized by the acronym ADME, standing for absorption, distribution, metabolism, and excretion. First, the drug must be absorbed into the bloodstream. If you swallow a pill, it must survive the stomach and cross the intestinal wall. A key concept here is bioavailability, which describes the fraction of an administered dose that actually reaches the systemic circulation in an active form. Once in the blood, the drug is distributed throughout the body, traveling through the circulatory system to reach its target.
+
+The body does not let foreign substances roam freely forever. This brings us to metabolism and excretion. The liver acts as the primary chemical processing plant, breaking down many drugs into metabolites. Finally, the kidneys filter these substances from the blood for excretion. Because these processes take time, we must consider the half-life of a drug, which is the time required for the concentration of the drug in the plasma to decrease by half. Clinicians use the half-life to determine the dosing interval, ensuring the drug remains at a stable, effective level in the blood over time.
+
+Once the drug reaches its target, we enter the second phase: pharmacodynamics. This is the study of what the drug does to your cells. Most medications work by binding to specific proteins called receptors. Think of a receptor like a lock and the drug like a key. When the drug inserts itself into that lock, it triggers a change in the cell’s behavior.
+
+It is vital to distinguish between affinity and efficacy. Affinity describes how tightly a drug binds to a receptor. A drug with high affinity can occupy receptors even at low concentrations, which often influences its potency. Efficacy, however, describes the drug’s ability to actually activate the receptor and produce a biological response once it is bound. An agonist mimics the body’s natural messengers to trigger a response, while an antagonist sits in the receptor like a broken key, preventing natural messengers from binding and thereby blocking a specific action.
+
+When we prescribe medication, we aim for the therapeutic window. This is the range between the minimum dose that produces the desired effect and the dose that begins to cause toxicity. This concept is often expressed as the therapeutic index, which helps clinicians understand the margin of safety for a specific treatment. A narrow therapeutic window means that even small changes in the amount of drug in the system can lead to either a lack of effectiveness or dangerous side effects.
+
+Consider medications used to manage high blood pressure. These drugs often work by blocking receptors that would otherwise cause blood vessels to constrict. By occupying those receptors, the drug keeps the vessels relaxed, lowering the pressure. This is a perfect illustration of how pharmacodynamics relies on molecular-level interactions to produce a systemic change.
+
+These interactions are rarely perfectly isolated. Because receptors are found throughout the body, a drug might bind to a target in the heart while also binding to a similar receptor in the lungs or digestive tract. This is the primary reason for side effects. When a drug hits unintended targets, the body experiences reactions beyond the original goal. This is why you should always consult with a clinician regarding any medication concerns. If you experience severe issues like trouble breathing, chest pain, or signs of a stroke, you must call emergency services immediately.
+
+Understanding how a drug travels through the body and how it locks into cellular targets provides the foundation for all therapeutic interventions. We have seen how chemicals can influence our internal chemistry, but internal medicine is only one way to address disease. Sometimes, the most effective way to restore health is to move beyond chemistry and physically alter the anatomy through surgical intervention, which is the focus of our next lesson.
+
+## Key ideas
+
+- Pharmacokinetics covers the body’s processing of a drug through absorption, distribution, metabolism, and excretion, with bioavailability and half-life determining how much reaches the target and how often a dose must be taken.
+- Pharmacodynamics focuses on the drug’s mechanism of action, where affinity determines binding strength and efficacy determines the resulting biological effect.
+- The therapeutic window defines the safe and effective range of a drug, highlighting the importance of precise dosing to avoid toxicity.
+- Side effects occur when a drug interacts with similar receptors in unintended parts of the body.

@@ -3,7 +3,8 @@
 //
 // Subject order for autoplay (Account settings, pref `subjectOrder` in sm.prefs.v1).
 // The learner picks the subjects and their order. With autoplay on, playback takes turns: one
-// lesson from each listed subject in turn (turnOrder), starting from its resume point. A subject
+// lesson from each listed subject in turn (turnOrder), starting from its resume point. With
+// Autoplay on, finishing a page of an unlisted subject joins the list too. A subject
 // with nothing left is skipped. Manual Next stays inside the current subject, and when a subject
 // runs out, playback moves on to the resume point of the next listed subject (skipping subjects that
 // are already known or have no recorded text). Pure list operations: no DOM, no storage.

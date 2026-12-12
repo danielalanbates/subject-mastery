@@ -22,7 +22,8 @@
 // - Account settings can list subjects in an autoplay order (js/subject-order.js). Pages of
 //   a listed subject autoplay even with Autoplay off. When a lesson finishes (or is marked known
 //   while playing), autoplay takes turns: the next listed subject's resume point, one lesson per
-//   subject. Manual Next stays inside the current subject. A subject that runs out is skipped.
+//   subject. With Autoplay on, a page of an unlisted subject hands over to the list the same way.
+//   Manual Next stays inside the current subject. A subject that runs out is skipped.
 
 import { h, clear, formatTime, formatMinutes, isTypingTarget } from '../dom.js';
 import { icon, STATUS_LABEL, STATUS_ICON } from '../icons.js';
@@ -39,6 +40,7 @@ import { voiceLine } from '../credits.js';
 import { safeLocalStorage } from '../progress.js';
 import {
   lessonNarrations, pickNarration, catalogVoices, voiceOptions, narrationName, scalePosition, createPositionLengths,
+  rotationVoice, createVoiceTurns,
 } from '../voices.js';
 
 const SAVE_EVERY_MS = 5000;
@@ -172,7 +174,11 @@ export async function renderLesson(ctx, route) {
 
   // ----- player -------------------------------------------------------------
   const narrations = lessonNarrations(lesson);
-  let narration = pickNarration(narrations, prefs.voice);
+  const voiceTurns = createVoiceTurns(safeLocalStorage());
+  const turnVoice = rotationVoice({
+    mode: prefs.voiceMode, list: prefs.voiceList, narrations, lessonKey: key, last: voiceTurns.get(),
+  });
+  let narration = pickNarration(narrations, turnVoice || prefs.voice);
   const failedVoices = new Set(); // recordings that would not load this visit
   const posLengths = createPositionLengths(safeLocalStorage());
   let pendingSwap = null; // { frac, play } while a newly chosen voice's recording loads
@@ -219,7 +225,13 @@ export async function renderLesson(ctx, route) {
       }
       if (!recorded) voiceSel.selectedIndex = -1;
     }
-    const want = ctx.prefs.get().voice;
+    const { voice, voiceMode } = ctx.prefs.get();
+    if (voiceMode !== 'one') {
+      voiceNote.hidden = !recorded;
+      voiceNote.textContent = voiceMode === 'random' ? 'Picking from your voices at random (Settings).' : 'Taking turns through your voices (Settings).';
+      return;
+    }
+    const want = voice;
     const wanted = want ? options.find((o) => o.id === want) : null;
     const fellBack = recorded && !!wanted && want !== narration.id;
     voiceNote.hidden = !fellBack;
@@ -359,7 +371,11 @@ export async function renderLesson(ctx, route) {
     const offs = [
       e.on('state', () => {
         updateControls();
-        if (!e.paused) ctx.store.markStarted(key);
+        if (!e.paused) {
+          ctx.store.markStarted(key);
+          // Rotation moves on from the voice actually heard, so browsing pages does not use up turns.
+          if (e.kind === 'audio' && narration && ctx.prefs.get().voiceMode !== 'one') voiceTurns.set(key, narration.id);
+        }
         else savePosition(true);
       }),
       e.on('time', () => { updateControls(); if (!e.paused) savePosition(); }),
@@ -434,7 +450,9 @@ export async function renderLesson(ctx, route) {
   if (voiceSel) {
     voiceSel.addEventListener('change', () => {
       const id = voiceSel.value;
-      ctx.prefs.set({ voice: id });
+      // Under rotation a pick here is for this page only; the list in Settings stays as it is.
+      if (ctx.prefs.get().voiceMode === 'one') ctx.prefs.set({ voice: id });
+      else voiceTurns.set(key, id);
       const next = narrations.find((n) => n.id === id);
       if (!next || (narration && next.id === narration.id && engine && engine.kind === 'audio')) { drawVoice(); return; }
       swapTo(next);
@@ -501,9 +519,11 @@ export async function renderLesson(ctx, route) {
       return;
     }
     // Autoplay in the learner's subject order takes turns: one lesson from each listed subject.
+    // A page from a subject that is not on the list hands over to the list too (with Autoplay on), so the
+    // order is followed wherever the learner started.
     if (rotate && autoplay) {
-      const listed = ctx.prefs.get().subjectOrder;
-      if (inSubjectOrder(listed, index.id)) {
+      const { subjectOrder: listed, autoplayNext } = ctx.prefs.get();
+      if (inSubjectOrder(listed, index.id) || (autoplayNext && listed.length)) {
         const turn = await resumeInOrder(turnOrder(listed, index.id), 0, { load: getSubject, progress: ctx.store.all() });
         if (turn && turn.subjectId !== index.id) {
           ctx.toast.show({ message: `Up next in your subject order: ${turn.title}.` });

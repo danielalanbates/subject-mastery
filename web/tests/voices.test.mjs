@@ -134,7 +134,7 @@ test('prefs: the narration voice is remembered; junk falls back to automatic', (
   assert.equal(DEFAULT_PREFS.voice, null);
   assert.equal(normalizePrefs({ voice: 'nova' }).voice, 'nova');
   for (const bad of ['Nova!', '', 7, {}, '../x', 'x'.repeat(40)]) assert.equal(normalizePrefs({ voice: bad }).voice, null, String(bad));
-  assert.deepEqual(normalizePrefs({ mode: 'audio', rate: 1.5, autoplayNext: false }), { rate: 1.5, autoplayNext: false, voice: null, subjectOrder: [] }); // unknown mode key is ignored
+  assert.deepEqual(normalizePrefs({ mode: 'audio', rate: 1.5, autoplayNext: false }), { rate: 1.5, autoplayNext: false, voice: null, subjectOrder: [], voiceMode: 'one', voiceList: [] }); // unknown mode key is ignored
   const storage = memoryStorage();
   const prefs = createPrefs(storage);
   prefs.set({ voice: 'john' });
@@ -154,4 +154,36 @@ test('credits: a catalog voice is credited from the catalog; others fall back to
   assert.equal(voiceCredit('kokoro:af_nova').known, false, 'without a catalog an unknown voice shows its id');
   assert.equal(voiceLine('kokoro:af_nova'), 'Narrated by voice kokoro:af_nova');
   assert.equal(voiceCredit('kokoro:af_nova', 'junk').known, false);
+});
+
+import { rotationVoice, normalizeVoiceList } from '../js/voices.js';
+
+const have = [{ id: 'hadley' }, { id: 'trevor' }, { id: 'harper' }];
+
+test('rotation: list order takes turns, skips unrecorded voices and keeps a page on its voice', () => {
+  const list = ['trevor', 'easton', 'harper'];
+  const at = (lessonKey, last) => rotationVoice({ mode: 'list', list, narrations: have, lessonKey, last });
+  assert.equal(at('a', null), 'trevor');
+  assert.equal(at('b', { key: 'a', id: 'trevor' }), 'harper');
+  assert.equal(at('c', { key: 'b', id: 'harper' }), 'trevor');
+  assert.equal(at('b', { key: 'b', id: 'harper' }), 'harper');
+});
+
+test('rotation: random picks from the list and not the same voice twice running', () => {
+  for (const r of [0, 0.5, 0.999]) {
+    const id = rotationVoice({ mode: 'random', list: ['hadley', 'trevor'], narrations: have, lessonKey: 'b', last: { key: 'a', id: 'hadley' }, rand: () => r });
+    assert.equal(id, 'trevor');
+  }
+});
+
+test('rotation: off, or nothing usable, gives null', () => {
+  assert.equal(rotationVoice({ mode: 'one', list: ['hadley'], narrations: have, lessonKey: 'a' }), null);
+  assert.equal(rotationVoice({ mode: 'list', list: ['john'], narrations: have, lessonKey: 'a' }), null);
+  assert.equal(rotationVoice({ mode: 'random', list: [], narrations: have, lessonKey: 'a' }), null);
+});
+
+test('voice rotation preferences are validated', () => {
+  assert.deepEqual(normalizeVoiceList(['trevor', 'trevor', '../x', 3]), ['trevor']);
+  assert.equal(normalizePrefs({ voiceMode: 'shuffle' }).voiceMode, 'one');
+  assert.deepEqual(normalizePrefs({ voiceMode: 'random', voiceList: ['harper'] }).voiceList, ['harper']);
 });

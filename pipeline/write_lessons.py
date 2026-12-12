@@ -373,14 +373,15 @@ def gemini_first(prompt, fallback, max_wait=900, exclude=(), pool=None, **kw):
 def review_chain_for(drafter_label):
     """Cross-family first; the weak reviewers only as a last resort."""
     if drafter_label.startswith("gemini:"):
-        return [("groq", "openai/gpt-oss-120b")] + STRONG_GEMINI + [
+        return [("groq", "openai/gpt-oss-120b"), ("agy", llm.AGY_MODELS[0])] + STRONG_GEMINI + [
             ("openrouter", llm.OPENROUTER_MODELS[1]), ("openrouter", llm.OPENROUTER_MODELS[0])] + [
             ("gemini", m) for m in llm.GEMINI_LITE] + [("groq", "qwen/qwen3.8-27b")]
     return None  # use gemini_first with this fallback:
 
 
-REVIEW_FALLBACK = [("groq", "openai/gpt-oss-120b"), ("openrouter", llm.OPENROUTER_MODELS[1]),
-                   ("openrouter", llm.OPENROUTER_MODELS[0])] + [("gemini", m) for m in llm.GEMINI_LITE] + [
+REVIEW_FALLBACK = [("groq", "openai/gpt-oss-120b"), ("agy", llm.AGY_MODELS[0]),
+                   ("openrouter", llm.OPENROUTER_MODELS[1]),
+                   ("openrouter", llm.OPENROUTER_MODELS[0]), ("agy", llm.AGY_REVIEWER)] + [("gemini", m) for m in llm.GEMINI_LITE] + [
                    ("groq", "qwen/qwen3.8-27b")]
 
 

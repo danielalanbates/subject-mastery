@@ -19,6 +19,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, LOGS, REPO_FIXED, SUBJECTS  # noqa: E402
 
+from levels import INTRO, LEVELS, leaf_groups  # noqa: E402
 import tts  # noqa: E402
 # Recording status is reported per published voice (pipeline/voices.json): a sidecar next to the MP3.
 VOICES = [v for v in tts.load_voices() if v["status"] in tts.PUBLISHED_STATUSES]
@@ -36,6 +37,7 @@ def table_and_modules():
             reviewed = {ln.strip() for ln in f if ln.strip()}
     mods, missing = [], []
     tot = collections.Counter()
+    levels = collections.defaultdict(lambda: [0, 0])  # (subject title, level) -> [written, outlined]
     for sid in SUBJECTS:
         with open(os.path.join(CONTENT, sid, "subject.json")) as f:
             s = json.load(f)
@@ -48,12 +50,18 @@ def table_and_modules():
         models = collections.Counter()
         secs = 0.0
         mods.append(f"\n**{s['title']}**\n")
-        for m in s["modules"]:
+        for path, m, level in leaf_groups(s):
+            if level != INTRO:  # the upper-division and master's paths have their own table
+                have_text = sum(os.path.exists(os.path.join(CONTENT, sid, "lessons", *path, ls["id"] + ".md"))
+                                for ls in m["lessons"])
+                levels[(s["title"], level)][0] += have_text
+                levels[(s["title"], level)][1] += len(m["lessons"])
+                continue
             mw = ma = mr = 0
             for ls in m["lessons"]:
-                key = f"{sid}/{m['id']}/{ls['id']}"
+                key = "/".join([sid, *path, ls["id"]])
                 c["total"] += 1
-                has_md = os.path.exists(os.path.join(CONTENT, sid, "lessons", m["id"], ls["id"] + ".md"))
+                has_md = os.path.exists(os.path.join(CONTENT, sid, "lessons", *path, ls["id"] + ".md"))
                 sides = [os.path.join(tts.audio_dir(v), key + ".json") for v in VOICES]
                 have = [os.path.exists(x) for x in sides]
                 side = next((x for x, h in zip(sides, have) if h), None)   # the first voice in registry order
@@ -77,14 +85,19 @@ def table_and_modules():
             mods.append(f"- `{m['id']}` {m['title']}: {mw}/{len(m['lessons'])} written, {ma} audio, {mr} hand-reviewed")
         top = ", ".join(f"{k} ({v})" for k, v in models.most_common())
         per_voice = " | ".join(str(c["voice:" + v["id"]]) for v in VOICES)
-        rows.append(f"| {s['title']} | {len(s['modules'])} | {c['written']}/{c['total']} | {c['audio']} | {per_voice} | "
+        rows.append(f"| {s['title']} | {sum(1 for m in s['modules'] if not m.get('level'))} | {c['written']}/{c['total']} | {c['audio']} | {per_voice} | "
                     f"{secs / 60:.0f} | {c['reviewed']} | {top} |")
         tot.update(c)
-        tot["modules"] += len(s["modules"])
+        tot["modules"] += sum(1 for m in s["modules"] if not m.get("level"))
         tot["minutes"] += secs / 60
     per_voice = " | ".join(str(tot["voice:" + v["id"]]) for v in VOICES)
     rows.append(f"| **All** | {tot['modules']} | {tot['written']}/{tot['total']} | {tot['audio']} | {per_voice} | "
                 f"{tot['minutes']:.0f} | {tot['reviewed']} | |")
+    if levels:
+        rows += ["", "Upper-division and master's paths (hidden from the site until complete):", "",
+                 "| Subject | Level | Lessons written |", "|---|---|---|"]
+        rows += [f"| {title} | {LEVELS[level]['title']} | {w}/{n} |" for (title, level), (w, n) in levels.items()]
+        rows.append(f"| **All** | | {sum(v[0] for v in levels.values())}/{sum(v[1] for v in levels.values())} |")
     return "\n".join(rows), "\n".join(mods), missing, tot
 
 

@@ -40,6 +40,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, LOGS, SUBJECTS  # noqa: E402
 import asr_check  # noqa: E402
+from levels import leaf_groups  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VANAVOICE = os.path.expanduser("~/Library/Application Support/VanaVoice/engine")
@@ -571,14 +572,16 @@ def wait_while_busy():
 
 # ---------------------------------------------------------------- driver
 def lessons_in(subject_id, modules=None):
+    """(key, markdown path, subject title) for every lesson in tree order; `modules` picks top-level numbers."""
     with open(os.path.join(CONTENT, subject_id, "subject.json")) as f:
         s = json.load(f)
-    for mi, m in enumerate(s["modules"], 1):
+    for mi, top in enumerate(s["modules"], 1):
         if modules and mi not in modules:
             continue
-        for ls in m["lessons"]:
-            md = os.path.join(CONTENT, subject_id, "lessons", m["id"], ls["id"] + ".md")
-            yield f"{subject_id}/{m['id']}/{ls['id']}", md, s["title"]
+        for path, m, _level in leaf_groups({"modules": [top]}):
+            for ls in m["lessons"]:
+                md = os.path.join(CONTENT, subject_id, "lessons", *path, ls["id"] + ".md")
+                yield "/".join([subject_id, *path, ls["id"]]), md, s["title"]
 
 
 def failed_tries(note, sha, tag):

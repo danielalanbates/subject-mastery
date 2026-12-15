@@ -57,7 +57,8 @@ python3 -B pipeline/expert_review.py <subject> …                 # Gemini firs
 python3 -B pipeline/expert_review.py --reviewer agy logic …      # proofs and maths, needs the agy CLI
 ```
 
-It records `expert_review` per lesson in `provenance.json`. A careful read by you is just as good: fix the
+It records `expert_review` per lesson in `provenance.json`. This is a first pass only (see
+`EXPERT_REVIEW.md`): a strong model or a person still reads every lesson. A careful read by you counts: fix the
 text and write the same record. Call it AI review, never human or expert-human review.
 
 ## Hand back

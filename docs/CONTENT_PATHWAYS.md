@@ -34,3 +34,11 @@ Mandarin.
 
 Order of work: 1, then 2 (same render pipeline), 5 continuously, 3–4 by Daniel's prioritization,
 7–8 only after Daniel designs them.
+
+## Audio hosting ceiling (plan for it before the higher levels are narrated)
+
+Recordings are a Cloudflare Pages deployment, and the free plan caps one deployment at 20,000 files.
+v0.8.0 uses about 4,900 (1,032 pages, up to five voices). All 44 subjects at entry level (about 2,640 pages)
+in five voices is about 13,000; the upper-division and master's tiers in even two voices pass the cap.
+Options, cheapest first: narrate higher levels in one or two voices; split audio across several Pages
+projects by level; move recordings to R2 object storage (needs a billing decision from the owner).

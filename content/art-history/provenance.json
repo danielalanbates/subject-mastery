@@ -581,6 +581,83 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 77,
       "words": 739
+    },
+    "art-history/m11-modern-and-contemporary-art/l04-abstract-expressionism-and-action": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 98,
+      "words": 814
+    },
+    "art-history/m11-modern-and-contemporary-art/l05-pop-art-and-consumer-culture": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 186,
+      "words": 723
+    },
+    "art-history/m11-modern-and-contemporary-art/l06-postmodernism-and-global-pluralism": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 904
+    },
+    "art-history/m12-capstone-art-and-society/l01-evolving-definition-of-art": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 757
+    },
+    "art-history/m12-capstone-art-and-society/l02-art-as-a-tool-for-power": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 932
+    },
+    "art-history/m12-capstone-art-and-society/l03-museum-and-the-canon": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 39,
+      "words": 837
+    },
+    "art-history/m12-capstone-art-and-society/l04-art-in-the-digital-age": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 56,
+      "words": 791
     }
   },
   "outline": {

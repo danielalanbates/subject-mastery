@@ -24,4 +24,4 @@ Mastering these four patterns gives you the foundation for formalizing categoric
 - Pairing a universal quantifier with a conjunction is an error because it falsely asserts that everything in the domain belongs to both categories.
 - Existential categorical claims use the connective "and" to assert that at least one individual belongs to both categories simultaneously.
 - Pairing an existential quantifier with a conditional is an error because the claim becomes trivially true if any object outside the subject category exists.
-- The four traditional categorical statements—all S are P, no S are P, some S are P, and some S are not P—form the bridge between classical syllogisms and modern predicate logic.
+- The four traditional categorical statements—saying that all members of a group have a property, that none do, that some do, and that some do not—form the bridge between classical syllogisms and modern predicate logic.

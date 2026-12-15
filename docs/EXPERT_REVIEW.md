@@ -8,6 +8,7 @@ help@batesai.org · https://batesai.org
 | Subject | Reviewer | Lessons | Corrections applied |
 |---|---|---:|---:|
 | Logic | Claude Sonnet 5.5 sub-agent, full read | 60 | 126 in 50 lessons (70 logic, 23 speech, 18 coherence, 13 factual, 2 numeric) |
+| Political Science | Claude Sonnet 5.5 sub-agent, full read | 57 | 204 in 54 lessons (115 factual, 47 balance, 27 logic, 11 coherence, 3 dated, 1 numeric) |
 | Geology | `expert_review.py`, Gemini with an agy verifier | 40 | 7 |
 
 The Logic drafts had already passed the writer's own AI review, yet they taught a valid argument as invalid,

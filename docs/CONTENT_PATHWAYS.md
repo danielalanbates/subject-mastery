@@ -3,7 +3,7 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Standing state (v0.7.0, 2026-12-11): 16 subjects, 1,032 pages, Hadley, Trevor and Harper recorded for every page; Easton for 1,029 (3 play in Hadley); Mathematics grown to 18 modules. Waiting: planned subjects. Published lesson IDs and
+Standing state (v0.9.0, 2026-12-14): 18 subjects, 1,149 pages, all in Hadley; the first 16 also in Trevor and Harper, Easton for 1,029. Waiting: 26 planned subjects and the higher levels. Published lesson IDs and
 voice ids are permanent; growth is additive. Nothing here overrides the license rules in
 docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and structure only).
 

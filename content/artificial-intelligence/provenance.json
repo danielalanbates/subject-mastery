@@ -447,6 +447,239 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 72,
       "words": 824
+    },
+    "artificial-intelligence/m09-advanced-reinforcement-learning/l01-rewards-and-objective-functions": {
+      "date": "2026-12-14",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 275,
+      "words": 830
+    },
+    "artificial-intelligence/m09-advanced-reinforcement-learning/l02-policies-and-value-functions": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 821
+    },
+    "artificial-intelligence/m09-advanced-reinforcement-learning/l03-exploration-versus-exploitation-tradeoff": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 815
+    },
+    "artificial-intelligence/m09-advanced-reinforcement-learning/l04-deep-reinforcement-learning-successes": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 83,
+      "words": 693
+    },
+    "artificial-intelligence/m09-advanced-reinforcement-learning/l05-agents-in-complex-environments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 158,
+      "words": 733
+    },
+    "artificial-intelligence/m10-evaluation-and-performance-metrics/l01-accuracy-precision-and-recall": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 872
+    },
+    "artificial-intelligence/m10-evaluation-and-performance-metrics/l02-role-of-standard-benchmarks": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 52,
+      "words": 676
+    },
+    "artificial-intelligence/m10-evaluation-and-performance-metrics/l03-limitations-of-current-testing-methods": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 82,
+      "words": 743
+    },
+    "artificial-intelligence/m10-evaluation-and-performance-metrics/l04-measuring-fairness-and-bias": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 787
+    },
+    "artificial-intelligence/m10-evaluation-and-performance-metrics/l05-robustness-in-real-world-scenarios": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 726
+    },
+    "artificial-intelligence/m11-ethics-safety-and-society/l01-privacy-and-data-rights": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 99,
+      "words": 810
+    },
+    "artificial-intelligence/m11-ethics-safety-and-society/l02-algorithmic-transparency-and-explainability": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 79,
+      "words": 781
+    },
+    "artificial-intelligence/m11-ethics-safety-and-society/l03-labor-displacement-and-economic-impact": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 110,
+      "words": 750
+    },
+    "artificial-intelligence/m11-ethics-safety-and-society/l04-safety-risks-and-misuse-scenarios": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 68,
+      "words": 710
+    },
+    "artificial-intelligence/m11-ethics-safety-and-society/l05-global-governance-and-regulation-debates": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 119,
+      "words": 833
+    },
+    "artificial-intelligence/m12-future-of-ai/l01-current-capabilities-and-hard-limits": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 79,
+      "words": 701
+    },
+    "artificial-intelligence/m12-future-of-ai/l02-quest-for-general-intelligence": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 65,
+      "words": 808
+    },
+    "artificial-intelligence/m12-future-of-ai/l03-open-questions-in-ai-research": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 707
+    },
+    "artificial-intelligence/m12-future-of-ai/l04-human-ai-collaboration-models": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 57,
+      "words": 700
+    },
+    "artificial-intelligence/m12-future-of-ai/l05-strategies-for-continuous-learning": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 101,
+      "words": 724
     }
   },
   "outline": {

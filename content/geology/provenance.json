@@ -724,6 +724,28 @@
       "revise": "skipped (review passed)",
       "seconds": 49,
       "words": 820
+    },
+    "geology/m09-earthquakes/l01-elastic-rebound-theory": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 42,
+      "words": 719
+    },
+    "geology/m09-earthquakes/l02-anatomy-of-a-fault": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 118,
+      "words": 768
     }
   },
   "outline": {

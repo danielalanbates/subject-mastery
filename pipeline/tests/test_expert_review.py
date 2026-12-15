@@ -35,7 +35,9 @@ class ReviewTests(unittest.TestCase):
             md.parent.mkdir(parents=True)
             md.write_text("# B\n\nWater boils at 90 degrees. The sky is blue.\n")
             module = dict(id="m01-a", title="A", lessons=[dict(id="l01-b", title="B")])
-            answers = [llm.Result(json.dumps(dict(edits=[
+            checked = [dict(lesson="l01-b", claims=["boiling point", "sky colour"])]
+            answers = [llm.Result('{"edits": []}', "gemini", "rubber-stamp"),   # no proof of reading: not accepted
+                       llm.Result(json.dumps(dict(checked=checked, edits=[
                 dict(lesson="l01-b", old="90 degrees", new="100 degrees", kind="numeric", why="Wrong."),
                 dict(lesson="l01-b", old="is blue", new="is green", kind="factual", why="Wrong.")])),
                 "agy", "claude-x"), llm.Result('{"accept": [0]}', "groq", "gpt-oss")]

@@ -31,6 +31,8 @@ from write_lessons import BIBLE_SUBJECTS, problems, words_of, write_text  # noqa
 
 GEMINI_FULL = [("gemini", m) for m in llm.GEMINI_MODELS]
 AGY = [("agy", llm.AGY_MODELS[0])]
+# gemini-2.5-flash is not used to review: on 2026-12-14 it answered "no edits" for five lessons in under a second.
+GEMINI_FULL = [c for c in GEMINI_FULL if c[1] != "gemini-2.5-flash"]
 # Gemini first keeps the Antigravity quota for the subjects that need it (--reviewer agy: proofs, maths).
 REVIEWERS = {"gemini": GEMINI_FULL + AGY, "agy": AGY + GEMINI_FULL}
 VERIFIERS = [("groq", "openai/gpt-oss-120b")] + GEMINI_FULL + [("agy", llm.AGY_MODELS[0]),
@@ -50,9 +52,11 @@ Propose an edit ONLY for a real problem you are certain of. Style preferences ar
 be copied character for character from the lesson and be long enough to occur only once in it. "new" replaces it
 and must read naturally aloud.
 
-Return ONLY JSON:
-{{"edits": [{{"lesson": "<lesson id>", "old": "...", "new": "...", "kind": "{kinds}", "why": "one sentence"}}]}}
-Use an empty list if nothing is wrong.
+Return ONLY JSON, with one "checked" entry for EVERY lesson below, naming two specific claims (facts, numbers,
+dates or worked results) in that lesson that you verified:
+{{"checked": [{{"lesson": "<lesson id>", "claims": ["...", "..."]}}],
+ "edits": [{{"lesson": "<lesson id>", "old": "...", "new": "...", "kind": "{kinds}", "why": "one sentence"}}]}}
+Use an empty "edits" list if nothing is wrong. "checked" may never be empty.
 
 {lessons}"""
 
@@ -84,6 +88,28 @@ def parse_json(text, key):
     if found is None:
         raise ValueError(f"no JSON object with a {key!r} list in the answer")
     return found
+
+
+def proves_reading(answer, ids):
+    """True when the answer shows its work: at least one checked claim for every lesson it was given."""
+    try:
+        checked = parse_json(answer, "checked")
+    except ValueError:
+        return False
+    seen = {c.get("lesson") for c in checked if isinstance(c, dict) and c.get("claims")}
+    return ids <= seen
+
+
+def review(prompt, chain, ids):
+    """The first reviewer in the chain whose answer proves it read every lesson."""
+    skip = set()
+    while True:
+        r = llm.generate(prompt, chain=chain, exclude=skip, max_tokens=8000, temperature=0.2, json_mode=True,
+                         min_chars=10, timeout=600)
+        if proves_reading(r.text, ids):
+            return r
+        print(f"  {r.label} did not show it read every lesson; asking another model", flush=True)
+        skip.add(f"{r.provider}:{r.model}")
 
 
 def apply_edits(text, edits, subject_id):
@@ -138,9 +164,8 @@ def review_module(subject_id, spec, path_ids, module, level, dry_run, reviewer="
              if subject_id in BIBLE_SUBJECTS else "")
     prompt = REVIEWER.format(subject=spec["title"], audience=LEVELS[level]["audience"], guidance=spec["guidance"],
                              bible=bible, kinds="|".join(KINDS), lessons=lessons)
-    r = llm.generate(prompt, chain=REVIEWERS[reviewer], max_tokens=8000, temperature=0.2, json_mode=True, min_chars=10,
-                     timeout=600)
     ids = {lid for _k, lid, _m, _t in pages}
+    r = review(prompt, REVIEWERS[reviewer], ids)
     edits = [e for e in parse_json(r.text, "edits")
              if isinstance(e, dict) and e.get("lesson") in ids and e.get("old") != e.get("new")]
     accepted, verifier = [], "none needed"

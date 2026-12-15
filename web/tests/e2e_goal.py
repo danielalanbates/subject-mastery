@@ -463,8 +463,16 @@ def g_known_every_page(r, subjects):
         if S.category not in seen_cats:
             seen_cats.append(S.category)
     for cat in seen_cats:
-        cat_subjects = [S for S in subjects if S.category == cat]
+        # The topic button covers every subject in the category, also ones this pass did not walk page by page
+        # (the narrow run walks one subject): mark those known directly so the check tests the whole topic.
+        cat_subjects = [S for S in r.subjects if S.category == cat]
         first = cat_subjects[0]
+        rest = [S for S in cat_subjects if S not in subjects]
+        if rest:
+            seeded = r.progress()
+            now = int(time.time() * 1000)
+            seeded.update({k: {'status': 'known', 'position': 0, 'updatedAt': now} for S in rest for k in S.keys})
+            r.seed(seeded)
         r.goto('#/', '.subject-card')
         btn = r.page.get_by_role('button', name=f'Review {cat}', exact=True)
         has_review = btn.count() == 1
@@ -1120,7 +1128,7 @@ def main():
                         try:
                             fn()
                         except Exception as e:   # keep going so one broken step does not hide the rest
-                            check(f'[{label}] {group} crashed', False, repr(e)[:400])
+                            check(f'[{label}] {group} crashed', False, f'on {r.hash()}: {repr(e)[:1500]}')
                             try:
                                 r.shot(f'crash_{group}')
                             except Exception:

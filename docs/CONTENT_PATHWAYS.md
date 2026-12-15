@@ -9,6 +9,18 @@ docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and struc
 
 Update 2026-12-10: the 28 planned subjects are specified (pipeline/subjects_planned.py) and outlined (12 modules each). Lesson writing is running (13 of 1,671 written by 08:35). Order of work: planned subjects first, then depth on the 16 published subjects (Daniel's choice). Autoplay across the subject order takes turns (one lesson per subject).
 
+Update 2026-12-14: the goal now reads "all college subjects up through a master's level". Each subject
+gets two more level nodes, upper division and master's (CONTRACT, "Levels"), about 30 lessons each, hidden
+until complete. Order of work: finish the 28 planned subjects' entry level, publish each as it completes and
+passes review and narration, then upper division across all 44 subjects, then master's.
+
+Subjects a full college catalog still lacks (candidates, not yet specified; add one spec to
+`pipeline/subjects_planned.py`, then outline): Linear Algebra, Differential Equations, Data Science,
+Information Systems, Genetics, Microbiology, Biochemistry, Organic Chemistry, Anthropology, Education,
+Communication, Marketing, Economics of Organizations, Criminal Justice, Social Work, Nursing Foundations,
+Kinesiology, Civil, Mechanical and Chemical Engineering, Architecture, Journalism, Spanish, French, German,
+Mandarin.
+
 | # | Pathway | What it adds | Gate to publish | Status |
 |---|---|---|---|---|
 | 1 | Narrate the 4 waiting subjects | +240 pages across 4 subjects | Per-page audio check, `build.py --check`, `tools/verify.sh`, audio deploy, website PR, VALIDATION record (docs/HANDOFF.md) | Next up; needs narration compute |

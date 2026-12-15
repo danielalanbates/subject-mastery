@@ -395,5 +395,10 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.6-flash",
     "raw": "outline-raw-world-religions-20261210-075347.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
   }
 }

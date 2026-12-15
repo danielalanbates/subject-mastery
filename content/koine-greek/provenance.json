@@ -448,5 +448,10 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.6-flash",
     "raw": "outline-raw-koine-greek-20261210-075130.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
   }
 }

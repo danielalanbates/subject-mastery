@@ -1134,5 +1134,10 @@
       "by": "expert review (Claude), 2026-11-25",
       "changes": "60 lessons kept; merged 2 (anatomical terms+cavities; joint disorders into synovial joints), added 2 (wound healing/burns/skin cancers; taste and smell); retitled 17, rewrote 30+ summaries (BBB, muscle naming, breathing control, accessory digestive organs, urinary tract, birth/lactation, ABO/Rh)"
     }
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.5-flash"
   }
 }

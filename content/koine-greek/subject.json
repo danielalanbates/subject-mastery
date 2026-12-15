@@ -389,6 +389,207 @@
           "summary": "Learners will understand how to integrate lexical knowledge, syntactical parsing, and context for sound text interpretation."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Koine Greek at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-greek-verbal-aspect",
+          "title": "Advanced Greek Verbal Aspect",
+          "summary": "Learners will master the linguistic nuances of aspectual theory beyond basic tense definitions to understand how Greek authors portray action.",
+          "lessons": [
+            {
+              "id": "l01-perfective-and-imperfective-aspectual-theory",
+              "title": "Perfective and Imperfective Aspectual Theory",
+              "summary": "Learners will understand the distinction between the internal and external viewpoints of an action regardless of its time."
+            },
+            {
+              "id": "l02-stative-aspect-and-perfect-tense",
+              "title": "The Stative Aspect and Perfect Tense",
+              "summary": "Learners will explore how the perfect tense functions to describe a present state resulting from a completed past action."
+            },
+            {
+              "id": "l03-aktionsart-versus-verbal-aspect",
+              "title": "Aktionsart versus Verbal Aspect",
+              "summary": "Learners will distinguish between the inherent meaning of a verb and the grammatical aspect chosen by the author."
+            },
+            {
+              "id": "l04-aspect-in-non-indicative-moods",
+              "title": "Aspect in Non Indicative Moods",
+              "summary": "Learners will analyze how aspectual choices function within imperatives, infinitives, and the subjunctive mood."
+            },
+            {
+              "id": "l05-temporal-reference-and-aspectual-choice",
+              "title": "Temporal Reference and Aspectual Choice",
+              "summary": "Learners will evaluate why specific tenses are selected in narrative to highlight or background information."
+            }
+          ]
+        },
+        {
+          "id": "m02-pauline-syntax-and-rhetoric",
+          "title": "Pauline Syntax and Rhetoric",
+          "summary": "Learners will analyze the complex grammatical structures and rhetorical devices unique to the Pauline epistles.",
+          "lessons": [
+            {
+              "id": "l01-pauline-use-of-complex-hypotaxis",
+              "title": "Pauline Use of Complex Hypotaxis",
+              "summary": "Learners will examine the long and intricate subordinate clauses found in the letters to the Romans and Ephesians."
+            },
+            {
+              "id": "l02-rhetorical-questions-and-diatribe",
+              "title": "Rhetorical Questions and Diatribe",
+              "summary": "Learners will identify the features of the diatribe style and how it shapes the syntax of argumentative Greek."
+            },
+            {
+              "id": "l03-chiasm-and-parallelism-in-greek",
+              "title": "Chiasm and Parallelism in Greek",
+              "summary": "Learners will recognize structural patterns that emphasize theological points through symmetrical arrangement."
+            },
+            {
+              "id": "l04-genitive-of-source-and-relationship",
+              "title": "The Genitive of Source and Relationship",
+              "summary": "Learners will differentiate between nuanced uses of the genitive case that define origin, possession, and quality."
+            },
+            {
+              "id": "l05-anaphoric-use-of-the-article",
+              "title": "Anaphoric Use of the Article",
+              "summary": "Learners will understand how the definite article is used to track previously mentioned subjects throughout a discourse."
+            }
+          ]
+        },
+        {
+          "id": "m03-septuagint-and-jewish-greek",
+          "title": "The Septuagint and Jewish Greek",
+          "summary": "Learners will explore the linguistic bridge between the Hebrew Bible and the New Testament through the Greek Old Testament.",
+          "lessons": [
+            {
+              "id": "l01-translation-technique-in-the-pentateuch",
+              "title": "Translation Technique in the Pentateuch",
+              "summary": "Learners will understand the literalist approach of early Greek translators and its effect on Greek syntax."
+            },
+            {
+              "id": "l02-semitic-influence-and-hebraisms",
+              "title": "Semitic Influence and Hebraisms",
+              "summary": "Learners will identify Hebrew thought patterns and idioms that were transliterated or adapted into Koine Greek."
+            },
+            {
+              "id": "l03-neologisms-and-semantic-shift",
+              "title": "Neologisms and Semantic Shift",
+              "summary": "Learners will analyze how existing Greek words took on new religious meanings within the Jewish community."
+            },
+            {
+              "id": "l04-comparing-septuagint-and-masoretic-text",
+              "title": "Comparing Septuagint and Masoretic Text",
+              "summary": "Learners will evaluate translational choices in the Psalms to see how Greek rendered poetic Hebrew."
+            },
+            {
+              "id": "l05-greek-of-the-apocrypha",
+              "title": "The Greek of the Apocrypha",
+              "summary": "Learners will examine the varying linguistic styles of the deuterocanonical books from high literary to common Koine."
+            }
+          ]
+        },
+        {
+          "id": "m04-hellenistic-papyri-and-non-literary-greek",
+          "title": "Hellenistic Papyri and Non Literary Greek",
+          "summary": "Learners will compare biblical Greek with the everyday language found in ancient letters, contracts, and receipts.",
+          "lessons": [
+            {
+              "id": "l01-discovery-of-oxyrhynchus-papyri",
+              "title": "The Discovery of Oxyrhynchus Papyri",
+              "summary": "Learners will understand how the discovery of common documents revolutionized the study of New Testament Greek."
+            },
+            {
+              "id": "l02-epistolary-conventions-in-private-letters",
+              "title": "Epistolary Conventions in Private Letters",
+              "summary": "Learners will compare the standard greetings and closings of secular papyri with those found in the New Testament."
+            },
+            {
+              "id": "l03-legal-and-contractual-greek",
+              "title": "Legal and Contractual Greek",
+              "summary": "Learners will analyze the technical vocabulary used in ancient business transactions and legal disputes."
+            },
+            {
+              "id": "l04-vulgar-greek-and-phonetic-spelling",
+              "title": "Vulgar Greek and Phonetic Spelling",
+              "summary": "Learners will explore how spelling errors in papyri reveal the actual pronunciation and evolution of the language."
+            },
+            {
+              "id": "l05-koine-in-the-roman-imperial-context",
+              "title": "Koine in the Roman Imperial Context",
+              "summary": "Learners will examine inscriptions and official decrees to see how Greek functioned as a lingua franca."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-textual-criticism-and-paleography",
+          "title": "Advanced Textual Criticism and Paleography",
+          "summary": "Learners will study the physical transmission of the Greek text and the methods used to determine original readings.",
+          "lessons": [
+            {
+              "id": "l01-major-uncial-and-minuscule-codices",
+              "title": "Major Uncial and Minuscule Codices",
+              "summary": "Learners will evaluate the importance of the primary manuscript witnesses like Codex Sinaiticus and Vaticanus."
+            },
+            {
+              "id": "l02-scribal-habits-and-intentional-changes",
+              "title": "Scribal Habits and Intentional Changes",
+              "summary": "Learners will understand how theological motivations and simple fatigue led to variations in the manuscript tradition."
+            },
+            {
+              "id": "l03-transcriptional-and-intrinsic-probabilities",
+              "title": "Transcriptional and Intrinsic Probabilities",
+              "summary": "Learners will apply the internal and external rules of criticism to weigh the likelihood of different readings."
+            },
+            {
+              "id": "l04-history-of-the-printed-text",
+              "title": "The History of the Printed Text",
+              "summary": "Learners will trace the development of the Greek text from the Textus Receptus to modern critical editions."
+            },
+            {
+              "id": "l05-evaluating-the-long-ending-of-mark",
+              "title": "Evaluating the Long Ending of Mark",
+              "summary": "Learners will conduct a case study on a major textual variant using the tools of paleography and syntax."
+            }
+          ]
+        },
+        {
+          "id": "m06-discourse-analysis-and-exegesis",
+          "title": "Discourse Analysis and Exegesis",
+          "summary": "Learners will integrate linguistic theory with biblical interpretation to understand the flow of entire Greek texts.",
+          "lessons": [
+            {
+              "id": "l01-information-structure-and-word-order",
+              "title": "Information Structure and Word Order",
+              "summary": "Learners will analyze how Greek authors use non-standard word order to create emphasis and focus."
+            },
+            {
+              "id": "l02-boundary-features-and-paragraphing",
+              "title": "Boundary Features and Paragraphing",
+              "summary": "Learners will identify the grammatical markers that signal transitions and thematic shifts in a passage."
+            },
+            {
+              "id": "l03-participant-reference-and-tracking",
+              "title": "Participant Reference and Tracking",
+              "summary": "Learners will follow how characters are introduced and maintained through pronouns and articles in a narrative."
+            },
+            {
+              "id": "l04-semantic-domains-and-lexical-choice",
+              "title": "Semantic Domains and Lexical Choice",
+              "summary": "Learners will use modern linguistic categories to define the range of meaning for complex Greek terms."
+            },
+            {
+              "id": "l05-constructing-a-syntactical-outline",
+              "title": "Constructing a Syntactical Outline",
+              "summary": "Learners will synthesize their knowledge to create a structural map of a Greek text for advanced exegesis."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

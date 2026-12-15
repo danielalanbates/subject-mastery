@@ -389,6 +389,207 @@
           "summary": "Learner will understand how to follow signal flow and analyze functional blocks across an entire modern electronic schematic."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Electronics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-transistor-circuit-design",
+          "title": "Advanced Transistor Circuit Design",
+          "summary": "Learners will master complex transistor-level topologies including differential pairs, current mirrors, and multistage amplifier architectures.",
+          "lessons": [
+            {
+              "id": "l01-small-signal-transistor-modeling",
+              "title": "Small Signal Transistor Modeling",
+              "summary": "Learners will understand how to apply hybrid-pi and equivalent circuit models to analyze transistor behavior for small AC signals."
+            },
+            {
+              "id": "l02-differential-amplifier-topologies",
+              "title": "Differential Amplifier Topologies",
+              "summary": "Learners will discover how matched transistor pairs reject common-mode noise while amplifying differential input signals."
+            },
+            {
+              "id": "l03-current-mirrors-and-active-loads",
+              "title": "Current Mirrors and Active Loads",
+              "summary": "Learners will understand how transistor-based current sources replace passive resistors to improve integrated circuit gain."
+            },
+            {
+              "id": "l04-multi-stage-amplifier-cascading",
+              "title": "Multi Stage Amplifier Cascading",
+              "summary": "Learners will explore how connecting multiple amplifier stages together optimizes overall voltage gain, input impedance, and output impedance."
+            },
+            {
+              "id": "l05-power-amplification-classes",
+              "title": "Power Amplification Classes",
+              "summary": "Learners will differentiate between Class A, B, and AB output stages in terms of efficiency, linearity, and crossover distortion."
+            }
+          ]
+        },
+        {
+          "id": "m02-feedback-control-and-frequency-response",
+          "title": "Feedback Control and Frequency Response",
+          "summary": "Learners will evaluate how feedback networks and frequency-dependent reactances shape amplifier stability and bandwidth.",
+          "lessons": [
+            {
+              "id": "l01-bode-plots-and-frequency-scaling",
+              "title": "Bode Plots and Frequency Scaling",
+              "summary": "Learners will master sketching magnitude and phase response plots across logarithmic frequency scales."
+            },
+            {
+              "id": "l02-miller-effect-and-pole-splitting",
+              "title": "Miller Effect and Pole Splitting",
+              "summary": "Learners will understand how feedback capacitance multiplies across amplifier stages to limit high-frequency bandwidth."
+            },
+            {
+              "id": "l03-general-feedback-topologies",
+              "title": "General Feedback Topologies",
+              "summary": "Learners will analyze how voltage-series, current-shunt, and other feedback configurations alter circuit input and output impedances."
+            },
+            {
+              "id": "l04-nyquist-stability-criterion",
+              "title": "Nyquist Stability Criterion",
+              "summary": "Learners will explore how phase shift and loop gain determine whether a feedback amplifier remains stable or breaks into oscillation."
+            },
+            {
+              "id": "l05-phase-compensation-techniques",
+              "title": "Phase Compensation Techniques",
+              "summary": "Learners will discover how adding dominant poles ensures stability in high-gain operational amplifier circuits."
+            }
+          ]
+        },
+        {
+          "id": "m03-analog-integrated-circuit-building-blocks",
+          "title": "Analog Integrated Circuit Building Blocks",
+          "summary": "Learners will examine the internal circuit architecture of integrated operational amplifiers and linear voltage references.",
+          "lessons": [
+            {
+              "id": "l01-internal-architecture-of-op-amps",
+              "title": "Internal Architecture of Op Amps",
+              "summary": "Learners will trace the complete schematic layout of a classic operational amplifier from input differential pair to output stage."
+            },
+            {
+              "id": "l02-bandgap-voltage-references",
+              "title": "Bandgap Voltage References",
+              "summary": "Learners will understand how silicon bandgap physics generate temperature-independent reference voltages in integrated circuits."
+            },
+            {
+              "id": "l03-output-stage-design-and-protection",
+              "title": "Output Stage Design and Protection",
+              "summary": "Learners will explore push-pull output topologies and thermal overload protection mechanisms in modern linear circuits."
+            },
+            {
+              "id": "l04-offset-voltage-and-drift",
+              "title": "Offset Voltage and Drift",
+              "summary": "Learners will analyze the causes of input offset voltage and learn methods to minimize thermal drift in precision circuits."
+            },
+            {
+              "id": "l05-switched-capacitor-circuit-fundamentals",
+              "title": "Switched Capacitor Circuit Fundamentals",
+              "summary": "Learners will discover how switches and capacitors simulate precision resistors in integrated analog signal processing."
+            }
+          ]
+        },
+        {
+          "id": "m04-radio-frequency-and-communication",
+          "title": "Radio Frequency and Communication Electronics",
+          "summary": "Learners will investigate high-frequency circuit design, tuned resonance, modulation, and demodulation techniques.",
+          "lessons": [
+            {
+              "id": "l01-resonant-circuits-and-quality-factor",
+              "title": "Resonant Circuits and Quality Factor",
+              "summary": "Learners will analyze how series and parallel LC tanks achieve frequency selectivity and bandwidth control."
+            },
+            {
+              "id": "l02-radio-frequency-impedance-matching",
+              "title": "Radio Frequency Impedance Matching",
+              "summary": "Learners will understand how matching networks maximize power transfer and minimize reflections in transmission lines."
+            },
+            {
+              "id": "l03-amplitude-and-frequency-modulation",
+              "title": "Amplitude and Frequency Modulation",
+              "summary": "Learners will explore the mathematical and circuit principles behind carrier wave modulation and demodulation."
+            },
+            {
+              "id": "l04-mixers-and-frequency-conversion",
+              "title": "Mixers and Frequency Conversion",
+              "summary": "Learners will discover how nonlinear components achieve heterodyning to translate signals between frequency bands."
+            },
+            {
+              "id": "l05-phase-locked-loop-operation",
+              "title": "Phase Locked Loop Operation",
+              "summary": "Learners will analyze how feedback loops synchronize internal oscillators to incoming reference frequency signals."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-digital-and-microcontroller-systems",
+          "title": "Advanced Digital and Microcontroller Systems",
+          "summary": "Learners will study complex digital system design, memory hierarchies, and microcontroller peripheral interfacing.",
+          "lessons": [
+            {
+              "id": "l01-synchronous-state-machine-design",
+              "title": "Synchronous State Machine Design",
+              "summary": "Learners will master the systematic design of Mealy and Moore finite state machines using flip-flops and combinational logic."
+            },
+            {
+              "id": "l02-memory-architecture-and-organization",
+              "title": "Memory Architecture and Organization",
+              "summary": "Learners will understand the structural differences and operational mechanics of SRAM, DRAM, and non-volatile flash memory."
+            },
+            {
+              "id": "l03-microcontroller-peripheral-interfacing",
+              "title": "Microcontroller Peripheral Interfacing",
+              "summary": "Learners will explore how microcontrollers utilize timers, interrupts, and pulse-width modulation to control external hardware."
+            },
+            {
+              "id": "l04-serial-communication-protocols",
+              "title": "Serial Communication Protocols",
+              "summary": "Learners will discover the physical and protocol layers of I2C, SPI, and UART serial data transmission standards."
+            },
+            {
+              "id": "l05-fpga-and-hardware-description-languages",
+              "title": "FPGA and Hardware Description Languages",
+              "summary": "Learners will analyze how programmable logic fabrics execute parallel digital algorithms defined in hardware description languages."
+            }
+          ]
+        },
+        {
+          "id": "m06-power-management-and-conversion-systems",
+          "title": "Power Management and Conversion Systems",
+          "summary": "Learners will evaluate modern power electronic conversion topologies, efficiency optimization, and thermal management.",
+          "lessons": [
+            {
+              "id": "l01-switch-mode-power-supply-topologies",
+              "title": "Switch Mode Power Supply Topologies",
+              "summary": "Learners will understand the operational principles of buck, boost, and buck-boost DC-DC voltage converters."
+            },
+            {
+              "id": "l02-pulse-width-modulation-control-loops",
+              "title": "Pulse Width Modulation Control Loops",
+              "summary": "Learners will explore how duty cycle regulation stabilizes output voltages against input and load variations in switching supplies."
+            },
+            {
+              "id": "l03-magnetic-component-design-principles",
+              "title": "Magnetic Component Design Principles",
+              "summary": "Learners will discover how core saturation, winding losses, and air gaps dictate inductors and transformers in power circuits."
+            },
+            {
+              "id": "l04-thermal-management-and-heat-sinking",
+              "title": "Thermal Management and Heat Sinking",
+              "summary": "Learners will analyze thermal resistance pathways to safely dissipate heat from high-power electronic components."
+            },
+            {
+              "id": "l05-electromagnetic-interference-mitigation",
+              "title": "Electromagnetic Interference Mitigation",
+              "summary": "Learners will examine layout techniques, shielding, and filtering methods to reduce conducted and radiated electrical noise."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

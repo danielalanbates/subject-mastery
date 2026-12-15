@@ -384,6 +384,207 @@
           "summary": "Learners will identify how linguistic knowledge is applied in technology, medicine, and social justice today."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Linguistics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-phonological-theory",
+          "title": "Advanced Phonological Theory",
+          "summary": "The learner will understand how modern phonological theories explain sound patterns through constraints, features, and layered representations.",
+          "lessons": [
+            {
+              "id": "l01-distinctive-feature-theory",
+              "title": "Distinctive Feature Theory",
+              "summary": "The learner will understand how sounds are broken into binary articulatory properties that capture natural classes across languages."
+            },
+            {
+              "id": "l02-autosegmental-representation-of-tone",
+              "title": "Autosegmental Representation of Tone",
+              "summary": "The learner will understand how tones are modeled on a separate tier linked to syllables, explaining spreading and floating tones in African and Asian languages."
+            },
+            {
+              "id": "l03-optimality-theory-constraints",
+              "title": "Optimality Theory Constraints",
+              "summary": "The learner will understand how ranked, violable constraints select a surface form from competing candidates."
+            },
+            {
+              "id": "l04-prosodic-hierarchy-and-metrical-structure",
+              "title": "Prosodic Hierarchy and Metrical Structure",
+              "summary": "The learner will understand how syllables, feet, and phrases are nested to explain stress placement and rhythm."
+            },
+            {
+              "id": "l05-phonological-opacity-and-interaction",
+              "title": "Phonological Opacity and Interaction",
+              "summary": "The learner will understand why rule and constraint interactions sometimes produce patterns that seem to hide their own causes, and how theories respond."
+            }
+          ]
+        },
+        {
+          "id": "m02-formal-syntactic-theory",
+          "title": "Formal Syntactic Theory",
+          "summary": "The learner will understand how contemporary syntactic frameworks model sentence structure and what evidence supports them.",
+          "lessons": [
+            {
+              "id": "l01-minimalist-program-goals",
+              "title": "The Minimalist Program Goals",
+              "summary": "The learner will understand the minimalist aim of reducing grammar to simple, general operations and the reasoning behind it."
+            },
+            {
+              "id": "l02-merge-and-phase-theory",
+              "title": "Merge and Phase Theory",
+              "summary": "The learner will understand how a single structure-building operation and cyclic chunks of derivation are proposed to build sentences."
+            },
+            {
+              "id": "l03-islands-and-locality-constraints",
+              "title": "Islands and Locality Constraints",
+              "summary": "The learner will understand how restrictions on long-distance dependencies reveal the hidden structure of questions across languages."
+            },
+            {
+              "id": "l04-non-transformational-alternatives",
+              "title": "Non-Transformational Alternatives",
+              "summary": "The learner will understand how frameworks such as Lexical-Functional Grammar and Head-Driven Phrase Structure Grammar analyze sentences without movement."
+            },
+            {
+              "id": "l05-argument-structure-and-alternations",
+              "title": "Argument Structure and Alternations",
+              "summary": "The learner will understand how verbs determine their participants and why patterns such as passives and applicatives arise."
+            }
+          ]
+        },
+        {
+          "id": "m03-formal-semantics-and-pragmatics",
+          "title": "Formal Semantics and Pragmatics",
+          "summary": "The learner will understand how meaning is modeled logically and how context interacts with it.",
+          "lessons": [
+            {
+              "id": "l01-predicate-logic-for-meaning",
+              "title": "Predicate Logic for Meaning",
+              "summary": "The learner will understand how quantifiers and predicates represent the meaning of natural language sentences."
+            },
+            {
+              "id": "l02-quantifier-scope-ambiguity",
+              "title": "Quantifier Scope Ambiguity",
+              "summary": "The learner will understand how the relative scope of quantifiers creates multiple readings and how grammar derives them."
+            },
+            {
+              "id": "l03-tense-aspect-and-modality",
+              "title": "Tense, Aspect, and Modality",
+              "summary": "The learner will understand how languages encode time, event shape, and possibility, and how these are formally modeled."
+            },
+            {
+              "id": "l04-possible-worlds-semantics",
+              "title": "Possible Worlds Semantics",
+              "summary": "The learner will understand how reasoning about alternative worlds captures modals, conditionals, and attitude reports."
+            },
+            {
+              "id": "l05-information-structure-and-discourse",
+              "title": "Information Structure and Discourse",
+              "summary": "The learner will understand how topic, focus, and discourse relations shape the interpretation and form of utterances."
+            }
+          ]
+        },
+        {
+          "id": "m04-language-typology-and-universals",
+          "title": "Language Typology and Universals",
+          "summary": "The learner will understand how comparing many languages reveals patterns, limits, and explanations for structural diversity.",
+          "lessons": [
+            {
+              "id": "l01-implicational-universals-and-sampling",
+              "title": "Implicational Universals and Sampling",
+              "summary": "The learner will understand how typologists design language samples and state if-then generalizations such as Greenbergian word order correlations."
+            },
+            {
+              "id": "l02-alignment-systems-and-ergativity",
+              "title": "Alignment Systems and Ergativity",
+              "summary": "The learner will understand how languages mark subjects and objects differently, including ergative and split systems."
+            },
+            {
+              "id": "l03-word-order-and-head-direction",
+              "title": "Word Order and Head Direction",
+              "summary": "The learner will understand how basic word order correlates with other structural choices and where exceptions occur."
+            },
+            {
+              "id": "l04-evidentiality-and-grammatical-categories",
+              "title": "Evidentiality and Grammatical Categories",
+              "summary": "The learner will understand how some languages grammatically mark the source of knowledge and what this shows about category diversity."
+            },
+            {
+              "id": "l05-functional-explanations-of-universals",
+              "title": "Functional Explanations of Universals",
+              "summary": "The learner will understand how processing, communication, and history are argued to explain cross-linguistic patterns."
+            }
+          ]
+        },
+        {
+          "id": "m05-sociolinguistics-and-language-contact",
+          "title": "Sociolinguistics and Language Contact",
+          "summary": "The learner will understand how social structure, identity, and multilingual communities shape language use and change.",
+          "lessons": [
+            {
+              "id": "l01-variationist-methods-and-variables",
+              "title": "Variationist Methods and Variables",
+              "summary": "The learner will understand how sociolinguists define variables, collect speech data, and measure variation quantitatively."
+            },
+            {
+              "id": "l02-language-change-in-progress",
+              "title": "Language Change in Progress",
+              "summary": "The learner will understand how apparent-time studies and social networks reveal change as it spreads through a community."
+            },
+            {
+              "id": "l03-code-switching-and-bilingualism",
+              "title": "Code-Switching and Bilingualism",
+              "summary": "The learner will understand the social motivations and grammatical constraints of switching between languages."
+            },
+            {
+              "id": "l04-language-policy-and-planning",
+              "title": "Language Policy and Planning",
+              "summary": "The learner will understand how governments and institutions shape language status, education, and official use."
+            },
+            {
+              "id": "l05-linguistic-anthropology-and-identity",
+              "title": "Linguistic Anthropology and Identity",
+              "summary": "The learner will understand how speakers build social identities and meanings through ways of speaking in different cultures."
+            }
+          ]
+        },
+        {
+          "id": "m06-cognitive-and-experimental-linguistics",
+          "title": "Cognitive and Experimental Linguistics",
+          "summary": "The learner will understand the empirical methods used to study how the mind and brain process language.",
+          "lessons": [
+            {
+              "id": "l01-psycholinguistic-experimental-methods",
+              "title": "Psycholinguistic Experimental Methods",
+              "summary": "The learner will understand how reaction times, eye tracking, and judgment tasks provide evidence about language processing."
+            },
+            {
+              "id": "l02-sentence-processing-and-garden-paths",
+              "title": "Sentence Processing and Garden Paths",
+              "summary": "The learner will understand how listeners build structure incrementally and why temporary misparses reveal parsing strategies."
+            },
+            {
+              "id": "l03-neurolinguistics-and-aphasia",
+              "title": "Neurolinguistics and Aphasia",
+              "summary": "The learner will understand what brain damage and imaging reveal about how language is organized in the brain."
+            },
+            {
+              "id": "l04-corpus-methods-and-computation",
+              "title": "Corpus Methods and Computation",
+              "summary": "The learner will understand how large text collections and statistical models are used to test linguistic hypotheses."
+            },
+            {
+              "id": "l05-sign-languages-as-natural-languages",
+              "title": "Sign Languages as Natural Languages",
+              "summary": "The learner will understand how the structure and acquisition of sign languages inform theories of language and the mind."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

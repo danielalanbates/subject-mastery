@@ -394,6 +394,408 @@
           "summary": "Explore the relationship between social systems and the natural environment in an era of climate change."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Sociology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-social-theory",
+          "title": "Advanced Social Theory",
+          "summary": "The learner will understand how contemporary theorists extend and challenge the classical tradition to explain modern social life.",
+          "lessons": [
+            {
+              "id": "l01-bourdieu-habitus-field-and-capital",
+              "title": "Bourdieu: Habitus, Field, and Capital",
+              "summary": "The learner will understand how Bourdieu links individual dispositions, social arenas, and forms of capital to explain the reproduction of inequality."
+            },
+            {
+              "id": "l02-giddens-and-structuration-theory",
+              "title": "Giddens and Structuration Theory",
+              "summary": "The learner will understand how Giddens argues that structure and agency continually produce one another."
+            },
+            {
+              "id": "l03-foucault-on-power-and-knowledge",
+              "title": "Foucault on Power and Knowledge",
+              "summary": "The learner will understand how Foucault ties power to discourse, surveillance, and the production of knowledge."
+            },
+            {
+              "id": "l04-critical-theory-and-the-frankfurt-school",
+              "title": "Critical Theory and the Frankfurt School",
+              "summary": "The learner will understand how Frankfurt School thinkers analyzed mass culture, instrumental reason, and domination."
+            },
+            {
+              "id": "l05-postmodern-and-postcolonial-critiques",
+              "title": "Postmodern and Postcolonial Critiques",
+              "summary": "The learner will understand how postmodern and postcolonial thinkers question universal claims and Eurocentric foundations in sociology, and where those critiques are contested."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-research-design",
+          "title": "Advanced Research Design",
+          "summary": "The learner will understand how to design, justify, and critically evaluate rigorous sociological studies.",
+          "lessons": [
+            {
+              "id": "l01-causal-inference-and-research-design",
+              "title": "Causal Inference and Research Design",
+              "summary": "The learner will understand how sociologists reason about causation, confounding, and the limits of observational evidence."
+            },
+            {
+              "id": "l02-natural-experiments-and-quasi-experiments",
+              "title": "Natural Experiments and Quasi-Experiments",
+              "summary": "The learner will understand how naturally occurring variation and field experiments help identify social effects."
+            },
+            {
+              "id": "l03-multilevel-and-longitudinal-analysis",
+              "title": "Multilevel and Longitudinal Analysis",
+              "summary": "The learner will understand how nested data and repeated observations reveal individual and contextual effects over time."
+            },
+            {
+              "id": "l04-mixed-methods-and-triangulation",
+              "title": "Mixed Methods and Triangulation",
+              "summary": "The learner will understand how combining qualitative and quantitative evidence can strengthen or complicate conclusions."
+            },
+            {
+              "id": "l05-computational-social-science-and-big-data",
+              "title": "Computational Social Science and Big Data",
+              "summary": "The learner will understand the promises, biases, and ethical problems of using digital trace data to study society."
+            }
+          ]
+        },
+        {
+          "id": "m03-inequality-and-social-structure",
+          "title": "Inequality and Social Structure",
+          "summary": "The learner will understand the mechanisms through which advantage and disadvantage are produced and sustained across multiple dimensions.",
+          "lessons": [
+            {
+              "id": "l01-intersectionality-as-theory-and-method",
+              "title": "Intersectionality as Theory and Method",
+              "summary": "The learner will understand how overlapping categories of race, class, and gender shape experience and how researchers operationalize this idea."
+            },
+            {
+              "id": "l02-cumulative-advantage-across-the-life-course",
+              "title": "Cumulative Advantage Across the Life Course",
+              "summary": "The learner will understand how small early differences compound into large gaps in outcomes over time."
+            },
+            {
+              "id": "l03-residential-segregation-and-neighborhood",
+              "title": "Residential Segregation and Neighborhood Effects",
+              "summary": "The learner will understand how place, housing policy, and neighborhood context shape opportunity, and where the evidence is debated."
+            },
+            {
+              "id": "l04-labor-markets-and-credential-inequality",
+              "title": "Labor Markets and Credential Inequality",
+              "summary": "The learner will understand how hiring, credentials, and social closure sort people into unequal jobs."
+            },
+            {
+              "id": "l05-wealth-inheritance-and-the-racial-wealth-gap",
+              "title": "Wealth, Inheritance, and the Racial Wealth Gap",
+              "summary": "The learner will understand how assets accumulate and transmit across generations and why wealth differs from income."
+            }
+          ]
+        },
+        {
+          "id": "m04-political-and-economic-sociology",
+          "title": "Political and Economic Sociology",
+          "summary": "The learner will understand how states, markets, and institutions are embedded in social relations.",
+          "lessons": [
+            {
+              "id": "l01-embeddedness-and-the-social-life-of-markets",
+              "title": "Embeddedness and the Social Life of Markets",
+              "summary": "The learner will understand how economic transactions depend on networks, trust, and norms rather than pure price mechanisms."
+            },
+            {
+              "id": "l02-state-formation-and-bureaucratic-power",
+              "title": "State Formation and Bureaucratic Power",
+              "summary": "The learner will understand how modern states emerged and extended their capacity to govern populations."
+            },
+            {
+              "id": "l03-citizenship-rights-and-belonging",
+              "title": "Citizenship, Rights, and Belonging",
+              "summary": "The learner will understand how citizenship is defined, expanded, and contested, including who is included or excluded."
+            },
+            {
+              "id": "l04-welfare-regimes-in-comparative-perspective",
+              "title": "Welfare Regimes in Comparative Perspective",
+              "summary": "The learner will understand how different countries organize social protection and how those models shape inequality."
+            },
+            {
+              "id": "l05-neoliberalism-and-precarious-work",
+              "title": "Neoliberalism and Precarious Work",
+              "summary": "The learner will understand how market-oriented policy and changing employment arrangements affect security and social life, and how scholars disagree on causes."
+            }
+          ]
+        },
+        {
+          "id": "m05-urban-demographic-and-health-sociology",
+          "title": "Urban, Demographic, and Health Sociology",
+          "summary": "The learner will understand how population, place, and health are shaped by social forces.",
+          "lessons": [
+            {
+              "id": "l01-chicago-school-and-urban-ecology",
+              "title": "The Chicago School and Urban Ecology",
+              "summary": "The learner will understand how early urban sociologists explained city life and what later critics found limiting."
+            },
+            {
+              "id": "l02-global-cities-and-urban-change",
+              "title": "Global Cities and Urban Change",
+              "summary": "The learner will understand how globalization, gentrification, and infrastructure reshape cities and their residents."
+            },
+            {
+              "id": "l03-demographic-transition-and-migration",
+              "title": "Demographic Transition and Migration",
+              "summary": "The learner will understand how fertility, mortality, and migration patterns change societies and how explanations of migration compete."
+            },
+            {
+              "id": "l04-social-determinants-of-health",
+              "title": "Social Determinants of Health",
+              "summary": "The learner will understand how class, race, and environment produce health disparities and how researchers trace those pathways."
+            },
+            {
+              "id": "l05-medicalization-and-health-institutions",
+              "title": "Medicalization and Health Institutions",
+              "summary": "The learner will understand how medical definitions expand to cover social problems and how health systems organize care and authority."
+            }
+          ]
+        },
+        {
+          "id": "m06-applied-and-critical-sociology",
+          "title": "Applied and Critical Sociology",
+          "summary": "The learner will understand how sociological knowledge engages technology, law, public life, and professional practice.",
+          "lessons": [
+            {
+              "id": "l01-sociology-of-law-and-legal-institutions",
+              "title": "Sociology of Law and Legal Institutions",
+              "summary": "The learner will understand how law both reflects and shapes social order, and how access to justice varies."
+            },
+            {
+              "id": "l02-science-technology-and-society",
+              "title": "Science, Technology, and Society",
+              "summary": "The learner will understand how social processes shape scientific knowledge and how technologies reshape social life."
+            },
+            {
+              "id": "l03-algorithms-surveillance-and-digital",
+              "title": "Algorithms, Surveillance, and Digital Inequality",
+              "summary": "The learner will understand how data systems can reproduce bias and unequal access, and how scholars assess these claims."
+            },
+            {
+              "id": "l04-public-sociology-and-policy-evaluation",
+              "title": "Public Sociology and Policy Evaluation",
+              "summary": "The learner will understand how sociologists communicate findings and evaluate programs, and the debates over advocacy versus neutrality."
+            },
+            {
+              "id": "l05-designing-a-capstone-research-project",
+              "title": "Designing a Capstone Research Project",
+              "summary": "The learner will understand how to turn a sociological question into a feasible, ethical, theory-informed research proposal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Sociology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-contemporary-social-theory-seminar",
+          "title": "Contemporary Social Theory Seminar",
+          "summary": "The learner will understand how late twentieth-century and contemporary theorists extend, challenge, and reconstruct the classical tradition.",
+          "lessons": [
+            {
+              "id": "l01-parsons-and-systems-theory-legacy",
+              "title": "Parsons and Systems Theory Legacy",
+              "summary": "The learner will understand Talcott Parsons's account of social order and why later critics both built on and rejected it."
+            },
+            {
+              "id": "l02-symbolic-interaction-and-goffman",
+              "title": "Symbolic Interaction and Goffman",
+              "summary": "The learner will understand how Mead, Blumer, and Goffman explain social order through interaction, performance, and framing."
+            },
+            {
+              "id": "l03-rational-choice-and-its-critics",
+              "title": "Rational Choice and Its Critics",
+              "summary": "The learner will understand how rational choice theory explains collective outcomes and where sociologists contest its assumptions."
+            },
+            {
+              "id": "l04-habermas-and-the-public-sphere",
+              "title": "Habermas and the Public Sphere",
+              "summary": "The learner will understand Habermas's ideas of communicative action, the lifeworld, and public deliberation in modern societies."
+            },
+            {
+              "id": "l05-actor-network-and-relational-sociology",
+              "title": "Actor-Network and Relational Sociology",
+              "summary": "The learner will understand how relational approaches treat networks, objects, and processes rather than fixed entities as the basis of social life."
+            }
+          ]
+        },
+        {
+          "id": "m02-quantitative-methods-and-statistics",
+          "title": "Quantitative Methods and Statistics",
+          "summary": "The learner will understand the logic of the statistical models sociologists use to describe and test claims about social patterns.",
+          "lessons": [
+            {
+              "id": "l01-measurement-validity-and-reliability",
+              "title": "Measurement, Validity, and Reliability",
+              "summary": "The learner will understand how abstract social concepts become measured variables and how measurement error shapes conclusions."
+            },
+            {
+              "id": "l02-sampling-and-statistical-inference",
+              "title": "Sampling and Statistical Inference",
+              "summary": "The learner will understand how samples support claims about populations and what confidence intervals and significance tests do and do not show."
+            },
+            {
+              "id": "l03-regression-logic-and-interpretation",
+              "title": "Regression Logic and Interpretation",
+              "summary": "The learner will understand how linear regression estimates associations while holding other factors constant, and how to read its results."
+            },
+            {
+              "id": "l04-categorical-outcomes-and-logistic-models",
+              "title": "Categorical Outcomes and Logistic Models",
+              "summary": "The learner will understand how sociologists model yes-or-no and categorical outcomes using odds, probabilities, and marginal effects."
+            },
+            {
+              "id": "l05-missing-data-and-model-robustness",
+              "title": "Missing Data and Model Robustness",
+              "summary": "The learner will understand how missing data, outliers, and specification choices threaten findings and how researchers test robustness."
+            }
+          ]
+        },
+        {
+          "id": "m03-qualitative-and-interpretive-methods",
+          "title": "Qualitative and Interpretive Methods",
+          "summary": "The learner will understand how rigorous qualitative research generates, analyzes, and defends theoretically meaningful claims.",
+          "lessons": [
+            {
+              "id": "l01-grounded-theory-and-coding",
+              "title": "Grounded Theory and Coding",
+              "summary": "The learner will understand how researchers build concepts inductively from data through iterative coding and memo writing."
+            },
+            {
+              "id": "l02-sampling-and-access-in-fieldwork",
+              "title": "Sampling and Access in Fieldwork",
+              "summary": "The learner will understand how theoretical sampling, gatekeepers, and rapport shape whom qualitative researchers can study and what they learn."
+            },
+            {
+              "id": "l03-reflexivity-and-positionality",
+              "title": "Reflexivity and Positionality",
+              "summary": "The learner will understand how a researcher's social position influences fieldwork and how reflexive practice addresses it."
+            },
+            {
+              "id": "l04-discourse-and-content-analysis",
+              "title": "Discourse and Content Analysis",
+              "summary": "The learner will understand how texts, media, and talk are systematically analyzed to reveal meaning and power."
+            },
+            {
+              "id": "l05-case-studies-and-generalization",
+              "title": "Case Studies and Generalization",
+              "summary": "The learner will understand how the extended case method and comparative cases support theoretical claims beyond a single site."
+            }
+          ]
+        },
+        {
+          "id": "m04-sociology-of-culture-and-knowledge",
+          "title": "Sociology of Culture and Knowledge",
+          "summary": "The learner will understand how meaning, symbols, institutions, and knowledge are produced and contested in social life.",
+          "lessons": [
+            {
+              "id": "l01-cultural-toolkits-and-frames",
+              "title": "Cultural Toolkits and Frames",
+              "summary": "The learner will understand how people draw on cultural repertoires and interpretive frames to organize action and make sense of events."
+            },
+            {
+              "id": "l02-symbolic-boundaries-and-taste",
+              "title": "Symbolic Boundaries and Taste",
+              "summary": "The learner will understand how groups draw moral and aesthetic boundaries and how taste patterns relate to status and inequality."
+            },
+            {
+              "id": "l03-institutions-and-organizational-fields",
+              "title": "Institutions and Organizational Fields",
+              "summary": "The learner will understand how neoinstitutional theory explains why organizations become similar through legitimacy and imitation."
+            },
+            {
+              "id": "l04-collective-memory-and-narrative",
+              "title": "Collective Memory and Narrative",
+              "summary": "The learner will understand how societies construct, preserve, and contest shared memories and identities."
+            },
+            {
+              "id": "l05-sociology-of-knowledge-and-expertise",
+              "title": "Sociology of Knowledge and Expertise",
+              "summary": "The learner will understand how knowledge claims, professions, and expert authority are socially produced and sometimes disputed."
+            }
+          ]
+        },
+        {
+          "id": "m05-stratification-and-mobility-research",
+          "title": "Stratification and Mobility Research",
+          "summary": "The learner will understand how contemporary research measures, explains, and debates inequality and mobility.",
+          "lessons": [
+            {
+              "id": "l01-measuring-class-and-occupation",
+              "title": "Measuring Class and Occupation",
+              "summary": "The learner will understand how scholars operationalize class through occupational schemes and the debates over competing approaches."
+            },
+            {
+              "id": "l02-intergenerational-mobility-evidence",
+              "title": "Intergenerational Mobility Evidence",
+              "summary": "The learner will understand what mobility studies find across countries and why measures and conclusions differ."
+            },
+            {
+              "id": "l03-education-and-status-attainment",
+              "title": "Education and Status Attainment",
+              "summary": "The learner will understand how the status attainment tradition and its critics explain the role of schooling in unequal outcomes."
+            },
+            {
+              "id": "l04-gender-and-racial-inequality-debates",
+              "title": "Gender and Racial Inequality Debates",
+              "summary": "The learner will understand competing explanations for persistent gender and racial gaps, including discrimination, sorting, and structural accounts, and the contested evidence for each."
+            },
+            {
+              "id": "l05-social-closure-and-opportunity-hoarding",
+              "title": "Social Closure and Opportunity Hoarding",
+              "summary": "The learner will understand how groups exclude others from resources, and how this mechanism explains persistent inequality."
+            }
+          ]
+        },
+        {
+          "id": "m06-social-movements-and-collective-action",
+          "title": "Social Movements and Collective Action",
+          "summary": "The learner will understand how scholars explain why people mobilize, how movements succeed or fail, and how they change institutions.",
+          "lessons": [
+            {
+              "id": "l01-resource-mobilization-and-political",
+              "title": "Resource Mobilization and Political Opportunity",
+              "summary": "The learner will understand how organizations, resources, and political openings shape the emergence of collective action."
+            },
+            {
+              "id": "l02-framing-and-collective-identity",
+              "title": "Framing and Collective Identity",
+              "summary": "The learner will understand how movements create shared meaning and identity to recruit participants and sustain commitment."
+            },
+            {
+              "id": "l03-emotions-and-participation-in-protest",
+              "title": "Emotions and Participation in Protest",
+              "summary": "The learner will understand how emotions, social ties, and moral shocks influence who joins movements and why they stay."
+            },
+            {
+              "id": "l04-movement-outcomes-and-countermovements",
+              "title": "Movement Outcomes and Countermovements",
+              "summary": "The learner will understand how researchers assess movement impact and how opposition and backlash shape results."
+            },
+            {
+              "id": "l05-digital-mobilization-and-contentious",
+              "title": "Digital Mobilization and Contentious Politics",
+              "summary": "The learner will understand how online platforms change organizing, visibility, and repression, and where the evidence remains contested."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

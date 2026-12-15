@@ -455,5 +455,10 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview",
     "raw": "outline-raw-rhetoric-and-writing-20261210-074955.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
   }
 }

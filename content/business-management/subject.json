@@ -394,6 +394,207 @@
           "summary": "This final lesson discusses the complexities of managing across different cultures, legal systems, and markets."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Business Management at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-organizational-theory-and-design",
+          "title": "Organizational Theory and Design",
+          "summary": "The learner will understand how scholars explain organizations as open systems shaped by environments, resources, and institutions.",
+          "lessons": [
+            {
+              "id": "l01-organizations-as-open-systems",
+              "title": "Organizations as Open Systems",
+              "summary": "The learner will understand how the open systems view frames an organization as dependent on its environment and what that view leaves out."
+            },
+            {
+              "id": "l02-contingency-theory-and-environmental-fit",
+              "title": "Contingency Theory and Environmental Fit",
+              "summary": "The learner will understand how contingency theory links organizational form to uncertainty and technology, and where the evidence is mixed."
+            },
+            {
+              "id": "l03-resource-dependence-and-power",
+              "title": "Resource Dependence and Power",
+              "summary": "The learner will understand how reliance on scarce external resources creates power relationships and shapes organizational choices."
+            },
+            {
+              "id": "l04-institutional-theory-and-isomorphism",
+              "title": "Institutional Theory and Isomorphism",
+              "summary": "The learner will understand why organizations in the same field come to resemble each other through coercive, mimetic, and normative pressures."
+            },
+            {
+              "id": "l05-population-ecology-and-organizational",
+              "title": "Population Ecology and Organizational Survival",
+              "summary": "The learner will understand the argument that environments select organizations, and the criticisms of treating inertia as inevitable."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-strategic-management",
+          "title": "Advanced Strategic Management",
+          "summary": "The learner will understand deeper theories of how firms build lasting advantage, grow, and compete over time.",
+          "lessons": [
+            {
+              "id": "l01-resource-based-view-of-the-firm",
+              "title": "Resource-Based View of the Firm",
+              "summary": "The learner will understand how valuable, rare, and hard-to-imitate resources are argued to explain performance differences between firms."
+            },
+            {
+              "id": "l02-dynamic-capabilities-and-adaptation",
+              "title": "Dynamic Capabilities and Adaptation",
+              "summary": "The learner will understand how the ability to sense, seize, and reconfigure resources is proposed to sustain advantage in changing markets."
+            },
+            {
+              "id": "l03-corporate-strategy-and-diversification",
+              "title": "Corporate Strategy and Diversification",
+              "summary": "The learner will understand why firms enter related and unrelated businesses and what evidence says about the results."
+            },
+            {
+              "id": "l04-mergers-acquisitions-and-alliances",
+              "title": "Mergers, Acquisitions, and Alliances",
+              "summary": "The learner will understand how firms choose between buying, partnering, and building, and why many combinations disappoint."
+            },
+            {
+              "id": "l05-game-theory-and-competitive-dynamics",
+              "title": "Game Theory and Competitive Dynamics",
+              "summary": "The learner will understand how anticipating rivals' responses changes strategic choices, using simple stylized games."
+            }
+          ]
+        },
+        {
+          "id": "m03-entrepreneurship-and-innovation-management",
+          "title": "Entrepreneurship and Innovation Management",
+          "summary": "The learner will understand how new ventures and established firms generate, test, and scale innovations under uncertainty.",
+          "lessons": [
+            {
+              "id": "l01-opportunity-recognition-and-evaluation",
+              "title": "Opportunity Recognition and Evaluation",
+              "summary": "The learner will understand competing explanations of how entrepreneurs discover or create opportunities and how they assess them."
+            },
+            {
+              "id": "l02-lean-experimentation-and-validated-learning",
+              "title": "Lean Experimentation and Validated Learning",
+              "summary": "The learner will understand how staged experiments reduce uncertainty for new ventures and where this approach struggles."
+            },
+            {
+              "id": "l03-financing-new-ventures",
+              "title": "Financing New Ventures",
+              "summary": "The learner will understand the trade-offs among bootstrapping, angel and venture funding, and debt, including control and dilution."
+            },
+            {
+              "id": "l04-disruptive-innovation-and-incumbent-response",
+              "title": "Disruptive Innovation and Incumbent Response",
+              "summary": "The learner will understand the disruption argument, why incumbents may stumble, and critiques of how widely it applies."
+            },
+            {
+              "id": "l05-managing-corporate-innovation-portfolios",
+              "title": "Managing Corporate Innovation Portfolios",
+              "summary": "The learner will understand how established firms balance exploration and exploitation across incremental and radical projects."
+            }
+          ]
+        },
+        {
+          "id": "m04-organizational-behavior-and-talent-strategy",
+          "title": "Organizational Behavior and Talent Strategy",
+          "summary": "The learner will understand advanced evidence on individual and group behavior at work and how it informs talent decisions.",
+          "lessons": [
+            {
+              "id": "l01-personality-ability-and-job-performance",
+              "title": "Personality, Ability, and Job Performance",
+              "summary": "The learner will understand what research shows about how individual traits and cognitive ability predict performance, and the limits of prediction."
+            },
+            {
+              "id": "l02-job-design-and-intrinsic-motivation",
+              "title": "Job Design and Intrinsic Motivation",
+              "summary": "The learner will understand how task characteristics and autonomy influence engagement and how design choices carry trade-offs."
+            },
+            {
+              "id": "l03-power-politics-and-influence",
+              "title": "Power, Politics, and Influence",
+              "summary": "The learner will understand how informal power and influence tactics operate inside organizations and affect outcomes."
+            },
+            {
+              "id": "l04-diversity-inclusion-and-team-performance",
+              "title": "Diversity, Inclusion, and Team Performance",
+              "summary": "The learner will understand what evidence says about how team diversity affects performance and the conditions that shape results."
+            },
+            {
+              "id": "l05-employee-relations-and-labor-markets",
+              "title": "Employee Relations and Labor Markets",
+              "summary": "The learner will understand how labor market conditions, voice mechanisms, and employment relationships shape retention and workforce policy."
+            }
+          ]
+        },
+        {
+          "id": "m05-managerial-finance-and-analytics",
+          "title": "Managerial Finance and Analytics",
+          "summary": "The learner will understand the financial and quantitative reasoning managers use to evaluate investments and performance.",
+          "lessons": [
+            {
+              "id": "l01-reading-financial-statements-as-a-manager",
+              "title": "Reading Financial Statements as a Manager",
+              "summary": "The learner will understand what the income statement, balance sheet, and cash flow statement reveal and conceal."
+            },
+            {
+              "id": "l02-time-value-of-money-and-valuation",
+              "title": "Time Value of Money and Valuation",
+              "summary": "The learner will understand why future cash flows are discounted and how this idea underlies valuation."
+            },
+            {
+              "id": "l03-capital-budgeting-and-investment-appraisal",
+              "title": "Capital Budgeting and Investment Appraisal",
+              "summary": "The learner will understand how net present value, payback, and related methods rank projects and where each can mislead."
+            },
+            {
+              "id": "l04-cost-accounting-and-managerial-incentives",
+              "title": "Cost Accounting and Managerial Incentives",
+              "summary": "The learner will understand how cost allocation and budgeting systems shape decisions and behavior inside firms."
+            },
+            {
+              "id": "l05-forecasting-and-business-analytics",
+              "title": "Forecasting and Business Analytics",
+              "summary": "The learner will understand how forecasting and analytic methods support planning and why their outputs need cautious interpretation."
+            }
+          ]
+        },
+        {
+          "id": "m06-international-and-capstone-management",
+          "title": "International and Capstone Management",
+          "summary": "The learner will understand how management ideas apply across borders and how to integrate them in analyzing complex cases.",
+          "lessons": [
+            {
+              "id": "l01-cultural-dimensions-and-cross-cultural",
+              "title": "Cultural Dimensions and Cross-Cultural Management",
+              "summary": "The learner will understand cultural dimension frameworks as simplified models and how they inform, and mislead, cross-border management."
+            },
+            {
+              "id": "l02-entry-modes-for-international-markets",
+              "title": "Entry Modes for International Markets",
+              "summary": "The learner will understand the choices among exporting, licensing, joint ventures, and wholly owned subsidiaries and their risks."
+            },
+            {
+              "id": "l03-multinational-coordination-and-local",
+              "title": "Multinational Coordination and Local Responsiveness",
+              "summary": "The learner will understand the tension between global integration and local adaptation and the structures firms use to manage it."
+            },
+            {
+              "id": "l04-strategic-case-analysis-methods",
+              "title": "Strategic Case Analysis Methods",
+              "summary": "The learner will understand how to structure a case analysis by diagnosing problems, weighing evidence, and stating assumptions."
+            },
+            {
+              "id": "l05-evaluating-management-theories-in-practice",
+              "title": "Evaluating Management Theories in Practice",
+              "summary": "The learner will understand how to judge when a management model fits a situation, combining several models while acknowledging their limits."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

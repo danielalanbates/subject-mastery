@@ -414,6 +414,408 @@
           "summary": "Learners will understand how different Christian traditions apply biblical principles to modern social challenges."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Biblical Studies & Theology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-hermeneutics-and-exegetical-method",
+          "title": "Advanced Hermeneutics and Exegetical Method",
+          "summary": "Learners will understand the methods and interpretive frameworks used in academic biblical exegesis and theological hermeneutics.",
+          "lessons": [
+            {
+              "id": "l01-historical-critical-method-and-its-limits",
+              "title": "The Historical-Critical Method and Its Limits",
+              "summary": "Learners will understand the development, methods, and scholarly critiques of historical-critical biblical analysis."
+            },
+            {
+              "id": "l02-literary-and-narrative-criticism",
+              "title": "Literary and Narrative Criticism of Scripture",
+              "summary": "Learners will understand how narrative structure, plot, and literary techniques shape meaning in biblical texts."
+            },
+            {
+              "id": "l03-canonical-criticism-and-theological",
+              "title": "Canonical Criticism and Theological Interpretation",
+              "summary": "Learners will understand how reading Scripture as a canonical unity informs theological interpretation."
+            },
+            {
+              "id": "l04-social-scientific-approaches-to-biblical",
+              "title": "Social-Scientific Approaches to Biblical Texts",
+              "summary": "Learners will understand how sociological and anthropological models illuminate the world of ancient biblical authors."
+            },
+            {
+              "id": "l05-philosophical-hermeneutics-and-the-reader",
+              "title": "Philosophical Hermeneutics and the Reader",
+              "summary": "Learners will understand how philosophical theories of interpretation and reader context shape the understanding of text."
+            }
+          ]
+        },
+        {
+          "id": "m02-old-testament-context-and-exegesis",
+          "title": "Old Testament Context and Exegesis",
+          "summary": "Learners will understand the theological themes and literary traditions of the Old Testament within ancient Near Eastern culture.",
+          "lessons": [
+            {
+              "id": "l01-israelite-religion-and-ancient-near-eastern",
+              "title": "Israelite Religion and Ancient Near Eastern Myths",
+              "summary": "Learners will understand how early Israelite literature engaged and transformed Mesopotamian and Egyptian religious traditions."
+            },
+            {
+              "id": "l02-deuteronomistic-history-and-israelite",
+              "title": "The Deuteronomistic History and Israelite Historiosophy",
+              "summary": "Learners will understand the theological shaping of Israel's historical narratives from Joshua through Second Kings."
+            },
+            {
+              "id": "l03-prophetic-literature-and-social-justice",
+              "title": "Prophetic Literature and Social Justice",
+              "summary": "Learners will understand the rhetorical strategies and ethical critiques of the Hebrew prophets in their historical contexts."
+            },
+            {
+              "id": "l04-structure-and-theology-of-the-psalter",
+              "title": "Structure and Theology of the Psalter",
+              "summary": "Learners will understand the liturgical organization, literary genres, and theological themes of the Book of Psalms."
+            },
+            {
+              "id": "l05-wisdom-literature-and-the-problem",
+              "title": "Wisdom Literature and the Problem of Suffering",
+              "summary": "Learners will understand how Job, Ecclesiastes, and Proverbs address divine justice, human suffering, and cosmic order."
+            }
+          ]
+        },
+        {
+          "id": "m03-second-temple-judaism-and-new-testament",
+          "title": "Second Temple Judaism and New Testament Exegesis",
+          "summary": "Learners will understand New Testament texts within the historical, literary, and theological context of Second Temple Judaism.",
+          "lessons": [
+            {
+              "id": "l01-second-temple-literature-and-apocalypticism",
+              "title": "Second Temple Literature and Apocalypticism",
+              "summary": "Learners will understand how the Apocrypha, Pseudepigrapha, and Dead Sea Scrolls inform New Testament background."
+            },
+            {
+              "id": "l02-exegesis-of-the-pauline-epistles",
+              "title": "Exegesis of the Pauline Epistles",
+              "summary": "Learners will understand the historical settings, epistolary conventions, and central arguments of Paul's major letters."
+            },
+            {
+              "id": "l03-new-perspective-on-paul",
+              "title": "The New Perspective on Paul",
+              "summary": "Learners will understand the scholarly debates surrounding covenantal nomism, first-century Judaism, and justification in Paul."
+            },
+            {
+              "id": "l04-johannine-theology-and-the-corpus-johannicum",
+              "title": "Johannine Theology and the Corpus Johannicum",
+              "summary": "Learners will understand the unique christological, pneumatological, and dualistic themes in Johannine literature."
+            },
+            {
+              "id": "l05-early-jewish-christian-debates-and-hebrews",
+              "title": "Early Jewish-Christian Debates and Hebrews",
+              "summary": "Learners will understand how the Epistle to the Hebrews uses Old Testament priesthood imagery to explain Jesus."
+            }
+          ]
+        },
+        {
+          "id": "m04-historical-theology-and-dogmatic",
+          "title": "Historical Theology and Dogmatic Developments",
+          "summary": "Learners will understand how major Christian doctrines developed through key historical epochs and theological debates.",
+          "lessons": [
+            {
+              "id": "l01-patristic-trinitarian-and-christological",
+              "title": "Patristic Trinitarian and Christological Debates",
+              "summary": "Learners will understand the philosophical and linguistic debates surrounding early church Trinitarian and Christological definitions."
+            },
+            {
+              "id": "l02-medieval-scholasticism-and-thomas-aquinas",
+              "title": "Medieval Scholasticism and Thomas Aquinas",
+              "summary": "Learners will understand the synthesis of Christian faith and Aristotelian philosophy in high medieval scholasticism."
+            },
+            {
+              "id": "l03-reformation-and-post-reformation",
+              "title": "Reformation and Post-Reformation Confessionalism",
+              "summary": "Learners will understand the theological distinctions between Catholic, Lutheran, Reformed, and Anabaptist confessional traditions."
+            },
+            {
+              "id": "l04-enlightenment-rationalism-and-liberal",
+              "title": "Enlightenment Rationalism and Liberal Theology",
+              "summary": "Learners will understand how Enlightenment philosophy reshaped modern views of biblical criticism, revelation, and theology."
+            },
+            {
+              "id": "l05-neo-orthodoxy-and-twentieth-century-theology",
+              "title": "Neo-Orthodoxy and Twentieth-Century Theology",
+              "summary": "Learners will understand Karl Barth's dialectical theology and twentieth-century responses to secularism."
+            }
+          ]
+        },
+        {
+          "id": "m05-contemporary-systematic-and-philosophical",
+          "title": "Contemporary Systematic and Philosophical Theology",
+          "summary": "Learners will understand constructive frameworks and philosophical arguments in contemporary systematic theology.",
+          "lessons": [
+            {
+              "id": "l01-trinitarian-revival-in-modern-thought",
+              "title": "The Trinitarian Revival in Modern Thought",
+              "summary": "Learners will understand how modern theologians reclaimed the doctrine of the Trinity for Christian life and ethics."
+            },
+            {
+              "id": "l02-divine-action-sovereignty-and-providence",
+              "title": "Divine Action, Sovereignty, and Providence",
+              "summary": "Learners will understand competing theological models regarding divine sovereignty, natural laws, and human agency."
+            },
+            {
+              "id": "l03-contemporary-models-of-atonement",
+              "title": "Contemporary Models of Atonement",
+              "summary": "Learners will understand contemporary reconsiderations of penal substitution, Christus Victor, and moral influence theories."
+            },
+            {
+              "id": "l04-ecumenical-approaches-to-sacraments",
+              "title": "Ecumenical Approaches to Sacraments and Ecclesiology",
+              "summary": "Learners will understand Catholic, Orthodox, and Protestant views on ecclesial authority and sacramental efficacy."
+            },
+            {
+              "id": "l05-theological-anthropology-and-modern-theodicy",
+              "title": "Theological Anthropology and Modern Theodicy",
+              "summary": "Learners will understand contemporary theological responses to the existence of evil, human suffering, and structural sin."
+            }
+          ]
+        },
+        {
+          "id": "m06-global-contextual-and-public-theology",
+          "title": "Global, Contextual, and Public Theology",
+          "summary": "Learners will understand how Christian theology interacts with diverse global cultures, political theory, science, and world religions.",
+          "lessons": [
+            {
+              "id": "l01-global-and-contextual-theological-movements",
+              "title": "Global and Contextual Theological Movements",
+              "summary": "Learners will understand how majority-world perspectives from Africa, Asia, and Latin America shape modern theology."
+            },
+            {
+              "id": "l02-political-theology-and-the-public-sphere",
+              "title": "Political Theology and the Public Sphere",
+              "summary": "Learners will understand how Christian theologians analyze power, civic responsibility, and social justice."
+            },
+            {
+              "id": "l03-theology-and-the-natural-sciences",
+              "title": "Theology and the Natural Sciences",
+              "summary": "Learners will understand key models for relating Christian doctrine to modern evolutionary biology and cosmology."
+            },
+            {
+              "id": "l04-postmodernity-and-christian-faith",
+              "title": "Postmodernity and Christian Faith",
+              "summary": "Learners will understand how theologians respond to postmodern critiques of objective truth and meta-narratives."
+            },
+            {
+              "id": "l05-christian-theology-and-interreligious",
+              "title": "Christian Theology and Interreligious Dialogue",
+              "summary": "Learners will understand theological frameworks for engaging religious pluralism and interreligious dialogue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Biblical Studies & Theology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-biblical-exegesis",
+          "title": "Advanced Biblical Exegesis",
+          "summary": "Graduate students master rigorous text-critical and linguistic methods for foundational biblical interpretation.",
+          "lessons": [
+            {
+              "id": "l01-advanced-hebrew-textual-criticism",
+              "title": "Advanced Hebrew Textual Criticism",
+              "summary": "The learner will understand how to evaluate variants in the Masoretic Text using the Dead Sea Scrolls and ancient versions."
+            },
+            {
+              "id": "l02-greek-syntax-and-clause-structure",
+              "title": "Greek Syntax and Clause Structure",
+              "summary": "The learner will understand how to analyze complex Hellenistic Greek clauses to uncover precise New Testament nuances."
+            },
+            {
+              "id": "l03-rhetorical-criticism-of-epistles",
+              "title": "Rhetorical Criticism of Epistles",
+              "summary": "The learner will understand how classical Greco-Roman rhetorical categories illuminate the structure of apostolic letters."
+            },
+            {
+              "id": "l04-intertextuality-in-scriptural-interpretation",
+              "title": "Intertextuality in Scriptural Interpretation",
+              "summary": "The learner will understand how New Testament authors systematically recontextualize and deploy Old Testament quotations."
+            },
+            {
+              "id": "l05-computer-assisted-exegetical-research",
+              "title": "Computer-Assisted Exegetical Research",
+              "summary": "The learner will understand how to leverage digital lexicographical databases and morphological taggers for advanced studies."
+            }
+          ]
+        },
+        {
+          "id": "m02-patristic-and-medieval-theology",
+          "title": "Patristic and Medieval Theology",
+          "summary": "Graduate students explore the formative theological developments of the early and medieval church eras.",
+          "lessons": [
+            {
+              "id": "l01-anti-nicene-christological-development",
+              "title": "Anti-Nicene Christological Development",
+              "summary": "The learner will understand how second and third-century apologists formulated the relationship between the Logos and the Father."
+            },
+            {
+              "id": "l02-augustinian-grace-and-free-will",
+              "title": "Augustinian Grace and Free Will",
+              "summary": "The learner will understand Augustine's polemical trajectory against Pelagianism and its enduring structural legacy."
+            },
+            {
+              "id": "l03-east-west-pneumatological-divergence",
+              "title": "East-West Pneumatological Divergence",
+              "summary": "The learner will understand the theological and historical mechanics behind the Filioque controversy in Eastern and Western thought."
+            },
+            {
+              "id": "l04-scholasticism-and-the-quest-for-synthesis",
+              "title": "Scholasticism and the Quest for Synthesis",
+              "summary": "The learner will understand how high medieval masters reconciled Aristotelian philosophy with revealed Christian dogma."
+            },
+            {
+              "id": "l05-mystical-theology-in-the-middle-ages",
+              "title": "Mystical Theology in the Middle Ages",
+              "summary": "The learner will understand apophatic and kataphatic spiritual traditions through figures like Bernard of Clairvaux and Julian of Norwich."
+            }
+          ]
+        },
+        {
+          "id": "m03-reformation-and-modern-confessions",
+          "title": "Reformation and Modern Confessions",
+          "summary": "Graduate students examine sixteenth-century reformations and their resulting confessional identities.",
+          "lessons": [
+            {
+              "id": "l01-magisterial-reformation-sacramental-debates",
+              "title": "Magisterial Reformation Sacramental Debates",
+              "summary": "The learner will understand the precise theological boundaries that separated Luther, Zwingli, and Calvin on the Lord's Supper."
+            },
+            {
+              "id": "l02-radical-reformation-ecclesiology",
+              "title": "Radical Reformation Ecclesiology",
+              "summary": "The learner will understand Anabaptist views on believer's baptism, pacifism, and the radical separation of church and state."
+            },
+            {
+              "id": "l03-tridentine-catholic-dogmatic-formulation",
+              "title": "Tridentine Catholic Dogmatic Formulation",
+              "summary": "The learner will understand how the Council of Trent systematically defined Catholic doctrine against Protestant innovations."
+            },
+            {
+              "id": "l04-puritan-covenant-theology",
+              "title": "Puritan Covenant Theology",
+              "summary": "The learner will understand federal theology and its development within seventeenth-century Reformed orthodoxy."
+            },
+            {
+              "id": "l05-pietism-and-evangelical-awakening",
+              "title": "Pietism and Evangelical Awakening",
+              "summary": "The learner will understand how European Pietism and the Great Awakening shifted focus toward personal conversion and holy living."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-philosophical-theology",
+          "title": "Advanced Philosophical Theology",
+          "summary": "Graduate students engage contemporary analytical and continental philosophy regarding classical doctrines of God.",
+          "lessons": [
+            {
+              "id": "l01-divine-omniscience-and-human-freedom",
+              "title": "Divine Omniscience and Human Freedom",
+              "summary": "The learner will understand compatibilist, libertarian, and open-theism models of divine foreknowledge and agency."
+            },
+            {
+              "id": "l02-problem-of-divine-hiddenness",
+              "title": "The Problem of Divine Hiddenness",
+              "summary": "The learner will understand contemporary philosophical arguments concerning non-resistant non-believers and classical responses."
+            },
+            {
+              "id": "l03-divine-timelessness-and-omnipresence",
+              "title": "Divine Timelessness and Omnipresence",
+              "summary": "The learner will understand the philosophical debates surrounding eternalism versus presentism in understanding God's relationship to time."
+            },
+            {
+              "id": "l04-analytic-solutions-to-the-trinity",
+              "title": "Analytic Solutions to the Trinity",
+              "summary": "The learner will understand modern social and relative-identity models designed to render the doctrine of the Trinity logically coherent."
+            },
+            {
+              "id": "l05-natural-law-and-moral-realism",
+              "title": "Natural Law and Moral Realism",
+              "summary": "The learner will understand meta-ethical theories that ground objective human morality in the character and commands of God."
+            }
+          ]
+        },
+        {
+          "id": "m05-pastoral-care-and-liturgics",
+          "title": "Pastoral Care and Liturgics",
+          "summary": "Graduate students integrate theological frameworks with ministerial practice, worship, and spiritual formation.",
+          "lessons": [
+            {
+              "id": "l01-theology-of-christian-worship",
+              "title": "Theology of Christian Worship",
+              "summary": "The learner will understand the historical and theological elements shaping normative patterns of corporate liturgical worship."
+            },
+            {
+              "id": "l02-clinical-pastoral-care-methodologies",
+              "title": "Clinical Pastoral Care Methodologies",
+              "summary": "The learner will understand psychological and theological frameworks for crisis intervention, grief support, and spiritual direction."
+            },
+            {
+              "id": "l03-homiletics-and-text-driven-preaching",
+              "title": "Homiletics and Text-Driven Preaching",
+              "summary": "The learner will understand how to transition from exegetical analysis to contemporary homiletical delivery and application."
+            },
+            {
+              "id": "l04-christian-formation-across-traditions",
+              "title": "Christian Formation Across Traditions",
+              "summary": "The learner will understand classical catechesis, sacramental formation, and modern discipleship models in diverse communities."
+            },
+            {
+              "id": "l05-missional-engagement-in-secular-culture",
+              "title": "Missional Engagement in Secular Culture",
+              "summary": "The learner will understand contextualization strategies for communicating the Gospel within post-Christian secular environments."
+            }
+          ]
+        },
+        {
+          "id": "m06-masters-thesis-research-seminar",
+          "title": "Master's Thesis Research Seminar",
+          "summary": "Graduate students design, structure, and execute independent scholarly research in biblical studies and theology.",
+          "lessons": [
+            {
+              "id": "l01-formulating-a-viable-research-question",
+              "title": "Formulating a Viable Research Question",
+              "summary": "The learner will understand how to identify gaps in existing academic literature and construct a focused thesis proposal."
+            },
+            {
+              "id": "l02-methodological-frameworks-in-scholarship",
+              "title": "Methodological Frameworks in Scholarship",
+              "summary": "The learner will understand how to select and justify appropriate historical, literary, or theological methodologies for a thesis."
+            },
+            {
+              "id": "l03-critical-review-of-secondary-literature",
+              "title": "Critical Review of Secondary Literature",
+              "summary": "The learner will understand how to synthesize scholarly debates and establish a robust theoretical foundation for research."
+            },
+            {
+              "id": "l04-argumentation-and-scholarly-writing-style",
+              "title": "Argumentation and Scholarly Writing Style",
+              "summary": "The learner will understand how to construct rigorous academic arguments following standard theological citation styles."
+            },
+            {
+              "id": "l05-defending-theological-research",
+              "title": "Defending Theological Research",
+              "summary": "The learner will understand how to articulate findings clearly and respond effectively to scholarly critique in an academic defense."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

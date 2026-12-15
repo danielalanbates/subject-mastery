@@ -1106,5 +1106,10 @@
     "instructor_review": "logs/review_outlines_wave2_math_chem_cs.py (2026-10-02)",
     "model": "gemini:gemini-3.5-flash-lite",
     "raw": "outline-raw-computer-science-20261002-182020.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.8-flash"
   }
 }

@@ -432,6 +432,61 @@
       "revise": "skipped (review passed)",
       "seconds": 219,
       "words": 845
+    },
+    "political-science/m09-federalism-and-local-government/l01-unitary-versus-federal-systems": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 83,
+      "words": 880
+    },
+    "political-science/m09-federalism-and-local-government/l02-division-of-powers-and-subsidiarity": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 93,
+      "words": 931
+    },
+    "political-science/m09-federalism-and-local-government/l03-fiscal-federalism-and-resource-allocation": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 121,
+      "words": 901
+    },
+    "political-science/m09-federalism-and-local-government/l04-dynamics-of-subnational-politics": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 78,
+      "words": 871
+    },
+    "political-science/m10-international-relations-basics/l01-anarchy-and-the-international-system": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 54,
+      "words": 832
     }
   },
   "outline": {
@@ -439,5 +494,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview",
     "raw": "outline-raw-political-science-20261210-074527.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
 }

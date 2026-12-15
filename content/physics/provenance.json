@@ -1095,5 +1095,10 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview",
     "raw": "outline-raw-physics-20261027-103359.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.5-flash"
   }
 }

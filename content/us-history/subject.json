@@ -419,6 +419,207 @@
           "summary": "Learners will understand the financial crisis of 2008 and the Great Recession, the presidencies of Barack Obama, Donald Trump and Joe Biden, the COVID-19 pandemic, and the main political debates of these years, presented without taking sides, ending with the 2024 election, which returned Donald Trump to the presidency in January 2025."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "US History at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-historical-methods-and-interpretations",
+          "title": "Historical Methods and Interpretations",
+          "summary": "Learners will examine how historians construct narratives, use evidence, and engage with evolving schools of thought in American history.",
+          "lessons": [
+            {
+              "id": "l01-evolution-of-american-historiography",
+              "title": "The Evolution of American Historiography",
+              "summary": "Understand the shift from nineteenth-century nationalist narratives to the social and cultural history movements of the late twentieth century."
+            },
+            {
+              "id": "l02-primary-sources-and-archival-evidence",
+              "title": "Primary Sources and Archival Evidence",
+              "summary": "Learn to analyze the reliability and perspective of documents, diaries, and official records to build historical arguments."
+            },
+            {
+              "id": "l03-consensus-school-and-its-critics",
+              "title": "The Consensus School and Its Critics",
+              "summary": "Examine the mid-century debate between historians who emphasized shared American values and the New Left scholars who highlighted conflict and power."
+            },
+            {
+              "id": "l04-oral-history-and-marginalized-voices",
+              "title": "Oral History and Marginalized Voices",
+              "summary": "Explore the methodology for documenting the experiences of groups often excluded from traditional written archives."
+            },
+            {
+              "id": "l05-digital-history-and-quantitative-analysis",
+              "title": "Digital History and Quantitative Analysis",
+              "summary": "Discover how modern historians use data and digital tools to uncover patterns in demographics, economics, and voting behavior."
+            }
+          ]
+        },
+        {
+          "id": "m02-power-and-law-in-early-america",
+          "title": "Power and Law in Early America",
+          "summary": "This module analyzes the legal and political structures that defined status, property, and rights in the colonial and early national periods.",
+          "lessons": [
+            {
+              "id": "l01-legal-origins-of-racial-slavery",
+              "title": "Legal Origins of Racial Slavery",
+              "summary": "Trace how seventeenth-century colonial statutes in Virginia and Maryland codified racial identity and hereditary bondage."
+            },
+            {
+              "id": "l02-indigenous-sovereignty-and-colonial-law",
+              "title": "Indigenous Sovereignty and Colonial Law",
+              "summary": "Understand the legal frameworks used by European powers and Native nations to negotiate land rights and diplomatic relations."
+            },
+            {
+              "id": "l03-gender-and-the-law-of-coverture",
+              "title": "Gender and the Law of Coverture",
+              "summary": "Examine the English legal doctrine that defined a woman's legal identity as subsumed by her husband and its impact on the early Republic."
+            },
+            {
+              "id": "l04-federalist-papers-and-constitutional-intent",
+              "title": "The Federalist Papers and Constitutional Intent",
+              "summary": "Analyze the arguments of Madison, Hamilton, and Jay regarding federalism, factionalism, and the structure of the new government."
+            },
+            {
+              "id": "l05-marshall-court-and-federal-supremacy",
+              "title": "The Marshall Court and Federal Supremacy",
+              "summary": "Evaluate how early Supreme Court decisions established the judiciary's role and the dominance of federal law over state law."
+            }
+          ]
+        },
+        {
+          "id": "m03-transformation-of-the-state",
+          "title": "The Transformation of the State",
+          "summary": "Learners will explore the expansion of federal power and the changing relationship between the citizen and the government through the nineteenth century.",
+          "lessons": [
+            {
+              "id": "l01-bureau-of-indian-affairs",
+              "title": "The Bureau of Indian Affairs",
+              "summary": "Analyze the growth of federal administrative power through the management of Native American lands and the reservation system."
+            },
+            {
+              "id": "l02-civil-war-as-constitutional-crisis",
+              "title": "The Civil War as Constitutional Crisis",
+              "summary": "Examine the legal debates over secession, the suspension of habeas corpus, and the expansion of executive authority during wartime."
+            },
+            {
+              "id": "l03-reconstruction-and-the-fourteenth-amendment",
+              "title": "Reconstruction and the Fourteenth Amendment",
+              "summary": "Understand how the post-war amendments attempted to redefine national citizenship and the federal protection of individual rights."
+            },
+            {
+              "id": "l04-rise-of-the-administrative-state",
+              "title": "The Rise of the Administrative State",
+              "summary": "Trace the development of federal regulatory agencies in response to the industrialization and corporate growth of the Gilded Age."
+            },
+            {
+              "id": "l05-new-deal-and-judicial-review",
+              "title": "The New Deal and Judicial Review",
+              "summary": "Evaluate the constitutional shift that occurred as the Supreme Court moved from blocking to upholding federal economic interventions."
+            }
+          ]
+        },
+        {
+          "id": "m04-social-movements-and-legal-change",
+          "title": "Social Movements and Legal Change",
+          "summary": "This module focuses on how grassroots activism and legal strategies combined to transform American civil rights and labor protections.",
+          "lessons": [
+            {
+              "id": "l01-long-civil-rights-movement",
+              "title": "The Long Civil Rights Movement",
+              "summary": "Explore the continuity of Black activism from the early twentieth-century legal challenges to the mass mobilizations of the 1960s."
+            },
+            {
+              "id": "l02-labor-law-and-collective-bargaining",
+              "title": "Labor Law and Collective Bargaining",
+              "summary": "Understand the legal evolution of workers' rights from the Wagner Act of 1935 to the restrictions of the Taft-Hartley Act."
+            },
+            {
+              "id": "l03-legal-fight-for-womens-equality",
+              "title": "The Legal Fight for Women's Equality",
+              "summary": "Examine the transition from the suffrage movement to the legal battles for workplace equality and the implementation of Title Nine."
+            },
+            {
+              "id": "l04-warren-court-and-individual-rights",
+              "title": "The Warren Court and Individual Rights",
+              "summary": "Analyze the landmark judicial decisions of the 1950s and 1960s that expanded due process and privacy protections."
+            },
+            {
+              "id": "l05-environmental-law-and-federal-regulation",
+              "title": "Environmental Law and Federal Regulation",
+              "summary": "Trace the origins of the modern environmental movement and the creation of federal frameworks like the Clean Air Act."
+            }
+          ]
+        },
+        {
+          "id": "m05-america-in-a-global-context",
+          "title": "America in a Global Context",
+          "summary": "Learners will examine the United States' evolving role in international affairs, focusing on diplomacy, ideology, and global influence.",
+          "lessons": [
+            {
+              "id": "l01-monroe-doctrine-in-practice",
+              "title": "The Monroe Doctrine in Practice",
+              "summary": "Analyze how the 1823 declaration was reinterpreted over a century to justify American interventions in Latin America."
+            },
+            {
+              "id": "l02-spanish-american-war-historiography",
+              "title": "The Spanish American War Historiography",
+              "summary": "Evaluate the competing historical interpretations of why the United States pursued an overseas empire in 1898."
+            },
+            {
+              "id": "l03-wilsonianism-and-the-league-of-nations",
+              "title": "Wilsonianism and the League of Nations",
+              "summary": "Understand the ideological struggle between internationalism and isolationism following the First World War."
+            },
+            {
+              "id": "l04-global-cold-war-strategy",
+              "title": "The Global Cold War Strategy",
+              "summary": "Examine the implementation of containment policy through economic aid, military alliances, and covert operations."
+            },
+            {
+              "id": "l05-united-states-and-human-rights",
+              "title": "The United States and Human Rights",
+              "summary": "Explore how the post-1945 international human rights framework influenced American foreign policy and domestic activism."
+            }
+          ]
+        },
+        {
+          "id": "m06-urbanization-and-modern-identity",
+          "title": "Urbanization and Modern Identity",
+          "summary": "This module explores the demographic and cultural shifts that reshaped American life and politics in the twentieth century.",
+          "lessons": [
+            {
+              "id": "l01-great-migration-and-urban-change",
+              "title": "The Great Migration and Urban Change",
+              "summary": "Analyze the impact of millions of Black Americans moving to Northern and Western cities on urban culture and politics."
+            },
+            {
+              "id": "l02-redlining-and-the-architecture",
+              "title": "Redlining and the Architecture of Segregation",
+              "summary": "Understand how federal housing policies and local zoning laws created enduring patterns of racial and economic inequality."
+            },
+            {
+              "id": "l03-rise-of-the-sunbelt",
+              "title": "The Rise of the Sunbelt",
+              "summary": "Examine the post-war migration to the South and West and its role in reshaping the American economic and political landscape."
+            },
+            {
+              "id": "l04-mass-media-and-national-culture",
+              "title": "Mass Media and National Culture",
+              "summary": "Evaluate how the rise of radio, film, and television created a shared national culture while also highlighting social divisions."
+            },
+            {
+              "id": "l05-politics-of-identity-and-culture",
+              "title": "The Politics of Identity and Culture",
+              "summary": "Trace the development of pluralism and the debates over multiculturalism in American public life since the 1960s."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

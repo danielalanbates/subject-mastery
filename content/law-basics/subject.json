@@ -389,6 +389,408 @@
           "summary": "This lesson discusses how technology and evolving social needs are changing the practice of law."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Law Basics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-administrative-and-regulatory-law",
+          "title": "Administrative and Regulatory Law",
+          "summary": "The learner will understand how agencies make, enforce, and adjudicate rules, and how courts and the public keep that power in check.",
+          "lessons": [
+            {
+              "id": "l01-rise-of-the-administrative-state",
+              "title": "Rise of the Administrative State",
+              "summary": "The learner will understand why legislatures delegate power to agencies and how the administrative state grew in the United States."
+            },
+            {
+              "id": "l02-rulemaking-and-public-notice",
+              "title": "Rulemaking and Public Notice",
+              "summary": "The learner will understand how agencies create binding regulations through notice-and-comment procedures."
+            },
+            {
+              "id": "l03-agency-adjudication-and-enforcement",
+              "title": "Agency Adjudication and Enforcement",
+              "summary": "The learner will understand how agencies investigate violations, hold hearings, and impose penalties."
+            },
+            {
+              "id": "l04-judicial-review-of-agency-action",
+              "title": "Judicial Review of Agency Action",
+              "summary": "The learner will understand the standards courts use to review agency decisions and the debate over deference."
+            },
+            {
+              "id": "l05-nondelegation-and-agency-accountability",
+              "title": "Nondelegation and Agency Accountability",
+              "summary": "The learner will understand constitutional limits on delegated power and the political tools that control agencies."
+            }
+          ]
+        },
+        {
+          "id": "m02-evidence",
+          "title": "Evidence",
+          "summary": "The learner will understand the rules and reasoning that decide what information a fact-finder may consider at trial.",
+          "lessons": [
+            {
+              "id": "l01-relevance-and-its-limits",
+              "title": "Relevance and Its Limits",
+              "summary": "The learner will understand how courts decide whether evidence is relevant and when it is excluded despite relevance."
+            },
+            {
+              "id": "l02-hearsay-rule-explained",
+              "title": "The Hearsay Rule Explained",
+              "summary": "The learner will understand what hearsay is and why courts distrust out-of-court statements offered for their truth."
+            },
+            {
+              "id": "l03-hearsay-exceptions-and-exemptions",
+              "title": "Hearsay Exceptions and Exemptions",
+              "summary": "The learner will understand the major situations in which out-of-court statements are nonetheless admitted and the reasons behind them."
+            },
+            {
+              "id": "l04-witnesses-credibility-and-privilege",
+              "title": "Witnesses, Credibility, and Privilege",
+              "summary": "The learner will understand how witnesses are examined and impeached and how privileges protect confidential communications."
+            },
+            {
+              "id": "l05-expert-testimony-and-scientific-proof",
+              "title": "Expert Testimony and Scientific Proof",
+              "summary": "The learner will understand how courts screen expert and scientific evidence for reliability."
+            }
+          ]
+        },
+        {
+          "id": "m03-civil-procedure-in-depth",
+          "title": "Civil Procedure in Depth",
+          "summary": "The learner will understand the strategic and doctrinal choices that shape civil litigation from pleading to final judgment.",
+          "lessons": [
+            {
+              "id": "l01-pleading-standards-and-motions-to-dismiss",
+              "title": "Pleading Standards and Motions to Dismiss",
+              "summary": "The learner will understand how much detail a complaint needs and how defendants challenge weak claims early."
+            },
+            {
+              "id": "l02-discovery-tools-and-disputes",
+              "title": "Discovery Tools and Disputes",
+              "summary": "The learner will understand how parties obtain information from each other and how courts resolve discovery fights."
+            },
+            {
+              "id": "l03-summary-judgment-strategy",
+              "title": "Summary Judgment Strategy",
+              "summary": "The learner will understand when a court may decide a case without a trial and why this motion is so influential."
+            },
+            {
+              "id": "l04-class-actions-and-joinder",
+              "title": "Class Actions and Joinder",
+              "summary": "The learner will understand how multiple parties and claims are combined in a single lawsuit."
+            },
+            {
+              "id": "l05-res-judicata-and-appeals",
+              "title": "Res Judicata and Appeals",
+              "summary": "The learner will understand how final judgments bar repeat litigation and how appellate courts review trial outcomes."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-constitutional-rights",
+          "title": "Advanced Constitutional Rights",
+          "summary": "The learner will understand how courts analyze individual rights beyond the basic frameworks of due process and equal protection.",
+          "lessons": [
+            {
+              "id": "l01-substantive-due-process-and-privacy",
+              "title": "Substantive Due Process and Privacy",
+              "summary": "The learner will understand how courts have recognized unenumerated rights and the controversies surrounding that approach."
+            },
+            {
+              "id": "l02-fourth-amendment-searches-and-seizures",
+              "title": "Fourth Amendment Searches and Seizures",
+              "summary": "The learner will understand how privacy expectations, warrants, and exceptions govern government searches."
+            },
+            {
+              "id": "l03-exclusionary-rule-and-its-exceptions",
+              "title": "The Exclusionary Rule and Its Exceptions",
+              "summary": "The learner will understand why illegally obtained evidence may be suppressed and when courts allow it anyway."
+            },
+            {
+              "id": "l04-takings-and-property-protections",
+              "title": "Takings and Property Protections",
+              "summary": "The learner will understand when government regulation of property requires just compensation."
+            },
+            {
+              "id": "l05-free-speech-in-the-digital-age",
+              "title": "Free Speech in the Digital Age",
+              "summary": "The learner will understand how speech doctrines are being tested by online platforms and new technologies."
+            }
+          ]
+        },
+        {
+          "id": "m05-remedies-and-complex-torts",
+          "title": "Remedies and Complex Torts",
+          "summary": "The learner will understand advanced liability theories and how the law measures and awards relief for harm.",
+          "lessons": [
+            {
+              "id": "l01-causation-in-difficult-cases",
+              "title": "Causation in Difficult Cases",
+              "summary": "The learner will understand how courts handle multiple causes, uncertain causes, and unforeseeable consequences."
+            },
+            {
+              "id": "l02-defamation-and-privacy-torts",
+              "title": "Defamation and Privacy Torts",
+              "summary": "The learner will understand how the law balances reputation and privacy against free expression."
+            },
+            {
+              "id": "l03-economic-torts-and-fraud",
+              "title": "Economic Torts and Fraud",
+              "summary": "The learner will understand liability for misrepresentation and interference with business relationships."
+            },
+            {
+              "id": "l04-mass-torts-and-toxic-harm",
+              "title": "Mass Torts and Toxic Harm",
+              "summary": "The learner will understand how courts approach widespread injuries from products and environmental exposure."
+            },
+            {
+              "id": "l05-punitive-damages-and-tort-reform",
+              "title": "Punitive Damages and Tort Reform",
+              "summary": "The learner will understand the purposes and constitutional limits of punitive awards and the debate over reform."
+            }
+          ]
+        },
+        {
+          "id": "m06-jurisprudence-and-legal-theory",
+          "title": "Jurisprudence and Legal Theory",
+          "summary": "The learner will understand the major philosophical and critical theories that explain what law is and what it should do.",
+          "lessons": [
+            {
+              "id": "l01-natural-law-and-legal-positivism",
+              "title": "Natural Law and Legal Positivism",
+              "summary": "The learner will understand the classic debate over whether law's validity depends on morality."
+            },
+            {
+              "id": "l02-legal-realism-and-judicial-behavior",
+              "title": "Legal Realism and Judicial Behavior",
+              "summary": "The learner will understand the argument that judges' decisions reflect more than formal legal rules."
+            },
+            {
+              "id": "l03-law-and-economics",
+              "title": "Law and Economics",
+              "summary": "The learner will understand how economic reasoning about incentives and efficiency is applied to legal rules."
+            },
+            {
+              "id": "l04-critical-legal-theories",
+              "title": "Critical Legal Theories",
+              "summary": "The learner will understand how critical approaches examine law's relationship to power, race, and gender."
+            },
+            {
+              "id": "l05-theories-of-punishment-and-justice",
+              "title": "Theories of Punishment and Justice",
+              "summary": "The learner will understand competing justifications for punishment and distributive and corrective justice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Law Basics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-comparative-legal-systems",
+          "title": "Comparative Legal Systems",
+          "summary": "Understand the major legal traditions worldwide and how they differ from the U.S. common law system.",
+          "lessons": [
+            {
+              "id": "l01-civil-law-tradition-and-codes",
+              "title": "Civil Law Tradition and Codes",
+              "summary": "Understand the structure, sources, and judicial role in civil law systems derived from Roman law."
+            },
+            {
+              "id": "l02-religious-and-customary-legal-systems",
+              "title": "Religious and Customary Legal Systems",
+              "summary": "Understand how Islamic law, Canon law, and customary norms function as binding legal orders."
+            },
+            {
+              "id": "l03-mixed-jurisdictions-and-legal-pluralism",
+              "title": "Mixed Jurisdictions and Legal Pluralism",
+              "summary": "Understand how multiple legal traditions coexist and interact within a single state."
+            },
+            {
+              "id": "l04-comparative-constitutional-structures",
+              "title": "Comparative Constitutional Structures",
+              "summary": "Understand varying models of rights protection, judicial review, and separation of powers across democracies."
+            },
+            {
+              "id": "l05-legal-transplants-and-convergence",
+              "title": "Legal Transplants and Convergence",
+              "summary": "Understand how legal rules migrate across borders and whether systems are growing more alike."
+            }
+          ]
+        },
+        {
+          "id": "m02-international-law-and-transnational",
+          "title": "International Law and Transnational Regulation",
+          "summary": "Understand the framework governing relations between states and the resolution of cross-border private disputes.",
+          "lessons": [
+            {
+              "id": "l01-sources-and-subjects-of-international-law",
+              "title": "Sources and Subjects of International Law",
+              "summary": "Understand treaties, custom, general principles, and the entities that possess international legal personality."
+            },
+            {
+              "id": "l02-state-responsibility-and-dispute-settlement",
+              "title": "State Responsibility and Dispute Settlement",
+              "summary": "Understand when a state breaches its obligations and the peaceful means available to resolve disputes."
+            },
+            {
+              "id": "l03-international-courts-and-tribunals",
+              "title": "International Courts and Tribunals",
+              "summary": "Understand the jurisdiction, procedure, and enforcement mechanisms of the ICJ, WTO, and human rights courts."
+            },
+            {
+              "id": "l04-private-international-law-foundations",
+              "title": "Private International Law Foundations",
+              "summary": "Understand choice-of-law rules, jurisdiction clauses, and recognition of foreign judgments in civil cases."
+            },
+            {
+              "id": "l05-transnational-commercial-arbitration",
+              "title": "Transnational Commercial Arbitration",
+              "summary": "Understand the New York Convention, arbitral procedure, and enforcement of awards across borders."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-corporate-and-securities-law",
+          "title": "Advanced Corporate and Securities Law",
+          "summary": "Understand the regulatory architecture governing capital markets, corporate governance, and major transactions.",
+          "lessons": [
+            {
+              "id": "l01-securities-offerings-and-registration",
+              "title": "Securities Offerings and Registration",
+              "summary": "Understand the Securities Act registration process, exempt offerings, and liability for material misstatements."
+            },
+            {
+              "id": "l02-continuous-disclosure-and-insider-trading",
+              "title": "Continuous Disclosure and Insider Trading",
+              "summary": "Understand periodic reporting, proxy rules, and the prohibition on trading on material nonpublic information."
+            },
+            {
+              "id": "l03-corporate-governance-and-fiduciary-duties",
+              "title": "Corporate Governance and Fiduciary Duties",
+              "summary": "Understand board structure, shareholder voting, and the duties of care and loyalty under Delaware law."
+            },
+            {
+              "id": "l04-mergers-acquisitions-and-takeover-defense",
+              "title": "Mergers Acquisitions and Takeover Defense",
+              "summary": "Understand deal structures, appraisal rights, and defensive tactics like poison pills and staggered boards."
+            },
+            {
+              "id": "l05-financial-regulation-and-systemic-risk",
+              "title": "Financial Regulation and Systemic Risk",
+              "summary": "Understand banking regulation, the role of the SEC and CFTC, and post-crisis reforms like Dodd-Frank."
+            }
+          ]
+        },
+        {
+          "id": "m04-alternative-dispute-resolution",
+          "title": "Alternative Dispute Resolution",
+          "summary": "Understand the theory, practice, and legal framework of non-litigation dispute resolution methods.",
+          "lessons": [
+            {
+              "id": "l01-negotiation-strategy-and-tactics",
+              "title": "Negotiation Strategy and Tactics",
+              "summary": "Understand interest-based bargaining, BATNA, and psychological barriers to agreement."
+            },
+            {
+              "id": "l02-mediation-process-and-representation",
+              "title": "Mediation Process and Representation",
+              "summary": "Understand the stages of mediation, confidentiality rules, and the lawyer's role as advocate-advisor."
+            },
+            {
+              "id": "l03-arbitration-law-and-procedure",
+              "title": "Arbitration Law and Procedure",
+              "summary": "Understand the Federal Arbitration Act, arbitrability, standard of review, and vacatur grounds."
+            },
+            {
+              "id": "l04-dispute-system-design-and-policy",
+              "title": "Dispute System Design and Policy",
+              "summary": "Understand how organizations design multi-step processes and the policy debates over mandatory arbitration."
+            },
+            {
+              "id": "l05-international-arbitration-enforcement",
+              "title": "International Arbitration Enforcement",
+              "summary": "Understand the New York Convention, grounds for refusing enforcement, and anti-suit injunctions."
+            }
+          ]
+        },
+        {
+          "id": "m05-law-technology-and-digital-rights",
+          "title": "Law Technology and Digital Rights",
+          "summary": "Understand the legal challenges posed by data-driven technologies and emerging regulatory responses.",
+          "lessons": [
+            {
+              "id": "l01-data-protection-and-privacy-regimes",
+              "title": "Data Protection and Privacy Regimes",
+              "summary": "Understand GDPR, CCPA, sectoral U.S. laws, and the shift toward comprehensive privacy frameworks."
+            },
+            {
+              "id": "l02-cybersecurity-law-and-incident-response",
+              "title": "Cybersecurity Law and Incident Response",
+              "summary": "Understand breach notification duties, regulatory enforcement, and liability for inadequate security."
+            },
+            {
+              "id": "l03-artificial-intelligence-liability",
+              "title": "Artificial Intelligence Liability and Governance",
+              "summary": "Understand products liability, algorithmic discrimination, and emerging AI-specific regulations."
+            },
+            {
+              "id": "l04-platform-regulation-and-digital-markets",
+              "title": "Platform Regulation and Digital Markets",
+              "summary": "Understand Section 230, antitrust scrutiny of big tech, and content moderation dilemmas."
+            },
+            {
+              "id": "l05-emerging-technology-and-legal-frontiers",
+              "title": "Emerging Technology and Legal Frontiers",
+              "summary": "Understand legal issues in blockchain, biometrics, quantum computing, and neurotechnology."
+            }
+          ]
+        },
+        {
+          "id": "m06-specialized-regulatory-practice",
+          "title": "Specialized Regulatory Practice",
+          "summary": "Understand the statutory schemes and policy debates in three heavily regulated sectors.",
+          "lessons": [
+            {
+              "id": "l01-health-care-law-and-policy",
+              "title": "Health Care Law and Policy",
+              "summary": "Understand Medicare, Medicaid, the Affordable Care Act, and the regulation of providers and insurers."
+            },
+            {
+              "id": "l02-bioethics-law-and-human-rights",
+              "title": "Bioethics Law and Human Rights",
+              "summary": "Understand legal frameworks for reproductive rights, genetic editing, end-of-life decisions, and research ethics."
+            },
+            {
+              "id": "l03-environmental-law-and-climate-policy",
+              "title": "Environmental Law and Climate Policy",
+              "summary": "Understand the Clean Air Act, Clean Water Act, NEPA, and the turn toward climate mitigation and adaptation."
+            },
+            {
+              "id": "l04-energy-law-and-regulatory-transition",
+              "title": "Energy Law and Regulatory Transition",
+              "summary": "Understand FERC jurisdiction, electricity markets, renewable integration, and the shift from fossil fuels."
+            },
+            {
+              "id": "l05-financial-services-regulation-and-fintech",
+              "title": "Financial Services Regulation and Fintech",
+              "summary": "Understand bank chartering, consumer financial protection, and regulatory sandboxes for innovation."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -384,6 +384,207 @@
           "summary": "Learners will understand how to apply final edits and assess their own growth as a rhetorician."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Rhetoric & Writing at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-rhetorical-theory",
+          "title": "Advanced Rhetorical Theory",
+          "summary": "Learners will explore complex theoretical frameworks that move beyond basic persuasion into the construction of identity and social reality.",
+          "lessons": [
+            {
+              "id": "l01-aristotelian-topoi-for-invention",
+              "title": "Aristotelian Topoi for Invention",
+              "summary": "Learners will master the use of commonplaces to generate sophisticated arguments for any given subject."
+            },
+            {
+              "id": "l02-burkean-identification-and-consubstantiality",
+              "title": "Burkean Identification and Consubstantiality",
+              "summary": "Learners will understand how rhetors create shared identity with an audience rather than just seeking agreement."
+            },
+            {
+              "id": "l03-stasis-theory-for-conflict-resolution",
+              "title": "Stasis Theory for Conflict Resolution",
+              "summary": "Learners will apply a four-part framework to identify the exact point of disagreement in complex debates."
+            },
+            {
+              "id": "l04-feminist-and-cultural-rhetorics",
+              "title": "Feminist and Cultural Rhetorics",
+              "summary": "Learners will examine how marginalized groups use alternative rhetorical strategies to challenge dominant power structures."
+            },
+            {
+              "id": "l05-post-structuralism-and-language",
+              "title": "Post-Structuralism and Language",
+              "summary": "Learners will analyze how the instability of language affects the author's ability to convey fixed meanings."
+            }
+          ]
+        },
+        {
+          "id": "m02-technical-and-professional-communication",
+          "title": "Technical and Professional Communication",
+          "summary": "Learners will apply rhetorical principles to the specialized demands of workplace documentation and industry-specific writing.",
+          "lessons": [
+            {
+              "id": "l01-usability-testing-for-document-design",
+              "title": "Usability Testing for Document Design",
+              "summary": "Learners will learn to evaluate and improve the functional effectiveness of instructions and manuals."
+            },
+            {
+              "id": "l02-writing-complex-technical-manuals",
+              "title": "Writing Complex Technical Manuals",
+              "summary": "Learners will practice translating intricate mechanical or software processes into clear, actionable steps for users."
+            },
+            {
+              "id": "l03-ethical-dilemmas-in-professional-writing",
+              "title": "Ethical Dilemmas in Professional Writing",
+              "summary": "Learners will navigate the tension between corporate interests and the public's right to accurate information."
+            },
+            {
+              "id": "l04-grant-writing-and-proposal-development",
+              "title": "Grant Writing and Proposal Development",
+              "summary": "Learners will understand the persuasive structure required to secure funding for non-profit and research initiatives."
+            },
+            {
+              "id": "l05-intercultural-communication-in-global",
+              "title": "Intercultural Communication in Global Business",
+              "summary": "Learners will adapt their writing styles to meet the cultural expectations and norms of international partners."
+            }
+          ]
+        },
+        {
+          "id": "m03-rhetoric-of-science-and-technology",
+          "title": "Rhetoric of Science and Technology",
+          "summary": "Learners will investigate how scientific knowledge is constructed, debated, and communicated to both experts and the public.",
+          "lessons": [
+            {
+              "id": "l01-social-construction-of-scientific-facts",
+              "title": "Social Construction of Scientific Facts",
+              "summary": "Learners will analyze how scientific consensus is built through rhetorical negotiation within the research community."
+            },
+            {
+              "id": "l02-visualizing-data-for-expert-audiences",
+              "title": "Visualizing Data for Expert Audiences",
+              "summary": "Learners will explore the rhetorical choices involved in creating charts and graphs that support scientific claims."
+            },
+            {
+              "id": "l03-communicating-risk-and-uncertainty",
+              "title": "Communicating Risk and Uncertainty",
+              "summary": "Learners will develop strategies for discussing probability and potential hazards without causing undue panic or complacency."
+            },
+            {
+              "id": "l04-rhetoric-of-peer-review",
+              "title": "The Rhetoric of Peer Review",
+              "summary": "Learners will understand the gatekeeping function of academic review and how to respond to critical feedback."
+            },
+            {
+              "id": "l05-public-understanding-of-science",
+              "title": "Public Understanding of Science",
+              "summary": "Learners will learn to translate specialized scientific discoveries into narratives that resonate with lay audiences."
+            }
+          ]
+        },
+        {
+          "id": "m04-digital-and-multimodal-rhetoric",
+          "title": "Digital and Multimodal Rhetoric",
+          "summary": "Learners will analyze how digital platforms and non-textual media shape the way arguments are composed and received.",
+          "lessons": [
+            {
+              "id": "l01-affordances-of-digital-platforms",
+              "title": "Affordances of Digital Platforms",
+              "summary": "Learners will identify how the technical constraints and features of a platform influence rhetorical possibilities."
+            },
+            {
+              "id": "l02-algorithmic-rhetoric-and-filter-bubbles",
+              "title": "Algorithmic Rhetoric and Filter Bubbles",
+              "summary": "Learners will examine how automated curation affects the visibility and impact of persuasive messages."
+            },
+            {
+              "id": "l03-visual-rhetoric-in-web-design",
+              "title": "Visual Rhetoric in Web Design",
+              "summary": "Learners will apply principles of layout, color, and typography to enhance the credibility of digital content."
+            },
+            {
+              "id": "l04-remix-culture-and-intellectual-property",
+              "title": "Remix Culture and Intellectual Property",
+              "summary": "Learners will evaluate the ethics and legality of repurposing existing media to create new rhetorical works."
+            },
+            {
+              "id": "l05-sonic-rhetoric-and-audio-storytelling",
+              "title": "Sonic Rhetoric and Audio Storytelling",
+              "summary": "Learners will explore how sound, silence, and voice can be used to build emotional and logical arguments."
+            }
+          ]
+        },
+        {
+          "id": "m05-political-and-legal-rhetoric",
+          "title": "Political and Legal Rhetoric",
+          "summary": "Learners will study the specialized language of governance, law, and social movements to understand institutional persuasion.",
+          "lessons": [
+            {
+              "id": "l01-rhetoric-of-public-policy",
+              "title": "The Rhetoric of Public Policy",
+              "summary": "Learners will analyze how legislative language is crafted to build coalitions and address social problems."
+            },
+            {
+              "id": "l02-legal-reasoning-and-judicial-opinions",
+              "title": "Legal Reasoning and Judicial Opinions",
+              "summary": "Learners will examine how judges use precedent and logic to justify legal interpretations and rulings."
+            },
+            {
+              "id": "l03-campaign-rhetoric-and-political-branding",
+              "title": "Campaign Rhetoric and Political Branding",
+              "summary": "Learners will understand how candidates use symbols and slogans to construct a persuasive public persona."
+            },
+            {
+              "id": "l04-social-movement-rhetoric",
+              "title": "Social Movement Rhetoric",
+              "summary": "Learners will study the strategies used by activists to mobilize the public and demand institutional change."
+            },
+            {
+              "id": "l05-diplomatic-rhetoric-and-international",
+              "title": "Diplomatic Rhetoric and International Relations",
+              "summary": "Learners will explore the nuanced language used to negotiate treaties and manage global conflicts."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-research-and-archival-methods",
+          "title": "Advanced Research and Archival Methods",
+          "summary": "Learners will develop the skills necessary to conduct original primary research and contribute to the field of writing studies.",
+          "lessons": [
+            {
+              "id": "l01-primary-source-research-in-archives",
+              "title": "Primary Source Research in Archives",
+              "summary": "Learners will learn how to locate, handle, and interpret historical documents to build original arguments."
+            },
+            {
+              "id": "l02-qualitative-methods-for-writing-studies",
+              "title": "Qualitative Methods for Writing Studies",
+              "summary": "Learners will practice using interviews and observations to understand how people write in real-world contexts."
+            },
+            {
+              "id": "l03-quantitative-analysis-of-textual-data",
+              "title": "Quantitative Analysis of Textual Data",
+              "summary": "Learners will use basic statistical tools to identify patterns and trends across large bodies of text."
+            },
+            {
+              "id": "l04-mapping-rhetorical-ecologies",
+              "title": "Mapping Rhetorical Ecologies",
+              "summary": "Learners will track how arguments evolve and circulate through different media and social environments over time."
+            },
+            {
+              "id": "l05-senior-thesis-prospectus",
+              "title": "The Senior Thesis Prospectus",
+              "summary": "Learners will synthesize their knowledge to design a comprehensive plan for a major independent research project."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

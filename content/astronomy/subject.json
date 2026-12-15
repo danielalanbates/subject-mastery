@@ -389,6 +389,207 @@
           "summary": "Learners will understand what life needs and where it might exist, from Mars and the icy moons to exoplanets in habitable zones, how scientists look for signs of life and of technology, and why no life beyond Earth has yet been confirmed."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Astronomy at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-stellar-structure-and-atmospheres",
+          "title": "Stellar Structure and Atmospheres",
+          "summary": "Learners will master the physical principles governing hydrostatic equilibrium, energy transport, and radiative transfer inside stars and across their atmospheric layers.",
+          "lessons": [
+            {
+              "id": "l01-hydrostatic-equilibrium-and-pressure",
+              "title": "Hydrostatic Equilibrium and Pressure Gradients",
+              "summary": "Learners will understand how inward gravitational pull balances outward gas and radiation pressure to determine stellar internal density and pressure profiles."
+            },
+            {
+              "id": "l02-stellar-energy-sources-and-reaction-rates",
+              "title": "Stellar Energy Sources and Reaction Rates",
+              "summary": "Learners will explore quantum tunneling and temperature sensitivity in the proton-proton chain and carbon-nitrogen-oxygen nuclear fusion cycles."
+            },
+            {
+              "id": "l03-energy-transport-by-radiation-and-convection",
+              "title": "Energy Transport by Radiation and Convection",
+              "summary": "Learners will analyze how opacity and temperature gradients determine whether a star transports heat by interior radiation or convective churning."
+            },
+            {
+              "id": "l04-radiative-transfer-and-opacity",
+              "title": "Radiative Transfer and Opacity",
+              "summary": "Learners will examine how photons diffuse through stellar interiors and how continuum opacity shapes the observed light from stellar surfaces."
+            },
+            {
+              "id": "l05-stellar-atmospheres-and-line-formation",
+              "title": "Stellar Atmospheres and Line Formation",
+              "summary": "Learners will understand how thermal stratification, ionization balance, and Doppler effects shape absorption lines across different atmospheric depths."
+            }
+          ]
+        },
+        {
+          "id": "m02-physics-of-the-interstellar-medium",
+          "title": "Physics of the Interstellar Medium",
+          "summary": "Learners will examine the multiphase interstellar gas, interstellar dust extinction, thermal equilibrium, and the dynamics of cloud collapse.",
+          "lessons": [
+            {
+              "id": "l01-phases-of-the-interstellar-gas",
+              "title": "Phases of the Interstellar Gas",
+              "summary": "Learners will explore cold molecular, warm atomic, and hot ionized phases of interstellar gas maintained by galactic heating and cooling processes."
+            },
+            {
+              "id": "l02-dust-grain-physics-and-extinction",
+              "title": "Dust Grain Physics and Extinction",
+              "summary": "Learners will examine how microscopic interstellar dust grains scatter, absorb, and polarize starlight across optical and infrared wavelengths."
+            },
+            {
+              "id": "l03-photoionization-in-ionized-hydrogen-regions",
+              "title": "Photoionization in Ionized Hydrogen Regions",
+              "summary": "Learners will analyze how hot young stars produce surrounding zones of ionized hydrogen through a balance of photoionization and recombination."
+            },
+            {
+              "id": "l04-jeans-collapse-and-star-formation-physics",
+              "title": "Jeans Collapse and Star Formation Physics",
+              "summary": "Learners will understand how gravitational instability overcomes thermal gas pressure and magnetic fields to initiate cloud collapse."
+            },
+            {
+              "id": "l05-protostellar-disks-and-outflows",
+              "title": "Protostellar Disks and Outflows",
+              "summary": "Learners will examine how conservation of angular momentum generates accretion disks and drives collimated jets around forming young stars."
+            }
+          ]
+        },
+        {
+          "id": "m03-galactic-kinematics-and-dynamics",
+          "title": "Galactic Kinematics and Dynamics",
+          "summary": "Learners will explore galactic gravitational potentials, stellar orbits, spiral density waves, and the mechanics of galaxy interactions.",
+          "lessons": [
+            {
+              "id": "l01-gravitational-potentials-and-stellar-orbits",
+              "title": "Gravitational Potentials and Stellar Orbits",
+              "summary": "Learners will analyze how smooth distributed mass shapes stellar orbits in spherical, disk, and triaxial galactic potentials."
+            },
+            {
+              "id": "l02-galactic-rotation-and-mass-distribution",
+              "title": "Galactic Rotation and Mass Distribution",
+              "summary": "Learners will examine orbital velocity profiles and dispersion measurements to map visible matter and infer extended dark matter halos."
+            },
+            {
+              "id": "l03-spiral-density-wave-theory",
+              "title": "Spiral Density Wave Theory",
+              "summary": "Learners will evaluate how rotating compression waves sweep through interstellar gas to trigger ongoing star formation along spiral arms."
+            },
+            {
+              "id": "l04-stellar-dynamics-and-relaxation-times",
+              "title": "Stellar Dynamics and Relaxation Times",
+              "summary": "Learners will understand gravitational encounters, dynamical friction, and collisional relaxation times within dense stellar systems."
+            },
+            {
+              "id": "l05-galaxy-mergers-and-tidal-disruption",
+              "title": "Galaxy Mergers and Tidal Disruption",
+              "summary": "Learners will investigate how tidal gravitational forces strip stars, transform galaxy morphologies, and drive nuclear starbursts during collisions."
+            }
+          ]
+        },
+        {
+          "id": "m04-high-energy-astrophysics-and-accretion",
+          "title": "High Energy Astrophysics and Accretion",
+          "summary": "Learners will analyze high-energy physical processes around compact objects, including accretion disk mechanics, relativistic jets, and cosmic explosions.",
+          "lessons": [
+            {
+              "id": "l01-physics-of-accretion-disks",
+              "title": "Physics of Accretion Disks",
+              "summary": "Learners will evaluate how viscous friction transports angular momentum outward and converts gravitational energy into radiation within infalling gas disks."
+            },
+            {
+              "id": "l02-eddington-limit-and-accretion-rates",
+              "title": "The Eddington Limit and Accretion Rates",
+              "summary": "Learners will calculate maximum stable luminosities by balancing outward radiation pressure against inward gravity on accreting matter."
+            },
+            {
+              "id": "l03-relativistic-beams-and-particle-acceleration",
+              "title": "Relativistic Beams and Particle Acceleration",
+              "summary": "Learners will examine magnetic acceleration mechanisms and relativistic Doppler boosting in energetic particle jets ejected near black hole horizons."
+            },
+            {
+              "id": "l04-x-ray-binaries-and-ultraluminous-sources",
+              "title": "X-Ray Binaries and Ultraluminous Sources",
+              "summary": "Learners will analyze compact binary star systems to distinguish accreting stellar-mass black holes from strongly magnetized neutron stars."
+            },
+            {
+              "id": "l05-gamma-ray-bursts-and-hypernovae",
+              "title": "Gamma-Ray Bursts and Hypernovae",
+              "summary": "Learners will evaluate high-energy transient explosions resulting from colliding neutron stars and the collapse of rapidly spinning giant stars."
+            }
+          ]
+        },
+        {
+          "id": "m05-extragalactic-astronomy-and-active-galaxies",
+          "title": "Extragalactic Astronomy and Active Galaxies",
+          "summary": "Learners will investigate supermassive black hole growth, active galactic nuclei physics, galaxy cluster dynamics, and cosmic filamentary structures.",
+          "lessons": [
+            {
+              "id": "l01-unified-model-of-active-galactic-nuclei",
+              "title": "Unified Model of Active Galactic Nuclei",
+              "summary": "Learners will explore how viewing orientation relative to a central torus and accretion rate explain Seyfert galaxies, quasars, and blazars."
+            },
+            {
+              "id": "l02-black-hole-scaling-relations",
+              "title": "Black Hole Scaling Relations",
+              "summary": "Learners will analyze correlations between central supermassive black hole mass and host galaxy velocity dispersion to understand co-evolution."
+            },
+            {
+              "id": "l03-physics-of-the-intracluster-medium",
+              "title": "Physics of the Intracluster Medium",
+              "summary": "Learners will investigate diffuse high-temperature plasma in galaxy clusters emitting thermal X-rays through electron acceleration processes."
+            },
+            {
+              "id": "l04-cosmic-web-and-galaxy-evolution",
+              "title": "The Cosmic Web and Galaxy Evolution",
+              "summary": "Learners will trace how vast dark matter filaments channel cold gas streams to nurture galaxy growth across cosmic epoch history."
+            },
+            {
+              "id": "l05-high-redshift-galaxies-and-cosmic-dawn",
+              "title": "High-Redshift Galaxies and Cosmic Dawn",
+              "summary": "Learners will examine early galaxy build-up and the reionization of hydrogen as revealed by deep space infrared surveys as of the mid-2020s."
+            }
+          ]
+        },
+        {
+          "id": "m06-observational-astrophysics-and-modern",
+          "title": "Observational Astrophysics and Modern Cosmology",
+          "summary": "Learners will explore radiation processes, precision distance measurements, cosmic microwave background fluctuations, and advanced cosmological models.",
+          "lessons": [
+            {
+              "id": "l01-synchrotron-and-thermal-emission-mechanisms",
+              "title": "Synchrotron and Thermal Emission Mechanisms",
+              "summary": "Learners will differentiate relativistic synchrotron radiation, thermal bremsstrahlung, and inverse Compton scattering in astrophysical spectra."
+            },
+            {
+              "id": "l02-precision-distance-ladder-mechanics",
+              "title": "Precision Distance Ladder Mechanics",
+              "summary": "Learners will evaluate systematic uncertainties in distance indicators from Cepheid variables to white dwarf supernovae calibrated across space."
+            },
+            {
+              "id": "l03-cosmic-microwave-background-anisotropies",
+              "title": "Cosmic Microwave Background Anisotropies",
+              "summary": "Learners will examine temperature variations in primordial cosmic radiation to measure spatial curvature, baryon density, and dark energy."
+            },
+            {
+              "id": "l04-big-bang-nucleosynthesis-precision-tests",
+              "title": "Big Bang Nucleosynthesis Precision Tests",
+              "summary": "Learners will trace early universe nuclear reactions to compare light element abundances against predictions of primeval nuclear density."
+            },
+            {
+              "id": "l05-inflationary-cosmology-and-tension-questions",
+              "title": "Inflationary Cosmology and Tension Questions",
+              "summary": "Learners will evaluate inflationary universe models alongside measurements of the expansion rate that remain under active debate as of the mid-2020s."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

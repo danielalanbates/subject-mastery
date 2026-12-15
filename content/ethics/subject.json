@@ -389,6 +389,207 @@
           "summary": "Learners will understand how to perform a complete ethical analysis of a complex, contemporary moral dilemma."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Ethics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-metaethics-meaning-and-moral-ontology",
+          "title": "Metaethics: Meaning and Moral Ontology",
+          "summary": "Learners will examine the metaphysical status of moral properties and the semantic functions of moral language.",
+          "lessons": [
+            {
+              "id": "l01-non-cognitivism-and-emotivism",
+              "title": "Non-Cognitivism and Emotivism",
+              "summary": "Learners will understand how non-cognitivists argue that moral utterances express non-truth-apt attitudes rather than factual propositions."
+            },
+            {
+              "id": "l02-moral-error-theory-and-nihilism",
+              "title": "Moral Error Theory and Nihilism",
+              "summary": "Learners will evaluate the argument that moral claims assert objective facts, but systematically fail because objective values do not exist."
+            },
+            {
+              "id": "l03-cornell-realism-and-moral-naturalism",
+              "title": "Cornell Realism and Moral Naturalism",
+              "summary": "Learners will explore the view that moral properties are irreducible natural properties that play genuine explanatory roles in the physical world."
+            },
+            {
+              "id": "l04-robust-non-naturalist-realism",
+              "title": "Robust Non-Naturalist Realism",
+              "summary": "Learners will assess the position that moral facts are sui generis, non-physical realities irreducible to any natural science."
+            },
+            {
+              "id": "l05-quasi-realism-and-expressivism",
+              "title": "Quasi-Realism and Expressivism",
+              "summary": "Learners will examine how modern expressivists attempt to explain the realistic surface features of moral discourse without invoking metaphysical realism."
+            }
+          ]
+        },
+        {
+          "id": "m02-moral-epistemology-and-methodology",
+          "title": "Moral Epistemology and Methodology",
+          "summary": "Learners will analyze how moral beliefs are justified and whether moral knowledge can withstand skeptical and evolutionary challenges.",
+          "lessons": [
+            {
+              "id": "l01-wide-reflective-equilibrium",
+              "title": "Wide Reflective Equilibrium",
+              "summary": "Learners will understand the coherentist method of bringing considered judgments, moral principles, and background theories into mutual alignment."
+            },
+            {
+              "id": "l02-evolutionary-debunking-arguments",
+              "title": "Evolutionary Debunking Arguments",
+              "summary": "Learners will evaluate whether the evolutionary origin of our moral intuitions undermines our confidence in their objective truth."
+            },
+            {
+              "id": "l03-moral-disagreement-and-conciliationism",
+              "title": "Moral Disagreement and Conciliationism",
+              "summary": "Learners will investigate whether encountering an epistemic peer with conflicting fundamental moral commitments requires reducing confidence in one's own view."
+            },
+            {
+              "id": "l04-epistemology-of-moral-testimony",
+              "title": "Epistemology of Moral Testimony",
+              "summary": "Learners will examine whether an agent can acquire genuine moral understanding simply by accepting the authoritative word of others."
+            },
+            {
+              "id": "l05-moral-perception-and-intuitionism",
+              "title": "Moral Perception and Intuitionism",
+              "summary": "Learners will explore contemporary arguments for direct, non-inferential perceptual awareness of moral properties in practical situations."
+            }
+          ]
+        },
+        {
+          "id": "m03-moral-psychology-and-human-agency",
+          "title": "Moral Psychology and Human Agency",
+          "summary": "Learners will investigate the internal mechanisms of moral motivation, practical reason, and the grounds of blameworthiness.",
+          "lessons": [
+            {
+              "id": "l01-internalism-and-externalism-about-reasons",
+              "title": "Internalism and Externalism About Reasons",
+              "summary": "Learners will distinguish between the claim that moral reasons necessarily motivate rational agents and the claim that reasons exist independent of desire."
+            },
+            {
+              "id": "l02-humean-theory-of-motivation",
+              "title": "The Humean Theory of Motivation",
+              "summary": "Learners will assess the thesis that cognitive beliefs alone cannot prompt action without an accompanying desire."
+            },
+            {
+              "id": "l03-akrasia-and-weakness-of-will",
+              "title": "Akrasia and Weakness of Will",
+              "summary": "Learners will analyze philosophical accounts of how an agent can act against their own better judgment."
+            },
+            {
+              "id": "l04-reactive-attitudes-and-moral-responsibility",
+              "title": "Reactive Attitudes and Moral Responsibility",
+              "summary": "Learners will understand Peter Strawson's argument that accountability is grounded in human interpersonal feelings rather than metaphysical determinism."
+            },
+            {
+              "id": "l05-moral-luck-and-evaluative-vulnerability",
+              "title": "Moral Luck and Evaluative Vulnerability",
+              "summary": "Learners will explore how factors outside an agent's control influence moral standing and challenge our basic notions of responsibility."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-normative-frameworks",
+          "title": "Advanced Normative Frameworks",
+          "summary": "Learners will scrutinize high-level structural debates that challenge standard systematic theories of obligation and value.",
+          "lessons": [
+            {
+              "id": "l01-moral-particularism-and-holism",
+              "title": "Moral Particularism and Holism",
+              "summary": "Learners will evaluate Jonathan Dancy's thesis that practical reasons are context-sensitive and cannot be captured by universal moral rules."
+            },
+            {
+              "id": "l02-aggregation-problem",
+              "title": "The Aggregation Problem",
+              "summary": "Learners will examine the debate over whether numbers ought to count when distributing aid or saving lives among non-fungible persons."
+            },
+            {
+              "id": "l03-agent-relative-and-agent-neutral-reasons",
+              "title": "Agent-Relative and Agent-Neutral Reasons",
+              "summary": "Learners will investigate whether reasons for action depend fundamentally on who is acting or hold equally for all rational observers."
+            },
+            {
+              "id": "l04-supererogation-and-moral-saints",
+              "title": "Supererogation and Moral Saints",
+              "summary": "Learners will analyze actions that go beyond the call of duty and evaluate Susan Wolf's critique of ethical perfectionism."
+            },
+            {
+              "id": "l05-exemplarist-moral-theory",
+              "title": "Exemplarist Moral Theory",
+              "summary": "Learners will explore how grounding ethical concepts in direct admiration of concrete moral exemplars differs from rule-based and consequentialist frameworks."
+            }
+          ]
+        },
+        {
+          "id": "m05-feminist-ethics-and-social-critique",
+          "title": "Feminist Ethics and Social Critique",
+          "summary": "Learners will examine relational, situated, and non-ideal approaches to ethical theory that counter traditional abstract universalism.",
+          "lessons": [
+            {
+              "id": "l01-ethics-of-care",
+              "title": "The Ethics of Care",
+              "summary": "Learners will explore the critique of rights-based impartiality and the defense of responsiveness, empathy, and relationship maintenance."
+            },
+            {
+              "id": "l02-relational-autonomy-and-situated-agency",
+              "title": "Relational Autonomy and Situated Agency",
+              "summary": "Learners will analyze how personal agency is constituted and constrained by social embeddedness rather than radical self-sufficiency."
+            },
+            {
+              "id": "l03-epistemic-injustice-in-moral-life",
+              "title": "Epistemic Injustice in Moral Life",
+              "summary": "Learners will understand Miranda Fricker's concepts of testimonial and hermeneutical injustice as distinctive wrongs in ethical communication."
+            },
+            {
+              "id": "l04-non-ideal-theory-and-structural-power",
+              "title": "Non-Ideal Theory and Structural Power",
+              "summary": "Learners will examine Charles Mills's critique that idealizing ethical assumptions obscure real-world racial and gender domination."
+            },
+            {
+              "id": "l05-oppression-and-collective-responsibility",
+              "title": "Oppression and Collective Responsibility",
+              "summary": "Learners will evaluate Iris Marion Young's social connection model of moral responsibility for widespread structural harms."
+            }
+          ]
+        },
+        {
+          "id": "m06-ethics-of-war-and-political-violence",
+          "title": "Ethics of War and Political Violence",
+          "summary": "Learners will investigate normative constraints governing state force, defensive violence, and post-conflict remediation.",
+          "lessons": [
+            {
+              "id": "l01-classical-just-war-tradition",
+              "title": "Classical Just War Tradition",
+              "summary": "Learners will assess standard criteria for legitimate recourse to armed conflict, focusing on authority, just cause, and necessity."
+            },
+            {
+              "id": "l02-proportionality-and-noncombatant-immunity",
+              "title": "Proportionality and Noncombatant Immunity",
+              "summary": "Learners will examine the theoretical foundations and battlefield complexities of discriminating between legitimate targets and civilians."
+            },
+            {
+              "id": "l03-revisionist-just-war-theory",
+              "title": "Revisionist Just War Theory",
+              "summary": "Learners will evaluate Jeff McMahan's philosophical challenge to the traditional doctrine of the moral equality of combatants."
+            },
+            {
+              "id": "l04-political-resistance-and-uncivil",
+              "title": "Political Resistance and Uncivil Disobedience",
+              "summary": "Learners will analyze moral arguments justifying unlawful, covert, or confrontational opposition against oppressive state authority."
+            },
+            {
+              "id": "l05-transitional-justice-and-reparations",
+              "title": "Transitional Justice and Reparations",
+              "summary": "Learners will explore normative principles guiding retributive versus restorative justice following state violence and historical atrocities."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

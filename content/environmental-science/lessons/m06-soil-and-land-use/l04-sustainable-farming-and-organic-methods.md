@@ -19,4 +19,4 @@ Adopting these methods does involve trade-offs and challenges. Organic and regen
 - Integrated Pest Management provides a framework for sustainable control by combining monitoring, biological defenses, and targeted intervention.
 - Cover cropping and diverse crop rotations mimic natural ecosystems to build soil organic matter, fix nitrogen, and disrupt pest cycles.
 - Agroforestry integrates perennial trees into agricultural landscapes to improve nutrient cycling, reduce erosion, and enhance biodiversity.
-- While organic systems require intensive management and sometimes show lower initial yields, they offer superior resilience against droughts and environmental stress.
+- While organic systems require intensive management and sometimes show lower initial yields, they often show greater resilience against droughts and environmental stress.

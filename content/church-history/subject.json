@@ -419,6 +419,207 @@
           "summary": "Learners will understand, as of the mid-2020s, Orthodoxy's revival after communism, secularization in the West, the abuse crisis and how churches have responded to it, and the persecution of Christians in parts of the world today."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Church History at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-historiography-and-the-historians-craft",
+          "title": "Historiography and the Historian's Craft",
+          "summary": "Learners will examine the methods, philosophies, and critical tools used to interpret the history of the Christian church.",
+          "lessons": [
+            {
+              "id": "l01-task-of-the-church-historian",
+              "title": "The Task of the Church Historian",
+              "summary": "Students will understand the tension between objective historical analysis and the theological commitments of the researcher."
+            },
+            {
+              "id": "l02-primary-sources-and-critical-analysis",
+              "title": "Primary Sources and Critical Analysis",
+              "summary": "Learners will evaluate how to weigh conflicting evidence from ancient manuscripts, archaeology, and oral traditions."
+            },
+            {
+              "id": "l03-providence-and-social-history",
+              "title": "Providence and Social History",
+              "summary": "Students will compare traditional providential narratives with modern sociological and economic interpretations of church growth."
+            },
+            {
+              "id": "l04-problem-of-periodization",
+              "title": "The Problem of Periodization",
+              "summary": "Learners will analyze how the division of history into eras like 'Medieval' or 'Modern' shapes our understanding of continuity."
+            },
+            {
+              "id": "l05-decentering-the-european-narrative",
+              "title": "Decentering the European Narrative",
+              "summary": "Students will explore the methodological shift toward a polycentric view of global Christian history."
+            }
+          ]
+        },
+        {
+          "id": "m02-development-of-christian-doctrine",
+          "title": "The Development of Christian Doctrine",
+          "summary": "Learners will investigate the intellectual evolution of core Christian tenets through rigorous philosophical and linguistic analysis.",
+          "lessons": [
+            {
+              "id": "l01-lex-orandi-lex-credendi",
+              "title": "Lex Orandi Lex Credendi",
+              "summary": "Students will understand how the early church's patterns of worship influenced the formalization of its creeds."
+            },
+            {
+              "id": "l02-cappadocian-legacy-and-trinitarianism",
+              "title": "The Cappadocian Legacy and Trinitarianism",
+              "summary": "Learners will examine the specific Greek philosophical contributions to the doctrine of the Trinity in the fourth century CE."
+            },
+            {
+              "id": "l03-christology-in-the-syriac-tradition",
+              "title": "Christology in the Syriac Tradition",
+              "summary": "Students will analyze the unique linguistic and cultural expressions of Christ's nature in the Church of the East."
+            },
+            {
+              "id": "l04-grace-and-nature-in-western-thought",
+              "title": "Grace and Nature in Western Thought",
+              "summary": "Learners will trace the development of the theology of merit and justification from Augustine to the late Middle Ages."
+            },
+            {
+              "id": "l05-sacramental-system-and-scholasticism",
+              "title": "The Sacramental System and Scholasticism",
+              "summary": "Students will explore the logical frameworks used by medieval theologians to define the seven sacraments."
+            }
+          ]
+        },
+        {
+          "id": "m03-church-state-and-political-theology",
+          "title": "Church State and Political Theology",
+          "summary": "Learners will analyze the shifting relationship between ecclesiastical authority and civil power from the Roman Empire to the present.",
+          "lessons": [
+            {
+              "id": "l01-two-swords-and-christendom",
+              "title": "The Two Swords and Christendom",
+              "summary": "Students will understand the medieval theory of dual authority between the Papacy and the Holy Roman Empire."
+            },
+            {
+              "id": "l02-magisterial-reformation-and-state-churches",
+              "title": "Magisterial Reformation and State Churches",
+              "summary": "Learners will examine how Lutheran and Reformed traditions navigated the integration of church and local government."
+            },
+            {
+              "id": "l03-religious-liberty-and-the-radical-tradition",
+              "title": "Religious Liberty and the Radical Tradition",
+              "summary": "Students will evaluate the Anabaptist and Baptist arguments for the total separation of church and state."
+            },
+            {
+              "id": "l04-church-in-the-age-of-revolution",
+              "title": "The Church in the Age of Revolution",
+              "summary": "Learners will analyze how the French and American Revolutions forced churches to adapt to secularist and democratic ideals."
+            },
+            {
+              "id": "l05-political-witness-and-liberation-theology",
+              "title": "Political Witness and Liberation Theology",
+              "summary": "Students will explore twentieth-century movements that viewed the gospel as a mandate for social and structural change."
+            }
+          ]
+        },
+        {
+          "id": "m04-women-in-the-christian-tradition",
+          "title": "Women in the Christian Tradition",
+          "summary": "Learners will explore the roles, writings, and influence of women throughout church history, often overlooked in general surveys.",
+          "lessons": [
+            {
+              "id": "l01-deaconesses-and-martyrs-of-antiquity",
+              "title": "Deaconesses and Martyrs of Antiquity",
+              "summary": "Students will understand the specific leadership roles and public testimonies of women in the pre-Constantinian church."
+            },
+            {
+              "id": "l02-desert-mothers-and-medieval-mystics",
+              "title": "Desert Mothers and Medieval Mystics",
+              "summary": "Learners will examine the spiritual authority and literary output of figures like Julian of Norwich and Catherine of Siena."
+            },
+            {
+              "id": "l03-women-of-the-reformation-era",
+              "title": "Women of the Reformation Era",
+              "summary": "Students will analyze how the Reformation changed the status of women through the closure of convents and the rise of the parsonage."
+            },
+            {
+              "id": "l04-missionary-movement-and-leadership",
+              "title": "The Missionary Movement and Leadership",
+              "summary": "Learners will evaluate how the nineteenth-century missionary expansion provided new avenues for women's professional and spiritual leadership."
+            },
+            {
+              "id": "l05-modern-debates-on-womens-ordination",
+              "title": "Modern Debates on Women's Ordination",
+              "summary": "Students will explore the theological and biblical arguments used by various traditions to support or oppose the ordination of women."
+            }
+          ]
+        },
+        {
+          "id": "m05-eastern-orthodoxy-and-oriental-christianity",
+          "title": "Eastern Orthodoxy and Oriental Christianity",
+          "summary": "Learners will gain a deeper understanding of the liturgical, mystical, and historical distinctives of the Eastern churches.",
+          "lessons": [
+            {
+              "id": "l01-byzantine-synthesis-and-hesychasm",
+              "title": "The Byzantine Synthesis and Hesychasm",
+              "summary": "Students will understand the theology of the divine light and the practice of the Jesus Prayer in the fourteenth century CE."
+            },
+            {
+              "id": "l02-slavic-missions-and-russian-orthodoxy",
+              "title": "The Slavic Missions and Russian Orthodoxy",
+              "summary": "Learners will analyze the unique development of the 'Third Rome' theory and the role of the Tsar in the Russian church."
+            },
+            {
+              "id": "l03-coptic-and-ethiopian-traditions",
+              "title": "The Coptic and Ethiopian Traditions",
+              "summary": "Students will examine the ancient origins and survival of the non-Chalcedonian churches in North and East Africa."
+            },
+            {
+              "id": "l04-syriac-christianity-and-the-silk-road",
+              "title": "Syriac Christianity and the Silk Road",
+              "summary": "Learners will explore the missionary expansion of the Church of the East into Persia, India, and Tang Dynasty China."
+            },
+            {
+              "id": "l05-orthodoxy-in-the-contemporary-diaspora",
+              "title": "Orthodoxy in the Contemporary Diaspora",
+              "summary": "Students will understand the challenges of maintaining traditional ethnic identities within the globalized Western world."
+            }
+          ]
+        },
+        {
+          "id": "m06-christianity-and-the-intellectual-challenge",
+          "title": "Christianity and the Intellectual Challenge",
+          "summary": "Learners will examine how the church has responded to the philosophical and scientific shifts of the nineteenth through twenty-first centuries.",
+          "lessons": [
+            {
+              "id": "l01-rise-of-biblical-criticism",
+              "title": "The Rise of Biblical Criticism",
+              "summary": "Students will understand how the historical-critical method challenged traditional views of scripture in nineteenth-century Germany."
+            },
+            {
+              "id": "l02-neo-orthodoxy-and-the-crisis-of-modernity",
+              "title": "Neo-Orthodoxy and the Crisis of Modernity",
+              "summary": "Learners will analyze the theological reaction against liberalism following the devastation of the First World War."
+            },
+            {
+              "id": "l03-vatican-ii-and-catholic-modernity",
+              "title": "Vatican II and Catholic Modernity",
+              "summary": "Students will evaluate the internal reforms and the new openness to other faiths initiated by the Second Vatican Council."
+            },
+            {
+              "id": "l04-pentecostalism-as-a-global-phenomenon",
+              "title": "Pentecostalism as a Global Phenomenon",
+              "summary": "Learners will examine the sociological and theological reasons for the rapid growth of Spirit-filled movements in the Global South."
+            },
+            {
+              "id": "l05-church-in-the-mid-2020s",
+              "title": "The Church in the Mid-2020s",
+              "summary": "Students will analyze the transition from the papacy of Pope Francis to Leo the Fourteenth and the current state of global ecumenism."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

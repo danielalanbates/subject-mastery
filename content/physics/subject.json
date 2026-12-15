@@ -379,6 +379,207 @@
           "summary": "Understand how mass is converted to energy in stars and the origins of the universe."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Physics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-classical-mechanics-and-analytical-dynamics",
+          "title": "Classical Mechanics and Analytical Dynamics",
+          "summary": "Learners will master advanced classical mechanics through Lagrangian and Hamiltonian formulations using generalized coordinates and variational principles.",
+          "lessons": [
+            {
+              "id": "l01-principle-of-least-action",
+              "title": "The Principle of Least Action",
+              "summary": "Learners will understand how Hamilton's principle determines physical paths by minimizing action over time."
+            },
+            {
+              "id": "l02-generalized-coordinates-and-euler-lagrange",
+              "title": "Generalized Coordinates and Euler-Lagrange Equations",
+              "summary": "Learners will understand how to formulate equations of motion without constraint forces using generalized coordinates."
+            },
+            {
+              "id": "l03-symmetries-and-noethers-theorem",
+              "title": "Symmetries and Noether's Theorem",
+              "summary": "Learners will understand how continuous spatial and temporal symmetries correspond directly to conserved physical quantities."
+            },
+            {
+              "id": "l04-hamiltonian-mechanics-and-phase-space",
+              "title": "Hamiltonian Mechanics and Phase Space",
+              "summary": "Learners will understand how reformulating mechanics in terms of position and momentum coordinates maps trajectories in phase space."
+            },
+            {
+              "id": "l05-central-forces-and-orbital-precession",
+              "title": "Central Forces and Orbital Precession",
+              "summary": "Learners will understand how two-body central force problems reduce to one dimension and account for orbital precession."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-electrodynamics-and-vector-fields",
+          "title": "Advanced Electrodynamics and Vector Fields",
+          "summary": "Learners will analyze electrodynamics using field theory, vector potentials, gauge transformations, and electromagnetic radiation.",
+          "lessons": [
+            {
+              "id": "l01-boundary-value-problems-in-electrostatics",
+              "title": "Boundary Value Problems in Electrostatics",
+              "summary": "Learners will understand how to solve Poisson's and Laplace's equations using separation of variables and image charges."
+            },
+            {
+              "id": "l02-electric-and-magnetic-fields-in-matter",
+              "title": "Electric and Magnetic Fields in Matter",
+              "summary": "Learners will understand how macroscopic polarization and magnetization modify Maxwell's field equations inside material media."
+            },
+            {
+              "id": "l03-gauge-transformations-and-electromagnetic",
+              "title": "Gauge Transformations and Electromagnetic Potentials",
+              "summary": "Learners will understand how scalar and vector potentials simplify field calculations under Lorentz and Coulomb gauges."
+            },
+            {
+              "id": "l04-electromagnetic-waves-in-conductors",
+              "title": "Electromagnetic Waves in Conductors and Dielectrics",
+              "summary": "Learners will understand how electromagnetic waves attenuate, reflect, and disperse through different physical media."
+            },
+            {
+              "id": "l05-radiation-from-accelerating-charges",
+              "title": "Radiation from Accelerating Charges",
+              "summary": "Learners will understand how time-varying currents and accelerating point charges radiate energy as electromagnetic waves."
+            }
+          ]
+        },
+        {
+          "id": "m03-quantum-mechanics-and-formalism",
+          "title": "Quantum Mechanics and Formalism",
+          "summary": "Learners will explore the mathematical foundations of quantum mechanics using operator algebra, state vectors, and quantum spin.",
+          "lessons": [
+            {
+              "id": "l01-hilbert-space-and-state-vectors",
+              "title": "Hilbert Space and State Vectors",
+              "summary": "Learners will understand how physical states are represented as vectors in complex vector spaces using Dirac notation."
+            },
+            {
+              "id": "l02-quantum-operators-and-observables",
+              "title": "Quantum Operators and Observables",
+              "summary": "Learners will understand how physical observables are represented by Hermitian operators whose eigenvalues yield measurement outcomes."
+            },
+            {
+              "id": "l03-quantum-harmonic-oscillator",
+              "title": "The Quantum Harmonic Oscillator",
+              "summary": "Learners will understand how ladder operators simplify quantum harmonic oscillator energy spectra without differential equations."
+            },
+            {
+              "id": "l04-quantum-angular-momentum-and-spin",
+              "title": "Quantum Angular Momentum and Spin",
+              "summary": "Learners will understand how commutation relations govern intrinsic angular momentum and orbital quantum states."
+            },
+            {
+              "id": "l05-quantum-perturbation-theory",
+              "title": "Quantum Perturbation Theory",
+              "summary": "Learners will understand how time-independent perturbation theory approximates energy corrections in complex quantum systems."
+            }
+          ]
+        },
+        {
+          "id": "m04-statistical-mechanics-and-ensembles",
+          "title": "Statistical Mechanics and Ensembles",
+          "summary": "Learners will bridge microscopic particle dynamics and macroscopic thermodynamic properties using statistical ensemble theories.",
+          "lessons": [
+            {
+              "id": "l01-microstates-and-the-microcanonical-ensemble",
+              "title": "Microstates and the Microcanonical Ensemble",
+              "summary": "Learners will understand how counting isolated microstates leads to fundamental definitions of entropy and temperature."
+            },
+            {
+              "id": "l02-canonical-ensemble-and-partition-functions",
+              "title": "The Canonical Ensemble and Partition Functions",
+              "summary": "Learners will understand how thermal equilibrium with a heat bath is governed by Boltzmann factors and partition functions."
+            },
+            {
+              "id": "l03-quantum-statistics-of-bosons-and-fermions",
+              "title": "Quantum Statistics of Bosons and Fermions",
+              "summary": "Learners will understand how particle indistinguishability creates distinct statistical distributions for bosons and fermions."
+            },
+            {
+              "id": "l04-degenerate-fermi-gases-and-bose-condensates",
+              "title": "Degenerate Fermi Gases and Bose Condensates",
+              "summary": "Learners will understand how quantum statistics dictate electron behavior in metals and Bose-Einstein condensation at low temperatures."
+            },
+            {
+              "id": "l05-phase-transitions-and-order-parameters",
+              "title": "Phase Transitions and Order Parameters",
+              "summary": "Learners will understand how continuous phase transitions develop near critical points using mean field theory and order parameters."
+            }
+          ]
+        },
+        {
+          "id": "m05-solid-state-and-condensed-matter-physics",
+          "title": "Solid State and Condensed Matter Physics",
+          "summary": "Learners will analyze the structural, electronic, and thermal properties of crystalline solids and condensed quantum states.",
+          "lessons": [
+            {
+              "id": "l01-crystal-structures-and-reciprocal-lattices",
+              "title": "Crystal Structures and Reciprocal Lattices",
+              "summary": "Learners will understand how periodic spatial lattices map to reciprocal space for wave diffraction analysis."
+            },
+            {
+              "id": "l02-phonons-and-lattice-thermal-capacity",
+              "title": "Phonons and Lattice Thermal Capacity",
+              "summary": "Learners will understand how quantized lattice vibrations explain high and low temperature heat capacities in solids."
+            },
+            {
+              "id": "l03-electronic-band-structure-of-solids",
+              "title": "Electronic Band Structure of Solids",
+              "summary": "Learners will understand how periodic lattice potentials create energy band gaps that distinguish conductors, semiconductors, and insulators."
+            },
+            {
+              "id": "l04-semiconductor-dynamics-and-carrier-transport",
+              "title": "Semiconductor Dynamics and Carrier Transport",
+              "summary": "Learners will understand how thermal excitation and chemical doping govern electron and hole drift dynamics in semiconductors."
+            },
+            {
+              "id": "l05-cooper-pairing-and-superconductivity",
+              "title": "Cooper Pairing and Superconductivity",
+              "summary": "Learners will understand how electron pairing leads to zero resistance and magnetic field expulsion in superconducting materials."
+            }
+          ]
+        },
+        {
+          "id": "m06-relativistic-physics-and-quantum-fields",
+          "title": "Relativistic Physics and Quantum Fields",
+          "summary": "Learners will examine special relativistic electrodynamics, nuclear models, elementary particles, and general relativity concepts.",
+          "lessons": [
+            {
+              "id": "l01-four-vectors-and-relativistic-kinematics",
+              "title": "Four-Vectors and Relativistic Kinematics",
+              "summary": "Learners will understand how space and time combine into four-vectors that preserve invariant spacetime intervals across reference frames."
+            },
+            {
+              "id": "l02-relativistic-electrodynamics-and-field",
+              "title": "Relativistic Electrodynamics and Field Tensors",
+              "summary": "Learners will understand how electric and magnetic fields transform into each other under Lorentz boosts using tensor notation."
+            },
+            {
+              "id": "l03-nuclear-structure-and-radioactive-decay",
+              "title": "Nuclear Structure and Radioactive Decay",
+              "summary": "Learners will understand how liquid drop and shell models account for nuclear binding energies and decay rates."
+            },
+            {
+              "id": "l04-elementary-particles-and-the-standard-model",
+              "title": "Elementary Particles and the Standard Model",
+              "summary": "Learners will understand how quarks, leptons, and gauge bosons interact through fundamental forces in the Standard Model."
+            },
+            {
+              "id": "l05-spacetime-curvature-and-general-relativity",
+              "title": "Spacetime Curvature and General Relativity",
+              "summary": "Learners will understand how gravity is described as the curvature of spacetime caused by mass and energy distribution."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

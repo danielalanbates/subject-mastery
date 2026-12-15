@@ -404,6 +404,207 @@
           "summary": "Nuclear fission and fusion as sources of energy, mass converted to energy, and the uses and biological effects of radiation."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Chemistry at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-organic-mechanisms-and-synthesis",
+          "title": "Advanced Organic Mechanisms and Synthesis",
+          "summary": "Learners will master advanced organic reaction mechanisms, stereochemical control, pericyclic reactions, and modern synthetic strategies.",
+          "lessons": [
+            {
+              "id": "l01-conformational-analysis",
+              "title": "Conformational Analysis and Stereoelectronics",
+              "summary": "Learners will understand how spatial arrangement and orbital overlap dictate organic molecular stability and reactivity."
+            },
+            {
+              "id": "l02-reaction-mechanisms-and-polar-pathways",
+              "title": "Reaction Mechanisms and Polar Pathways",
+              "summary": "Learners will understand how nucleophiles, electrophiles, and reactive intermediates interact along multi-step polar reaction pathways."
+            },
+            {
+              "id": "l03-pericyclic-reactions-and-orbital-symmetry",
+              "title": "Pericyclic Reactions and Orbital Symmetry",
+              "summary": "Learners will understand how concerted reactions proceed through cyclic transition states governed by frontier molecular orbital theory."
+            },
+            {
+              "id": "l04-retrosynthetic-analysis-and-disconnections",
+              "title": "Retrosynthetic Analysis and Disconnections",
+              "summary": "Learners will understand how to systematically simplify complex target molecules into readily available starting materials."
+            },
+            {
+              "id": "l05-asymmetric-catalysis-and-enantioselectivity",
+              "title": "Asymmetric Catalysis and Enantioselectivity",
+              "summary": "Learners will understand how chiral catalysts induce single-enantiomer outcomes in modern organic transformations."
+            }
+          ]
+        },
+        {
+          "id": "m02-inorganic-and-coordination-chemistry",
+          "title": "Inorganic and Coordination Chemistry",
+          "summary": "Learners will explore the bonding, structure, electronic spectra, and reactivity of transition metal complexes and organometallic compounds.",
+          "lessons": [
+            {
+              "id": "l01-coordination-complexes-and-crystal-field",
+              "title": "Coordination Complexes and Crystal Field Theory",
+              "summary": "Learners will understand how transition metal ions interact with surrounding ligands to split d-orbital energy levels."
+            },
+            {
+              "id": "l02-ligand-field-and-electronic-spectroscopy",
+              "title": "Ligand Field and Electronic Spectroscopy",
+              "summary": "Learners will understand how molecular orbital theory explains electronic spectra and magnetic properties in coordination compounds."
+            },
+            {
+              "id": "l03-organometallic-chemistry-and-electron",
+              "title": "Organometallic Chemistry and Electron Counting",
+              "summary": "Learners will understand how metal-carbon bonding and electron counts govern organometallic structure and reactivity."
+            },
+            {
+              "id": "l04-homogeneous-catalytic-cycles",
+              "title": "Homogeneous Catalytic Cycles",
+              "summary": "Learners will understand how organometallic complexes mediate industrial chemical transformations through elementary reaction steps."
+            },
+            {
+              "id": "l05-bioinorganic-chemistry-and-metalloproteins",
+              "title": "Bioinorganic Chemistry and Metalloproteins",
+              "summary": "Learners will understand how metal centers facilitate electron transport, oxygen storage, and enzymatic catalysis in living systems."
+            }
+          ]
+        },
+        {
+          "id": "m03-quantum-chemistry-and-spectroscopy",
+          "title": "Quantum Chemistry and Spectroscopy",
+          "summary": "Learners will examine the quantum mechanical foundations of atomic structure, molecular bonding, and molecular spectroscopy.",
+          "lessons": [
+            {
+              "id": "l01-schr-dinger-equation-and-wavefunctions",
+              "title": "The Schrödinger Equation and Wavefunctions",
+              "summary": "Learners will understand how quantum mechanical wavefunctions describe physical state probabilities and energy quantization."
+            },
+            {
+              "id": "l02-simple-quantum-models-and-potential-wells",
+              "title": "Simple Quantum Models and Potential Wells",
+              "summary": "Learners will understand how ideal quantum models explain zero-point energy, quantum tunneling, and energy spacing."
+            },
+            {
+              "id": "l03-molecular-structure-and-approximation",
+              "title": "Molecular Structure and Approximation Methods",
+              "summary": "Learners will understand how approximate quantum methods describe electron-electron interactions in polyatomic molecules."
+            },
+            {
+              "id": "l04-rotational-and-vibrational-spectroscopy",
+              "title": "Rotational and Vibrational Spectroscopy",
+              "summary": "Learners will understand how molecules absorb microwave and infrared radiation to undergo rotational and vibrational transitions."
+            },
+            {
+              "id": "l05-electronic-transitions-and-photochemistry",
+              "title": "Electronic Transitions and Photochemistry",
+              "summary": "Learners will understand how electronic absorption leads to excited states, luminescence pathways, and photochemical reactions."
+            }
+          ]
+        },
+        {
+          "id": "m04-statistical-mechanics-and-chemical-dynamics",
+          "title": "Statistical Mechanics and Chemical Dynamics",
+          "summary": "Learners will connect microscopic quantum states to macroscopic thermodynamic properties and dynamic reaction rates.",
+          "lessons": [
+            {
+              "id": "l01-microstates-and-the-boltzmann-distribution",
+              "title": "Microstates and the Boltzmann Distribution",
+              "summary": "Learners will understand how energy state populations at thermal equilibrium depend on temperature and degeneracy."
+            },
+            {
+              "id": "l02-canonical-partition-function",
+              "title": "The Canonical Partition Function",
+              "summary": "Learners will understand how summation over microstates bridges quantum energy levels to macroscopic thermodynamic functions."
+            },
+            {
+              "id": "l03-non-ideal-systems-and-solution",
+              "title": "Non-Ideal Systems and Solution Thermodynamics",
+              "summary": "Learners will understand how intermolecular forces cause non-ideal behavior in real gases and chemical solutions."
+            },
+            {
+              "id": "l04-transition-state-theory-and-reaction",
+              "title": "Transition State Theory and Reaction Dynamics",
+              "summary": "Learners will understand how molecular collisions navigate potential energy surfaces to yield reaction rate constants."
+            },
+            {
+              "id": "l05-transport-processes-and-energy-transfer",
+              "title": "Transport Processes and Energy Transfer",
+              "summary": "Learners will understand how diffusion, viscosity, and thermal conductivity restore equilibrium in chemical systems."
+            }
+          ]
+        },
+        {
+          "id": "m05-instrumental-analysis-and-chemical",
+          "title": "Instrumental Analysis and Chemical Characterization",
+          "summary": "Learners will understand the theoretical principles and analytical applications of modern physical and chemical instrumentation.",
+          "lessons": [
+            {
+              "id": "l01-nuclear-magnetic-resonance-spectroscopy",
+              "title": "Nuclear Magnetic Resonance Spectroscopy",
+              "summary": "Learners will understand how nuclear spin precession in magnetic fields reveals detailed molecular connectivity."
+            },
+            {
+              "id": "l02-mass-spectrometry-and-ionization-methods",
+              "title": "Mass Spectrometry and Ionization Methods",
+              "summary": "Learners will understand how gas-phase ions are produced, fragmented, and separated by mass-to-charge ratio."
+            },
+            {
+              "id": "l03-analytical-chromatography-and-separations",
+              "title": "Analytical Chromatography and Separations",
+              "summary": "Learners will understand how physical partitioning between phases enables high-resolution separation of complex mixtures."
+            },
+            {
+              "id": "l04-electroanalytical-methods-and-potentiometry",
+              "title": "Electroanalytical Methods and Potentiometry",
+              "summary": "Learners will understand how electrochemical cell potentials and currents quantify analyte concentrations in solution."
+            },
+            {
+              "id": "l05-surface-characterization-and-interface",
+              "title": "Surface Characterization and Interface Analysis",
+              "summary": "Learners will understand how modern beam and spectroscopic techniques evaluate chemical properties at solid interfaces."
+            }
+          ]
+        },
+        {
+          "id": "m06-physical-biochemistry-and-chemical-biology",
+          "title": "Physical Biochemistry and Chemical Biology",
+          "summary": "Learners will analyze the chemical mechanisms, structural dynamics, and energetic principles driving biological systems.",
+          "lessons": [
+            {
+              "id": "l01-macromolecular-structure-and-folding",
+              "title": "Macromolecular Structure and Folding Energetics",
+              "summary": "Learners will understand how non-covalent interactions dictate protein folding pathways and conformational stability."
+            },
+            {
+              "id": "l02-advanced-enzyme-kinetics-and-catalysis",
+              "title": "Advanced Enzyme Kinetics and Catalysis",
+              "summary": "Learners will understand how steady-state and pre-steady-state kinetics reveal complex enzymatic reaction mechanisms."
+            },
+            {
+              "id": "l03-bioenergetics-and-metabolic-pathways",
+              "title": "Bioenergetics and Metabolic Pathways",
+              "summary": "Learners will understand how coupled reactions and phosphorylation drive metabolic energy transformation in cellular systems."
+            },
+            {
+              "id": "l04-chemical-nucleic-acid-biology",
+              "title": "Chemical Nucleic Acid Biology",
+              "summary": "Learners will understand how chemical modifications and synthetic oligonucleotides modulate nucleic acid structure and function."
+            },
+            {
+              "id": "l05-chemical-probes-and-molecular-imaging",
+              "title": "Chemical Probes and Molecular Imaging",
+              "summary": "Learners will understand how small-molecule probes interact with biological targets to monitor living systems."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

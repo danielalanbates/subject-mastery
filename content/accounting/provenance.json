@@ -462,5 +462,10 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview",
     "raw": "outline-raw-accounting-20261210-074649.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
   }
 }

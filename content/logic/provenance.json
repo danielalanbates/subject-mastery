@@ -498,6 +498,178 @@
       "revise": "skipped (review passed)",
       "seconds": 51,
       "words": 823
+    },
+    "logic/m10-causal-reasoning/l01-distinguishing-correlation-from-causation": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 130,
+      "words": 909
+    },
+    "logic/m10-causal-reasoning/l02-mills-methods-of-agreement-and-difference": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 45,
+      "words": 849
+    },
+    "logic/m10-causal-reasoning/l03-mills-method-of-concomitant-variations": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 45,
+      "words": 795
+    },
+    "logic/m10-causal-reasoning/l04-controlled-comparisons-and-experiments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 17,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 2491,
+      "words": 899
+    },
+    "logic/m10-causal-reasoning/l05-confounding-variables-and-common-causes": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 14,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 98,
+      "words": 815
+    },
+    "logic/m11-formal-systems-and-their-limits/l01-syntax-versus-semantics": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 21,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 1038
+    },
+    "logic/m11-formal-systems-and-their-limits/l02-consistency-and-soundness-of-systems": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 20,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 36,
+      "words": 829
+    },
+    "logic/m11-formal-systems-and-their-limits/l03-completeness-of-logical-systems": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 21,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 33,
+      "words": 872
+    },
+    "logic/m11-formal-systems-and-their-limits/l04-outline-of-g-dels-incompleteness": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 80,
+      "words": 781
+    },
+    "logic/m11-formal-systems-and-their-limits/l05-implications-of-logical-limits": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 35,
+      "words": 851
+    },
+    "logic/m12-evaluating-everyday-arguments/l01-reconstructing-real-world-arguments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 1017,
+      "words": 711
+    },
+    "logic/m12-evaluating-everyday-arguments/l02-mapping-argument-structure": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 56,
+      "words": 1056
+    },
+    "logic/m12-evaluating-everyday-arguments/l03-evaluating-public-policy-debates": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 31,
+      "words": 712
+    },
+    "logic/m12-evaluating-everyday-arguments/l04-spotting-fallacies-in-the-wild": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 28,
+      "words": 778
+    },
+    "logic/m12-evaluating-everyday-arguments/l05-constructing-rigorous-counterarguments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 18,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 30,
+      "words": 793
     }
   },
   "outline": {
@@ -505,5 +677,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.5-flash",
     "raw": "outline-raw-logic-20261210-074033.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

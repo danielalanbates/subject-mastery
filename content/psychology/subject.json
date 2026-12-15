@@ -429,6 +429,207 @@
           "summary": "Learners will understand how researchers test treatments, the roles of placebo and common factors, and which therapies have the strongest evidence."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Psychology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-research-methods-and-psychometrics",
+          "title": "Advanced Research Methods and Psychometrics",
+          "summary": "Learners will master the statistical logic and measurement principles required to evaluate the strength and validity of psychological claims.",
+          "lessons": [
+            {
+              "id": "l01-logic-of-inference",
+              "title": "The Logic of Inference",
+              "summary": "Understand the relationship between p-values, effect sizes, and statistical power in determining the strength of evidence."
+            },
+            {
+              "id": "l02-principles-of-psychological-measurement",
+              "title": "Principles of Psychological Measurement",
+              "summary": "Explore how psychologists quantify abstract constructs like intelligence or personality through reliability and latent variable modeling."
+            },
+            {
+              "id": "l03-factorial-designs-and-interactions",
+              "title": "Factorial Designs and Interactions",
+              "summary": "Learn how researchers study multiple independent variables simultaneously to discover how different factors influence one another."
+            },
+            {
+              "id": "l04-open-science-movement",
+              "title": "The Open Science Movement",
+              "summary": "Examine how preregistration and data sharing address the replication crisis to improve the transparency of the field."
+            },
+            {
+              "id": "l05-ethical-challenges-in-modern-research",
+              "title": "Ethical Challenges in Modern Research",
+              "summary": "Analyze contemporary ethical dilemmas involving big data, digital privacy, and the protection of vulnerable populations."
+            }
+          ]
+        },
+        {
+          "id": "m02-cognitive-neuroscience",
+          "title": "Cognitive Neuroscience",
+          "summary": "Learners will explore the biological mechanisms underlying complex mental processes using evidence from brain imaging and lesion studies.",
+          "lessons": [
+            {
+              "id": "l01-methods-of-brain-imaging",
+              "title": "Methods of Brain Imaging",
+              "summary": "Understand how fMRI and EEG measure neural activity and the specific strengths and limitations of each technique."
+            },
+            {
+              "id": "l02-neural-basis-of-attention",
+              "title": "The Neural Basis of Attention",
+              "summary": "Examine how the brain filters information through selective processing in the parietal and frontal lobes."
+            },
+            {
+              "id": "l03-memory-systems-and-the-hippocampus",
+              "title": "Memory Systems and the Hippocampus",
+              "summary": "Explore the mechanisms of encoding and consolidation that occur deep within the temporal lobes."
+            },
+            {
+              "id": "l04-executive-function-and-cognitive-control",
+              "title": "Executive Function and Cognitive Control",
+              "summary": "Understand how the prefrontal cortex manages planning, inhibition, and the switching of mental tasks."
+            },
+            {
+              "id": "l05-neural-plasticity-and-recovery",
+              "title": "Neural Plasticity and Recovery",
+              "summary": "Analyze how the brain reorganizes itself following injury, as seen in the updated historical account of Phineas Gage."
+            }
+          ]
+        },
+        {
+          "id": "m03-social-cognition-and-intergroup-relations",
+          "title": "Social Cognition and Intergroup Relations",
+          "summary": "Learners will investigate how individuals perceive, influence, and relate to others through the lens of modern social science.",
+          "lessons": [
+            {
+              "id": "l01-dual-process-models",
+              "title": "Dual Process Models",
+              "summary": "Distinguish between automatic and controlled social processing and the evidence for how they interact."
+            },
+            {
+              "id": "l02-social-neuroscience-of-empathy",
+              "title": "The Social Neuroscience of Empathy",
+              "summary": "Examine the neural circuits involved in understanding others' emotions and the factors that modulate these responses."
+            },
+            {
+              "id": "l03-implicit-bias-and-its-measurement",
+              "title": "Implicit Bias and Its Measurement",
+              "summary": "Evaluate the evidence regarding unconscious associations and the current scientific debate over their predictive validity."
+            },
+            {
+              "id": "l04-social-identity-and-conflict",
+              "title": "Social Identity and Conflict",
+              "summary": "Understand how group membership shapes behavior and the realistic conditions that lead to intergroup competition."
+            },
+            {
+              "id": "l05-evidence-for-prejudice-reduction",
+              "title": "The Evidence for Prejudice Reduction",
+              "summary": "Analyze the contact hypothesis and other evidence-based interventions designed to improve intergroup relations."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-psychopathology",
+          "title": "Advanced Psychopathology",
+          "summary": "Learners will examine the complex biological and environmental origins of mental health conditions beyond basic diagnostic categories.",
+          "lessons": [
+            {
+              "id": "l01-research-domain-criteria-framework",
+              "title": "The Research Domain Criteria Framework",
+              "summary": "Understand the mid-2020s shift toward studying mental illness through functional dimensions rather than traditional symptoms."
+            },
+            {
+              "id": "l02-genetics-of-mental-illness",
+              "title": "The Genetics of Mental Illness",
+              "summary": "Explore how polygenic risk and gene-environment interactions contribute to the development of psychological disorders."
+            },
+            {
+              "id": "l03-neurobiology-of-mood-disorders",
+              "title": "Neurobiology of Mood Disorders",
+              "summary": "Examine the specific brain circuits and neurotransmitter systems implicated in depression and bipolar disorder."
+            },
+            {
+              "id": "l04-cognitive-models-of-anxiety",
+              "title": "Cognitive Models of Anxiety",
+              "summary": "Analyze how biased information processing and threat detection mechanisms maintain anxiety disorders."
+            },
+            {
+              "id": "l05-developmental-origins-of-psychopathology",
+              "title": "Developmental Origins of Psychopathology",
+              "summary": "Understand how early life stress and attachment patterns influence the long-term risk for mental health challenges."
+            }
+          ]
+        },
+        {
+          "id": "m05-industrial-and-organizational-psychology",
+          "title": "Industrial and Organizational Psychology",
+          "summary": "Learners will apply psychological principles to the workplace to improve employee well-being and organizational effectiveness.",
+          "lessons": [
+            {
+              "id": "l01-evidence-based-personnel-selection",
+              "title": "Evidence Based Personnel Selection",
+              "summary": "Learn how job analysis and validated assessments predict employee performance more accurately than unstructured interviews."
+            },
+            {
+              "id": "l02-work-motivation-and-engagement",
+              "title": "Work Motivation and Engagement",
+              "summary": "Evaluate theories of intrinsic and extrinsic motivation and their impact on job satisfaction and burnout."
+            },
+            {
+              "id": "l03-leadership-and-group-dynamics",
+              "title": "Leadership and Group Dynamics",
+              "summary": "Examine the evidence for different leadership styles and how team composition affects organizational outcomes."
+            },
+            {
+              "id": "l04-organizational-culture-and-change",
+              "title": "Organizational Culture and Change",
+              "summary": "Understand how systemic values and norms influence individual behavior and the challenges of institutional transition."
+            },
+            {
+              "id": "l05-occupational-health-and-well-being",
+              "title": "Occupational Health and Well Being",
+              "summary": "Analyze the psychological impact of work-life balance, stress management, and safety protocols in the modern workplace."
+            }
+          ]
+        },
+        {
+          "id": "m06-history-and-philosophy-of-psychology",
+          "title": "History and Philosophy of Psychology",
+          "summary": "Learners will synthesize the field's development and address the philosophical questions that shape modern psychological science.",
+          "lessons": [
+            {
+              "id": "l01-evolution-of-psychological-thought",
+              "title": "The Evolution of Psychological Thought",
+              "summary": "Trace the transition of psychology from philosophical inquiry to an empirical, evidence-based science."
+            },
+            {
+              "id": "l02-behaviorist-revolution-and-beyond",
+              "title": "The Behaviorist Revolution and Beyond",
+              "summary": "Analyze the rise of radical behaviorism and the subsequent evidence that led to its decline."
+            },
+            {
+              "id": "l03-cognitive-revolution",
+              "title": "The Cognitive Revolution",
+              "summary": "Understand how the computer metaphor for the mind reshaped research priorities in the mid-twentieth century."
+            },
+            {
+              "id": "l04-cultural-psychology-and-global-diversity",
+              "title": "Cultural Psychology and Global Diversity",
+              "summary": "Examine the limitations of research conducted primarily in Western societies and the importance of cultural context."
+            },
+            {
+              "id": "l05-future-of-psychological-science",
+              "title": "The Future of Psychological Science",
+              "summary": "Explore how big data, artificial intelligence, and integrative biology are shaping the field in the mid-2020s."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -389,6 +389,408 @@
           "summary": "Reflect on the remaining mysteries of the deep Earth and the role of geology in a sustainable future."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Geology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-structural-geology",
+          "title": "Advanced Structural Geology",
+          "summary": "Learners will master the geometric analysis of deformed rocks, stress fields, and the kinematic history of mountain belts.",
+          "lessons": [
+            {
+              "id": "l01-stress-and-strain-in-rocks",
+              "title": "Stress and Strain in Rocks",
+              "summary": "Understand how compressive, tensional, and shear forces permanently alter rock geometry through elastic and plastic deformation."
+            },
+            {
+              "id": "l02-measuring-folds-and-fractures",
+              "title": "Measuring Folds and Fractures",
+              "summary": "Learn how geologists use strike, dip, and stereonets to quantify the orientation of folded layers and brittle faults."
+            },
+            {
+              "id": "l03-brittle-fault-mechanics",
+              "title": "Brittle Fault Mechanics",
+              "summary": "Explore normal, reverse, and strike-slip faults, tracking how frictional sliding accommodates crustal extension and shortening."
+            },
+            {
+              "id": "l04-ductile-shear-zones",
+              "title": "Ductile Shear Zones",
+              "summary": "Examine mylonites and microscopic crystal fabrics to reconstruct deep crustal flow under extreme temperatures and pressures."
+            },
+            {
+              "id": "l05-kinematic-analysis-of-orogeny",
+              "title": "Kinematic Analysis of Orogeny",
+              "summary": "Synthesize structural data to unravel the step-by-step tectonic history of ancient mountain-building events."
+            }
+          ]
+        },
+        {
+          "id": "m02-petrology-and-magmatic-systems",
+          "title": "Petrology and Magmatic Systems",
+          "summary": "Learners will decode the chemical evolution of melts and the metamorphic recrystallization of the deep crust.",
+          "lessons": [
+            {
+              "id": "l01-phase-diagrams-and-melting",
+              "title": "Phase Diagrams and Melting",
+              "summary": "Master binary and ternary phase diagrams to predict mineral crystallization sequences from cooling silicate liquids."
+            },
+            {
+              "id": "l02-trace-element-geochemistry",
+              "title": "Trace Element Geochemistry",
+              "summary": "Discover how rare trace elements and radioactive isotopes act as chemical fingerprint tracers for petrogenesis."
+            },
+            {
+              "id": "l03-magmatic-differentiation-processes",
+              "title": "Magmatic Differentiation Processes",
+              "summary": "Explore fractional crystallization, magma mixing, and crustal assimilation as drivers of chemical diversity in lavas."
+            },
+            {
+              "id": "l04-advanced-metamorphic-facies",
+              "title": "Advanced Metamorphic Facies",
+              "summary": "Connect specific mineral assemblages like blueschist and eclogite to precise pressure and temperature stability fields."
+            },
+            {
+              "id": "l05-metasomatism-and-fluid-flow",
+              "title": "Metasomatism and Fluid Flow",
+              "summary": "Understand how hot hydrothermal fluids alter mineral chemistry and deposit economic ore veins in the crust."
+            }
+          ]
+        },
+        {
+          "id": "m03-stratigraphy-and-basin-analysis",
+          "title": "Stratigraphy and Basin Analysis",
+          "summary": "Learners will reconstruct ancient geography and sea-level fluctuations by analyzing sedimentary strata and basin architectures.",
+          "lessons": [
+            {
+              "id": "l01-lithostratigraphy-and-correlation",
+              "title": "Lithostratigraphy and Correlation",
+              "summary": "Learn how physical rock units and marker beds are mapped and correlated across vast geographic distances."
+            },
+            {
+              "id": "l02-sequence-stratigraphy-principles",
+              "title": "Sequence Stratigraphy Principles",
+              "summary": "Examine how global sea-level changes and sediment supply create unconformity-bounded packages of strata."
+            },
+            {
+              "id": "l03-biostratigraphic-zonations",
+              "title": "Biostratigraphic Zonations",
+              "summary": "Use microfossils and evolutionary index species to achieve high-resolution relative dating of sedimentary sequences."
+            },
+            {
+              "id": "l04-tectonic-basin-genesis",
+              "title": "Tectonic Basin Genesis",
+              "summary": "Connect rift basins, foreland basins, and strike-slip pull-aparts to their underlying plate tectonic settings."
+            },
+            {
+              "id": "l05-paleogeographic-reconstruction",
+              "title": "Paleogeographic Reconstruction",
+              "summary": "Synthesize sedimentary facies maps to visualize ancient coastlines, deserts, and deep-water marine realms."
+            }
+          ]
+        },
+        {
+          "id": "m04-geophysics-and-earth-imaging",
+          "title": "Geophysics and Earth Imaging",
+          "summary": "Learners will investigate Earth's interior and crustal architecture using gravitational, magnetic, seismic, and electrical remote sensing.",
+          "lessons": [
+            {
+              "id": "l01-seismic-wave-tomography",
+              "title": "Seismic Wave Tomography",
+              "summary": "Discover how earthquake wave velocities reveal three-dimensional thermal and compositional anomalies in the mantle."
+            },
+            {
+              "id": "l02-gravity-anomalies-and-isostasy",
+              "title": "Gravity Anomalies and Isostasy",
+              "summary": "Measure subtle variations in the gravitational field to determine crustal thickness and mantle buoyancy."
+            },
+            {
+              "id": "l03-paleomagnetism-and-polar-wandering",
+              "title": "Paleomagnetism and Polar Wandering",
+              "summary": "Extract fossil magnetic directions from rocks to track the ancient drifting paths of continental masses."
+            },
+            {
+              "id": "l04-electrical-and-electromagnetic-methods",
+              "title": "Electrical and Electromagnetic Methods",
+              "summary": "Use subsurface conductivity contrasts to locate fluids, ore bodies, and major crustal fault zones."
+            },
+            {
+              "id": "l05-integrated-crustal-geophysics",
+              "title": "Integrated Crustal Geophysics",
+              "summary": "Combine seismic reflection profiles and potential field data to model the subsurface structure of a continent."
+            }
+          ]
+        },
+        {
+          "id": "m05-geochemistry-and-isotope-geology",
+          "title": "Geochemistry and Isotope Geology",
+          "summary": "Learners will apply chemical principles to date planetary materials and trace the evolution of Earth's fluid envelopes.",
+          "lessons": [
+            {
+              "id": "l01-advanced-radiometric-dating",
+              "title": "Advanced Radiometric Dating",
+              "summary": "Master U-Pb, Ar-Ar, and Sm-Nd isotopic systems to determine the precise crystallization and cooling ages of rocks."
+            },
+            {
+              "id": "l02-stable-isotope-fractionation",
+              "title": "Stable Isotope Fractionation",
+              "summary": "Use ratios of light isotopes like oxygen and carbon to reconstruct ancient paleotemperatures and biological activity."
+            },
+            {
+              "id": "l03-radiogenic-mantle-geochemistry",
+              "title": "Radiogenic Mantle Geochemistry",
+              "summary": "Examine isotopic reservoirs in the mantle to track chemical recycling of crustal plates through subduction zones."
+            },
+            {
+              "id": "l04-evolution-of-the-atmosphere",
+              "title": "Evolution of the Atmosphere",
+              "summary": "Trace the geochemical proxy records for the rise of atmospheric oxygen and the oxidation history of Earth's surface."
+            },
+            {
+              "id": "l05-marine-carbonate-geochemistry",
+              "title": "Marine Carbonate Geochemistry",
+              "summary": "Analyze trace metals and isotopic shifts in shells to document past ocean acidification and climate swings."
+            }
+          ]
+        },
+        {
+          "id": "m06-tectonics-and-geodynamic-evolution",
+          "title": "Tectonics and Geodynamic Evolution",
+          "summary": "Learners will synthesize global datasets to understand the physical driving forces and long-term thermal history of plate tectonics.",
+          "lessons": [
+            {
+              "id": "l01-mantle-convection-dynamics",
+              "title": "Mantle Convection Dynamics",
+              "summary": "Explore whole-mantle versus layered convection models and the fluid dynamics driving convective currents."
+            },
+            {
+              "id": "l02-subduction-zone-geodynamics",
+              "title": "Subduction Zone Geodynamics",
+              "summary": "Investigate slab pull, trench suction, and dehydration reactions that dictate the angle and speed of descending slabs."
+            },
+            {
+              "id": "l03-continental-collision-mechanics",
+              "title": "Continental Collision Mechanics",
+              "summary": "Analyze the rheology, crustal thickening, and plateau formation that occur when two continents collide head-on."
+            },
+            {
+              "id": "l04-supercontinent-cycles",
+              "title": "Supercontinent Cycles",
+              "summary": "Trace the assembly and breakup of historical supercontinents like Rodinia and Pangea through deep geologic time."
+            },
+            {
+              "id": "l05-planetary-tectonics-comparison",
+              "title": "Planetary Tectonics Comparison",
+              "summary": "Contrast Earth's mobile-lid tectonics with the stagnant-lid regimes of Venus, Mars, and icy outer moons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Geology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-quantitative-methods-in-geoscience",
+          "title": "Quantitative Methods in Geoscience",
+          "summary": "Learners will understand how modern geologists design studies, handle data and uncertainty, and use computational and spatial tools to test hypotheses.",
+          "lessons": [
+            {
+              "id": "l01-designing-geoscience-research-questions",
+              "title": "Designing Geoscience Research Questions",
+              "summary": "Learners will understand how to turn an open geologic puzzle into a testable hypothesis with clear evidence requirements."
+            },
+            {
+              "id": "l02-uncertainty-and-error-in-measurements",
+              "title": "Uncertainty and Error in Measurements",
+              "summary": "Learners will understand how analytical precision, accuracy and sampling bias shape the confidence of geologic conclusions."
+            },
+            {
+              "id": "l03-statistics-for-geologic-data",
+              "title": "Statistics for Geologic Data",
+              "summary": "Learners will understand how distributions, sampling and significance tests help reveal real patterns in messy rock and field data."
+            },
+            {
+              "id": "l04-geographic-information-systems",
+              "title": "Geographic Information Systems for Geologists",
+              "summary": "Learners will understand how layered spatial data, remote sensing and digital maps are combined to interpret regional geology."
+            },
+            {
+              "id": "l05-numerical-modeling-and-inversion",
+              "title": "Numerical Modeling and Inversion",
+              "summary": "Learners will understand how forward models and inverse problems let geologists infer hidden Earth properties from limited observations."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-field-and-analytical-techniques",
+          "title": "Advanced Field and Analytical Techniques",
+          "summary": "Learners will understand how geologists collect samples in the field and probe them with modern instruments to extract chemical, structural and age information.",
+          "lessons": [
+            {
+              "id": "l01-planning-fieldwork-and-sampling-strategy",
+              "title": "Planning Fieldwork and Sampling Strategy",
+              "summary": "Learners will understand how to plan field campaigns, choose sampling schemes and document observations so data remain defensible."
+            },
+            {
+              "id": "l02-microscopy-and-petrographic-thin-sections",
+              "title": "Microscopy and Petrographic Thin Sections",
+              "summary": "Learners will understand how light passing through thin slices of rock reveals mineral identity, texture and reaction history."
+            },
+            {
+              "id": "l03-electron-beam-and-x-ray-analysis",
+              "title": "Electron Beam and X-ray Analysis",
+              "summary": "Learners will understand how electron microprobes and X-ray methods map mineral composition and structure at tiny scales."
+            },
+            {
+              "id": "l04-mass-spectrometry-and-microanalysis",
+              "title": "Mass Spectrometry and Microanalysis",
+              "summary": "Learners will understand how mass spectrometers measure isotopes and trace elements in single grains to date and trace geologic processes."
+            },
+            {
+              "id": "l05-integrating-multiple-lines-of-evidence",
+              "title": "Integrating Multiple Lines of Evidence",
+              "summary": "Learners will understand how field, textural, chemical and age data are combined into a single robust interpretation."
+            }
+          ]
+        },
+        {
+          "id": "m03-crustal-evolution-and-orogenic-belts",
+          "title": "Crustal Evolution and Orogenic Belts",
+          "summary": "Learners will understand how continental crust forms, thickens and is reworked through mountain building over billions of years.",
+          "lessons": [
+            {
+              "id": "l01-origin-of-the-earliest-continents",
+              "title": "Origin of the Earliest Continents",
+              "summary": "Learners will understand the evidence and debates over how the first stable continental crust formed in the Archean."
+            },
+            {
+              "id": "l02-cratons-and-their-deep-keels",
+              "title": "Cratons and Their Deep Keels",
+              "summary": "Learners will understand why ancient continental cores are thick, cold and long-lived, and how they resist destruction."
+            },
+            {
+              "id": "l03-arc-magmatism-and-crustal-growth",
+              "title": "Arc Magmatism and Crustal Growth",
+              "summary": "Learners will understand how volcanic arcs add new material to continents and why their growth rate is still debated."
+            },
+            {
+              "id": "l04-metamorphic-pressure-temperature-time-paths",
+              "title": "Metamorphic Pressure-Temperature-Time Paths",
+              "summary": "Learners will understand how mineral assemblages record the burial and exhumation journeys of rocks during orogeny."
+            },
+            {
+              "id": "l05-collapse-and-recycling-of-mountain-belts",
+              "title": "Collapse and Recycling of Mountain Belts",
+              "summary": "Learners will understand how extension, erosion and delamination dismantle orogens and return crust to the mantle."
+            }
+          ]
+        },
+        {
+          "id": "m04-sedimentary-systems-and-earth-history",
+          "title": "Sedimentary Systems and Earth History",
+          "summary": "Learners will understand how sedimentary environments, chemistry and life combine to record changes in ancient climates, oceans and ecosystems.",
+          "lessons": [
+            {
+              "id": "l01-depositional-environments-and-facies-models",
+              "title": "Depositional Environments and Facies Models",
+              "summary": "Learners will understand how distinct sediment packages are matched to rivers, deltas, shelves and deep-sea settings."
+            },
+            {
+              "id": "l02-diagenesis-and-reservoir-quality",
+              "title": "Diagenesis and Reservoir Quality",
+              "summary": "Learners will understand how burial alters sediment, closing or opening pore space that controls fluid storage and flow."
+            },
+            {
+              "id": "l03-cyclostratigraphy-and-orbital-forcing",
+              "title": "Cyclostratigraphy and Orbital Forcing",
+              "summary": "Learners will understand how rhythmic layers record Earth's orbital cycles and refine the timing of past climate change."
+            },
+            {
+              "id": "l04-mass-extinctions-in-the-rock-record",
+              "title": "Mass Extinctions in the Rock Record",
+              "summary": "Learners will understand how evidence from the major extinction events is gathered and where causes remain contested."
+            },
+            {
+              "id": "l05-paleoclimate-proxies-and-reconstruction",
+              "title": "Paleoclimate Proxies and Reconstruction",
+              "summary": "Learners will understand how tree rings, ice, corals and sediments are calibrated to reconstruct past temperature and atmosphere."
+            }
+          ]
+        },
+        {
+          "id": "m05-earth-resources-and-fluid-systems",
+          "title": "Earth Resources and Fluid Systems",
+          "summary": "Learners will understand how geologic processes concentrate energy, metals and water, and how those resources are found and managed.",
+          "lessons": [
+            {
+              "id": "l01-hydrothermal-ore-deposit-formation",
+              "title": "Hydrothermal Ore Deposit Formation",
+              "summary": "Learners will understand how hot, metal-bearing fluids precipitate ore in veins, porphyries and seafloor vents."
+            },
+            {
+              "id": "l02-petroleum-systems-and-traps",
+              "title": "Petroleum Systems and Traps",
+              "summary": "Learners will understand how source rocks, migration, reservoirs and seals must align for oil and gas to accumulate."
+            },
+            {
+              "id": "l03-critical-minerals-and-energy-transition",
+              "title": "Critical Minerals and Energy Transition",
+              "summary": "Learners will understand where metals for batteries and renewables come from and the geologic limits on supply."
+            },
+            {
+              "id": "l04-contaminant-transport-in-groundwater",
+              "title": "Contaminant Transport in Groundwater",
+              "summary": "Learners will understand how pollutants move and degrade in aquifers and how plumes are tracked and remediated."
+            },
+            {
+              "id": "l05-carbon-storage-and-geothermal-energy",
+              "title": "Carbon Storage and Geothermal Energy",
+              "summary": "Learners will understand how underground reservoirs can store carbon dioxide or yield heat, and what risks remain uncertain."
+            }
+          ]
+        },
+        {
+          "id": "m06-geohazards-and-planetary-perspectives",
+          "title": "Geohazards and Planetary Perspectives",
+          "summary": "Learners will understand how modern geologists assess natural hazards, apply engineering geology and compare Earth with other rocky worlds.",
+          "lessons": [
+            {
+              "id": "l01-probabilistic-seismic-hazard-assessment",
+              "title": "Probabilistic Seismic Hazard Assessment",
+              "summary": "Learners will understand how fault histories and ground-motion models are combined into long-term earthquake risk estimates."
+            },
+            {
+              "id": "l02-landslides-and-slope-stability",
+              "title": "Landslides and Slope Stability",
+              "summary": "Learners will understand how material strength, water and triggers determine when and how slopes fail."
+            },
+            {
+              "id": "l03-engineering-geology-and-site-investigation",
+              "title": "Engineering Geology and Site Investigation",
+              "summary": "Learners will understand how drilling, testing and mapping assess ground conditions for dams, tunnels and buildings."
+            },
+            {
+              "id": "l04-sea-level-and-coastal-change",
+              "title": "Sea Level and Coastal Change",
+              "summary": "Learners will understand how ice melt, ocean expansion and land motion drive shoreline change and where projections remain uncertain."
+            },
+            {
+              "id": "l05-comparative-planetary-geology",
+              "title": "Comparative Planetary Geology",
+              "summary": "Learners will understand how surfaces of Mars, Venus, the Moon and icy moons reveal which geologic processes are universal or unique to Earth."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

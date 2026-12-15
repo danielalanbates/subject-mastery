@@ -384,6 +384,408 @@
           "summary": "Learners will look ahead to multivariable calculus, linear algebra, and advanced differential equations."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Calculus at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-multivariable-differential-calculus",
+          "title": "Multivariable Differential Calculus",
+          "summary": "Learners will understand how differential calculus extends to functions of several variables using gradients, partial derivatives, and linear approximations.",
+          "lessons": [
+            {
+              "id": "l01-limits-and-continuity-in-multiple-dimensions",
+              "title": "Limits and Continuity in Multiple Dimensions",
+              "summary": "Learners will understand how limits along multiple paths determine continuity for functions of several variables."
+            },
+            {
+              "id": "l02-partial-derivatives-and-tangent-planes",
+              "title": "Partial Derivatives and Tangent Planes",
+              "summary": "Learners will understand how partial derivatives measure directional rates of change and define tangent planes."
+            },
+            {
+              "id": "l03-total-differential-and-multivariable-chain",
+              "title": "The Total Differential and Multivariable Chain Rule",
+              "summary": "Learners will understand how linear approximations and composite functions behave in higher dimensions."
+            },
+            {
+              "id": "l04-directional-derivatives-and-gradient-vectors",
+              "title": "Directional Derivatives and Gradient Vectors",
+              "summary": "Learners will understand how the gradient vector indicates the direction and magnitude of steepest ascent."
+            },
+            {
+              "id": "l05-constrained-optimization-and-lagrange",
+              "title": "Constrained Optimization and Lagrange Multipliers",
+              "summary": "Learners will understand how to optimize functions subject to geometric constraints using level sets and gradients."
+            }
+          ]
+        },
+        {
+          "id": "m02-multivariable-integral-calculus",
+          "title": "Multivariable Integral Calculus",
+          "summary": "Learners will understand how integration extends to multiple dimensions through double integrals, triple integrals, and coordinate transformations.",
+          "lessons": [
+            {
+              "id": "l01-double-integrals-over-rectangular-regions",
+              "title": "Double Integrals over Rectangular Regions",
+              "summary": "Learners will understand how Fubini's theorem allows double integrals to be computed as iterated single-variable integrals."
+            },
+            {
+              "id": "l02-double-integrals-over-general-regions",
+              "title": "Double Integrals over General Regions",
+              "summary": "Learners will understand how to set up integration boundaries over non-rectangular planar domains."
+            },
+            {
+              "id": "l03-triple-integrals-in-rectangular-coordinates",
+              "title": "Triple Integrals in Rectangular Coordinates",
+              "summary": "Learners will understand how to calculate volumes and physical properties across three spatial dimensions."
+            },
+            {
+              "id": "l04-cylindrical-and-spherical-integration",
+              "title": "Cylindrical and Spherical Integration",
+              "summary": "Learners will understand how standard coordinate changes simplify integrals with cylindrical or spherical symmetry."
+            },
+            {
+              "id": "l05-change-of-variables-and-the-jacobian",
+              "title": "Change of Variables and the Jacobian",
+              "summary": "Learners will understand how the Jacobian determinant scales volume elements during general coordinate transformations."
+            }
+          ]
+        },
+        {
+          "id": "m03-vector-calculus-and-field-theorems",
+          "title": "Vector Calculus and Field Theorems",
+          "summary": "Learners will understand vector fields and the fundamental integral theorems that unify differentiation and integration across surfaces and spaces.",
+          "lessons": [
+            {
+              "id": "l01-vector-fields-divergence-and-curl",
+              "title": "Vector Fields Divergence and Curl",
+              "summary": "Learners will understand how vector fields model physical flows and how divergence and curl measure local expansion and rotation."
+            },
+            {
+              "id": "l02-line-integrals-and-conservative-fields",
+              "title": "Line Integrals and Conservative Fields",
+              "summary": "Learners will understand how line integrals compute work along curves and why conservative fields path-independently conserve energy."
+            },
+            {
+              "id": "l03-greens-theorem-in-the-plane",
+              "title": "Green's Theorem in the Plane",
+              "summary": "Learners will understand how Green's theorem connects line integrals along closed curves to double integrals over enclosed regions."
+            },
+            {
+              "id": "l04-parametric-surfaces-and-surface-integrals",
+              "title": "Parametric Surfaces and Surface Integrals",
+              "summary": "Learners will understand how to compute flux and surface area across two-dimensional manifolds in space."
+            },
+            {
+              "id": "l05-stokes-theorem-and-the-divergence-theorem",
+              "title": "Stokes' Theorem and the Divergence Theorem",
+              "summary": "Learners will understand how higher-dimensional fundamental theorems of calculus relate boundary integrals to spatial derivatives."
+            }
+          ]
+        },
+        {
+          "id": "m04-real-analysis-and-rigorous-calculus",
+          "title": "Real Analysis and Rigorous Calculus",
+          "summary": "Learners will understand the formal topological and analytical foundations underlying limits, continuity, and convergence in Euclidean spaces.",
+          "lessons": [
+            {
+              "id": "l01-euclidean-space-and-open-sets",
+              "title": "Euclidean Space and Open Sets",
+              "summary": "Learners will understand how open sets, closed sets, and limit points define the structure of higher-dimensional spaces."
+            },
+            {
+              "id": "l02-compactness-and-the-heine-borel-theorem",
+              "title": "Compactness and the Heine-Borel Theorem",
+              "summary": "Learners will understand how open covers and bounded sequences define compactness in real analysis."
+            },
+            {
+              "id": "l03-uniform-continuity-and-connectedness",
+              "title": "Uniform Continuity and Connectedness",
+              "summary": "Learners will understand how uniform continuity strengthens ordinary continuity and guarantees preservation of connected domains."
+            },
+            {
+              "id": "l04-uniform-convergence-of-function-sequences",
+              "title": "Uniform Convergence of Function Sequences",
+              "summary": "Learners will understand why uniform convergence preserves continuity and allows interchange of limits and integrals."
+            },
+            {
+              "id": "l05-riemann-stieltjes-integral",
+              "title": "The Riemann-Stieltjes Integral",
+              "summary": "Learners will understand how general measure-like weighting functions extend the classic Riemann integral."
+            }
+          ]
+        },
+        {
+          "id": "m05-complex-analysis-and-holomorphic-functions",
+          "title": "Complex Analysis and Holomorphic Functions",
+          "summary": "Learners will understand how calculus functions in the complex plane, leading to power series representations and contour integration methods.",
+          "lessons": [
+            {
+              "id": "l01-complex-derivatives-and-cauchy-riemann",
+              "title": "Complex Derivatives and Cauchy-Riemann Equations",
+              "summary": "Learners will understand the strict conditions required for a complex-valued function to be differentiable."
+            },
+            {
+              "id": "l02-analytic-functions-and-harmonic-functions",
+              "title": "Analytic Functions and Harmonic Functions",
+              "summary": "Learners will understand how analytic functions naturally yield harmonic functions that satisfy Laplace's equation."
+            },
+            {
+              "id": "l03-contour-integrals-and-cauchys-theorem",
+              "title": "Contour Integrals and Cauchy's Theorem",
+              "summary": "Learners will understand how line integrals of analytic functions vanish along closed curves in simply connected domains."
+            },
+            {
+              "id": "l04-cauchys-integral-formula-and-taylor-series",
+              "title": "Cauchy's Integral Formula and Taylor Series",
+              "summary": "Learners will understand how values inside a complex region are completely determined by values on its boundary."
+            },
+            {
+              "id": "l05-residue-theorem-and-real-integrals",
+              "title": "The Residue Theorem and Real Integrals",
+              "summary": "Learners will understand how evaluating isolated singularities allows the computation of difficult real integrals."
+            }
+          ]
+        },
+        {
+          "id": "m06-partial-differential-equations-and-fourier",
+          "title": "Partial Differential Equations and Fourier Analysis",
+          "summary": "Learners will understand how to solve linear partial differential equations using Fourier series, orthogonal functions, and integral transforms.",
+          "lessons": [
+            {
+              "id": "l01-classifying-partial-differential-equations",
+              "title": "Classifying Partial Differential Equations",
+              "summary": "Learners will understand how second-order partial differential equations are classified into elliptic, parabolic, and hyperbolic types."
+            },
+            {
+              "id": "l02-separation-of-variables-for-boundary",
+              "title": "Separation of Variables for Boundary Problems",
+              "summary": "Learners will understand how separation of variables transforms partial differential equations into systems of ordinary differential equations."
+            },
+            {
+              "id": "l03-fourier-series-and-orthogonal-functions",
+              "title": "Fourier Series and Orthogonal Functions",
+              "summary": "Learners will understand how periodic functions decompose into infinite sums of orthogonal sine and cosine functions."
+            },
+            {
+              "id": "l04-convergence-and-heat-equation-solutions",
+              "title": "Convergence and Heat Equation Solutions",
+              "summary": "Learners will understand how Fourier series converge to model physical diffusion over continuous spaces."
+            },
+            {
+              "id": "l05-fourier-transform-and-continuous-spectra",
+              "title": "The Fourier Transform and Continuous Spectra",
+              "summary": "Learners will understand how extending Fourier series to infinite domains yields integral transforms for continuous spectra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Calculus at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-real-analysis",
+          "title": "Advanced Real Analysis",
+          "summary": "The learner will master measure theory, Lebesgue integration, and the rigorous foundational framework of modern mathematical analysis beyond the Riemann paradigm.",
+          "lessons": [
+            {
+              "id": "l01-outer-measure-and-measurable-sets",
+              "title": "Outer Measure and Measurable Sets",
+              "summary": "The learner will understand how outer measure extends the concept of length to arbitrary sets of real numbers."
+            },
+            {
+              "id": "l02-lebesgue-measurable-functions",
+              "title": "Lebesgue Measurable Functions",
+              "summary": "The learner will understand how functions can be measured across domains using level sets and limits."
+            },
+            {
+              "id": "l03-lebesgue-integral-of-bounded-functions",
+              "title": "The Lebesgue Integral of Bounded Functions",
+              "summary": "The learner will understand how partitioning the range rather than the domain constructs the Lebesgue integral."
+            },
+            {
+              "id": "l04-convergence-theorems-in-lebesgue-integration",
+              "title": "Convergence Theorems in Lebesgue Integration",
+              "summary": "The learner will understand monotone and dominated convergence theorems for swapping limits and integrals."
+            },
+            {
+              "id": "l05-l-p-spaces-and-completeness",
+              "title": "L-P Spaces and Completeness",
+              "summary": "The learner will understand normed vector spaces of measurable functions and their topological completeness."
+            }
+          ]
+        },
+        {
+          "id": "m02-functional-analysis-and-operators",
+          "title": "Functional Analysis and Operators",
+          "summary": "The learner will explore infinite-dimensional vector spaces, bounded linear operators, and spectral theory.",
+          "lessons": [
+            {
+              "id": "l01-normed-spaces-and-banach-spaces",
+              "title": "Normed Spaces and Banach Spaces",
+              "summary": "The learner will understand metric completeness in normed vector spaces and classic examples."
+            },
+            {
+              "id": "l02-hilbert-spaces-and-orthogonal-projections",
+              "title": "Hilbert Spaces and Orthogonal Projections",
+              "summary": "The learner will understand inner product spaces and the geometry of orthogonal decompositions."
+            },
+            {
+              "id": "l03-bounded-linear-operators",
+              "title": "Bounded Linear Operators",
+              "summary": "The learner will understand continuous linear transformations between normed spaces and operator norms."
+            },
+            {
+              "id": "l04-hahn-banach-theorem",
+              "title": "The Hahn-Banach Theorem",
+              "summary": "The learner will understand how continuous linear functionals can be extended across larger vector spaces."
+            },
+            {
+              "id": "l05-spectral-theory-basics",
+              "title": "Spectral Theory Basics",
+              "summary": "The learner will understand eigenvalues and the spectrum of bounded linear operators on Hilbert spaces."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-complex-analysis",
+          "title": "Advanced Complex Analysis",
+          "summary": "The learner will study conformal mappings, harmonic function behavior, and advanced analytic function theory.",
+          "lessons": [
+            {
+              "id": "l01-conformal-mappings-and-geometry",
+              "title": "Conformal Mappings and Geometry",
+              "summary": "The learner will understand angle-preserving complex transformations and mapping regions."
+            },
+            {
+              "id": "l02-riemann-mapping-theorem",
+              "title": "The Riemann Mapping Theorem",
+              "summary": "The learner will understand when simply connected open sets can be mapped conformally onto the open disk."
+            },
+            {
+              "id": "l03-harmonic-functions-in-the-plane",
+              "title": "Harmonic Functions in the Plane",
+              "summary": "The learner will understand solutions to Laplace equation and their connection to analytic functions."
+            },
+            {
+              "id": "l04-analytic-continuation",
+              "title": "Analytic Continuation",
+              "summary": "The learner will understand how analytic functions can be extended beyond their original domains."
+            },
+            {
+              "id": "l05-entire-functions-and-hadamard-factorization",
+              "title": "Entire Functions and Hadamard Factorization",
+              "summary": "The learner will understand how functions analytic everywhere are determined by their zeroes."
+            }
+          ]
+        },
+        {
+          "id": "m04-differential-geometry-of-curves-and-surfaces",
+          "title": "Differential Geometry of Curves and Surfaces",
+          "summary": "The learner will apply calculus to study the intrinsic curvature and geometry of curves and surfaces in space.",
+          "lessons": [
+            {
+              "id": "l01-curvature-and-torsion-of-curves",
+              "title": "Curvature and Torsion of Curves",
+              "summary": "The learner will understand how curves bend and twist in three-dimensional space using moving frames."
+            },
+            {
+              "id": "l02-regular-surfaces-and-tangent-spaces",
+              "title": "Regular Surfaces and Tangent Spaces",
+              "summary": "The learner will understand smooth surfaces and the linear approximation of tangent planes."
+            },
+            {
+              "id": "l03-first-and-second-fundamental-forms",
+              "title": "The First and Second Fundamental Forms",
+              "summary": "The learner will understand how inner products on tangent spaces measure lengths, areas, and curvature."
+            },
+            {
+              "id": "l04-gaussian-and-mean-curvature",
+              "title": "Gaussian and Mean Curvature",
+              "summary": "The learner will understand intrinsic and extrinsic measures of surface bending."
+            },
+            {
+              "id": "l05-gauss-bonnet-theorem",
+              "title": "The Gauss-Bonnet Theorem",
+              "summary": "The learner will understand the deep link between local surface curvature and global topological Euler characteristic."
+            }
+          ]
+        },
+        {
+          "id": "m05-calculus-of-variations-and-optimal-control",
+          "title": "Calculus of Variations and Optimal Control",
+          "summary": "The learner will optimize functionals, finding curves and paths that extremize integral quantities.",
+          "lessons": [
+            {
+              "id": "l01-euler-lagrange-equation-foundations",
+              "title": "Euler-Lagrange Equation Foundations",
+              "summary": "The learner will understand how to find paths that make action integrals stationary."
+            },
+            {
+              "id": "l02-variational-problems-with-constraints",
+              "title": "Variational Problems with Constraints",
+              "summary": "The learner will understand how to optimize functionals subject to integral or algebraic constraints."
+            },
+            {
+              "id": "l03-hamiltonian-mechanics-and-phase-space",
+              "title": "Hamiltonian Mechanics and Phase Space",
+              "summary": "The learner will understand the transition from Lagrangian mechanics to canonical Hamiltonian systems."
+            },
+            {
+              "id": "l04-sturm-liouville-eigenvalue-problems",
+              "title": "Sturm-Liouville Eigenvalue Problems",
+              "summary": "The learner will understand second-order differential operators and orthogonal eigenfunctions."
+            },
+            {
+              "id": "l05-elements-of-optimal-control-theory",
+              "title": "Elements of Optimal Control Theory",
+              "summary": "The learner will understand Pontryagin maximum principle for steering dynamic systems optimally."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-partial-differential-equations",
+          "title": "Advanced Partial Differential Equations",
+          "summary": "The learner will analyze linear partial differential equations using energy methods, transform techniques, and weak solutions.",
+          "lessons": [
+            {
+              "id": "l01-classification-and-characteristics",
+              "title": "Classification and Characteristics",
+              "summary": "The learner will understand hyperbolic, parabolic, and elliptic partial differential equations and characteristic curves."
+            },
+            {
+              "id": "l02-energy-methods-for-wave-equations",
+              "title": "Energy Methods for Wave Equations",
+              "summary": "The learner will understand how conservation of energy proves uniqueness and stability for wave phenomena."
+            },
+            {
+              "id": "l03-maximum-principles-for-elliptic-equations",
+              "title": "Maximum Principles for Elliptic Equations",
+              "summary": "The learner will understand how harmonic functions attain their extrema on domain boundaries."
+            },
+            {
+              "id": "l04-fundamental-solutions-and-green-functions",
+              "title": "Fundamental Solutions and Green Functions",
+              "summary": "The learner will understand point-source responses for solving linear differential equations."
+            },
+            {
+              "id": "l05-weak-solutions-and-sobolev-spaces",
+              "title": "Weak Solutions and Sobolev Spaces",
+              "summary": "The learner will understand how differentiability requirements are relaxed to solve equations variationally."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

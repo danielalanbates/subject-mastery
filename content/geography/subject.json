@@ -389,6 +389,408 @@
           "summary": "Analyze the impact of urbanization and water scarcity on the Mediterranean ecosystem."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Geography at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-geographic-thought-and-philosophy",
+          "title": "Geographic Thought and Philosophy",
+          "summary": "Learners will understand how geographic ideas, debates and critical perspectives have shaped the discipline into its present form.",
+          "lessons": [
+            {
+              "id": "l01-classical-roots-of-geographic-thought",
+              "title": "Classical Roots of Geographic Thought",
+              "summary": "Learners will understand how ancient and medieval scholars first described, measured and explained the world's places."
+            },
+            {
+              "id": "l02-exploration-empire-and-geography",
+              "title": "Exploration, Empire, and Geography",
+              "summary": "Learners will understand how European expansion shaped geographic knowledge and the discipline's institutional beginnings."
+            },
+            {
+              "id": "l03-positivism-and-the-quantitative-revolution",
+              "title": "Positivism and the Quantitative Revolution",
+              "summary": "Learners will understand why mid-twentieth-century geographers embraced spatial science, statistical testing and theory building."
+            },
+            {
+              "id": "l04-humanistic-and-marxist-critiques",
+              "title": "Humanistic and Marxist Critiques",
+              "summary": "Learners will understand how humanistic and radical geographers challenged spatial science with arguments about meaning and inequality."
+            },
+            {
+              "id": "l05-postmodern-and-feminist-geographies",
+              "title": "Postmodern and Feminist Geographies",
+              "summary": "Learners will understand how feminist, postcolonial and poststructural approaches reframed knowledge, positionality and power in geography."
+            }
+          ]
+        },
+        {
+          "id": "m02-research-methods-in-geography",
+          "title": "Research Methods in Geography",
+          "summary": "Learners will understand how geographers design studies, gather evidence and reason about spatial data.",
+          "lessons": [
+            {
+              "id": "l01-designing-a-geographic-research-question",
+              "title": "Designing a Geographic Research Question",
+              "summary": "Learners will understand how to turn a broad curiosity into a focused, testable and ethical research design."
+            },
+            {
+              "id": "l02-fieldwork-and-sampling-strategies",
+              "title": "Fieldwork and Sampling Strategies",
+              "summary": "Learners will understand how sampling schemes and field observation produce reliable evidence from landscapes and communities."
+            },
+            {
+              "id": "l03-qualitative-methods-and-interviewing",
+              "title": "Qualitative Methods and Interviewing",
+              "summary": "Learners will understand how interviews, ethnography and discourse analysis reveal meanings that numbers can miss."
+            },
+            {
+              "id": "l04-spatial-statistics-and-autocorrelation",
+              "title": "Spatial Statistics and Autocorrelation",
+              "summary": "Learners will understand why nearby places resemble each other and how that violates ordinary statistical assumptions."
+            },
+            {
+              "id": "l05-scale-problems-and-ecological-fallacy",
+              "title": "Scale Problems and Ecological Fallacy",
+              "summary": "Learners will understand how the modifiable areal unit problem and aggregation can mislead spatial conclusions."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-geospatial-analysis",
+          "title": "Advanced Geospatial Analysis",
+          "summary": "Learners will understand the analytical logic behind modern spatial modeling, remote sensing and geospatial data science.",
+          "lessons": [
+            {
+              "id": "l01-spatial-interpolation-and-surfaces",
+              "title": "Spatial Interpolation and Surfaces",
+              "summary": "Learners will understand how scattered measurements are turned into continuous surfaces and what uncertainty that introduces."
+            },
+            {
+              "id": "l02-network-and-accessibility-analysis",
+              "title": "Network and Accessibility Analysis",
+              "summary": "Learners will understand how routes, connectivity and travel cost are modeled to measure access to services."
+            },
+            {
+              "id": "l03-image-classification-and-change-detection",
+              "title": "Image Classification and Change Detection",
+              "summary": "Learners will understand how algorithms classify land cover and detect change across time in remotely sensed data."
+            },
+            {
+              "id": "l04-agent-based-and-spatial-simulation",
+              "title": "Agent-Based and Spatial Simulation",
+              "summary": "Learners will understand how simulations represent individual decisions to explore emergent geographic patterns."
+            },
+            {
+              "id": "l05-big-data-and-geospatial-ethics",
+              "title": "Big Data and Geospatial Ethics",
+              "summary": "Learners will understand how location data, machine learning and surveillance raise questions of privacy, bias and accountability."
+            }
+          ]
+        },
+        {
+          "id": "m04-geomorphology-and-earth-surface-processes",
+          "title": "Geomorphology and Earth Surface Processes",
+          "summary": "Learners will understand how process, time and disturbance explain the evolution of landscapes.",
+          "lessons": [
+            {
+              "id": "l01-landscape-evolution-theories",
+              "title": "Landscape Evolution Theories",
+              "summary": "Learners will understand how the Davisian cycle, equilibrium models and process-based views explain landscape change."
+            },
+            {
+              "id": "l02-sediment-transport-and-channel-dynamics",
+              "title": "Sediment Transport and Channel Dynamics",
+              "summary": "Learners will understand how flow, sediment supply and thresholds shape river channel form and behavior."
+            },
+            {
+              "id": "l03-quaternary-environments-and-paleoclimate",
+              "title": "Quaternary Environments and Paleoclimate",
+              "summary": "Learners will understand how ice, pollen, sediment and tree-ring records reconstruct past climates and landscapes."
+            },
+            {
+              "id": "l04-soils-and-hillslope-processes",
+              "title": "Soils and Hillslope Processes",
+              "summary": "Learners will understand how soil formation and hillslope dynamics link climate, biology and erosion."
+            },
+            {
+              "id": "l05-geomorphic-hazards-and-anthropocene",
+              "title": "Geomorphic Hazards and Anthropocene Landscapes",
+              "summary": "Learners will understand how human activity alters surface processes and how geomorphic hazards are assessed and managed."
+            }
+          ]
+        },
+        {
+          "id": "m05-social-theory-and-space",
+          "title": "Social Theory and Space",
+          "summary": "Learners will understand how critical theory explains the production of inequality, identity and power in places.",
+          "lessons": [
+            {
+              "id": "l01-production-of-space",
+              "title": "The Production of Space",
+              "summary": "Learners will understand the argument that space is socially produced rather than a neutral container."
+            },
+            {
+              "id": "l02-uneven-development-and-capital",
+              "title": "Uneven Development and Capital",
+              "summary": "Learners will understand how capital accumulation creates unequal geographies across cities, regions and countries."
+            },
+            {
+              "id": "l03-race-class-and-segregation",
+              "title": "Race, Class, and Segregation",
+              "summary": "Learners will understand how housing policy, discrimination and economic forces produce and sustain residential segregation."
+            },
+            {
+              "id": "l04-gender-sexuality-and-space",
+              "title": "Gender, Sexuality, and Space",
+              "summary": "Learners will understand how gender and sexuality shape the use, experience and regulation of public and private spaces."
+            },
+            {
+              "id": "l05-postcolonial-geographies-and-decolonization",
+              "title": "Postcolonial Geographies and Decolonization",
+              "summary": "Learners will understand how colonial legacies persist in landscapes, institutions and knowledge, and how scholars challenge them."
+            }
+          ]
+        },
+        {
+          "id": "m06-environment-development-and-sustainability",
+          "title": "Environment, Development, and Sustainability",
+          "summary": "Learners will understand how political ecology and applied analysis inform contemporary environmental and development problems.",
+          "lessons": [
+            {
+              "id": "l01-political-ecology-foundations",
+              "title": "Political Ecology Foundations",
+              "summary": "Learners will understand how power, property and politics shape who benefits from and bears the costs of environmental change."
+            },
+            {
+              "id": "l02-land-use-and-land-change-science",
+              "title": "Land Use and Land Change Science",
+              "summary": "Learners will understand how drivers such as markets, policy and demography combine to transform land cover."
+            },
+            {
+              "id": "l03-water-governance-and-transboundary-basins",
+              "title": "Water Governance and Transboundary Basins",
+              "summary": "Learners will understand how institutions and agreements manage shared freshwater among competing users."
+            },
+            {
+              "id": "l04-environmental-justice-and-vulnerability",
+              "title": "Environmental Justice and Vulnerability",
+              "summary": "Learners will understand how unequal exposure to pollution and risk is measured and contested."
+            },
+            {
+              "id": "l05-planning-and-applied-geography-careers",
+              "title": "Planning and Applied Geography Careers",
+              "summary": "Learners will understand how geographic skills are used in planning, policy and consulting to solve real-world problems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Geography at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-contemporary-geographic-theory",
+          "title": "Contemporary Geographic Theory",
+          "summary": "Learners will understand current theoretical debates shaping geographic inquiry beyond postmodern and postcolonial critiques.",
+          "lessons": [
+            {
+              "id": "l01-new-materialism-and-assemblage-thinking",
+              "title": "New Materialism and Assemblage Thinking",
+              "summary": "Learners will understand how new materialist and assemblage approaches reconceptualize agency and relationality in geographic research."
+            },
+            {
+              "id": "l02-anthropocene-and-planetary-boundaries",
+              "title": "Anthropocene and Planetary Boundaries",
+              "summary": "Learners will understand the conceptualization of the Anthropocene and its implications for planetary boundary frameworks in geography."
+            },
+            {
+              "id": "l03-more-than-human-geographies",
+              "title": "More-than-Human Geographies",
+              "summary": "Learners will understand perspectives that decenter human exceptionalism by foregrounding the agency of nonhuman entities in spatial processes."
+            },
+            {
+              "id": "l04-critical-data-studies-and-algorithmic",
+              "title": "Critical Data Studies and Algorithmic Geography",
+              "summary": "Learners will understand how critical data studies interrogate the production, power, and ethics of algorithmic spatial knowledge."
+            },
+            {
+              "id": "l05-theory-in-practice-crafting-a-theoretical",
+              "title": "Theory in Practice: Crafting a Theoretical Framework",
+              "summary": "Learners will understand how to synthesize contemporary theories into a coherent framework for their own research."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-mixed-methods-and-qualitative-gis",
+          "title": "Advanced Mixed Methods and Qualitative GIS",
+          "summary": "Learners will understand how to integrate qualitative inquiry with geospatial technologies for richer spatial analysis.",
+          "lessons": [
+            {
+              "id": "l01-integrating-qualitative-data-with-gis",
+              "title": "Integrating Qualitative Data with GIS",
+              "summary": "Learners will understand techniques for coding, georeferencing, and visualizing qualitative data within a GIS environment."
+            },
+            {
+              "id": "l02-participatory-mapping-and-counter-mapping",
+              "title": "Participatory Mapping and Counter-Mapping",
+              "summary": "Learners will understand participatory mapping methods that empower communities to produce alternative spatial narratives."
+            },
+            {
+              "id": "l03-narrative-analysis-and-spatial-storytelling",
+              "title": "Narrative Analysis and Spatial Storytelling",
+              "summary": "Learners will understand how narrative analysis and digital storytelling convey lived experiences of place."
+            },
+            {
+              "id": "l04-designing-mixed-methods-research",
+              "title": "Designing Mixed Methods Research",
+              "summary": "Learners will understand strategies for sequencing, weighting, and integrating qualitative and quantitative strands in a single study."
+            },
+            {
+              "id": "l05-ethics-and-reflexivity-in-mixed-methods",
+              "title": "Ethics and Reflexivity in Mixed Methods",
+              "summary": "Learners will understand ethical considerations and reflexive practices essential for mixed methods geographic research."
+            }
+          ]
+        },
+        {
+          "id": "m03-geospatial-data-science-and-machine-learning",
+          "title": "Geospatial Data Science and Machine Learning",
+          "summary": "Learners will understand advanced computational methods for extracting insight from large and complex geospatial datasets.",
+          "lessons": [
+            {
+              "id": "l01-foundations-of-machine-learning-for-spatial",
+              "title": "Foundations of Machine Learning for Spatial Data",
+              "summary": "Learners will understand core machine learning concepts adapted for spatial autocorrelation and geographic features."
+            },
+            {
+              "id": "l02-deep-learning-for-remote-sensing-imagery",
+              "title": "Deep Learning for Remote Sensing Imagery",
+              "summary": "Learners will understand convolutional neural network architectures for land cover classification and change detection from satellite imagery."
+            },
+            {
+              "id": "l03-spatial-prediction-and-uncertainty",
+              "title": "Spatial Prediction and Uncertainty Quantification",
+              "summary": "Learners will understand methods for spatial interpolation, probabilistic forecasting, and communicating prediction uncertainty."
+            },
+            {
+              "id": "l04-big-geospatial-data-processing-and-cloud",
+              "title": "Big Geospatial Data Processing and Cloud Computing",
+              "summary": "Learners will understand scalable workflows using cloud platforms and distributed computing for massive geospatial datasets."
+            },
+            {
+              "id": "l05-explainable-ai-for-geographic-models",
+              "title": "Explainable AI for Geographic Models",
+              "summary": "Learners will understand techniques for interpreting and communicating the decisions of machine learning models in geographic contexts."
+            }
+          ]
+        },
+        {
+          "id": "m04-climate-change-adaptation-and-resilience",
+          "title": "Climate Change Adaptation and Resilience",
+          "summary": "Learners will understand scientific and policy frameworks for assessing vulnerability and designing adaptation strategies.",
+          "lessons": [
+            {
+              "id": "l01-climate-modeling-and-downscaling-techniques",
+              "title": "Climate Modeling and Downscaling Techniques",
+              "summary": "Learners will understand global climate model outputs and statistical and dynamical downscaling methods for local impact assessment."
+            },
+            {
+              "id": "l02-vulnerability-assessment-frameworks",
+              "title": "Vulnerability Assessment Frameworks",
+              "summary": "Learners will understand indicator-based and participatory approaches to mapping social-ecological vulnerability to climate hazards."
+            },
+            {
+              "id": "l03-adaptation-planning-and-policy",
+              "title": "Adaptation Planning and Policy",
+              "summary": "Learners will understand the stages of adaptation planning, from risk appraisal to implementation and monitoring."
+            },
+            {
+              "id": "l04-urban-climate-resilience",
+              "title": "Urban Climate Resilience",
+              "summary": "Learners will understand strategies for heat mitigation, flood management, and infrastructure adaptation in cities."
+            },
+            {
+              "id": "l05-climate-justice-and-just-transition",
+              "title": "Climate Justice and Just Transition",
+              "summary": "Learners will understand principles of climate justice and their application to equitable adaptation and decarbonization policies."
+            }
+          ]
+        },
+        {
+          "id": "m05-urban-systems-smart-cities-and-informatics",
+          "title": "Urban Systems Smart Cities and Informatics",
+          "summary": "Learners will understand how data-driven technologies and systems thinking are reshaping urban governance and lived experience.",
+          "lessons": [
+            {
+              "id": "l01-urban-metabolism-and-systems-thinking",
+              "title": "Urban Metabolism and Systems Thinking",
+              "summary": "Learners will understand urban metabolism frameworks for analyzing resource flows and environmental footprints of cities."
+            },
+            {
+              "id": "l02-smart-city-technologies-and-data-platforms",
+              "title": "Smart City Technologies and Data Platforms",
+              "summary": "Learners will understand the architecture of sensor networks, IoT platforms, and open data portals in smart city initiatives."
+            },
+            {
+              "id": "l03-urban-informatics-and-real-time-analytics",
+              "title": "Urban Informatics and Real-Time Analytics",
+              "summary": "Learners will understand analytical techniques for streaming urban data, including mobility, energy, and social media traces."
+            },
+            {
+              "id": "l04-governance-of-urban-data",
+              "title": "Governance of Urban Data",
+              "summary": "Learners will understand policy challenges around data ownership, privacy, and algorithmic accountability in urban management."
+            },
+            {
+              "id": "l05-designing-inclusive-urban-futures",
+              "title": "Designing Inclusive Urban Futures",
+              "summary": "Learners will understand participatory design and scenario planning methods for equitable smart city development."
+            }
+          ]
+        },
+        {
+          "id": "m06-global-environmental-governance",
+          "title": "Global Environmental Governance and Political Ecology",
+          "summary": "Learners will understand the institutions, power relations, and justice struggles shaping global environmental decision-making.",
+          "lessons": [
+            {
+              "id": "l01-international-environmental-regimes",
+              "title": "International Environmental Regimes and Treaties",
+              "summary": "Learners will understand the design, compliance mechanisms, and effectiveness of major multilateral environmental agreements."
+            },
+            {
+              "id": "l02-global-commons-and-ocean-governance",
+              "title": "Global Commons and Ocean Governance",
+              "summary": "Learners will understand cooperative and conflictual dynamics in managing shared atmospheric, oceanic, and Antarctic resources."
+            },
+            {
+              "id": "l03-political-ecology-of-green-energy",
+              "title": "Political Ecology of Green Energy Transitions",
+              "summary": "Learners will understand how political economic forces drive renewable energy extraction and reshape local environments and communities."
+            },
+            {
+              "id": "l04-transnational-environmental-advocacy",
+              "title": "Transnational Environmental Advocacy Networks",
+              "summary": "Learners will understand how civil society networks mobilize across borders to influence environmental policy and corporate behavior."
+            },
+            {
+              "id": "l05-negotiating-sustainability-simulations",
+              "title": "Negotiating Sustainability Simulations and Policy Briefs",
+              "summary": "Learners will understand how to synthesize governance analysis into policy-relevant simulations and briefing documents."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

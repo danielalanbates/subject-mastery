@@ -389,6 +389,207 @@
           "summary": "Learners will understand how to combine all three statements to explain a company's past and predict its future."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Accounting at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-intermediate-financial-reporting",
+          "title": "Intermediate Financial Reporting",
+          "summary": "Learners will understand how recognition and measurement principles shape the financial statements under US GAAP and IFRS.",
+          "lessons": [
+            {
+              "id": "l01-conceptual-framework-revisited",
+              "title": "The Conceptual Framework Revisited",
+              "summary": "Learners will understand how qualitative characteristics and recognition criteria guide standard setters and preparers."
+            },
+            {
+              "id": "l02-fair-value-measurement-hierarchy",
+              "title": "Fair Value Measurement Hierarchy",
+              "summary": "Learners will understand how fair value is defined and why inputs are ranked into three levels of reliability."
+            },
+            {
+              "id": "l03-revenue-recognition-five-steps",
+              "title": "Revenue Recognition Five Steps",
+              "summary": "Learners will understand how the modern revenue model identifies contracts, obligations, prices, and timing of recognition."
+            },
+            {
+              "id": "l04-time-value-of-money-reasoning",
+              "title": "Time Value of Money Reasoning",
+              "summary": "Learners will understand why future cash amounts are discounted and how present values appear in accounting measurements."
+            },
+            {
+              "id": "l05-earnings-quality-and-estimates",
+              "title": "Earnings Quality and Estimates",
+              "summary": "Learners will understand how managerial judgment and estimates affect the reliability and persistence of reported earnings."
+            }
+          ]
+        },
+        {
+          "id": "m02-liabilities-and-equity-reporting",
+          "title": "Liabilities and Equity Reporting",
+          "summary": "Learners will understand how complex financing obligations and owner claims are recognized, measured, and presented.",
+          "lessons": [
+            {
+              "id": "l01-bonds-payable-and-effective-interest",
+              "title": "Bonds Payable and Effective Interest",
+              "summary": "Learners will understand how bonds issued at discounts or premiums produce interest expense that reflects true borrowing cost."
+            },
+            {
+              "id": "l02-lease-accounting-under-modern-standards",
+              "title": "Lease Accounting Under Modern Standards",
+              "summary": "Learners will understand why leases create right-of-use assets and liabilities, and how US GAAP and IFRS differ in outline."
+            },
+            {
+              "id": "l03-deferred-income-taxes-explained",
+              "title": "Deferred Income Taxes Explained",
+              "summary": "Learners will understand how differences between book and tax rules create deferred tax assets and liabilities."
+            },
+            {
+              "id": "l04-pensions-and-postretirement-obligations",
+              "title": "Pensions and Postretirement Obligations",
+              "summary": "Learners will understand how promised retirement benefits become liabilities and how plan assets offset them."
+            },
+            {
+              "id": "l05-stock-compensation-and-equity-transactions",
+              "title": "Stock Compensation and Equity Transactions",
+              "summary": "Learners will understand how share issuances, buybacks, dividends, and stock options affect equity and expense."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-financial-accounting",
+          "title": "Advanced Financial Accounting",
+          "summary": "Learners will understand how companies account for investments, ownership stakes, and operations across entities and borders.",
+          "lessons": [
+            {
+              "id": "l01-investments-in-debt-and-equity",
+              "title": "Investments in Debt and Equity",
+              "summary": "Learners will understand how the purpose of holding a security determines its classification and measurement."
+            },
+            {
+              "id": "l02-equity-method",
+              "title": "The Equity Method",
+              "summary": "Learners will understand how significant influence leads an investor to record its share of an investee's results."
+            },
+            {
+              "id": "l03-business-combinations-and-goodwill",
+              "title": "Business Combinations and Goodwill",
+              "summary": "Learners will understand how an acquisition is recorded at fair value and how goodwill arises."
+            },
+            {
+              "id": "l04-consolidated-financial-statements",
+              "title": "Consolidated Financial Statements",
+              "summary": "Learners will understand how parent and subsidiary results are combined and why intercompany dealings are eliminated."
+            },
+            {
+              "id": "l05-foreign-currency-translation",
+              "title": "Foreign Currency Translation",
+              "summary": "Learners will understand how exchange rate changes affect foreign operations and how translation adjustments are reported."
+            }
+          ]
+        },
+        {
+          "id": "m04-cost-and-managerial-accounting",
+          "title": "Cost and Managerial Accounting",
+          "summary": "Learners will understand how organizations measure product costs and use cost information for decisions and performance evaluation.",
+          "lessons": [
+            {
+              "id": "l01-job-order-and-process-costing",
+              "title": "Job Order and Process Costing",
+              "summary": "Learners will understand how costs flow to custom jobs versus continuous production."
+            },
+            {
+              "id": "l02-activity-based-costing-logic",
+              "title": "Activity Based Costing Logic",
+              "summary": "Learners will understand how tracing overhead to cost drivers improves on single-rate allocation."
+            },
+            {
+              "id": "l03-standard-costing-and-overhead-variances",
+              "title": "Standard Costing and Overhead Variances",
+              "summary": "Learners will understand how standards for materials, labor, and overhead reveal causes of performance differences."
+            },
+            {
+              "id": "l04-relevant-costs-in-decisions",
+              "title": "Relevant Costs in Decisions",
+              "summary": "Learners will understand how to separate relevant from sunk costs in make-or-buy and special order choices."
+            },
+            {
+              "id": "l05-balanced-scorecard-and-transfer-pricing",
+              "title": "Balanced Scorecard and Transfer Pricing",
+              "summary": "Learners will understand how nonfinancial measures and internal prices align divisions with company goals."
+            }
+          ]
+        },
+        {
+          "id": "m05-auditing-and-assurance",
+          "title": "Auditing and Assurance",
+          "summary": "Learners will understand how auditors gather evidence and form opinions that give users confidence in financial statements.",
+          "lessons": [
+            {
+              "id": "l01-purpose-and-structure-of-audits",
+              "title": "Purpose and Structure of Audits",
+              "summary": "Learners will understand what assurance means, who performs it, and what an audit does and does not guarantee."
+            },
+            {
+              "id": "l02-professional-ethics-and-independence",
+              "title": "Professional Ethics and Independence",
+              "summary": "Learners will understand why independence, skepticism, and ethical codes underpin the credibility of the profession."
+            },
+            {
+              "id": "l03-audit-risk-and-materiality",
+              "title": "Audit Risk and Materiality",
+              "summary": "Learners will understand how auditors assess risk and set materiality thresholds to plan their work."
+            },
+            {
+              "id": "l04-internal-control-and-fraud",
+              "title": "Internal Control and Fraud",
+              "summary": "Learners will understand how control frameworks work and how the fraud triangle explains misconduct."
+            },
+            {
+              "id": "l05-audit-evidence-and-opinions",
+              "title": "Audit Evidence and Opinions",
+              "summary": "Learners will understand how evidence is gathered and evaluated and how it leads to the types of audit opinion."
+            }
+          ]
+        },
+        {
+          "id": "m06-taxation-and-governance",
+          "title": "Taxation and Governance",
+          "summary": "Learners will understand how tax rules, regulation, and emerging technology shape accounting practice.",
+          "lessons": [
+            {
+              "id": "l01-principles-of-individual-taxation",
+              "title": "Principles of Individual Taxation",
+              "summary": "Learners will understand how income, deductions, and credits combine to determine tax owed."
+            },
+            {
+              "id": "l02-business-entity-taxation-choices",
+              "title": "Business Entity Taxation Choices",
+              "summary": "Learners will understand how corporations, partnerships, and pass-through entities are taxed differently."
+            },
+            {
+              "id": "l03-tax-planning-and-compliance-ethics",
+              "title": "Tax Planning and Compliance Ethics",
+              "summary": "Learners will understand the line between legitimate planning and evasion and the duties of tax professionals."
+            },
+            {
+              "id": "l04-sarbanes-oxley-and-corporate-governance",
+              "title": "Sarbanes-Oxley and Corporate Governance",
+              "summary": "Learners will understand how audit committees, certifications, and regulators strengthen financial reporting oversight."
+            },
+            {
+              "id": "l05-data-analytics-and-accounting-futures",
+              "title": "Data Analytics and Accounting Futures",
+              "summary": "Learners will understand how analytics, automation, and sustainability reporting are changing the profession."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -384,6 +384,408 @@
           "summary": "Learners will understand how the various parts of the course fit together to form a complete picture of health."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Medicine Basics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-diagnostic-reasoning",
+          "title": "Advanced Diagnostic Reasoning",
+          "summary": "Learners will master complex clinical decision-making, probabilistic reasoning, and error reduction in diagnostic medicine.",
+          "lessons": [
+            {
+              "id": "l01-bayesian-reasoning-in-clinical-practice",
+              "title": "Bayesian Reasoning in Clinical Practice",
+              "summary": "Learners will understand how to update disease probability using prior odds and likelihood ratios."
+            },
+            {
+              "id": "l02-heuristics-and-cognitive-biases",
+              "title": "Heuristics and Cognitive Biases",
+              "summary": "Learners will explore how mental shortcuts lead to diagnostic errors and how systematic thinking prevents them."
+            },
+            {
+              "id": "l03-managing-diagnostic-uncertainty",
+              "title": "Managing Diagnostic Uncertainty",
+              "summary": "Learners will discover strategies for communicating and managing ambiguous clinical presentations safely."
+            },
+            {
+              "id": "l04-rare-diseases-and-pattern-recognition",
+              "title": "Rare Diseases and Pattern Recognition",
+              "summary": "Learners will examine the challenges of identifying uncommon pathologies within vast clinical presentations."
+            },
+            {
+              "id": "l05-longitudinal-diagnostic-tracking",
+              "title": "Longitudinal Diagnostic Tracking",
+              "summary": "Learners will understand how evolving symptom trajectories refine and reshape initial diagnostic hypotheses."
+            }
+          ]
+        },
+        {
+          "id": "m02-clinical-pharmacology-and-therapeutics",
+          "title": "Clinical Pharmacology and Therapeutics",
+          "summary": "Learners will explore advanced pharmacological concepts, drug interactions, and personalized therapeutic strategies.",
+          "lessons": [
+            {
+              "id": "l01-pharmacodynamics-and-receptor-theory",
+              "title": "Pharmacodynamics and Receptor Theory",
+              "summary": "Learners will examine how drugs bind to cellular targets to produce agonist and antagonist responses."
+            },
+            {
+              "id": "l02-drug-metabolism-and-genetic-variation",
+              "title": "Drug Metabolism and Genetic Variation",
+              "summary": "Learners will understand how hepatic enzymes and genetic polymorphisms alter medication clearance."
+            },
+            {
+              "id": "l03-adverse-drug-reactions-and-toxicity",
+              "title": "Adverse Drug Reactions and Toxicity",
+              "summary": "Learners will explore the mechanisms behind predictable side effects and idiosyncratic drug reactions."
+            },
+            {
+              "id": "l04-polypharmacy-and-drug-interactions",
+              "title": "Polypharmacy and Drug Interactions",
+              "summary": "Learners will analyze how multiple medications interact pharmacokinetically and pharmacodynamically in patients."
+            },
+            {
+              "id": "l05-targeted-therapeutics-and-biologics",
+              "title": "Targeted Therapeutics and Biologics",
+              "summary": "Learners will discover how monoclonal antibodies and engineered proteins revolutionize modern medical treatment."
+            }
+          ]
+        },
+        {
+          "id": "m03-pathophysiology-of-complex-systems",
+          "title": "Pathophysiology of Complex Systems",
+          "summary": "Learners will analyze multisystem organ failure, critical care physiology, and complex disease interactions.",
+          "lessons": [
+            {
+              "id": "l01-mechanisms-of-shock-and-perfusion",
+              "title": "Mechanisms of Shock and Perfusion",
+              "summary": "Learners will examine cellular hypoxia and cardiovascular collapse across different types of clinical shock."
+            },
+            {
+              "id": "l02-acute-respiratory-distress-syndrome",
+              "title": "Acute Respiratory Distress Syndrome",
+              "summary": "Learners will understand the breakdown of the alveolar-capillary membrane and impaired gas exchange."
+            },
+            {
+              "id": "l03-acid-base-balance-and-electrolytes",
+              "title": "Acid Base Balance and Electrolytes",
+              "summary": "Learners will explore renal and respiratory regulation of blood pH and critical electrolyte disturbances."
+            },
+            {
+              "id": "l04-hepatic-failure-and-portal-hypertension",
+              "title": "Hepatic Failure and Portal Hypertension",
+              "summary": "Learners will discover how liver dysfunction impacts systemic metabolism, detoxification, and circulation."
+            },
+            {
+              "id": "l05-multiorgan-dysfunction-syndrome",
+              "title": "Multiorgan Dysfunction Syndrome",
+              "summary": "Learners will analyze the cascade of systemic inflammation leading to widespread organ failure in critical care."
+            }
+          ]
+        },
+        {
+          "id": "m04-epidemiology-and-public-health",
+          "title": "Epidemiology and Public Health",
+          "summary": "Learners will investigate population-level health patterns, disease surveillance, and causal inference methods.",
+          "lessons": [
+            {
+              "id": "l01-measures-of-disease-frequency",
+              "title": "Measures of Disease Frequency",
+              "summary": "Learners will understand how incidence, prevalence, and mortality rates quantify population health."
+            },
+            {
+              "id": "l02-study-designs-in-observational-research",
+              "title": "Study Designs in Observational Research",
+              "summary": "Learners will examine cohort, case-control, and cross-sectional studies for investigating disease risk."
+            },
+            {
+              "id": "l03-confounding-and-bias-in-epidemiology",
+              "title": "Confounding and Bias in Epidemiology",
+              "summary": "Learners will explore how extraneous variables distort research findings and how to control for them."
+            },
+            {
+              "id": "l04-outbreak-investigation-and-surveillance",
+              "title": "Outbreak Investigation and Surveillance",
+              "summary": "Learners will discover the steps epidemiologists use to track, contain, and analyze infectious outbreaks."
+            },
+            {
+              "id": "l05-translating-research-to-policy",
+              "title": "Translating Research to Policy",
+              "summary": "Learners will analyze how epidemiological evidence shapes public health interventions and health policy."
+            }
+          ]
+        },
+        {
+          "id": "m05-clinical-immunology-and-oncology",
+          "title": "Clinical Immunology and Oncology",
+          "summary": "Learners will examine immune system dysregulation, autoimmune pathologies, and advanced cancer biology.",
+          "lessons": [
+            {
+              "id": "l01-mechanisms-of-autoimmune-disease",
+              "title": "Mechanisms of Autoimmune Disease",
+              "summary": "Learners will understand how central and peripheral immune tolerance fail, leading to self-directed attacks."
+            },
+            {
+              "id": "l02-primary-and-secondary-immunodeficiencies",
+              "title": "Primary and Secondary Immunodeficiencies",
+              "summary": "Learners will explore congenital immune defects and acquired immune suppression states."
+            },
+            {
+              "id": "l03-hypersensitivity-reactions-explained",
+              "title": "Hypersensitivity Reactions Explained",
+              "summary": "Learners will examine the four classifications of immune-mediated tissue damage and allergic responses."
+            },
+            {
+              "id": "l04-tumor-microenvironment-and-metastasis",
+              "title": "Tumor Microenvironment and Metastasis",
+              "summary": "Learners will discover how cancer cells manipulate surrounding tissues to invade and spread."
+            },
+            {
+              "id": "l05-immunotherapy-and-cancer-treatment",
+              "title": "Immunotherapy and Cancer Treatment",
+              "summary": "Learners will analyze how checkpoint inhibitors and engineered T cells harness the immune system against tumors."
+            }
+          ]
+        },
+        {
+          "id": "m06-medical-ethics-and-healthcare-systems",
+          "title": "Medical Ethics and Healthcare Systems",
+          "summary": "Learners will evaluate complex bioethical dilemmas, health economics, and global healthcare delivery models.",
+          "lessons": [
+            {
+              "id": "l01-advanced-bioethical-frameworks",
+              "title": "Advanced Bioethical Frameworks",
+              "summary": "Learners will understand autonomy, beneficence, non-maleficence, and justice in complex clinical scenarios."
+            },
+            {
+              "id": "l02-allocation-of-scarce-medical-resources",
+              "title": "Allocation of Scarce Medical Resources",
+              "summary": "Learners will examine ethical principles guiding triage, organ transplantation, and treatment rationing."
+            },
+            {
+              "id": "l03-end-of-life-decision-making",
+              "title": "End of Life Decision Making",
+              "summary": "Learners will explore palliative care ethics, advance directives, and the definition of clinical death."
+            },
+            {
+              "id": "l04-health-economics-and-resource-utilization",
+              "title": "Health Economics and Resource Utilization",
+              "summary": "Learners will discover how healthcare financing, insurance structures, and cost-effectiveness analysis intersect."
+            },
+            {
+              "id": "l05-global-health-equity-and-delivery",
+              "title": "Global Health Equity and Delivery",
+              "summary": "Learners will analyze systemic disparities in healthcare access and strategies for global health interventions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Medicine Basics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-molecular-and-cellular-foundations",
+          "title": "Molecular and Cellular Foundations",
+          "summary": "The learner will understand how molecular signaling, cell biology and bioenergetics underlie normal function and disease at graduate depth.",
+          "lessons": [
+            {
+              "id": "l01-cell-signaling-networks-in-disease",
+              "title": "Cell Signaling Networks in Disease",
+              "summary": "Understand how signaling pathways relay information within cells and how their dysregulation drives disease."
+            },
+            {
+              "id": "l02-mitochondria-and-cellular-energy-failure",
+              "title": "Mitochondria and Cellular Energy Failure",
+              "summary": "Understand how mitochondrial function sustains cells and how energy failure contributes to degenerative and metabolic illness."
+            },
+            {
+              "id": "l03-programmed-cell-death-and-survival",
+              "title": "Programmed Cell Death and Survival",
+              "summary": "Understand how apoptosis, necroptosis and autophagy decide whether cells survive, and what goes wrong in disease."
+            },
+            {
+              "id": "l04-epigenetic-regulation-of-gene-expression",
+              "title": "Epigenetic Regulation of Gene Expression",
+              "summary": "Understand how chemical marks on DNA and histones change gene activity without altering the genetic sequence."
+            },
+            {
+              "id": "l05-stem-cells-and-tissue-repair",
+              "title": "Stem Cells and Tissue Repair",
+              "summary": "Understand how stem cells renew tissues and how regenerative approaches aim to restore damaged organs."
+            }
+          ]
+        },
+        {
+          "id": "m02-systems-physiology-and-integration",
+          "title": "Systems Physiology and Integration",
+          "summary": "The learner will understand how organ systems communicate and coordinate through neural, hormonal and mechanical control.",
+          "lessons": [
+            {
+              "id": "l01-neural-control-of-organ-function",
+              "title": "Neural Control of Organ Function",
+              "summary": "Understand how the autonomic and central nervous systems regulate organs in real time."
+            },
+            {
+              "id": "l02-endocrine-feedback-and-hormonal-axes",
+              "title": "Endocrine Feedback and Hormonal Axes",
+              "summary": "Understand how hormone axes use feedback loops to coordinate growth, stress and metabolism."
+            },
+            {
+              "id": "l03-cardiovascular-regulation-and-hemodynamics",
+              "title": "Cardiovascular Regulation and Hemodynamics",
+              "summary": "Understand how the heart and vessels adjust pressure and flow to meet changing demands."
+            },
+            {
+              "id": "l04-renal-physiology-and-fluid-balance",
+              "title": "Renal Physiology and Fluid Balance",
+              "summary": "Understand how the kidneys filter blood and fine-tune volume, osmolarity and waste removal."
+            },
+            {
+              "id": "l05-gut-microbiome-and-host-interaction",
+              "title": "Gut Microbiome and Host Interaction",
+              "summary": "Understand how intestinal microbes shape metabolism, immunity and disease risk."
+            }
+          ]
+        },
+        {
+          "id": "m03-biostatistics-and-research-methods",
+          "title": "Biostatistics and Research Methods",
+          "summary": "The learner will understand how quantitative methods turn data into trustworthy medical knowledge.",
+          "lessons": [
+            {
+              "id": "l01-probability-distributions-in-medical-data",
+              "title": "Probability Distributions in Medical Data",
+              "summary": "Understand how common distributions describe variation in biological measurements and outcomes."
+            },
+            {
+              "id": "l02-regression-models-for-clinical-outcomes",
+              "title": "Regression Models for Clinical Outcomes",
+              "summary": "Understand how regression adjusts for multiple factors to estimate relationships with outcomes."
+            },
+            {
+              "id": "l03-survival-analysis-and-time-to-event",
+              "title": "Survival Analysis and Time to Event",
+              "summary": "Understand how censoring and hazard ratios handle outcomes that unfold over time."
+            },
+            {
+              "id": "l04-power-sample-size-and-multiplicity",
+              "title": "Power, Sample Size and Multiplicity",
+              "summary": "Understand how study size and repeated testing affect the reliability of findings."
+            },
+            {
+              "id": "l05-causal-inference-from-observational-data",
+              "title": "Causal Inference from Observational Data",
+              "summary": "Understand how methods like propensity scores and instrumental variables approximate randomized evidence."
+            }
+          ]
+        },
+        {
+          "id": "m04-molecular-basis-of-disease",
+          "title": "Molecular Basis of Disease",
+          "summary": "The learner will understand how modern genomic and molecular tools reveal disease mechanisms and enable precision medicine.",
+          "lessons": [
+            {
+              "id": "l01-genome-sequencing-in-clinical-practice",
+              "title": "Genome Sequencing in Clinical Practice",
+              "summary": "Understand how sequencing technologies find disease-related variants and how results are interpreted."
+            },
+            {
+              "id": "l02-polygenic-risk-and-complex-traits",
+              "title": "Polygenic Risk and Complex Traits",
+              "summary": "Understand how many small genetic effects combine to shape risk for common diseases."
+            },
+            {
+              "id": "l03-somatic-mutation-and-tumor-profiling",
+              "title": "Somatic Mutation and Tumor Profiling",
+              "summary": "Understand how profiling a tumor's mutations guides understanding of its behavior."
+            },
+            {
+              "id": "l04-proteomics-and-metabolomics-biomarkers",
+              "title": "Proteomics and Metabolomics Biomarkers",
+              "summary": "Understand how measuring proteins and metabolites yields biomarkers of disease state."
+            },
+            {
+              "id": "l05-gene-therapy-and-genome-editing",
+              "title": "Gene Therapy and Genome Editing",
+              "summary": "Understand how gene replacement and editing tools aim to correct disease at its source and what limits them."
+            }
+          ]
+        },
+        {
+          "id": "m05-neurobiology-and-mental-health",
+          "title": "Neurobiology and Mental Health",
+          "summary": "The learner will understand the biological basis of brain disorders and how medicine approaches them.",
+          "lessons": [
+            {
+              "id": "l01-synaptic-transmission-and-plasticity",
+              "title": "Synaptic Transmission and Plasticity",
+              "summary": "Understand how neurons communicate and how synapses change with experience."
+            },
+            {
+              "id": "l02-neurodegeneration-and-protein-misfolding",
+              "title": "Neurodegeneration and Protein Misfolding",
+              "summary": "Understand how misfolded proteins and neuronal loss drive disorders like Alzheimer disease and Parkinson disease."
+            },
+            {
+              "id": "l03-pain-pathways-and-central-sensitization",
+              "title": "Pain Pathways and Central Sensitization",
+              "summary": "Understand how pain signals are generated, amplified and modulated in the nervous system."
+            },
+            {
+              "id": "l04-biology-of-depression-and-anxiety",
+              "title": "Biology of Depression and Anxiety",
+              "summary": "Understand current biological models of mood and anxiety disorders and their limits."
+            },
+            {
+              "id": "l05-sleep-circadian-rhythms-and-health",
+              "title": "Sleep, Circadian Rhythms and Health",
+              "summary": "Understand how the body clock and sleep shape metabolism, cognition and disease risk."
+            }
+          ]
+        },
+        {
+          "id": "m06-translational-and-digital-medicine",
+          "title": "Translational and Digital Medicine",
+          "summary": "The learner will understand how discoveries move into practice and how data technologies are reshaping care.",
+          "lessons": [
+            {
+              "id": "l01-bench-to-bedside-translation",
+              "title": "From Bench to Bedside Translation",
+              "summary": "Understand why many promising discoveries fail to become treatments and how translational pipelines try to bridge the gap."
+            },
+            {
+              "id": "l02-biomarkers-and-surrogate-endpoints",
+              "title": "Biomarkers and Surrogate Endpoints",
+              "summary": "Understand how biomarkers stand in for clinical outcomes and the risks of relying on them."
+            },
+            {
+              "id": "l03-machine-learning-in-clinical-prediction",
+              "title": "Machine Learning in Clinical Prediction",
+              "summary": "Understand how predictive models are built, validated and where they can fail."
+            },
+            {
+              "id": "l04-electronic-records-and-health-data",
+              "title": "Electronic Records and Health Data",
+              "summary": "Understand how health records and large datasets support care and research, and their quality limitations."
+            },
+            {
+              "id": "l05-precision-medicine-and-personalized-care",
+              "title": "Precision Medicine and Personalized Care",
+              "summary": "Understand how combining genetic, molecular and clinical data aims to tailor prevention and treatment to individuals."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

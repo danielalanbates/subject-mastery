@@ -389,6 +389,207 @@
           "summary": "Learners will understand which great questions from this path remain open, why progress in philosophy often means sharper questions rather than final answers, and how to keep thinking philosophically."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Philosophy at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-social-epistemology-and-evidence",
+          "title": "Social Epistemology and Evidence",
+          "summary": "Learners will explore how knowledge is produced and shared within social groups and how to rationally update beliefs based on new information.",
+          "lessons": [
+            {
+              "id": "l01-testimony-and-social-trust",
+              "title": "Testimony and Social Trust",
+              "summary": "Learners will understand the debate between reductionists and non-reductionists regarding whether we can trust the word of others without independent evidence of their reliability."
+            },
+            {
+              "id": "l02-epistemic-injustice-and-credibility",
+              "title": "Epistemic Injustice and Credibility",
+              "summary": "Learners will understand how social prejudices can unfairly deflate the credibility of a speaker, a concept developed by Miranda Fricker."
+            },
+            {
+              "id": "l03-problem-of-peer-disagreement",
+              "title": "The Problem of Peer Disagreement",
+              "summary": "Learners will understand the arguments for and against the conciliationist view that we should adjust our confidence when an equally qualified expert disagrees with us."
+            },
+            {
+              "id": "l04-bayesianism-and-probabilistic-reasoning",
+              "title": "Bayesianism and Probabilistic Reasoning",
+              "summary": "Learners will understand how to use the principles of probability to update the strength of their beliefs in response to new evidence."
+            },
+            {
+              "id": "l05-virtue-epistemology-and-intellectual",
+              "title": "Virtue Epistemology and Intellectual Character",
+              "summary": "Learners will understand the view that knowledge is best understood as a product of stable intellectual virtues rather than just a property of specific beliefs."
+            }
+          ]
+        },
+        {
+          "id": "m02-modality-and-metaphysical-structure",
+          "title": "Modality and Metaphysical Structure",
+          "summary": "Learners will examine the nature of possibility, necessity, and the underlying structure of reality beyond simple existence.",
+          "lessons": [
+            {
+              "id": "l01-modal-realism-and-possible-worlds",
+              "title": "Modal Realism and Possible Worlds",
+              "summary": "Learners will understand David Lewis's argument that possible worlds are just as real as our actual world and the objections to this literal interpretation."
+            },
+            {
+              "id": "l02-essentialism-and-necessary-properties",
+              "title": "Essentialism and Necessary Properties",
+              "summary": "Learners will understand the distinction between properties a thing has accidentally and those it must have to be the thing it is."
+            },
+            {
+              "id": "l03-grounding-and-metaphysical-dependence",
+              "title": "Grounding and Metaphysical Dependence",
+              "summary": "Learners will understand the concept of grounding, where some facts are considered more fundamental than others and explain why those other facts exist."
+            },
+            {
+              "id": "l04-realism-and-nominalism-about-universals",
+              "title": "Realism and Nominalism about Universals",
+              "summary": "Learners will understand the debate over whether general properties like redness exist independently of the specific objects that possess them."
+            },
+            {
+              "id": "l05-endurantism-and-perdurantism",
+              "title": "Endurantism and Perdurantism",
+              "summary": "Learners will understand the competing theories of how objects persist through time, either by being wholly present at every moment or by having temporal parts."
+            }
+          ]
+        },
+        {
+          "id": "m03-metaethics-and-moral-psychology",
+          "title": "Metaethics and Moral Psychology",
+          "summary": "Learners will investigate the nature of moral language and the psychological states that drive moral action.",
+          "lessons": [
+            {
+              "id": "l01-open-question-and-non-naturalism",
+              "title": "The Open Question and Non Naturalism",
+              "summary": "Learners will understand George Edward Moore's argument that goodness cannot be defined by natural properties like pleasure or evolution."
+            },
+            {
+              "id": "l02-emotivism-and-moral-expressivism",
+              "title": "Emotivism and Moral Expressivism",
+              "summary": "Learners will understand the view that moral claims do not state facts but instead express the speaker's feelings or commitments."
+            },
+            {
+              "id": "l03-moral-error-theory-and-fictionalism",
+              "title": "Moral Error Theory and Fictionalism",
+              "summary": "Learners will understand John Mackie's argument that all moral claims are false because they assume the existence of objective values that do not exist."
+            },
+            {
+              "id": "l04-internalism-and-the-motivating-state",
+              "title": "Internalism and the Motivating State",
+              "summary": "Learners will understand the debate over whether a moral judgment is enough to move a person to action or if a separate desire is required."
+            },
+            {
+              "id": "l05-moral-luck-and-agency",
+              "title": "Moral Luck and Agency",
+              "summary": "Learners will understand the challenge posed by Thomas Nagel and Bernard Williams regarding how we can be held responsible for outcomes influenced by factors beyond our control."
+            }
+          ]
+        },
+        {
+          "id": "m04-philosophy-of-language",
+          "title": "Philosophy of Language",
+          "summary": "Learners will analyze how words refer to the world and how meaning is generated through social use.",
+          "lessons": [
+            {
+              "id": "l01-reference-and-rigid-designators",
+              "title": "Reference and Rigid Designators",
+              "summary": "Learners will understand Saul Kripke's argument that names refer to the same object in every possible world, regardless of how we describe that object."
+            },
+            {
+              "id": "l02-speech-acts-and-performative-utterances",
+              "title": "Speech Acts and Performative Utterances",
+              "summary": "Learners will understand John Austin's distinction between saying something and doing something, such as promising or marrying, through speech."
+            },
+            {
+              "id": "l03-private-language-and-rule-following",
+              "title": "Private Language and Rule Following",
+              "summary": "Learners will understand the later Wittgenstein's argument that meaning is a social practice and that a language understandable only to one person is impossible."
+            },
+            {
+              "id": "l04-grice-and-conversational-implicature",
+              "title": "Grice and Conversational Implicature",
+              "summary": "Learners will understand how we communicate more than what we literally say by relying on shared expectations of cooperation in conversation."
+            },
+            {
+              "id": "l05-holism-and-the-indeterminacy-of-translation",
+              "title": "Holism and the Indeterminacy of Translation",
+              "summary": "Learners will understand Willard Van Orman Quine's argument that there is no single correct way to translate a language because meaning depends on an entire system of belief."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-political-philosophy",
+          "title": "Advanced Political Philosophy",
+          "summary": "Learners will evaluate modern theories of justice, rights, and the relationship between the individual and the state.",
+          "lessons": [
+            {
+              "id": "l01-justice-as-fairness-and-its-critics",
+              "title": "Justice as Fairness and Its Critics",
+              "summary": "Learners will understand John Rawls's use of the original position and the veil of ignorance to derive principles for a just society."
+            },
+            {
+              "id": "l02-entitlement-theory-of-justice",
+              "title": "The Entitlement Theory of Justice",
+              "summary": "Learners will understand Robert Nozick's libertarian argument that justice consists in respecting individual rights to property and self-ownership."
+            },
+            {
+              "id": "l03-capabilities-approach-to-well-being",
+              "title": "The Capabilities Approach to Well Being",
+              "summary": "Learners will understand the framework developed by Amartya Sen and Martha Nussbaum that measures justice by what people are actually able to do and be."
+            },
+            {
+              "id": "l04-critical-theory-and-communicative",
+              "title": "Critical Theory and Communicative Rationality",
+              "summary": "Learners will understand Jurgen Habermas's theory of how open and uncoerced dialogue can ground democratic legitimacy."
+            },
+            {
+              "id": "l05-feminist-epistemology-and-standpoint-theory",
+              "title": "Feminist Epistemology and Standpoint Theory",
+              "summary": "Learners will understand the argument that a person's social and political position provides unique insights into the nature of power and knowledge."
+            }
+          ]
+        },
+        {
+          "id": "m06-philosophy-of-science-and-biology",
+          "title": "Philosophy of Science and Biology",
+          "summary": "Learners will examine the logic of scientific discovery and the philosophical questions raised by the study of living systems.",
+          "lessons": [
+            {
+              "id": "l01-underdetermination-and-theory-choice",
+              "title": "Underdetermination and Theory Choice",
+              "summary": "Learners will understand the argument that the same set of data can often support multiple, conflicting scientific theories."
+            },
+            {
+              "id": "l02-structural-realism-and-scientific-change",
+              "title": "Structural Realism and Scientific Change",
+              "summary": "Learners will understand the view that while our descriptions of entities may change, the mathematical structures of our successful theories capture real relations in nature."
+            },
+            {
+              "id": "l03-units-of-selection",
+              "title": "The Units of Selection",
+              "summary": "Learners will understand the debate over whether natural selection acts primarily on genes, individual organisms, or entire groups."
+            },
+            {
+              "id": "l04-biological-function-and-teleology",
+              "title": "Biological Function and Teleology",
+              "summary": "Learners will understand how philosophers define the purpose or function of a biological trait without appealing to a conscious designer."
+            },
+            {
+              "id": "l05-species-problem-and-classification",
+              "title": "The Species Problem and Classification",
+              "summary": "Learners will understand the difficulties in defining what a species is and whether biological categories represent real divisions in nature."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

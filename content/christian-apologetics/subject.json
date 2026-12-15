@@ -389,6 +389,207 @@
           "summary": "Learners will reflect on balancing logical precision with empathy, self-awareness, and respectful discourse."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Christian Apologetics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-epistemology-of-religious-belief",
+          "title": "Advanced Epistemology of Religious Belief",
+          "summary": "Learners will examine the sophisticated structures of justification and the role of probability in defending theistic claims.",
+          "lessons": [
+            {
+              "id": "l01-bayesian-probability-in-cumulative-cases",
+              "title": "Bayesian Probability in Cumulative Cases",
+              "summary": "Understand how Bayes' Theorem is applied to weight the combined evidence for the existence of God."
+            },
+            {
+              "id": "l02-internalism-and-externalism-in-faith",
+              "title": "Internalism and Externalism in Faith",
+              "summary": "Analyze the debate between having internal access to reasons for belief versus external reliable processes."
+            },
+            {
+              "id": "l03-sensus-divinitatis-and-natural-knowledge",
+              "title": "The Sensus Divinitatis and Natural Knowledge",
+              "summary": "Explore the Reformed claim that humans possess an innate, non-inferential awareness of the divine."
+            },
+            {
+              "id": "l04-phenomenological-approaches-to-the-divine",
+              "title": "Phenomenological Approaches to the Divine",
+              "summary": "Examine how the experience of the 'givenness' of God informs modern philosophical defenses of faith."
+            },
+            {
+              "id": "l05-testimony-as-a-source-of-knowledge",
+              "title": "Testimony as a Source of Knowledge",
+              "summary": "Evaluate the epistemic status of religious testimony and the conditions under which it constitutes knowledge."
+            }
+          ]
+        },
+        {
+          "id": "m02-philosophy-of-mind-and-the-soul",
+          "title": "Philosophy of Mind and the Soul",
+          "summary": "Learners will explore the metaphysical arguments for the existence of a non-physical mind or soul.",
+          "lessons": [
+            {
+              "id": "l01-substance-dualism-and-the-human-person",
+              "title": "Substance Dualism and the Human Person",
+              "summary": "Investigate the arguments for the soul as a distinct substance from the physical body."
+            },
+            {
+              "id": "l02-hard-problem-of-consciousness",
+              "title": "The Hard Problem of Consciousness",
+              "summary": "Understand why the subjective experience of consciousness poses a challenge to purely physicalist worldviews."
+            },
+            {
+              "id": "l03-argument-from-reason",
+              "title": "The Argument from Reason",
+              "summary": "Analyze the claim that human rationality is incompatible with a strictly naturalistic account of the mind."
+            },
+            {
+              "id": "l04-physicalism-and-the-problem-of-agency",
+              "title": "Physicalism and the Problem of Agency",
+              "summary": "Examine whether moral responsibility and free agency can be maintained within a deterministic physical system."
+            },
+            {
+              "id": "l05-hylomorphism-and-the-integrated-self",
+              "title": "Hylomorphism and the Integrated Self",
+              "summary": "Explore the Aristotelian-Thomistic view of the soul as the form of the body and its apologetic utility."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-biblical-and-historical-criticism",
+          "title": "Advanced Biblical and Historical Criticism",
+          "summary": "Learners will engage with complex scholarly debates regarding the formation and historical integrity of the scriptures.",
+          "lessons": [
+            {
+              "id": "l01-synoptic-problem-and-apologetic-implications",
+              "title": "The Synoptic Problem and Apologetic Implications",
+              "summary": "Understand how theories of Gospel interdependence affect arguments for the reliability of the eyewitness record."
+            },
+            {
+              "id": "l02-johannine-question-and-historical",
+              "title": "The Johannine Question and Historical Reliability",
+              "summary": "Evaluate the unique historical and theological challenges presented by the Gospel of John."
+            },
+            {
+              "id": "l03-canonization-and-the-early-church-fathers",
+              "title": "Canonization and the Early Church Fathers",
+              "summary": "Examine the historical process and criteria used by the early church to recognize authoritative scripture."
+            },
+            {
+              "id": "l04-gnostic-challenge-and-alternative",
+              "title": "The Gnostic Challenge and Alternative Christianities",
+              "summary": "Analyze the Nag Hammadi texts and the scholarly debate over 'lost Christianities' in the second century."
+            },
+            {
+              "id": "l05-archaeology-and-the-old-testament",
+              "title": "Archaeology and the Old Testament",
+              "summary": "Assess the historical evidence for the Patriarchal, Exodus, and Monarchical periods of Israelite history."
+            }
+          ]
+        },
+        {
+          "id": "m04-complex-problems-in-theodicy",
+          "title": "Complex Problems in Theodicy",
+          "summary": "Learners will tackle the most difficult challenges to the goodness of God, including animal pain and divine silence.",
+          "lessons": [
+            {
+              "id": "l01-problem-of-animal-suffering",
+              "title": "The Problem of Animal Suffering",
+              "summary": "Explore philosophical responses to the existence of pain in the natural world prior to human arrival."
+            },
+            {
+              "id": "l02-divine-sovereignty-and-human-freedom",
+              "title": "Divine Sovereignty and Human Freedom",
+              "summary": "Compare Molinist, Thomist, and Open Theist models of how God relates to free human choices."
+            },
+            {
+              "id": "l03-doctrine-of-hell-and-justice",
+              "title": "The Doctrine of Hell and Justice",
+              "summary": "Analyze the moral and philosophical arguments surrounding eternal punishment, annihilationism, and universalism."
+            },
+            {
+              "id": "l04-horrendous-evils-and-divine-presence",
+              "title": "Horrendous Evils and Divine Presence",
+              "summary": "Examine theodices that focus on the redemptive participation of God in the most extreme forms of human suffering."
+            },
+            {
+              "id": "l05-problem-of-divine-silence",
+              "title": "The Problem of Divine Silence",
+              "summary": "Investigate why God might remain hidden from those who are sincerely seeking a relationship with Him."
+            }
+          ]
+        },
+        {
+          "id": "m05-engaging-global-and-secular-worldviews",
+          "title": "Engaging Global and Secular Worldviews",
+          "summary": "Learners will perform a comparative analysis of Christian truth claims against major competing systems of thought.",
+          "lessons": [
+            {
+              "id": "l01-islamic-philosophy-and-the-trinity",
+              "title": "Islamic Philosophy and the Trinity",
+              "summary": "Understand the metaphysical differences between Islamic Tawhid and the Christian doctrine of the Triune God."
+            },
+            {
+              "id": "l02-buddhist-metaphysics-and-the-soul",
+              "title": "Buddhist Metaphysics and the Soul",
+              "summary": "Compare the Buddhist concept of 'Anatta' or no-self with the Christian understanding of personal identity."
+            },
+            {
+              "id": "l03-secular-humanism-and-human-dignity",
+              "title": "Secular Humanism and Human Dignity",
+              "summary": "Evaluate whether a naturalistic worldview can provide a sufficient grounding for universal human rights."
+            },
+            {
+              "id": "l04-pantheism-and-the-problem-of-distinction",
+              "title": "Pantheism and the Problem of Distinction",
+              "summary": "Analyze the logical challenges of worldviews that collapse the distinction between the Creator and the creation."
+            },
+            {
+              "id": "l05-post-secularism-and-the-return-of-religion",
+              "title": "Post-Secularism and the Return of Religion",
+              "summary": "Examine the resurgence of religious influence in modern social and political philosophy."
+            }
+          ]
+        },
+        {
+          "id": "m06-aesthetics-and-cultural-apologetics",
+          "title": "Aesthetics and Cultural Apologetics",
+          "summary": "Learners will study how beauty, narrative, and technology intersect with the defense of the Christian faith.",
+          "lessons": [
+            {
+              "id": "l01-argument-from-beauty",
+              "title": "The Argument from Beauty",
+              "summary": "Explore the claim that aesthetic experience points toward a transcendent source of objective value."
+            },
+            {
+              "id": "l02-narrative-apologetics-and-the-power-of-story",
+              "title": "Narrative Apologetics and the Power of Story",
+              "summary": "Understand how the structure of human stories reflects the 'True Myth' of the Gospel."
+            },
+            {
+              "id": "l03-technology-and-the-image-of-god",
+              "title": "Technology and the Image of God",
+              "summary": "Analyze the apologetic challenges posed by Artificial Intelligence, Transhumanism, and biotechnology."
+            },
+            {
+              "id": "l04-ethics-of-persuasion-and-rhetoric",
+              "title": "The Ethics of Persuasion and Rhetoric",
+              "summary": "Evaluate the moral responsibilities of the apologist in how they communicate truth in a digital age."
+            },
+            {
+              "id": "l05-cultural-liturgies-and-secular-desires",
+              "title": "Cultural Liturgies and Secular Desires",
+              "summary": "Examine how secular practices shape human identity and how apologetics can address the 'desires of the heart'."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

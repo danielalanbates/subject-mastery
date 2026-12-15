@@ -384,6 +384,207 @@
           "summary": "Reflect on how theory continues to evolve with new technology and global influences."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Music Theory at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-chromaticism-and-harmonic-expansion",
+          "title": "Chromaticism and Harmonic Expansion",
+          "summary": "Learners will explore advanced harmonic techniques that move beyond the diatonic scale into the rich world of chromaticism.",
+          "lessons": [
+            {
+              "id": "l01-secondary-functions-and-tonicization",
+              "title": "Secondary Functions and Tonicization",
+              "summary": "Understand how to temporarily treat a non-tonic chord as a key center using secondary dominants and leading tones."
+            },
+            {
+              "id": "l02-neapolitan-sixth-chord",
+              "title": "The Neapolitan Sixth Chord",
+              "summary": "Identify the construction and resolution of the major triad built on the lowered second scale degree."
+            },
+            {
+              "id": "l03-augmented-sixth-chord-varieties",
+              "title": "Augmented Sixth Chord Varieties",
+              "summary": "Learn to distinguish between Italian, French, and German augmented sixth chords and their roles in approaching the dominant."
+            },
+            {
+              "id": "l04-enharmonic-modulation-strategies",
+              "title": "Enharmonic Modulation Strategies",
+              "summary": "Discover how to pivot between distant keys by reinterpreting the function of a single pitch or chord."
+            },
+            {
+              "id": "l05-linear-chromaticism-and-voice-leading",
+              "title": "Linear Chromaticism and Voice Leading",
+              "summary": "Analyze how chromatic passing tones and neighbor notes create smooth transitions in late Romantic harmonic textures."
+            }
+          ]
+        },
+        {
+          "id": "m02-counterpoint-and-polyphonic-design",
+          "title": "Counterpoint and Polyphonic Design",
+          "summary": "Learners will master the art of combining independent melodic lines to create a cohesive polyphonic texture.",
+          "lessons": [
+            {
+              "id": "l01-two-voice-species-counterpoint",
+              "title": "Two Voice Species Counterpoint",
+              "summary": "Apply the fundamental rules of interval control and melodic independence in a two-part texture."
+            },
+            {
+              "id": "l02-imitative-techniques-and-canons",
+              "title": "Imitative Techniques and Canons",
+              "summary": "Explore the mechanics of strict imitation where one voice follows another at a specific time and pitch interval."
+            },
+            {
+              "id": "l03-fugue-subject-and-answer",
+              "title": "Fugue Subject and Answer",
+              "summary": "Understand the structural opening of a fugue including the relationship between the subject and its dominant answer."
+            },
+            {
+              "id": "l04-invertible-counterpoint-and-voice-exchange",
+              "title": "Invertible Counterpoint and Voice Exchange",
+              "summary": "Learn how to write melodies that function correctly even when their vertical positions are swapped."
+            },
+            {
+              "id": "l05-contrapuntal-development-in-variation",
+              "title": "Contrapuntal Development in Variation",
+              "summary": "Master the use of augmentation, diminution, and retrograde to transform melodic material within a polyphonic work."
+            }
+          ]
+        },
+        {
+          "id": "m03-post-tonal-theory-and-sets",
+          "title": "Post Tonal Theory and Sets",
+          "summary": "Learners will acquire tools for analyzing music that lacks a traditional tonal center using mathematical and structural methods.",
+          "lessons": [
+            {
+              "id": "l01-pitch-class-set-basics",
+              "title": "Pitch Class Set Basics",
+              "summary": "Understand how to group notes into sets and identify their normal form regardless of octave or register."
+            },
+            {
+              "id": "l02-interval-class-vectors",
+              "title": "Interval Class Vectors",
+              "summary": "Learn to measure the total interval content of a set to predict its unique harmonic flavor."
+            },
+            {
+              "id": "l03-transposition-and-inversion-operations",
+              "title": "Transposition and Inversion Operations",
+              "summary": "Discover how sets relate to one another through mathematical shifts and mirror-image reflections."
+            },
+            {
+              "id": "l04-combinatoriality-in-twelve-tone-music",
+              "title": "Combinatoriality in Twelve Tone Music",
+              "summary": "Explore how specific twelve-tone rows can be combined to avoid pitch repetition across different voices."
+            },
+            {
+              "id": "l05-total-serialism-and-parameter-control",
+              "title": "Total Serialism and Parameter Control",
+              "summary": "Understand the extension of serial techniques to rhythm, dynamics, and articulation for complete structural control."
+            }
+          ]
+        },
+        {
+          "id": "m04-large-scale-musical-architecture",
+          "title": "Large Scale Musical Architecture",
+          "summary": "Learners will analyze complex and extended musical forms that go beyond standard binary and ternary structures.",
+          "lessons": [
+            {
+              "id": "l01-sonata-rondo-hybrid-structures",
+              "title": "Sonata Rondo Hybrid Structures",
+              "summary": "Analyze how the recurring refrain of a rondo integrates with the developmental sections of a sonata."
+            },
+            {
+              "id": "l02-cyclic-form-and-thematic-unity",
+              "title": "Cyclic Form and Thematic Unity",
+              "summary": "Understand how composers use the same melodic material across multiple movements to create a unified work."
+            },
+            {
+              "id": "l03-narrative-design-in-program-music",
+              "title": "Narrative Design in Program Music",
+              "summary": "Explore how musical form is dictated by external stories, poems, or visual art in symphonic poems."
+            },
+            {
+              "id": "l04-introduction-to-schenkerian-reduction",
+              "title": "Introduction to Schenkerian Reduction",
+              "summary": "Learn the basics of identifying the fundamental melodic and harmonic skeleton beneath a complex musical surface."
+            },
+            {
+              "id": "l05-proportional-design-and-golden-section",
+              "title": "Proportional Design and Golden Section",
+              "summary": "Investigate how mathematical ratios and symmetry influence the timing and placement of musical climaxes."
+            }
+          ]
+        },
+        {
+          "id": "m05-jazz-and-popular-music-systems",
+          "title": "Jazz and Popular Music Systems",
+          "summary": "Learners will apply theoretical concepts to the harmonic and rhythmic language of jazz and contemporary popular music.",
+          "lessons": [
+            {
+              "id": "l01-upper-extensions-and-altered-dominants",
+              "title": "Upper Extensions and Altered Dominants",
+              "summary": "Learn to use ninths, elevenths, and thirteenths to add color and tension to standard chord progressions."
+            },
+            {
+              "id": "l02-chord-scale-relationships-in-jazz",
+              "title": "Chord Scale Relationships in Jazz",
+              "summary": "Understand which specific modes and scales correspond to different chord types for effective improvisation."
+            },
+            {
+              "id": "l03-tritone-substitution-and-reharmonization",
+              "title": "Tritone Substitution and Reharmonization",
+              "summary": "Master the technique of replacing a dominant chord with another a tritone away to create chromatic bass movement."
+            },
+            {
+              "id": "l04-metric-modulation-and-temporal-shifting",
+              "title": "Metric Modulation and Temporal Shifting",
+              "summary": "Explore how to transition between different tempos by reinterpreting a rhythmic subdivision as a new pulse."
+            },
+            {
+              "id": "l05-microtonality-and-just-intonation",
+              "title": "Microtonality and Just Intonation",
+              "summary": "Investigate musical systems that use intervals smaller than a half step and non-tempered tuning methods."
+            }
+          ]
+        },
+        {
+          "id": "m06-orchestration-and-acoustic-texture",
+          "title": "Orchestration and Acoustic Texture",
+          "summary": "Learners will understand how the physical properties of instruments and sound combine to create orchestral color.",
+          "lessons": [
+            {
+              "id": "l01-harmonic-series-and-timbral-color",
+              "title": "Harmonic Series and Timbral Color",
+              "summary": "Understand how the prominence of specific overtones defines the unique sound of different instruments."
+            },
+            {
+              "id": "l02-orchestral-doubling-and-voice-balance",
+              "title": "Orchestral Doubling and Voice Balance",
+              "summary": "Learn the principles of combining instruments to reinforce melodies or create new composite colors."
+            },
+            {
+              "id": "l03-textural-layering-and-density",
+              "title": "Textural Layering and Density",
+              "summary": "Analyze the distribution of musical material across foreground, middleground, and background layers in an ensemble."
+            },
+            {
+              "id": "l04-idiomatic-writing-for-instrument-families",
+              "title": "Idiomatic Writing for Instrument Families",
+              "summary": "Discover the technical strengths and limitations of strings, woodwinds, brass, and percussion in an orchestral context."
+            },
+            {
+              "id": "l05-electronic-synthesis-and-sound-design",
+              "title": "Electronic Synthesis and Sound Design",
+              "summary": "Explore the theoretical foundations of creating sound from scratch using oscillators, filters, and envelopes."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

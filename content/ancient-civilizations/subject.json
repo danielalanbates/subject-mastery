@@ -389,6 +389,207 @@
           "summary": "Reflect on how the study of the ancient world continues to shape modern identity and politics."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Ancient Civilizations at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-historiography-and-ancient-sources",
+          "title": "Historiography and Ancient Sources",
+          "summary": "The learner will understand how modern scholars weigh inscriptions, archaeology and biased ancient authors to build competing accounts of antiquity.",
+          "lessons": [
+            {
+              "id": "l01-herodotus-and-thucydides-as-sources",
+              "title": "Herodotus and Thucydides as Sources",
+              "summary": "The learner will understand how the first Greek historians worked, what they got right, and where their biases and gaps limit them."
+            },
+            {
+              "id": "l02-reading-royal-inscriptions-critically",
+              "title": "Reading Royal Inscriptions Critically",
+              "summary": "The learner will understand how kings' monuments from Egypt, Assyria and Persia mix record with propaganda and how historians test them."
+            },
+            {
+              "id": "l03-papyri-ostraca-and-everyday-records",
+              "title": "Papyri, Ostraca, and Everyday Records",
+              "summary": "The learner will understand how humble documents reveal ordinary economic and social life that elite authors ignored."
+            },
+            {
+              "id": "l04-archaeology-versus-text-disputes",
+              "title": "Archaeology Versus Text Disputes",
+              "summary": "The learner will understand how scholars resolve cases where excavated evidence contradicts written tradition, such as the Trojan War and the Exodus."
+            },
+            {
+              "id": "l05-modern-theory-and-ancient-evidence",
+              "title": "Modern Theory and Ancient Evidence",
+              "summary": "The learner will understand how Marxist, postcolonial and world-systems approaches shape interpretation of ancient evidence and where they strain it."
+            }
+          ]
+        },
+        {
+          "id": "m02-early-states-and-political-economy",
+          "title": "Early States and Political Economy",
+          "summary": "The learner will understand how scholars explain the origins, finance and organization of ancient states using comparative evidence.",
+          "lessons": [
+            {
+              "id": "l01-theories-of-the-origin-of-states",
+              "title": "Theories of the Origin of States",
+              "summary": "The learner will understand the competing hypotheses of irrigation, warfare, trade and elite competition and the evidence for each."
+            },
+            {
+              "id": "l02-temple-and-palace-economies",
+              "title": "Temple and Palace Economies",
+              "summary": "The learner will understand how redistribution and storage worked in Bronze Age institutions, as shown by tablet archives."
+            },
+            {
+              "id": "l03-taxation-tribute-and-coinage",
+              "title": "Taxation, Tribute, and Coinage",
+              "summary": "The learner will understand how ancient states extracted resources and how the invention of coinage around the 600s BCE changed fiscal practice."
+            },
+            {
+              "id": "l04-slavery-and-dependent-labor",
+              "title": "Slavery and Dependent Labor",
+              "summary": "The learner will understand the varied forms of unfree labor across ancient societies and how we estimate its scale from fragmentary sources."
+            },
+            {
+              "id": "l05-bureaucracy-and-scribal-elites",
+              "title": "Bureaucracy and Scribal Elites",
+              "summary": "The learner will understand how literate administrators sustained states and shaped the records that survive."
+            }
+          ]
+        },
+        {
+          "id": "m03-bronze-age-collapse-and-aftermath",
+          "title": "Bronze Age Collapse and Aftermath",
+          "summary": "The learner will understand the interconnected Late Bronze Age world, its breakdown around 1200 BCE, and the new orders that followed.",
+          "lessons": [
+            {
+              "id": "l01-late-bronze-age-international-system",
+              "title": "The Late Bronze Age International System",
+              "summary": "The learner will understand the diplomatic and trade links shown by the Amarna letters among Egypt, Hatti, Babylon and Mycenaean Greece."
+            },
+            {
+              "id": "l02-mycenaean-palaces-and-linear-b",
+              "title": "Mycenaean Palaces and Linear B",
+              "summary": "The learner will understand what decipherment of Linear B tablets reveals about palace administration in Greece."
+            },
+            {
+              "id": "l03-hittites-and-anatolian-power",
+              "title": "The Hittites and Anatolian Power",
+              "summary": "The learner will understand how the Hittite state is reconstructed from archives at Hattusa and its role in regional politics."
+            },
+            {
+              "id": "l04-causes-of-the-collapse-debate",
+              "title": "Causes of the Collapse Debate",
+              "summary": "The learner will understand the competing explanations of drought, earthquakes, invasions and systemic failure, and how the Sea Peoples evidence is read."
+            },
+            {
+              "id": "l05-phoenicians-israelites-and-iron-age-recovery",
+              "title": "Phoenicians, Israelites, and Iron Age Recovery",
+              "summary": "The learner will understand how new alphabetic and iron-using societies emerged and how the Hebrew Bible is used cautiously as a source."
+            }
+          ]
+        },
+        {
+          "id": "m04-hellenistic-world-and-cultural-exchange",
+          "title": "Hellenistic World and Cultural Exchange",
+          "summary": "The learner will understand how Alexander's conquests created interconnected kingdoms and cultural blending from Egypt to Central Asia.",
+          "lessons": [
+            {
+              "id": "l01-alexander-and-his-ancient-biographers",
+              "title": "Alexander and His Ancient Biographers",
+              "summary": "The learner will understand Alexander's campaigns and why accounts written centuries later demand careful scrutiny."
+            },
+            {
+              "id": "l02-successor-kingdoms-and-dynastic-rivalry",
+              "title": "Successor Kingdoms and Dynastic Rivalry",
+              "summary": "The learner will understand how the Ptolemaic, Seleucid and Antigonid states formed and competed."
+            },
+            {
+              "id": "l03-ptolemaic-egypt-and-alexandria",
+              "title": "Ptolemaic Egypt and Alexandria",
+              "summary": "The learner will understand how Greek rulers governed Egypt and how Alexandria's library and scholarship are known from fragmentary evidence."
+            },
+            {
+              "id": "l04-greco-bactria-and-indo-greek-kingdoms",
+              "title": "Greco-Bactria and Indo-Greek Kingdoms",
+              "summary": "The learner will understand how coins and sparse texts reveal Greek rule in Central Asia and northern India."
+            },
+            {
+              "id": "l05-hellenistic-science-and-philosophy",
+              "title": "Hellenistic Science and Philosophy",
+              "summary": "The learner will understand the achievements of figures such as Eratosthenes and the Stoics and Epicureans, and how their work survives."
+            }
+          ]
+        },
+        {
+          "id": "m05-religion-ideology-and-power",
+          "title": "Religion, Ideology, and Power",
+          "summary": "The learner will understand how ritual, belief and ideology legitimized rule and shaped ancient societies across cultures.",
+          "lessons": [
+            {
+              "id": "l01-sacrifice-and-ritual-in-antiquity",
+              "title": "Sacrifice and Ritual in Antiquity",
+              "summary": "The learner will understand what sacrifice meant across cultures and how archaeology and texts jointly reconstruct ritual practice."
+            },
+            {
+              "id": "l02-ruler-cult-and-imperial-ideology",
+              "title": "Ruler Cult and Imperial Ideology",
+              "summary": "The learner will understand how deification of kings and emperors in Greece, Rome and Egypt supported political authority."
+            },
+            {
+              "id": "l03-axial-age-debate",
+              "title": "The Axial Age Debate",
+              "summary": "The learner will understand the argument that ethical and philosophical traditions arose together around the middle of the first millennium BCE and the criticisms of it."
+            },
+            {
+              "id": "l04-judaism-christianity-and-roman-power",
+              "title": "Judaism, Christianity, and Roman Power",
+              "summary": "The learner will understand how early Jewish and Christian communities interacted with Rome, and how biased sources complicate the picture."
+            },
+            {
+              "id": "l05-women-and-gender-in-antiquity",
+              "title": "Women and Gender in Antiquity",
+              "summary": "The learner will understand how gender roles and women's lives are recovered from tomb evidence, legal texts and male-authored literature."
+            }
+          ]
+        },
+        {
+          "id": "m06-late-antiquity-and-transformation",
+          "title": "Late Antiquity and Transformation",
+          "summary": "The learner will understand how the ancient Mediterranean and Near East changed between the 300s and 600s CE and how historians debate decline versus transformation.",
+          "lessons": [
+            {
+              "id": "l01-diocletian-constantine-and-imperial-reform",
+              "title": "Diocletian, Constantine, and Imperial Reform",
+              "summary": "The learner will understand how administrative, military and religious reforms reshaped the empire after the third-century crisis."
+            },
+            {
+              "id": "l02-sasanian-empire-and-rome",
+              "title": "The Sasanian Empire and Rome",
+              "summary": "The learner will understand Sasanian Persia as Rome's rival and how its history is reconstructed largely from hostile outside sources."
+            },
+            {
+              "id": "l03-barbarian-migrations-and-successor-kingdoms",
+              "title": "Barbarian Migrations and Successor Kingdoms",
+              "summary": "The learner will understand how Goths, Vandals and Franks interacted with Rome and why 'barbarian' accounts are shaped by Roman bias."
+            },
+            {
+              "id": "l04-justinian-and-the-eastern-empire",
+              "title": "Justinian and the Eastern Empire",
+              "summary": "The learner will understand Justinian's reign through Procopius, a source who both praised and slandered him."
+            },
+            {
+              "id": "l05-decline-versus-transformation-debate",
+              "title": "Decline Versus Transformation Debate",
+              "summary": "The learner will understand the historiographical argument from Gibbon to modern scholars over whether Rome fell or evolved."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

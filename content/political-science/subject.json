@@ -374,6 +374,408 @@
           "summary": "Understand how to connect foundational theories to contemporary events in the political world."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Political Science at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-political-theory-and-normative-debates",
+          "title": "Political Theory and Normative Debates",
+          "summary": "Learners will understand how contemporary political theorists argue about justice, liberty, equality and the ethics of political institutions.",
+          "lessons": [
+            {
+              "id": "l01-rawls-and-justice-as-fairness",
+              "title": "Rawls and Justice as Fairness",
+              "summary": "You will understand Rawls's original position argument and the principles of justice it is meant to support."
+            },
+            {
+              "id": "l02-libertarian-critiques-of-redistribution",
+              "title": "Libertarian Critiques of Redistribution",
+              "summary": "You will understand Nozick's entitlement theory and the strongest case for minimal government."
+            },
+            {
+              "id": "l03-communitarian-and-republican-challenges",
+              "title": "Communitarian and Republican Challenges",
+              "summary": "You will understand how communitarians and civic republicans dispute liberal individualism and conceptions of freedom."
+            },
+            {
+              "id": "l04-deliberative-and-agonistic-democracy",
+              "title": "Deliberative and Agonistic Democracy",
+              "summary": "You will understand rival normative models of democratic participation, from reasoned consensus to productive conflict."
+            },
+            {
+              "id": "l05-multiculturalism-and-group-rights",
+              "title": "Multiculturalism and Group Rights",
+              "summary": "You will understand the arguments for and against recognizing cultural groups in liberal states."
+            }
+          ]
+        },
+        {
+          "id": "m02-research-design-and-causal-inference",
+          "title": "Research Design and Causal Inference",
+          "summary": "Learners will understand how political scientists build, test and critique causal claims.",
+          "lessons": [
+            {
+              "id": "l01-theory-hypotheses-and-concepts",
+              "title": "Theory, Hypotheses, and Concepts",
+              "summary": "You will understand how researchers turn broad questions into testable propositions with well-defined concepts."
+            },
+            {
+              "id": "l02-measurement-validity-and-reliability",
+              "title": "Measurement Validity and Reliability",
+              "summary": "You will understand how to judge whether political indicators actually capture what they claim to measure."
+            },
+            {
+              "id": "l03-experiments-and-natural-experiments",
+              "title": "Experiments and Natural Experiments",
+              "summary": "You will understand how randomization and quasi-random events support causal claims in politics."
+            },
+            {
+              "id": "l04-observational-data-and-confounding",
+              "title": "Observational Data and Confounding",
+              "summary": "You will understand why correlations mislead and how researchers try to address selection and omitted variables."
+            },
+            {
+              "id": "l05-qualitative-methods-and-process-tracing",
+              "title": "Qualitative Methods and Process Tracing",
+              "summary": "You will understand how case studies and process tracing contribute evidence about causal mechanisms."
+            }
+          ]
+        },
+        {
+          "id": "m03-legislative-and-executive-politics",
+          "title": "Legislative and Executive Politics",
+          "summary": "Learners will understand how institutions of lawmaking and governing shape policy outcomes across systems.",
+          "lessons": [
+            {
+              "id": "l01-presidential-versus-parliamentary-government",
+              "title": "Presidential versus Parliamentary Government",
+              "summary": "You will understand the debate over how executive structure affects stability and accountability."
+            },
+            {
+              "id": "l02-legislative-organization-and-committees",
+              "title": "Legislative Organization and Committees",
+              "summary": "You will understand how rules, committees and agenda control shape what legislatures pass."
+            },
+            {
+              "id": "l03-coalition-formation-and-cabinet-durability",
+              "title": "Coalition Formation and Cabinet Durability",
+              "summary": "You will understand how parties bargain to form governments and why coalitions survive or collapse."
+            },
+            {
+              "id": "l04-veto-players-and-policy-stability",
+              "title": "Veto Players and Policy Stability",
+              "summary": "You will understand Tsebelis's argument about how the number of veto players affects policy change."
+            },
+            {
+              "id": "l05-bureaucracy-and-delegation-problems",
+              "title": "Bureaucracy and Delegation Problems",
+              "summary": "You will understand principal-agent dynamics between elected officials and administrative agencies."
+            }
+          ]
+        },
+        {
+          "id": "m04-political-behavior-and-communication",
+          "title": "Political Behavior and Communication",
+          "summary": "Learners will understand advanced research on how citizens think, feel and act politically.",
+          "lessons": [
+            {
+              "id": "l01-partisan-identity-and-motivated-reasoning",
+              "title": "Partisan Identity and Motivated Reasoning",
+              "summary": "You will understand how group attachments shape the way citizens process political information."
+            },
+            {
+              "id": "l02-polarization-elite-and-mass-evidence",
+              "title": "Polarization: Elite and Mass Evidence",
+              "summary": "You will understand the disagreements and evidence about whether and how publics and elites have polarized."
+            },
+            {
+              "id": "l03-media-effects-and-framing-research",
+              "title": "Media Effects and Framing Research",
+              "summary": "You will understand what studies show and dispute about how media shape political attitudes."
+            },
+            {
+              "id": "l04-campaigns-and-persuasion-evidence",
+              "title": "Campaigns and Persuasion Evidence",
+              "summary": "You will understand what field experiments suggest about the limited and conditional effects of campaigns."
+            },
+            {
+              "id": "l05-misinformation-and-information-environments",
+              "title": "Misinformation and Information Environments",
+              "summary": "You will understand how researchers study false beliefs, correction and the structure of online information."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-international-relations",
+          "title": "Advanced International Relations",
+          "summary": "Learners will understand how scholars explain war, cooperation, institutions and economic relations among states.",
+          "lessons": [
+            {
+              "id": "l01-bargaining-theory-of-war",
+              "title": "Bargaining Theory of War",
+              "summary": "You will understand why rational states may fail to reach negotiated settlements and fight instead."
+            },
+            {
+              "id": "l02-democratic-peace-debate",
+              "title": "Democratic Peace Debate",
+              "summary": "You will understand the evidence and competing explanations for why democracies rarely fight each other."
+            },
+            {
+              "id": "l03-civil-war-causes-and-termination",
+              "title": "Civil War Causes and Termination",
+              "summary": "You will understand competing explanations for why civil wars start, last and end."
+            },
+            {
+              "id": "l04-international-political-economy-of-trade",
+              "title": "International Political Economy of Trade",
+              "summary": "You will understand domestic-interest and institutional explanations of trade policy and trade conflict."
+            },
+            {
+              "id": "l05-nuclear-deterrence-and-its-critics",
+              "title": "Nuclear Deterrence and Its Critics",
+              "summary": "You will understand deterrence logic, the stability-instability paradox and empirical disputes over nuclear effects."
+            }
+          ]
+        },
+        {
+          "id": "m06-inequality-identity-and-contentious-politics",
+          "title": "Inequality, Identity, and Contentious Politics",
+          "summary": "Learners will understand how distributional conflict, identity and mobilization shape political change.",
+          "lessons": [
+            {
+              "id": "l01-economic-inequality-and-political-voice",
+              "title": "Economic Inequality and Political Voice",
+              "summary": "You will understand the evidence and disputes over whether wealth translates into unequal political influence."
+            },
+            {
+              "id": "l02-race-ethnicity-and-political-institutions",
+              "title": "Race, Ethnicity, and Political Institutions",
+              "summary": "You will understand how institutions structure ethnic representation and how scholars assess their effects."
+            },
+            {
+              "id": "l03-gender-and-political-representation",
+              "title": "Gender and Political Representation",
+              "summary": "You will understand research on quotas, descriptive representation and its policy consequences."
+            },
+            {
+              "id": "l04-populism-definitions-and-explanations",
+              "title": "Populism: Definitions and Explanations",
+              "summary": "You will understand competing definitions of populism and economic versus cultural accounts of its rise."
+            },
+            {
+              "id": "l05-revolutions-and-protest-dynamics",
+              "title": "Revolutions and Protest Dynamics",
+              "summary": "You will understand theories of why revolutions and mass protests succeed or fail, using dated cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Political Science at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-political-methodology",
+          "title": "Advanced Political Methodology",
+          "summary": "Introduces graduate-level quantitative and formal tools for causal inference, modeling, and transparent research practices.",
+          "lessons": [
+            {
+              "id": "l01-formal-theory-and-game-theory",
+              "title": "Formal Theory and Game Theory",
+              "summary": "Explains how game-theoretic models represent strategic interaction and generate testable hypotheses in politics."
+            },
+            {
+              "id": "l02-bayesian-statistics-for-political-science",
+              "title": "Bayesian Statistics for Political Science",
+              "summary": "Covers Bayesian inference, prior specification, and model comparison for political data analysis."
+            },
+            {
+              "id": "l03-causal-mediation-and-mechanisms",
+              "title": "Causal Mediation and Mechanisms",
+              "summary": "Describes methods for decomposing treatment effects into direct and indirect pathways."
+            },
+            {
+              "id": "l04-big-data-machine-learning-text-analysis",
+              "title": "Big Data Machine Learning Text Analysis",
+              "summary": "Surveys supervised and unsupervised learning techniques for large-scale political text and behavioral data."
+            },
+            {
+              "id": "l05-research-ethics-and-reproducibility",
+              "title": "Research Ethics and Reproducibility",
+              "summary": "Outlines ethical standards, data management, and computational reproducibility for political research."
+            }
+          ]
+        },
+        {
+          "id": "m02-comparative-public-policy",
+          "title": "Comparative Public Policy",
+          "summary": "Examines how policies are formulated, implemented, and evaluated across different political systems.",
+          "lessons": [
+            {
+              "id": "l01-policy-process-theories",
+              "title": "Policy Process Theories",
+              "summary": "Compares major frameworks such as multiple streams, punctuated equilibrium, and advocacy coalition."
+            },
+            {
+              "id": "l02-policy-design-and-instrument-choice",
+              "title": "Policy Design and Instrument Choice",
+              "summary": "Analyzes the selection of regulatory, fiscal, and informational tools to address public problems."
+            },
+            {
+              "id": "l03-implementation-and-street-level-bureaucracy",
+              "title": "Implementation and Street Level Bureaucracy",
+              "summary": "Explores how frontline officials shape policy outcomes through discretion and coping strategies."
+            },
+            {
+              "id": "l04-policy-evaluation-and-impact-assessment",
+              "title": "Policy Evaluation and Impact Assessment",
+              "summary": "Reviews experimental, quasi-experimental, and theory-based approaches to measuring policy effects."
+            },
+            {
+              "id": "l05-comparative-welfare-and-social-policy",
+              "title": "Comparative Welfare and Social Policy",
+              "summary": "Contrasts welfare state models, redistribution mechanisms, and social investment strategies across OECD and developing countries."
+            }
+          ]
+        },
+        {
+          "id": "m03-international-political-economy",
+          "title": "International Political Economy",
+          "summary": "Deepens understanding of the political determinants of global economic relations beyond trade basics.",
+          "lessons": [
+            {
+              "id": "l01-theories-of-international-political-economy",
+              "title": "Theories of International Political Economy",
+              "summary": "Surveys liberal, mercantilist, and structuralist perspectives on global economic governance."
+            },
+            {
+              "id": "l02-international-monetary-relations-exchange",
+              "title": "International Monetary Relations Exchange Rate Politics",
+              "summary": "Explains how states choose exchange rate regimes and manage currency crises."
+            },
+            {
+              "id": "l03-global-financial-regulation-crisis",
+              "title": "Global Financial Regulation Crisis Management",
+              "summary": "Examines the evolution of Basel accords, financial stability boards, and crisis response coordination."
+            },
+            {
+              "id": "l04-development-finance-aid-conditionality",
+              "title": "Development Finance Aid Conditionality",
+              "summary": "Assesses the political economy of multilateral lending, conditionality design, and recipient ownership."
+            },
+            {
+              "id": "l05-political-economy-multinational-corporations",
+              "title": "Political Economy Multinational Corporations",
+              "summary": "Analyzes how firms influence regulatory standards, tax regimes, and investment treaties across borders."
+            }
+          ]
+        },
+        {
+          "id": "m04-global-governance-and-international",
+          "title": "Global Governance and International Organizations",
+          "summary": "Investigates the architecture, performance, and challenges of contemporary global governance institutions.",
+          "lessons": [
+            {
+              "id": "l01-united-nations-system-and-reform",
+              "title": "United Nations System and Reform",
+              "summary": "Reviews the UN's principal organs, specialized agencies, and ongoing reform debates."
+            },
+            {
+              "id": "l02-regional-organizations-eu-au-asean",
+              "title": "Regional Organizations EU AU ASEAN",
+              "summary": "Compares institutional design, decision-making, and effectiveness of major regional bodies."
+            },
+            {
+              "id": "l03-global-climate-governance",
+              "title": "Global Climate Governance",
+              "summary": "Traces the evolution of the UNFCCC, Paris Agreement, and implementation challenges."
+            },
+            {
+              "id": "l04-human-rights-regimes-enforcement",
+              "title": "Human Rights Regimes Enforcement",
+              "summary": "Evaluates treaty bodies, regional courts, and compliance mechanisms for human rights protection."
+            },
+            {
+              "id": "l05-non-state-actors-transnational-advocacy",
+              "title": "Non State Actors Transnational Advocacy Networks",
+              "summary": "Explores how NGOs, epistemic communities, and private actors shape global norms and policies."
+            }
+          ]
+        },
+        {
+          "id": "m05-security-studies-new-dimensions",
+          "title": "Security Studies New Dimensions",
+          "summary": "Addresses emerging security threats and cooperative responses beyond traditional interstate war.",
+          "lessons": [
+            {
+              "id": "l01-terrorism-counterterrorism-strategies",
+              "title": "Terrorism Counterterrorism Strategies",
+              "summary": "Analyzes terrorist organizational dynamics and state counterterrorism policy trade-offs."
+            },
+            {
+              "id": "l02-peacekeeping-peacebuilding-post-conflict",
+              "title": "Peacekeeping Peacebuilding Post Conflict Reconstruction",
+              "summary": "Assesses UN and regional peace operations, civilian protection, and institutional rebuilding."
+            },
+            {
+              "id": "l03-human-security-responsibility-to-protect",
+              "title": "Human Security Responsibility to Protect",
+              "summary": "Examines the shift from state-centric to people-centric security and the R2P doctrine."
+            },
+            {
+              "id": "l04-cyber-conflict-information-warfare",
+              "title": "Cyber Conflict Information Warfare",
+              "summary": "Describes state and non-state cyber operations, attribution problems, and normative development."
+            },
+            {
+              "id": "l05-arms-control-disarmament-nonproliferation",
+              "title": "Arms Control Disarmament Nonproliferation",
+              "summary": "Reviews treaty regimes, verification technologies, and contemporary proliferation challenges."
+            }
+          ]
+        },
+        {
+          "id": "m06-contemporary-normative-political-theory",
+          "title": "Contemporary Normative Political Theory",
+          "summary": "Engages with current philosophical debates on justice, democracy, rights, and political ethics.",
+          "lessons": [
+            {
+              "id": "l01-global-justice-cosmopolitan-democracy",
+              "title": "Global Justice Cosmopolitan Democracy",
+              "summary": "Discusses obligations across borders, global distributive justice, and democratic governance beyond the state."
+            },
+            {
+              "id": "l02-democratic-theory-epistemic-participatory",
+              "title": "Democratic Theory Epistemic Participatory Approaches",
+              "summary": "Compares epistemic, deliberative, and participatory models of democratic legitimacy."
+            },
+            {
+              "id": "l03-human-rights-philosophical-foundations",
+              "title": "Human Rights Philosophical Foundations Critiques",
+              "summary": "Explores naturalist, constructivist, and critical perspectives on the moral status of human rights."
+            },
+            {
+              "id": "l04-legitimacy-authority-beyond-state",
+              "title": "Legitimacy Authority Beyond State",
+              "summary": "Evaluates sources of political legitimacy in supranational, subnational, and non-state governance."
+            },
+            {
+              "id": "l05-ethics-political-compromise-dirty-hands",
+              "title": "Ethics Political Compromise Dirty Hands",
+              "summary": "Examines the moral dilemmas of political action, compromise, and the problem of dirty hands."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -389,6 +389,207 @@
           "summary": "Understand how to combine valuation, risk assessment, and behavioral awareness into a unified worldview."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Finance at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-derivatives-and-payoff-logic",
+          "title": "Derivatives and Payoff Logic",
+          "summary": "Learners will understand how derivative contracts are built, how their payoffs behave, and why they shift risk rather than eliminate it.",
+          "lessons": [
+            {
+              "id": "l01-forwards-and-futures-mechanics",
+              "title": "Forwards and Futures Mechanics",
+              "summary": "You will understand how forward and futures contracts lock in a future price and how daily settlement manages the risk of default."
+            },
+            {
+              "id": "l02-cost-of-carry-pricing",
+              "title": "Cost of Carry Pricing",
+              "summary": "You will understand how storage costs, interest and income determine the fair forward price through a no-arbitrage argument."
+            },
+            {
+              "id": "l03-options-payoffs-and-moneyness",
+              "title": "Options Payoffs and Moneyness",
+              "summary": "You will understand how call and put payoffs work at expiration and why option buyers face limited loss while sellers face large potential losses."
+            },
+            {
+              "id": "l04-binomial-option-valuation-intuition",
+              "title": "Binomial Option Valuation Intuition",
+              "summary": "You will understand how replicating an option with a stock and borrowing leads to a price that does not depend on investor risk preferences."
+            },
+            {
+              "id": "l05-hedging-with-derivatives",
+              "title": "Hedging With Derivatives",
+              "summary": "You will understand how firms use derivatives to reduce specific exposures, and how basis risk and counterparty risk remain."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-portfolio-theory",
+          "title": "Advanced Portfolio Theory",
+          "summary": "Learners will understand how modern portfolio theory extends to multiple risk sources, performance measurement and the evidence on asset pricing.",
+          "lessons": [
+            {
+              "id": "l01-multifactor-models-of-returns",
+              "title": "Multifactor Models of Returns",
+              "summary": "You will understand how several sources of systematic risk can explain differences in average returns beyond a single market factor."
+            },
+            {
+              "id": "l02-arbitrage-pricing-theory-logic",
+              "title": "Arbitrage Pricing Theory Logic",
+              "summary": "You will understand how the absence of arbitrage links expected returns to factor exposures without relying on assumptions about the market portfolio."
+            },
+            {
+              "id": "l03-risk-adjusted-performance-measures",
+              "title": "Risk-Adjusted Performance Measures",
+              "summary": "You will understand how Sharpe ratios, alphas and similar measures judge managers, and where each measure can mislead."
+            },
+            {
+              "id": "l04-empirical-evidence-on-factors",
+              "title": "Empirical Evidence on Factors",
+              "summary": "You will understand what size, value, momentum and similar patterns show in historical data, and why data mining and changing conditions limit confidence in them."
+            },
+            {
+              "id": "l05-strategic-asset-allocation-principles",
+              "title": "Strategic Asset Allocation Principles",
+              "summary": "You will understand how investors' goals, horizons and constraints shape long-run portfolio policy, and why estimation error makes optimized portfolios fragile."
+            }
+          ]
+        },
+        {
+          "id": "m03-fixed-income-analysis",
+          "title": "Fixed Income Analysis",
+          "summary": "Learners will understand how bond prices respond to rates over time and how professionals manage and structure interest rate and credit exposure.",
+          "lessons": [
+            {
+              "id": "l01-spot-rates-and-term-structure",
+              "title": "Spot Rates and Term Structure",
+              "summary": "You will understand how rates differ by maturity, how zero-coupon rates are used to discount cash flows, and what the shape of the curve implies."
+            },
+            {
+              "id": "l02-theories-of-the-yield-curve",
+              "title": "Theories of the Yield Curve",
+              "summary": "You will understand how expectations, liquidity preference and market segmentation each explain curve shapes and where each falls short."
+            },
+            {
+              "id": "l03-duration-and-convexity-applications",
+              "title": "Duration and Convexity Applications",
+              "summary": "You will understand how duration and convexity estimate price changes and why these estimates break down for large rate moves."
+            },
+            {
+              "id": "l04-mortgage-backed-securities-and-prepayment",
+              "title": "Mortgage-Backed Securities and Prepayment",
+              "summary": "You will understand how pooled loans are turned into securities and how prepayment behavior creates risk that standard bonds do not carry."
+            },
+            {
+              "id": "l05-immunization-and-liability-matching",
+              "title": "Immunization and Liability Matching",
+              "summary": "You will understand how institutions align assets with future obligations to protect against rate changes, and what risks remain."
+            }
+          ]
+        },
+        {
+          "id": "m04-corporate-finance-strategy",
+          "title": "Corporate Finance Strategy",
+          "summary": "Learners will understand how firms make complex financing, payout, valuation and control decisions in the presence of real-world frictions.",
+          "lessons": [
+            {
+              "id": "l01-taxes-and-financing-choices",
+              "title": "Taxes and Financing Choices",
+              "summary": "You will understand how interest tax shields change the value of debt financing and how they are offset by distress costs."
+            },
+            {
+              "id": "l02-information-asymmetry-and-signaling",
+              "title": "Information Asymmetry and Signaling",
+              "summary": "You will understand how managers' private information shapes financing choices and how markets interpret issuance and payout announcements."
+            },
+            {
+              "id": "l03-agency-conflicts-and-governance",
+              "title": "Agency Conflicts and Governance",
+              "summary": "You will understand how conflicts among shareholders, managers and creditors distort decisions and how governance mechanisms try to reduce them."
+            },
+            {
+              "id": "l04-mergers-and-acquisitions-valuation",
+              "title": "Mergers and Acquisitions Valuation",
+              "summary": "You will understand how synergies, premiums and deal financing determine whether an acquisition creates or destroys value for each party."
+            },
+            {
+              "id": "l05-real-options-in-investment",
+              "title": "Real Options in Investment",
+              "summary": "You will understand how flexibility to delay, expand or abandon projects adds value that standard net present value analysis can miss."
+            }
+          ]
+        },
+        {
+          "id": "m05-financial-risk-management",
+          "title": "Financial Risk Management",
+          "summary": "Learners will understand how institutions measure, limit and govern the risks they take, and how those systems have failed.",
+          "lessons": [
+            {
+              "id": "l01-value-at-risk-concepts",
+              "title": "Value at Risk Concepts",
+              "summary": "You will understand what value at risk estimates, how it is computed in broad terms, and why it says little about losses beyond its threshold."
+            },
+            {
+              "id": "l02-stress-testing-and-scenarios",
+              "title": "Stress Testing and Scenarios",
+              "summary": "You will understand how scenario analysis explores extreme but plausible events that statistical models tend to underweight."
+            },
+            {
+              "id": "l03-credit-risk-modeling-basics",
+              "title": "Credit Risk Modeling Basics",
+              "summary": "You will understand how probability of default, loss given default and exposure combine to estimate expected and unexpected credit losses."
+            },
+            {
+              "id": "l04-liquidity-and-funding-risk",
+              "title": "Liquidity and Funding Risk",
+              "summary": "You will understand how assets that are hard to sell and funding that can disappear turn manageable losses into institutional failures."
+            },
+            {
+              "id": "l05-lessons-from-financial-crises",
+              "title": "Lessons From Financial Crises",
+              "summary": "You will understand how leverage, correlated exposures and flawed incentives combined in major crises, and what that implies for risk controls."
+            }
+          ]
+        },
+        {
+          "id": "m06-market-microstructure-and-investments",
+          "title": "Market Microstructure and Investments",
+          "summary": "Learners will understand how trading actually works, how costs and information shape prices, and how professional investment strategies are evaluated.",
+          "lessons": [
+            {
+              "id": "l01-order-types-and-trading-venues",
+              "title": "Order Types and Trading Venues",
+              "summary": "You will understand how market and limit orders interact in order books and across exchanges and alternative trading systems."
+            },
+            {
+              "id": "l02-bid-ask-spreads-and-market-making",
+              "title": "Bid-Ask Spreads and Market Making",
+              "summary": "You will understand how spreads compensate dealers for inventory risk and for trading against better-informed counterparties."
+            },
+            {
+              "id": "l03-transaction-costs-and-execution",
+              "title": "Transaction Costs and Execution",
+              "summary": "You will understand how commissions, spreads and price impact reduce returns and how traders try to lower them."
+            },
+            {
+              "id": "l04-hedge-funds-and-active-strategies",
+              "title": "Hedge Funds and Active Strategies",
+              "summary": "You will understand how common active strategies seek returns, how fees and leverage affect investors, and what risks they carry."
+            },
+            {
+              "id": "l05-evaluating-investment-evidence",
+              "title": "Evaluating Investment Evidence",
+              "summary": "You will understand how to judge claims of skill, with attention to luck, survivorship bias, backtesting pitfalls and fee drag."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

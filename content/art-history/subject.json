@@ -384,6 +384,207 @@
           "summary": "Consider the future of art in a world of virtual reality, AI, and infinite reproduction."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Art History at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-historiography-and-art-history-methods",
+          "title": "Historiography and Art History Methods",
+          "summary": "Students will examine the evolution of art history as a discipline and the diverse methodologies used to interpret works of art.",
+          "lessons": [
+            {
+              "id": "l01-vasari-and-the-biographical-model",
+              "title": "Vasari and the Biographical Model",
+              "summary": "Learners will explore how Giorgio Vasari’s Lives of the Artists established the concept of the individual genius and the teleological progression of style."
+            },
+            {
+              "id": "l02-winckelmann-and-the-birth-of-archaeology",
+              "title": "Winckelmann and the Birth of Archaeology",
+              "summary": "This lesson analyzes Johann Joachim Winckelmann’s role in defining Greek art as the ideal standard and the emergence of stylistic periods."
+            },
+            {
+              "id": "l03-formalism-and-the-vienna-school",
+              "title": "Formalism and the Vienna School",
+              "summary": "Students will understand the shift toward analyzing pure form and 'Kunstwollen' through the theories of Alois Riegl and Heinrich Wölfflin."
+            },
+            {
+              "id": "l04-iconology-and-the-warburg-institute",
+              "title": "Iconology and the Warburg Institute",
+              "summary": "This lesson explains Aby Warburg and Erwin Panofsky’s method of uncovering deep cultural meanings through symbolic and literary connections."
+            },
+            {
+              "id": "l05-social-history-and-marxist-approaches",
+              "title": "Social History and Marxist Approaches",
+              "summary": "Learners will investigate how art reflects class struggle, patronage power, and economic conditions as proposed by scholars like T.J. Clark."
+            }
+          ]
+        },
+        {
+          "id": "m02-northern-renaissance-and-mannerism",
+          "title": "Northern Renaissance and Mannerism",
+          "summary": "This module explores the intricate symbolism of the North and the stylistic tensions that followed the High Renaissance in Italy.",
+          "lessons": [
+            {
+              "id": "l01-oil-painting-and-netherlandish-detail",
+              "title": "Oil Painting and Netherlandish Detail",
+              "summary": "Students will analyze the technical precision and 'disguised symbolism' in the works of Jan van Eyck and Rogier van der Weyden."
+            },
+            {
+              "id": "l02-d-rer-and-the-printmaking-revolution",
+              "title": "Dürer and the Printmaking Revolution",
+              "summary": "This lesson covers Albrecht Dürer’s mastery of woodcuts and engravings, which democratized art and blended Northern and Italian ideals."
+            },
+            {
+              "id": "l03-isenheim-altarpiece-and-mysticism",
+              "title": "The Isenheim Altarpiece and Mysticism",
+              "summary": "Learners will examine Matthias Grünewald’s visceral depiction of suffering and spiritual healing within the context of hospital chapel art."
+            },
+            {
+              "id": "l04-mannerism-and-the-artificial-style",
+              "title": "Mannerism and the Artificial Style",
+              "summary": "This lesson explores the deliberate distortion, elongated proportions, and ambiguous spaces in the works of Pontormo and Parmigianino."
+            },
+            {
+              "id": "l05-school-of-fontainebleau",
+              "title": "The School of Fontainebleau",
+              "summary": "Students will understand how Italian Mannerism was exported to France to create a sophisticated, courtly aesthetic for Francis I."
+            }
+          ]
+        },
+        {
+          "id": "m03-enlightenment-and-rococo",
+          "title": "The Enlightenment and Rococo",
+          "summary": "Learners will study the transition from the playful excess of the aristocracy to the moralizing clarity of the revolutionary era.",
+          "lessons": [
+            {
+              "id": "l01-watteau-and-the-f-te-galante",
+              "title": "Watteau and the Fête Galante",
+              "summary": "This lesson describes the soft palettes and themes of aristocratic leisure that defined the early Rococo period."
+            },
+            {
+              "id": "l02-fragonard-and-the-libertine-spirit",
+              "title": "Fragonard and the Libertine Spirit",
+              "summary": "Students will analyze the fluid brushwork and erotic undertones of late Rococo painting as seen in The Swing."
+            },
+            {
+              "id": "l03-chardin-and-the-bourgeois-still-life",
+              "title": "Chardin and the Bourgeois Still Life",
+              "summary": "Learners will explore the quiet dignity and material honesty of Jean-Siméon Chardin’s depictions of everyday domestic objects."
+            },
+            {
+              "id": "l04-grand-tour-and-veduta-painting",
+              "title": "The Grand Tour and Veduta Painting",
+              "summary": "This lesson examines the rise of souvenir landscape painting for European travelers, focusing on Canaletto’s views of Venice."
+            },
+            {
+              "id": "l05-david-and-the-revolutionary-aesthetic",
+              "title": "David and the Revolutionary Aesthetic",
+              "summary": "Students will understand how Jacques-Louis David used austere Neoclassicism to promote civic virtue and political transformation."
+            }
+          ]
+        },
+        {
+          "id": "m04-arts-of-the-islamic-world",
+          "title": "Arts of the Islamic World",
+          "summary": "This module provides an in-depth look at the architectural and decorative traditions across the diverse Islamic caliphates and empires.",
+          "lessons": [
+            {
+              "id": "l01-calligraphy-and-the-sacred-word",
+              "title": "Calligraphy and the Sacred Word",
+              "summary": "Learners will understand the spiritual and aesthetic primacy of the written word in Islamic art across various media."
+            },
+            {
+              "id": "l02-great-mosque-of-c-rdoba",
+              "title": "The Great Mosque of Córdoba",
+              "summary": "This lesson analyzes the architectural innovations of the Umayyad dynasty, including the iconic double-tiered horseshoe arches."
+            },
+            {
+              "id": "l03-persian-miniature-and-narrative-poetry",
+              "title": "Persian Miniature and Narrative Poetry",
+              "summary": "Students will explore the vibrant colors and complex spatial arrangements of manuscript illumination in the Safavid period."
+            },
+            {
+              "id": "l04-taj-mahal-and-mughal-splendor",
+              "title": "The Taj Mahal and Mughal Splendor",
+              "summary": "This lesson examines the symbolic geometry and white marble craftsmanship of the Mughal funerary tradition in India."
+            },
+            {
+              "id": "l05-geometric-pattern-and-infinite-design",
+              "title": "Geometric Pattern and Infinite Design",
+              "summary": "Learners will investigate the mathematical principles and theological implications of aniconic decoration and tiling."
+            }
+          ]
+        },
+        {
+          "id": "m05-arts-of-east-asia",
+          "title": "Arts of East Asia",
+          "summary": "Students will explore the philosophical and religious foundations of Chinese and Japanese art from the dynastic eras.",
+          "lessons": [
+            {
+              "id": "l01-chinese-landscape-and-the-literati",
+              "title": "Chinese Landscape and the Literati",
+              "summary": "This lesson covers the shift from professional court painting to the expressive, ink-wash landscapes of the scholar-official class."
+            },
+            {
+              "id": "l02-buddhist-sculpture-of-the-tang-dynasty",
+              "title": "Buddhist Sculpture of the Tang Dynasty",
+              "summary": "Learners will analyze the transmission of Buddhist iconography along the Silk Road and its refinement in Chinese cave temples."
+            },
+            {
+              "id": "l03-zen-aesthetics-and-japanese-ink",
+              "title": "Zen Aesthetics and Japanese Ink",
+              "summary": "Students will understand how Zen Buddhism influenced the minimalist aesthetics of Muromachi period painting and rock gardens."
+            },
+            {
+              "id": "l04-ukiyo-e-and-the-floating-world",
+              "title": "Ukiyo-e and the Floating World",
+              "summary": "This lesson examines the woodblock prints of the Edo period, focusing on their technical production and depiction of urban pleasure."
+            },
+            {
+              "id": "l05-forbidden-city-and-imperial-power",
+              "title": "The Forbidden City and Imperial Power",
+              "summary": "Learners will explore the architectural layout of the Ming and Qing palace complex as a reflection of cosmic and social order."
+            }
+          ]
+        },
+        {
+          "id": "m06-critical-theory-in-art-history",
+          "title": "Critical Theory in Art History",
+          "summary": "This final module introduces the contemporary theoretical frameworks used to deconstruct and re-evaluate the art historical canon.",
+          "lessons": [
+            {
+              "id": "l01-psychoanalysis-and-the-artists-subconscious",
+              "title": "Psychoanalysis and the Artist's Subconscious",
+              "summary": "Students will learn how Freudian and Lacanian theories are applied to interpret desire, trauma, and the gaze in visual art."
+            },
+            {
+              "id": "l02-feminist-interventions-in-the-canon",
+              "title": "Feminist Interventions in the Canon",
+              "summary": "This lesson examines how scholars like Linda Nochlin challenged the patriarchal structures of art history and recovered lost female narratives."
+            },
+            {
+              "id": "l03-post-colonialism-and-the-other",
+              "title": "Post-Colonialism and the Other",
+              "summary": "Learners will investigate the impact of Edward Said’s Orientalism on the study of Western depictions of non-Western cultures."
+            },
+            {
+              "id": "l04-semiotics-and-the-language-of-signs",
+              "title": "Semiotics and the Language of Signs",
+              "summary": "This lesson introduces the study of signs and signifiers, showing how art functions as a system of communication rather than just representation."
+            },
+            {
+              "id": "l05-phenomenology-and-the-viewers-experience",
+              "title": "Phenomenology and the Viewer's Experience",
+              "summary": "Students will explore how the physical presence and sensory perception of the viewer complete the meaning of a work of art."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

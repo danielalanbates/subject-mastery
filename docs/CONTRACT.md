@@ -270,7 +270,7 @@ A subject's own top-level modules are the **entry-level college** path. Two opti
 ## Estimated IQ (playful score, labelled as such, never presented as a clinical IQ)
 ```
 T = total minutes of lessons completed or known (lesson.minutes)
-B = number of top-level subjects with knowledge >= 25%
+B = number of top-level subjects with entry-level knowledge >= 25% (higher levels never lower it)
 IQ = 100 + floor( 40 * (1 - exp(-T / 3000)) + 10 * (1 - exp(-B / 5)) )      // 100 = high-school-graduate baseline, max < 150
 ```
 Implemented once as a pure function in `web/js/iq.js`, with unit tests.

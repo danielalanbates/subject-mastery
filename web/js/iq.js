@@ -5,11 +5,12 @@
 // IQ and the UI must always say so. 100 = high-school-graduate baseline, max < 150.
 //
 //   T  = total minutes of lessons completed or known (lesson.minutes)
-//   B  = number of top-level subjects with knowledge >= 25%
+//   B  = number of top-level subjects with entry-level knowledge >= 25%
+//        (higher levels are left out so publishing them never lowers a score)
 //   IQ = 100 + floor( 40 * (1 - exp(-T / 3000)) + 10 * (1 - exp(-B / 5)) )
 
 import { isDone } from './progress.js';
-import { knowledge } from './tree.js';
+import { textKeys } from './tree.js';
 
 export const IQ_BASELINE = 100;
 export const IQ_LABEL = 'Estimated IQ';
@@ -46,6 +47,16 @@ export function minutesToNextPoint(totalMinutes, broadSubjects) {
   return hi;
 }
 
+/** Percent of a subject's entry-level pages with text that are completed or known. */
+function entryLevelPct(index, progress) {
+  const keys = textKeys(index).filter((k) => !index.lessons.get(k).trail.some((n) => {
+    const { level } = index.nodes.get(n);
+    return level && level !== 'intro';
+  }));
+  const done = keys.filter((k) => progress && progress[k] && isDone(progress[k].status)).length;
+  return keys.length ? Math.floor((done / keys.length) * 100) : 0;
+}
+
 /**
  * Inputs from real data.
  * @param progress  the sm.progress.v1 map
@@ -60,7 +71,7 @@ export function iqFromProgress(progress, indexes) {
       const r = progress && progress[key];
       if (r && isDone(r.status)) minutes += lesson.minutes;
     }
-    if (knowledge(index, index.id, progress).pct >= 25) broadSubjects++;
+    if (entryLevelPct(index, progress) >= 25) broadSubjects++;
   }
   return { iq: estimateIq(minutes, broadSubjects), minutes, broadSubjects };
 }

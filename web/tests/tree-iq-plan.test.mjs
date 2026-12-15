@@ -377,3 +377,13 @@ test('doc sync: missing endpoint (404) disables quietly', async () => {
   await sync.pull();
   assert.equal(sync.status, 'unavailable');
 });
+
+test('publishing a higher level never lowers the estimated IQ', () => {
+  const progress = { [L.life]: done('known'), [L.dna]: done('completed') };
+  const before = iqFromProgress(progress, [indexSubject(BIO)]);
+  const pages = Array.from({ length: 20 }, (_, i) => ({ id: `l${String(i + 1).padStart(2, '0')}-deep`, title: 'Deep', minutes: 6, hasText: true }));
+  const grown = { ...BIO, modules: [...BIO.modules, { id: 'm81-upper-division', title: 'Upper Division', level: 'advanced', modules: [{ id: 'm01-more', title: 'More', lessons: pages }] }] };
+  const after = iqFromProgress(progress, [indexSubject(grown)]);
+  assert.equal(before.broadSubjects, 1);
+  assert.deepEqual(after, before);
+});

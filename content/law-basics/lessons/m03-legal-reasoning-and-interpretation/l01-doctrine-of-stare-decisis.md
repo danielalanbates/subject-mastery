@@ -14,7 +14,7 @@ Consider a practical example regarding local noise ordinances. Suppose a state s
 
 However, this doctrine does not mean the law is frozen in time. Courts do have the power to depart from precedent, though they do so sparingly. They might overrule a past decision if it is clearly wrong or if societal circumstances have shifted so dramatically that the old rule no longer makes sense.
 
-Furthermore, stare decisis is most powerful within a single jurisdiction. A decision made by a court in California might be persuasive to a judge in New York, meaning the New York judge could look at it for guidance, but it is not binding. The New York judge is only strictly required to follow the precedents set by the New York Court of Appeals or the United States Supreme Court. This jurisdictional boundary is essential, as legal rules vary across states.
+Furthermore, stare decisis is most powerful within a single jurisdiction. A decision made by a court in California might be persuasive to a judge in New York, meaning the New York judge could look at it for guidance, but it is not binding. The New York judge is strictly required to follow only binding authority: the precedents of higher New York courts, such as the New York Court of Appeals, and, on questions of federal law, the United States Supreme Court. This jurisdictional boundary is essential, as legal rules vary across states.
 
 By relying on what has been decided before, the legal system balances the need for continuity with the necessity of evolution. Understanding this doctrine is the first step toward mastering legal reasoning.
 

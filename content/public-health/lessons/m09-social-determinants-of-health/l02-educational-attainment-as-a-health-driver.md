@@ -15,7 +15,7 @@ Critics of this research framework often urge caution, reminding us that correla
 Addressing educational disparities requires public health policy to reach far beyond traditional medical settings. Investing in early childhood education, improving under-resourced public school systems, and expanding adult literacy programs are, in a very real sense, high-impact public health interventions. When we build stronger schools, we are simultaneously building healthier communities. As we move forward to our next discussion, we will explore how the physical spaces people inhabit, particularly housing stability and neighborhood quality, interact with these socioeconomic foundations to further shape population health.
 
 ## Key ideas
-- Educational attainment serves as an independent predictor of long-term health outcomes, operating largely through enhanced health literacy and cognitive skills.
+- Educational attainment is a strong predictor of long-term health outcomes, with health literacy, income, and working conditions among the proposed pathways, though causation is debated.
 - Higher levels of schooling equip individuals to navigate complex medical systems, interpret prescription guidelines, and evaluate health claims critically.
 - Educational achievement correlates strongly with safer occupational environments, stable income, and access to comprehensive health insurance benefits.
 - Critics emphasize that while education is a powerful driver of wellness, it is deeply intertwined with preexisting socioeconomic advantages and structural inequalities.

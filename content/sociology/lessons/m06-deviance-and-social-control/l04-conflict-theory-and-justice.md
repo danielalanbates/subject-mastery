@@ -12,13 +12,13 @@ This power dynamic influences how laws are enforced. Police officers, prosecutor
 
 We must also consider legal consciousness. This term refers to how different social groups perceive, experience, and interact with the law. A person from a marginalized background may view the police as a source of threat rather than protection, based on their lived experience. Conversely, those with more social capital may view the legal system as a resource to be utilized. These differing perspectives shape how individuals engage with the justice system.
 
-The role of wealth in the legal process is equally critical. Justice is often an expensive commodity. A defendant with the means to hire a high-powered legal team has a vastly different experience than someone relying on an overburdened public defender. The ability to navigate the system or challenge evidence is tied to economic capital. When the legal process favors those with resources, it effectively criminalizes poverty. Today, mass incarceration serves as a stark example of how these systems can be used to control marginalized populations, removing them from the labor market and stripping them of political influence.
+The role of wealth in the legal process is equally critical. Justice is often an expensive commodity. A defendant with the means to hire a high-powered legal team has a vastly different experience than someone relying on an overburdened public defender. The ability to navigate the system or challenge evidence is tied to economic capital. When the legal process favors those with resources, it effectively criminalizes poverty. Some conflict theorists point to mass incarceration as a stark example of how these systems can control marginalized populations, removing them from the labor market and stripping them of political influence. Other scholars stress rates of violent crime and sentencing choices made by voters and legislators, and the causes remain debated.
 
 Conflict theorists do not argue that all laws are merely instruments of oppression. Most societies require rules to function, and many laws protect the safety of the population. However, the conflict perspective provides a necessary lens for examining institutional bias. It forces us to ask who benefits when a law is passed and whose freedom is restricted when it is enforced. By understanding these dynamics, we see that the definition of justice is a reflection of the current distribution of power.
 
 ## Key ideas
 
 - Conflict theory posits that laws are tools used by the ruling class to maintain their status and protect their interests.
-- Corporate influence and political lobbying directly shape criminal legislation and sentencing policies to favor the powerful.
-- Mass incarceration serves as a contemporary mechanism for controlling marginalized populations through the legal system.
+- Conflict theorists argue that corporate influence and political lobbying shape criminal legislation and sentencing policies to favor the powerful.
+- Some conflict theorists view mass incarceration as a contemporary mechanism for controlling marginalized populations, a view other scholars dispute.
 - Legal consciousness explains how different social groups perceive the law based on their unique experiences and social positions.

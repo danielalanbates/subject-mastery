@@ -16,12 +16,19 @@ help@batesai.org · https://batesai.org
 | Environmental Science | same | 60 | 91 in 41 lessons |
 | Medicine Basics | same | 59 | 95 in 43 lessons (22 about safety) |
 | Nutrition | same | 60 | 104 in 48 lessons |
+| Public Health | same | 60 | 80 in 46 lessons (28 factual, 12 balance, 11 numeric, 10 logic, 7 dated) |
+| Sociology | same | 61 | 111 in 49 lessons (60 balance, 28 factual) |
+| Law Basics | same | 60 | 141 in 56 lessons (81 factual, 16 dated); 2022 to 2026 rulings checked on the web |
+| Geography | same | 60 | 36 in 24 lessons |
+| Linguistics | same | 59 | 130 in 51 lessons (60 factual, 30 balance) |
+| Accounting | same | 60 | 50 in 30 lessons (every worked example recomputed) |
+| Finance | same | 60 | 94 in 42 lessons |
 
 The Logic drafts had already passed the writer's own AI review, yet they taught a valid argument as invalid,
 allowed universal generalization from an existential instance, and gave posterior odds wrong by a factor of
 about a thousand. The two subjects differ, so the numbers are not a controlled comparison, but treat
 `expert_review.py` as a first pass: **before a subject becomes `available`, a strong model (or a person)
-reads every lesson.** Geology still needs that second read.
+reads every lesson.**
 
 ## 2026-10-27: the method
 

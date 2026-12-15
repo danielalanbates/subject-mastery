@@ -1,6 +1,6 @@
 # Writing Off Bad Debt
 
-Picture a local bakery that delivered a wedding cake worth two thousand dollars. The client promised to pay within thirty days, but six months later the invoice still sits unpaid. The owner has already recorded the sale as revenue and the amount as an account receivable. Now the reality is clear: the money will never arrive. The bakery must now remove that receivable from its books so the financial statements stay honest.
+Picture a local bakery that delivered a large wedding catering order worth five thousand dollars. The client promised to pay within thirty days, but six months later the invoice still sits unpaid. The owner has already recorded the sale as revenue and the amount as an account receivable. Now the reality is clear: the money will never arrive. The bakery must now remove that receivable from its books so the financial statements stay honest.
 
 In the previous lesson we learned how to estimate uncollectible accounts using an allowance. That estimate creates a contra-asset called allowance for doubtful accounts, which reduces the net receivables shown on the balance sheet. Today we move from estimation to action. We identify a specific customer who will not pay and we erase that amount from the records. This step is called writing off bad debt.
 

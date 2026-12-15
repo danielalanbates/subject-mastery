@@ -1,0 +1,24 @@
+# Evaluating Inductive Strength
+
+You walk into your kitchen and smell coffee brewing. You infer your roommate is already awake. That inference is not guaranteed — maybe the timer started the pot — but it is highly probable. Every day we reason this way: from observations to conclusions that are likely, not certain. In the last lesson we saw how appeals to authority and emotion can masquerade as evidence. Now we turn to the legitimate side of non-deductive reasoning: how to tell when observational premises genuinely make a conclusion probable, and when they merely pretend to.
+
+Deductive validity is an all-or-nothing affair. If the premises are true, the conclusion must be true. Inductive strength works on a sliding scale. An inductively strong argument is one where the premises, if true, make the conclusion likely. An inductively weak argument is one where the premises, even if true, do not make the conclusion likely. Notice that strength comes in degrees. A weather forecast that says "ninety percent chance of rain" supports bringing an umbrella more strongly than a forecast that says "thirty percent chance." Both are inductive; one is simply stronger.
+
+How do we measure that likelihood? We cannot plug premises into a truth table the way we do for deductive forms. Instead we ask: given these observations, how probable is the conclusion? This is the language of probability. If the premises make the conclusion highly probable, the argument is strong. If they do not, the argument is weak, even when they raise the odds a great deal. The premises themselves must also be true or at least well-supported; otherwise we have a strong argument with shaky foundations, which logicians call uncogent.
+
+Consider a medical example. A patient tests positive for a rare condition. The test correctly identifies the condition ninety-nine percent of the time when it is present, and incorrectly flags it one percent of the time when it is absent. The condition affects one person in ten thousand. The premise "the test is positive" seems powerful, yet the conclusion "the patient has the condition" remains unlikely — roughly one percent — because the base rate is so low. The argument from test result to diagnosis is inductively weak despite the impressive sounding accuracy. The strength depends on the full probabilistic picture, not just the reliability of the test.
+
+Now consider a legal context. A fingerprint matches the defendant. The premise "the defendant's fingerprint was found at the scene" makes the conclusion "the defendant was present" quite probable, but not certain. Fingerprints can be transferred indirectly; prints can be misread. If the defense shows the defendant visited the location a week earlier for a legitimate reason, the probability drops sharply. The same premise can support a strong argument in one context and a much weaker one in another. Inductive strength is always relative to the total evidence available.
+
+What factors boost or undermine that strength? Sample size matters: ten coin flips telling you the coin is fair is a weak basis; ten thousand flips is strong. Representativeness matters: polling only landline users about internet habits yields a weak argument about the whole population. Background knowledge matters: seeing wet grass supports "it rained" strongly unless you know the sprinklers run at dawn. Each of these factors either tightens or loosens the link between premise and conclusion.
+
+A common mistake is to treat inductive strength as a binary verdict — strong or weak — and then to act as if a strong argument guarantees the conclusion. It does not. Even a ninety-nine percent probable conclusion leaves a one percent chance of error. In high-stakes decisions — medical treatment, criminal conviction, bridge design — that residual risk demands explicit acknowledgment. Good inductive reasoning does not hide the gap between probability and certainty; it quantifies it.
+
+We have seen that evaluating inductive strength means asking how probable the premises make the conclusion, and recognizing that the answer depends on sample size, representativeness, and background knowledge. The next lesson will zoom in on the first two of those: how to gather and evaluate samples so that they actually represent the populations we want to understand.
+
+## Key ideas
+- Deductive validity is all or nothing, while inductive strength comes in degrees.
+- An inductive argument is strong when its premises, if true, make the conclusion probable, and it is cogent when those premises are also true.
+- A very accurate test can still give weak support for a diagnosis when the condition is very rare.
+- Sample size, representativeness, and background knowledge can strengthen or weaken the same piece of evidence.
+- Even a very strong inductive argument leaves some chance that the conclusion is false.

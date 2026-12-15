@@ -641,6 +641,408 @@
           "summary": "Comparing growth rates the honest way: Big-O, Big-Omega and Big-Theta in plain language, the hierarchy from constant to exponential, and why the fastest-growing term wins."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Mathematics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-abstract-algebra-group-theory",
+          "title": "Abstract Algebra: Group Theory",
+          "summary": "Learners will understand the abstract structure of groups, including subgroups, symmetry, cosets, and structural maps between groups.",
+          "lessons": [
+            {
+              "id": "l01-axioms-of-a-group",
+              "title": "The Axioms of a Group",
+              "summary": "Learners will understand how closure, associativity, identity, and inverses define an abstract algebraic group."
+            },
+            {
+              "id": "l02-subgroups-and-generators",
+              "title": "Subgroups and Generators",
+              "summary": "Learners will understand how subsets form subgroups and how single elements generate sub-structures within a group."
+            },
+            {
+              "id": "l03-cyclic-groups-and-permutation-groups",
+              "title": "Cyclic Groups and Permutation Groups",
+              "summary": "Learners will understand the properties of cyclic groups and how symmetric groups encode permutations of set elements."
+            },
+            {
+              "id": "l04-cosets-and-lagranges-theorem",
+              "title": "Cosets and Lagrange's Theorem",
+              "summary": "Learners will understand how cosets partition a finite group and why the order of a subgroup divides group order."
+            },
+            {
+              "id": "l05-group-homomorphisms-and-isomorphisms",
+              "title": "Group Homomorphisms and Isomorphisms",
+              "summary": "Learners will understand how structure-preserving maps compare groups and determine when two groups are structurally identical."
+            }
+          ]
+        },
+        {
+          "id": "m02-abstract-algebra-rings-and-fields",
+          "title": "Abstract Algebra: Rings and Fields",
+          "summary": "Learners will understand algebraic structures with two binary operations, exploring rings, ideals, integral domains, and field extensions.",
+          "lessons": [
+            {
+              "id": "l01-rings-and-subrings",
+              "title": "Rings and Subrings",
+              "summary": "Learners will understand the fundamental properties of rings under addition and multiplication along with their structural subsets."
+            },
+            {
+              "id": "l02-integral-domains-and-fields",
+              "title": "Integral Domains and Fields",
+              "summary": "Learners will understand zero divisors, units, and the distinction between integral domains and multiplicative fields."
+            },
+            {
+              "id": "l03-ring-homomorphisms-and-ideals",
+              "title": "Ring Homomorphisms and Ideals",
+              "summary": "Learners will understand kernel structures in rings and how ideals serve as the framework for quotient rings."
+            },
+            {
+              "id": "l04-polynomial-rings-and-irreducibility",
+              "title": "Polynomial Rings and Irreducibility",
+              "summary": "Learners will understand polynomials over fields and criteria for determining whether a polynomial can be factored."
+            },
+            {
+              "id": "l05-field-extensions-and-galois-ideas",
+              "title": "Field Extensions and Galois Ideas",
+              "summary": "Learners will understand how adjoining roots creates larger field structures and how field automorphisms reveal polynomial symmetries."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-linear-algebra",
+          "title": "Advanced Linear Algebra",
+          "summary": "Learners will understand abstract vector spaces, linear transformations, inner product spaces, and spectral decomposition techniques.",
+          "lessons": [
+            {
+              "id": "l01-abstract-vector-spaces-and-subspaces",
+              "title": "Abstract Vector Spaces and Subspaces",
+              "summary": "Learners will understand vector space axioms over general fields and criteria for verifying valid vector subspaces."
+            },
+            {
+              "id": "l02-basis-and-dimension",
+              "title": "Basis and Dimension",
+              "summary": "Learners will understand linear independence, spanning sets, and how basis cardinality defines vector space dimension."
+            },
+            {
+              "id": "l03-linear-transformations-and-kernel",
+              "title": "Linear Transformations and Kernel",
+              "summary": "Learners will understand maps between vector spaces, including image, kernel, and the rank-nullity theorem."
+            },
+            {
+              "id": "l04-inner-product-spaces-and-orthogonality",
+              "title": "Inner Product Spaces and Orthogonality",
+              "summary": "Learners will understand how inner products define lengths, angles, orthogonality, and projections in vector spaces."
+            },
+            {
+              "id": "l05-eigenvalues-and-diagonalization",
+              "title": "Eigenvalues and Diagonalization",
+              "summary": "Learners will understand eigenspaces, characteristic equations, and conditions for diagonalizing linear transformations."
+            }
+          ]
+        },
+        {
+          "id": "m04-metric-spaces-and-topology",
+          "title": "Metric Spaces and Topology",
+          "summary": "Learners will understand abstract spatial structure through metrics, open sets, continuous functions, compactness, and topological connectedness.",
+          "lessons": [
+            {
+              "id": "l01-metric-spaces-and-open-balls",
+              "title": "Metric Spaces and Open Balls",
+              "summary": "Learners will understand how distance functions create open balls and define convergence without visual coordinates."
+            },
+            {
+              "id": "l02-open-and-closed-sets",
+              "title": "Open and Closed Sets",
+              "summary": "Learners will understand the structural properties of open sets, closed sets, interiors, closures, and boundaries."
+            },
+            {
+              "id": "l03-topological-spaces-and-bases",
+              "title": "Topological Spaces and Bases",
+              "summary": "Learners will understand how topologies generalize metric spaces using collections of open sets and basis elements."
+            },
+            {
+              "id": "l04-continuous-maps-and-homeomorphisms",
+              "title": "Continuous Maps and Homeomorphisms",
+              "summary": "Learners will understand topological continuity via inverse images of open sets and topological equivalence."
+            },
+            {
+              "id": "l05-compactness-and-connectedness",
+              "title": "Compactness and Connectedness",
+              "summary": "Learners will understand cover compactness, path connectedness, and topological properties preserved under continuous maps."
+            }
+          ]
+        },
+        {
+          "id": "m05-axiomatic-and-non-euclidean-geometry",
+          "title": "Axiomatic and Non-Euclidean Geometry",
+          "summary": "Learners will understand foundational geometry built from rigorous axioms, comparing Euclidean space with hyperbolic and elliptic geometries.",
+          "lessons": [
+            {
+              "id": "l01-axiomatic-systems-and-rigor",
+              "title": "Axiomatic Systems and Rigor",
+              "summary": "Learners will understand incidence, order, and congruence axioms that form the foundation of synthetic geometry."
+            },
+            {
+              "id": "l02-parallel-postulate",
+              "title": "The Parallel Postulate",
+              "summary": "Learners will understand the historical role of the fifth postulate and how its independence leads to non-Euclidean systems."
+            },
+            {
+              "id": "l03-hyperbolic-geometry-and-models",
+              "title": "Hyperbolic Geometry and Models",
+              "summary": "Learners will understand hyperbolic geometry through constant negative curvature and parallel line behavior."
+            },
+            {
+              "id": "l04-elliptic-and-spherical-geometry",
+              "title": "Elliptic and Spherical Geometry",
+              "summary": "Learners will understand geometry on surfaces with positive curvature where no parallel lines can exist."
+            },
+            {
+              "id": "l05-transformations-and-invariants",
+              "title": "Transformations and Invariants",
+              "summary": "Learners will understand geometric transformations, isometry groups, and properties preserved under spatial mappings."
+            }
+          ]
+        },
+        {
+          "id": "m06-combinatorics-and-coding-theory",
+          "title": "Combinatorics and Coding Theory",
+          "summary": "Learners will understand advanced enumeration techniques, discrete structural designs, and algebraic error-correcting codes.",
+          "lessons": [
+            {
+              "id": "l01-generating-functions-and-recurrences",
+              "title": "Generating Functions and Recurrences",
+              "summary": "Learners will understand how formal power series encode sequence terms to solve complex recurrence relations."
+            },
+            {
+              "id": "l02-block-designs-and-finite-geometries",
+              "title": "Block Designs and Finite Geometries",
+              "summary": "Learners will understand balanced incomplete block designs and finite projective planes in discrete mathematics."
+            },
+            {
+              "id": "l03-error-correcting-codes-and-distance",
+              "title": "Error-Correcting Codes and Distance",
+              "summary": "Learners will understand how message redundancy and Hamming distance detect and correct transmission errors."
+            },
+            {
+              "id": "l04-linear-codes-and-matrix-representations",
+              "title": "Linear Codes and Matrix Representations",
+              "summary": "Learners will understand vector spaces over finite fields used to construct generator and parity-check matrices."
+            },
+            {
+              "id": "l05-dual-codes-and-perfect-codes",
+              "title": "Dual Codes and Perfect Codes",
+              "summary": "Learners will understand orthogonal code duals, the sphere-packing bound, and optimal code constructions like Hamming codes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Mathematics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-real-analysis",
+          "title": "Advanced Real Analysis",
+          "summary": "Learners will master the rigorous foundations of real numbers, continuity, and convergence of sequences and series of functions.",
+          "lessons": [
+            {
+              "id": "l01-real-numbers-and-completeness-axiom",
+              "title": "Real Numbers and Completeness Axiom",
+              "summary": "Learners will understand the ordered field axioms and the completeness property of the real number system."
+            },
+            {
+              "id": "l02-sequences-and-limits-in-analysis",
+              "title": "Sequences and Limits in Analysis",
+              "summary": "Learners will explore convergence of numerical sequences, limit superior, and limit inferior."
+            },
+            {
+              "id": "l03-topology-of-the-real-line",
+              "title": "Topology of the Real Line",
+              "summary": "Learners will study open sets, closed sets, compact sets, and the Heine-Borel theorem."
+            },
+            {
+              "id": "l04-continuity-and-uniform-continuity",
+              "title": "Continuity and Uniform Continuity",
+              "summary": "Learners will analyze continuous functions on metric spaces and the properties preserved by compactness."
+            },
+            {
+              "id": "l05-sequences-of-functions-and-uniform",
+              "title": "Sequences of Functions and Uniform Convergence",
+              "summary": "Learners will examine pointwise versus uniform convergence and interchange of limit operations."
+            }
+          ]
+        },
+        {
+          "id": "m02-complex-analysis",
+          "title": "Complex Analysis",
+          "summary": "Learners will explore complex differentiation, contour integration, and the power of holomorphic functions.",
+          "lessons": [
+            {
+              "id": "l01-complex-numbers-and-analytic-functions",
+              "title": "Complex Numbers and Analytic Functions",
+              "summary": "Learners will investigate the complex plane, mappings, and the Cauchy-Riemann equations."
+            },
+            {
+              "id": "l02-complex-integration-and-cauchy-theorem",
+              "title": "Complex Integration and Cauchy Theorem",
+              "summary": "Learners will compute contour integrals and apply Cauchy integral theorem and formula."
+            },
+            {
+              "id": "l03-taylor-and-laurent-series",
+              "title": "Taylor and Laurent Series",
+              "summary": "Learners will represent analytic functions using power series and analyze singularities through Laurent expansions."
+            },
+            {
+              "id": "l04-residue-theorem-and-applications",
+              "title": "Residue Theorem and Applications",
+              "summary": "Learners will evaluate complex and real integrals using the calculus of residues."
+            },
+            {
+              "id": "l05-conformal-mapping",
+              "title": "Conformal Mapping",
+              "summary": "Learners will understand angle-preserving transformations and Riemann mapping concepts."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-abstract-algebra",
+          "title": "Advanced Abstract Algebra",
+          "summary": "Learners will deepen their study of advanced algebraic structures including module theory, advanced field extensions, and Galois theory.",
+          "lessons": [
+            {
+              "id": "l01-advanced-group-theory-and-sylow-theorems",
+              "title": "Advanced Group Theory and Sylow Theorems",
+              "summary": "Learners will master group actions, the class equation, and Sylow theorems for finite groups."
+            },
+            {
+              "id": "l02-modules-and-vector-spaces-over-rings",
+              "title": "Modules and Vector Spaces over Rings",
+              "summary": "Learners will explore modules, submodules, and direct sums over arbitrary rings."
+            },
+            {
+              "id": "l03-advanced-field-extensions-and-splitting",
+              "title": "Advanced Field Extensions and Splitting Fields",
+              "summary": "Learners will construct splitting fields and analyze algebraic extensions."
+            },
+            {
+              "id": "l04-galois-theory-and-solvability",
+              "title": "Galois Theory and Solvability",
+              "summary": "Learners will connect field extensions to group theory via the fundamental theorem of Galois theory."
+            },
+            {
+              "id": "l05-commutative-rings-and-ideals",
+              "title": "Commutative Rings and Ideals",
+              "summary": "Learners will examine prime ideals, maximal ideals, and unique factorization domains."
+            }
+          ]
+        },
+        {
+          "id": "m04-measure-theory-and-integration",
+          "title": "Measure Theory and Integration",
+          "summary": "Learners will develop modern integration theory built upon measurable sets and measures.",
+          "lessons": [
+            {
+              "id": "l01-lebesgue-outer-measure",
+              "title": "Lebesgue Outer Measure",
+              "summary": "Learners will construct Lebesgue outer measure and understand measurable sets on the real line."
+            },
+            {
+              "id": "l02-measurable-functions",
+              "title": "Measurable Functions",
+              "summary": "Learners will analyze measurable functions and their behavior under limits and arithmetic operations."
+            },
+            {
+              "id": "l03-lebesgue-integral",
+              "title": "The Lebesgue Integral",
+              "summary": "Learners will define the Lebesgue integral for simple functions and non-negative measurable functions."
+            },
+            {
+              "id": "l04-convergence-theorems-in-measure",
+              "title": "Convergence Theorems in Measure",
+              "summary": "Learners will master Fatou lemma, monotone convergence theorem, and dominated convergence theorem."
+            },
+            {
+              "id": "l05-product-measures-and-fubini-theorem",
+              "title": "Product Measures and Fubini Theorem",
+              "summary": "Learners will extend integration to multiple dimensions using product measures."
+            }
+          ]
+        },
+        {
+          "id": "m05-general-topology",
+          "title": "General Topology",
+          "summary": "Learners will investigate general topological spaces, separation axioms, and connectedness properties.",
+          "lessons": [
+            {
+              "id": "l01-topological-spaces-and-neighborhood-bases",
+              "title": "Topological Spaces and Neighborhood Bases",
+              "summary": "Learners will define topologies via open sets, closed sets, and neighborhood systems."
+            },
+            {
+              "id": "l02-subspace-product-and-quotient-topologies",
+              "title": "Subspace Product and Quotient Topologies",
+              "summary": "Learners will construct new topological spaces from existing ones using standard categorical operations."
+            },
+            {
+              "id": "l03-connectedness-and-path-connectedness",
+              "title": "Connectedness and Path Connectedness",
+              "summary": "Learners will analyze connected spaces, components, and path connectedness."
+            },
+            {
+              "id": "l04-compactness-in-general-topology",
+              "title": "Compactness in General Topology",
+              "summary": "Learners will study compact spaces, local compactness, and Tychonoff theorem statements."
+            },
+            {
+              "id": "l05-separation-axioms",
+              "title": "Separation Axioms",
+              "summary": "Learners will classify spaces by Hausdorff, regular, and normal separation properties."
+            }
+          ]
+        },
+        {
+          "id": "m06-functional-analysis",
+          "title": "Functional Analysis",
+          "summary": "Learners will explore infinite-dimensional vector spaces, bounded operators, and spectral theory.",
+          "lessons": [
+            {
+              "id": "l01-banach-spaces-and-normed-vector-spaces",
+              "title": "Banach Spaces and Normed Vector Spaces",
+              "summary": "Learners will examine complete normed linear spaces and bounded linear operators."
+            },
+            {
+              "id": "l02-fundamental-theorems-of-functional-analysis",
+              "title": "Fundamental Theorems of Functional Analysis",
+              "summary": "Learners will master the Hahn-Banach theorem, uniform boundedness principle, and open mapping theorem."
+            },
+            {
+              "id": "l03-hilbert-spaces-and-orthogonal-projections",
+              "title": "Hilbert Spaces and Orthogonal Projections",
+              "summary": "Learners will study inner product spaces, complete orthonormal sets, and Riesz representation theorem."
+            },
+            {
+              "id": "l04-spectral-theory-of-linear-operators",
+              "title": "Spectral Theory of Linear Operators",
+              "summary": "Learners will investigate the resolvent set, spectrum, and compact operators on Hilbert spaces."
+            },
+            {
+              "id": "l05-dual-spaces-and-weak-topologies",
+              "title": "Dual Spaces and Weak Topologies",
+              "summary": "Learners will analyze continuous dual spaces, weak convergence, and weak star topologies."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

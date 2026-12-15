@@ -384,6 +384,63 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 76,
       "words": 858
+    },
+    "koine-greek/m08-participles-and-common-constructions/l01-present-active-participles": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 60,
+      "words": 882
+    },
+    "koine-greek/m08-participles-and-common-constructions/l02-aorist-active-participles": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 136,
+      "words": 838
+    },
+    "koine-greek/m08-participles-and-common-constructions/l03-adverbial-and-temporal-participles": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 132,
+      "words": 875
+    },
+    "koine-greek/m08-participles-and-common-constructions/l04-adjectival-and-substantival-participles": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 97,
+      "words": 997
+    },
+    "koine-greek/m08-participles-and-common-constructions/l05-periphrastic-verb-formations": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 164,
+      "words": 994
     }
   },
   "outline": {
@@ -391,5 +448,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.6-flash",
     "raw": "outline-raw-koine-greek-20261210-075130.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

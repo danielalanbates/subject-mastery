@@ -13,10 +13,14 @@ mirror (SM_CONTENT_DIR) and this script moves files with timeouts and retries.
     python3 sync_content.py push    # local mirror   -> repo content/  (only changed files)
     python3 sync_content.py status  # list files that differ
     python3 sync_content.py push economics biology   # only these subject folders (or files) under content/
+    python3 sync_content.py push --force economics   # take the source side even where both changed
 
-push never deletes files in the repo.
+Three-way: the hash of every file at the last sync is kept in the build dir, so a file that changed only on
+the destination side (for example a lesson fixed in a GitHub pull request) is kept, not overwritten by the
+older copy, and a file that changed on both sides is reported and left alone. push never deletes.
 """
 import hashlib
+import json
 import os
 import subprocess
 import sys
@@ -27,6 +31,7 @@ from subjects import BUILD, REPO_FIXED
 # Set SM_REPO_CONTENT when syncing a Downloads mirror into a Drive checkout.
 REPO_CONTENT = os.environ.get("SM_REPO_CONTENT") or os.path.join(REPO_FIXED, "content")
 WORK_CONTENT = os.environ.get("SM_WORK_CONTENT") or os.path.join(BUILD, "work", "content")
+MANIFEST = os.path.join(BUILD, "sync_manifest.json")
 TIMEOUT = 60  # seconds per file operation
 SKIP = {".DS_Store"}
 
@@ -54,13 +59,40 @@ def _files(root):
             yield os.path.relpath(full, root)
 
 
-def diff(src, dst):
-    out = []
+def decide(src_hash, dst_hash, base, first_sync):
+    """What to do with a file that differs: "copy", "keep" (only the destination changed) or "clash"."""
+    if dst_hash is None or first_sync or dst_hash == base:
+        return "copy"
+    return "keep" if src_hash == base else "clash"
+
+
+def diff(src, dst, manifest):
+    """[(rel, action, source hash)] for differing files; identical files are recorded in the manifest."""
+    out, first = [], not manifest
     for rel in sorted(_files(src)):
         a, b = os.path.join(src, rel), os.path.join(dst, rel)
-        if not os.path.exists(b) or _hash(a) != _hash(b):
-            out.append(rel)
+        ha = _hash(a)
+        hb = _hash(b) if os.path.exists(b) else None
+        if ha and ha == hb:
+            manifest[rel] = ha
+        else:
+            out.append((rel, decide(ha, hb, manifest.get(rel), first), ha))
     return out
+
+
+def load_manifest():
+    try:
+        with open(MANIFEST) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def save_manifest(manifest):
+    os.makedirs(os.path.dirname(MANIFEST), exist_ok=True)
+    with open(MANIFEST + ".tmp", "w") as f:
+        json.dump(manifest, f, sort_keys=True)
+    os.replace(MANIFEST + ".tmp", MANIFEST)
 
 
 def copy(src, dst, rels, retries=5):
@@ -88,20 +120,33 @@ def main():
         src, dst = WORK_CONTENT, REPO_CONTENT
     else:
         raise SystemExit(__doc__)
-    rels = diff(src, dst)
-    only = [a.rstrip("/") for a in sys.argv[2:]]
+    args = [x for x in sys.argv[2:] if x != "--force"]
+    force = "--force" in sys.argv[2:]
+    manifest = load_manifest()
+    changes = diff(src, dst, manifest)
+    only = [a.rstrip("/") for a in args]
     if only:
-        rels = [r for r in rels if any(r == o or r.startswith(o + "/") for o in only)]
-    print(f"{cmd}: {len(rels)} file(s) differ ({src} -> {dst})")
+        changes = [c for c in changes if any(c[0] == o or c[0].startswith(o + "/") for o in only)]
+    rels = [rel for rel, action, _h in changes if action == "copy" or (force and action == "clash")]
+    print(f"{cmd}: {len(rels)} file(s) to copy ({src} -> {dst})")
+    for rel, action, _h in changes:
+        if rel not in rels:
+            print("   KEPT (newer at the destination)" if action == "keep" else "   CLASH (changed on both sides)", rel)
     if cmd == "status":
         for r in rels:
             print("  ", r)
         return
     failed = copy(src, dst, rels)
+    for rel, _action, _h in changes:
+        if rel in rels and rel not in failed:
+            # What landed, not what was hashed earlier: a running writer can change the source in between.
+            manifest[rel] = _hash(os.path.join(dst, rel))
+    save_manifest(manifest)
     print(f"{cmd}: copied {len(rels) - len(failed)}, failed {len(failed)}")
     for r in failed:
         print("   FAILED", r)
-    sys.exit(1 if failed else 0)
+    clashes = any(action == "clash" for _r, action, _h in changes) and not force
+    sys.exit(1 if failed or clashes else 0)
 
 
 if __name__ == "__main__":

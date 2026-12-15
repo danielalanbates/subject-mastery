@@ -394,6 +394,408 @@
           "summary": "This final lesson discusses the complexities of managing across different cultures, legal systems, and markets."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Business Management at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-organizational-theory-and-design",
+          "title": "Organizational Theory and Design",
+          "summary": "The learner will understand how scholars explain organizations as open systems shaped by environments, resources, and institutions.",
+          "lessons": [
+            {
+              "id": "l01-organizations-as-open-systems",
+              "title": "Organizations as Open Systems",
+              "summary": "The learner will understand how the open systems view frames an organization as dependent on its environment and what that view leaves out."
+            },
+            {
+              "id": "l02-contingency-theory-and-environmental-fit",
+              "title": "Contingency Theory and Environmental Fit",
+              "summary": "The learner will understand how contingency theory links organizational form to uncertainty and technology, and where the evidence is mixed."
+            },
+            {
+              "id": "l03-resource-dependence-and-power",
+              "title": "Resource Dependence and Power",
+              "summary": "The learner will understand how reliance on scarce external resources creates power relationships and shapes organizational choices."
+            },
+            {
+              "id": "l04-institutional-theory-and-isomorphism",
+              "title": "Institutional Theory and Isomorphism",
+              "summary": "The learner will understand why organizations in the same field come to resemble each other through coercive, mimetic, and normative pressures."
+            },
+            {
+              "id": "l05-population-ecology-and-organizational",
+              "title": "Population Ecology and Organizational Survival",
+              "summary": "The learner will understand the argument that environments select organizations, and the criticisms of treating inertia as inevitable."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-strategic-management",
+          "title": "Advanced Strategic Management",
+          "summary": "The learner will understand deeper theories of how firms build lasting advantage, grow, and compete over time.",
+          "lessons": [
+            {
+              "id": "l01-resource-based-view-of-the-firm",
+              "title": "Resource-Based View of the Firm",
+              "summary": "The learner will understand how valuable, rare, and hard-to-imitate resources are argued to explain performance differences between firms."
+            },
+            {
+              "id": "l02-dynamic-capabilities-and-adaptation",
+              "title": "Dynamic Capabilities and Adaptation",
+              "summary": "The learner will understand how the ability to sense, seize, and reconfigure resources is proposed to sustain advantage in changing markets."
+            },
+            {
+              "id": "l03-corporate-strategy-and-diversification",
+              "title": "Corporate Strategy and Diversification",
+              "summary": "The learner will understand why firms enter related and unrelated businesses and what evidence says about the results."
+            },
+            {
+              "id": "l04-mergers-acquisitions-and-alliances",
+              "title": "Mergers, Acquisitions, and Alliances",
+              "summary": "The learner will understand how firms choose between buying, partnering, and building, and why many combinations disappoint."
+            },
+            {
+              "id": "l05-game-theory-and-competitive-dynamics",
+              "title": "Game Theory and Competitive Dynamics",
+              "summary": "The learner will understand how anticipating rivals' responses changes strategic choices, using simple stylized games."
+            }
+          ]
+        },
+        {
+          "id": "m03-entrepreneurship-and-innovation-management",
+          "title": "Entrepreneurship and Innovation Management",
+          "summary": "The learner will understand how new ventures and established firms generate, test, and scale innovations under uncertainty.",
+          "lessons": [
+            {
+              "id": "l01-opportunity-recognition-and-evaluation",
+              "title": "Opportunity Recognition and Evaluation",
+              "summary": "The learner will understand competing explanations of how entrepreneurs discover or create opportunities and how they assess them."
+            },
+            {
+              "id": "l02-lean-experimentation-and-validated-learning",
+              "title": "Lean Experimentation and Validated Learning",
+              "summary": "The learner will understand how staged experiments reduce uncertainty for new ventures and where this approach struggles."
+            },
+            {
+              "id": "l03-financing-new-ventures",
+              "title": "Financing New Ventures",
+              "summary": "The learner will understand the trade-offs among bootstrapping, angel and venture funding, and debt, including control and dilution."
+            },
+            {
+              "id": "l04-disruptive-innovation-and-incumbent-response",
+              "title": "Disruptive Innovation and Incumbent Response",
+              "summary": "The learner will understand the disruption argument, why incumbents may stumble, and critiques of how widely it applies."
+            },
+            {
+              "id": "l05-managing-corporate-innovation-portfolios",
+              "title": "Managing Corporate Innovation Portfolios",
+              "summary": "The learner will understand how established firms balance exploration and exploitation across incremental and radical projects."
+            }
+          ]
+        },
+        {
+          "id": "m04-organizational-behavior-and-talent-strategy",
+          "title": "Organizational Behavior and Talent Strategy",
+          "summary": "The learner will understand advanced evidence on individual and group behavior at work and how it informs talent decisions.",
+          "lessons": [
+            {
+              "id": "l01-personality-ability-and-job-performance",
+              "title": "Personality, Ability, and Job Performance",
+              "summary": "The learner will understand what research shows about how individual traits and cognitive ability predict performance, and the limits of prediction."
+            },
+            {
+              "id": "l02-job-design-and-intrinsic-motivation",
+              "title": "Job Design and Intrinsic Motivation",
+              "summary": "The learner will understand how task characteristics and autonomy influence engagement and how design choices carry trade-offs."
+            },
+            {
+              "id": "l03-power-politics-and-influence",
+              "title": "Power, Politics, and Influence",
+              "summary": "The learner will understand how informal power and influence tactics operate inside organizations and affect outcomes."
+            },
+            {
+              "id": "l04-diversity-inclusion-and-team-performance",
+              "title": "Diversity, Inclusion, and Team Performance",
+              "summary": "The learner will understand what evidence says about how team diversity affects performance and the conditions that shape results."
+            },
+            {
+              "id": "l05-employee-relations-and-labor-markets",
+              "title": "Employee Relations and Labor Markets",
+              "summary": "The learner will understand how labor market conditions, voice mechanisms, and employment relationships shape retention and workforce policy."
+            }
+          ]
+        },
+        {
+          "id": "m05-managerial-finance-and-analytics",
+          "title": "Managerial Finance and Analytics",
+          "summary": "The learner will understand the financial and quantitative reasoning managers use to evaluate investments and performance.",
+          "lessons": [
+            {
+              "id": "l01-reading-financial-statements-as-a-manager",
+              "title": "Reading Financial Statements as a Manager",
+              "summary": "The learner will understand what the income statement, balance sheet, and cash flow statement reveal and conceal."
+            },
+            {
+              "id": "l02-time-value-of-money-and-valuation",
+              "title": "Time Value of Money and Valuation",
+              "summary": "The learner will understand why future cash flows are discounted and how this idea underlies valuation."
+            },
+            {
+              "id": "l03-capital-budgeting-and-investment-appraisal",
+              "title": "Capital Budgeting and Investment Appraisal",
+              "summary": "The learner will understand how net present value, payback, and related methods rank projects and where each can mislead."
+            },
+            {
+              "id": "l04-cost-accounting-and-managerial-incentives",
+              "title": "Cost Accounting and Managerial Incentives",
+              "summary": "The learner will understand how cost allocation and budgeting systems shape decisions and behavior inside firms."
+            },
+            {
+              "id": "l05-forecasting-and-business-analytics",
+              "title": "Forecasting and Business Analytics",
+              "summary": "The learner will understand how forecasting and analytic methods support planning and why their outputs need cautious interpretation."
+            }
+          ]
+        },
+        {
+          "id": "m06-international-and-capstone-management",
+          "title": "International and Capstone Management",
+          "summary": "The learner will understand how management ideas apply across borders and how to integrate them in analyzing complex cases.",
+          "lessons": [
+            {
+              "id": "l01-cultural-dimensions-and-cross-cultural",
+              "title": "Cultural Dimensions and Cross-Cultural Management",
+              "summary": "The learner will understand cultural dimension frameworks as simplified models and how they inform, and mislead, cross-border management."
+            },
+            {
+              "id": "l02-entry-modes-for-international-markets",
+              "title": "Entry Modes for International Markets",
+              "summary": "The learner will understand the choices among exporting, licensing, joint ventures, and wholly owned subsidiaries and their risks."
+            },
+            {
+              "id": "l03-multinational-coordination-and-local",
+              "title": "Multinational Coordination and Local Responsiveness",
+              "summary": "The learner will understand the tension between global integration and local adaptation and the structures firms use to manage it."
+            },
+            {
+              "id": "l04-strategic-case-analysis-methods",
+              "title": "Strategic Case Analysis Methods",
+              "summary": "The learner will understand how to structure a case analysis by diagnosing problems, weighing evidence, and stating assumptions."
+            },
+            {
+              "id": "l05-evaluating-management-theories-in-practice",
+              "title": "Evaluating Management Theories in Practice",
+              "summary": "The learner will understand how to judge when a management model fits a situation, combining several models while acknowledging their limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Business Management at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-strategic-leadership-in-complex-systems",
+          "title": "Strategic Leadership in Complex Systems",
+          "summary": "This module teaches how to lead in complex adaptive systems using distributed leadership, strategic purpose, large-scale change, and ethical decision-making.",
+          "lessons": [
+            {
+              "id": "l01-complex-adaptive-systems-and-leadership",
+              "title": "Complex Adaptive Systems and Leadership",
+              "summary": "Learners will understand the characteristics of complex adaptive systems and why traditional hierarchical leadership falls short in such environments."
+            },
+            {
+              "id": "l02-distributed-and-shared-leadership-models",
+              "title": "Distributed and Shared Leadership Models",
+              "summary": "Learners will understand how distributed and shared leadership models enable responsiveness and innovation in complex organizations."
+            },
+            {
+              "id": "l03-strategic-leadership-and-organizational",
+              "title": "Strategic Leadership and Organizational Purpose",
+              "summary": "Learners will understand how to articulate and align organizational purpose with strategic direction to guide decision-making across levels."
+            },
+            {
+              "id": "l04-leading-large-scale-change-initiatives",
+              "title": "Leading Large-Scale Change Initiatives",
+              "summary": "Learners will understand the principles and practices for designing and leading transformational change across multiple business units."
+            },
+            {
+              "id": "l05-leadership-ethics-in-ambiguous-contexts",
+              "title": "Leadership Ethics in Ambiguous Contexts",
+              "summary": "Learners will understand how to apply ethical reasoning when facing ambiguous, high-stakes leadership decisions."
+            }
+          ]
+        },
+        {
+          "id": "m02-digital-transformation-and-platform-strategy",
+          "title": "Digital Transformation and Platform Strategy",
+          "summary": "This module covers digital transformation frameworks, platform business models, ecosystem strategy, data-driven customer experience, and governance of digital innovation portfolios.",
+          "lessons": [
+            {
+              "id": "l01-digital-transformation-frameworks",
+              "title": "Digital Transformation Frameworks",
+              "summary": "Learners will understand the major frameworks for assessing and guiding digital transformation across strategy, operations, and culture."
+            },
+            {
+              "id": "l02-platform-business-model-mechanics",
+              "title": "Platform Business Model Mechanics",
+              "summary": "Learners will understand the core mechanics of platform business models, including network effects, multi-sided markets, and value creation loops."
+            },
+            {
+              "id": "l03-ecosystem-strategy-and-network-effects",
+              "title": "Ecosystem Strategy and Network Effects",
+              "summary": "Learners will understand how to design and manage business ecosystems that leverage complementary partners and network effects."
+            },
+            {
+              "id": "l04-data-driven-customer-experience-design",
+              "title": "Data-Driven Customer Experience Design",
+              "summary": "Learners will understand how to use data analytics and digital tools to design personalized, seamless customer experiences."
+            },
+            {
+              "id": "l05-governing-digital-innovation-portfolios",
+              "title": "Governing Digital Innovation Portfolios",
+              "summary": "Learners will understand governance structures for managing a portfolio of digital initiatives, balancing exploration and exploitation."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-business-analytics-and-ai",
+          "title": "Advanced Business Analytics and AI",
+          "summary": "This module develops advanced analytics skills including predictive modeling, machine learning, prescriptive analytics, AI ethics, and building an analytics-driven culture.",
+          "lessons": [
+            {
+              "id": "l01-predictive-modeling-for-managerial-decisions",
+              "title": "Predictive Modeling for Managerial Decisions",
+              "summary": "Learners will understand how to build and evaluate predictive models that inform key managerial decisions."
+            },
+            {
+              "id": "l02-machine-learning-applications-in-business",
+              "title": "Machine Learning Applications in Business",
+              "summary": "Learners will understand common machine learning techniques and their practical applications in marketing, finance, and operations."
+            },
+            {
+              "id": "l03-prescriptive-analytics-and-optimization",
+              "title": "Prescriptive Analytics and Optimization",
+              "summary": "Learners will understand how prescriptive analytics and optimization methods translate predictions into actionable recommendations."
+            },
+            {
+              "id": "l04-ai-ethics-and-governance-in-management",
+              "title": "AI Ethics and Governance in Management",
+              "summary": "Learners will understand the ethical risks of AI deployment and governance frameworks for responsible use."
+            },
+            {
+              "id": "l05-building-an-analytics-driven-culture",
+              "title": "Building an Analytics-Driven Culture",
+              "summary": "Learners will understand the organizational enablers and leadership practices that embed analytics into everyday decision-making."
+            }
+          ]
+        },
+        {
+          "id": "m04-sustainable-and-responsible-business",
+          "title": "Sustainable and Responsible Business Strategy",
+          "summary": "This module explores ESG integration, circular economy models, sustainable supply chains, impact measurement, and stakeholder capitalism for long-term value.",
+          "lessons": [
+            {
+              "id": "l01-esg-integration-into-corporate-strategy",
+              "title": "ESG Integration into Corporate Strategy",
+              "summary": "Learners will understand how to embed environmental, social, and governance factors into core strategic planning."
+            },
+            {
+              "id": "l02-circular-economy-business-models",
+              "title": "Circular Economy Business Models",
+              "summary": "Learners will understand the principles of circular economy and how to design business models that decouple growth from resource consumption."
+            },
+            {
+              "id": "l03-sustainable-supply-chain-management",
+              "title": "Sustainable Supply Chain Management",
+              "summary": "Learners will understand strategies for creating transparent, resilient, and low-impact supply chains."
+            },
+            {
+              "id": "l04-measuring-and-reporting-impact",
+              "title": "Measuring and Reporting Impact",
+              "summary": "Learners will understand frameworks and metrics for measuring, verifying, and reporting sustainability impact."
+            },
+            {
+              "id": "l05-stakeholder-capitalism-and-long-term-value",
+              "title": "Stakeholder Capitalism and Long-Term Value",
+              "summary": "Learners will understand the shift toward stakeholder capitalism and how to align incentives for sustainable long-term value creation."
+            }
+          ]
+        },
+        {
+          "id": "m05-strategic-innovation-and-corporate",
+          "title": "Strategic Innovation and Corporate Entrepreneurship",
+          "summary": "This module examines corporate entrepreneurship frameworks, intrapreneurship, open innovation ecosystems, ambidextrous organization design, and scaling breakthrough innovations.",
+          "lessons": [
+            {
+              "id": "l01-corporate-entrepreneurship-frameworks",
+              "title": "Corporate Entrepreneurship Frameworks",
+              "summary": "Learners will understand the major frameworks for fostering entrepreneurship within established corporations."
+            },
+            {
+              "id": "l02-intrapreneurship-and-internal-venturing",
+              "title": "Intrapreneurship and Internal Venturing",
+              "summary": "Learners will understand how to design intrapreneurship programs and internal venturing processes that generate new growth."
+            },
+            {
+              "id": "l03-innovation-ecosystems-and-open-innovation",
+              "title": "Innovation Ecosystems and Open Innovation",
+              "summary": "Learners will understand how to leverage external innovation ecosystems and open innovation practices."
+            },
+            {
+              "id": "l04-managing-ambidextrous-organizations",
+              "title": "Managing Ambidextrous Organizations",
+              "summary": "Learners will understand the structural and cultural mechanisms for balancing exploitation and exploration."
+            },
+            {
+              "id": "l05-scaling-breakthrough-innovations",
+              "title": "Scaling Breakthrough Innovations",
+              "summary": "Learners will understand the challenges and strategies for scaling radical innovations from pilot to enterprise-wide impact."
+            }
+          ]
+        },
+        {
+          "id": "m06-integrated-strategic-capstone",
+          "title": "Integrated Strategic Capstone",
+          "summary": "This capstone integrates strategic diagnosis, cross-functional formulation, execution planning, adaptive performance monitoring, and personal leadership synthesis.",
+          "lessons": [
+            {
+              "id": "l01-strategic-diagnosis-and-problem-framing",
+              "title": "Strategic Diagnosis and Problem Framing",
+              "summary": "Learners will understand how to diagnose complex strategic situations and frame problems for effective analysis."
+            },
+            {
+              "id": "l02-cross-functional-strategy-formulation",
+              "title": "Cross-Functional Strategy Formulation",
+              "summary": "Learners will understand collaborative processes for formulating strategy that integrates marketing, finance, operations, and HR perspectives."
+            },
+            {
+              "id": "l03-execution-planning-and-alignment",
+              "title": "Execution Planning and Alignment",
+              "summary": "Learners will understand how to translate strategy into aligned execution plans with clear accountability and resources."
+            },
+            {
+              "id": "l04-performance-monitoring-and-adaptive-control",
+              "title": "Performance Monitoring and Adaptive Control",
+              "summary": "Learners will understand adaptive performance monitoring systems that enable real-time strategic adjustment."
+            },
+            {
+              "id": "l05-synthesizing-learning-for-leadership-impact",
+              "title": "Synthesizing Learning for Leadership Impact",
+              "summary": "Learners will understand how to integrate program learning into a personal leadership philosophy and action plan."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

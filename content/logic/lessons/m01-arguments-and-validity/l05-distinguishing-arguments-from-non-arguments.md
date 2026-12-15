@@ -20,4 +20,4 @@ When you are reading complex texts, pause to evaluate the author's primary goal.
 - Logical arguments contain one or more premises and a conclusion, attempting to prove a debatable claim, whereas reports, explanations, and pure opinions lack a conclusion being defended.
 - Writers and speakers use specific cue words, such as because, since, and given that for premises, and therefore, thus, and so for conclusions, to help listeners spot arguments.
 - Explanations use the word because to show causal relations for an already accepted fact, while argumentative because supports a claim that is in doubt.
-- Reports merely pass along information, explanations clarify undisputed causes, and opinions are personal preferences that only become arguments when backed by reasons.
+- Reports merely pass along information, explanations give causes for undisputed facts, and opinions are personal preferences that only become arguments when backed by reasons.

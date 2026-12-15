@@ -1235,5 +1235,10 @@
     "raw": "outline-raw-us-history-20261002-181844.json",
     "review_date": "2026-10-02",
     "review_edit": "logs/review_edit_outlines_wave2_psy_ush_ch.py (2026-10-02)"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
   }
 }

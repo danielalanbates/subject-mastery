@@ -731,5 +731,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview",
     "raw": "outline-raw-biblical-studies-20261002-105801.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.6-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

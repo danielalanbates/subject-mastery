@@ -389,6 +389,207 @@
           "summary": "Intellectual property in software and data, the digital divide, automation and work, and the ethical responsibilities of the people who build technology; privacy was covered in the security module."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Computer Science at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-computer-architecture-and-organization",
+          "title": "Computer Architecture and Organization",
+          "summary": "Learners will understand how modern processor microarchitectures maximize instruction throughput and coordinate memory across multiple execution cores.",
+          "lessons": [
+            {
+              "id": "l01-instruction-set-architectures",
+              "title": "Instruction Set Architectures",
+              "summary": "Learners will understand how instruction set architectures serve as the abstract contract between hardware and software through reduced and complex instruction designs."
+            },
+            {
+              "id": "l02-processor-pipelining-and-hazards",
+              "title": "Processor Pipelining and Hazards",
+              "summary": "Learners will understand how overlapping instruction execution stages accelerates computation and how structural, data, and control hazards are resolved."
+            },
+            {
+              "id": "l03-branch-prediction-and-speculative-execution",
+              "title": "Branch Prediction and Speculative Execution",
+              "summary": "Learners will understand how modern processors guess program paths in advance and discard speculative work when predictions fail."
+            },
+            {
+              "id": "l04-memory-hierarchies-and-cache-coherence",
+              "title": "Memory Hierarchies and Cache Coherence",
+              "summary": "Learners will understand how multiple levels of cache maintain consistency across processing cores using snooping and directory-based coherence protocols."
+            },
+            {
+              "id": "l05-superscalar-execution-and-instruction",
+              "title": "Superscalar Execution and Instruction Parallelism",
+              "summary": "Learners will understand how out-of-order execution engines identify independent instructions dynamically to execute multiple operations per clock cycle."
+            }
+          ]
+        },
+        {
+          "id": "m02-operating-systems-and-concurrency",
+          "title": "Operating Systems and Concurrency",
+          "summary": "Learners will understand how system software multiplexes physical hardware safely, coordinates simultaneous tasks, and provides persistent storage abstractions.",
+          "lessons": [
+            {
+              "id": "l01-kernel-space-and-system-calls",
+              "title": "Kernel Space and System Calls",
+              "summary": "Learners will understand how hardware privilege rings protect the operating system kernel while handling privileged requests from user programs."
+            },
+            {
+              "id": "l02-threads-and-synchronization-primitives",
+              "title": "Threads and Synchronization Primitives",
+              "summary": "Learners will understand how concurrent execution threads share address spaces and coordinate safely using locks, condition variables, and semaphores."
+            },
+            {
+              "id": "l03-deadlocks-and-concurrency-hazards",
+              "title": "Deadlocks and Concurrency Hazards",
+              "summary": "Learners will understand the four necessary conditions for system deadlock along with strategies for deadlock prevention, detection, and recovery."
+            },
+            {
+              "id": "l04-virtual-memory-and-page-replacement",
+              "title": "Virtual Memory and Page Replacement",
+              "summary": "Learners will understand how address translation hardware and page fault handlers give each program the illusion of a vast, contiguous address space."
+            },
+            {
+              "id": "l05-file-system-internals-and-crash-consistency",
+              "title": "File System Internals and Crash Consistency",
+              "summary": "Learners will understand how storage devices organize directories and files, and how write-ahead journaling preserves data integrity during sudden power failures."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-algorithm-design",
+          "title": "Advanced Algorithm Design",
+          "summary": "Learners will understand rigorous algorithmic paradigms used to solve complex optimization problems with provable guarantees on time and correctness.",
+          "lessons": [
+            {
+              "id": "l01-amortized-analysis-and-potential-functions",
+              "title": "Amortized Analysis and Potential Functions",
+              "summary": "Learners will understand how to average the computational cost of operations over long sequences using aggregate, accounting, and potential methods."
+            },
+            {
+              "id": "l02-greedy-choice-and-matroid-theory",
+              "title": "Greedy Choice and Matroid Theory",
+              "summary": "Learners will understand when locally optimal choices lead to globally optimal solutions by examining the structural properties of greedy algorithms."
+            },
+            {
+              "id": "l03-dynamic-programming-and-optimal-substructure",
+              "title": "Dynamic Programming and Optimal Substructure",
+              "summary": "Learners will understand how overlapping subproblems and optimal substructure allow memoization and tabulation to solve complex sequential optimization problems."
+            },
+            {
+              "id": "l04-network-flow-and-minimum-cuts",
+              "title": "Network Flow and Minimum Cuts",
+              "summary": "Learners will understand how the max-flow min-cut theorem enables the solution of capacity routing and bipartite matching problems."
+            },
+            {
+              "id": "l05-randomized-algorithms-and-probabilistic",
+              "title": "Randomized Algorithms and Probabilistic Analysis",
+              "summary": "Learners will understand how introducing randomness into algorithmic choices guarantees expected polynomial runtime or bounds error probabilities."
+            }
+          ]
+        },
+        {
+          "id": "m04-theory-of-computation",
+          "title": "Theory of Computation",
+          "summary": "Learners will understand the mathematical boundaries of computing machines by studying abstract models of formal languages and computational power.",
+          "lessons": [
+            {
+              "id": "l01-deterministic-and-nondeterministic-finite",
+              "title": "Deterministic and Nondeterministic Finite Automata",
+              "summary": "Learners will understand how state machines with finite memory recognize regular languages and why nondeterminism provides equivalent expressive power."
+            },
+            {
+              "id": "l02-regular-expressions-and-pumping-lemmas",
+              "title": "Regular Expressions and Pumping Lemmas",
+              "summary": "Learners will understand how algebraic regular expressions correspond to finite automata and how the pumping lemma proves languages non-regular."
+            },
+            {
+              "id": "l03-context-free-grammars-and-pushdown-automata",
+              "title": "Context-Free Grammars and Pushdown Automata",
+              "summary": "Learners will understand how nesting and recursion are modeled using generative grammars and state machines equipped with a single stack."
+            },
+            {
+              "id": "l04-turing-equivalence-and-the-church-turing",
+              "title": "Turing Equivalence and the Church-Turing Thesis",
+              "summary": "Learners will understand the formal definition of a Turing machine and why diverse universal computing models share identical computational power."
+            },
+            {
+              "id": "l05-mapping-reductions-and-undecidability-proofs",
+              "title": "Mapping Reductions and Undecidability Proofs",
+              "summary": "Learners will understand how problem reduction techniques prove that broad classes of semantic questions about programs are mathematically undecidable."
+            }
+          ]
+        },
+        {
+          "id": "m05-compilers-and-program-translation",
+          "title": "Compilers and Program Translation",
+          "summary": "Learners will understand how programming language compilers transform high-level human-readable code into efficient machine-executable instructions.",
+          "lessons": [
+            {
+              "id": "l01-lexical-analysis-and-scanning",
+              "title": "Lexical Analysis and Scanning",
+              "summary": "Learners will understand how source text streams are partitioned into meaningful semantic tokens using regular patterns and transition tables."
+            },
+            {
+              "id": "l02-syntax-analysis-and-context-free-parsing",
+              "title": "Syntax Analysis and Context-Free Parsing",
+              "summary": "Learners will understand how top-down and bottom-up parsers construct parse trees from token streams according to formal grammatical rules."
+            },
+            {
+              "id": "l03-semantic-analysis-and-type-checking",
+              "title": "Semantic Analysis and Type Checking",
+              "summary": "Learners will understand how compilers use symbol tables and abstract syntax trees to enforce language semantics and static typing rules."
+            },
+            {
+              "id": "l04-intermediate-representations-and-control",
+              "title": "Intermediate Representations and Control Flow",
+              "summary": "Learners will understand how source programs are translated into machine-independent intermediate forms structured as basic blocks and control flow graphs."
+            },
+            {
+              "id": "l05-code-generation-and-optimization",
+              "title": "Code Generation and Optimization",
+              "summary": "Learners will understand how compilers transform intermediate instructions into target assembly while applying optimizations like dead code elimination and register allocation."
+            }
+          ]
+        },
+        {
+          "id": "m06-distributed-systems-and-consensus",
+          "title": "Distributed Systems and Consensus",
+          "summary": "Learners will understand how collections of independent computers coordinate their actions over unreliable networks to appear as a unified, resilient system.",
+          "lessons": [
+            {
+              "id": "l01-distributed-system-models-and-failure-modes",
+              "title": "Distributed System Models and Failure Modes",
+              "summary": "Learners will understand the challenges of asynchronous networks, partial failures, and why clock drift prevents simple coordination among networked nodes."
+            },
+            {
+              "id": "l02-logical-time-and-causality",
+              "title": "Logical Time and Causality",
+              "summary": "Learners will understand how Lamport timestamps and vector clocks order events in distributed environments without reliance on synchronized physical wall clocks."
+            },
+            {
+              "id": "l03-state-machine-replication-and-consensus",
+              "title": "State Machine Replication and Consensus",
+              "summary": "Learners will understand how distributed protocols achieve consensus across clusters to execute identical state machines despite node crashes."
+            },
+            {
+              "id": "l04-distributed-consistency-models-and-trade",
+              "title": "Distributed Consistency Models and Trade-offs",
+              "summary": "Learners will understand the fundamental trade-offs between strong consistency, eventual consistency, and availability in partitioned network architectures."
+            },
+            {
+              "id": "l05-byzantine-fault-tolerance-and-peer-networks",
+              "title": "Byzantine Fault Tolerance and Peer Networks",
+              "summary": "Learners will understand how systems reach agreement when participating nodes can exhibit arbitrary, deceptive, or malicious behavior."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

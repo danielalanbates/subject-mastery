@@ -390,6 +390,41 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 49,
       "words": 871
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l01-epistemology-of-religious-experience": {
+      "date": "2026-12-11",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 239,
+      "words": 942
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l02-reformed-epistemology-and-basic-beliefs": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 22,
+      "review_verdict": "revise",
+      "revise": "agy:claude-sonnet-5-5-low",
+      "seconds": 36,
+      "words": 862
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l03-evaluating-competing-truth-claims": {
+      "date": "2026-12-11",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 47,
+      "words": 781
     }
   },
   "outline": {
@@ -397,5 +432,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.6-flash",
     "raw": "outline-raw-christian-apologetics-20261210-075240.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

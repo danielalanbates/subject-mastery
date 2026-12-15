@@ -68,6 +68,7 @@ export function indexSubject(subject) {
       lessonKeys: [],
       allKeys: [],
       number,
+      level: typeof raw.level === 'string' ? raw.level : '', // '' or 'intro' = entry level
     };
     nodes.set(key, node);
     const here = [...trail, key];

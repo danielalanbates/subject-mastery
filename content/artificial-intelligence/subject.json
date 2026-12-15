@@ -389,6 +389,408 @@
           "summary": "This final lesson provides a roadmap for staying updated with AI advancements in a rapidly evolving landscape."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Artificial Intelligence at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-probabilistic-modeling",
+          "title": "Advanced Probabilistic Modeling",
+          "summary": "Learners will master complex probabilistic frameworks for reasoning under deep uncertainty and causal inference.",
+          "lessons": [
+            {
+              "id": "l01-directed-graphical-models",
+              "title": "Directed Graphical Models",
+              "summary": "Learners will understand how Bayesian networks encode conditional independence structures among random variables."
+            },
+            {
+              "id": "l02-undirected-markov-random-fields",
+              "title": "Undirected Markov Random Fields",
+              "summary": "Learners will explore pairwise potentials and factor graphs for modeling symmetric dependencies in spatial data."
+            },
+            {
+              "id": "l03-inference-in-latent-variable-models",
+              "title": "Inference in Latent Variable Models",
+              "summary": "Learners will discover how expectation maximization uncovers hidden parameters in complex probability distributions."
+            },
+            {
+              "id": "l04-causal-inference-and-counterfactuals",
+              "title": "Causal Inference and Counterfactuals",
+              "summary": "Learners will examine structural causal models to distinguish mere correlation from true causal intervention."
+            },
+            {
+              "id": "l05-monte-carlo-sampling-methods",
+              "title": "Monte Carlo Sampling Methods",
+              "summary": "Learners will grasp how Markov chain Monte Carlo algorithms approximate intractable integrals in high dimensions."
+            }
+          ]
+        },
+        {
+          "id": "m02-automated-reasoning-and-verification",
+          "title": "Automated Reasoning and Verification",
+          "summary": "Learners will study formal logic systems and algorithmic verification techniques to prove mathematical properties of software and AI.",
+          "lessons": [
+            {
+              "id": "l01-propositional-logic-and-satisfiability",
+              "title": "Propositional Logic and Satisfiability",
+              "summary": "Learners will understand boolean satisfiability solvers and their role in translating complex constraints into logic."
+            },
+            {
+              "id": "l02-first-order-predicate-calculus",
+              "title": "First Order Predicate Calculus",
+              "summary": "Learners will explore quantifiers, predicates, and resolution theorem proving for automated deductive reasoning."
+            },
+            {
+              "id": "l03-temporal-logic-for-system-dynamics",
+              "title": "Temporal Logic for System Dynamics",
+              "summary": "Learners will discover how linear temporal logic specifies evolving properties over infinite discrete time horizons."
+            },
+            {
+              "id": "l04-automated-program-verification",
+              "title": "Automated Program Verification",
+              "summary": "Learners will examine model checking techniques to systematically traverse state spaces for invariant violations."
+            },
+            {
+              "id": "l05-neural-network-formal-verification",
+              "title": "Neural Network Formal Verification",
+              "summary": "Learners will grasp how abstract interpretation guarantees safety boundaries for deep learning classifier outputs."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-statistical-learning-theory",
+          "title": "Advanced Statistical Learning Theory",
+          "summary": "Learners will investigate the mathematical foundations of generalization, complexity bounds, and non-parametric estimation.",
+          "lessons": [
+            {
+              "id": "l01-pac-learning-framework",
+              "title": "PAC Learning Framework",
+              "summary": "Learners will understand probably approximately correct bounds as the foundational guarantee for machine learning."
+            },
+            {
+              "id": "l02-vc-dimension-and-model-complexity",
+              "title": "VC Dimension and Model Complexity",
+              "summary": "Learners will explore Vapnik Chervonenkis dimension to quantify the capacity of hypothesis spaces to shatter data."
+            },
+            {
+              "id": "l03-kernel-methods-and-hilbert-spaces",
+              "title": "Kernel Methods and Hilbert Spaces",
+              "summary": "Learners will discover how the kernel trick implicitly maps linear algorithms into infinite-dimensional feature spaces."
+            },
+            {
+              "id": "l04-non-parametric-density-estimation",
+              "title": "Non Parametric Density Estimation",
+              "summary": "Learners will examine kernel density estimators and k-nearest neighbor asymptotics without rigid functional assumptions."
+            },
+            {
+              "id": "l05-information-theory-in-learning",
+              "title": "Information Theory in Learning",
+              "summary": "Learners will grasp entropy, mutual information, and the information bottleneck principle for feature compression."
+            }
+          ]
+        },
+        {
+          "id": "m04-deep-learning-optimization-and-scaling",
+          "title": "Deep Learning Optimization and Scaling",
+          "summary": "Learners will master the algorithmic mechanics and computational challenges of training massive neural network architectures.",
+          "lessons": [
+            {
+              "id": "l01-advanced-stochastic-optimization",
+              "title": "Advanced Stochastic Optimization",
+              "summary": "Learners will understand momentum, adaptive learning rates, and second-order approximations in gradient descent."
+            },
+            {
+              "id": "l02-regularization-and-generalization-strategies",
+              "title": "Regularization and Generalization Strategies",
+              "summary": "Learners will explore dropout, weight decay, and batch normalization techniques to stabilize training dynamics."
+            },
+            {
+              "id": "l03-distributed-training-architectures",
+              "title": "Distributed Training Architectures",
+              "summary": "Learners will discover data parallelism, model parallelism, and communication overhead reduction in cluster environments."
+            },
+            {
+              "id": "l04-quantization-and-model-compression",
+              "title": "Quantization and Model Compression",
+              "summary": "Learners will examine pruning and low-bit numerical representations to shrink neural network memory footprints."
+            },
+            {
+              "id": "l05-generative-adversarial-dynamics",
+              "title": "Generative Adversarial Dynamics",
+              "summary": "Learners will grasp minimax games between generators and discriminators in implicit density estimation."
+            }
+          ]
+        },
+        {
+          "id": "m05-multi-agent-systems-and-game-theory",
+          "title": "Multi Agent Systems and Game Theory",
+          "summary": "Learners will analyze strategic interactions, cooperative behavior, and market mechanisms among autonomous artificial agents.",
+          "lessons": [
+            {
+              "id": "l01-non-cooperative-game-theory",
+              "title": "Non Cooperative Game Theory",
+              "summary": "Learners will understand Nash equilibrium, dominant strategies, and strategic dominance in multi-player settings."
+            },
+            {
+              "id": "l02-mechanism-design-and-auctions",
+              "title": "Mechanism Design and Auctions",
+              "summary": "Learners will explore incentive-compatible rules and auction designs for optimal resource allocation among self-interested agents."
+            },
+            {
+              "id": "l03-cooperative-game-theory-and-coalition",
+              "title": "Cooperative Game Theory and Coalition",
+              "summary": "Learners will discover the Shapley value and core concepts for fairly distributing cooperative gains."
+            },
+            {
+              "id": "l04-multi-agent-reinforcement-learning",
+              "title": "Multi Agent Reinforcement Learning",
+              "summary": "Learners will examine decentralized Markov decision processes and the challenge of non-stationarity in learning."
+            },
+            {
+              "id": "l05-social-choice-and-voting-theory",
+              "title": "Social Choice and Voting Theory",
+              "summary": "Learners will grasp aggregation methods and impossibility theorems for combining agent preferences."
+            }
+          ]
+        },
+        {
+          "id": "m06-robotics-and-embodied-ai",
+          "title": "Robotics and Embodied AI",
+          "summary": "Learners will integrate perception, planning, and control for physical agents operating in dynamic real-world environments.",
+          "lessons": [
+            {
+              "id": "l01-kinematics-and-dynamics-modeling",
+              "title": "Kinematics and Dynamics Modeling",
+              "summary": "Learners will understand coordinate transformations, joint spaces, and rigid body physics for robotic manipulators."
+            },
+            {
+              "id": "l02-simultaneous-localization-and-mapping",
+              "title": "Simultaneous Localization and Mapping",
+              "summary": "Learners will explore sensor fusion, particle filters, and graph-based optimization for environment reconstruction."
+            },
+            {
+              "id": "l03-motion-planning-and-trajectory-generation",
+              "title": "Motion Planning and Trajectory Generation",
+              "summary": "Learners will discover sampling-based path planners and dynamic window approaches for collision-free navigation."
+            },
+            {
+              "id": "l04-model-predictive-control",
+              "title": "Model Predictive Control",
+              "summary": "Learners will examine receding horizon optimization for handling physical constraints in real-time robot control."
+            },
+            {
+              "id": "l05-vision-language-action-models",
+              "title": "Vision Language Action Models",
+              "summary": "Learners will grasp how embodied agents translate high-level natural language instructions into low-level physical manipulations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Artificial Intelligence at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-representation-learning-and-generative",
+          "title": "Representation Learning and Generative Models",
+          "summary": "Learners will understand how modern models learn compact internal representations and generate new data.",
+          "lessons": [
+            {
+              "id": "l01-autoencoders-and-latent-representations",
+              "title": "Autoencoders and Latent Representations",
+              "summary": "Learners will understand how compressing data through a bottleneck forces a network to discover its essential structure."
+            },
+            {
+              "id": "l02-variational-inference-and-generative",
+              "title": "Variational Inference and Generative Sampling",
+              "summary": "Learners will understand how a probabilistic latent space lets a model draw new, plausible examples."
+            },
+            {
+              "id": "l03-self-supervised-and-contrastive-learning",
+              "title": "Self-Supervised and Contrastive Learning",
+              "summary": "Learners will understand how models learn useful features from unlabeled data by comparing similar and dissimilar examples."
+            },
+            {
+              "id": "l04-diffusion-models-and-denoising",
+              "title": "Diffusion Models and Denoising",
+              "summary": "Learners will understand how generating data by gradually removing noise differs from earlier generative approaches."
+            },
+            {
+              "id": "l05-transfer-and-foundation-model-adaptation",
+              "title": "Transfer and Foundation Model Adaptation",
+              "summary": "Learners will understand how one broadly trained model is adapted to many tasks, and what evidence supports or limits that practice."
+            }
+          ]
+        },
+        {
+          "id": "m02-sequential-decision-making-theory",
+          "title": "Sequential Decision Making Theory",
+          "summary": "Learners will understand the formal framework behind planning and learning to act over time.",
+          "lessons": [
+            {
+              "id": "l01-markov-decision-processes-formalized",
+              "title": "Markov Decision Processes Formalized",
+              "summary": "Learners will understand how states, actions, transitions and rewards define a precise decision problem."
+            },
+            {
+              "id": "l02-dynamic-programming-and-bellman-equations",
+              "title": "Dynamic Programming and Bellman Equations",
+              "summary": "Learners will understand how breaking a long-horizon problem into recursive pieces yields optimal policies."
+            },
+            {
+              "id": "l03-temporal-difference-and-q-learning",
+              "title": "Temporal Difference and Q-Learning",
+              "summary": "Learners will understand how agents learn value estimates by bootstrapping from their own later predictions."
+            },
+            {
+              "id": "l04-policy-gradient-and-actor-critic-methods",
+              "title": "Policy Gradient and Actor-Critic Methods",
+              "summary": "Learners will understand how directly improving a policy differs from learning values, and how the two are combined."
+            },
+            {
+              "id": "l05-offline-and-model-based-reinforcement",
+              "title": "Offline and Model-Based Reinforcement Learning",
+              "summary": "Learners will understand how agents learn from fixed datasets or learned world models, and why this is hard."
+            }
+          ]
+        },
+        {
+          "id": "m03-natural-language-processing-foundations",
+          "title": "Natural Language Processing Foundations",
+          "summary": "Learners will understand the core methods and open problems of computational language understanding.",
+          "lessons": [
+            {
+              "id": "l01-tokenization-and-subword-vocabularies",
+              "title": "Tokenization and Subword Vocabularies",
+              "summary": "Learners will understand how text is split into units and why those choices shape model behavior."
+            },
+            {
+              "id": "l02-syntax-parsing-and-linguistic-structure",
+              "title": "Syntax, Parsing, and Linguistic Structure",
+              "summary": "Learners will understand how grammatical structure was modeled and what role it plays now."
+            },
+            {
+              "id": "l03-scaling-laws-and-compute-tradeoffs",
+              "title": "Scaling Laws and Compute Tradeoffs",
+              "summary": "Learners will understand the empirical relationships between model size, data and performance, as of the mid-2020s, and their uncertainties."
+            },
+            {
+              "id": "l04-retrieval-augmented-and-tool-using-models",
+              "title": "Retrieval-Augmented and Tool-Using Models",
+              "summary": "Learners will understand how language models are connected to external knowledge and tools to improve reliability."
+            },
+            {
+              "id": "l05-reasoning-hallucination-and-language-model",
+              "title": "Reasoning, Hallucination, and Language Model Limits",
+              "summary": "Learners will understand what evidence shows about model reasoning and why fabricated outputs occur."
+            }
+          ]
+        },
+        {
+          "id": "m04-computer-vision-and-perception",
+          "title": "Computer Vision and Perception",
+          "summary": "Learners will understand how machines interpret visual scenes beyond simple classification.",
+          "lessons": [
+            {
+              "id": "l01-object-detection-and-segmentation",
+              "title": "Object Detection and Segmentation",
+              "summary": "Learners will understand how models locate and outline objects rather than merely label whole images."
+            },
+            {
+              "id": "l02-vision-transformers-and-visual-pretraining",
+              "title": "Vision Transformers and Visual Pretraining",
+              "summary": "Learners will understand how attention-based models treat images as sequences of patches and learn from large corpora."
+            },
+            {
+              "id": "l03-three-dimensional-geometry-and-neural",
+              "title": "Three-Dimensional Geometry and Neural Rendering",
+              "summary": "Learners will understand how models recover depth and scene structure from images."
+            },
+            {
+              "id": "l04-video-understanding-and-temporal-perception",
+              "title": "Video Understanding and Temporal Perception",
+              "summary": "Learners will understand how motion and time are modeled in video and why it is costly."
+            },
+            {
+              "id": "l05-multimodal-learning-across-vision",
+              "title": "Multimodal Learning Across Vision and Language",
+              "summary": "Learners will understand how aligning images and text in a shared space enables cross-modal tasks."
+            }
+          ]
+        },
+        {
+          "id": "m05-machine-learning-research-methods",
+          "title": "Machine Learning Research Methods",
+          "summary": "Learners will understand how to judge, design and interpret machine learning research claims.",
+          "lessons": [
+            {
+              "id": "l01-experimental-design-and-ablation-studies",
+              "title": "Experimental Design and Ablation Studies",
+              "summary": "Learners will understand how controlled comparisons isolate what truly causes a model's improvement."
+            },
+            {
+              "id": "l02-reproducibility-and-statistical-significance",
+              "title": "Reproducibility and Statistical Significance",
+              "summary": "Learners will understand why results vary across runs and how to tell real gains from noise."
+            },
+            {
+              "id": "l03-data-leakage-and-benchmark-contamination",
+              "title": "Data Leakage and Benchmark Contamination",
+              "summary": "Learners will understand how hidden overlap between training and test data inflates reported performance."
+            },
+            {
+              "id": "l04-interpretability-and-mechanistic-analysis",
+              "title": "Interpretability and Mechanistic Analysis",
+              "summary": "Learners will understand what current methods reveal about network internals and where claims remain speculative."
+            },
+            {
+              "id": "l05-separating-hype-from-evidence",
+              "title": "Separating Hype from Evidence",
+              "summary": "Learners will understand how to read papers and announcements critically, distinguishing established results from speculation."
+            }
+          ]
+        },
+        {
+          "id": "m06-responsible-and-aligned-ai-systems",
+          "title": "Responsible and Aligned AI Systems",
+          "summary": "Learners will understand technical approaches to making AI systems safe, fair and accountable.",
+          "lessons": [
+            {
+              "id": "l01-alignment-problem-defined",
+              "title": "The Alignment Problem Defined",
+              "summary": "Learners will understand why specifying what we want from a system is difficult, including reward misspecification."
+            },
+            {
+              "id": "l02-preference-learning-and-reward-modeling",
+              "title": "Preference Learning and Reward Modeling",
+              "summary": "Learners will understand how human judgments are turned into training signals and where this breaks down."
+            },
+            {
+              "id": "l03-adversarial-attacks-and-red-teaming",
+              "title": "Adversarial Attacks and Red Teaming",
+              "summary": "Learners will understand how systems are deliberately probed for weaknesses and manipulated inputs."
+            },
+            {
+              "id": "l04-differential-privacy-and-federated-learning",
+              "title": "Differential Privacy and Federated Learning",
+              "summary": "Learners will understand how training can limit exposure of individual data through added noise and decentralized computation."
+            },
+            {
+              "id": "l05-auditing-and-governance-of-deployed-systems",
+              "title": "Auditing and Governance of Deployed Systems",
+              "summary": "Learners will understand how institutions and technical audits assess risk after a model is released."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1148,5 +1148,10 @@
       "by": "expert review (Claude), 2026-11-25",
       "changes": "59 -> 60 lessons in 12 modules; all ids regenerated with outline.slugify. Splits: Kepler/Galileo into Tycho and Kepler's Laws + Galileo and the Telescope; neutron stars/black holes into Neutron Stars and Pulsars + Black Holes and Gravitational Waves; comets/asteroids/solar system origin into Pluto, Kuiper Belt and Comets + Asteroids, Meteors and Meteorites, with solar system formation moved to the star-birth module beside protostellar disks; Hubble law/active galaxies/evolution into Standard Candles and Hubble's Law + Quasars and How Galaxies Evolve. Merges: orbits+weighing worlds (Newton's form of Kepler's third law); transit/radial velocity + direct imaging into one detection-methods lesson; atmospheres into the survey-results lesson. Gaps filled: constellations and daily motion, star clusters as tests of stellar evolution, galaxy groups/clusters/cosmic web, Hubble-Lemaitre credit, X-ray binaries, white dwarf mass limit, Oort cloud, meteor showers, the medieval flat-earth myth. Accuracy fixes: Earth is not central in the Milky Way (Sun about 26,000 light-years from center); Copernicus explained retrograde loops by Earth's motion rather than simplifying the model; sunspots come from concentrated magnetic fields, not field reversals; Titan is not tidally heated and moons are not 'within ring environments'; Pluto was reclassified by a 2006 IAU vote, still disputed, not by Kuiper belt discoveries alone; redundant 'Thermal Temperature' and typo 'Dependance' removed. Modules retitled: Light and Telescopes, The Inner Solar System, The Sun, Our Star, Measuring the Stars, Star Birth and Planetary Systems, The Lives and Deaths of Stars. Every title given list commas; every summary rewritten as one accurate, scoped sentence."
     }
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.5-flash"
   }
 }

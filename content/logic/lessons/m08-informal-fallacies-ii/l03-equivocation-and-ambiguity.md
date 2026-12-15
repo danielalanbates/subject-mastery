@@ -1,6 +1,6 @@
 # Equivocation and Ambiguity
 
-Imagine you are at a local council meeting, and a speaker stands up to argue that the town’s new zoning ordinance is deeply unfair. She declares, "The law says that every citizen has a right to free speech, and since the town council is a body of citizens, the council itself has a right to free speech." It sounds plausible at first, but there is a subtle, corrosive problem hiding in the way she uses the word "right." In the first half of her sentence, she refers to a fundamental human liberty. In the second half, she pivots to mean a legal authority or a specific power granted to a governing body. By sliding between these two distinct definitions, she makes an argument that feels logical but is actually a hollow shell. This is the fallacy of equivocation.
+Imagine you are at a local council meeting, and a speaker stands up to argue that the town’s new zoning ordinance cannot possibly be unfair. She declares, "The town charter gives the council the right to pass this ordinance. Doing what is right can never be unfair. So this ordinance cannot be unfair." It sounds plausible at first, but there is a subtle, corrosive problem hiding in the way she uses the word "right." In her first sentence, she means a legal authority, a power granted to a governing body. In her second, she pivots to mean what is morally correct. By sliding between these two distinct definitions, she makes an argument that feels logical but is actually a hollow shell. This is the fallacy of equivocation.
 
 In our last lesson, we looked at hasty generalizations, where we saw how jumping to a conclusion based on insufficient data leads us astray. Equivocation is different. It does not fail because the evidence is too small; it fails because the language itself is unstable. When we build an argument, we rely on the stability of our terms. If a premise claims that something is true about an object, that object must remain the same throughout the entire chain of reasoning. If the meaning of a key term shifts mid-argument, the logical connection between the premises and the conclusion evaporates.
 
@@ -19,6 +19,6 @@ As you become more adept at identifying these linguistic traps, you will find th
 ## Key ideas
 
 - Equivocation occurs when a key term in an argument changes its meaning between the premises and the conclusion, invalidating the logical link.
-- Ambiguity, or amphiboly, happens when the grammatical structure of a sentence allows for multiple interpretations, leading to a confusion of the intended meaning.
+- Amphiboly, a second kind of ambiguity, happens when the grammatical structure of a sentence allows for multiple interpretations, leading to a confusion of the intended meaning.
 - To identify these fallacies, one must ensure that every term is used consistently and that the definitions remain constant throughout the entire argument.
 - Precision in language is a prerequisite for sound reasoning, as logical consistency depends on the stability of the concepts being discussed.

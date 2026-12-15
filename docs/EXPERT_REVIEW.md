@@ -3,6 +3,22 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
+## 2026-12-14: free-model review is not enough to publish from
+
+| Subject | Reviewer | Lessons | Corrections applied |
+|---|---|---:|---:|
+| Logic | Claude Sonnet 5.5 sub-agent, full read | 60 | 126 in 50 lessons (70 logic, 23 speech, 18 coherence, 13 factual, 2 numeric) |
+| Political Science | Claude Sonnet 5.5 sub-agent, full read | 57 | 204 in 54 lessons (115 factual, 47 balance, 27 logic, 11 coherence, 3 dated, 1 numeric) |
+| Geology | `expert_review.py`, Gemini with an agy verifier | 40 | 7 |
+
+The Logic drafts had already passed the writer's own AI review, yet they taught a valid argument as invalid,
+allowed universal generalization from an existential instance, and gave posterior odds wrong by a factor of
+about a thousand. The two subjects differ, so the numbers are not a controlled comparison, but treat
+`expert_review.py` as a first pass: **before a subject becomes `available`, a strong model (or a person)
+reads every lesson.** Geology still needs that second read.
+
+## 2026-10-27: the method
+
 Before this review, Mathematics and the five drafted subjects (Chemistry, Computer Science, Psychology, US History, Church History) had only been drafted and checked by small free models. This pass brought them up to the editorial standard of the four pilot subjects, which Claude had read by hand on 2026-10-02. All ten subjects were then narrated and published in v0.2.0.
 
 ## Method

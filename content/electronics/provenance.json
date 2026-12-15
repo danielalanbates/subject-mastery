@@ -391,5 +391,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.5-flash",
     "raw": "outline-raw-electronics-20261210-075511.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

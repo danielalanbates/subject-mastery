@@ -404,6 +404,408 @@
           "summary": "Learners will understand the contemporary trends of economic integration, technological change, and environmental challenges."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "World History at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-comparative-historiography-and-global",
+          "title": "Comparative Historiography and Global Methodology",
+          "summary": "Learners will analyze the theoretical frameworks, archival methodologies, and historiographical shifts that shape modern global history.",
+          "lessons": [
+            {
+              "id": "l01-global-microhistory-and-scale",
+              "title": "Global Microhistory and Scale",
+              "summary": "Learners will understand how microhistorical approaches illuminate large-scale global processes through localized case studies."
+            },
+            {
+              "id": "l02-subaltern-studies-and-postcolonial",
+              "title": "Subaltern Studies and Postcolonial Historiography",
+              "summary": "Learners will evaluate how historians reconstruct non-elite perspectives using critical reading of colonial archives."
+            },
+            {
+              "id": "l03-spatial-history-and-cartographic-analysis",
+              "title": "Spatial History and Cartographic Analysis",
+              "summary": "Learners will examine how spatial methodologies transform historical understanding of geography, distance, and movement."
+            },
+            {
+              "id": "l04-comparative-approaches-to-world-history",
+              "title": "Comparative Approaches to World History",
+              "summary": "Learners will master methodological frameworks for comparing non-contiguous societies without relying on Eurocentric paradigms."
+            },
+            {
+              "id": "l05-oral-traditions-and-alternative-archives",
+              "title": "Oral Traditions and Alternative Archives",
+              "summary": "Learners will analyze the evidentiary value and methodological challenges of non-textual historical sources."
+            }
+          ]
+        },
+        {
+          "id": "m02-environmental-history-and-global-ecologies",
+          "title": "Environmental History and Global Ecologies",
+          "summary": "Learners will examine how ecological forces, climate shifts, and human interventions continuously reshaped human societies across centuries.",
+          "lessons": [
+            {
+              "id": "l01-little-ice-age-and-global-crisis",
+              "title": "The Little Ice Age and Global Crisis",
+              "summary": "Learners will assess how seventeenth-century climate cooling sparked political instability and social collapse across Afro-Eurasia."
+            },
+            {
+              "id": "l02-irrigation-regimes-and-hydraulic-empires",
+              "title": "Irrigation Regimes and Hydraulic Empires",
+              "summary": "Learners will evaluate the ecological and political consequences of large-scale water management in comparative context."
+            },
+            {
+              "id": "l03-disease-vectors-and-planetary-epizootics",
+              "title": "Disease Vectors and Planetary Epizootics",
+              "summary": "Learners will analyze how pathogen circulation reshaped demographics, labor structures, and imperial expansion."
+            },
+            {
+              "id": "l04-forestry-and-pre-industrial-resource-regimes",
+              "title": "Forestry and Pre-Industrial Resource Regimes",
+              "summary": "Learners will understand the transition from organic energy systems to intensive land and timber management before fossil fuels."
+            },
+            {
+              "id": "l05-historiography-of-the-anthropocene",
+              "title": "The Historiography of the Anthropocene",
+              "summary": "Learners will debate the conceptual origins and historical milestones of human-driven planetary transformation."
+            }
+          ]
+        },
+        {
+          "id": "m03-maritime-worlds-and-oceanic-history",
+          "title": "Maritime Worlds and Oceanic History",
+          "summary": "Learners will investigate how oceans served as primary zones of human interaction, trade, and cultural exchange prior to modern aviation.",
+          "lessons": [
+            {
+              "id": "l01-mediterranean-as-a-contact-zone",
+              "title": "The Mediterranean as a Contact Zone",
+              "summary": "Learners will analyze Fernand Braudel's oceanic framework and intercultural exchange in the Mediterranean basin."
+            },
+            {
+              "id": "l02-indian-ocean-arena",
+              "title": "The Indian Ocean Arena",
+              "summary": "Learners will evaluate monsoon-driven commercial networks and multi-ethnic diaspora communities in the Indian Ocean world."
+            },
+            {
+              "id": "l03-red-sea-and-persian-gulf-networks",
+              "title": "Red Sea and Persian Gulf Networks",
+              "summary": "Learners will understand the strategic and economic role of Western Asian waterways connecting Asia and Africa."
+            },
+            {
+              "id": "l04-trans-pacific-encounters-and-manila-galleons",
+              "title": "Trans-Pacific Encounters and Manila Galleons",
+              "summary": "Learners will trace early modern globalization through silver and silk trade across the Pacific Ocean."
+            },
+            {
+              "id": "l05-indigenous-seafaring-and-oceanic-navigation",
+              "title": "Indigenous Seafaring and Oceanic Navigation",
+              "summary": "Learners will explore Polynesian and Atlantic Indigenous maritime technologies and spatial knowledge systems."
+            }
+          ]
+        },
+        {
+          "id": "m04-frontiers-borderlands-and-imperial",
+          "title": "Frontiers, Borderlands, and Imperial Peripheries",
+          "summary": "Learners will evaluate the fluid political, social, and cultural dynamics that defined imperial borderlands across global history.",
+          "lessons": [
+            {
+              "id": "l01-nomadic-sedentary-interactions-in-inner",
+              "title": "Nomadic-Sedentary Interactions in Inner Eurasia",
+              "summary": "Learners will analyze ecological frontiers and political diplomacy along the Eurasian steppe borders."
+            },
+            {
+              "id": "l02-middle-grounds-in-north-american-borderlands",
+              "title": "Middle Grounds in North American Borderlands",
+              "summary": "Learners will examine Richard White's concept of mutual accommodation between Indigenous nations and European empires."
+            },
+            {
+              "id": "l03-ottoman-habsburg-military-frontier",
+              "title": "The Ottoman-Habsburg Military Frontier",
+              "summary": "Learners will investigate fortress warfare, religious co-existence, and intelligence networks along the Danube."
+            },
+            {
+              "id": "l04-zomia-and-upland-southeast-asia",
+              "title": "Zomia and Upland Southeast Asia",
+              "summary": "Learners will evaluate James C. Scott's thesis on state evasion and non-sedentary societies in highland Asia."
+            },
+            {
+              "id": "l05-extraterritoriality-and-imperial-treaty",
+              "title": "Extraterritoriality and Imperial Treaty Ports",
+              "summary": "Learners will analyze nineteenth-century treaty ports as contested spaces of legal jurisdiction and cultural hybridity."
+            }
+          ]
+        },
+        {
+          "id": "m05-global-commodity-chains-and-capital",
+          "title": "Global Commodity Chains and Capital Accumulation",
+          "summary": "Learners will trace how specific commodities drove global integration, labor coercion, and financial innovation from early modernity onward.",
+          "lessons": [
+            {
+              "id": "l01-global-silver-trade",
+              "title": "The Global Silver Trade",
+              "summary": "Learners will understand how Potosí and Japanese silver flows linked global monetary systems between 1500 and 1800 CE."
+            },
+            {
+              "id": "l02-sugar-slavery-and-capital-formation",
+              "title": "Sugar, Slavery, and Capital Formation",
+              "summary": "Learners will analyze Eric Williams's thesis connecting Atlantic plantation slavery to European industrial capital accumulation."
+            },
+            {
+              "id": "l03-indian-textile-global-empire",
+              "title": "The Indian Textile Global Empire",
+              "summary": "Learners will examine how South Asian cotton manufacturing dominated early modern world trade before British mechanization."
+            },
+            {
+              "id": "l04-opium-trade-and-free-trade-imperialism",
+              "title": "The Opium Trade and Free Trade Imperialism",
+              "summary": "Learners will trace how state-backed drug trafficking restructured global balance of payments and Asian sovereignty."
+            },
+            {
+              "id": "l05-rubber-oil-and-modern-resource-extractivism",
+              "title": "Rubber, Oil, and Modern Resource Extractivism",
+              "summary": "Learners will evaluate how second-industrial-revolution commodities reshaped imperial conquest and corporate power."
+            }
+          ]
+        },
+        {
+          "id": "m06-comparative-revolutions-and-state",
+          "title": "Comparative Revolutions and State Transformation",
+          "summary": "Learners will compare structural causes, ideological developments, and state-rebuilding outcomes of major political revolutions across the modern world.",
+          "lessons": [
+            {
+              "id": "l01-structural-causes-of-state-collapse",
+              "title": "Structural Causes of State Collapse",
+              "summary": "Learners will analyze Jack Goldstone's demographic-structural model of early modern and modern political breakdowns."
+            },
+            {
+              "id": "l02-eurasian-revolutions-of-1905-to-1911",
+              "title": "The Eurasian Revolutions of 1905 to 1911",
+              "summary": "Learners will compare constitutional uprisings in Iran, the Ottoman Empire, Russia, and Qing China."
+            },
+            {
+              "id": "l03-peasant-insurgencies-and-social-revolutions",
+              "title": "Peasant Insurgencies and Social Revolutions",
+              "summary": "Learners will evaluate the role of agrarian mobilization in the Mexican and Chinese Revolutions."
+            },
+            {
+              "id": "l04-cold-war-in-the-global-south",
+              "title": "The Cold War in the Global South",
+              "summary": "Learners will examine how proxy conflicts, Third Worldism, and non-alignment transformed post-colonial sovereignty."
+            },
+            {
+              "id": "l05-transitional-justice-and-historical-memory",
+              "title": "Transitional Justice and Historical Memory",
+              "summary": "Learners will analyze how post-authoritarian and post-colonial states negotiate historical violence through commissions and memorials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "World History at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-historical-theory-and-methodology",
+          "title": "Advanced Historical Theory and Methodology",
+          "summary": "Graduate students master contemporary theoretical paradigms and methodological shifts in professional historical research.",
+          "lessons": [
+            {
+              "id": "l01-linguistic-turn-and-poststructuralist",
+              "title": "The Linguistic Turn and Poststructuralist Historiography",
+              "summary": "Students will understand how structuralist and poststructuralist critiques of language reshaped the epistemological foundations of historical writing in the late twentieth century."
+            },
+            {
+              "id": "l02-quantification-and-social-history-methods",
+              "title": "Quantification and Social History Methods",
+              "summary": "Students will examine the application of statistical methods, demographic analysis, and digital tools to reconstruct the lives of ordinary historical populations."
+            },
+            {
+              "id": "l03-microhistory-and-the-scale-of-observation",
+              "title": "Microhistory and the Scale of Observation",
+              "summary": "Students will explore how intensive investigation of bounded social units illuminates broad structural transformations and systemic historical dynamics."
+            },
+            {
+              "id": "l04-feminist-and-gender-history-methodologies",
+              "title": "Feminist and Gender History Methodologies",
+              "summary": "Students will analyze how gender categories and feminist theory have restructured periodization, political analysis, and archival practices across global historiography."
+            },
+            {
+              "id": "l05-memory-studies-and-oral-history",
+              "title": "Memory Studies and Oral History",
+              "summary": "Students will evaluate collective memory, trauma, and oral testimony as contested primary archives for constructing subaltern and modern pasts."
+            }
+          ]
+        },
+        {
+          "id": "m02-comparative-state-formation-and-imperial",
+          "title": "Comparative State Formation and Imperial Power",
+          "summary": "Graduate students analyze structural models of state-building, sovereignty, and imperial administration across diverse temporal and spatial contexts.",
+          "lessons": [
+            {
+              "id": "l01-tributary-empires-and-agrarian-bureaucracies",
+              "title": "Tributary Empires and Agrarian Bureaucracies",
+              "summary": "Students will understand the administrative mechanisms, fiscal extraction strategies, and ideological legitimation of pre-industrial centralized states."
+            },
+            {
+              "id": "l02-nomadic-confederations-and-imperial-dynamics",
+              "title": "Nomadic Confederations and Imperial Dynamics",
+              "summary": "Students will investigate how pastoral nomadic societies generated alternative models of political sovereignty, military organization, and state-formation in Afro-Eurasia."
+            },
+            {
+              "id": "l03-colonial-sovereignty-and-legal-pluralism",
+              "title": "Colonial Sovereignty and Legal Pluralism",
+              "summary": "Students will examine how imperial powers constructed systems of indirect rule, racial hierarchy, and customary law in overseas territories."
+            },
+            {
+              "id": "l04-nationalism-and-vernacular-modernity",
+              "title": "Nationalism and Vernacular Modernity",
+              "summary": "Students will explore the theoretical transition from dynastic loyalty to popular sovereignty through print-capitalism and institutional standardization."
+            },
+            {
+              "id": "l05-postcolonial-state-building-in-the-twentieth",
+              "title": "Postcolonial State-Building in the Twentieth Century",
+              "summary": "Students will analyze the institutional legacies, border conflicts, and developmental challenges faced by newly decolonized states after 1945 CE."
+            }
+          ]
+        },
+        {
+          "id": "m03-global-economic-history-and-capitalism",
+          "title": "Global Economic History and Capitalism",
+          "summary": "Graduate students evaluate the long-term structural evolution of global trade, monetary systems, and capitalist labor regimes.",
+          "lessons": [
+            {
+              "id": "l01-great-divergence-debate",
+              "title": "The Great Divergence Debate",
+              "summary": "Students will understand the historiographical arguments surrounding the timing, causes, and mechanisms of Western economic ascendancy over Asia."
+            },
+            {
+              "id": "l02-mercantilism-and-corporate-monopoly-power",
+              "title": "Mercantilism and Corporate Monopoly Power",
+              "summary": "Students will analyze the role of chartered trading companies, state monopolies, and protectionist tariffs in early modern mercantile capitalism."
+            },
+            {
+              "id": "l03-industrialization-and-global-labor-regimes",
+              "title": "Industrialization and Global Labor Regimes",
+              "summary": "Students will examine the transformation of work, migration patterns, and class formation driven by nineteenth-century industrial capitalism."
+            },
+            {
+              "id": "l04-financialization-and-imperial-investment",
+              "title": "Financialization and Imperial Investment",
+              "summary": "Students will explore how international banking, sovereign debt, and foreign direct investment structured global geopolitics prior to 1914 CE."
+            },
+            {
+              "id": "l05-development-economics-and-neoliberal",
+              "title": "Development Economics and Neoliberal Globalization",
+              "summary": "Students will evaluate the post-1945 CE institutional architecture of global finance, structural adjustment, and contemporary market integration."
+            }
+          ]
+        },
+        {
+          "id": "m04-environmental-history-and-planetary",
+          "title": "Environmental History and Planetary Transformations",
+          "summary": "Graduate students investigate the dynamic interactions between human societies and non-human natural systems over deep and recent time.",
+          "lessons": [
+            {
+              "id": "l01-paleoclimate-data-and-historical-causation",
+              "title": "Paleoclimate Data and Historical Causation",
+              "summary": "Students will understand how ice cores, tree rings, and sediment records are integrated into historical explanations of societal collapse and resilience."
+            },
+            {
+              "id": "l02-ecological-imperialism-and-biotic-exchange",
+              "title": "Ecological Imperialism and Biotic Exchange",
+              "summary": "Students will analyze the ecological consequences of trans-oceanic migrations of plants, animals, and pathogens in the early modern era."
+            },
+            {
+              "id": "l03-energy-regimes-and-carbon-capitalism",
+              "title": "Energy Regimes and Carbon Capitalism",
+              "summary": "Students will examine the historical transition from organic energy economies based on muscle, wood, and water to mineral energy regimes powered by coal and oil."
+            },
+            {
+              "id": "l04-conservationism-and-state-forestry",
+              "title": "Conservationism and State Forestry",
+              "summary": "Students will explore the origins of scientific forestry, wildlife protection, and state-managed conservation as instruments of environmental governance."
+            },
+            {
+              "id": "l05-histories-of-the-capitalocene-and-climate",
+              "title": "Histories of the Capitalocene and Climate Change",
+              "summary": "Students will evaluate the competing temporal frameworks, ethical implications, and historical causes proposed for the current geological epoch."
+            }
+          ]
+        },
+        {
+          "id": "m05-intellectual-history-and-global-systems",
+          "title": "Intellectual History and Global Systems of Thought",
+          "summary": "Graduate students examine the circulation, translation, and political deployment of philosophical, religious, and scientific ideas across cultural boundaries.",
+          "lessons": [
+            {
+              "id": "l01-comparative-secularization-and-modernity",
+              "title": "Comparative Secularization and Modernity",
+              "summary": "Students will understand the diverse trajectories of secular thought and religious revitalization across Western and non-Western societies."
+            },
+            {
+              "id": "l02-scientific-revolutions-in-cross-cultural",
+              "title": "Scientific Revolutions in Cross-Cultural Perspective",
+              "summary": "Students will analyze how scientific knowledge was produced, translated, and contested through intercultural exchange in Islamic, Asian, and European spheres."
+            },
+            {
+              "id": "l03-legal-philosophy-and-universal-human-rights",
+              "title": "Legal Philosophy and Universal Human Rights",
+              "summary": "Students will examine the historical genealogy of natural law, sovereignty, and the codification of international human rights after 1945 CE."
+            },
+            {
+              "id": "l04-marxist-theory-and-global-intellectual",
+              "title": "Marxist Theory and Global Intellectual Traditions",
+              "summary": "Students will explore the mutation and adaptation of historical materialism in European, Asian, and Latin American revolutionary movements."
+            },
+            {
+              "id": "l05-subaltern-cosmopolitanism-and-indigenous",
+              "title": "Subaltern Cosmopolitanism and Indigenous Epistemologies",
+              "summary": "Students will evaluate alternative philosophical frameworks and knowledge systems generated by marginalized populations resisting epistemic hegemony."
+            }
+          ]
+        },
+        {
+          "id": "m06-social-movements-labor-and-popular",
+          "title": "Social Movements, Labor, and Popular Resistance",
+          "summary": "Graduate students analyze collective action, insurgent politics, and social mobilization from below across distinct historical periods.",
+          "lessons": [
+            {
+              "id": "l01-agrarian-rebellions-and-millenarian",
+              "title": "Agrarian Rebellions and Millenarian Movements",
+              "summary": "Students will understand the structural grievances, religious frameworks, and organizational dynamics of peasant uprisings against elite power."
+            },
+            {
+              "id": "l02-slavery-resistance-and-abolitionist-networks",
+              "title": "Slavery, Resistance, and Abolitionist Networks",
+              "summary": "Students will analyze slave revolts, marronage, and transnational activist coalitions that dismantled Atlantic plantation complexes."
+            },
+            {
+              "id": "l03-labor-radicalism-and-syndicalist-revolutions",
+              "title": "Labor Radicalism and Syndicalist Revolutions",
+              "summary": "Students will examine the rise of trade unions, anarchist networks, and socialist parties within industrial and agrarian economies."
+            },
+            {
+              "id": "l04-anti-colonial-liberation-struggles",
+              "title": "Anti-Colonial Liberation Struggles",
+              "summary": "Students will explore the ideological foundations, guerrilla tactics, and mass mobilization strategies of twentieth-century independence movements."
+            },
+            {
+              "id": "l05-civil-rights-and-transnational-social",
+              "title": "Civil Rights and Transnational Social Movements",
+              "summary": "Students will evaluate the legal mobilization, direct action campaigns, and global solidarity networks of mid-century civil rights struggles."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

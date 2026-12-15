@@ -12,7 +12,7 @@ This fallacy often shows up in public debates about health or safety. You might 
 
 To dismantle this fallacy in the wild, you must refocus the conversation on the burden of proof. Ask yourself: who is responsible for providing the evidence? If someone makes a positive claim, they have the responsibility to provide positive evidence. If they cannot, the reasonable response is not to accept the claim as true, but to withhold judgment. We must be comfortable saying, I do not know. Admitting that we lack sufficient information is a sign of intellectual rigor, not a failure of logic.
 
-When you encounter an appeal to ignorance, point out that the absence of evidence is not evidence of absence. Remind the speaker that a claim requires positive support to be considered true. If they insist that you must disprove their claim to show it is false, you can explain that the burden of proof rests on the person making the assertion. By keeping the spotlight on the need for actual evidence, you prevent the conversation from drifting into the territory of speculation and unsupported assertions.
+When you encounter an appeal to ignorance, point out that a mere lack of evidence, with no serious search behind it, settles nothing either way. Remind the speaker that a claim requires positive support to be considered true. If they insist that you must disprove their claim to show it is false, you can explain that the burden of proof rests on the person making the assertion. By keeping the spotlight on the need for actual evidence, you prevent the conversation from drifting into the territory of speculation and unsupported assertions.
 
 It is helpful to distinguish this from cases where a lack of evidence actually does matter. If we have searched a room thoroughly for a set of keys and found nothing, that lack of evidence can be a strong indicator that the keys are not there. The difference lies in the rigor of the search. A fallacious appeal to ignorance ignores the fact that we have not even looked for the evidence, or that the evidence is impossible to find given our current tools.
 
@@ -22,5 +22,5 @@ Recognizing these gaps in reasoning is a critical step in becoming a more effect
 
 - The appeal to ignorance occurs when one claims a statement is true simply because it has not been proven false.
 - A lack of evidence for a claim is not the same thing as evidence that the claim is true.
-- The burden of proof always rests on the person making a positive assertion, not on the person who is skeptical of that assertion.
+- The burden of proof rests on whoever makes an assertion, not on the person who merely doubts it.
 - To dismantle this fallacy, one should clarify that the absence of evidence does not constitute proof of reality.

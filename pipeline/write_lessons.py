@@ -7,6 +7,7 @@ write_lessons.py - write lesson scripts: draft -> independent review -> revise.
     python3 write_lessons.py                       # all pilot subjects, module-major order
     python3 write_lessons.py economics biology     # just these
     python3 write_lessons.py --modules 1-2         # only modules 1 and 2
+    python3 write_lessons.py --subject-major a b   # finish subject a completely, then b
     python3 write_lessons.py --only economics/m01-foundations/l02-opportunity-cost --force
     python3 write_lessons.py --max-lessons 10      # stop after 10 new lessons
     python3 write_lessons.py --wait-hours 6        # when every provider is exhausted, sleep and retry
@@ -29,6 +30,7 @@ import time
 sys.dont_write_bytecode = True  # keep __pycache__ out of the Drive repo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import llm  # noqa: E402
+from levels import INTRO, LEVELS, leaf_groups  # noqa: E402
 from subjects import COMMON_RULES, CONTENT, LOGS, REPO_FIXED, SUBJECTS  # noqa: E402
 
 MIN_WORDS, MAX_WORDS = 600, 1000
@@ -253,7 +255,7 @@ SYSTEM_REVIEWER = ("You are a meticulous subject-matter expert and audio editor 
 
 REVIEW = """Review this lesson script for the subject "{subject}" (module: {module}; lesson: "{title}").
 It is meant to teach: {summary}
-It will be read aloud by a text-to-speech voice to adult learners at entry-level college.
+It will be read aloud by a text-to-speech voice to adult learners at this level: {audience}.
 
 Previous lesson: {prev}
 Next lesson: {next}
@@ -385,10 +387,10 @@ REVIEW_FALLBACK = [("groq", "openai/gpt-oss-120b"), ("agy", llm.AGY_MODELS[0]),
                    ("groq", "qwen/qwen3.8-27b")]
 
 
-def do_review(draft, fmt, drafter_label, key):
+def do_review(draft, fmt, drafter_label, key, exclude=()):
     prompt = REVIEW.format(draft=draft, **fmt)
     kw = dict(system=SYSTEM_REVIEWER, max_tokens=1500, temperature=0.2, json_mode=True, min_chars=20, timeout=180,
-              exclude={drafter_label})
+              exclude={drafter_label, *exclude})
     for _ in range(2):
         chain = review_chain_for(drafter_label)
         r = (llm.generate(prompt, chain=chain, **kw) if chain
@@ -443,25 +445,51 @@ def hand_edited_keys():
     return keys
 
 
-def lesson_context(subject_id, spec, subject, mi, li, flat):
-    mod = subject["modules"][mi]
+def rules_for(level, subject):
+    """COMMON_RULES, with the audience line rewritten for the upper-division and master's paths."""
+    if level == INTRO:
+        return COMMON_RULES
+    rest = COMMON_RULES.split("\n", 1)[1]
+    known = "; ".join(m["title"] for m in subject["modules"] if not m.get("level"))
+    return (f"Audience: {LEVELS[level]['audience']}. They have already studied the entry-level path ({known}), "
+            "so do not re-teach it. Go deeper: the methods, arguments, evidence and open problems of the field "
+            "at this level.\n" + rest)
+
+
+def index_subject(subject):
+    """Leaf modules in tree order, plus per-level lesson keys and titles for previous/next context."""
+    groups = list(leaf_groups(subject))
+    flat, titles = {}, {}
+    for path, mod, level in groups:
+        for ls in mod["lessons"]:
+            flat.setdefault(level, []).append("/".join([subject["id"], *path, ls["id"]]))
+            titles.setdefault(level, []).append(f"{ls['title']} ({mod['title']})")
+    subject["_groups"], subject["_flat"], subject["_titles"] = groups, flat, titles
+    return subject
+
+
+def lesson_context(subject_id, spec, subject, gi, li):
+    """(key, lesson, markdown path, level, prompt fields) for lesson li of leaf module gi."""
+    path_ids, mod, level = subject["_groups"][gi]
     les = mod["lessons"][li]
-    key = f"{subject_id}/{mod['id']}/{les['id']}"
+    key = "/".join([subject_id, *path_ids, les["id"]])
+    flat, titles = subject["_flat"][level], subject["_titles"][level]
     pos = flat.index(key)
-    prev = flat_titles[subject_id][pos - 1] if pos > 0 else "(none: this is the first lesson of the subject)"
-    nxt = flat_titles[subject_id][pos + 1] if pos + 1 < len(flat) else "(none: this is the final lesson of the subject)"
-    others = "; ".join(t for k, t in zip(flat, flat_titles[subject_id]) if k != key)
-    fmt = dict(subject=spec["title"], mi=mi + 1, mn=len(subject["modules"]), module=mod["title"],
+    prev = titles[pos - 1] if pos > 0 else "(none: this is the first lesson of this level)"
+    nxt = titles[pos + 1] if pos + 1 < len(flat) else "(none: this is the final lesson of this level)"
+    others = "; ".join(t for k, t in zip(flat, titles) if k != key)
+    same = [i for i, g in enumerate(subject["_groups"]) if g[2] == level]
+    fmt = dict(subject=spec["title"], mi=same.index(gi) + 1, mn=len(same), module=mod["title"],
                module_summary=mod["summary"], li=li + 1, ln=len(mod["lessons"]), title=les["title"],
-               summary=les["summary"], prev=prev, next=nxt, others=others, rules=COMMON_RULES,
-               guidance=spec["guidance"], lo=700, hi=850)
-    path = os.path.join(CONTENT, subject_id, "lessons", mod["id"], les["id"] + ".md")
-    return key, les, path, fmt
+               summary=les["summary"], prev=prev, next=nxt, others=others, rules=rules_for(level, subject),
+               guidance=spec["guidance"], audience=LEVELS[level]["audience"], lo=700, hi=850)
+    md = os.path.join(CONTENT, subject_id, "lessons", *path_ids, les["id"] + ".md")
+    return key, les, md, level, fmt
 
 
-def rereview_one(subject_id, spec, subject, mi, li, flat):
+def rereview_one(subject_id, spec, subject, gi, li):
     """Second, stronger review of an existing lesson whose first review was weak. Overwrites the .md."""
-    key, les, path, fmt = lesson_context(subject_id, spec, subject, mi, li, flat)
+    key, les, path, _level, fmt = lesson_context(subject_id, spec, subject, gi, li)
     prov = load_provenance(subject_id).get(key, {})
     if not os.path.exists(path) or key in hand_edited_keys():
         return "skip"
@@ -505,22 +533,12 @@ def write_text(path, text):
 
 
 # ---------------------------------------------------------------- one lesson
-def write_one(subject_id, spec, subject, mi, li, flat, force=False):
-    mod = subject["modules"][mi]
-    les = mod["lessons"][li]
-    key = f"{subject_id}/{mod['id']}/{les['id']}"
-    path = os.path.join(CONTENT, subject_id, "lessons", mod["id"], les["id"] + ".md")
+def write_one(subject_id, spec, subject, gi, li, force=False):
+    key, les, path, level, fmt = lesson_context(subject_id, spec, subject, gi, li)
     if os.path.exists(path) and not force:
         return "skip"
-    pos = flat.index(key)
-    prev = flat_titles[subject_id][pos - 1] if pos > 0 else "(none: this is the first lesson of the subject)"
-    nxt = flat_titles[subject_id][pos + 1] if pos + 1 < len(flat) else "(none: this is the final lesson of the subject)"
-    others = "; ".join(t for k, t in zip(flat, flat_titles[subject_id]) if k != key)
-    rules = COMMON_RULES
-    fmt = dict(subject=spec["title"], mi=mi + 1, mn=len(subject["modules"]), module=mod["title"],
-               module_summary=mod["summary"], li=li + 1, ln=len(mod["lessons"]), title=les["title"],
-               summary=les["summary"], prev=prev, next=nxt, others=others, rules=rules,
-               guidance=spec["guidance"], lo=700, hi=850)
+    # Past the entry level a weak drafter or reviewer is not good enough; wait for a stronger one.
+    weak = set() if level == INTRO else set(WEAK_REVIEWERS)
     t0 = time.time()
     # 1. draft (cached in the build dir so a quota stop between steps does not waste the draft)
     cache = os.path.join(LOGS, "drafts", key + ".json")
@@ -532,14 +550,14 @@ def write_one(subject_id, spec, subject, mi, li, flat, force=False):
         log(f"  draft  {key} (cached) via {d.label}")
     if d is None:
         d = gemini_first(DRAFT.format(**fmt), llm.CHAINS["writer"], system=SYSTEM_WRITER, max_tokens=3000,
-                         temperature=0.7, min_chars=2500)
+                         temperature=0.7, min_chars=2500, exclude=weak)
         os.makedirs(os.path.dirname(cache), exist_ok=True)
         with open(cache, "w") as fh:
             json.dump({"text": d.text, "provider": d.provider, "model": d.model}, fh)
     draft = tidy(d.text, les["title"])
     log(f"  draft  {key} {words_of(draft)}w via {d.label}")
     # 2. independent review by a different model family where possible
-    r, parsed = do_review(draft, fmt, d.label, key)
+    r, parsed = do_review(draft, fmt, d.label, key, exclude=weak)
     final, revised_by = draft, None
     notes = review_text(parsed)
     n_issues = sum(len(parsed[k]) for k in ("factual_errors", "missing_key_ideas", "ear_problems", "guidance_problems"))
@@ -558,6 +576,8 @@ def write_one(subject_id, spec, subject, mi, li, flat, force=False):
     record = {"draft": d.label, "review": r.label, "review_verdict": parsed["verdict"], "review_issues": n_issues,
               "revise": revised_by or "skipped (review passed)", "fixes": fixes, "words": words_of(final),
               "date": time.strftime("%Y-%m-%d"), "seconds": round(time.time() - t0)}
+    if level != INTRO:
+        record["level"] = level
     save_provenance(subject_id, key, record, notes)
     log(f"  done   {key} {record['words']}w in {record['seconds']}s")
     return "written"
@@ -591,9 +611,6 @@ def save_provenance(subject_id, key, record, notes, suffix=""):
 
 
 # ---------------------------------------------------------------- driver
-flat_titles = {}
-
-
 def parse_range(s, n):
     if not s:
         return list(range(n))
@@ -614,6 +631,8 @@ def main():
     ap.add_argument("--modules", help="module numbers, e.g. 1-3 or 1,4")
     ap.add_argument("--only", action="append", help="lesson key(s) to write")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--subject-major", action="store_true",
+                    help="finish each subject completely, in the order given, before the next")
     ap.add_argument("--max-lessons", type=int, default=0)
     ap.add_argument("--wait-hours", type=float, default=0.0,
                     help="if every provider is exhausted, sleep and retry for up to this many hours")
@@ -629,36 +648,33 @@ def main():
     subjects = {}
     for sid in ids:
         with open(os.path.join(CONTENT, sid, "subject.json")) as f:
-            subjects[sid] = json.load(f)
-        keys, titles = [], []
-        for m in subjects[sid]["modules"]:
-            for ls in m["lessons"]:
-                keys.append(f"{sid}/{m['id']}/{ls['id']}")
-                titles.append(f"{ls['title']} ({m['title']})")
-        subjects[sid]["_flat"] = keys
-        flat_titles[sid] = titles
-    max_mods = max(len(s["modules"]) for s in subjects.values())
-    jobs = []  # module-major: module 1 of every subject first
-    for mi in parse_range(a.modules, max_mods):
-        for sid in ids:
-            s = subjects[sid]
-            if mi >= len(s["modules"]):
-                continue
-            for li, ls in enumerate(s["modules"][mi]["lessons"]):
-                key = f"{sid}/{s['modules'][mi]['id']}/{ls['id']}"
-                if a.only and key not in a.only:
-                    continue
-                jobs.append((sid, mi, li, key))
+            subjects[sid] = index_subject(json.load(f))
+    jobs = []
+    for si, sid in enumerate(ids):
+        groups = subjects[sid]["_groups"]
+        for level in LEVELS:
+            same = [gi for gi, g in enumerate(groups) if g[2] == level]
+            for n in parse_range(a.modules, len(same)):
+                gi = same[n]
+                path_ids, mod, _ = groups[gi]
+                for li, ls in enumerate(mod["lessons"]):
+                    key = "/".join([sid, *path_ids, ls["id"]])
+                    if a.only and key not in a.only:
+                        continue
+                    # entry level for every subject first, then upper division, then master's
+                    order = (si, n) if a.subject_major else (n, si)
+                    jobs.append(((LEVELS[level]["rank"], *order, li), sid, gi, li, key))
+    jobs = [j[1:] for j in sorted(jobs)]
     log(f"write_lessons start: {len(jobs)} lessons in scope")
     written = skipped = failed = 0
     deadline = time.time() + a.wait_hours * 3600
-    for sid, mi, li, key in jobs:
+    for sid, gi, li, key in jobs:
         while True:
             try:
                 if a.rereview_weak:
-                    res = rereview_one(sid, SUBJECTS[sid], subjects[sid], mi, li, subjects[sid]["_flat"])
+                    res = rereview_one(sid, SUBJECTS[sid], subjects[sid], gi, li)
                 else:
-                    res = write_one(sid, SUBJECTS[sid], subjects[sid], mi, li, subjects[sid]["_flat"], a.force)
+                    res = write_one(sid, SUBJECTS[sid], subjects[sid], gi, li, a.force)
                 break
             except llm.LLMError as e:
                 if time.time() < deadline:

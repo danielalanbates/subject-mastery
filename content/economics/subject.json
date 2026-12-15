@@ -394,6 +394,408 @@
           "summary": "How to bring the whole toolkit together to analyze a policy question or a personal decision clearly and fairly."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Economics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-microeconomic-theory",
+          "title": "Advanced Microeconomic Theory",
+          "summary": "Learners will master the analytical frameworks of constrained optimization, duality, general equilibrium, and choice under uncertainty that form the mathematical backbone of modern microeconomics.",
+          "lessons": [
+            {
+              "id": "l01-constrained-optimization-and-consumer-choice",
+              "title": "Constrained Optimization and Consumer Choice",
+              "summary": "Understand how consumers maximize utility subject to budget constraints using the Lagrangian method and the equimarginal principle."
+            },
+            {
+              "id": "l02-duality-and-expenditure-minimization",
+              "title": "Duality and Expenditure Minimization",
+              "summary": "Understand how utility maximization and expenditure minimization connect through indirect utility and expenditure functions."
+            },
+            {
+              "id": "l03-choice-under-uncertainty",
+              "title": "Choice Under Uncertainty",
+              "summary": "Understand how expected utility theory, risk aversion, and certainty equivalents model decision-making in the presence of risk."
+            },
+            {
+              "id": "l04-general-equilibrium-and-exchange",
+              "title": "General Equilibrium and Exchange",
+              "summary": "Understand how the Edgeworth box and Walrasian auctioneer model simultaneous market clearing across multiple competitive markets."
+            },
+            {
+              "id": "l05-fundamental-welfare-theorems",
+              "title": "The Fundamental Welfare Theorems",
+              "summary": "Understand the precise conditions under which competitive market equilibria achieve Pareto efficiency and can support any equitable allocation."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-macroeconomic-dynamics",
+          "title": "Advanced Macroeconomic Dynamics",
+          "summary": "Learners will explore dynamic models of long-run economic growth, modern business cycle theories, and macroeconomic fluctuations driven by technological shocks and nominal rigidities.",
+          "lessons": [
+            {
+              "id": "l01-neoclassical-growth-model",
+              "title": "The Neoclassical Growth Model",
+              "summary": "Understand how capital accumulation, population growth, and exogenous technological progress determine steady-state living standards in the Solow-Swan framework."
+            },
+            {
+              "id": "l02-endogenous-growth-and-innovation",
+              "title": "Endogenous Growth and Innovation",
+              "summary": "Understand how research and development, human capital accumulation, and non-rival ideas sustain long-run economic growth without diminishing returns."
+            },
+            {
+              "id": "l03-real-business-cycle-theory",
+              "title": "Real Business Cycle Theory",
+              "summary": "Understand how neoclassical macroeconomists explain aggregate economic fluctuations through real technology shocks and intertemporal labor substitution."
+            },
+            {
+              "id": "l04-new-keynesian-dynamic-frameworks",
+              "title": "New Keynesian Dynamic Frameworks",
+              "summary": "Understand how staggered price setting, monopolistic competition, and nominal rigidities generate persistent output gaps following demand shocks."
+            },
+            {
+              "id": "l05-search-and-matching-in-labor",
+              "title": "Search and Matching in Labor",
+              "summary": "Understand how search frictions, job creation costs, and wage bargaining explain equilibrium unemployment in the Diamond-Mortensen-Pissarides model."
+            }
+          ]
+        },
+        {
+          "id": "m03-econometrics-and-causal-inference",
+          "title": "Econometrics and Causal Inference",
+          "summary": "Learners will evaluate the empirical identification strategies economists use to establish cause-and-effect relationships from observational and quasi-experimental data.",
+          "lessons": [
+            {
+              "id": "l01-classical-linear-regression-and-ols",
+              "title": "Classical Linear Regression and OLS",
+              "summary": "Understand the core Gauss-Markov assumptions that make ordinary least squares the best linear unbiased estimator and how omitted variables cause bias."
+            },
+            {
+              "id": "l02-instrumental-variables-and-endogeneity",
+              "title": "Instrumental Variables and Endogeneity",
+              "summary": "Understand how natural experiments and valid instruments isolate exogenous variation to solve simultaneous causality and omitted variable problems."
+            },
+            {
+              "id": "l03-panel-data-and-fixed-effects",
+              "title": "Panel Data and Fixed Effects",
+              "summary": "Understand how observing the same entities over multiple time periods allows researchers to control for unobserved time-invariant confounders."
+            },
+            {
+              "id": "l04-difference-in-differences-estimation",
+              "title": "Difference-in-Differences Estimation",
+              "summary": "Understand how comparing parallel trends between treated and untreated groups before and after an event identifies causal policy effects."
+            },
+            {
+              "id": "l05-regression-discontinuity-designs",
+              "title": "Regression Discontinuity Designs",
+              "summary": "Understand how sharp and fuzzy arbitrary policy cutoffs create natural quasi-experiments that estimate local average treatment effects."
+            }
+          ]
+        },
+        {
+          "id": "m04-game-theory-and-strategic-interactions",
+          "title": "Game Theory and Strategic Interactions",
+          "summary": "Learners will analyze formal models of strategic decision-making where the optimal choice for one economic agent depends directly on the anticipated choices of others.",
+          "lessons": [
+            {
+              "id": "l01-static-games-and-nash-equilibrium",
+              "title": "Static Games and Nash Equilibrium",
+              "summary": "Understand how simultaneous strategic choices resolve into pure and mixed strategy Nash equilibria where no player has an incentive to deviate."
+            },
+            {
+              "id": "l02-dynamic-games-and-backward-induction",
+              "title": "Dynamic Games and Backward Induction",
+              "summary": "Understand how extensive-form game trees, subgame perfection, and backward induction distinguish credible commitments from empty threats."
+            },
+            {
+              "id": "l03-repeated-games-and-collusion",
+              "title": "Repeated Games and Collusion",
+              "summary": "Understand how repeated interactions, discount factors, and trigger strategies allow self-interested players to sustain tacit cooperation under the folk theorem."
+            },
+            {
+              "id": "l04-asymmetric-information-and-signaling",
+              "title": "Asymmetric Information and Signaling",
+              "summary": "Understand how informed agents use costly, observable actions like educational credentials to separate themselves from lower-quality types."
+            },
+            {
+              "id": "l05-mechanism-design-and-auctions",
+              "title": "Mechanism Design and Auctions",
+              "summary": "Understand how game rules can be engineered to elicit truthful private information and maximize allocative efficiency or revenue."
+            }
+          ]
+        },
+        {
+          "id": "m05-industrial-organization-and-market-strategy",
+          "title": "Industrial Organization and Market Strategy",
+          "summary": "Learners will examine how firms acquire and exercise market power, compete strategically in imperfect markets, and respond to antitrust regulation.",
+          "lessons": [
+            {
+              "id": "l01-advanced-price-discrimination-strategies",
+              "title": "Advanced Price Discrimination Strategies",
+              "summary": "Understand how firms extract consumer surplus through screening mechanisms, commodity bundling, versioning, and two-part tariffs."
+            },
+            {
+              "id": "l02-strategic-commitment-and-entry-deterrence",
+              "title": "Strategic Commitment and Entry Deterrence",
+              "summary": "Understand how incumbents use irreversible capacity investments, product proliferation, and switching costs to deter market entry."
+            },
+            {
+              "id": "l03-dynamic-cournot-and-bertrand-competition",
+              "title": "Dynamic Cournot and Bertrand Competition",
+              "summary": "Understand how capacity constraints and product differentiation resolve the Bertrand paradox and shape output versus price competition."
+            },
+            {
+              "id": "l04-multi-sided-platforms-and-network-effects",
+              "title": "Multi-Sided Platforms and Network Effects",
+              "summary": "Understand how digital intermediaries balance cross-side network externalities and price asymmetric sides of a marketplace."
+            },
+            {
+              "id": "l05-vertical-integration-and-foreclosure",
+              "title": "Vertical Integration and Foreclosure",
+              "summary": "Understand how mergers between upstream suppliers and downstream buyers eliminate double marginalization while potentially foreclosing market rivals."
+            }
+          ]
+        },
+        {
+          "id": "m06-public-economics-and-policy-design",
+          "title": "Public Economics and Policy Design",
+          "summary": "Learners will investigate how governments design optimal taxation systems, provide social insurance, and evaluate policy interventions while balancing efficiency against equity.",
+          "lessons": [
+            {
+              "id": "l01-optimal-commodity-and-income-taxation",
+              "title": "Optimal Commodity and Income Taxation",
+              "summary": "Understand how the Ramsey rule and Mirrlees income tax framework balance revenue needs and equity against economic deadweight loss."
+            },
+            {
+              "id": "l02-social-insurance-and-moral-hazard",
+              "title": "Social Insurance and Moral Hazard",
+              "summary": "Understand how public unemployment and health insurance programs balance consumption smoothing benefits against adverse behavioral incentives."
+            },
+            {
+              "id": "l03-cost-benefit-analysis-and-discounting",
+              "title": "Cost-Benefit Analysis and Discounting",
+              "summary": "Understand how economists use social discount rates, shadow pricing, and the value of a statistical life to evaluate public investments."
+            },
+            {
+              "id": "l04-fiscal-federalism-and-local-provision",
+              "title": "Fiscal Federalism and Local Provision",
+              "summary": "Understand how jurisdictional sorting under the Tiebout hypothesis and intergovernmental grants shape the efficient delivery of local public goods."
+            },
+            {
+              "id": "l05-behavioral-public-finance",
+              "title": "Behavioral Public Finance",
+              "summary": "Understand how consumer inattention, choice defaults, and framing effects alter the standard welfare calculations and efficiency costs of taxation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Economics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-microeconometric-analysis",
+          "title": "Advanced Microeconometric Analysis",
+          "summary": "Master specialized econometric techniques designed to identify causal mechanisms and address endogeneity in microeconomic data.",
+          "lessons": [
+            {
+              "id": "l01-advanced-instrumental-variables-and-gmm",
+              "title": "Advanced Instrumental Variables and GMM",
+              "summary": "Learners will understand how Generalized Method of Moments estimation resolves complex endogeneity and weak instrument challenges."
+            },
+            {
+              "id": "l02-quantile-regression-methods",
+              "title": "Quantile Regression Methods",
+              "summary": "Learners will understand how to estimate distributional impacts across different quantiles rather than focusing solely on conditional means."
+            },
+            {
+              "id": "l03-synthetic-control-methods",
+              "title": "Synthetic Control Methods",
+              "summary": "Learners will understand how to construct weighted combinations of comparison units to evaluate macro-level policy interventions."
+            },
+            {
+              "id": "l04-limited-dependent-variable-models",
+              "title": "Limited Dependent Variable Models",
+              "summary": "Learners will understand how to apply probit, logit, and count data models when outcome variables are non-continuous."
+            },
+            {
+              "id": "l05-machine-learning-in-econometrics",
+              "title": "Machine Learning in Econometrics",
+              "summary": "Learners will understand how regularization techniques like Lasso and random forests assist in high-dimensional variable selection and causal estimation."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-macroeconomic-policy",
+          "title": "Advanced Macroeconomic Policy",
+          "summary": "Explore modern dynamic stochastic general equilibrium modeling and the analysis of monetary and fiscal policy interactions.",
+          "lessons": [
+            {
+              "id": "l01-dynamic-stochastic-general-equilibrium",
+              "title": "Dynamic Stochastic General Equilibrium Modeling",
+              "summary": "Learners will understand the foundational architecture of DSGE models used by central banks for policy simulation."
+            },
+            {
+              "id": "l02-monetary-policy-transmission-mechanisms",
+              "title": "Monetary Policy Transmission Mechanisms",
+              "summary": "Learners will understand how interest rate changes propagate through credit, asset price, and exchange rate channels to influence the real economy."
+            },
+            {
+              "id": "l03-zero-lower-bound-and-unconventional-policy",
+              "title": "Zero Lower Bound and Unconventional Policy",
+              "summary": "Learners will understand how central banks utilize forward guidance and quantitative easing when nominal interest rates reach zero."
+            },
+            {
+              "id": "l04-government-debt-sustainability-and-default",
+              "title": "Government Debt Sustainability and Default",
+              "summary": "Learners will understand the mathematical conditions required for sovereign debt sustainability and the mechanics of debt crises."
+            },
+            {
+              "id": "l05-optimal-fiscal-and-monetary-rules",
+              "title": "Optimal Fiscal and Monetary Rules",
+              "summary": "Learners will understand the trade-offs between discretion and rules in macroeconomic policy design, including time inconsistency problems."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-financial-economics",
+          "title": "Advanced Financial Economics",
+          "summary": "Examine asset pricing theory, portfolio optimization under uncertainty, and the underlying mechanics of financial market stability.",
+          "lessons": [
+            {
+              "id": "l01-expected-utility-and-risk-aversion",
+              "title": "Expected Utility and Risk Aversion",
+              "summary": "Learners will understand how Von Neumann-Morgenstern utility functions quantify risk preferences and absolute versus relative risk aversion."
+            },
+            {
+              "id": "l02-mean-variance-portfolio-theory",
+              "title": "Mean-Variance Portfolio Theory",
+              "summary": "Learners will understand how investors combine risky assets to construct efficient frontiers and minimize portfolio variance."
+            },
+            {
+              "id": "l03-capital-asset-pricing-model",
+              "title": "Capital Asset Pricing Model",
+              "summary": "Learners will understand how beta measures systematic risk and determines expected asset returns in equilibrium."
+            },
+            {
+              "id": "l04-arbitrage-pricing-theory",
+              "title": "Arbitrage Pricing Theory",
+              "summary": "Learners will understand how multiple macroeconomic factors drive asset prices through no-arbitrage conditions."
+            },
+            {
+              "id": "l05-behavioral-finance-and-market-anomalies",
+              "title": "Behavioral Finance and Market Anomalies",
+              "summary": "Learners will understand how investor sentiment, overconfidence, and limits to arbitrage explain persistent market anomalies."
+            }
+          ]
+        },
+        {
+          "id": "m04-labor-economics-and-human-capital",
+          "title": "Labor Economics and Human Capital",
+          "summary": "Analyze the determinants of labor demand, human capital accumulation, wage structures, and labor market frictions.",
+          "lessons": [
+            {
+              "id": "l01-human-capital-investment-theory",
+              "title": "Human Capital Investment Theory",
+              "summary": "Learners will understand how individuals make dynamic schooling and training decisions based on net present value calculations."
+            },
+            {
+              "id": "l02-compensating-wage-differentials",
+              "title": "Compensating Wage Differentials",
+              "summary": "Learners will understand how job risk, amenities, and working conditions generate wage differentials in competitive labor markets."
+            },
+            {
+              "id": "l03-discrimination-in-labor-markets",
+              "title": "Discrimination in Labor Markets",
+              "summary": "Learners will understand taste-based and statistical models of discrimination and how empirical studies isolate disparate treatment."
+            },
+            {
+              "id": "l04-job-search-and-matching-friction",
+              "title": "Job Search and Matching Friction",
+              "summary": "Learners will understand how matching functions and reservation wages determine unemployment duration and wage bargaining outcomes."
+            },
+            {
+              "id": "l05-economics-of-immigration",
+              "title": "The Economics of Immigration",
+              "summary": "Learners will understand how labor migration impacts domestic wage distribution, skill complementarities, and fiscal balances."
+            }
+          ]
+        },
+        {
+          "id": "m05-international-finance-and-open-economies",
+          "title": "International Finance and Open Economies",
+          "summary": "Investigate exchange rate determination, international capital flows, currency crises, and macroeconomic policy in open economies.",
+          "lessons": [
+            {
+              "id": "l01-uncovered-interest-rate-parity",
+              "title": "Uncovered Interest Rate Parity",
+              "summary": "Learners will understand the theoretical relationship between interest rate differentials and expected exchange rate movements."
+            },
+            {
+              "id": "l02-mundell-fleming-trilemma",
+              "title": "The Mundell-Fleming Trilemma",
+              "summary": "Learners will understand why countries can only simultaneously choose two of three options: fixed exchange rates, free capital mobility, and monetary policy autonomy."
+            },
+            {
+              "id": "l03-exchange-rate-determination-models",
+              "title": "Exchange Rate Determination Models",
+              "summary": "Learners will understand monetary and portfolio balance approaches to explaining short- and long-run nominal exchange rate fluctuations."
+            },
+            {
+              "id": "l04-sovereign-spreads-and-default-risk",
+              "title": "Sovereign Spreads and Default Risk",
+              "summary": "Learners will understand how emerging market economies face sovereign risk premia and sudden stops in international capital flows."
+            },
+            {
+              "id": "l05-international-currency-pegs-and-crises",
+              "title": "International Currency Pegs and Crises",
+              "summary": "Learners will understand first- and second-generation models of speculative attacks on fixed exchange rate regimes."
+            }
+          ]
+        },
+        {
+          "id": "m06-development-economics-and-growth",
+          "title": "Development Economics and Growth",
+          "summary": "Study the primary drivers of long-term economic development, institutional quality, poverty traps, and foreign aid effectiveness.",
+          "lessons": [
+            {
+              "id": "l01-modern-theories-of-economic-growth",
+              "title": "Modern Theories of Economic Growth",
+              "summary": "Learners will understand endogenous growth frameworks where human capital and technological spillovers drive sustained per capita growth."
+            },
+            {
+              "id": "l02-poverty-traps-and-multiple-equilibria",
+              "title": "Poverty Traps and Multiple Equilibria",
+              "summary": "Learners will understand how non-convexities in production or health create self-reinforcing poverty traps requiring coordinated intervention."
+            },
+            {
+              "id": "l03-institutions-and-economic-development",
+              "title": "Institutions and Economic Development",
+              "summary": "Learners will understand how property rights, rule of law, and contract enforcement differentiate prosperous economies from stagnant ones."
+            },
+            {
+              "id": "l04-randomized-controlled-trials-in-development",
+              "title": "Randomized Controlled Trials in Development",
+              "summary": "Learners will understand how experimental design evaluates the micro-level efficacy of health, education, and microfinance programs."
+            },
+            {
+              "id": "l05-foreign-aid-and-economic-development",
+              "title": "Foreign Aid and Economic Development",
+              "summary": "Learners will understand the macroeconomic and institutional channels through which foreign aid impacts growth and recipient incentives."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

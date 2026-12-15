@@ -389,6 +389,408 @@
           "summary": "Learners will understand how to build persuasive, sound counterarguments using formal and informal logical principles."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Logic at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-predicate-logic",
+          "title": "Advanced Predicate Logic",
+          "summary": "Learners will master advanced techniques in quantified logic including identity, function symbols, and advanced translation strategies.",
+          "lessons": [
+            {
+              "id": "l01-identity-and-definite-descriptions",
+              "title": "Identity and Definite Descriptions",
+              "summary": "Learners will understand how to formalize numerical claims and uniqueness using the identity predicate."
+            },
+            {
+              "id": "l02-function-symbols-in-logic",
+              "title": "Function Symbols in Logic",
+              "summary": "Learners will discover how to incorporate functions into predicate logic to refer to objects derived from other objects."
+            },
+            {
+              "id": "l03-advanced-quantifier-scope-ambiguity",
+              "title": "Advanced Quantifier Scope Ambiguity",
+              "summary": "Learners will parse complex English sentences with multiple quantifier orderings that yield distinct logical meanings."
+            },
+            {
+              "id": "l04-translating-relative-clauses-and-anaphora",
+              "title": "Translating Relative Clauses and Anaphora",
+              "summary": "Learners will translate tricky sentences involving pronouns and relative clauses that span multiple quantifiers."
+            },
+            {
+              "id": "l05-monadic-versus-polyadic-logic-limits",
+              "title": "Monadic Versus Polyadic Logic Limits",
+              "summary": "Learners will grasp the structural differences and decidability limits between single-place and many-place predicate logic."
+            }
+          ]
+        },
+        {
+          "id": "m02-metatheory-and-advanced-derivations",
+          "title": "Metatheory and Advanced Derivations",
+          "summary": "Learners will explore the mathematical properties of formal systems, proving soundness and completeness from the ground up.",
+          "lessons": [
+            {
+              "id": "l01-mathematical-induction-in-proofs",
+              "title": "Mathematical Induction in Proofs",
+              "summary": "Learners will use mathematical induction to prove properties that hold infinitely across logical formulas."
+            },
+            {
+              "id": "l02-syntax-versus-semantics-in-depth",
+              "title": "Syntax Versus Semantics in Depth",
+              "summary": "Learners will rigorously separate proof-theoretic syntactic derivations from model-theoretic semantic truth."
+            },
+            {
+              "id": "l03-soundness-proofs-for-propositional-logic",
+              "title": "Soundness Proofs for Propositional Logic",
+              "summary": "Learners will demonstrate that any provable formula in propositional logic is a semantic tautology."
+            },
+            {
+              "id": "l04-completeness-proofs-via-hintikka-sets",
+              "title": "Completeness Proofs via Hintikka Sets",
+              "summary": "Learners will follow the construction showing that every semantic tautology in propositional logic has a formal proof."
+            },
+            {
+              "id": "l05-metatheory-of-predicate-logic",
+              "title": "Metatheory of Predicate Logic",
+              "summary": "Learners will explore how soundness and completeness manifest when quantifiers and infinite domains are introduced."
+            }
+          ]
+        },
+        {
+          "id": "m03-modal-and-deontic-logics",
+          "title": "Modal and Deontic Logics",
+          "summary": "Learners will navigate systems of necessity, possibility, and obligation using possible world semantics.",
+          "lessons": [
+            {
+              "id": "l01-introduction-to-possible-worlds",
+              "title": "Introduction to Possible Worlds",
+              "summary": "Learners will understand modal logic by evaluating truth across interconnected possible worlds."
+            },
+            {
+              "id": "l02-axiom-systems-t-s-four-and-s-five",
+              "title": "Axiom Systems T S four and S five",
+              "summary": "Learners will compare foundational modal axiom systems and their corresponding accessibility relations."
+            },
+            {
+              "id": "l03-deontic-logic-and-moral-obligations",
+              "title": "Deontic Logic and Moral Obligations",
+              "summary": "Learners will apply modal structures to ethical reasoning, permissions, and obligations."
+            },
+            {
+              "id": "l04-tense-logic-and-temporal-flow",
+              "title": "Tense Logic and Temporal Flow",
+              "summary": "Learners will formalize statements about the past, present, and future using temporal modal operators."
+            },
+            {
+              "id": "l05-epistemic-logic-and-knowledge",
+              "title": "Epistemic Logic and Knowledge",
+              "summary": "Learners will model what agents know and believe using specialized epistemic modal operators."
+            }
+          ]
+        },
+        {
+          "id": "m04-alternative-and-non-classical-logics",
+          "title": "Alternative and Non Classical Logics",
+          "summary": "Learners will investigate logical systems that challenge classical assumptions about truth and contradiction.",
+          "lessons": [
+            {
+              "id": "l01-many-valued-logics-and-fuzzy-truth",
+              "title": "Many Valued Logics and Fuzzy Truth",
+              "summary": "Learners will move beyond true and false to evaluate grades of truth and continuum logic."
+            },
+            {
+              "id": "l02-intuitionistic-logic-and-constructivism",
+              "title": "Intuitionistic Logic and Constructivism",
+              "summary": "Learners will understand why intuitionistic logic rejects the law of excluded middle in favor of constructive proof."
+            },
+            {
+              "id": "l03-paraconsistent-logic-and-contradictions",
+              "title": "Paraconsistent Logic and Contradictions",
+              "summary": "Learners will explore logical systems that tolerate certain contradictions without trivializing into absolute explosion."
+            },
+            {
+              "id": "l04-relevance-logic-and-implication",
+              "title": "Relevance Logic and Implication",
+              "summary": "Learners will fix the paradoxes of material implication by requiring true topical relevance between premises and conclusions."
+            },
+            {
+              "id": "l05-free-logic-and-empty-names",
+              "title": "Free Logic and Empty Names",
+              "summary": "Learners will evaluate logics that accommodate terms failing to refer to any existing individuals."
+            }
+          ]
+        },
+        {
+          "id": "m05-philosophy-of-logic",
+          "title": "Philosophy of Logic",
+          "summary": "Learners will examine the deep ontological and epistemological foundations underlying logical truths.",
+          "lessons": [
+            {
+              "id": "l01-status-of-logical-truth",
+              "title": "The Status of Logical Truth",
+              "summary": "Learners will evaluate whether logical truths are conventional, empirical, or necessary features of reality."
+            },
+            {
+              "id": "l02-quine-versus-carnap-on-ontology",
+              "title": "Quine Versus Carnap on Ontology",
+              "summary": "Learners will contrast linguistic frameworks with ontological commitment when choosing a logical system."
+            },
+            {
+              "id": "l03-logical-pluralism-versus-monism",
+              "title": "Logical Pluralism Versus Monism",
+              "summary": "Learners will debate whether there is one correct logic or many equally valid logical systems."
+            },
+            {
+              "id": "l04-paradox-of-logical-revision",
+              "title": "The Paradox of Logical Revision",
+              "summary": "Learners will analyze whether logic itself can be revised using logical arguments without circularity."
+            },
+            {
+              "id": "l05-meaning-holism-and-inferentialism",
+              "title": "Meaning Holism and Inferentialism",
+              "summary": "Learners will discover how the meaning of logical connectives is entirely determined by their inferential rules."
+            }
+          ]
+        },
+        {
+          "id": "m06-decision-theory-and-epistemic-logic",
+          "title": "Decision Theory and Epistemic Logic",
+          "summary": "Learners will integrate probability, rational choice, and interactive belief systems into advanced formal frameworks.",
+          "lessons": [
+            {
+              "id": "l01-dutch-book-arguments-and-probability",
+              "title": "Dutch Book Arguments and Probability",
+              "summary": "Learners will prove that adherence to probability axioms is required to avoid guaranteed financial losses."
+            },
+            {
+              "id": "l02-decision-theory-under-uncertainty",
+              "title": "Decision Theory Under Uncertainty",
+              "summary": "Learners will calculate rational actions by combining subjective utilities with precise probabilities."
+            },
+            {
+              "id": "l03-game-theory-and-strategic-reasoning",
+              "title": "Game Theory and Strategic Reasoning",
+              "summary": "Learners will analyze interactive decision-making using dominance solvability and Nash equilibria."
+            },
+            {
+              "id": "l04-common-knowledge-and-epistemic-games",
+              "title": "Common Knowledge and Epistemic Games",
+              "summary": "Learners will formalize what groups of rational agents mutually know and assume about each other."
+            },
+            {
+              "id": "l05-paradoxes-of-rational-choice",
+              "title": "Paradoxes of Rational Choice",
+              "summary": "Learners will resolve counterintuitive results in decision theory, such as Newcomb paradox and voting puzzles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Logic at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-philosophical-logic",
+          "title": "Advanced Philosophical Logic",
+          "summary": "This module explores advanced topics in the philosophy of logic, focusing on logical consequence, truth, and the nature of logical constants.",
+          "lessons": [
+            {
+              "id": "l01-nature-of-logical-consequence",
+              "title": "The Nature of Logical Consequence",
+              "summary": "Learners will understand the modal and formal accounts of logical consequence and how they shape the definition of valid inference."
+            },
+            {
+              "id": "l02-truth-theories-and-paradoxes",
+              "title": "Truth Theories and Paradoxes",
+              "summary": "Learners will examine Tarski's semantic conception of truth and how semantic paradoxes like the Liar challenge classical logical systems."
+            },
+            {
+              "id": "l03-status-of-logical-constants",
+              "title": "The Status of Logical Constants",
+              "summary": "Learners will explore criteria for what counts as a genuine logical constant, contrasting inferentialist and model-theoretic approaches."
+            },
+            {
+              "id": "l04-vagueness-and-the-sorites-paradox",
+              "title": "Vagueness and the Sorites Paradox",
+              "summary": "Learners will analyze the phenomenon of linguistic vagueness and evaluate attempted logical solutions to the Sorites paradox."
+            },
+            {
+              "id": "l05-anti-exceptionalism-about-logic",
+              "title": "Anti Exceptionalism About Logic",
+              "summary": "Learners will evaluate the view that logic is continuous with empirical science and open to revision based on theoretical utility."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-modal-and-epistemic-systems",
+          "title": "Advanced Modal and Epistemic Systems",
+          "summary": "This module delves into advanced modal logics, quantified modal systems, and the application of modal logic to epistemic and doxastic attitudes.",
+          "lessons": [
+            {
+              "id": "l01-quantified-modal-logic",
+              "title": "Quantified Modal Logic",
+              "summary": "Learners will master the interaction between quantifiers and modal operators, exploring puzzles of necessity and de re versus de dicto ascriptions."
+            },
+            {
+              "id": "l02-counterpart-theory-and-transworld-identity",
+              "title": "Counterpart Theory and Transworld Identity",
+              "summary": "Learners will understand David Lewis's counterpart theory as an alternative to quantifying over identical individuals across possible worlds."
+            },
+            {
+              "id": "l03-logics-of-common-knowledge",
+              "title": "Logics of Common Knowledge",
+              "summary": "Learners will examine formal systems for modeling distributed knowledge, common knowledge, and informational updates in multi-agent environments."
+            },
+            {
+              "id": "l04-dynamic-epistemic-logic",
+              "title": "Dynamic Epistemic Logic",
+              "summary": "Learners will explore how logical frameworks represent changes in agent knowledge and belief resulting from public and private announcements."
+            },
+            {
+              "id": "l05-conditional-logics-and-counterfactuals",
+              "title": "Conditional Logics and Counterfactuals",
+              "summary": "Learners will study Stalnaker and Lewis semantics for counterfactual conditionals using selection functions and similarity orderings of worlds."
+            }
+          ]
+        },
+        {
+          "id": "m03-non-classical-logics-and-proof-theory",
+          "title": "Non Classical Logics and Proof Theory",
+          "summary": "This module investigates structural properties of proofs, substructural logics, and advanced non-classical semantic frameworks.",
+          "lessons": [
+            {
+              "id": "l01-substructural-logics-overview",
+              "title": "Substructural Logics Overview",
+              "summary": "Learners will understand logics that reject structural rules like weakening, contraction, or exchange, such as linear and relevant logics."
+            },
+            {
+              "id": "l02-linear-logic-and-resource-bounds",
+              "title": "Linear Logic and Resource Bounds",
+              "summary": "Learners will examine a logic where formulas act as consumable resources, tracking the exact number of times premises are used in proofs."
+            },
+            {
+              "id": "l03-category-theory-in-logic",
+              "title": "Category Theory in Logic",
+              "summary": "Learners will explore how categorical logic provides a unified algebraic framework connecting syntax, semantics, and type theory."
+            },
+            {
+              "id": "l04-higher-order-unification",
+              "title": "Higher Order Unification",
+              "summary": "Learners will analyze the algorithmic process of solving equations between expressions in higher-order logic and its applications in automated theorem proving."
+            },
+            {
+              "id": "l05-automated-theorem-proving-methods",
+              "title": "Automated Theorem Proving Methods",
+              "summary": "Learners will study computational strategies like resolution, tableaux, and tableaux-based model generation for checking validity."
+            }
+          ]
+        },
+        {
+          "id": "m04-computability-and-philosophy-of-mathematics",
+          "title": "Computability and Philosophy of Mathematics",
+          "summary": "This module connects logic to the foundations of mathematics, recursion theory, and the philosophical implications of formal incompleteness.",
+          "lessons": [
+            {
+              "id": "l01-computability-and-turing-machines",
+              "title": "Computability and Turing Machines",
+              "summary": "Learners will understand the formal definition of computable functions and Church-Turing thesis limits on mechanical procedure."
+            },
+            {
+              "id": "l02-undecidability-proofs",
+              "title": "Undecidability Proofs",
+              "summary": "Learners will examine how reduction proofs establish the algorithmic undecidability of validity in first-order logic and related systems."
+            },
+            {
+              "id": "l03-tarskis-undefinability-theorem",
+              "title": "Tarskis Undefinability Theorem",
+              "summary": "Learners will explore the formal proof that arithmetical truth cannot be defined within arithmetic itself."
+            },
+            {
+              "id": "l04-second-order-logic-and-categoricity",
+              "title": "Second Order Logic and Categoricity",
+              "summary": "Learners will analyze the expressive power of second-order logic and its ability to characterize mathematical structures uniquely."
+            },
+            {
+              "id": "l05-nominalism-versus-platonism-in-logic",
+              "title": "Nominalism Versus Platonism in Logic",
+              "summary": "Learners will evaluate ontological debates regarding whether logical and mathematical objects exist independently of human language and thought."
+            }
+          ]
+        },
+        {
+          "id": "m05-probability-inductive-logic-and-confirmation",
+          "title": "Probability, Inductive Logic, and Confirmation",
+          "summary": "This module advances into formal epistemology, Bayesian confirmation theory, and the resolution of inductive paradoxes.",
+          "lessons": [
+            {
+              "id": "l01-axioms-of-probability-in-depth",
+              "title": "Axioms of Probability in Depth",
+              "summary": "Learners will master Kolmogorov axioms and interpretational debates between frequentist, subjective, and propensity views of probability."
+            },
+            {
+              "id": "l02-confirmation-theory-and-hempels-ravens",
+              "title": "Confirmation Theory and Hempel's Ravens",
+              "summary": "Learners will examine formal measures of inductive confirmation and analyze paradoxes arising from the conditions of logical equivalence."
+            },
+            {
+              "id": "l03-grue-paradox-and-projectability",
+              "title": "The Grue Paradox and Projectability",
+              "summary": "Learners will understand Nelson Goodman's new riddle of induction and the criteria for distinguishing projectable predicates from non-projectable ones."
+            },
+            {
+              "id": "l04-objective-bayesianism-and-maximum-entropy",
+              "title": "Objective Bayesianism and Maximum Entropy",
+              "summary": "Learners will evaluate principles for assigning prior probabilities when evidence is minimal, using information-theoretic entropy."
+            },
+            {
+              "id": "l05-formal-learning-theory",
+              "title": "Formal Learning Theory",
+              "summary": "Learners will explore computational approaches to scientific inquiry, studying what it means for a learning strategy to converge to the truth."
+            }
+          ]
+        },
+        {
+          "id": "m06-argumentation-theory-and-applied-logic",
+          "title": "Argumentation Theory and Applied Logic",
+          "summary": "This module bridges formal logic with informal argumentation frameworks, dialogue logic, and the critical evaluation of complex public discourse.",
+          "lessons": [
+            {
+              "id": "l01-dialogue-logic-and-argumentation-frameworks",
+              "title": "Dialogue Logic and Argumentation Frameworks",
+              "summary": "Learners will examine abstract argumentation frameworks and dialogical games where arguments are evaluated through critical interaction."
+            },
+            {
+              "id": "l02-pragmadialectics-and-fallacy-theory",
+              "title": "Pragmadialectics and Fallacy Theory",
+              "summary": "Learners will study the pragma-dialectical approach to argumentation, viewing fallacies as violations of rules for critical discussion."
+            },
+            {
+              "id": "l03-rhetorical-and-probabilistic-persuasion",
+              "title": "Rhetorical and Probabilistic Persuasion",
+              "summary": "Learners will analyze how logical arguments integrate with rhetorical structures and probabilistic appeals in public communication."
+            },
+            {
+              "id": "l04-legal-argumentation-and-burden-of-proof",
+              "title": "Legal Argumentation and Burden of Proof",
+              "summary": "Learners will explore how formal burdens of proof, standards of evidence, and defeasible reasoning operate within legal adjudication."
+            },
+            {
+              "id": "l05-critical-systems-thinking-and-policy-logic",
+              "title": "Critical Systems Thinking and Policy Logic",
+              "summary": "Learners will synthesize formal and informal logical tools to evaluate large-scale policy arguments involving conflicting values and uncertain data."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

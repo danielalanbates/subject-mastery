@@ -34,6 +34,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from subjects import BUILD, CONTENT, REPO_FIXED  # noqa: E402
 import tts  # noqa: E402  (voice registry, speech_segments and the audio freshness hash)
+from levels import LEVELS, drop_planned  # noqa: E402
 
 # The repo's web/ (fixed path, so a local copy of the pipeline still reads the real player; never written to)
 WEB = os.environ.get("SM_WEB_DIR") or os.path.join(REPO_FIXED, "web")
@@ -130,6 +131,10 @@ def walk_modules(subject_id, node, path, P, out):
         seen.add(mid)
         if not isinstance(m.get("title"), str) or not m["title"].strip():
             P.add(where, "module needs a title")
+        if m.get("status") is not None and m.get("status") not in STATUSES:
+            P.add(where, f"status must be one of {sorted(STATUSES)}")
+        if m.get("level") is not None and m.get("level") not in LEVELS:
+            P.add(where, f"level must be one of {sorted(LEVELS)}")
         walk_modules(subject_id, m, path + [mid], P, out)
 
 
@@ -305,6 +310,10 @@ def build(check_only=False, with_web=True):
                 P.add(sp, f"missing {f}")
         flat = []
         walk_modules(sid, subj, [sid], P, flat)
+        # Planned level nodes are validated above and then left out of the site (CONTRACT, "Levels").
+        drop_planned(subj)
+        flat = []
+        walk_modules(sid, subj, [sid], Problems(), flat)
         # A voice with minSubjectCoverage arrives a whole subject at a time: until it has current
         # recordings of that share of the subject's written pages, none of them are published here.
         held[sid] = set()

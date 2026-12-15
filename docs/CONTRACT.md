@@ -240,6 +240,26 @@ Account deletion must also delete the user's `sm_progress` rows.
   Each node is selectable as a "subject" on its own: it has its own knowledge bar, resume point and play button.
 - **Page = lesson.** At most 10 minutes of audio at 1x (≤ 1,500 words); pilot target is 600–1,000 words. Content starts at entry-level college.
 
+## Levels (added 2026-12-14): upper division and master's
+A subject's own top-level modules are the **entry-level college** path. Two optional **level nodes** follow them in
+`modules`, each a module that holds its own modules:
+
+| Level | Node id | Title | `level` |
+|---|---|---|---|
+| Upper division | `m81-upper-division` | Upper Division | `advanced` |
+| Master's | `m91-masters-level` | Master's Level | `masters` |
+
+- Lesson keys nest: `economics/m81-upper-division/m02-…/l01-…`; markdown follows the same path under `lessons/`.
+- `status: "planned"` on a module hides it, and everything under it, from the built site (pages, search, counts,
+  audio). `pipeline/build.py` still validates it, and the writer and narrator still work on it. Flip it to
+  `"available"` (or remove `status`) only when every lesson under it is written, reviewed and narrated, the same
+  gate as a new subject.
+- Publishing a level adds lessons to the subject, so the subject's knowledge percentage drops until they are
+  learned. The entry-level modules keep their own bars. No existing id changes.
+- Code: `pipeline/levels.py` (walk and audiences), `outline.py --level advanced|masters`, `write_lessons.py`
+  (entry level for every subject first, then upper division, then master's; weak models are not used past entry
+  level).
+
 ## Knowledge
 - `knowledge(node)` = (# lessons under node with status `completed` or `known`) ÷ (# lessons under node with `hasText`), shown as an integer % and labelled "<Title> knowledge".
 - A sticky bar at the top of every subject/topic/lesson screen shows the bar for the current subject, and for the current topic as a thinner bar when you are inside one. It animates when the value changes.
@@ -250,7 +270,7 @@ Account deletion must also delete the user's `sm_progress` rows.
 ## Estimated IQ (playful score, labelled as such, never presented as a clinical IQ)
 ```
 T = total minutes of lessons completed or known (lesson.minutes)
-B = number of top-level subjects with knowledge >= 25%
+B = number of top-level subjects with entry-level knowledge >= 25% (higher levels never lower it)
 IQ = 100 + floor( 40 * (1 - exp(-T / 3000)) + 10 * (1 - exp(-B / 5)) )      // 100 = high-school-graduate baseline, max < 150
 ```
 Implemented once as a pure function in `web/js/iq.js`, with unit tests.

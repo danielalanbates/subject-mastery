@@ -3,17 +3,31 @@
     "logic/m01-arguments-and-validity/l01-defining-premises-and-conclusions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 30,
-      "words": 806
+      "words": 810
     },
     "logic/m01-arguments-and-validity/l02-deductive-validity-versus-soundness": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 2,
@@ -25,6 +39,13 @@
     "logic/m01-arguments-and-validity/l03-inductive-strength-and-cogency": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
@@ -36,28 +57,49 @@
     "logic/m01-arguments-and-validity/l04-recognizing-implicit-assumptions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 15,
-      "words": 763
+      "words": 771
     },
     "logic/m01-arguments-and-validity/l05-distinguishing-arguments-from-non-arguments": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 20,
-      "words": 937
+      "words": 939
     },
     "logic/m02-propositional-logic/l01-atomic-statements-and-connectives": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -69,39 +111,67 @@
     "logic/m02-propositional-logic/l02-building-truth-tables": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 84,
-      "words": 785
+      "words": 813
     },
     "logic/m02-propositional-logic/l03-tautologies-contradictions-and-contingencies": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 69,
-      "words": 772
+      "words": 783
     },
     "logic/m02-propositional-logic/l04-determining-logical-equivalence": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 62,
-      "words": 747
+      "words": 745
     },
     "logic/m02-propositional-logic/l05-testing-argument-forms-with-truth-tables": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 5,
@@ -113,50 +183,85 @@
     "logic/m03-natural-deduction/l01-modus-ponens-and-modus-tollens": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 808
+      "words": 810
     },
     "logic/m03-natural-deduction/l02-hypothetical-and-disjunctive-syllogisms": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 822
+      "words": 821
     },
     "logic/m03-natural-deduction/l03-conjunction-and-addition-rules": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 864
+      "words": 870
     },
     "logic/m03-natural-deduction/l04-subproofs-and-temporary-assumptions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 23,
-      "words": 890
+      "words": 916
     },
     "logic/m03-natural-deduction/l05-deriving-complex-proofs": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -168,28 +273,49 @@
     "logic/m04-checking-arguments/l01-method-of-conditional-proof": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 48,
-      "words": 864
+      "words": 875
     },
     "logic/m04-checking-arguments/l02-reductio-ad-absurdum": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 82,
-      "words": 850
+      "words": 874
     },
     "logic/m04-checking-arguments/l03-constructing-invalidity-counterexamples": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -201,28 +327,49 @@
     "logic/m04-checking-arguments/l04-quick-validity-checks": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 85,
-      "words": 790
+      "words": 803
     },
     "logic/m04-checking-arguments/l05-identifying-formal-fallacies": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 68,
-      "words": 745
+      "words": 744
     },
     "logic/m05-predicate-logic/l01-predicates-individuals-and-domains": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -236,6 +383,13 @@
     "logic/m05-predicate-logic/l02-universal-quantifiers": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -247,39 +401,67 @@
     "logic/m05-predicate-logic/l03-existential-quantifiers": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.7-flash",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 23,
-      "words": 1010
+      "words": 1009
     },
     "logic/m05-predicate-logic/l04-translating-complex-english-sentences": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3-flash-preview",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 38,
-      "words": 836
+      "words": 835
     },
     "logic/m05-predicate-logic/l05-domain-restrictions-and-categorical-claims": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3-flash-preview",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 55,
-      "words": 981
+      "words": 988
     },
     "logic/m06-quantified-reasoning/l01-negating-universal-and-existential": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -291,39 +473,67 @@
     "logic/m06-quantified-reasoning/l02-universal-instantiation-and-generalization": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 10,
-      "words": 738
+      "words": 766
     },
     "logic/m06-quantified-reasoning/l03-existential-instantiation-and-generalization": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 9,
-      "words": 808
+      "words": 834
     },
     "logic/m06-quantified-reasoning/l04-multiple-and-nested-quantifiers": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 781
+      "words": 787
     },
     "logic/m06-quantified-reasoning/l05-expressing-relations-and-identity": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -335,6 +545,13 @@
     "logic/m07-informal-fallacies-i/l01-ad-hominem-attacks": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -346,6 +563,13 @@
     "logic/m07-informal-fallacies-i/l02-straw-man-fallacy": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -357,6 +581,13 @@
     "logic/m07-informal-fallacies-i/l03-false-dilemma": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -368,79 +599,497 @@
     "logic/m07-informal-fallacies-i/l04-appeal-to-ignorance": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 36,
-      "words": 904
+      "words": 905
     },
     "logic/m07-informal-fallacies-i/l05-begging-the-question": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 55,
-      "words": 824
+      "words": 850
     },
     "logic/m08-informal-fallacies-ii/l01-slippery-slope-arguments": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 54,
-      "words": 780
+      "words": 777
     },
     "logic/m08-informal-fallacies-ii/l02-hasty-generalizations": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 50,
-      "words": 865
+      "words": 868
     },
     "logic/m08-informal-fallacies-ii/l03-equivocation-and-ambiguity": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 85,
-      "words": 916
+      "words": 908
     },
     "logic/m08-informal-fallacies-ii/l04-post-hoc-ergo-propter-hoc": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 25,
-      "words": 823
+      "words": 824
     },
     "logic/m08-informal-fallacies-ii/l05-misuse-of-authority-and-emotion": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 37,
-      "words": 863
+      "words": 875
+    },
+    "logic/m09-inductive-reasoning-and-probability/l01-evaluating-inductive-strength": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 29,
+      "words": 769
+    },
+    "logic/m09-inductive-reasoning-and-probability/l02-samples-and-representative-data": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 793
+    },
+    "logic/m09-inductive-reasoning-and-probability/l03-base-rate-fallacy": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 13,
+      "words": 890
+    },
+    "logic/m09-inductive-reasoning-and-probability/l04-bayes-theorem-in-plain-words": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "agy:claude-sonnet-5-5-low",
+      "seconds": 34,
+      "words": 851
+    },
+    "logic/m09-inductive-reasoning-and-probability/l05-expected-value-and-decision-trees": {
+      "date": "2026-12-11",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 823
+    },
+    "logic/m10-causal-reasoning/l01-distinguishing-correlation-from-causation": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 130,
+      "words": 914
+    },
+    "logic/m10-causal-reasoning/l02-mills-methods-of-agreement-and-difference": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 45,
+      "words": 852
+    },
+    "logic/m10-causal-reasoning/l03-mills-method-of-concomitant-variations": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 45,
+      "words": 806
+    },
+    "logic/m10-causal-reasoning/l04-controlled-comparisons-and-experiments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 17,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 2491,
+      "words": 901
+    },
+    "logic/m10-causal-reasoning/l05-confounding-variables-and-common-causes": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 14,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 98,
+      "words": 815
+    },
+    "logic/m11-formal-systems-and-their-limits/l01-syntax-versus-semantics": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 21,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 1042
+    },
+    "logic/m11-formal-systems-and-their-limits/l02-consistency-and-soundness-of-systems": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 20,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 36,
+      "words": 847
+    },
+    "logic/m11-formal-systems-and-their-limits/l03-completeness-of-logical-systems": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 21,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 33,
+      "words": 876
+    },
+    "logic/m11-formal-systems-and-their-limits/l04-outline-of-g-dels-incompleteness": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 9,
+        "date": "2026-12-14",
+        "proposed": 9,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 80,
+      "words": 824
+    },
+    "logic/m11-formal-systems-and-their-limits/l05-implications-of-logical-limits": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 35,
+      "words": 860
+    },
+    "logic/m12-evaluating-everyday-arguments/l01-reconstructing-real-world-arguments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 1017,
+      "words": 718
+    },
+    "logic/m12-evaluating-everyday-arguments/l02-mapping-argument-structure": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 56,
+      "words": 1065
+    },
+    "logic/m12-evaluating-everyday-arguments/l03-evaluating-public-policy-debates": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 31,
+      "words": 746
+    },
+    "logic/m12-evaluating-everyday-arguments/l04-spotting-fallacies-in-the-wild": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 28,
+      "words": 794
+    },
+    "logic/m12-evaluating-everyday-arguments/l05-constructing-rigorous-counterarguments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 18,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 30,
+      "words": 788
     }
   },
   "outline": {
@@ -448,5 +1097,15 @@
     "hand_reviewed": false,
     "model": "gemini:gemini-3.5-flash",
     "raw": "outline-raw-logic-20261210-074033.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

@@ -389,6 +389,408 @@
           "summary": "Learners will understand how to perform a complete ethical analysis of a complex, contemporary moral dilemma."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Ethics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-metaethics-meaning-and-moral-ontology",
+          "title": "Metaethics: Meaning and Moral Ontology",
+          "summary": "Learners will examine the metaphysical status of moral properties and the semantic functions of moral language.",
+          "lessons": [
+            {
+              "id": "l01-non-cognitivism-and-emotivism",
+              "title": "Non-Cognitivism and Emotivism",
+              "summary": "Learners will understand how non-cognitivists argue that moral utterances express non-truth-apt attitudes rather than factual propositions."
+            },
+            {
+              "id": "l02-moral-error-theory-and-nihilism",
+              "title": "Moral Error Theory and Nihilism",
+              "summary": "Learners will evaluate the argument that moral claims assert objective facts, but systematically fail because objective values do not exist."
+            },
+            {
+              "id": "l03-cornell-realism-and-moral-naturalism",
+              "title": "Cornell Realism and Moral Naturalism",
+              "summary": "Learners will explore the view that moral properties are irreducible natural properties that play genuine explanatory roles in the physical world."
+            },
+            {
+              "id": "l04-robust-non-naturalist-realism",
+              "title": "Robust Non-Naturalist Realism",
+              "summary": "Learners will assess the position that moral facts are sui generis, non-physical realities irreducible to any natural science."
+            },
+            {
+              "id": "l05-quasi-realism-and-expressivism",
+              "title": "Quasi-Realism and Expressivism",
+              "summary": "Learners will examine how modern expressivists attempt to explain the realistic surface features of moral discourse without invoking metaphysical realism."
+            }
+          ]
+        },
+        {
+          "id": "m02-moral-epistemology-and-methodology",
+          "title": "Moral Epistemology and Methodology",
+          "summary": "Learners will analyze how moral beliefs are justified and whether moral knowledge can withstand skeptical and evolutionary challenges.",
+          "lessons": [
+            {
+              "id": "l01-wide-reflective-equilibrium",
+              "title": "Wide Reflective Equilibrium",
+              "summary": "Learners will understand the coherentist method of bringing considered judgments, moral principles, and background theories into mutual alignment."
+            },
+            {
+              "id": "l02-evolutionary-debunking-arguments",
+              "title": "Evolutionary Debunking Arguments",
+              "summary": "Learners will evaluate whether the evolutionary origin of our moral intuitions undermines our confidence in their objective truth."
+            },
+            {
+              "id": "l03-moral-disagreement-and-conciliationism",
+              "title": "Moral Disagreement and Conciliationism",
+              "summary": "Learners will investigate whether encountering an epistemic peer with conflicting fundamental moral commitments requires reducing confidence in one's own view."
+            },
+            {
+              "id": "l04-epistemology-of-moral-testimony",
+              "title": "Epistemology of Moral Testimony",
+              "summary": "Learners will examine whether an agent can acquire genuine moral understanding simply by accepting the authoritative word of others."
+            },
+            {
+              "id": "l05-moral-perception-and-intuitionism",
+              "title": "Moral Perception and Intuitionism",
+              "summary": "Learners will explore contemporary arguments for direct, non-inferential perceptual awareness of moral properties in practical situations."
+            }
+          ]
+        },
+        {
+          "id": "m03-moral-psychology-and-human-agency",
+          "title": "Moral Psychology and Human Agency",
+          "summary": "Learners will investigate the internal mechanisms of moral motivation, practical reason, and the grounds of blameworthiness.",
+          "lessons": [
+            {
+              "id": "l01-internalism-and-externalism-about-reasons",
+              "title": "Internalism and Externalism About Reasons",
+              "summary": "Learners will distinguish between the claim that moral reasons necessarily motivate rational agents and the claim that reasons exist independent of desire."
+            },
+            {
+              "id": "l02-humean-theory-of-motivation",
+              "title": "The Humean Theory of Motivation",
+              "summary": "Learners will assess the thesis that cognitive beliefs alone cannot prompt action without an accompanying desire."
+            },
+            {
+              "id": "l03-akrasia-and-weakness-of-will",
+              "title": "Akrasia and Weakness of Will",
+              "summary": "Learners will analyze philosophical accounts of how an agent can act against their own better judgment."
+            },
+            {
+              "id": "l04-reactive-attitudes-and-moral-responsibility",
+              "title": "Reactive Attitudes and Moral Responsibility",
+              "summary": "Learners will understand Peter Strawson's argument that accountability is grounded in human interpersonal feelings rather than metaphysical determinism."
+            },
+            {
+              "id": "l05-moral-luck-and-evaluative-vulnerability",
+              "title": "Moral Luck and Evaluative Vulnerability",
+              "summary": "Learners will explore how factors outside an agent's control influence moral standing and challenge our basic notions of responsibility."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-normative-frameworks",
+          "title": "Advanced Normative Frameworks",
+          "summary": "Learners will scrutinize high-level structural debates that challenge standard systematic theories of obligation and value.",
+          "lessons": [
+            {
+              "id": "l01-moral-particularism-and-holism",
+              "title": "Moral Particularism and Holism",
+              "summary": "Learners will evaluate Jonathan Dancy's thesis that practical reasons are context-sensitive and cannot be captured by universal moral rules."
+            },
+            {
+              "id": "l02-aggregation-problem",
+              "title": "The Aggregation Problem",
+              "summary": "Learners will examine the debate over whether numbers ought to count when distributing aid or saving lives among non-fungible persons."
+            },
+            {
+              "id": "l03-agent-relative-and-agent-neutral-reasons",
+              "title": "Agent-Relative and Agent-Neutral Reasons",
+              "summary": "Learners will investigate whether reasons for action depend fundamentally on who is acting or hold equally for all rational observers."
+            },
+            {
+              "id": "l04-supererogation-and-moral-saints",
+              "title": "Supererogation and Moral Saints",
+              "summary": "Learners will analyze actions that go beyond the call of duty and evaluate Susan Wolf's critique of ethical perfectionism."
+            },
+            {
+              "id": "l05-exemplarist-moral-theory",
+              "title": "Exemplarist Moral Theory",
+              "summary": "Learners will explore how grounding ethical concepts in direct admiration of concrete moral exemplars differs from rule-based and consequentialist frameworks."
+            }
+          ]
+        },
+        {
+          "id": "m05-feminist-ethics-and-social-critique",
+          "title": "Feminist Ethics and Social Critique",
+          "summary": "Learners will examine relational, situated, and non-ideal approaches to ethical theory that counter traditional abstract universalism.",
+          "lessons": [
+            {
+              "id": "l01-ethics-of-care",
+              "title": "The Ethics of Care",
+              "summary": "Learners will explore the critique of rights-based impartiality and the defense of responsiveness, empathy, and relationship maintenance."
+            },
+            {
+              "id": "l02-relational-autonomy-and-situated-agency",
+              "title": "Relational Autonomy and Situated Agency",
+              "summary": "Learners will analyze how personal agency is constituted and constrained by social embeddedness rather than radical self-sufficiency."
+            },
+            {
+              "id": "l03-epistemic-injustice-in-moral-life",
+              "title": "Epistemic Injustice in Moral Life",
+              "summary": "Learners will understand Miranda Fricker's concepts of testimonial and hermeneutical injustice as distinctive wrongs in ethical communication."
+            },
+            {
+              "id": "l04-non-ideal-theory-and-structural-power",
+              "title": "Non-Ideal Theory and Structural Power",
+              "summary": "Learners will examine Charles Mills's critique that idealizing ethical assumptions obscure real-world racial and gender domination."
+            },
+            {
+              "id": "l05-oppression-and-collective-responsibility",
+              "title": "Oppression and Collective Responsibility",
+              "summary": "Learners will evaluate Iris Marion Young's social connection model of moral responsibility for widespread structural harms."
+            }
+          ]
+        },
+        {
+          "id": "m06-ethics-of-war-and-political-violence",
+          "title": "Ethics of War and Political Violence",
+          "summary": "Learners will investigate normative constraints governing state force, defensive violence, and post-conflict remediation.",
+          "lessons": [
+            {
+              "id": "l01-classical-just-war-tradition",
+              "title": "Classical Just War Tradition",
+              "summary": "Learners will assess standard criteria for legitimate recourse to armed conflict, focusing on authority, just cause, and necessity."
+            },
+            {
+              "id": "l02-proportionality-and-noncombatant-immunity",
+              "title": "Proportionality and Noncombatant Immunity",
+              "summary": "Learners will examine the theoretical foundations and battlefield complexities of discriminating between legitimate targets and civilians."
+            },
+            {
+              "id": "l03-revisionist-just-war-theory",
+              "title": "Revisionist Just War Theory",
+              "summary": "Learners will evaluate Jeff McMahan's philosophical challenge to the traditional doctrine of the moral equality of combatants."
+            },
+            {
+              "id": "l04-political-resistance-and-uncivil",
+              "title": "Political Resistance and Uncivil Disobedience",
+              "summary": "Learners will analyze moral arguments justifying unlawful, covert, or confrontational opposition against oppressive state authority."
+            },
+            {
+              "id": "l05-transitional-justice-and-reparations",
+              "title": "Transitional Justice and Reparations",
+              "summary": "Learners will explore normative principles guiding retributive versus restorative justice following state violence and historical atrocities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Ethics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-graduate-research-methods-in-ethics",
+          "title": "Graduate Research Methods in Ethics",
+          "summary": "This module equips learners with the professional skills required to conduct, write, and publish original philosophical research at the master's level.",
+          "lessons": [
+            {
+              "id": "l01-formulating-research-questions",
+              "title": "Formulating Research Questions",
+              "summary": "Learners will understand how to identify viable, significant, and narrowly scoped research questions that contribute to contemporary ethical debates."
+            },
+            {
+              "id": "l02-navigating-philosophical-literature",
+              "title": "Navigating Philosophical Literature",
+              "summary": "Learners will understand strategies for mapping current dialectics, tracking citation networks, and positioning a thesis within active scholarly conversations."
+            },
+            {
+              "id": "l03-structuring-extended-arguments",
+              "title": "Structuring Extended Arguments",
+              "summary": "Learners will understand the architecture of a master's thesis, including chapter organization, signposting, and sustaining a complex line of reasoning across fifty pages."
+            },
+            {
+              "id": "l04-interdisciplinary-engagement-methods",
+              "title": "Interdisciplinary Engagement Methods",
+              "summary": "Learners will understand how to responsibly integrate empirical findings from psychology, economics, or computer science into normative ethical argumentation."
+            },
+            {
+              "id": "l05-peer-review-and-conference-presentation",
+              "title": "Peer Review and Conference Presentation",
+              "summary": "Learners will understand the norms of blind peer review, how to write effective referee reports, and how to deliver a compelling twenty-minute conference paper."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-metaethics-current-debates",
+          "title": "Advanced Metaethics: Current Debates",
+          "summary": "This module explores the cutting edge of metaethical research, focusing on live debates in realism, expressivism, and epistemology from the last decade.",
+          "lessons": [
+            {
+              "id": "l01-metaphysical-quietism-and-normativity",
+              "title": "Metaphysical Quietism and Normativity",
+              "summary": "Learners will understand the quietist challenge to robust realism and the strategies realists use to defend the metaphysical innocence of normative facts."
+            },
+            {
+              "id": "l02-contemporary-expressivist-semantics",
+              "title": "Contemporary Expressivist Semantics",
+              "summary": "Learners will understand how modern expressivists solve the Frege-Geach problem using bilateralism, truth-ascriptions, or pragmatic enrichment."
+            },
+            {
+              "id": "l03-epistemology-of-moral-disagreement",
+              "title": "Epistemology of Moral Disagreement",
+              "summary": "Learners will understand conciliationist and steadfast responses to peer disagreement, and the implications for moral expertise and testimony."
+            },
+            {
+              "id": "l04-experimental-philosophy-and-intuitions",
+              "title": "Experimental Philosophy and Intuitions",
+              "summary": "Learners will understand the methods of experimental philosophy, the expertise defense, and the debate over whether demographic variation undermines armchair intuition."
+            },
+            {
+              "id": "l05-normative-naturalism-and-reduction",
+              "title": "Normative Naturalism and Reduction",
+              "summary": "Learners will understand the prospects for reducing normative properties to natural ones, focusing on analytic functionalism, synthetic naturalism, and the open question argument today."
+            }
+          ]
+        },
+        {
+          "id": "m03-professional-bioethics-and-clinical-ethics",
+          "title": "Professional Bioethics and Clinical Ethics",
+          "summary": "This module transitions from theoretical bioethics to the institutional practices, regulatory frameworks, and consultation skills defining the profession today.",
+          "lessons": [
+            {
+              "id": "l01-clinical-ethics-consultation-practice",
+              "title": "Clinical Ethics Consultation Practice",
+              "summary": "Learners will understand the CASE model, mediation techniques, and the consultant's role in resolving disputes between patients, families, and medical teams."
+            },
+            {
+              "id": "l02-research-ethics-and-irb-governance",
+              "title": "Research Ethics and IRB Governance",
+              "summary": "Learners will understand the regulatory structure of human subjects research, risk-benefit analysis, informed consent complexities, and the ethics of pragmatic trials."
+            },
+            {
+              "id": "l03-public-health-ethics-and-policy",
+              "title": "Public Health Ethics and Policy",
+              "summary": "Learners will understand the tension between collective welfare and individual liberty in pandemic response, vaccination mandates, and health resource allocation."
+            },
+            {
+              "id": "l04-reproductive-technologies-and-genetics",
+              "title": "Reproductive Technologies and Genetics",
+              "summary": "Learners will understand the ethical governance of IVF, germline editing, prenatal testing, and the commercialization of gametes and surrogacy."
+            },
+            {
+              "id": "l05-end-of-life-law-and-medical-futility",
+              "title": "End-of-Life Law and Medical Futility",
+              "summary": "Learners will understand the legal standards for determining death, the limits of surrogate decision-making, and institutional policies on potentially inappropriate treatment."
+            }
+          ]
+        },
+        {
+          "id": "m04-governance-and-ethics-of-artificial",
+          "title": "Governance and Ethics of Artificial Intelligence",
+          "summary": "This module addresses the structural, regulatory, and philosophical challenges of aligning advanced AI systems with human values and democratic oversight.",
+          "lessons": [
+            {
+              "id": "l01-alignment-theory-and-value-loading",
+              "title": "Alignment Theory and Value Loading",
+              "summary": "Learners will understand the technical approaches to AI alignment—inverse reinforcement learning, constitutional AI, and interpretability—and their philosophical assumptions about human values."
+            },
+            {
+              "id": "l02-algorithmic-accountability-and-transparency",
+              "title": "Algorithmic Accountability and Transparency",
+              "summary": "Learners will understand the legal frameworks for algorithmic auditing, the trade-offs between explainability and performance, and the limits of procedural fairness metrics."
+            },
+            {
+              "id": "l03-generative-ai-copyright-and-epistemic-trust",
+              "title": "Generative AI: Copyright and Epistemic Trust",
+              "summary": "Learners will understand the ethical disputes over training data consent, style mimicry, synthetic media detection, and the degradation of shared epistemic environments."
+            },
+            {
+              "id": "l04-autonomous-weapons-and-security-governance",
+              "title": "Autonomous Weapons and Security Governance",
+              "summary": "Learners will understand the debate over meaningful human control, the application of international humanitarian law to LAWS, and the prospects for arms control treaties."
+            },
+            {
+              "id": "l05-global-ai-governance-and-justice",
+              "title": "Global AI Governance and Justice",
+              "summary": "Learners will understand the geopolitics of compute access, data colonialism, the concentration of frontier model development, and proposals for international regulatory bodies."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-political-philosophy-legitimacy",
+          "title": "Advanced Political Philosophy: Legitimacy and Justice",
+          "summary": "This module investigates the foundations of political authority, the demands of global justice, and the methodology of non-ideal theory in deeply unjust worlds.",
+          "lessons": [
+            {
+              "id": "l01-political-legitimacy-and-authority",
+              "title": "Political Legitimacy and Authority",
+              "summary": "Learners will understand the distinction between legitimacy and authority, consent theories, associative obligations, and the anarchist challenge to state authority."
+            },
+            {
+              "id": "l02-global-justice-and-institutional-design",
+              "title": "Global Justice and Institutional Design",
+              "summary": "Learners will understand the debate between statists and cosmopolitans, the moral significance of borders, and proposals for global democratic institutions."
+            },
+            {
+              "id": "l03-democracy-epistocracy-and-competence",
+              "title": "Democracy, Epistocracy, and Competence",
+              "summary": "Learners will understand the instrumental and intrinsic defenses of democracy, the epistocratic alternative, and the problem of political competence in complex societies."
+            },
+            {
+              "id": "l04-historical-injustice-and-reparations",
+              "title": "Historical Injustice and Reparations",
+              "summary": "Learners will understand the counterfactual and harm-based approaches to reparations, the non-identity problem, and the politics of collective responsibility across generations."
+            },
+            {
+              "id": "l05-non-ideal-theory-and-feasibility-constraints",
+              "title": "Non-Ideal Theory and Feasibility Constraints",
+              "summary": "Learners will understand the fact-sensitivity of normative principles, the distinction between soft and hard feasibility, and the role of utopian thinking in political philosophy."
+            }
+          ]
+        },
+        {
+          "id": "m06-thesis-design-and-contemporary-literature",
+          "title": "Thesis Design and Contemporary Literature",
+          "summary": "This capstone module guides learners through the process of designing a master's thesis prospectus grounded in a specific subfield's current literature.",
+          "lessons": [
+            {
+              "id": "l01-mapping-the-contemporary-dialectic",
+              "title": "Mapping the Contemporary Dialectic",
+              "summary": "Learners will understand how to conduct a systematic literature review using citation analysis and journal alerts to locate the precise frontier of a chosen debate."
+            },
+            {
+              "id": "l02-identifying-a-research-gap",
+              "title": "Identifying a Research Gap",
+              "summary": "Learners will understand strategies for finding an original angle—such as applying a neglected framework, challenging a shared premise, or synthesizing isolated literatures."
+            },
+            {
+              "id": "l03-developing-a-prospectus-argument",
+              "title": "Developing a Prospectus Argument",
+              "summary": "Learners will understand the components of a successful prospectus: a motivating puzzle, a clear thesis statement, a chapter roadmap, and a feasibility assessment."
+            },
+            {
+              "id": "l04-methodological-self-consciousness",
+              "title": "Methodological Self-Consciousness",
+              "summary": "Learners will understand how to articulate and defend their methodological commitments—whether analytic, genealogical, phenomenological, or empirically informed."
+            },
+            {
+              "id": "l05-workshopping-the-thesis-proposal",
+              "title": "Workshopping the Thesis Proposal",
+              "summary": "Learners will understand the norms of the academic workshop, how to give and receive constructive criticism on early drafts, and how to revise a prospectus for committee approval."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

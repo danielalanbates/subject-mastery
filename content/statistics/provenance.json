@@ -1171,5 +1171,15 @@
       "by": "expert review (Claude), 2026-11-25",
       "changes": "60 lessons kept (12 modules, 4-6 each); 33 lessons retitled or new, all 60 summaries rewritten, all ids regenerated. Merged: inquiry cycle into populations/samples (m01); data displays into distribution shape (m02); F distribution/two-variance test folded into one-way analysis of variance (m09). Split: normal distribution into empirical rule + standard normal probabilities (m04); logistic regression out of model diagnostics (m09); permutation tests and bootstrap into two lessons (m10). Regrouped m08 (causation with influential points and extrapolation; slope inference with confidence and prediction intervals). Reordered m05 (logic of confidence intervals before specific intervals) and m06 (one-sample tests before errors and power). Accuracy fixes: p-value definition, random assignment in experiments, unbiasedness condition for sampling distributions, pooled versus unpooled standard error, Simpson's paradox reverses, Bradford Hill considerations, ANOVA acronym removed from titles, meta-analysis and hypergeometric added."
     }
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

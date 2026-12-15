@@ -4,7 +4,7 @@ Imagine standing beside a pot of thick soup heating on a stove. At the bottom, t
 
 In the previous lesson we examined the fiery, iron-rich core at the center of the Earth and how its swirling liquid outer zone generates our protective planetary magnetic field. That core also serves as the ultimate boiler for the globe. Deep down, primordial heat left over from the planet’s violent birth, combined with ongoing radioactive decay from elements such as uranium, thorium, and potassium-forty, creates immense thermal energy. A second, often overlooked source is the latent heat released as the liquid outer core slowly solidifies onto the growing inner core. Together these heat reservoirs keep the interior of the Earth hot enough to drive motion for billions of years.
 
-Heat must escape, and it does so in three stages. First, it conducts outward through the solid lithosphere that makes up the crust and the uppermost mantle. Conduction is a slow, molecule-to-molecule transfer, much like the way a metal spoon becomes warm when placed in hot tea. Once the heat reaches the deeper mantle, the dominant transport mechanism changes to convection. Here, hotter, less dense rock rises while cooler, denser rock sinks, setting up a slow but persistent circulation. Finally, at the planet’s surface, heat is radiated into the cold vacuum of space, much as a warm body loses heat to the surrounding air.
+Heat must escape, and it does so in stages as it travels outward toward space. Across the vast expanse of the mantle, the dominant transport mechanism is convection. Here, hotter, less dense rock rises while cooler, denser rock sinks, setting up a slow but persistent circulation. Once that rising heat reaches the outer shell, it conducts outward through the solid lithosphere of the uppermost mantle and crust. Conduction is a slow, molecule-to-molecule transfer, much like the way a metal spoon becomes warm when placed in hot tea. Finally, at the planet’s surface, heat is radiated into the cold vacuum of space, much as a warm body loses heat to the surrounding air.
 
 A common point of confusion is how solid rock can flow at all. Geologists remind us that under the immense pressures found hundreds of kilometers beneath the surface, and over spans of millions of years, solid rock behaves like a very thick, sluggish fluid. Think of cold asphalt slowly sagging under a parked truck, or children’s clay that stretches imperceptibly when pulled gently for a long time. In the mantle, the rock nearest the hot outer core warms, expands, and loses density. Over vast stretches of time, this material begins a slow, stately ascent toward the crust.
 
@@ -20,7 +20,7 @@ As we turn our attention from the grand movements of the planet’s interior to 
 
 ## Key ideas
 - Earth operates as a massive thermal engine powered by primordial heat, radioactive decay of uranium, thorium, and potassium-forty, and latent heat from core solidification.
-- Heat leaves the core by conduction through the lithosphere, moves by convection in the mantle, and finally radiates into space.
+- Heat moves through the mantle primarily by convection, conducts through the rigid lithosphere, and finally radiates into space.
 - Mantle convection consists of many cells with upwelling plumes and downwellings moving at rates of a few centimeters per year.
 - The primary forces that move tectonic plates are slab pull and ridge push, with convection providing the background flow.
 - Without this internal heat engine, Earth would be a geologically dead world.

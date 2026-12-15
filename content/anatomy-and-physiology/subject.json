@@ -389,6 +389,207 @@
           "summary": "Learners will understand fertilization, embryonic and fetal development, the changes of pregnancy, labor and lactation, and basic patterns of genetic inheritance."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Anatomy & Physiology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-neurophysiology-and-motor-control",
+          "title": "Advanced Neurophysiology and Motor Control",
+          "summary": "Learners will master the biophysical and circuit-level mechanisms governing synaptic modification, sensory signal processing, and high-level motor execution.",
+          "lessons": [
+            {
+              "id": "l01-synaptic-plasticity-and-long-term",
+              "title": "Synaptic Plasticity and Long-Term Potentiation",
+              "summary": "Learners will understand how repetitive high-frequency stimulation induces structural and functional changes in glutamate receptors to strengthen synaptic transmission during long-term potentiation."
+            },
+            {
+              "id": "l02-ascending-somatosensory-pathways",
+              "title": "Ascending Somatosensory Pathways and Nociception Processing",
+              "summary": "Learners will trace the distinct anatomical columns, neuronal orders, and central modulation mechanisms that distinguish fine touch perception from pain and thermal signaling."
+            },
+            {
+              "id": "l03-motor-cortex-architecture-and-corticospinal",
+              "title": "Motor Cortex Architecture and Corticospinal Tracts",
+              "summary": "Learners will examine the somatotopic organization of the primary motor cortex and the pathway of upper motor neurons down through the pyramids to lower motor pools."
+            },
+            {
+              "id": "l04-basal-ganglia-loops-and-movement-regulation",
+              "title": "Basal Ganglia Loops and Movement Regulation",
+              "summary": "Learners will dissect the direct and indirect pathways of the basal nuclei to comprehend how dopaminergic modulation facilitates intended movements while inhibiting competing motor programs."
+            },
+            {
+              "id": "l05-cerebellar-circuitry-and-motor-error",
+              "title": "Cerebellar Circuitry and Motor Error Correction",
+              "summary": "Learners will explore how Purkinje cells and granule cell networks process proprioceptive feedback to continuously compare intended movement with actual movement for motor learning."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-cardiovascular-and-hemodynamic",
+          "title": "Advanced Cardiovascular and Hemodynamic Physiology",
+          "summary": "Learners will analyze the cellular electrophysiology, capillary mechanics, dynamic vascular autoregulation, and exercise adaptations of the circulatory system.",
+          "lessons": [
+            {
+              "id": "l01-cardiac-action-potential-ion-kinetics",
+              "title": "Cardiac Action Potential Ion Kinetics",
+              "summary": "Learners will analyze how specific voltage-gated ion channels dictate the phase depolarization, plateau, and repolarization phases of nodal and ventricular cardiomyocyte action potentials."
+            },
+            {
+              "id": "l02-excitation-contraction-coupling-and-inotropy",
+              "title": "Excitation-Contraction Coupling and Inotropy Regulation",
+              "summary": "Learners will investigate calcium-induced calcium release from the sarcoplasmic reticulum and the biochemical cascades by which autonomic stimulation alters heart contractile force."
+            },
+            {
+              "id": "l03-microvascular-exchange-and-endothelial",
+              "title": "Microvascular Exchange and Endothelial Transport Dynamics",
+              "summary": "Learners will master Starling forces across capillary walls and evaluate how hydrostatic and colloid osmotic pressure gradients govern net transcapillary fluid flux."
+            },
+            {
+              "id": "l04-baroreceptor-reflex-kinetics-and-systemic",
+              "title": "Baroreceptor Reflex Kinetics and Systemic Resistance",
+              "summary": "Learners will detail the fast neural feedback loop between stretch receptors in the carotid sinus and medullary centers to regulate peripheral arterial constriction and cardiac output."
+            },
+            {
+              "id": "l05-cardiovascular-adaptations-to-chronic",
+              "title": "Cardiovascular Adaptations to Chronic Exercise Stress",
+              "summary": "Learners will evaluate physiological cardiac hypertrophy, expanded stroke volume, capillary density increases, and autonomic tone adjustments resulting from sustained physical training."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-renal-and-acid-base-physiology",
+          "title": "Advanced Renal and Acid-Base Physiology",
+          "summary": "Learners will evaluate the quantitative mechanics of nephron transport, renal clearance, countercurrent dynamics, and systemic acid-base homeostatic integration.",
+          "lessons": [
+            {
+              "id": "l01-glomerular-filtration-dynamics",
+              "title": "Glomerular Filtration Dynamics and Autoregulation",
+              "summary": "Learners will calculate net filtration pressure across the glomerular capillary barrier and explain how myogenic mechanisms and tubuloglomerular feedback maintain stable filtration rates."
+            },
+            {
+              "id": "l02-tubular-transport-mechanisms-and-epithelial",
+              "title": "Tubular Transport Mechanisms and Epithelial Ion Channels",
+              "summary": "Learners will map the cellular reabsorption and secretion pathways of sodium, potassium, and solute cotransporters across distinct nephron epithelial segments."
+            },
+            {
+              "id": "l03-countercurrent-multiplication-and-water",
+              "title": "Countercurrent Multiplication and Water Balance Control",
+              "summary": "Learners will dissect how the loop of Henle establishes an osmotic gradient in the renal medulla to enable antidiuretic hormone dependent water reabsorption."
+            },
+            {
+              "id": "l04-renal-handling-of-bicarbonate-and-hydrogen",
+              "title": "Renal Handling of Bicarbonate and Hydrogen Ions",
+              "summary": "Learners will examine cellular proton secretion, bicarbonate reabsorption, and titratable acid generation that maintain baseline arterial blood plasma pH."
+            },
+            {
+              "id": "l05-integrated-systemic-compensation-for-acid",
+              "title": "Integrated Systemic Compensation for Acid-Base Disorders",
+              "summary": "Learners will analyze how respiratory compensation and renal buffering dynamically interact during metabolic and respiratory acidosis or alkalosis."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-respiratory-and-environmental",
+          "title": "Advanced Respiratory and Environmental Physiology",
+          "summary": "Learners will master biophysical pulmonary mechanics, gas exchange kinetics, brainstem respiratory rhythm generation, and systemic adaptations to extreme environments.",
+          "lessons": [
+            {
+              "id": "l01-pulmonary-mechanics-and-surfactant-surface",
+              "title": "Pulmonary Mechanics and Surfactant Surface Tension",
+              "summary": "Learners will analyze dynamic lung compliance, airway resistance variations, and the role of pulmonary surfactant in stabilizing alveolar surface tension."
+            },
+            {
+              "id": "l02-ventilation-perfusion-matching-and-alveolar",
+              "title": "Ventilation-Perfusion Matching and Alveolar Gas Exchange",
+              "summary": "Learners will evaluate how local hypoxic pulmonary vasoconstriction matches regional alveolar ventilation to blood flow for maximal arterial oxygenation."
+            },
+            {
+              "id": "l03-neural-control-networks-of-rhythmogenesis",
+              "title": "Neural Control Networks of Rhythmogenesis and Breathing",
+              "summary": "Learners will trace the medullary pre-Botzinger complex circuits and chemoreceptor inputs that generate autonomous breathing rhythms and regulate minute ventilation."
+            },
+            {
+              "id": "l04-oxygen-transport-kinetics-and-hemoglobin",
+              "title": "Oxygen Transport Kinetics and Hemoglobin Allostery",
+              "summary": "Learners will examine the oxygen-hemoglobin dissociation curve and quantify how pH, carbon dioxide, temperature, and organic phosphates shift oxygen unloading."
+            },
+            {
+              "id": "l05-respiratory-adaptations-to-high-altitude",
+              "title": "Respiratory Adaptations to High Altitude and Hypoxia",
+              "summary": "Learners will assess how hypobaric hypoxia triggers ventilatory responses, erythropoietin production, shift in hemoglobin affinity, and structural microvascular remodeling."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-endocrine-and-metabolic-physiology",
+          "title": "Advanced Endocrine and Metabolic Physiology",
+          "summary": "Learners will explore receptor signaling cascades, neuroendocrine axis integration, pancreatic islet cross-talk, and systemic energy balance regulation.",
+          "lessons": [
+            {
+              "id": "l01-hormone-receptor-interaction-kinetics",
+              "title": "Hormone-Receptor Interaction Kinetics and Second Messengers",
+              "summary": "Learners will compare G-protein coupled receptor pathways, receptor tyrosine kinases, and intracellular steroid receptors in driving downstream cellular physiological responses."
+            },
+            {
+              "id": "l02-hypothalamic-pituitary-axis-dynamics",
+              "title": "Hypothalamic Pituitary Axis Dynamics and Pulsatile Secretion",
+              "summary": "Learners will examine how neurosecretory neurons release tropic factors in pulses to drive downstream thyroid, adrenal, and gonadal hormone feedback loops."
+            },
+            {
+              "id": "l03-endocrine-regulation-of-calcium",
+              "title": "Endocrine Regulation of Calcium and Phosphate Homeostasis",
+              "summary": "Learners will trace how parathyroid hormone, calcitriol, and calcitonin coordinate bone resorption, intestinal absorption, and renal excretion of essential minerals."
+            },
+            {
+              "id": "l04-pancreatic-islet-signaling-and-glucose-fuel",
+              "title": "Pancreatic Islet Signaling and Glucose Fuel Selection",
+              "summary": "Learners will analyze how insulin and glucagon ratios regulate hepatic glucose output, muscle glycogen storage, and adipocyte lipolysis during feeding and fasting states."
+            },
+            {
+              "id": "l05-neuroendocrine-control-of-energy-expenditure",
+              "title": "Neuroendocrine Control of Energy Expenditure and Appetite",
+              "summary": "Learners will evaluate arcuate nucleus neuronal populations that integrate peripheral leptin, ghrelin, and gut peptide signals to adjust metabolic rate and feeding behavior."
+            }
+          ]
+        },
+        {
+          "id": "m06-integrated-pathophysiology-and-environmental",
+          "title": "Integrated Pathophysiology and Environmental Stress",
+          "summary": "Learners will synthesize systemic physiological responses during severe pathological states, systemic inflammatory cascades, and extreme thermal environmental challenges.",
+          "lessons": [
+            {
+              "id": "l01-cellular-injury-responses-and-ischemic",
+              "title": "Cellular Injury Responses and Ischemic Reperfusion Cascades",
+              "summary": "Learners will examine how cellular adenosine triphosphate depletion, ion pump failure, reactive oxygen species generation, and mitochondrial membrane damage trigger cell necrosis or apoptosis."
+            },
+            {
+              "id": "l02-pathophysiology-of-inflammatory-mediators",
+              "title": "Pathophysiology of Inflammatory Mediators and Septic Shock",
+              "summary": "Learners will analyze how systemic cytokine release induces endothelial hyperpermeability, widespread vasodilation, microvascular thrombosis, and severe tissue hypoperfusion."
+            },
+            {
+              "id": "l03-integrated-hemodynamic-failure",
+              "title": "Integrated Hemodynamic Failure and Cardiogenic Shock Dynamics",
+              "summary": "Learners will trace the decompensatory mechanisms that occur when severe pump failure triggers sympathetic overactivation, fluid retention, and progressive systemic tissue hypoxia."
+            },
+            {
+              "id": "l04-pathophysiological-mechanisms-of-metabolic",
+              "title": "Pathophysiological Mechanisms of Metabolic Syndrome and Insulin Resistance",
+              "summary": "Learners will evaluate how ectopic lipid accumulation and chronic low-grade inflammation impair insulin signaling cascades, leading to vascular dysfunction and dyslipidemia."
+            },
+            {
+              "id": "l05-systemic-physiology-of-thermal-stress",
+              "title": "Systemic Physiology of Thermal Stress and Thermoregulation",
+              "summary": "Learners will analyze hypothalamic temperature set-point adjustments, cutaneous vasodilation, sweating mechanics, and shivering responses during hyperthermia and hypothermia."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -389,6 +389,408 @@
           "summary": "Integrate scientific, economic, and social perspectives to propose holistic environmental solutions."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Environmental Science at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-quantitative-ecology",
+          "title": "Advanced Quantitative Ecology",
+          "summary": "Learners master mathematical modeling, advanced spatial analysis, and dynamic programming tools used to project ecological trends and population fates.",
+          "lessons": [
+            {
+              "id": "l01-stochastic-population-modeling",
+              "title": "Stochastic Population Modeling",
+              "summary": "Learners will understand how demographic and environmental stochasticity alter extinction risks in small populations compared to deterministic models."
+            },
+            {
+              "id": "l02-metapopulation-dynamics-and-patch-occupancy",
+              "title": "Metapopulation Dynamics and Patch Occupancy",
+              "summary": "Learners will understand how colonization and local extinction rates determine species persistence across fragmented landscape networks."
+            },
+            {
+              "id": "l03-multivariate-community-ordination",
+              "title": "Multivariate Community Ordination",
+              "summary": "Learners will understand how gradient analysis techniques like PCA and NMDS reveal underlying environmental drivers of species distributions."
+            },
+            {
+              "id": "l04-isotope-ecology-tracers",
+              "title": "Isotope Ecology Tracers",
+              "summary": "Learners will understand how stable isotope ratios trace trophic relationships, animal migrations, and historical nutrient sources in ecosystems."
+            },
+            {
+              "id": "l05-global-biome-shifts-and-dynamic-vegetation",
+              "title": "Global Biome Shifts and Dynamic Vegetation",
+              "summary": "Learners will understand how dynamic global vegetation models simulate climate-driven biome boundary migrations over coming decades."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-biogeochemistry-and-isotope-tracers",
+          "title": "Advanced Biogeochemistry and Isotope Tracers",
+          "summary": "Learners explore the chemical transformations, isotopic signatures, and molecular-level tracking methods that reveal Earth system processes.",
+          "lessons": [
+            {
+              "id": "l01-stable-isotope-fractionation-mechanics",
+              "title": "Stable Isotope Fractionation Mechanics",
+              "summary": "Learners will understand how kinetic and equilibrium fractionation processes alter isotopic ratios during chemical and biological transformations."
+            },
+            {
+              "id": "l02-microbial-metagenomics-in-biogeochemical",
+              "title": "Microbial Metagenomics in Biogeochemical Cycling",
+              "summary": "Learners will understand how high-throughput sequencing reveals the functional diversity of microbial communities driving elemental fluxes."
+            },
+            {
+              "id": "l03-marine-carbon-pumps-and-ocean-acidification",
+              "title": "Marine Carbon Pumps and Ocean Acidification Chemistry",
+              "summary": "Learners will understand the chemical equilibria governing carbonate dissolution and the biological sequestration of carbon in the deep ocean."
+            },
+            {
+              "id": "l04-trace-gas-flux-measurements",
+              "title": "Trace Gas Flux Measurements",
+              "summary": "Learners will understand eddy covariance and chamber methods used to quantify ecosystem-scale fluxes of greenhouse gases."
+            },
+            {
+              "id": "l05-redox-geochemistry-in-wetlands-and-soils",
+              "title": "Redox Geochemistry in Wetlands and Soils",
+              "summary": "Learners will understand sequential electron acceptor utilization and its control on nutrient availability and pollutant immobilization."
+            }
+          ]
+        },
+        {
+          "id": "m03-environmental-toxicology-and-risk-assessment",
+          "title": "Environmental Toxicology and Risk Assessment",
+          "summary": "Learners investigate the transport, transformation, and toxicological impacts of chemical stressors on living organisms and ecosystems.",
+          "lessons": [
+            {
+              "id": "l01-mechanisms-of-cellular-toxicity",
+              "title": "Mechanisms of Cellular Toxicity",
+              "summary": "Learners will understand how xenobiotic compounds disrupt enzymatic pathways, membrane transport, and cellular respiration."
+            },
+            {
+              "id": "l02-endocrine-disrupting-chemicals",
+              "title": "Endocrine Disrupting Chemicals",
+              "summary": "Learners will understand how low-dose hormone mimics alter reproductive and developmental pathways in wildlife and human populations."
+            },
+            {
+              "id": "l03-quantitative-human-health-risk-assessment",
+              "title": "Quantitative Human Health Risk Assessment",
+              "summary": "Learners will understand the four-step paradigm of hazard identification, exposure assessment, dose-response modeling, and risk characterization."
+            },
+            {
+              "id": "l04-ecological-risk-assessment-paradigms",
+              "title": "Ecological Risk Assessment Paradigms",
+              "summary": "Learners will understand how species sensitivity distributions and aquatic microcosm tests evaluate multi-trophic risks from chemical releases."
+            },
+            {
+              "id": "l05-emerging-contaminants-in-aquatic-systems",
+              "title": "Emerging Contaminants in Aquatic Systems",
+              "summary": "Learners will understand the persistence, transport, and biological effects of pharmaceuticals, perfluoroalkyl substances, and microplastics."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-climate-dynamics-and-modeling",
+          "title": "Advanced Climate Dynamics and Modeling",
+          "summary": "Learners analyze the physical mechanics of the climate system, general circulation models, and the attribution of modern climate change.",
+          "lessons": [
+            {
+              "id": "l01-general-circulation-and-heat-transport",
+              "title": "General Circulation and Heat Transport",
+              "summary": "Learners will understand how atmospheric convection and ocean currents redistribute thermal energy across latitudinal gradients."
+            },
+            {
+              "id": "l02-cloud-feedbacks-and-radiative-forcing",
+              "title": "Cloud Feedbacks and Radiative Forcing",
+              "summary": "Learners will understand the dual albedo and greenhouse effects of various cloud types and why they remain key uncertainties in climate models."
+            },
+            {
+              "id": "l03-ocean-circulation-and-thermohaline-stability",
+              "title": "Ocean Circulation and Thermohaline Stability",
+              "summary": "Learners will understand the drivers of deep water formation and the risk of tipping points in global ocean conveyor belt circulation."
+            },
+            {
+              "id": "l04-climate-model-validation-and-hindcasting",
+              "title": "Climate Model Validation and Hindcasting",
+              "summary": "Learners will understand how climate scientists test global climate models against historical observations and paleoclimatic proxies."
+            },
+            {
+              "id": "l05-detection-and-attribution-science",
+              "title": "Detection and Attribution Science",
+              "summary": "Learners will understand statistical fingerprinting techniques used to isolate anthropogenic forcing signals from natural climate variability."
+            }
+          ]
+        },
+        {
+          "id": "m05-environmental-law-and-institutional-design",
+          "title": "Environmental Law and Institutional Design",
+          "summary": "Learners examine statutory frameworks, international conventions, and institutional structures governing environmental management.",
+          "lessons": [
+            {
+              "id": "l01-statutory-interpretation-in-environmental",
+              "title": "Statutory Interpretation in Environmental Law",
+              "summary": "Learners will understand how landmark legislative acts and judicial review shape regulatory enforcement and administrative agency authority."
+            },
+            {
+              "id": "l02-property-rights-and-the-takings-clause",
+              "title": "Property Rights and the Takings Clause",
+              "summary": "Learners will understand the legal tensions between private land use rights and government regulation for environmental protection."
+            },
+            {
+              "id": "l03-international-environmental-law",
+              "title": "International Environmental Law and Compliance",
+              "summary": "Learners will understand how treaty negotiation, sovereignty principles, and enforcement mechanisms operate in global environmental agreements."
+            },
+            {
+              "id": "l04-polycentric-governance-and-commons",
+              "title": "Polycentric Governance and Commons Management",
+              "summary": "Learners will understand Elinor Ostrom's design principles for sustainable management of common-pool resources without centralized coercion."
+            },
+            {
+              "id": "l05-environmental-impact-assessment",
+              "title": "Environmental Impact Assessment Methodologies",
+              "summary": "Learners will understand the procedural steps, scoping processes, and cumulative impact analysis required by environmental policy legislation."
+            }
+          ]
+        },
+        {
+          "id": "m06-sustainability-transitions-and-systems",
+          "title": "Sustainability Transitions and Systems Design",
+          "summary": "Learners evaluate socio-technical transitions, circular economy models, and strategic interventions for large-scale sustainability transformation.",
+          "lessons": [
+            {
+              "id": "l01-socio-technical-transition-theory",
+              "title": "Socio-Technical Transition Theory",
+              "summary": "Learners will understand multi-level perspective frameworks describing how niches disrupt incumbent regimes in energy and food systems."
+            },
+            {
+              "id": "l02-industrial-ecology-and-material-flow",
+              "title": "Industrial Ecology and Material Flow Analysis",
+              "summary": "Learners will understand how economy-wide material flow accounting and industrial symbiosis minimize virgin resource extraction and waste."
+            },
+            {
+              "id": "l03-life-cycle-assessment-methodologies",
+              "title": "Life Cycle Assessment Methodologies",
+              "summary": "Learners will understand cradle-to-grave inventory analysis and impact assessment protocols for evaluating product sustainability."
+            },
+            {
+              "id": "l04-urban-metabolism-and-infrastructure-design",
+              "title": "Urban Metabolism and Infrastructure Design",
+              "summary": "Learners will understand how cities function as metabolic systems consuming resources and generating wastes through engineered networks."
+            },
+            {
+              "id": "l05-designing-for-resilience-and-transformative",
+              "title": "Designing for Resilience and Transformative Change",
+              "summary": "Learners will understand leverage points for systems intervention and how adaptive management fosters resilience in social-ecological systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Environmental Science at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-research-design-and-environmental-data",
+          "title": "Research Design and Environmental Data",
+          "summary": "Learners will understand how graduate-level environmental research is framed, designed, and judged for validity.",
+          "lessons": [
+            {
+              "id": "l01-framing-testable-environmental-questions",
+              "title": "Framing Testable Environmental Questions",
+              "summary": "Learners will understand how to turn a broad environmental concern into a focused, falsifiable research question."
+            },
+            {
+              "id": "l02-experimental-and-observational-study-design",
+              "title": "Experimental and Observational Study Design",
+              "summary": "Learners will understand how controlled experiments, natural experiments, and field surveys differ in the causal claims they support."
+            },
+            {
+              "id": "l03-sampling-strategies-and-measurement-error",
+              "title": "Sampling Strategies and Measurement Error",
+              "summary": "Learners will understand how sampling design, bias, and measurement uncertainty shape what environmental data can show."
+            },
+            {
+              "id": "l04-statistical-inference-and-model-selection",
+              "title": "Statistical Inference and Model Selection",
+              "summary": "Learners will understand how regression, hypothesis testing, and information criteria are used to draw and compare conclusions from messy data."
+            },
+            {
+              "id": "l05-reproducibility-and-research-ethics",
+              "title": "Reproducibility and Research Ethics",
+              "summary": "Learners will understand how open data, transparent methods, and ethical practice make environmental science credible."
+            }
+          ]
+        },
+        {
+          "id": "m02-geospatial-analysis-and-remote-sensing",
+          "title": "Geospatial Analysis and Remote Sensing",
+          "summary": "Learners will understand how spatial data and satellite observation are used to measure and map environmental change.",
+          "lessons": [
+            {
+              "id": "l01-principles-of-geographic-information-systems",
+              "title": "Principles of Geographic Information Systems",
+              "summary": "Learners will understand how GIS layers, projections, and spatial databases represent the environment."
+            },
+            {
+              "id": "l02-satellite-sensors-and-spectral-signatures",
+              "title": "Satellite Sensors and Spectral Signatures",
+              "summary": "Learners will understand how different sensors detect vegetation, water, and heat from orbit."
+            },
+            {
+              "id": "l03-land-cover-classification-and-change",
+              "title": "Land Cover Classification and Change Detection",
+              "summary": "Learners will understand how images are classified and compared across time to reveal deforestation, urban growth, and other change."
+            },
+            {
+              "id": "l04-spatial-statistics-and-autocorrelation",
+              "title": "Spatial Statistics and Autocorrelation",
+              "summary": "Learners will understand why nearby places resemble one another and how that affects spatial analysis."
+            },
+            {
+              "id": "l05-species-distribution-and-habitat-modeling",
+              "title": "Species Distribution and Habitat Modeling",
+              "summary": "Learners will understand how occurrence records and environmental layers are combined to predict where species can live."
+            }
+          ]
+        },
+        {
+          "id": "m03-ecosystem-science-and-conservation-biology",
+          "title": "Ecosystem Science and Conservation Biology",
+          "summary": "Learners will understand how ecosystem function and conservation theory guide the management of biodiversity.",
+          "lessons": [
+            {
+              "id": "l01-ecosystem-processes-and-productivity",
+              "title": "Ecosystem Processes and Productivity Measurement",
+              "summary": "Learners will understand how primary production, decomposition, and ecosystem metabolism are measured across scales."
+            },
+            {
+              "id": "l02-functional-diversity-and-ecosystem-stability",
+              "title": "Functional Diversity and Ecosystem Stability",
+              "summary": "Learners will understand how species traits and redundancy relate to the stability of ecosystem functions."
+            },
+            {
+              "id": "l03-conservation-genetics-and-small-populations",
+              "title": "Conservation Genetics and Small Populations",
+              "summary": "Learners will understand how inbreeding, drift, and effective population size affect extinction risk."
+            },
+            {
+              "id": "l04-systematic-conservation-planning",
+              "title": "Systematic Conservation Planning",
+              "summary": "Learners will understand how reserve networks are designed to protect biodiversity efficiently under budget limits."
+            },
+            {
+              "id": "l05-adaptive-management-under-uncertainty",
+              "title": "Adaptive Management Under Uncertainty",
+              "summary": "Learners will understand how managers learn from monitoring and adjust actions when outcomes are uncertain."
+            }
+          ]
+        },
+        {
+          "id": "m04-environmental-chemistry-and-contaminant-fate",
+          "title": "Environmental Chemistry and Contaminant Fate",
+          "summary": "Learners will understand how pollutants move, transform, and persist in air, water, soil, and organisms.",
+          "lessons": [
+            {
+              "id": "l01-partitioning-and-chemical-equilibrium",
+              "title": "Partitioning and Chemical Equilibrium in Environments",
+              "summary": "Learners will understand how contaminants distribute among air, water, soil, and biota based on their properties."
+            },
+            {
+              "id": "l02-atmospheric-chemistry-and-oxidant-cycles",
+              "title": "Atmospheric Chemistry and Oxidant Cycles",
+              "summary": "Learners will understand how radicals and photochemistry drive the formation and removal of atmospheric pollutants."
+            },
+            {
+              "id": "l03-aquatic-chemistry-and-contaminant-speciation",
+              "title": "Aquatic Chemistry and Contaminant Speciation",
+              "summary": "Learners will understand how pH, redox, and complexation control the mobility and toxicity of metals and other contaminants."
+            },
+            {
+              "id": "l04-persistent-organic-pollutants-and-transport",
+              "title": "Persistent Organic Pollutants and Transport",
+              "summary": "Learners will understand why some organic compounds travel globally and resist degradation."
+            },
+            {
+              "id": "l05-remediation-technologies-and-their-tradeoffs",
+              "title": "Remediation Technologies and Their Tradeoffs",
+              "summary": "Learners will understand how bioremediation, capping, and treatment methods compare in cost, effectiveness, and side effects."
+            }
+          ]
+        },
+        {
+          "id": "m05-climate-mitigation-and-energy-systems",
+          "title": "Climate Mitigation and Energy Systems Analysis",
+          "summary": "Learners will understand how energy systems and emissions pathways are analyzed, with the costs and benefits of each option.",
+          "lessons": [
+            {
+              "id": "l01-integrated-assessment-models-explained",
+              "title": "Integrated Assessment Models Explained",
+              "summary": "Learners will understand how integrated assessment models link economy, energy, and climate and where their assumptions matter."
+            },
+            {
+              "id": "l02-emissions-scenarios-and-carbon-budgets",
+              "title": "Emissions Scenarios and Carbon Budgets",
+              "summary": "Learners will understand how scenarios and remaining carbon budgets relate emissions to warming levels, with dated projections."
+            },
+            {
+              "id": "l03-grid-integration-and-storage-challenges",
+              "title": "Grid Integration and Storage Challenges",
+              "summary": "Learners will understand the reliability, cost, and technical tradeoffs of integrating variable renewables with storage and firm power."
+            },
+            {
+              "id": "l04-carbon-pricing-design-and-outcomes",
+              "title": "Carbon Pricing Design and Outcomes",
+              "summary": "Learners will understand how carbon taxes and cap-and-trade systems work, and what evidence shows about their effects."
+            },
+            {
+              "id": "l05-land-sector-mitigation-and-offsets",
+              "title": "Land Sector Mitigation and Offsets",
+              "summary": "Learners will understand how forests and soils can store carbon and what challenges affect offset permanence and accounting."
+            }
+          ]
+        },
+        {
+          "id": "m06-environmental-decision-analysis-and-policy",
+          "title": "Environmental Decision Analysis and Policy Practice",
+          "summary": "Learners will understand how scientific evidence is combined with values and stakeholder input to support environmental decisions.",
+          "lessons": [
+            {
+              "id": "l01-multi-criteria-decision-analysis-methods",
+              "title": "Multi-Criteria Decision Analysis Methods",
+              "summary": "Learners will understand how competing objectives are weighed explicitly when choosing among environmental options."
+            },
+            {
+              "id": "l02-valuing-ecosystem-services-economically",
+              "title": "Valuing Ecosystem Services Economically",
+              "summary": "Learners will understand how stated and revealed preference methods assign monetary value to nature, and their limits."
+            },
+            {
+              "id": "l03-risk-communication-and-public-perception",
+              "title": "Risk Communication and Public Perception",
+              "summary": "Learners will understand how people perceive environmental risk and how scientists can communicate uncertainty clearly."
+            },
+            {
+              "id": "l04-stakeholder-engagement-and-conflict",
+              "title": "Stakeholder Engagement and Conflict Resolution",
+              "summary": "Learners will understand how participatory processes and negotiation shape the legitimacy and durability of environmental decisions."
+            },
+            {
+              "id": "l05-science-advice-in-regulatory-policymaking",
+              "title": "Science Advice in Regulatory Policymaking",
+              "summary": "Learners will understand how scientific assessments enter rulemaking and what tensions arise between evidence and politics."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

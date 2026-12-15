@@ -399,6 +399,408 @@
           "summary": "Learners will understand a structured workflow for reading, parsing, and analyzing biblical passages independently."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Biblical Hebrew at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-verbal-syntax-and-weak-roots",
+          "title": "Advanced Verbal Syntax and Weak Roots",
+          "summary": "Learners will master the complex phonological shifts and syntactic functions of irregular verbal roots and rare stems.",
+          "lessons": [
+            {
+              "id": "l01-lamed-he-and-lamed-aleph-roots",
+              "title": "Lamed He and Lamed Aleph Roots",
+              "summary": "Understand the unique vowel contractions and consonant elisions that occur in verbs ending in He or Aleph."
+            },
+            {
+              "id": "l02-hollow-verbs-and-middle-weak-roots",
+              "title": "Hollow Verbs and Middle Weak Roots",
+              "summary": "Explore the behavior of Ayin-Waw and Ayin-Yod verbs where the middle radical disappears or functions as a vowel."
+            },
+            {
+              "id": "l03-guttural-roots-and-compensatory-lengthening",
+              "title": "Guttural Roots and Compensatory Lengthening",
+              "summary": "Analyze how guttural consonants reject the dagesh forte and force changes in preceding vowel length."
+            },
+            {
+              "id": "l04-stative-verbs-and-intransitive-meanings",
+              "title": "Stative Verbs and Intransitive Meanings",
+              "summary": "Distinguish between active and stative verbal patterns and their implications for subject-oriented states of being."
+            },
+            {
+              "id": "l05-rare-stems-and-intensive-variations",
+              "title": "Rare Stems and Intensive Variations",
+              "summary": "Identify infrequent verbal stems like the Polel, Polal, and Hishtaphel found in poetic and late texts."
+            }
+          ]
+        },
+        {
+          "id": "m02-hebrew-poetic-structure-and-style",
+          "title": "Hebrew Poetic Structure and Style",
+          "summary": "Learners will analyze the formal characteristics and rhetorical devices that define Biblical Hebrew poetry.",
+          "lessons": [
+            {
+              "id": "l01-synonymous-and-antithetic-parallelism",
+              "title": "Synonymous and Antithetic Parallelism",
+              "summary": "Examine the foundational logic of the poetic line where thoughts are repeated or contrasted."
+            },
+            {
+              "id": "l02-synthetic-and-climactic-parallelism",
+              "title": "Synthetic and Climactic Parallelism",
+              "summary": "Understand how poetic verses build momentum through additive descriptions or stair-step repetitions."
+            },
+            {
+              "id": "l03-acrostics-and-formal-constraints",
+              "title": "Acrostics and Formal Constraints",
+              "summary": "Study the structural significance of alphabetic acrostics in the books of Lamentations and Psalms."
+            },
+            {
+              "id": "l04-metaphor-and-anthropomorphism-in-poetry",
+              "title": "Metaphor and Anthropomorphism in Poetry",
+              "summary": "Interpret the symbolic language used to describe the divine and the natural world in the Psalter."
+            },
+            {
+              "id": "l05-ellipsis-and-gapping-in-verse",
+              "title": "Ellipsis and Gapping in Verse",
+              "summary": "Learn to identify where poets omit verbs or nouns in the second colon of a parallel line."
+            }
+          ]
+        },
+        {
+          "id": "m03-textual-criticism-and-the-masorah",
+          "title": "Textual Criticism and the Masorah",
+          "summary": "Learners will understand the transmission history of the Hebrew Bible and the apparatus of the Masoretic Text.",
+          "lessons": [
+            {
+              "id": "l01-history-of-the-masoretic-text",
+              "title": "The History of the Masoretic Text",
+              "summary": "Trace the development of the Ben Asher tradition and the standardization of the Hebrew consonantal text."
+            },
+            {
+              "id": "l02-understanding-kethiv-and-qere",
+              "title": "Understanding Kethiv and Qere",
+              "summary": "Navigate the system of marginal notes where the written text differs from the traditional reading."
+            },
+            {
+              "id": "l03-dead-sea-scrolls-and-hebrew",
+              "title": "The Dead Sea Scrolls and Hebrew",
+              "summary": "Compare the linguistic features of the Qumran scrolls with the later Masoretic medieval manuscripts."
+            },
+            {
+              "id": "l04-septuagint-as-a-translation-witness",
+              "title": "The Septuagint as a Translation Witness",
+              "summary": "Evaluate how the ancient Greek translation provides evidence for alternative Hebrew Vorlagen."
+            },
+            {
+              "id": "l05-accents-and-cantillation-marks",
+              "title": "Accents and Cantillation Marks",
+              "summary": "Discover the role of the te-amim in defining syntactic boundaries and musical performance."
+            }
+          ]
+        },
+        {
+          "id": "m04-comparative-semitics-and-historical-hebrew",
+          "title": "Comparative Semitics and Historical Hebrew",
+          "summary": "Learners will situate Biblical Hebrew within its broader Ancient Near Eastern linguistic context.",
+          "lessons": [
+            {
+              "id": "l01-hebrew-and-the-northwest-semitic-family",
+              "title": "Hebrew and the Northwest Semitic Family",
+              "summary": "Compare Hebrew grammar and vocabulary with related languages like Ugaritic, Phoenician, and Moabite."
+            },
+            {
+              "id": "l02-archaic-biblical-hebrew-features",
+              "title": "Archaic Biblical Hebrew Features",
+              "summary": "Identify early linguistic markers found in the Song of the Sea and the Song of Deborah."
+            },
+            {
+              "id": "l03-late-biblical-hebrew-and-aramaic-influence",
+              "title": "Late Biblical Hebrew and Aramaic Influence",
+              "summary": "Trace the shifts in syntax and vocabulary that occurred during the Persian and Hellenistic periods."
+            },
+            {
+              "id": "l04-foreign-loanwords-in-the-hebrew-corpus",
+              "title": "Foreign Loanwords in the Hebrew Corpus",
+              "summary": "Identify vocabulary borrowed from Egyptian, Akkadian, and Persian throughout the biblical timeline."
+            },
+            {
+              "id": "l05-evolution-of-the-hebrew-script",
+              "title": "The Evolution of the Hebrew Script",
+              "summary": "Understand the transition from the Paleo-Hebrew script to the Aramaic square script used today."
+            }
+          ]
+        },
+        {
+          "id": "m05-discourse-analysis-and-complex-syntax",
+          "title": "Discourse Analysis and Complex Syntax",
+          "summary": "Learners will move beyond the clause level to understand how larger units of text are structured.",
+          "lessons": [
+            {
+              "id": "l01-macrosyntactic-signs-and-narrative",
+              "title": "Macrosyntactic Signs and Narrative Transitions",
+              "summary": "Analyze how particles like way-hi and hin-neh signal shifts in time, location, or focus."
+            },
+            {
+              "id": "l02-focus-and-emphasis-in-word-order",
+              "title": "Focus and Emphasis in Word Order",
+              "summary": "Explore the rhetorical impact of fronting nouns or using chiasm to highlight specific themes."
+            },
+            {
+              "id": "l03-conditional-and-hypothetical-clauses",
+              "title": "Conditional and Hypothetical Clauses",
+              "summary": "Master the construction of 'if-then' statements using the particles im and lu."
+            },
+            {
+              "id": "l04-modal-uses-of-the-imperfect",
+              "title": "Modal Uses of the Imperfect",
+              "summary": "Distinguish between the jussive, cohortative, and potential nuances of the imperfect verbal form."
+            },
+            {
+              "id": "l05-syntax-of-direct-and-indirect-speech",
+              "title": "Syntax of Direct and Indirect Speech",
+              "summary": "Understand how the Hebrew text introduces dialogue and frames the perspective of speakers."
+            }
+          ]
+        },
+        {
+          "id": "m06-genre-specific-exegesis-and-interpretation",
+          "title": "Genre Specific Exegesis and Interpretation",
+          "summary": "Learners will apply advanced grammatical skills to the interpretation of specific literary genres.",
+          "lessons": [
+            {
+              "id": "l01-legal-prose-and-covenantal-language",
+              "title": "Legal Prose and Covenantal Language",
+              "summary": "Analyze the technical vocabulary and conditional syntax found in the Torah's law codes."
+            },
+            {
+              "id": "l02-prophetic-oracles-and-divine-speech",
+              "title": "Prophetic Oracles and Divine Speech",
+              "summary": "Examine the linguistic characteristics of the prophetic messenger formula and oracular poetry."
+            },
+            {
+              "id": "l03-wisdom-literature-and-proverbial-syntax",
+              "title": "Wisdom Literature and Proverbial Syntax",
+              "summary": "Study the concise and observational language used in the books of Job, Proverbs, and Ecclesiastes."
+            },
+            {
+              "id": "l04-apocalyptic-hebrew-in-daniel-and-zechariah",
+              "title": "Apocalyptic Hebrew in Daniel and Zechariah",
+              "summary": "Identify the symbolic language and late grammatical features of post-exilic vision reports."
+            },
+            {
+              "id": "l05-integrating-grammar-into-theological",
+              "title": "Integrating Grammar into Theological Interpretation",
+              "summary": "Synthesize linguistic data to form responsible and nuanced interpretations of the biblical text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Biblical Hebrew at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-epigraphy-and-ancient-epigraphic-sources",
+          "title": "Epigraphy and Ancient Epigraphic Sources",
+          "summary": "This module explores the material history of the Hebrew language through early inscriptions, script evolution, and epigraphic methods.",
+          "lessons": [
+            {
+              "id": "l01-deciphering-the-gezer-calendar",
+              "title": "Deciphering the Gezer Calendar",
+              "summary": "The learner will understand the agricultural and paleographic significance of the Gezer Calendar inscription for early Hebrew dialectology."
+            },
+            {
+              "id": "l02-siloam-tunnel-inscription",
+              "title": "The Siloam Tunnel Inscription",
+              "summary": "The learner will analyze the orthographic features and historical context of the eighth-century BCE Siloam tunnel text."
+            },
+            {
+              "id": "l03-epigraphic-samaria-and-lachish-ostraca",
+              "title": "Epigraphic Samaria and Lachish Ostraca",
+              "summary": "The learner will examine administrative ostraca to trace cursive script developments and early orthographic practices."
+            },
+            {
+              "id": "l04-mesha-stele-and-moabite-parallels",
+              "title": "Mesha Stele and Moabite Parallels",
+              "summary": "The learner will compare Moabite epigraphy with contemporary Biblical Hebrew to map Northwest Semitic linguistic variations."
+            },
+            {
+              "id": "l05-paleographic-dating-methodologies",
+              "title": "Paleographic Dating Methodologies",
+              "summary": "The learner will evaluate how letter-form changes across centuries allow epigraphers to date ancient Hebrew manuscripts."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-semitic-comparative-linguistics",
+          "title": "Advanced Semitic Comparative Linguistics",
+          "summary": "This module investigates Proto-Semitic phonology and grammar to explain anomalies and developments within Biblical Hebrew.",
+          "lessons": [
+            {
+              "id": "l01-reconstructing-the-proto-semitic-phonology",
+              "title": "Reconstructing the Proto-Semitic Phonology",
+              "summary": "The learner will identify the original twenty-nine consonant phonemes of Proto-Semitic and their Hebrew shifts."
+            },
+            {
+              "id": "l02-ugaritic-parallels-to-hebrew-poetry",
+              "title": "Ugaritic Parallels to Hebrew Poetry",
+              "summary": "The learner will utilize Ugaritic mythological texts to illuminate rare Hebrew vocabulary and archaic poetic phrasing."
+            },
+            {
+              "id": "l03-akkadian-cognates-and-lexical-roots",
+              "title": "Akkadian Cognates and Lexical Roots",
+              "summary": "The learner will apply Akkadian philology to solve difficult hapax legomena and semantic shifts in Biblical Hebrew."
+            },
+            {
+              "id": "l04-phoenician-and-punic-inscriptional-grammar",
+              "title": "Phoenician and Punic Inscriptional Grammar",
+              "summary": "The learner will analyze Phoenician phonological and morphological traits to understand regional Canaanite linguistic bonds."
+            },
+            {
+              "id": "l05-comparative-verbal-stem-morphologies",
+              "title": "Comparative Verbal Stem Morphologies",
+              "summary": "The learner will trace the historical development of derived stems across the broader Semitic language family."
+            }
+          ]
+        },
+        {
+          "id": "m03-masoretic-tradition-and-textual-criticism",
+          "title": "Masoretic Tradition and Textual Criticism",
+          "summary": "This module analyzes the transmission history of the Hebrew Bible, comparing medieval manuscripts with ancient textual witnesses.",
+          "lessons": [
+            {
+              "id": "l01-tiberian-vocalization-and-accentuation",
+              "title": "Tiberian Vocalization and Accentuation Systems",
+              "summary": "The learner will examine the nuanced rules of Tiberian accentuation and cantillation marks in manuscript transmission."
+            },
+            {
+              "id": "l02-comparing-aleppo-and-leningrad-codices",
+              "title": "Comparing Aleppo and Leningrad Codices",
+              "summary": "The learner will evaluate textual variants and scribal traditions distinguishing the premier medieval Hebrew codices."
+            },
+            {
+              "id": "l03-septuagint-vorlage-and-retranslation",
+              "title": "Septuagint Vorlage and Retranslation",
+              "summary": "The learner will reconstruct ancient Hebrew parent texts by analyzing Greek translation techniques in the Septuagint."
+            },
+            {
+              "id": "l04-qumran-biblical-scrolls-and-orthography",
+              "title": "Qumran Biblical Scrolls and Orthography",
+              "summary": "The learner will investigate the fuller orthography and divergent readings found among the Dead Sea Scroll biblical manuscripts."
+            },
+            {
+              "id": "l05-eclectic-method-in-hebrew-textual-criticism",
+              "title": "Eclectic Method in Hebrew Textual Criticism",
+              "summary": "The learner will apply objective canons of textual criticism to adjudicate variants across ancient Hebrew witnesses."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-discourse-and-information-structure",
+          "title": "Advanced Discourse and Information Structure",
+          "summary": "This module explores macro-syntax, participant tracking, and information flow within extended biblical narratives and speeches.",
+          "lessons": [
+            {
+              "id": "l01-information-structure-and-core-fronting",
+              "title": "Information Structure and Core Fronting",
+              "summary": "The learner will analyze how syntactic fronting establishes topic, focus, and pragmatic prominence in Hebrew clauses."
+            },
+            {
+              "id": "l02-participant-tracking-in-narrative-discourse",
+              "title": "Participant Tracking in Narrative Discourse",
+              "summary": "The learner will evaluate how authors use zero-anaphora, pronouns, and full noun phrases to track characters across episodes."
+            },
+            {
+              "id": "l03-macrosyntactic-signposts-and-paragraph",
+              "title": "Macrosyntactic Signposts and Paragraph Boundaries",
+              "summary": "The learner will identify syntactic framing devices that signal macro-level transitions and structural breaks in texts."
+            },
+            {
+              "id": "l04-direct-speech-framing-and-quotative-frames",
+              "title": "Direct Speech Framing and Quotative Frames",
+              "summary": "The learner will dissect the syntax of direct and indirect discourse introducers and their rhetorical functions."
+            },
+            {
+              "id": "l05-rhetorical-symmetry-in-prophetic-oracles",
+              "title": "Rhetorical Symmetry in Prophetic Oracles",
+              "summary": "The learner will map out the structural markers governing balance and progression in high-register prophetic literature."
+            }
+          ]
+        },
+        {
+          "id": "m05-specialized-exegetical-methodologies",
+          "title": "Specialized Exegetical Methodologies",
+          "summary": "This module applies advanced linguistic and literary tools to genre-specific corpora within the Hebrew Bible.",
+          "lessons": [
+            {
+              "id": "l01-exegetical-syntax-of-legal-codes",
+              "title": "Exegetical Syntax of Legal Codes",
+              "summary": "The learner will parse conditional clauses, casuistic formulations, and deontic modalities in biblical legal literature."
+            },
+            {
+              "id": "l02-linguistic-features-of-wisdom-literature",
+              "title": "Linguistic Features of Wisdom Literature",
+              "summary": "The learner will analyze the compressed syntax, nominal style, and pedagogical imperatives characteristic of proverbs."
+            },
+            {
+              "id": "l03-apocalyptic-imagery-and-late-grammar",
+              "title": "Apocalyptic Imagery and Late Grammar",
+              "summary": "The learner will examine late biblical Hebrew syntax, Aramaic intrusion, and visionary language in apocalyptic texts."
+            },
+            {
+              "id": "l04-narrative-perspective-and-free-indirect",
+              "title": "Narrative Perspective and Free Indirect Style",
+              "summary": "The learner will identify shifts in narrative viewpoint and interior monologue disguised within third-person accounts."
+            },
+            {
+              "id": "l05-theological-lexicography-and-semantic-fields",
+              "title": "Theological Lexicography and Semantic Fields",
+              "summary": "The learner will conduct rigorous semantic domain studies to prevent illegitimate totality transfer in word analysis."
+            }
+          ]
+        },
+        {
+          "id": "m06-historical-development-of-biblical-hebrew",
+          "title": "Historical Development of Biblical Hebrew",
+          "summary": "This module traces the diachronic evolution of the language from Archaic poetry through Classical prose to Late biblical Hebrew.",
+          "lessons": [
+            {
+              "id": "l01-archaic-biblical-hebrew-linguistic-markers",
+              "title": "Archaic Biblical Hebrew Linguistic Markers",
+              "summary": "The learner will identify archaic morphological endings, rare pronouns, and unique vocabulary in early poetic songs."
+            },
+            {
+              "id": "l02-standard-biblical-hebrew-prose-norms",
+              "title": "Standard Biblical Hebrew Prose Norms",
+              "summary": "The learner will characterize the golden-age syntactic profile and verb-system dynamics of classical narrative prose."
+            },
+            {
+              "id": "l03-late-biblical-hebrew-and-persian-period",
+              "title": "Late Biblical Hebrew and Persian Period Shifts",
+              "summary": "The learner will recognize the growing influence of Aramaic, shift in verb preferences, and vocabulary changes in post-exilic texts."
+            },
+            {
+              "id": "l04-scribal-changes-and-second-temple",
+              "title": "Scribal Changes and Second Temple Developments",
+              "summary": "The learner will evaluate how scribes updated older texts with transitional linguistic forms during the Second Temple period."
+            },
+            {
+              "id": "l05-diachronic-methodologies-in-biblical-dating",
+              "title": "Diachronic Methodologies in Biblical Dating",
+              "summary": "The learner will assess the criteria and scholarly debates surrounding linguistic dating of biblical texts via computer-assisted profiling."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

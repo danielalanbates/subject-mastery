@@ -2,7 +2,7 @@
 
 Imagine a city council meeting where a resident stands up to protest a proposal to add a single bike lane to a busy downtown street. They argue that if the council approves this one lane, they will inevitably be forced to remove all street parking, then prohibit private vehicles entirely, and finally, the city will collapse into a state of total economic ruin. This is a classic example of a slippery slope argument. It takes a relatively small initial step and asserts, without sufficient evidence, that this step will lead to a disastrous chain of consequences.
 
-In our previous lesson, we looked at begging the question, where an argument fails because it assumes the truth of its conclusion in its premise. The slippery slope fallacy is different. It does not hide its conclusion in the premise. Instead, it relies on a faulty structure of prediction. It tries to persuade you that an unstoppable, cascading process has been set in motion. The logic rests on the assumption that once you move from point A to point B, you are on a greased slide that will carry you all the way to point Z, whether you want to go there or not.
+In our previous lesson, we looked at begging the question, where an argument fails because it assumes the truth of its conclusion in its premise. The slippery slope fallacy is different. It does not hide its conclusion in the premise. Instead, it relies on a faulty structure of prediction. It tries to persuade you that an unstoppable, cascading process has been set in motion. The logic rests on the assumption that once you take the first step, you are on a greased slide that will carry you all the way to the bottom, whether you want to go there or not.
 
 The core problem with a slippery slope argument is the lack of evidence for the chain reaction itself. To make a legitimate causal argument, you must demonstrate the mechanism that connects each link in the chain. You need to show why step one makes step two highly probable, and why step two makes step three inevitable. A slippery slope fallacy ignores these intermediate steps or simply asserts that they are unavoidable. It treats a possibility as a certainty, effectively scaring the listener into rejecting the first step by painting a vivid, catastrophic picture of the final outcome.
 
@@ -18,5 +18,5 @@ When you encounter these arguments, look for the gaps. Ask the speaker to explai
 
 - A slippery slope argument claims that a minor initial action will inevitably lead to a chain of catastrophic consequences without providing evidence for that progression.
 - The fallacy relies on the assumption that once a process starts, it is unstoppable, ignoring the possibility of safeguards or stopping points.
-- To distinguish a fallacy from a valid warning, look for the presence of logical, evidence-based mechanisms connecting each step in the causal chain.
+- To distinguish a fallacy from a legitimate warning, look for the presence of logical, evidence-based mechanisms connecting each step in the causal chain.
 - The most effective way to counter a slippery slope is to demand evidence for why each subsequent step in the predicted chain is necessary.

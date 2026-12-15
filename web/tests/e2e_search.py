@@ -356,7 +356,7 @@ def main():
     base = f'http://127.0.0.1:{srv.server_address[1]}/'
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
+            browser = p.chromium.launch(headless=True, args=['--mute-audio', '--disable-audio-output'])
             try:
                 for part in (desktop, phone, fallback, edges):
                     try:

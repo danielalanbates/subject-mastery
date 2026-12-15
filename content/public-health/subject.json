@@ -389,6 +389,408 @@
           "summary": "Learners will explore how data-driven decision-making will shape the next century of public health."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Public Health at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-epidemiological-methods",
+          "title": "Advanced Epidemiological Methods",
+          "summary": "Learners will master complex quantitative methods used to evaluate population health data and control for intricate statistical biases.",
+          "lessons": [
+            {
+              "id": "l01-multivariable-regression-in-health-analysis",
+              "title": "Multivariable Regression in Health Analysis",
+              "summary": "Learners will understand how multivariable regression models adjust simultaneously for multiple potential confounders in observational data."
+            },
+            {
+              "id": "l02-survival-analysis-and-time-to-event-data",
+              "title": "Survival Analysis and Time to Event Data",
+              "summary": "Learners will discover how survival analysis tracks patient cohorts over time to calculate hazard rates and event probabilities."
+            },
+            {
+              "id": "l03-propensity-score-matching-techniques",
+              "title": "Propensity Score Matching Techniques",
+              "summary": "Learners will grasp how propensity score matching mimics randomized controlled trials using observational treatment datasets."
+            },
+            {
+              "id": "l04-meta-analysis-and-systematic-reviews",
+              "title": "Meta Analysis and Systematic Reviews",
+              "summary": "Learners will explore how meta-analysis aggregates diverse research findings to synthesize overall effect sizes across studies."
+            },
+            {
+              "id": "l05-handling-missing-data-in-surveillance",
+              "title": "Handling Missing Data in Surveillance",
+              "summary": "Learners will evaluate statistical imputation methods used to address gaps and incomplete records in public health surveillance."
+            }
+          ]
+        },
+        {
+          "id": "m02-implementation-science-and-program",
+          "title": "Implementation Science and Program Evaluation",
+          "summary": "Learners will examine how evidence-based interventions are systematically integrated, monitored, and evaluated in real-world settings.",
+          "lessons": [
+            {
+              "id": "l01-designing-formative-program-evaluations",
+              "title": "Designing Formative Program Evaluations",
+              "summary": "Learners will understand how formative evaluations assess community needs and resource readiness before program rollout."
+            },
+            {
+              "id": "l02-process-evaluation-of-public-health",
+              "title": "Process Evaluation of Public Health Interventions",
+              "summary": "Learners will discover how process evaluations measure fidelity, dose, and reach during the implementation of health programs."
+            },
+            {
+              "id": "l03-impact-evaluation-and-counterfactuals",
+              "title": "Impact Evaluation and Counterfactuals",
+              "summary": "Learners will grasp how impact evaluations establish true causal attribution using experimental and quasi-experimental designs."
+            },
+            {
+              "id": "l04-translating-research-into-clinical-practice",
+              "title": "Translating Research into Clinical Practice",
+              "summary": "Learners will explore the frameworks and barriers involved in moving public health evidence into routine community practice."
+            },
+            {
+              "id": "l05-scaling-up-successful-public-health-programs",
+              "title": "Scaling Up Successful Public Health Programs",
+              "summary": "Learners will evaluate the organizational and financial strategies required to scale effective interventions across populations."
+            }
+          ]
+        },
+        {
+          "id": "m03-health-disparities-and-structural-inequities",
+          "title": "Health Disparities and Structural Inequities",
+          "summary": "Learners will analyze the deep systemic drivers of health inequities and evaluate structural interventions aimed at health equity.",
+          "lessons": [
+            {
+              "id": "l01-mechanisms-of-structural-racism-in-health",
+              "title": "Mechanisms of Structural Racism in Health",
+              "summary": "Learners will understand how institutional policies and historical segregation persistently drive racial health disparities."
+            },
+            {
+              "id": "l02-intersectionality-in-public-health-research",
+              "title": "Intersectionality in Public Health Research",
+              "summary": "Learners will discover how overlapping social identities compound vulnerability and shape unique health outcomes."
+            },
+            {
+              "id": "l03-geographic-information-systems-in-equity",
+              "title": "Geographic Information Systems in Equity Mapping",
+              "summary": "Learners will grasp how spatial analysis pinpoints neighborhood-level resource distribution and health inequities."
+            },
+            {
+              "id": "l04-reparative-policies-and-health-equity",
+              "title": "Reparative Policies and Health Equity",
+              "summary": "Learners will explore how macro-level economic and social policy changes can systematically reduce population health gaps."
+            },
+            {
+              "id": "l05-decolonizing-global-and-public-health",
+              "title": "Decolonizing Global and Public Health",
+              "summary": "Learners will evaluate critical perspectives on power dynamics, funding flows, and local autonomy in health research."
+            }
+          ]
+        },
+        {
+          "id": "m04-health-economics-and-resource-allocation",
+          "title": "Health Economics and Resource Allocation",
+          "summary": "Learners will apply economic principles to evaluate healthcare financing, priority setting, and efficient resource distribution.",
+          "lessons": [
+            {
+              "id": "l01-cost-effectiveness-vs-cost-utility-analysis",
+              "title": "Cost Effectiveness vs Cost Utility Analysis",
+              "summary": "Learners will understand how cost-utility analyses incorporate quality-adjusted life years into economic decision making."
+            },
+            {
+              "id": "l02-budget-impact-analysis-in-policy-decisions",
+              "title": "Budget Impact Analysis in Policy Decisions",
+              "summary": "Learners will discover how budget impact models assess the financial affordability of new interventions for healthcare systems."
+            },
+            {
+              "id": "l03-behavioral-economics-in-health-promotion",
+              "title": "Behavioral Economics in Health Promotion",
+              "summary": "Learners will grasp how choice architecture and cognitive biases are leveraged to encourage healthier population behaviors."
+            },
+            {
+              "id": "l04-pharmaceutical-pricing-and-market-failures",
+              "title": "Pharmaceutical Pricing and Market Failures",
+              "summary": "Learners will explore the economic forces driving drug development, pricing strategies, and access barriers globally."
+            },
+            {
+              "id": "l05-health-system-efficiency-and-waste-reduction",
+              "title": "Health System Efficiency and Waste Reduction",
+              "summary": "Learners will evaluate administrative and clinical inefficiencies that drain healthcare resources without improving outcomes."
+            }
+          ]
+        },
+        {
+          "id": "m05-public-health-law-bioethics-and-governance",
+          "title": "Public Health Law Bioethics and Governance",
+          "summary": "Learners will navigate the complex legal, ethical, and governance frameworks that balance collective protection with individual rights.",
+          "lessons": [
+            {
+              "id": "l01-police-powers-and-constitutional-health",
+              "title": "Police Powers and Constitutional Health Limits",
+              "summary": "Learners will understand the legal foundations of state police power and constitutional limits during public health crises."
+            },
+            {
+              "id": "l02-ethics-of-mandatory-public-health",
+              "title": "Ethics of Mandatory Public Health Interventions",
+              "summary": "Learners will discover the ethical trade-offs between population protection and individual autonomy in mandates."
+            },
+            {
+              "id": "l03-informed-consent-in-community-research",
+              "title": "Informed Consent in Community Research",
+              "summary": "Learners will grasp the complexities of obtaining valid consent for community-level trials and public health surveillance."
+            },
+            {
+              "id": "l04-data-privacy-and-public-health-surveillance",
+              "title": "Data Privacy and Public Health Surveillance",
+              "summary": "Learners will explore the tension between utilizing big data for outbreak tracking and protecting individual privacy rights."
+            },
+            {
+              "id": "l05-global-health-diplomacy-and-treaty",
+              "title": "Global Health Diplomacy and Treaty Frameworks",
+              "summary": "Learners will evaluate how international treaties and multilateral organizations govern cross-border health security."
+            }
+          ]
+        },
+        {
+          "id": "m06-capstone-synthesis-in-public-health-practice",
+          "title": "Capstone Synthesis in Public Health Practice",
+          "summary": "Learners will integrate cross-disciplinary knowledge to address complex, multi-faceted public health challenges in a culminating synthesis.",
+          "lessons": [
+            {
+              "id": "l01-synthesizing-complex-multi-source-evidence",
+              "title": "Synthesizing Complex Multi-Source Evidence",
+              "summary": "Learners will understand how to reconcile conflicting findings across epidemiological, economic, and social research domains."
+            },
+            {
+              "id": "l02-designing-comprehensive-community-health",
+              "title": "Designing Comprehensive Community Health Plans",
+              "summary": "Learners will discover how to synthesize community assessments into actionable, multi-sector strategic health plans."
+            },
+            {
+              "id": "l03-risk-communication-during-public-health",
+              "title": "Risk Communication During Public Health Crises",
+              "summary": "Learners will grasp how to deliver transparent, empathetic, and effective messaging under conditions of high scientific uncertainty."
+            },
+            {
+              "id": "l04-managing-political-pressures-in-public",
+              "title": "Managing Political Pressures in Public Health",
+              "summary": "Learners will explore strategies for maintaining scientific integrity when public health guidance faces political resistance."
+            },
+            {
+              "id": "l05-future-horizons-in-population-health-science",
+              "title": "Future Horizons in Population Health Science",
+              "summary": "Learners will evaluate emerging technological and environmental shifts that will define the future of public health practice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Public Health at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-biostatistics-for-public-health",
+          "title": "Biostatistics for Public Health",
+          "summary": "Learners will understand how biostatistical reasoning turns population data into cautious, interpretable conclusions.",
+          "lessons": [
+            {
+              "id": "l01-describing-distributions-and-variability",
+              "title": "Describing Distributions and Variability",
+              "summary": "Learners will understand how summaries of center and spread describe health data and where they can mislead."
+            },
+            {
+              "id": "l02-sampling-error-and-confidence-intervals",
+              "title": "Sampling Error and Confidence Intervals",
+              "summary": "Learners will understand how sample estimates carry uncertainty and what a confidence interval does and does not tell us."
+            },
+            {
+              "id": "l03-hypothesis-testing-and-p-values",
+              "title": "Hypothesis Testing and P Values",
+              "summary": "Learners will understand the logic of significance testing and why p values are often misread."
+            },
+            {
+              "id": "l04-statistical-power-and-sample-size",
+              "title": "Statistical Power and Sample Size",
+              "summary": "Learners will understand why underpowered studies give unreliable findings and how planners choose study size."
+            },
+            {
+              "id": "l05-choosing-tests-for-different-data",
+              "title": "Choosing Tests for Different Data",
+              "summary": "Learners will understand how the type and structure of data guide the choice of statistical method."
+            }
+          ]
+        },
+        {
+          "id": "m02-study-design-and-research-methods",
+          "title": "Study Design and Research Methods",
+          "summary": "Learners will understand how public health researchers design studies that answer questions credibly and ethically.",
+          "lessons": [
+            {
+              "id": "l01-framing-answerable-research-questions",
+              "title": "Framing Answerable Research Questions",
+              "summary": "Learners will understand how to turn a broad health concern into a focused, testable question."
+            },
+            {
+              "id": "l02-randomized-trials-in-population-settings",
+              "title": "Randomized Trials in Population Settings",
+              "summary": "Learners will understand how randomization supports causal claims and what trials can and cannot show."
+            },
+            {
+              "id": "l03-cluster-randomized-and-pragmatic-trials",
+              "title": "Cluster Randomized and Pragmatic Trials",
+              "summary": "Learners will understand how trials randomizing groups suit community interventions and their added complexity."
+            },
+            {
+              "id": "l04-natural-experiments-and-quasi-experimental",
+              "title": "Natural Experiments and Quasi Experimental Designs",
+              "summary": "Learners will understand how policy changes and other events can be used to estimate effects without randomization."
+            },
+            {
+              "id": "l05-qualitative-and-mixed-methods-research",
+              "title": "Qualitative and Mixed Methods Research",
+              "summary": "Learners will understand how interviews, focus groups and mixed designs add meaning that numbers alone miss."
+            }
+          ]
+        },
+        {
+          "id": "m03-behavioral-and-social-science-foundations",
+          "title": "Behavioral and Social Science Foundations",
+          "summary": "Learners will understand how theories of behavior and social context shape public health interventions.",
+          "lessons": [
+            {
+              "id": "l01-individual-models-of-health-behavior",
+              "title": "Individual Models of Health Behavior",
+              "summary": "Learners will understand how models such as the health belief model explain behavior and where they fall short."
+            },
+            {
+              "id": "l02-social-ecological-models-of-influence",
+              "title": "Social Ecological Models of Influence",
+              "summary": "Learners will understand how individual, community and policy layers jointly shape health behavior."
+            },
+            {
+              "id": "l03-social-networks-and-norms",
+              "title": "Social Networks and Norms",
+              "summary": "Learners will understand how peers and social norms spread or hinder healthy practices."
+            },
+            {
+              "id": "l04-designing-behavior-change-interventions",
+              "title": "Designing Behavior Change Interventions",
+              "summary": "Learners will understand how theory guides intervention components and how designers test them."
+            },
+            {
+              "id": "l05-stigma-and-health-communication-campaigns",
+              "title": "Stigma and Health Communication Campaigns",
+              "summary": "Learners will understand how stigma undermines health efforts and how campaigns can be framed respectfully and effectively."
+            }
+          ]
+        },
+        {
+          "id": "m04-environmental-and-occupational-health",
+          "title": "Environmental and Occupational Health Sciences",
+          "summary": "Learners will understand how researchers assess exposures and manage environmental risks to populations.",
+          "lessons": [
+            {
+              "id": "l01-exposure-assessment-and-biomonitoring",
+              "title": "Exposure Assessment and Biomonitoring",
+              "summary": "Learners will understand how exposures are measured and why measurement error matters."
+            },
+            {
+              "id": "l02-dose-response-and-toxicology-principles",
+              "title": "Dose Response and Toxicology Principles",
+              "summary": "Learners will understand how dose and timing relate to harm and how toxicology informs risk."
+            },
+            {
+              "id": "l03-human-health-risk-assessment-steps",
+              "title": "Human Health Risk Assessment Steps",
+              "summary": "Learners will understand the structured process regulators use to estimate risk and its uncertainties."
+            },
+            {
+              "id": "l04-climate-change-and-population-health",
+              "title": "Climate Change and Population Health",
+              "summary": "Learners will understand the pathways by which a changing climate affects health and who is most exposed."
+            },
+            {
+              "id": "l05-environmental-justice-and-regulation",
+              "title": "Environmental Justice and Regulation",
+              "summary": "Learners will understand how unequal exposure burdens arise and how regulatory tools address them."
+            }
+          ]
+        },
+        {
+          "id": "m05-health-policy-and-management",
+          "title": "Health Policy and Management",
+          "summary": "Learners will understand how health organizations are led and how policy is made, financed and judged.",
+          "lessons": [
+            {
+              "id": "l01-policy-process-and-agenda-setting",
+              "title": "The Policy Process and Agenda Setting",
+              "summary": "Learners will understand how problems become policy and how stakeholders influence outcomes."
+            },
+            {
+              "id": "l02-stakeholder-analysis-and-coalition-building",
+              "title": "Stakeholder Analysis and Coalition Building",
+              "summary": "Learners will understand how mapping interests helps advocates build workable support."
+            },
+            {
+              "id": "l03-public-health-agency-leadership",
+              "title": "Public Health Agency Leadership",
+              "summary": "Learners will understand the leadership skills and structures that sustain effective health departments."
+            },
+            {
+              "id": "l04-budgeting-and-financing-public-programs",
+              "title": "Budgeting and Financing Public Programs",
+              "summary": "Learners will understand how health programs are funded and how budgets shape what is possible."
+            },
+            {
+              "id": "l05-quality-improvement-and-performance",
+              "title": "Quality Improvement and Performance Measurement",
+              "summary": "Learners will understand how organizations use measures and improvement cycles to raise program performance."
+            }
+          ]
+        },
+        {
+          "id": "m06-applied-practice-and-professional-skills",
+          "title": "Applied Practice and Professional Skills",
+          "summary": "Learners will understand how graduate training translates into community-engaged, ethical professional practice.",
+          "lessons": [
+            {
+              "id": "l01-community-health-needs-assessment",
+              "title": "Community Health Needs Assessment",
+              "summary": "Learners will understand how communities and data together identify priority health needs."
+            },
+            {
+              "id": "l02-community-based-participatory-research",
+              "title": "Community Based Participatory Research",
+              "summary": "Learners will understand how partnering with communities changes research design, trust and ownership."
+            },
+            {
+              "id": "l03-grant-writing-and-program-planning",
+              "title": "Grant Writing and Program Planning",
+              "summary": "Learners will understand how logic models and clear aims turn ideas into fundable programs."
+            },
+            {
+              "id": "l04-data-visualization-for-public-audiences",
+              "title": "Data Visualization for Public Audiences",
+              "summary": "Learners will understand how charts can clarify or distort health evidence."
+            },
+            {
+              "id": "l05-cultural-humility-in-public-health-practice",
+              "title": "Cultural Humility in Public Health Practice",
+              "summary": "Learners will understand how self-reflection and respect for communities improve professional work."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -394,6 +394,408 @@
           "summary": "Learners will understand the primary threats to global biodiversity and the strategies used to conserve ecosystems."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Biology at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-molecular-genetics-and-epigenetics",
+          "title": "Advanced Molecular Genetics and Epigenetics",
+          "summary": "Learners will understand how structural chromatin modifications, non-coding RNAs, and repair mechanisms dynamically control gene expression and maintain genomic integrity.",
+          "lessons": [
+            {
+              "id": "l01-chromatin-remodeling-and-histone",
+              "title": "Chromatin Remodeling and Histone Modifications",
+              "summary": "Learners will understand how histone acetylation and methylation alter DNA accessibility to regulate transcription."
+            },
+            {
+              "id": "l02-mechanisms-of-complex-dna-repair-pathways",
+              "title": "Mechanisms of Complex DNA Repair Pathways",
+              "summary": "Learners will understand how cells identify and repair double-strand breaks and mismatched bases to preserve genomic stability."
+            },
+            {
+              "id": "l03-regulatory-functions-of-non-coding-rnas",
+              "title": "Regulatory Functions of Non-Coding RNAs",
+              "summary": "Learners will understand how microRNAs and long non-coding RNAs regulate gene expression post-transcriptionally."
+            },
+            {
+              "id": "l04-epigenetic-inheritance-and-dna-methylation",
+              "title": "Epigenetic Inheritance and DNA Methylation",
+              "summary": "Learners will understand how enzymatic DNA methylation establishes persistent phenotypic changes across cell divisions."
+            },
+            {
+              "id": "l05-targeted-genome-editing-using-crispr-systems",
+              "title": "Targeted Genome Editing using CRISPR Systems",
+              "summary": "Learners will understand how RNA-guided nucleases enable precise genomic modifications in living cells."
+            }
+          ]
+        },
+        {
+          "id": "m02-cellular-signal-transduction-and-cancer",
+          "title": "Cellular Signal Transduction and Cancer",
+          "summary": "Learners will understand how complex biochemical signaling cascades regulate cell fate and how their breakdown drives oncogenesis and metastasis.",
+          "lessons": [
+            {
+              "id": "l01-receptor-tyrosine-kinase-signaling-cascades",
+              "title": "Receptor Tyrosine Kinase Signaling Cascades",
+              "summary": "Learners will understand how ligand binding triggers autophosphorylation and activates downstream kinase networks."
+            },
+            {
+              "id": "l02-second-messenger-dynamics-and-signal",
+              "title": "Second Messenger Dynamics and Signal Amplification",
+              "summary": "Learners will understand how cyclic AMP and calcium ions rapidly amplify intracellular chemical signals."
+            },
+            {
+              "id": "l03-cell-cycle-checkpoints-and-dna-damage",
+              "title": "Cell Cycle Checkpoints and DNA Damage Response",
+              "summary": "Learners will understand how sensory kinases arrest cell division in response to structural DNA damage."
+            },
+            {
+              "id": "l04-molecular-mechanisms-of-oncogenes-and-tumor",
+              "title": "Molecular Mechanisms of Oncogenes and Tumor Suppressors",
+              "summary": "Learners will understand how gain-of-function and loss-of-function mutations disrupt normal cellular growth controls."
+            },
+            {
+              "id": "l05-tumorous-invasion-and-angiogenesis-pathways",
+              "title": "Tumorous Invasion and Angiogenesis Pathways",
+              "summary": "Learners will understand how malignant cells break down extracellular matrix and stimulate blood vessel growth."
+            }
+          ]
+        },
+        {
+          "id": "m03-developmental-biology-and-morphogenesis",
+          "title": "Developmental Biology and Morphogenesis",
+          "summary": "Learners will understand the molecular mechanisms by which single fertilized eggs pattern body axes, differentiate tissues, and build complex body plans.",
+          "lessons": [
+            {
+              "id": "l01-morphogen-gradients-and-cell-fate",
+              "title": "Morphogen Gradients and Cell Fate Determination",
+              "summary": "Learners will understand how spatial concentration gradients of signaling proteins assign distinct cell identities."
+            },
+            {
+              "id": "l02-genetic-control-of-body-axis-formation",
+              "title": "Genetic Control of Body Axis Formation",
+              "summary": "Learners will understand how maternal effect genes and homeotic gene clusters establish spatial segmentation."
+            },
+            {
+              "id": "l03-stem-cell-niche-and-pluripotency-networks",
+              "title": "Stem Cell Niche and Pluripotency Networks",
+              "summary": "Learners will understand how microenvironmental signals and transcription factor networks maintain cellular stemness."
+            },
+            {
+              "id": "l04-epithelial-to-mesenchymal-transition",
+              "title": "Epithelial to Mesenchymal Transition in Morphogenesis",
+              "summary": "Learners will understand how changes in cell adhesion and motility drive structural tissue rearrangements."
+            },
+            {
+              "id": "l05-evolutionary-developmental-biology-and-deep",
+              "title": "Evolutionary Developmental Biology and Deep Homology",
+              "summary": "Learners will understand how conserved genetic toolkits are redeployed to generate diverse anatomical structures."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-neurophysiology-and-synaptic",
+          "title": "Advanced Neurophysiology and Synaptic Plasticity",
+          "summary": "Learners will understand the biophysical and molecular mechanisms underlying neural signaling, synaptic strength modulation, and neurodegenerative decline.",
+          "lessons": [
+            {
+              "id": "l01-biophysics-of-ion-channel-kinetics",
+              "title": "Biophysics of Ion Channel Kinetics",
+              "summary": "Learners will understand how conformational changes in voltage-gated channels mediate action potential dynamics."
+            },
+            {
+              "id": "l02-neurotransmitter-exocytosis-and-synaptic",
+              "title": "Neurotransmitter Exocytosis and Synaptic Vesicle Dynamics",
+              "summary": "Learners will understand how calcium influx triggers SNARE protein assembly to release neurotransmitters."
+            },
+            {
+              "id": "l03-molecular-mechanisms-of-long-term",
+              "title": "Molecular Mechanisms of Long-Term Potentiation",
+              "summary": "Learners will understand how NMDA receptor activation and spine remodeling strengthen synaptic connections."
+            },
+            {
+              "id": "l04-neural-circuit-architecture-and-lateral",
+              "title": "Neural Circuit Architecture and Lateral Inhibition",
+              "summary": "Learners will understand how local inhibitory interneurons sharpen contrast and process complex sensory information."
+            },
+            {
+              "id": "l05-protein-misfolding-and-neurodegenerative",
+              "title": "Protein Misfolding and Neurodegenerative Disease Mechanisms",
+              "summary": "Learners will understand how toxic protein aggregation leads to synaptic failure and neuronal death."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-immunology-and-immunopathology",
+          "title": "Advanced Immunology and Immunopathology",
+          "summary": "Learners will understand the intricate molecular mechanisms governing antigen recognition, lymphocyte diversification, immune regulation, and immunopathology.",
+          "lessons": [
+            {
+              "id": "l01-pattern-recognition-receptors-and-innate",
+              "title": "Pattern Recognition Receptors and Innate Signaling",
+              "summary": "Learners will understand how innate receptors detect pathogen structures to trigger inflammatory signaling cascades."
+            },
+            {
+              "id": "l02-somatic-recombination-and-antigen-receptor",
+              "title": "Somatic Recombination and Antigen Receptor Diversity",
+              "summary": "Learners will understand how site-specific DNA rearrangements generate billions of unique immune receptor variants."
+            },
+            {
+              "id": "l03-major-histocompatibility-complex-and-antigen",
+              "title": "Major Histocompatibility Complex and Antigen Presentation",
+              "summary": "Learners will understand how intracellular and extracellular proteins are processed and displayed on cell surfaces."
+            },
+            {
+              "id": "l04-t-cell-activation-and-immune-checkpoints",
+              "title": "T Cell Activation and Immune Checkpoints",
+              "summary": "Learners will understand how costimulatory and inhibitory receptor signaling pathways fine-tune T cell responses."
+            },
+            {
+              "id": "l05-breakdown-of-self-tolerance-and-autoimmunity",
+              "title": "Breakdown of Self-Tolerance and Autoimmunity",
+              "summary": "Learners will understand how failure of central and peripheral tolerance mechanisms causes tissue-specific autoimmune disease."
+            }
+          ]
+        },
+        {
+          "id": "m06-molecular-evolution-and-comparative-genomics",
+          "title": "Molecular Evolution and Comparative Genomics",
+          "summary": "Learners will understand how evolutionary forces act on genes and genomes to shape sequence variation, gene families, and macroevolutionary trends.",
+          "lessons": [
+            {
+              "id": "l01-neutral-theory-and-molecular-clock-models",
+              "title": "Neutral Theory and Molecular Clock Models",
+              "summary": "Learners will understand how random genetic drift shapes nucleotide substitution rates across species over time."
+            },
+            {
+              "id": "l02-gene-duplication-and-novel-gene-evolution",
+              "title": "Gene Duplication and Novel Gene Evolution",
+              "summary": "Learners will understand how duplicated genes undergo neofunctionalization or subfunctionalization to create biochemical novelty."
+            },
+            {
+              "id": "l03-transposable-element-dynamics-and-genome",
+              "title": "Transposable Element Dynamics and Genome Architecture",
+              "summary": "Learners will understand how mobile genetic elements shape genomic structure, size, and regulation."
+            },
+            {
+              "id": "l04-phylogenomics-and-comparative-sequence",
+              "title": "Phylogenomics and Comparative Sequence Analysis",
+              "summary": "Learners will understand how whole-genome alignments resolve complex phylogenetic relationships across deep time."
+            },
+            {
+              "id": "l05-molecular-signatures-of-natural-selection",
+              "title": "Molecular Signatures of Natural Selection",
+              "summary": "Learners will understand how ratios of non-synonymous to synonymous substitutions reveal evolutionary pressure on proteins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Biology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-systems-biology-and-networks",
+          "title": "Advanced Systems Biology and Networks",
+          "summary": "Master the quantitative modeling of biological networks, cellular circuits, and high-throughput data integration.",
+          "lessons": [
+            {
+              "id": "l01-transcriptomics-and-high-throughput",
+              "title": "Transcriptomics and High Throughput Sequencing",
+              "summary": "Understand how RNA sequencing maps genome-wide gene expression patterns and uncovers transcriptional dynamics."
+            },
+            {
+              "id": "l02-proteomics-and-mass-spectrometry",
+              "title": "Proteomics and Mass Spectrometry",
+              "summary": "Learn how mass spectrometry identifies and quantifies complex protein mixtures and post-translational modifications."
+            },
+            {
+              "id": "l03-metabolomics-and-metabolic-flux-analysis",
+              "title": "Metabolomics and Metabolic Flux Analysis",
+              "summary": "Explore how metabolic profiling and tracer isotopes reveal cellular metabolic states and pathway activities."
+            },
+            {
+              "id": "l04-biological-network-topology-and-dynamics",
+              "title": "Biological Network Topology and Dynamics",
+              "summary": "Discover how graph theory and computational models describe the architecture and robustness of cellular networks."
+            },
+            {
+              "id": "l05-synthetic-biology-and-circuit-design",
+              "title": "Synthetic Biology and Circuit Design",
+              "summary": "Examine how engineering principles are used to construct novel genetic circuits and metabolic pathways in living cells."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-structural-biology-and-biophysics",
+          "title": "Advanced Structural Biology and Biophysics",
+          "summary": "Explore the physical forces, experimental techniques, and conformational dynamics that dictate macromolecular function.",
+          "lessons": [
+            {
+              "id": "l01-x-ray-crystallography-and-molecular",
+              "title": "X-ray Crystallography and Molecular Structure",
+              "summary": "Learn how diffraction patterns from crystallized macromolecules reveal atomic-resolution three-dimensional structures."
+            },
+            {
+              "id": "l02-cryo-electron-microscopy-revolution",
+              "title": "Cryo Electron Microscopy Revolution",
+              "summary": "Understand how freezing macromolecular complexes enables the visualization of massive cellular machinery in near-native states."
+            },
+            {
+              "id": "l03-nuclear-magnetic-resonance-spectroscopy",
+              "title": "Nuclear Magnetic Resonance Spectroscopy",
+              "summary": "Discover how magnetic properties of atomic nuclei provide insight into protein flexibility and dynamic interactions in solution."
+            },
+            {
+              "id": "l04-molecular-dynamics-simulations",
+              "title": "Molecular Dynamics Simulations",
+              "summary": "Examine how computational physics models the physical movements and conformational shifts of biomolecules over time."
+            },
+            {
+              "id": "l05-enzyme-kinetics-and-transition-state-theory",
+              "title": "Enzyme Kinetics and Transition State Theory",
+              "summary": "Explore the thermodynamic and kinetic principles governing how enzymes lower activation energy and accelerate reactions."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-neurobiology-and-cognition",
+          "title": "Advanced Neurobiology and Cognition",
+          "summary": "Investigate the cellular, circuit, and systems-level mechanisms underlying complex nervous system function.",
+          "lessons": [
+            {
+              "id": "l01-optogenetics-and-neural-circuit-mapping",
+              "title": "Optogenetics and Neural Circuit Mapping",
+              "summary": "Learn how light-gated ion channels allow researchers to control and map specific neuronal circuits in living animals."
+            },
+            {
+              "id": "l02-synaptic-integration-and-information",
+              "title": "Synaptic Integration and Information Processing",
+              "summary": "Understand how neurons summate thousands of excitatory and inhibitory inputs to generate action potential outputs."
+            },
+            {
+              "id": "l03-sensory-transduction-and-neural-coding",
+              "title": "Sensory Transduction and Neural Coding",
+              "summary": "Discover how physical stimuli are converted into electrical impulses and represented in neural firing patterns."
+            },
+            {
+              "id": "l04-circadian-rhythms-and-molecular-clocks",
+              "title": "Circadian Rhythms and Molecular Clocks",
+              "summary": "Examine the transcriptional-translational feedback loops that drive biological timekeeping across organisms."
+            },
+            {
+              "id": "l05-neurogenesis-and-brain-plasticity",
+              "title": "Neurogenesis and Brain Plasticity",
+              "summary": "Explore the cellular mechanisms of adult neurogenesis and structural remodeling underlying learning and memory."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-immunology-and-host-pathogens",
+          "title": "Advanced Immunology and Host Pathogens",
+          "summary": "Analyze the complex molecular interplay between sophisticated host defense systems and evolving microbial pathogens.",
+          "lessons": [
+            {
+              "id": "l01-cytokine-networks-and-immune-regulation",
+              "title": "Cytokine Networks and Immune Regulation",
+              "summary": "Understand how secreted signaling proteins orchestrate the inflammatory response and direct immune cell differentiation."
+            },
+            {
+              "id": "l02-mucosal-immunity-and-microbiome-interactions",
+              "title": "Mucosal Immunity and Microbiome Interactions",
+              "summary": "Learn how barrier surfaces maintain immune tolerance while protecting against foreign invaders and housing symbionts."
+            },
+            {
+              "id": "l03-viral-evasion-of-host-defenses",
+              "title": "Viral Evasion of Host Defenses",
+              "summary": "Discover the molecular tactics viruses use to subvert host innate immunity, antigen presentation, and apoptosis."
+            },
+            {
+              "id": "l04-bacterial-pathogenesis-and-virulence-factors",
+              "title": "Bacterial Pathogenesis and Virulence Factors",
+              "summary": "Examine how secretion systems, toxins, and surface proteins allow bacterial pathogens to colonize and damage hosts."
+            },
+            {
+              "id": "l05-tumor-immunology-and-immunotherapy",
+              "title": "Tumor Immunology and Immunotherapy",
+              "summary": "Explore how cancers evade immune surveillance and how modern immunotherapies re-engage the immune system against tumors."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-ecology-and-global-change",
+          "title": "Advanced Ecology and Global Change",
+          "summary": "Examine the impacts of anthropogenic pressures, biodiversity loss, and climate shifts on global ecological systems.",
+          "lessons": [
+            {
+              "id": "l01-global-biogeochemical-cycles-and-feedbacks",
+              "title": "Global Biogeochemical Cycles and Feedbacks",
+              "summary": "Understand the flux of carbon, nitrogen, and phosphorus through Earth systems and their links to global climate."
+            },
+            {
+              "id": "l02-community-assembly-and-invasion-biology",
+              "title": "Community Assembly and Invasion Biology",
+              "summary": "Learn the ecological rules governing species coexistence, niche occupation, and the spread of invasive species."
+            },
+            {
+              "id": "l03-macroecology-and-biodiversity-gradients",
+              "title": "Macroecology and Biodiversity Gradients",
+              "summary": "Discover the broad-scale patterns of species richness across geographic areas and evolutionary time."
+            },
+            {
+              "id": "l04-climate-change-impacts-on-ecosystem",
+              "title": "Climate Change Impacts on Ecosystem Resilience",
+              "summary": "Examine how warming temperatures and extreme weather alter ecosystem stability, trophic webs, and species survival."
+            },
+            {
+              "id": "l05-conservation-genetics-and-population",
+              "title": "Conservation Genetics and Population Viability",
+              "summary": "Explore how genetic drift, inbreeding depression, and effective population size dictate extinction risk in endangered groups."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-evolutionary-biology-and-speciation",
+          "title": "Advanced Evolutionary Biology and Speciation",
+          "summary": "Delve into the genetic, ecological, and macroevolutionary forces driving the diversification of life on Earth.",
+          "lessons": [
+            {
+              "id": "l01-genomics-of-speciation-and-adaptation",
+              "title": "Genomics of Speciation and Adaptation",
+              "summary": "Understand how genomic divergence and islands of speciation drive the formation of new reproductive barriers."
+            },
+            {
+              "id": "l02-macroevolution-and-the-fossil-record",
+              "title": "Macroevolution and the Fossil Record",
+              "summary": "Learn how morphological evolution, rates of speciation, and mass extinctions are read from the geological record."
+            },
+            {
+              "id": "l03-coevolutionary-dynamics-and-host-parasite",
+              "title": "Coevolutionary Dynamics and Host Parasite Arms Races",
+              "summary": "Discover how reciprocal selective pressures drive continuous adaptation and counter-adaptation between interacting species."
+            },
+            {
+              "id": "l04-evolution-of-sex-and-mating-systems",
+              "title": "Evolution of Sex and Mating Systems",
+              "summary": "Examine the evolutionary costs of sexual reproduction and the theories explaining diverse mating strategies."
+            },
+            {
+              "id": "l05-horizontal-gene-transfer-and-microbial",
+              "title": "Horizontal Gene Transfer and Microbial Evolution",
+              "summary": "Explore how non-genealogical transfer of genetic material reshapes bacterial and eukaryotic genomes."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

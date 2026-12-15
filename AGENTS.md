@@ -3,8 +3,9 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 Contact: help@batesai.org · https://batesai.org
 
-- Read docs/GOAL.md, docs/CONTRACT.md and docs/HANDOFF.md before changing behavior.
+- Read docs/GOAL.md, docs/CONTRACT.md and docs/HANDOFF.md before changing behavior. Working remotely (Muse or any agent without Daniel's Mac): read docs/MUSE.md.
 - GitHub is the permanent home of the source; Daniel also keeps a copy in his Google Drive Code folder. Do the actual work (clone, build, render, test) on a local disk outside any synced folder: Google Drive stalls file reads for minutes while it syncs, which hung builds and reviews on 2026-11-29/30. Push often, then mirror results (source tree, audio masters) to Drive. Set SM_BUILD, SM_AUDIO_ROOT, SM_CONTENT_DIR and SM_DIST_DIR for the workspace. Personal paths belong only in gitignored docs/LOCAL_PATHS.md.
+- Level paths (upper division, master's) stay `status: "planned"` until every lesson under them is written, reviewed and narrated (CONTRACT, "Levels").
 - Never change published lesson IDs; progress depends on them. Preserve both skip buttons, exact fractional knowledge-bar movement and ordered Study Plan playback.
 - New subjects remain planned until their lessons are complete, validated and reviewed. Record corrections in provenance. Preserve original text and its sources; never copy textbook prose.
 - Use free model tiers or an already-included subscription quota only (never a per-call charge). Antigravity calls in pipeline/llm.py stay locked (no tool permissions) and keep a quota floor. Do not send secrets or profile data to models. Keys come from environment variables or an ignored SM_SECRETS_FILE.

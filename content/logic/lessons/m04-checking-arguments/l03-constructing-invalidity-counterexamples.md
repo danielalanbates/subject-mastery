@@ -14,7 +14,7 @@ In this case, the premises are true—the person is happy—but the conclusion t
 
 Constructing counterexamples is a powerful tool because it forces you to slow down and visualize the variables involved. It prevents you from being swept away by the persuasive tone of an argument. Instead, you treat the argument as a machine. If you can jam the gears of that machine with a single, clear scenario, you have successfully exposed its structural failure. You are no longer just arguing about the content of the claims; you are evaluating the integrity of the logic itself.
 
-As you practice this, you will find that some arguments are much harder to break than others. When you cannot seem to find a counterexample, it is often because the argument is actually valid. This realization naturally leads us to look for faster, more systematic methods to verify when an argument is truly airtight. In our next lesson, we will explore quick validity checks that help you determine when it is time to stop searching for counterexamples and accept that an argument is logically sound.
+As you practice this, you will find that some arguments are much harder to break than others. When you cannot seem to find a counterexample, it is often because the argument is actually valid. This realization naturally leads us to look for faster, more systematic methods to verify when an argument is truly airtight. In our next lesson, we will explore quick validity checks that help you determine when it is time to stop searching for counterexamples and accept that an argument is logically valid.
 
 ## Key ideas
 - A counterexample is a specific, logically consistent scenario where the premises of an argument are true but the conclusion is false.

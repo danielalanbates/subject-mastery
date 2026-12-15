@@ -389,6 +389,408 @@
           "summary": "Analyze experimental test data to confirm the final design meets all engineering criteria safely."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Engineering Basics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-structural-analysis",
+          "title": "Advanced Structural Analysis",
+          "summary": "This module explores advanced methods for evaluating complex structures under various loading conditions.",
+          "lessons": [
+            {
+              "id": "l01-method-of-virtual-work",
+              "title": "Method of Virtual Work",
+              "summary": "The learner will understand how energy methods compute structural deflections without solving simultaneous differential equations."
+            },
+            {
+              "id": "l02-statically-indeterminate-structures",
+              "title": "Statically Indeterminate Structures",
+              "summary": "The learner will understand how compatibility equations solve systems where equilibrium equations alone are insufficient."
+            },
+            {
+              "id": "l03-influence-lines-for-moving-loads",
+              "title": "Influence Lines for Moving Loads",
+              "summary": "The learner will understand how influence lines track maximum forces in structures subject to variable vehicular traffic."
+            },
+            {
+              "id": "l04-matrix-stiffness-method-fundamentals",
+              "title": "Matrix Stiffness Method Fundamentals",
+              "summary": "The learner will understand how structural systems are translated into computer-ready matrices for automated analysis."
+            },
+            {
+              "id": "l05-buckling-and-column-stability",
+              "title": "Buckling and Column Stability",
+              "summary": "The learner will understand the mechanics governing catastrophic lateral instability in slender structural compression members."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-fluid-dynamics",
+          "title": "Advanced Fluid Dynamics",
+          "summary": "This module builds upon basic fluid principles to analyze complex internal and external fluid behaviors.",
+          "lessons": [
+            {
+              "id": "l01-navier-stokes-equations-overview",
+              "title": "Navier-Stokes Equations Overview",
+              "summary": "The learner will understand the fundamental differential equations governing viscous fluid motion and momentum conservation."
+            },
+            {
+              "id": "l02-boundary-layer-theory",
+              "title": "Boundary Layer Theory",
+              "summary": "The learner will understand how frictional effects concentrate near solid surfaces to create distinct flow regions."
+            },
+            {
+              "id": "l03-laminar-and-turbulent-flow-transitions",
+              "title": "Laminar and Turbulent Flow Transitions",
+              "summary": "The learner will understand the criteria and critical velocities that shift fluid behavior from orderly to chaotic."
+            },
+            {
+              "id": "l04-compressible-flow-and-mach-numbers",
+              "title": "Compressible Flow and Mach Numbers",
+              "summary": "The learner will understand how high-speed fluid behavior changes significantly when density variations become non-negligible."
+            },
+            {
+              "id": "l05-aerodynamic-lift-and-drag-mechanisms",
+              "title": "Aerodynamic Lift and Drag Mechanisms",
+              "summary": "The learner will understand how pressure distributions and surface shear stresses generate forces on immersed bodies."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-thermodynamics-and-power",
+          "title": "Advanced Thermodynamics and Power",
+          "summary": "This module investigates complex energy conversion cycles and advanced thermal management principles.",
+          "lessons": [
+            {
+              "id": "l01-advanced-power-generation-cycles",
+              "title": "Advanced Power Generation Cycles",
+              "summary": "The learner will understand thermodynamic enhancements used to maximize electricity generation efficiency in large power plants."
+            },
+            {
+              "id": "l02-refrigeration-and-heat-pump-cycles",
+              "title": "Refrigeration and Heat Pump Cycles",
+              "summary": "The learner will understand how reversed thermodynamic cycles move thermal energy against natural temperature gradients."
+            },
+            {
+              "id": "l03-multiphase-fluid-phase-changes",
+              "title": "Multiphase Fluid Phase Changes",
+              "summary": "The learner will understand the thermodynamics governing boiling, condensation, and latent heat exchange processes."
+            },
+            {
+              "id": "l04-transient-conduction-and-numerical-solutions",
+              "title": "Transient Conduction and Numerical Solutions",
+              "summary": "The learner will understand how time-dependent heat transfer is evaluated using discrete numerical approximation methods."
+            },
+            {
+              "id": "l05-exergy-and-second-law-analysis",
+              "title": "Exergy and Second Law Analysis",
+              "summary": "The learner will understand how thermodynamic availability analysis identifies the true locations of energy degradation."
+            }
+          ]
+        },
+        {
+          "id": "m04-control-systems-engineering",
+          "title": "Control Systems Engineering",
+          "summary": "This module covers the mathematical modeling and stabilization of dynamic mechanical and electrical systems.",
+          "lessons": [
+            {
+              "id": "l01-laplace-transforms-in-system-modeling",
+              "title": "Laplace Transforms in System Modeling",
+              "summary": "The learner will understand how operational calculus converts complex differential equations into algebraic transfer functions."
+            },
+            {
+              "id": "l02-block-diagrams-and-signal-flow",
+              "title": "Block Diagrams and Signal Flow",
+              "summary": "The learner will understand how interconnected system components are combined to evaluate overall input-output behavior."
+            },
+            {
+              "id": "l03-transient-response-and-stability-criteria",
+              "title": "Transient Response and Stability Criteria",
+              "summary": "The learner will understand how poles and zeros dictate system speed, damping, and absolute stability margins."
+            },
+            {
+              "id": "l04-feedback-control-and-pid-tuning",
+              "title": "Feedback Control and PID Tuning",
+              "summary": "The learner will understand how proportional, integral, and derivative actions correct operational errors in real time."
+            },
+            {
+              "id": "l05-frequency-response-and-bode-plots",
+              "title": "Frequency Response and Bode Plots",
+              "summary": "The learner will understand how sinusoidal inputs reveal system robustness across varying operating frequencies."
+            }
+          ]
+        },
+        {
+          "id": "m05-mechanical-vibrations-and-dynamics",
+          "title": "Mechanical Vibrations and Dynamics",
+          "summary": "This module examines oscillatory phenomena and complex multi-body dynamic interactions in mechanical systems.",
+          "lessons": [
+            {
+              "id": "l01-single-degree-freedom-free-vibrations",
+              "title": "Single Degree Freedom Free Vibrations",
+              "summary": "The learner will understand the natural oscillatory behavior and damping characteristics of simple mechanical systems."
+            },
+            {
+              "id": "l02-harmonically-excited-system-vibrations",
+              "title": "Harmonically Excited System Vibrations",
+              "summary": "The learner will understand how continuous periodic forcing functions generate steady-state responses and resonance phenomena."
+            },
+            {
+              "id": "l03-multi-degree-freedom-system-modes",
+              "title": "Multi-Degree Freedom System Modes",
+              "summary": "The learner will understand how complex systems decouple into distinct natural frequencies and mode shapes."
+            },
+            {
+              "id": "l04-vibration-isolation-and-damping-control",
+              "title": "Vibration Isolation and Damping Control",
+              "summary": "The learner will understand engineering strategies to suppress unwanted oscillations and protect sensitive equipment."
+            },
+            {
+              "id": "l05-gyroscopic-effects-and-rotating-machinery",
+              "title": "Gyroscopic Effects and Rotating Machinery",
+              "summary": "The learner will understand angular momentum interactions and dynamic balancing requirements in rotating components."
+            }
+          ]
+        },
+        {
+          "id": "m06-engineering-economics-and-optimization",
+          "title": "Engineering Economics and Optimization",
+          "summary": "This module integrates financial decision-making with mathematical optimization techniques for engineering projects.",
+          "lessons": [
+            {
+              "id": "l01-time-value-of-money-and-cash-flows",
+              "title": "Time Value of Money and Cash Flows",
+              "summary": "The learner will understand how present and future monetary values are equated using compound interest formulas."
+            },
+            {
+              "id": "l02-capital-budgeting-and-project-evaluation",
+              "title": "Capital Budgeting and Project Evaluation",
+              "summary": "The learner will understand criteria such as net present value and internal rate of return for selecting investments."
+            },
+            {
+              "id": "l03-cost-estimation-and-life-cycle-analysis",
+              "title": "Cost Estimation and Life Cycle Analysis",
+              "summary": "The learner will understand how to account for total ownership costs from initial acquisition through ultimate disposal."
+            },
+            {
+              "id": "l04-deterministic-optimization-and-linear",
+              "title": "Deterministic Optimization and Linear Programming",
+              "summary": "The learner will understand how objective functions and constraints determine optimal resource allocations mathematically."
+            },
+            {
+              "id": "l05-decision-analysis-under-uncertainty",
+              "title": "Decision Analysis Under Uncertainty",
+              "summary": "The learner will understand how probability trees and utility models guide choices when future outcomes are ambiguous."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Engineering Basics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-continuum-mechanics",
+          "title": "Advanced Continuum Mechanics",
+          "summary": "This module explores the advanced mathematical foundations of stress, strain, and constitutive equations in continuous media.",
+          "lessons": [
+            {
+              "id": "l01-tensor-analysis-for-continuum-mechanics",
+              "title": "Tensor Analysis for Continuum Mechanics",
+              "summary": "The learner will understand how second-order tensors describe stress and strain states in three-dimensional bodies."
+            },
+            {
+              "id": "l02-finite-strain-theory-and-kinematics",
+              "title": "Finite Strain Theory and Kinematics",
+              "summary": "The learner will understand Lagrangian and Eulerian descriptions of motion for large deformations."
+            },
+            {
+              "id": "l03-constitutive-equations-and-material-symmetry",
+              "title": "Constitutive Equations and Material Symmetry",
+              "summary": "The learner will understand how material symmetry groups define linear elastic and hyperelastic constitutive behavior."
+            },
+            {
+              "id": "l04-anelasticity-and-viscoelastic-models",
+              "title": "Anelasticity and Viscoelastic Models",
+              "summary": "The learner will understand time-dependent material responses using Maxwell and Kelvin-Voight viscoelastic models."
+            },
+            {
+              "id": "l05-plasticity-theory-and-yield-criteria",
+              "title": "Plasticity Theory and Yield Criteria",
+              "summary": "The learner will understand yield functions, hardening rules, and plastic flow flow rules for metals beyond yield."
+            }
+          ]
+        },
+        {
+          "id": "m02-computational-structural-mechanics",
+          "title": "Computational Structural Mechanics",
+          "summary": "This module covers the theoretical and numerical methods underlying modern structural simulation software.",
+          "lessons": [
+            {
+              "id": "l01-calculus-of-variations-and-virtual-work",
+              "title": "Calculus of Variations and Virtual Work",
+              "summary": "The learner will understand variational principles as the foundational basis for numerical structural analysis."
+            },
+            {
+              "id": "l02-finite-element-formulation-fundamentals",
+              "title": "Finite Element Formulation Fundamentals",
+              "summary": "The learner will understand shape functions and element stiffness matrix derivations for structural elements."
+            },
+            {
+              "id": "l03-nonlinear-geometric-and-material-iteration",
+              "title": "Nonlinear Geometric and Material Iteration",
+              "summary": "The learner will understand Newton-Raphson solution techniques for handling nonlinear structural equilibrium paths."
+            },
+            {
+              "id": "l04-dynamic-finite-element-analysis",
+              "title": "Dynamic Finite Element Analysis",
+              "summary": "The learner will understand mass matrix lumping and implicit versus explicit time integration schemes."
+            },
+            {
+              "id": "l05-error-estimation-and-convergence-in-meshing",
+              "title": "Error Estimation and Convergence in Meshing",
+              "summary": "The learner will understand a posteriori error estimators and adaptive mesh refinement strategies."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-fluid-dynamics-and-turbulence",
+          "title": "Advanced Fluid Dynamics and Turbulence",
+          "summary": "This module investigates complex fluid behaviors, vorticity dynamics, and statistical descriptions of turbulent flow.",
+          "lessons": [
+            {
+              "id": "l01-vorticity-dynamics-and-circulation",
+              "title": "Vorticity Dynamics and Circulation",
+              "summary": "The learner will understand vorticity transport equations and Kelvin's circulation theorem in ideal fluids."
+            },
+            {
+              "id": "l02-stability-theory-and-transition",
+              "title": "Stability Theory and Transition to Turbulence",
+              "summary": "The learner will understand Orr-Sommerfeld equations and hydrodynamic stability criteria for shear flows."
+            },
+            {
+              "id": "l03-statistical-description-of-turbulence",
+              "title": "Statistical Description of Turbulence",
+              "summary": "The learner will understand Reynolds averaging, turbulent kinetic energy budgets, and the closure problem."
+            },
+            {
+              "id": "l04-rans-models-and-boundary-layer-closures",
+              "title": "RANS Models and Boundary Layer Closures",
+              "summary": "The learner will understand standard eddy-viscosity turbulence models used in engineering fluid simulations."
+            },
+            {
+              "id": "l05-computational-fluid-dynamics-discretization",
+              "title": "Computational Fluid Dynamics Discretization",
+              "summary": "The learner will understand finite volume discretization, upwinding, and pressure-velocity coupling algorithms."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-heat-transfer-and-transport",
+          "title": "Advanced Heat Transfer and Transport",
+          "summary": "This module explores advanced thermal transport phenomena, including phase change and radiation exchange.",
+          "lessons": [
+            {
+              "id": "l01-analytical-solutions-to-transient-conduction",
+              "title": "Analytical Solutions to Transient Conduction",
+              "summary": "The learner will understand separation of variables and Duhamel's theorem for multi-dimensional transient heat conduction."
+            },
+            {
+              "id": "l02-convective-heat-and-mass-transfer-analogy",
+              "title": "Convective Heat and Mass Transfer Analogy",
+              "summary": "The learner will understand Chilton-Colburn analogies linking momentum, heat, and mass transfer in boundary layers."
+            },
+            {
+              "id": "l03-phase-change-thermodynamics-and-kinetics",
+              "title": "Phase Change Thermodynamics and Kinetics",
+              "summary": "The learner will understand Stefan problems, boiling curves, and condensation mechanisms in thermal systems."
+            },
+            {
+              "id": "l04-thermal-radiation-exchange-in-enclosures",
+              "title": "Thermal Radiation Exchange in Enclosures",
+              "summary": "The learner will understand view factors, radiosity networks, and radiative transfer in participating media."
+            },
+            {
+              "id": "l05-microscale-and-nanoscale-energy-transport",
+              "title": "Microscale and Nanoscale Energy Transport",
+              "summary": "The learner will understand phonon transport, ballistic conduction, and thermal boundary resistance in small domains."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-dynamics-and-multibody-systems",
+          "title": "Advanced Dynamics and Multibody Systems",
+          "summary": "This module addresses the Lagrangian formulation and generalized dynamics of complex mechanical systems.",
+          "lessons": [
+            {
+              "id": "l01-hamiltons-principle-and-analytical-dynamics",
+              "title": "Hamilton's Principle and Analytical Dynamics",
+              "summary": "The learner will understand action integrals and Hamilton's principle as alternative formulations of motion."
+            },
+            {
+              "id": "l02-lagrangian-equations-of-motion",
+              "title": "Lagrangian Equations of Motion",
+              "summary": "The learner will understand generalized coordinates and Lagrange's equations for constrained mechanical systems."
+            },
+            {
+              "id": "l03-hamiltonian-mechanics-and-phase-space",
+              "title": "Hamiltonian Mechanics and Phase Space",
+              "summary": "The learner will understand canonical momenta, Hamilton's equations, and phase space trajectories."
+            },
+            {
+              "id": "l04-multibody-kinematics-and-joint-constraints",
+              "title": "Multibody Kinematics and Joint Constraints",
+              "summary": "The learner will understand homogeneous transformation matrices and recursive formulations for articulated bodies."
+            },
+            {
+              "id": "l05-nonlinear-vibration-and-bifurcation-analysis",
+              "title": "Nonlinear Vibration and Bifurcation Analysis",
+              "summary": "The learner will understand perturbation methods, harmonic balance, and stability bifurcations in nonlinear oscillators."
+            }
+          ]
+        },
+        {
+          "id": "m06-systems-optimization-and-reliability",
+          "title": "Systems Optimization and Reliability",
+          "summary": "This module covers advanced optimization algorithms and probabilistic risk assessment for complex engineering systems.",
+          "lessons": [
+            {
+              "id": "l01-nonlinear-programming-and-optimality",
+              "title": "Nonlinear Programming and Optimality Conditions",
+              "summary": "The learner will understand Karush-Kuhn-Tucker conditions and gradient-based optimization algorithms."
+            },
+            {
+              "id": "l02-metaheuristic-and-global-search-optimization",
+              "title": "Metaheuristic and Global Search Optimization",
+              "summary": "The learner will understand genetic algorithms, simulated annealing, and particle swarm optimization principles."
+            },
+            {
+              "id": "l03-probabilistic-methods-and-structural",
+              "title": "Probabilistic Methods and Structural Reliability",
+              "summary": "The learner will understand first-order reliability methods and Monte Carlo simulation for uncertain systems."
+            },
+            {
+              "id": "l04-design-of-experiments-and-response-surfaces",
+              "title": "Design of Experiments and Response Surfaces",
+              "summary": "The learner will understand factorial designs, kriging, and surrogate modeling for expensive computational simulations."
+            },
+            {
+              "id": "l05-multidisciplinary-design-optimization",
+              "title": "Multidisciplinary Design Optimization Frameworks",
+              "summary": "The learner will understand collaborative optimization and multidisciplinary feasible architectures for complex systems."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

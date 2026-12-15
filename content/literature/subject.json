@@ -389,6 +389,408 @@
           "summary": "Learners will understand how to combine various analytical techniques into a cohesive literary argument."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Literature at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-critical-and-cultural-theory",
+          "title": "Advanced Critical and Cultural Theory",
+          "summary": "Learners will master advanced interpretive frameworks by examining language, ideology, the unconscious, and historical power dynamics in literary texts.",
+          "lessons": [
+            {
+              "id": "l01-deconstruction-and-the-linguistic-turn",
+              "title": "Deconstruction and the Linguistic Turn",
+              "summary": "Learners will analyze Jacques Derrida's concept of différance and how literary texts deconstruct their own governing binary oppositions."
+            },
+            {
+              "id": "l02-psychoanalytic-criticism-beyond-freud",
+              "title": "Psychoanalytic Criticism Beyond Freud",
+              "summary": "Learners will evaluate Jacques Lacan's linguistic reinterpretation of the unconscious and the role of the Symbolic order in character formation."
+            },
+            {
+              "id": "l03-marxist-criticism-and-ideological-form",
+              "title": "Marxist Criticism and Ideological Form",
+              "summary": "Learners will examine Louis Althusser's concept of interpellation and Terry Eagleton's materialist reading of literary genres as ideological production."
+            },
+            {
+              "id": "l04-new-historicism-and-cultural-poetics",
+              "title": "New Historicism and Cultural Poetics",
+              "summary": "Learners will explore Stephen Greenblatt's model of cultural circulation and the tension between subversive utterance and political containment."
+            },
+            {
+              "id": "l05-queer-theory-and-heteronormative-subversion",
+              "title": "Queer Theory and Heteronormative Subversion",
+              "summary": "Learners will investigate Judith Butler's theory of gender performativity and Eve Kosofsky Sedgwick's analysis of homosocial desire in narrative structures."
+            }
+          ]
+        },
+        {
+          "id": "m02-old-and-middle-english-literature",
+          "title": "Old and Middle English Literature",
+          "summary": "Learners will investigate the linguistic structures, manuscript contexts, and poetic forms of early English literature from the Anglo-Saxon era through the late fourteenth century.",
+          "lessons": [
+            {
+              "id": "l01-germanic-alliterative-meter-in-beowulf",
+              "title": "Germanic Alliterative Meter in Beowulf",
+              "summary": "Learners will examine the mechanics of caesura, hemistichs, and kennings to understand how oral-formulaic Old English poetry constructed meaning."
+            },
+            {
+              "id": "l02-elegiac-voice-in-old-english",
+              "title": "The Elegiac Voice in Old English",
+              "summary": "Learners will explore exile, memory, and the ubi sunt motif in elegiac lyric poems such as The Wanderer and The Seafarer."
+            },
+            {
+              "id": "l03-chaucer-and-middle-english-poetics",
+              "title": "Chaucer and Middle English Poetics",
+              "summary": "Learners will analyze Geoffrey Chaucer's synthesis of French octosyllabic verse, Italian rhyme royal, and vernacular English speech rhythms."
+            },
+            {
+              "id": "l04-gawain-poet-and-chivalric-romance",
+              "title": "The Gawain Poet and Chivalric Romance",
+              "summary": "Learners will evaluate the Bob and Wheel structure and Christian-Arthurian moral tensions in Sir Gawain and the Green Knight."
+            },
+            {
+              "id": "l05-medieval-mysticism-and-female-selfhood",
+              "title": "Medieval Mysticism and Female Selfhood",
+              "summary": "Learners will examine affective piety, visionary rhetoric, and authorial self-legitimation in Julian of Norwich and Margery Kempe."
+            }
+          ]
+        },
+        {
+          "id": "m03-enlightenment-poetics-and-augustan-satire",
+          "title": "Enlightenment Poetics and Augustan Satire",
+          "summary": "Learners will evaluate the formal precision, ideological debates, and satirical strategies that defined eighteenth-century British neoclassical literature.",
+          "lessons": [
+            {
+              "id": "l01-neoclassical-closed-heroic-couplet",
+              "title": "The Neoclassical Closed Heroic Couplet",
+              "summary": "Learners will dissect Alexander Pope's use of balance, antithesis, and zeugma to enforce order and wit within iambic pentameter."
+            },
+            {
+              "id": "l02-mock-epic-and-eighteenth-century-parody",
+              "title": "Mock-Epic and Eighteenth-Century Parody",
+              "summary": "Learners will analyze how works like The Rape of the Lock juxtapose high classical form with trivial social anxieties to expose elite vanity."
+            },
+            {
+              "id": "l03-swiftian-satire-and-the-unreliable-persona",
+              "title": "Swiftian Satire and the Unreliable Persona",
+              "summary": "Learners will deconstruct Jonathan Swift's use of monstrous economic rationalism and misanthropic narrators in A Modest Proposal and Gulliver's Travels."
+            },
+            {
+              "id": "l04-rise-of-the-periodical-essay",
+              "title": "The Rise of the Periodical Essay",
+              "summary": "Learners will assess how Joseph Addison, Richard Steele, and Samuel Johnson constructed the bourgeois public sphere and standardized prose style."
+            },
+            {
+              "id": "l05-samuel-johnson-and-shakespearean-commentary",
+              "title": "Samuel Johnson and Shakespearean Commentary",
+              "summary": "Learners will scrutinize Johnson's Preface to Shakespeare as a foundational moment in historical textual editing and canon formation."
+            }
+          ]
+        },
+        {
+          "id": "m04-nineteenth-century-american-renaissance",
+          "title": "The Nineteenth-Century American Renaissance",
+          "summary": "Learners will examine the emergence of a distinctive American literary aesthetic characterized by transcendental idealism, dark romanticism, and radical poetic experimentation.",
+          "lessons": [
+            {
+              "id": "l01-transcendentalist-poetics-and-philosophy",
+              "title": "Transcendentalist Poetics and Philosophy",
+              "summary": "Learners will explore Ralph Waldo Emerson's and Henry David Thoreau's rejection of European scholasticism in favor of organic form and intuitive knowledge."
+            },
+            {
+              "id": "l02-american-romance-and-moral-ambiguity",
+              "title": "The American Romance and Moral Ambiguity",
+              "summary": "Learners will analyze Nathaniel Hawthorne's and Herman Melville's use of allegorical instability and psychological darkness to challenge optimism."
+            },
+            {
+              "id": "l03-slave-narratives-and-rhetorical-sovereignty",
+              "title": "Slave Narratives and Rhetorical Sovereignty",
+              "summary": "Learners will evaluate how Frederick Douglass and Harriet Jacobs adapted sentimental and legal forms to establish political personhood and expose enslavement."
+            },
+            {
+              "id": "l04-whitman-and-the-democratic-free-verse",
+              "title": "Whitman and the Democratic Free Verse",
+              "summary": "Learners will study how Walt Whitman employed biblical parallelism, sweeping catalogues, and open prosody to embody American democratic expanse."
+            },
+            {
+              "id": "l05-dickinson-and-the-syntax-of-ellipsis",
+              "title": "Dickinson and the Syntax of Ellipsis",
+              "summary": "Learners will examine Emily Dickinson's destabilizing dashes, slant rhymes, and compressed hymn meters that resist conventional theological resolution."
+            }
+          ]
+        },
+        {
+          "id": "m05-postmodernism-and-metafictional-poetics",
+          "title": "Postmodernism and Metafictional Poetics",
+          "summary": "Learners will deconstruct mid-to-late twentieth-century literature that interrogates narrative truth, historical certainty, and ontological reality.",
+          "lessons": [
+            {
+              "id": "l01-metafiction-and-self-conscious-narration",
+              "title": "Metafiction and Self-Conscious Narration",
+              "summary": "Learners will investigate how postmodern novelists dismantle the realist illusion by exposing the compositional mechanics and artificiality of their texts."
+            },
+            {
+              "id": "l02-historiographic-metafiction-and-reimagined",
+              "title": "Historiographic Metafiction and Reimagined History",
+              "summary": "Learners will explore Linda Hutcheon's formulation of how contemporary novels incorporate historical documents while problematizing objective historical truth."
+            },
+            {
+              "id": "l03-postmodern-paranoia-and-information-systems",
+              "title": "Postmodern Paranoia and Information Systems",
+              "summary": "Learners will analyze narrative paranoia, entropy, and cybernetic overload in the works of Thomas Pynchon and Don DeLillo."
+            },
+            {
+              "id": "l04-borges-and-the-ontological-labyrinth",
+              "title": "Borges and the Ontological Labyrinth",
+              "summary": "Learners will dissect Jorge Luis Borges's fictional meditations on infinite encyclopedias, ungrounded translations, and collapsing boundaries of reality."
+            },
+            {
+              "id": "l05-pastiche-and-the-postmodern-simulacrum",
+              "title": "Pastiche and the Postmodern Simulacrum",
+              "summary": "Learners will evaluate Fredric Jameson's critique of depthless quotation and Jean Baudrillard's concept of hyperreality in late twentieth-century prose."
+            }
+          ]
+        },
+        {
+          "id": "m06-textual-bibliography-and-editorial-method",
+          "title": "Textual Bibliography and Editorial Method",
+          "summary": "Learners will master the principles of descriptive bibliography, textual criticism, and scholarly editing to analyze literary works as historically situated physical artifacts.",
+          "lessons": [
+            {
+              "id": "l01-descriptive-bibliography-and-the-hand-press",
+              "title": "Descriptive Bibliography and the Hand-Press Book",
+              "summary": "Learners will understand signatures, imposition, format formulas, and compositor habits to reconstruct how historical books were physically manufactured."
+            },
+            {
+              "id": "l02-copy-text-theory-and-editorial-intention",
+              "title": "Copy-Text Theory and Editorial Intention",
+              "summary": "Learners will examine W. W. Greg's and Fredson Bowers's distinction between substantives and accidentals in reconstructing an author's final ideal text."
+            },
+            {
+              "id": "l03-social-text-criticism-and-material-culture",
+              "title": "Social Text Criticism and Material Culture",
+              "summary": "Learners will contrast intentionalist editing models with Jerome McGann's theory of literature as a collaborative, institutionally mediated social artifact."
+            },
+            {
+              "id": "l04-genetic-criticism-and-the-avant-texte",
+              "title": "Genetic Criticism and the Avant-Texte",
+              "summary": "Learners will analyze how French critique génétique examines working drafts, marginalia, and cancellations to trace the dynamic evolution of writing."
+            },
+            {
+              "id": "l05-digital-scholarly-editions-and-variorum",
+              "title": "Digital Scholarly Editions and Variorum Texts",
+              "summary": "Learners will evaluate how Text Encoding Initiative guidelines and digital archives dismantle the notion of a single authoritative master text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Literature at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-contemporary-critical-frameworks",
+          "title": "Contemporary Critical Frameworks",
+          "summary": "This module surveys the dominant theoretical paradigms shaping literary scholarship since the 1990s, moving beyond the foundational schools of the late twentieth century.",
+          "lessons": [
+            {
+              "id": "l01-ecocriticism-and-environmental-humanities",
+              "title": "Ecocriticism and Environmental Humanities",
+              "summary": "The learner will understand how ecocriticism evolved from nature writing analysis to a global framework engaging the Anthropocene, environmental justice, and non-human agency."
+            },
+            {
+              "id": "l02-critical-race-theory-and-literary",
+              "title": "Critical Race Theory and Literary Intersectionality",
+              "summary": "The learner will understand how Critical Race Theory and intersectionality reconfigure literary analysis by centering systemic racism, whiteness as property, and the legal construction of identity in narrative form."
+            },
+            {
+              "id": "l03-disability-studies-and-narrative-prosthesis",
+              "title": "Disability Studies and Narrative Prosthesis",
+              "summary": "The learner will understand the shift from medical models to social and cultural models of disability, focusing on narrative prosthesis, crip time, and the aesthetic productivity of non-normative embodiment."
+            },
+            {
+              "id": "l04-affect-theory-and-the-non-conscious",
+              "title": "Affect Theory and the Non-Conscious",
+              "summary": "The learner will understand the turn toward affect and feeling as distinct from ideology or emotion, exploring the pre-cognitive intensities that shape reading practices and textual surfaces."
+            },
+            {
+              "id": "l05-new-materialism-and-object-oriented-ontology",
+              "title": "New Materialism and Object-Oriented Ontology",
+              "summary": "The learner will understand how vibrant matter, actor-network theory, and object-oriented ontology challenge human exceptionalism by granting agency to objects, environments, and biological systems in literary worlds."
+            }
+          ]
+        },
+        {
+          "id": "m02-global-and-comparative-modernisms",
+          "title": "Global and Comparative Modernisms",
+          "summary": "This module expands the modernist canon beyond Eurocentric high modernism through the methodologies of the New Modernist Studies, emphasizing transnational networks, print culture, and temporal plurality.",
+          "lessons": [
+            {
+              "id": "l01-new-modernist-studies-and-periodical-culture",
+              "title": "The New Modernist Studies and Periodical Culture",
+              "summary": "The learner will understand how the 'periodical turn' and the New Modernist Studies redefine modernism as a collaborative, media-specific phenomenon produced in little magazines and little reviews."
+            },
+            {
+              "id": "l02-transnational-modernisms-beyond-europe",
+              "title": "Transnational Modernisms Beyond Europe",
+              "summary": "The learner will understand modernism as a global, multilingual constellation by examining the Harlem Renaissance, Négritude, and Asian and Latin American avant-gardes in comparative context."
+            },
+            {
+              "id": "l03-print-culture-translation-and-circulation",
+              "title": "Print Culture, Translation, and Circulation",
+              "summary": "The learner will understand how world-systems theory and the sociology of translation reveal the material routes—publishers, translators, censors—through which modernist texts achieve global legibility."
+            },
+            {
+              "id": "l04-modernist-archives-and-genetic-criticism",
+              "title": "Modernist Archives and Genetic Criticism",
+              "summary": "The learner will understand how genetic criticism uses manuscripts, typescripts, and proofs to reconstruct the dynamic composition of modernist works, moving beyond the 'final' published text."
+            },
+            {
+              "id": "l05-late-modernism-and-the-mid-century-turn",
+              "title": "Late Modernism and the Mid-Century Turn",
+              "summary": "The learner will understand the contested periodization of 'late modernism' in the 1930s and 1940s, analyzing the shift from experimental difficulty to political engagement and the rise of the mid-century novel."
+            }
+          ]
+        },
+        {
+          "id": "m03-twenty-first-century-literature-and-culture",
+          "title": "Twenty-First Century Literature and Culture",
+          "summary": "This module maps the formal innovations and thematic preoccupations of literature since 2000, addressing the digital turn, the climate crisis, and the reconfiguration of the subject in a global market.",
+          "lessons": [
+            {
+              "id": "l01-post-postmodernism-metamodernism-and-new",
+              "title": "Post-Postmodernism: Metamodernism and New Sincerity",
+              "summary": "The learner will understand the debate surrounding metamodern oscillation, new sincerity, and the return to affect and belief as structural responses to postmodern irony and exhaustion."
+            },
+            {
+              "id": "l02-climate-fiction-and-the-anthropocene-novel",
+              "title": "Climate Fiction and the Anthropocene Novel",
+              "summary": "The learner will understand how contemporary fiction grapples with the temporal and scalar challenges of climate change, developing new narrative forms for non-human agency and deep time."
+            },
+            {
+              "id": "l03-digital-literature-electronic-text-and-code",
+              "title": "Digital Literature, Electronic Text, and Code",
+              "summary": "The learner will understand the poetics of born-digital literature—hypertext, kinetic poetry, interactive fiction—and the critical vocabularies of media-specific analysis and platform studies."
+            },
+            {
+              "id": "l04-autofiction-and-the-crisis-of-the-subject",
+              "title": "Autofiction and the Crisis of the Subject",
+              "summary": "The learner will understand the rise of autofiction as a dominant mode that dissolves the boundary between autobiography and fiction, interrogating the construction of the self under late capitalism."
+            },
+            {
+              "id": "l05-global-anglophone-and-the-contemporary-prize",
+              "title": "Global Anglophone and the Contemporary Prize Culture",
+              "summary": "The learner will understand how major literary prizes, festivals, and the global publishing industry shape the production, circulation, and canonization of contemporary Anglophone literature."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-research-methods",
+          "title": "Advanced Research Methods and Professionalization",
+          "summary": "This module translates scholarly expertise into professional practice, covering archival rigor, digital methodologies, publication workflows, conference rhetoric, and pedagogical design.",
+          "lessons": [
+            {
+              "id": "l01-archival-research-design-and-manuscript",
+              "title": "Archival Research Design and Manuscript Studies",
+              "summary": "The learner will understand how to design a funded archival project, navigate finding aids, handle rare materials ethically, and construct arguments from fragmentary manuscript evidence."
+            },
+            {
+              "id": "l02-digital-humanities-methods-for-literary",
+              "title": "Digital Humanities Methods for Literary Analysis",
+              "summary": "The learner will understand the application of computational methods—topic modeling, network analysis, GIS mapping, TEI encoding—to literary questions, including project management and data critique."
+            },
+            {
+              "id": "l03-academic-writing-publishing-and-peer-review",
+              "title": "Academic Writing, Publishing, and Peer Review",
+              "summary": "The learner will understand the lifecycle of a journal article from abstract to revision, mastering the genres of the cover letter, the response to reviewers, and the book proposal."
+            },
+            {
+              "id": "l04-conference-presentation-and-public",
+              "title": "Conference Presentation and Public Scholarship",
+              "summary": "The learner will understand the rhetoric of the twenty-minute conference paper, the dynamics of panel organization, and the translation of research for public audiences through essays and media."
+            },
+            {
+              "id": "l05-pedagogy-and-course-design-for-literature",
+              "title": "Pedagogy and Course Design for Literature",
+              "summary": "The learner will understand backward design, inclusive syllabus construction, assessment strategies for close reading, and the articulation of a teaching philosophy for the academic job market."
+            }
+          ]
+        },
+        {
+          "id": "m05-specialized-genre-studies-life-writing",
+          "title": "Specialized Genre Studies: Life Writing and Speculative Fiction",
+          "summary": "This module provides advanced theoretical frameworks for two major genres—life writing and speculative fiction—that demand distinct critical vocabularies beyond the realist novel.",
+          "lessons": [
+            {
+              "id": "l01-autobiography-theory-memory-self-and-truth",
+              "title": "Autobiography Theory: Memory, Self, and Truth",
+              "summary": "The learner will understand the theoretical debates surrounding the autobiographical pact, the ethics of memory, and the performative construction of the self in life narrative."
+            },
+            {
+              "id": "l02-biography-and-the-ethics-of-representation",
+              "title": "Biography and the Ethics of Representation",
+              "summary": "The learner will understand the tensions between authorized and unauthorized biography, the narrative shaping of a life, and the biographer's archival power over the subject's legacy."
+            },
+            {
+              "id": "l03-science-fiction-and-cognitive-estrangement",
+              "title": "Science Fiction and Cognitive Estrangement",
+              "summary": "The learner will understand Darko Suvin's concept of cognitive estrangement, the novum, and Fredric Jameson's historicization of SF as the premier narrative mode of late capitalism."
+            },
+            {
+              "id": "l04-fantasy-the-weird-and-world-building",
+              "title": "Fantasy, the Weird, and World-Building",
+              "summary": "The learner will understand the theoretical distinctions between fantasy, the weird, and horror, focusing on world-building logic, the rhetoric of secondary belief, and the political valences of the impossible."
+            },
+            {
+              "id": "l05-graphic-narrative-and-multimodal-poetics",
+              "title": "Graphic Narrative and Multimodal Poetics",
+              "summary": "The learner will understand the formal grammar of comics—closure, gutter, panel transition—and the critical methods for analyzing the interplay of verbal and visual tracks in graphic narrative."
+            }
+          ]
+        },
+        {
+          "id": "m06-thesis-development-and-field-synthesis",
+          "title": "Thesis Development and Field Synthesis",
+          "summary": "This module guides the learner through the conception, structuring, and defense of a master's thesis, treating the project as a professional contribution to a specific scholarly conversation.",
+          "lessons": [
+            {
+              "id": "l01-defining-a-research-problem-and-field",
+              "title": "Defining a Research Problem and Field Mapping",
+              "summary": "The learner will understand how to identify a viable research gap, construct a comprehensive annotated bibliography, and map the current state of the field to position an original intervention."
+            },
+            {
+              "id": "l02-theoretical-framework-and-methodology",
+              "title": "Theoretical Framework and Methodology Justification",
+              "summary": "The learner will understand how to select and justify a theoretical framework and methodology that align with the research object, avoiding the 'theory for theory's sake' trap."
+            },
+            {
+              "id": "l03-structuring-the-long-argument-chapter",
+              "title": "Structuring the Long Argument: Chapter Architecture",
+              "summary": "The learner will understand the macro-structure of a thesis, designing chapter arcs that accumulate evidence, manage counter-arguments, and sustain a coherent argument across 80–100 pages."
+            },
+            {
+              "id": "l04-writing-the-prospectus-and-abstract",
+              "title": "Writing the Prospectus and Abstract",
+              "summary": "The learner will understand the specific generic conventions of the thesis prospectus and the abstract, learning to compress a complex argument into a persuasive project roadmap."
+            },
+            {
+              "id": "l05-defense-oral-examination-and-revision",
+              "title": "The Defense: Oral Examination and Revision",
+              "summary": "The learner will understand the rhetoric of the oral defense, strategies for responding to committee reports, and the revision process for transforming the thesis into publishable articles."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

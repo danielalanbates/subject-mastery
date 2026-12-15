@@ -389,6 +389,408 @@
           "summary": "Synthesize the course material into a framework for lifelong critical thinking about food and health."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Nutrition at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-advanced-macronutrient-metabolism",
+          "title": "Advanced Macronutrient Metabolism",
+          "summary": "Learners will examine the intricate biochemical pathways and enzymatic regulation governing carbohydrate, lipid, and protein utilization at the cellular level.",
+          "lessons": [
+            {
+              "id": "l01-glycolysis-and-gluconeogenesis-pathways",
+              "title": "Glycolysis and Gluconeogenesis Pathways",
+              "summary": "Learners will understand the enzymatic regulation and metabolic shifts that control glucose breakdown and de novo synthesis."
+            },
+            {
+              "id": "l02-lipogenesis-and-beta-oxidation",
+              "title": "Lipogenesis and Beta Oxidation",
+              "summary": "Learners will explore how excess energy is converted into stored fat and subsequently mobilized for mitochondrial energy production."
+            },
+            {
+              "id": "l03-amino-acid-catabolism-and-urea-cycle",
+              "title": "Amino Acid Catabolism and Urea Cycle",
+              "summary": "Learners will examine how excess proteins are broken down, deaminated, and safely cleared from the body as urea."
+            },
+            {
+              "id": "l04-integrated-metabolic-homeostasis",
+              "title": "Integrated Metabolic Homeostasis",
+              "summary": "Learners will understand how hormonal signals coordinate fuel selection and metabolic transitions across fed and fasted states."
+            },
+            {
+              "id": "l05-metabolic-flexibility-in-disease-states",
+              "title": "Metabolic Flexibility in Disease States",
+              "summary": "Learners will evaluate how insulin resistance and chronic conditions disrupt normal cellular substrate oxidation."
+            }
+          ]
+        },
+        {
+          "id": "m02-nutritional-biochemistry-and-genetics",
+          "title": "Nutritional Biochemistry and Genetics",
+          "summary": "Learners will investigate how dietary components interact with the genome to influence gene expression and metabolic phenotypes.",
+          "lessons": [
+            {
+              "id": "l01-introduction-to-nutrigenomics",
+              "title": "Introduction to Nutrigenomics",
+              "summary": "Learners will understand how specific nutrients directly alter transcriptional activity and gene expression patterns."
+            },
+            {
+              "id": "l02-epigenetic-modifications-by-diet",
+              "title": "Epigenetic Modifications by Diet",
+              "summary": "Learners will explore how dietary methyl donors and environmental factors influence DNA methylation and histone modification."
+            },
+            {
+              "id": "l03-nutrigenetics-and-phenotypic-variations",
+              "title": "Nutrigenetics and Phenotypic Variations",
+              "summary": "Learners will examine how single nucleotide polymorphisms cause distinct inter-individual variations in nutrient response."
+            },
+            {
+              "id": "l04-micronutrients-as-enzyme-cofactors",
+              "title": "Micronutrients as Enzyme Cofactors",
+              "summary": "Learners will understand the precise biochemical mechanisms by which vitamins and minerals facilitate catalytic enzyme reactions."
+            },
+            {
+              "id": "l05-advanced-biomarker-assessment",
+              "title": "Advanced Biomarker Assessment",
+              "summary": "Learners will evaluate the physiological utility and limitations of biochemical markers in assessing nutritional status."
+            }
+          ]
+        },
+        {
+          "id": "m03-clinical-nutrition-and-pathophysiology",
+          "title": "Clinical Nutrition and Pathophysiology",
+          "summary": "Learners will analyze the alterations in nutrient requirements and metabolic processes caused by specific disease states.",
+          "lessons": [
+            {
+              "id": "l01-pathophysiology-of-insulin-resistance",
+              "title": "Pathophysiology of Insulin Resistance",
+              "summary": "Learners will understand the cellular mechanisms underlying peripheral glucose uptake failure and compensatory hyperinsulinemia."
+            },
+            {
+              "id": "l02-gastrointestinal-malabsorption-syndromes",
+              "title": "Gastrointestinal Malabsorption Syndromes",
+              "summary": "Learners will explore how mucosal pathologies disrupt the enzymatic breakdown and cellular transport of nutrients."
+            },
+            {
+              "id": "l03-renal-disease-and-mineral-imbalances",
+              "title": "Renal Disease and Mineral Imbalances",
+              "summary": "Learners will examine how failing kidney function alters electrolyte homeostasis and bone mineral metabolism."
+            },
+            {
+              "id": "l04-hepatic-lipid-accumulation-mechanisms",
+              "title": "Hepatic Lipid Accumulation Mechanisms",
+              "summary": "Learners will understand the pathogenesis of non-alcoholic fatty liver disease through the lens of dysregulated lipid flux."
+            },
+            {
+              "id": "l05-systemic-inflammation-and-metabolism",
+              "title": "Systemic Inflammation and Metabolism",
+              "summary": "Learners will evaluate how pro-inflammatory cytokines alter resting energy expenditure and systemic protein catabolism."
+            }
+          ]
+        },
+        {
+          "id": "m04-nutritional-epidemiology-and-research",
+          "title": "Nutritional Epidemiology and Research Methods",
+          "summary": "Learners will critically appraise the design, execution, and statistical methodologies of nutritional science investigations.",
+          "lessons": [
+            {
+              "id": "l01-cohort-studies-and-confounding-variables",
+              "title": "Cohort Studies and Confounding Variables",
+              "summary": "Learners will understand the methodological strengths and inherent biases of large-scale observational population studies."
+            },
+            {
+              "id": "l02-randomized-controlled-trials-in-diet",
+              "title": "Randomized Controlled Trials in Diet",
+              "summary": "Learners will explore the challenges of achieving blinding, compliance, and adequate control groups in dietary interventions."
+            },
+            {
+              "id": "l03-dietary-assessment-methodology",
+              "title": "Dietary Assessment Methodology",
+              "summary": "Learners will examine the validity, reliability, and error sources associated with food frequency questionnaires and recalls."
+            },
+            {
+              "id": "l04-meta-analysis-and-heterogeneity",
+              "title": "Meta Analysis and Heterogeneity",
+              "summary": "Learners will understand how statistical pooling of diverse studies can highlight consensus or reveal publication bias."
+            },
+            {
+              "id": "l05-causality-criteria-in-nutrition-science",
+              "title": "Causality Criteria in Nutrition Science",
+              "summary": "Learners will evaluate Hill's criteria and the standards required to establish causal links between diet and chronic disease."
+            }
+          ]
+        },
+        {
+          "id": "m05-public-health-nutrition-and-policy",
+          "title": "Public Health Nutrition and Policy",
+          "summary": "Learners will analyze the systemic factors influencing population-level nutritional health and the evaluation of public policy interventions.",
+          "lessons": [
+            {
+              "id": "l01-global-burden-of-malnutrition",
+              "title": "Global Burden of Malnutrition",
+              "summary": "Learners will understand the epidemiological overlap of undernutrition, micronutrient deficiencies, and overnutrition globally."
+            },
+            {
+              "id": "l02-socioeconomic-determinants-of-health",
+              "title": "Socioeconomic Determinants of Health",
+              "summary": "Learners will explore how income, education, and social structures dictate food access and dietary quality."
+            },
+            {
+              "id": "l03-translating-science-into-dietary-guidelines",
+              "title": "Translating Science Into Dietary Guidelines",
+              "summary": "Learners will examine the institutional processes and political negotiations involved in crafting national dietary recommendations."
+            },
+            {
+              "id": "l04-food-systems-and-environmental",
+              "title": "Food Systems and Environmental Sustainability",
+              "summary": "Learners will understand the ecological impact of global food production methods and resource utilization patterns."
+            },
+            {
+              "id": "l05-evaluating-community-nutrition-interventions",
+              "title": "Evaluating Community Nutrition Interventions",
+              "summary": "Learners will analyze the methodologies used to measure the efficacy of large-scale public health and school nutrition programs."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-sports-nutrition-and-ergogenic-aids",
+          "title": "Advanced Sports Nutrition and Ergogenic Aids",
+          "summary": "Learners will investigate the specialized metabolic demands of athletic performance and the scientific evidence for performance-enhancing substances.",
+          "lessons": [
+            {
+              "id": "l01-bioenergetics-of-high-intensity-exercise",
+              "title": "Bioenergetics of High-Intensity Exercise",
+              "summary": "Learners will understand the temporal contribution and depletion rates of phosphagen, glycolytic, and oxidative energy systems."
+            },
+            {
+              "id": "l02-periodized-carbohydrate-and-fat-fueling",
+              "title": "Periodized Carbohydrate and Fat Fueling",
+              "summary": "Learners will explore how endurance athletes manipulate substrate availability to enhance mitochondrial adaptations."
+            },
+            {
+              "id": "l03-muscle-protein-synthesis-and-hypertrophy",
+              "title": "Muscle Protein Synthesis and Hypertrophy",
+              "summary": "Learners will examine the signaling pathways, particularly mTOR, that govern skeletal muscle growth and amino acid timing."
+            },
+            {
+              "id": "l04-thermoregulation-and-fluid-replacement",
+              "title": "Thermoregulation and Fluid Replacement",
+              "summary": "Learners will understand cardiovascular strain, electrolyte loss, and fluid dynamics during prolonged athletic exertion."
+            },
+            {
+              "id": "l05-evidence-base-for-ergogenic-supplements",
+              "title": "Evidence Base for Ergogenic Supplements",
+              "summary": "Learners will evaluate the clinical trials and mechanistic efficacy of common performance-enhancing substances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Nutrition at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-nutrient-physiology",
+          "title": "Advanced Nutrient Physiology",
+          "summary": "The learner will understand how nutrient transport, sensing and signaling at the cellular level shape whole-body physiology.",
+          "lessons": [
+            {
+              "id": "l01-membrane-transport-of-nutrients",
+              "title": "Membrane Transport of Nutrients",
+              "summary": "The learner will understand how transporters and channels move nutrients across cell membranes and why transport capacity limits absorption and tissue uptake."
+            },
+            {
+              "id": "l02-nutrient-sensing-signaling-pathways",
+              "title": "Nutrient Sensing Signaling Pathways",
+              "summary": "The learner will understand how pathways such as mTOR and AMPK let cells detect nutrient availability and adjust growth and energy use."
+            },
+            {
+              "id": "l03-endocrine-crosstalk-between-organs",
+              "title": "Endocrine Crosstalk Between Organs",
+              "summary": "The learner will understand how hormones and signaling molecules from fat, liver, muscle and gut coordinate nutrient handling across tissues."
+            },
+            {
+              "id": "l04-circadian-biology-and-meal-timing",
+              "title": "Circadian Biology and Meal Timing",
+              "summary": "The learner will understand how internal clocks influence metabolism and how strong the evidence is for effects of meal timing."
+            },
+            {
+              "id": "l05-gut-microbial-metabolite-signaling",
+              "title": "Gut Microbial Metabolite Signaling",
+              "summary": "The learner will understand how microbial products such as short-chain fatty acids and bile acid derivatives act as signals in host metabolism, and where evidence remains correlational."
+            }
+          ]
+        },
+        {
+          "id": "m02-nutritional-assessment-science",
+          "title": "Nutritional Assessment Science",
+          "summary": "The learner will understand how nutritional status is measured, the validity of each method, and how measurement error shapes conclusions.",
+          "lessons": [
+            {
+              "id": "l01-validity-and-reliability-in-assessment",
+              "title": "Validity and Reliability in Assessment",
+              "summary": "The learner will understand how accuracy, precision and bias are defined and judged for nutrition measurement tools."
+            },
+            {
+              "id": "l02-measurement-error-in-self-reported-intake",
+              "title": "Measurement Error in Self-Reported Intake",
+              "summary": "The learner will understand the types of systematic and random error in self-reported diet and how researchers attempt to correct for them."
+            },
+            {
+              "id": "l03-recovery-and-concentration-biomarkers",
+              "title": "Recovery and Concentration Biomarkers",
+              "summary": "The learner will understand how biomarkers of intake and status differ, and what each can and cannot tell us."
+            },
+            {
+              "id": "l04-body-composition-measurement-methods",
+              "title": "Body Composition Measurement Methods",
+              "summary": "The learner will understand how techniques such as DXA, bioimpedance and anthropometry estimate body composition and their relative limitations."
+            },
+            {
+              "id": "l05-setting-dietary-reference-values",
+              "title": "Setting Dietary Reference Values",
+              "summary": "The learner will understand how expert committees use evidence of varying strength and uncertainty to derive population reference intakes."
+            }
+          ]
+        },
+        {
+          "id": "m03-biostatistics-for-nutrition-research",
+          "title": "Biostatistics for Nutrition Research",
+          "summary": "The learner will understand the statistical reasoning behind nutrition studies and how to judge the strength of their conclusions.",
+          "lessons": [
+            {
+              "id": "l01-study-design-and-sampling-choices",
+              "title": "Study Design and Sampling Choices",
+              "summary": "The learner will understand how sampling, power and design choices affect what a nutrition study can legitimately conclude."
+            },
+            {
+              "id": "l02-regression-and-confounder-adjustment",
+              "title": "Regression and Confounder Adjustment",
+              "summary": "The learner will understand how regression models adjust for confounders and why residual confounding persists."
+            },
+            {
+              "id": "l03-modeling-nutrient-composition",
+              "title": "Modeling Nutrient Composition and Substitution",
+              "summary": "The learner will understand how substitution and energy-adjusted models handle the fact that foods and nutrients are eaten in combination."
+            },
+            {
+              "id": "l04-causal-inference-beyond-randomization",
+              "title": "Causal Inference Beyond Randomization",
+              "summary": "The learner will understand methods such as Mendelian randomization, natural experiments and causal diagrams and the assumptions each requires."
+            },
+            {
+              "id": "l05-reproducibility-and-research-integrity",
+              "title": "Reproducibility and Research Integrity",
+              "summary": "The learner will understand how multiple testing, publication bias, preregistration and funding influence the reliability of the nutrition literature."
+            }
+          ]
+        },
+        {
+          "id": "m04-molecular-and-systems-nutrition",
+          "title": "Molecular and Systems Nutrition",
+          "summary": "The learner will understand how omics technologies and computational approaches reveal individual variation in responses to diet.",
+          "lessons": [
+            {
+              "id": "l01-metabolomics-in-dietary-research",
+              "title": "Metabolomics in Dietary Research",
+              "summary": "The learner will understand how metabolite profiling identifies dietary exposures and metabolic responses, along with its analytical challenges."
+            },
+            {
+              "id": "l02-microbiome-sequencing-and-interpretation",
+              "title": "Microbiome Sequencing and Interpretation",
+              "summary": "The learner will understand how sequencing methods characterize gut communities and why interpreting causal roles is difficult."
+            },
+            {
+              "id": "l03-interindividual-variability-in-dietary",
+              "title": "Interindividual Variability in Dietary Response",
+              "summary": "The learner will understand the sources of differing responses to the same food and how much of this variability is reproducible."
+            },
+            {
+              "id": "l04-machine-learning-for-diet-prediction",
+              "title": "Machine Learning for Diet Prediction",
+              "summary": "The learner will understand how predictive models are built for dietary responses and the risks of overfitting and weak validation."
+            },
+            {
+              "id": "l05-evidence-for-precision-nutrition-claims",
+              "title": "Evidence for Precision Nutrition Claims",
+              "summary": "The learner will understand how to appraise commercial and academic precision nutrition claims against the current evidence base."
+            }
+          ]
+        },
+        {
+          "id": "m05-nutrition-and-chronic-disease-mechanisms",
+          "title": "Nutrition and Chronic Disease Mechanisms",
+          "summary": "The learner will understand proposed mechanisms linking dietary exposures to major chronic diseases and the strength of evidence behind them.",
+          "lessons": [
+            {
+              "id": "l01-nutrition-and-cardiovascular-disease",
+              "title": "Nutrition and Cardiovascular Disease Evidence",
+              "summary": "The learner will understand how trial, cohort and biomarker evidence is weighed for diet and cardiovascular outcomes, including areas of disagreement."
+            },
+            {
+              "id": "l02-diet-and-cancer-risk-evidence",
+              "title": "Diet and Cancer Risk Evidence",
+              "summary": "The learner will understand proposed mechanisms and the varying certainty of evidence linking dietary exposures to cancer."
+            },
+            {
+              "id": "l03-nutrition-and-neurocognitive-health",
+              "title": "Nutrition and Neurocognitive Health",
+              "summary": "The learner will understand hypotheses connecting diet to brain aging and the limits of current observational and trial data."
+            },
+            {
+              "id": "l04-nutritional-aspects-of-eating-disorders",
+              "title": "Nutritional Aspects of Eating Disorders",
+              "summary": "The learner will understand the physiological consequences of disordered eating and why nutrition science must be applied with attention to psychological context."
+            },
+            {
+              "id": "l05-early-life-programming-and-disease",
+              "title": "Early Life Programming and Disease",
+              "summary": "The learner will understand the developmental origins hypothesis, supporting human and animal evidence, and its uncertainties."
+            }
+          ]
+        },
+        {
+          "id": "m06-applied-nutrition-policy-and-ethics",
+          "title": "Applied Nutrition Policy and Ethics",
+          "summary": "The learner will understand how nutrition evidence is translated into programs, regulation and communication under ethical and practical constraints.",
+          "lessons": [
+            {
+              "id": "l01-program-design-and-implementation-science",
+              "title": "Program Design and Implementation Science",
+              "summary": "The learner will understand how nutrition programs are designed, piloted and scaled using implementation frameworks."
+            },
+            {
+              "id": "l02-economic-evaluation-of-nutrition",
+              "title": "Economic Evaluation of Nutrition Interventions",
+              "summary": "The learner will understand cost-effectiveness and cost-benefit methods and their assumptions in nutrition policy."
+            },
+            {
+              "id": "l03-food-regulation-and-industry-influence",
+              "title": "Food Regulation and Industry Influence",
+              "summary": "The learner will understand how labeling, fortification and marketing rules are made and how commercial interests shape evidence and policy."
+            },
+            {
+              "id": "l04-ethics-in-nutrition-research-and-practice",
+              "title": "Ethics in Nutrition Research and Practice",
+              "summary": "The learner will understand ethical issues such as consent, equity, conflicts of interest and respect for cultural food traditions."
+            },
+            {
+              "id": "l05-communicating-uncertain-nutrition-science",
+              "title": "Communicating Uncertain Nutrition Science",
+              "summary": "The learner will understand how to convey evidence strength, disagreement and uncertainty to the public without sensationalism or moralizing about food."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

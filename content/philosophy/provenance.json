@@ -1127,5 +1127,10 @@
       "by": "expert review (Claude), 2026-11-25",
       "changes": "12 modules / 60 lessons (draft also 12/60); all ids regenerated (3 unchanged); 41 lessons new or retitled, 19 titles kept; every module and lesson summary rewritten. Structure now follows the reference: logic folded into m01 at survey depth (was m08, after the history); late modern and twentieth-century merged into one 6-lesson module; the overloaded last module (religion, ethics, politics, science and art in 5 lessons) split into Philosophy of Religion (5), Ethics and Political Philosophy (5) and Science, Art, and Open Questions (5). Socrates moved to the ancient module with the Sophists; Shankara moved into the Vedanta lesson (removed duplicated non-dualism); Nyaya paired with Jain thought; Xunzi paired with Mencius, Mohists with the Daoists; Zhu Xi paired with Scotus and Ockham; removed the vague 'Roots of Social and Political Critique' lesson and the m01 science/faith duplicate; new lessons on cosmological, design and moral arguments, hiddenness, faith and reason, social contract, political traditions, scientific realism, science and religion, aesthetics and a closing lesson; fixed the inaccurate 'late Chinese thought' and 'global scholasticism' labels."
     }
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
   }
 }

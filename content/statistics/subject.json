@@ -389,6 +389,408 @@
           "summary": "Learners will understand how to spot and avoid misleading graphs, relative-risk headlines and cherry-picked numbers, with a closing look at how statistics connects to data science and machine learning."
         }
       ]
+    },
+    {
+      "id": "m81-upper-division",
+      "title": "Upper Division",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Statistics at the level of the upper-division courses a major takes in the third and fourth years.",
+      "modules": [
+        {
+          "id": "m01-mathematical-probability-and-distribution",
+          "title": "Mathematical Probability and Distribution Theory",
+          "summary": "Upper division majors explore joint distributions, conditional expectation, variable transformations, moment generating functions, and rigorous modes of random variable convergence.",
+          "lessons": [
+            {
+              "id": "l01-joint-distributions-and-marginal-densities",
+              "title": "Joint Distributions and Marginal Densities",
+              "summary": "Students learn how continuous and discrete random vectors describe multiple random variables simultaneously through joint and marginal probability functions."
+            },
+            {
+              "id": "l02-conditional-distributions-and-expectation",
+              "title": "Conditional Distributions and Expectation",
+              "summary": "Students understand how conditioning on one random variable updates the probability density and expected value of another variable."
+            },
+            {
+              "id": "l03-transformations-of-random-variables",
+              "title": "Transformations of Random Variables",
+              "summary": "Students explore how to derive the probability density function of a transformed random variable using the change of variables method and Jacobians."
+            },
+            {
+              "id": "l04-moment-generating-functions-and-joint",
+              "title": "Moment Generating Functions and Joint Moments",
+              "summary": "Students master using moment generating functions to find expectations, variance, covariance, and the distributions of sums of independent variables."
+            },
+            {
+              "id": "l05-modes-of-convergence-and-limit-theorems",
+              "title": "Modes of Convergence and Limit Theorems",
+              "summary": "Students distinguish between convergence in probability and convergence in distribution while examining the weak law of large numbers and central limit theorem."
+            }
+          ]
+        },
+        {
+          "id": "m02-theory-of-statistical-inference",
+          "title": "Theory of Statistical Inference",
+          "summary": "Learners analyze the mathematical foundations of point estimation, estimator properties, statistical sufficiency, and hypothesis testing theory.",
+          "lessons": [
+            {
+              "id": "l01-likelihood-function-and-maximum-likelihood",
+              "title": "The Likelihood Function and Maximum Likelihood",
+              "summary": "Learners evaluate how the likelihood function measures parameter plausibility and how maximum likelihood estimators derive optimal point estimates."
+            },
+            {
+              "id": "l02-evaluating-estimators-with-bias-and-variance",
+              "title": "Evaluating Estimators with Bias and Variance",
+              "summary": "Learners examine mean squared error, unbiasedness, efficiency, and the Cramér Rao lower bound to compare competing point estimators."
+            },
+            {
+              "id": "l03-sufficient-statistics-and-minimal",
+              "title": "Sufficient Statistics and Minimal Sufficiency",
+              "summary": "Learners apply the Fisher Neyman factorization theorem to identify statistics that capture all sample information about an unknown parameter."
+            },
+            {
+              "id": "l04-neyman-pearson-lemma-and-optimal-tests",
+              "title": "The Neyman Pearson Lemma and Optimal Tests",
+              "summary": "Learners discover how the Neyman Pearson lemma constructs the most powerful hypothesis test for choosing between two simple hypotheses."
+            },
+            {
+              "id": "l05-generalized-likelihood-ratio-tests",
+              "title": "Generalized Likelihood Ratio Tests",
+              "summary": "Learners explore how ratio tests construct powerful hypothesis tests and confidence regions for complex multi parameter models."
+            }
+          ]
+        },
+        {
+          "id": "m03-generalized-linear-models",
+          "title": "Generalized Linear Models",
+          "summary": "Students extend classical linear regression to non normal response variables using exponential families, link functions, and deviance metrics.",
+          "lessons": [
+            {
+              "id": "l01-exponential-family-of-distributions",
+              "title": "The Exponential Family of Distributions",
+              "summary": "Students recognize how unifying distributions like normal, binomial, and Poisson under the exponential family framework simplifies statistical modeling."
+            },
+            {
+              "id": "l02-link-functions-and-model-structure",
+              "title": "Link Functions and Model Structure",
+              "summary": "Students investigate how canonical link functions connect linear predictors to the expected response variable in generalized linear models."
+            },
+            {
+              "id": "l03-poisson-regression-for-count-data",
+              "title": "Poisson Regression for Count Data",
+              "summary": "Students analyze how modeling log expected counts enables regression analysis on non negative integer responses like event arrivals."
+            },
+            {
+              "id": "l04-logistic-and-binomial-regression-theory",
+              "title": "Logistic and Binomial Regression Theory",
+              "summary": "Students learn how the logit link maps probabilities to the real line, allowing linear modeling of binary and proportional outcomes."
+            },
+            {
+              "id": "l05-deviance-and-goodness-of-fit",
+              "title": "Deviance and Goodness of Fit",
+              "summary": "Students evaluate model fit and compare nested generalized linear models using deviance statistics and maximum likelihood residual analysis."
+            }
+          ]
+        },
+        {
+          "id": "m04-time-series-and-forecasting",
+          "title": "Time Series and Forecasting",
+          "summary": "Learners study dependent sequential data through autocovariance functions, autoregressive moving average models, and formal time series forecasting methods.",
+          "lessons": [
+            {
+              "id": "l01-stationarity-and-autocovariance-functions",
+              "title": "Stationarity and Autocovariance Functions",
+              "summary": "Learners understand strictly and weakly stationary time series processes by analyzing autocorrelation across distinct time lags."
+            },
+            {
+              "id": "l02-autoregressive-models-and-difference",
+              "title": "Autoregressive Models and Difference Equations",
+              "summary": "Learners examine how past values drive current observations in autoregressive models through linear stochastic difference equations."
+            },
+            {
+              "id": "l03-moving-average-models-and-invertibility",
+              "title": "Moving Average Models and Invertibility",
+              "summary": "Learners explore how persistent shocks influence time series through moving average processes and evaluate model invertibility conditions."
+            },
+            {
+              "id": "l04-combined-autoregressive-moving-average",
+              "title": "Combined Autoregressive Moving Average Models",
+              "summary": "Learners integrate autoregressive and moving average terms to build unified models for stationary and non stationary temporal processes."
+            },
+            {
+              "id": "l05-forecasting-and-model-evaluation",
+              "title": "Forecasting and Model Evaluation",
+              "summary": "Learners compute minimum mean squared error forecasts for future time periods and assess model diagnostics using residual autocorrelation."
+            }
+          ]
+        },
+        {
+          "id": "m05-multivariate-statistical-analysis",
+          "title": "Multivariate Statistical Analysis",
+          "summary": "Students analyze high dimensional vector data using multivariate normal distribution theory, dimension reduction techniques, and classification models.",
+          "lessons": [
+            {
+              "id": "l01-multivariate-normal-distribution",
+              "title": "The Multivariate Normal Distribution",
+              "summary": "Students explore the properties of random vectors, mean vectors, and covariance matrices under the joint multivariate normal distribution."
+            },
+            {
+              "id": "l02-principal-component-analysis",
+              "title": "Principal Component Analysis",
+              "summary": "Students discover how orthogonal transformations project high dimensional correlated variables into uncorrelated principal components ordered by variance."
+            },
+            {
+              "id": "l03-factor-analysis-and-latent-variables",
+              "title": "Factor Analysis and Latent Variables",
+              "summary": "Students examine how observed covariance structures can be explained by a smaller set of unobserved latent factors."
+            },
+            {
+              "id": "l04-linear-discriminant-analysis",
+              "title": "Linear Discriminant Analysis",
+              "summary": "Students construct decision boundaries between multiple groups by maximizing the ratio of between group variance to within group variance."
+            },
+            {
+              "id": "l05-multivariate-analysis-of-variance",
+              "title": "Multivariate Analysis of Variance",
+              "summary": "Students evaluate differences across group mean vectors for multiple dependent variables simultaneously using multivariate variance metrics."
+            }
+          ]
+        },
+        {
+          "id": "m06-computational-statistics-and-simulation",
+          "title": "Computational Statistics and Simulation",
+          "summary": "Learners master algorithms for numerical integration, stochastic simulation, Markov chain Monte Carlo estimation, and computational inference.",
+          "lessons": [
+            {
+              "id": "l01-monte-carlo-integration-and-simulation",
+              "title": "Monte Carlo Integration and Simulation",
+              "summary": "Learners approximate complex integrals and expectations by drawing large pseudorandom samples from target probability distributions."
+            },
+            {
+              "id": "l02-rejection-and-importance-sampling",
+              "title": "Rejection and Importance Sampling",
+              "summary": "Learners generate samples from hard to draw distributions using proposal distributions, acceptance probabilities, and importance weights."
+            },
+            {
+              "id": "l03-markov-chains-and-metropolis-hastings",
+              "title": "Markov Chains and Metropolis Hastings",
+              "summary": "Learners construct ergodic Markov chains that converge to target posterior distributions using candidate proposal distributions and acceptance steps."
+            },
+            {
+              "id": "l04-gibbs-sampling-and-bayesian-computation",
+              "title": "Gibbs Sampling and Bayesian Computation",
+              "summary": "Learners sample sequentially from full conditional distributions to perform high dimensional Bayesian parameter estimation without analytical integration."
+            },
+            {
+              "id": "l05-cross-validation-and-model-validation",
+              "title": "Cross Validation and Model Validation",
+              "summary": "Learners quantify model generalization performance using out of sample validation, k fold cross validation, and information criteria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Statistics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-probability-theory",
+          "title": "Advanced Probability Theory",
+          "summary": "The learner will understand measure-theoretic probability foundations, conditional expectation, and advanced limit theorems required for graduate-level statistical modeling.",
+          "lessons": [
+            {
+              "id": "l01-measure-spaces-and-probability-measures",
+              "title": "Measure Spaces and Probability Measures",
+              "summary": "The learner will understand sigma-algebras, probability measures, and the construction of probability spaces for continuous random variables."
+            },
+            {
+              "id": "l02-advanced-conditional-expectation",
+              "title": "Advanced Conditional Expectation",
+              "summary": "The learner will understand conditional expectation as a random variable and its properties under sigma-algebras."
+            },
+            {
+              "id": "l03-martingales-in-discrete-time",
+              "title": "Martingales in Discrete Time",
+              "summary": "The learner will understand the definition of martingales, submartingales, and supermartingales in stochastic processes."
+            },
+            {
+              "id": "l04-optional-stopping-theorems",
+              "title": "Optional Stopping Theorems",
+              "summary": "The learner will understand stopping times and how martingales behave when observed at random stopping points."
+            },
+            {
+              "id": "l05-advanced-convergence-concepts",
+              "title": "Advanced Convergence Concepts",
+              "summary": "The learner will understand convergence almost surely, in probability, in mean, and in distribution, along with their interrelations."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-statistical-inference",
+          "title": "Advanced Statistical Inference",
+          "summary": "The learner will understand decision theory, admissibility, asymptotic efficiency, and hypothesis testing optimality frameworks.",
+          "lessons": [
+            {
+              "id": "l01-decision-theory-and-loss-functions",
+              "title": "Decision Theory and Loss Functions",
+              "summary": "The learner will understand statistical decisions through loss functions, risk functions, and the minimax criterion."
+            },
+            {
+              "id": "l02-admissibility-and-stein-paradox",
+              "title": "Admissibility and Stein Paradox",
+              "summary": "The learner will understand admissible estimators, inadmissibility of standard estimators in high dimensions, and the James Stein estimator."
+            },
+            {
+              "id": "l03-asymptotic-efficiency-and-fisher-information",
+              "title": "Asymptotic Efficiency and Fisher Information",
+              "summary": "The learner will understand the Cramet Rao lower bound, asymptotic normality of maximum likelihood estimators, and efficiency."
+            },
+            {
+              "id": "l04-likelihood-ratio-tests-and-wilks-theorem",
+              "title": "Likelihood Ratio Tests and Wilks Theorem",
+              "summary": "The learner will understand likelihood ratio tests, score tests, Wald tests, and their asymptotic chi-square distributions."
+            },
+            {
+              "id": "l05-nonparametric-estimation-and-kernel-density",
+              "title": "Nonparametric Estimation and Kernel Density",
+              "summary": "The learner will understand kernel density estimation and local polynomial regression without assuming parametric families."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-linear-models-and-design",
+          "title": "Advanced Linear Models and Design",
+          "summary": "The learner will understand general linear models, mixed models, and complex experimental designs with random effects.",
+          "lessons": [
+            {
+              "id": "l01-matrix-formulation-of-linear-models",
+              "title": "Matrix Formulation of Linear Models",
+              "summary": "The learner will understand general linear models using matrix algebra, projection matrices, and the Gauss Markov theorem."
+            },
+            {
+              "id": "l02-multicollinearity-and-ridge-regression",
+              "title": "Multicollinearity and Ridge Regression",
+              "summary": "The learner will understand the impact of collinearity on variance and how ridge regression shrinks coefficients to stabilize estimation."
+            },
+            {
+              "id": "l03-lasso-and-variable-selection",
+              "title": "Lasso and Variable Selection",
+              "summary": "The learner will understand absolute penalty regression for sparse modeling and automatic variable selection."
+            },
+            {
+              "id": "l04-linear-mixed-effects-models",
+              "title": "Linear Mixed Effects Models",
+              "summary": "The learner will understand models with both fixed and random effects to analyze clustered and longitudinal data structures."
+            },
+            {
+              "id": "l05-response-surface-methodology",
+              "title": "Response Surface Methodology",
+              "summary": "The learner will understand factorial designs augmented to optimize multi-factor processes and locate stationary points."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-bayesian-computation-and-modeling",
+          "title": "Advanced Bayesian Computation and Modeling",
+          "summary": "The learner will understand modern Bayesian computation via Markov chain Monte Carlo, hierarchical models, and model comparison criteria.",
+          "lessons": [
+            {
+              "id": "l01-conjugate-priors-and-exponential-families",
+              "title": "Conjugate Priors and Exponential Families",
+              "summary": "The learner will understand natural conjugate prior distributions within the exponential dispersion family."
+            },
+            {
+              "id": "l02-metropolis-hastings-algorithms-in-practice",
+              "title": "Metropolis Hastings Algorithms in Practice",
+              "summary": "The learner will understand how to construct proposal distributions and monitor convergence for Markov chain Monte Carlo samplers."
+            },
+            {
+              "id": "l03-gibbs-sampling-and-data-augmentation",
+              "title": "Gibbs Sampling and Data Augmentation",
+              "summary": "The learner will understand sampling from full conditional distributions to simplify high dimensional posterior exploration."
+            },
+            {
+              "id": "l04-hierarchical-bayesian-modeling",
+              "title": "Hierarchical Bayesian Modeling",
+              "summary": "The learner will understand multi-level Bayesian structures that share information across groups and shrink parameter estimates."
+            },
+            {
+              "id": "l05-bayesian-model-selection-and-dic",
+              "title": "Bayesian Model Selection and DIC",
+              "summary": "The learner will understand deviance information criteria and Bayes factors for comparing nonnested hierarchical models."
+            }
+          ]
+        },
+        {
+          "id": "m05-statistical-learning-and-high-dimensional",
+          "title": "Statistical Learning and High Dimensional Data",
+          "summary": "The learner will understand modern predictive modeling, regularization, tree ensembles, and unsupervised dimensionality reduction.",
+          "lessons": [
+            {
+              "id": "l01-bias-variance-tradeoff-in-prediction",
+              "title": "Bias Variance Tradeoff in Prediction",
+              "summary": "The learner will understand how model complexity affects expected prediction error through squared bias and variance decomposition."
+            },
+            {
+              "id": "l02-splines-and-additive-models",
+              "title": "Splines and Additive Models",
+              "summary": "The learner will understand smoothing splines and generalized additive models for capturing nonlinear relationships."
+            },
+            {
+              "id": "l03-tree-ensembles-and-random-forests",
+              "title": "Tree Ensembles and Random Forests",
+              "summary": "The learner will understand bagging, boosting, and random forests to improve predictive accuracy over single regression trees."
+            },
+            {
+              "id": "l04-support-vector-machines-and-kernels",
+              "title": "Support Vector Machines and Kernels",
+              "summary": "The learner will understand maximal margin classifiers, soft margins, and the kernel trick for non-linear decision boundaries."
+            },
+            {
+              "id": "l05-clustering-and-dimensionality-reduction",
+              "title": "Clustering and Dimensionality Reduction",
+              "summary": "The learner will understand k-means clustering, hierarchical clustering, and multidimensional scaling for unsupervised analysis."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-applied-topics-and-causal-inference",
+          "title": "Advanced Applied Topics and Causal Inference",
+          "summary": "The learner will understand causal inference frameworks, survival analysis, spatial statistics, and missing data mechanisms.",
+          "lessons": [
+            {
+              "id": "l01-potential-outcomes-and-causal-inference",
+              "title": "Potential Outcomes and Causal Inference",
+              "summary": "The learner will understand the Rubin causal model, conditional independence assumptions, and propensity score matching."
+            },
+            {
+              "id": "l02-instrumental-variables-and-regression",
+              "title": "Instrumental Variables and Regression Discontinuity",
+              "summary": "The learner will understand causal estimation in the presence of unmeasured confounding using instruments and cutoffs."
+            },
+            {
+              "id": "l03-survival-analysis-and-censored-data",
+              "title": "Survival Analysis and Censored Data",
+              "summary": "The learner will understand Kaplan Meier survival curves, the log-rank test, and Cox proportional hazards regression."
+            },
+            {
+              "id": "l04-spatial-statistics-and-point-processes",
+              "title": "Spatial Statistics and Point Processes",
+              "summary": "The learner will understand spatial autocorrelation, variograms, and kriging for geostatistical data interpolation."
+            },
+            {
+              "id": "l05-missing-data-mechanisms-and-imputation",
+              "title": "Missing Data Mechanisms and Imputation",
+              "summary": "The learner will understand missing completely at random, missing at random, and multiple imputation strategies."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

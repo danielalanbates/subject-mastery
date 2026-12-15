@@ -1,0 +1,30 @@
+# Distinguishing Correlation from Causation
+
+Consider a coastal city where sales of ice cream surge every July. During those exact same weeks, emergency rooms report a sharp spike in accidental drownings. The two measurements rise together in early summer, peak in August, and plummet by November. If we look only at the numbers, the link is unmistakable. Yet nobody seriously argues that eating ice cream makes a swimmer sink, nor that nearly drowning gives someone an irresistible appetite for dessert. We recognize instinctively that tracking together is not the same thing as one event bringing about the other.
+
+In our work with decision trees and expected value, we calculated how probabilities guide choices under uncertainty. Those calculations assumed that our decisions actually produce their intended outcomes. In the real world, taking an effective action requires something stronger than mere statistical association. We need to know whether intervening on one variable, call it X, will reliably change another, call it Y. That question marks our transition into causal reasoning, where logic helps us separate what merely happens together from what actively produces change.
+
+Logicians and scientists define correlation as a mutual relationship or pattern between two or more variables. When one variable changes, the other tends to change in a predictable direction. Causation, by contrast, is an asymmetrical relationship of production. To say that event X causes event Y means that X brings about Y, contributes to its occurrence, or makes it happen by means of a specific physical, biological, or social mechanism. Correlation describes an observed pattern in data. Causation describes how reality actually works beneath the data.
+
+Before we can claim that variable X causes variable Y, the relationship must satisfy a fundamental logical test known as temporal precedence. The cause must occur before the effect in time. If an event occurs after an outcome has already taken place, it cannot be the cause of that outcome. Yet temporal precedence alone is not enough to establish causation, because many events precede others without having any causal connection to them.
+
+Whenever two factors correlate, logic offers four distinct explanations for the pattern, and direct causation is only the first. The first possibility is indeed that X causes Y, as when an increase in atmospheric carbon dioxide traps heat and warms the climate.
+
+The second possibility is reverse causation, where Y actually causes X. A researcher might observe that individuals who visit a doctor frequently report worse health than those who rarely see a doctor. It would be a blunder to conclude that medical visits make people sick. Rather, poor health causes people to seek medical attention. The correlation is real, but the causal arrow points in the opposite direction from what a hasty observer assumed.
+
+The third possibility is the common cause, sometimes called a confounding factor. Here, neither variable causes the other. Instead, an unmeasured third factor drives both independently. In our opening example, high summer temperatures are the common cause. Hot weather leads more people to buy ice cream, and hot weather prompts far more people to swim in open water, which increases drownings. The two effects mirror each other perfectly across the calendar, yet there is zero causal contact between the ice cream stand and the beach.
+
+The fourth explanation is pure coincidence, often called a spurious correlation. If a computer scans thousands of unconnected data sets, it will inevitably find two completely unrelated trends that happen to curve in the same direction over the same decade. The per capita consumption of margarine in a country might closely track the divorce rate in a particular state over ten years. No physical law connects them, and no hidden variable explains them. With enough data, random noise occasionally looks like brilliant choreography.
+
+Because the human mind naturally resists coincidence, we easily fall victim to informal logical fallacies when evaluating co-occurrences. We evolved to spot patterns, and our cognitive instinct is to weave every pattern into a causal story. Inferring cause directly from co-occurrence treats a descriptive correlation as an explanatory truth.
+
+To establish genuine causation beyond mere correlation, researchers rely on controlled experiments and randomized trials. These methods represent the gold standard of causal inquiry. By randomly assigning subjects to different groups and manipulating a single variable while keeping all other conditions constant, researchers can isolate the exact influence of that variable. When controlled experiments are impractical or unethical, scholars turn to established criteria for causal inference, such as those proposed by the epidemiologist Sir Austin Bradford Hill. These criteria include looking for a strong dose-response relationship, ensuring a plausible biological or physical mechanism, and verifying consistency across different studies and populations.
+
+Observational correlations give us valuable hypotheses, but testing those hypotheses requires systematic tools. Philosophers and logicians have developed precise methods to analyze how factors vary together under different conditions, helping us isolate genuine causes from background noise. In our next lesson, we will explore these structured techniques, beginning with John Stuart Mill's famous methods of agreement and difference.
+
+## Key ideas
+
+- A correlation is an observed statistical association between variables, whereas causation means one event actively produces or influences another.
+- Causation requires temporal precedence, meaning the cause must occur prior to the effect in time.
+- Observing that two events vary together does not prove causation, because the pattern may stem from reverse causation, an unmeasured common cause, or sheer coincidence.
+- Randomized controlled experiments serve as the gold standard for proving causation, while criteria like plausible mechanisms and consistency aid causal inference in observational settings.

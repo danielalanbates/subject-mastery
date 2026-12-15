@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Finance at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-corporate-valuation",
+          "title": "Advanced Corporate Valuation",
+          "summary": "Master sophisticated techniques for valuing complex business entities and evaluating strategic corporate investments.",
+          "lessons": [
+            {
+              "id": "l01-free-cash-flow-derivation",
+              "title": "Free Cash Flow Derivation",
+              "summary": "You will learn how to extract unlevered free cash flows from complex financial statements for valuation purposes."
+            },
+            {
+              "id": "l02-economic-value-added-framework",
+              "title": "Economic Value Added Framework",
+              "summary": "You will understand how to measure true economic profit by adjusting operating earnings for the cost of capital."
+            },
+            {
+              "id": "l03-adjusted-present-value-method",
+              "title": "Adjusted Present Value Method",
+              "summary": "You will explore separating operational cash flows from financing side effects to value highly leveraged firms."
+            },
+            {
+              "id": "l04-sum-of-the-parts-valuation",
+              "title": "Sum of the Parts Valuation",
+              "summary": "You will discover how to evaluate multi-segment conglomerates by valuing each distinct business unit independently."
+            },
+            {
+              "id": "l05-cross-border-valuation-challenges",
+              "title": "Cross Border Valuation Challenges",
+              "summary": "You will analyze how foreign exchange risk and differential inflation impact international company valuations."
+            }
+          ]
+        },
+        {
+          "id": "m02-private-equity-and-venture-capital",
+          "title": "Private Equity and Venture Capital",
+          "summary": "Explore the mechanics of private market investing, startup funding lifecycles, and leveraged buyout structuring.",
+          "lessons": [
+            {
+              "id": "l01-venture-capital-financing-rounds",
+              "title": "Venture Capital Financing Rounds",
+              "summary": "You will examine how early-stage companies raise capital across successive milestones from seed to late-stage."
+            },
+            {
+              "id": "l02-term-sheet-economics-and-control",
+              "title": "Term Sheet Economics and Control",
+              "summary": "You will understand liquidation preferences, anti-dilution provisions, and governance rights in private investments."
+            },
+            {
+              "id": "l03-leveraged-buyout-mechanics",
+              "title": "Leveraged Buyout Mechanics",
+              "summary": "You will learn how private equity sponsors use high debt loads and operational changes to generate returns."
+            },
+            {
+              "id": "l04-lbo-model-debt-sizing",
+              "title": "LBO Model Debt Sizing",
+              "summary": "You will discover how to determine maximum sustainable debt capacity based on cash flow coverage ratios."
+            },
+            {
+              "id": "l05-private-equity-exit-strategies",
+              "title": "Private Equity Exit Strategies",
+              "summary": "You will analyze how sponsors realize value through trade sales, secondary buyouts, and initial public offerings."
+            }
+          ]
+        },
+        {
+          "id": "m03-quantitative-asset-management",
+          "title": "Quantitative Asset Management",
+          "summary": "Examine mathematical approaches to portfolio construction, algorithmic trading, and systematic alpha generation.",
+          "lessons": [
+            {
+              "id": "l01-statistical-arbitrage-fundamentals",
+              "title": "Statistical Arbitrage Fundamentals",
+              "summary": "You will learn how to exploit statistical mispricings between related assets using mean reversion models."
+            },
+            {
+              "id": "l02-black-litterman-allocation-model",
+              "title": "Black Litterman Allocation Model",
+              "summary": "You will understand how to combine market equilibrium returns with investor subjective views for robust portfolios."
+            },
+            {
+              "id": "l03-risk-parity-strategy-design",
+              "title": "Risk Parity Strategy Design",
+              "summary": "You will explore constructing portfolios where each asset class contributes equally to total risk rather than capital."
+            },
+            {
+              "id": "l04-smart-beta-and-factor-timing",
+              "title": "Smart Beta and Factor Timing",
+              "summary": "You will discover how to capture specific equity risk premia through rules-based index construction."
+            },
+            {
+              "id": "l05-backtesting-pitfalls-and-overfitting",
+              "title": "Backtesting Pitfalls and Overfitting",
+              "summary": "You will analyze the dangers of data snooping and false discoveries when evaluating quantitative trading strategies."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-derivatives-engineering",
+          "title": "Advanced Derivatives Engineering",
+          "summary": "Delve into the mathematical pricing models and exotic contract structures used in modern derivative markets.",
+          "lessons": [
+            {
+              "id": "l01-black-scholes-merton-partial-differential",
+              "title": "Black Scholes Merton Partial Differential Equation",
+              "summary": "You will learn the core hedging logic and assumptions underlying continuous time option pricing models."
+            },
+            {
+              "id": "l02-volatility-smile-and-surface",
+              "title": "Volatility Smile and Surface",
+              "summary": "You will understand why implied volatility varies across strike prices and expirations in actual markets."
+            },
+            {
+              "id": "l03-exotic-options-and-path-dependency",
+              "title": "Exotic Options and Path Dependency",
+              "summary": "You will explore how barrier, asian, and digital options derive their payoffs from underlying asset trajectories."
+            },
+            {
+              "id": "l04-interest-rate-swaps-and-pricing",
+              "title": "Interest Rate Swaps and Pricing",
+              "summary": "You will discover how fixed and floating rate cash flows are valued and exchanged in institutional markets."
+            },
+            {
+              "id": "l05-credit-default-swaps-and-counterparty-risk",
+              "title": "Credit Default Swaps and Counterparty Risk",
+              "summary": "You will analyze how credit protection is structured and traded to manage corporate default exposure."
+            }
+          ]
+        },
+        {
+          "id": "m05-behavioral-corporate-finance",
+          "title": "Behavioral Corporate Finance",
+          "summary": "Investigate how psychological biases of managers and investors influence corporate decision-making and market prices.",
+          "lessons": [
+            {
+              "id": "l01-managerial-overconfidence-and-investment",
+              "title": "Managerial Overconfidence and Investment",
+              "summary": "You will learn how CEO psychological traits lead to over-investment, poor acquisitions, and excessive leverage."
+            },
+            {
+              "id": "l02-investor-sentiment-and-financing-choices",
+              "title": "Investor Sentiment and Financing Choices",
+              "summary": "You will understand how companies time the market to issue equity when valuations are irrationally high."
+            },
+            {
+              "id": "l03-earnings-guidance-and-managerial-signaling",
+              "title": "Earnings Guidance and Managerial Signaling",
+              "summary": "You will explore the psychological and informational dynamics of communication between executives and markets."
+            },
+            {
+              "id": "l04-merger-waves-and-market-feedback",
+              "title": "Merger Waves and Market Feedback",
+              "summary": "You will discover how sentiment-driven waves of corporate consolidation are reinforced by market reactions."
+            },
+            {
+              "id": "l05-organizational-architecture-and-culture",
+              "title": "Organizational Architecture and Culture",
+              "summary": "You will analyze how internal firm structures mitigate or exacerbate cognitive biases in strategic planning."
+            }
+          ]
+        },
+        {
+          "id": "m06-global-macroeconomics-and-finance",
+          "title": "Global Macroeconomics and Finance",
+          "summary": "Synthesize macroeconomic policy, currency markets, and global capital flows to evaluate systemic financial conditions.",
+          "lessons": [
+            {
+              "id": "l01-central-bank-policy-transmission-mechanisms",
+              "title": "Central Bank Policy Transmission Mechanisms",
+              "summary": "You will learn how monetary policy changes influence commercial lending rates, asset prices, and economic output."
+            },
+            {
+              "id": "l02-foreign-exchange-parity-conditions",
+              "title": "Foreign Exchange Parity Conditions",
+              "summary": "You will understand interest rate parity, purchasing power parity, and the determinants of exchange rates."
+            },
+            {
+              "id": "l03-sovereign-debt-and-country-risk",
+              "title": "Sovereign Debt and Country Risk",
+              "summary": "You will explore how governments borrow internationally and the drivers of sovereign default crises."
+            },
+            {
+              "id": "l04-global-capital-flows-and-balance-of-payments",
+              "title": "Global Capital Flows and Balance of Payments",
+              "summary": "You will discover how current account deficits and international investments circulate through the global economy."
+            },
+            {
+              "id": "l05-macroprudential-regulation-and-stability",
+              "title": "Macroprudential Regulation and Stability",
+              "summary": "You will analyze how regulators monitor and mitigate systemic risk across interconnected global financial institutions."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

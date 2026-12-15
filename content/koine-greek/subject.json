@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Koine Greek at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-intermediate-reading",
+          "title": "Advanced Intermediate Reading",
+          "summary": "Master extended narrative and epistle reading through targeted vocabulary acquisition and reading fluency strategies.",
+          "lessons": [
+            {
+              "id": "l01-markan-narrative-style-and-vocabulary",
+              "title": "Markan Narrative Style and Vocabulary",
+              "summary": "The learner will understand the rapid narrative pacing, historic presents, and common lexical patterns unique to the Gospel of Mark."
+            },
+            {
+              "id": "l02-johannine-epistolary-grammar",
+              "title": "Johannine Epistolary Grammar",
+              "summary": "The learner will analyze the minimalist vocabulary, paratactic sentence structures, and theological motifs in the letters of John."
+            },
+            {
+              "id": "l03-synoptic-parallel-passage-comparison",
+              "title": "Synoptic Parallel Passage Comparison",
+              "summary": "The learner will evaluate grammatical variations and stylistic shifts across parallel Gospel accounts using synopsis tools."
+            },
+            {
+              "id": "l04-extensive-reading-strategies-for-fluency",
+              "title": "Extensive Reading Strategies for Fluency",
+              "summary": "The learner will apply cognitive grouping and contextual guessing techniques to read larger blocks of Greek text without constant lexicon consultation."
+            },
+            {
+              "id": "l05-reading-unmodified-hellenistic-prose",
+              "title": "Reading Unmodified Hellenistic Prose",
+              "summary": "The learner will transition from biblical texts to general Koine literature by reading selected non-biblical historical narratives."
+            }
+          ]
+        },
+        {
+          "id": "m02-linguistic-theories-of-greek",
+          "title": "Linguistic Theories of Greek",
+          "summary": "Explore modern linguistic frameworks, structural semantics, and computational approaches to understanding Hellenistic Greek.",
+          "lessons": [
+            {
+              "id": "l01-structural-linguistics-and-greek",
+              "title": "Structural Linguistics and Greek",
+              "summary": "The learner will apply structuralist principles of sign, signified, and signifier to the analysis of Koine lexical units."
+            },
+            {
+              "id": "l02-valency-theory-and-verb-complements",
+              "title": "Valency Theory and Verb Complements",
+              "summary": "The learner will categorize Greek verbs by their syntactic valency and argument structures to clarify agent and patient relations."
+            },
+            {
+              "id": "l03-frame-semantics-in-vocabulary-study",
+              "title": "Frame Semantics in Vocabulary Study",
+              "summary": "The learner will use cognitive frame semantics to map semantic domains and conceptual frameworks behind New Testament word groups."
+            },
+            {
+              "id": "l04-corpus-linguistics-and-statistical-analysis",
+              "title": "Corpus Linguistics and Statistical Analysis",
+              "summary": "The learner will evaluate word frequency data, collocations, and distributional patterns using digital Greek linguistic corpora."
+            },
+            {
+              "id": "l05-pragmatics-and-speech-act-theory",
+              "title": "Pragmatics and Speech Act Theory",
+              "summary": "The learner will interpret illocutionary force and pragmatic implicature in NT dialogue and rhetorical discourse."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-exegetical-methodologies",
+          "title": "Advanced Exegetical Methodologies",
+          "summary": "Integrate grammatical data, literary context, and historical background into a cohesive exegetical process.",
+          "lessons": [
+            {
+              "id": "l01-exegetical-methodological-framework",
+              "title": "The Exegetical Methodological Framework",
+              "summary": "The learner will structure a rigorous exegetical paper by integrating textual criticism, grammar, syntax, and historical context."
+            },
+            {
+              "id": "l02-tracing-argument-flow-in-epistles",
+              "title": "Tracing Argument Flow in Epistles",
+              "summary": "The learner will map macro-level logical progressions and subordinate arguments in Pauline and general epistles."
+            },
+            {
+              "id": "l03-overcoming-exegetical-fallacies",
+              "title": "Overcoming Exegetical Fallacies",
+              "summary": "The learner will identify and avoid common linguistic traps such as the root fallacy, illegitimate totality transfer, and unwarranted semantic restriction."
+            },
+            {
+              "id": "l04-intertextuality-and-old-testament-quotations",
+              "title": "Intertextuality and Old Testament Quotations",
+              "summary": "The learner will analyze how New Testament authors adapt Septuagint texts, tracking shifts in grammar and meaning."
+            },
+            {
+              "id": "l05-synthesizing-commentary-and-research",
+              "title": "Synthesizing Commentary and Research",
+              "summary": "The learner will critically evaluate scholarly commentaries, weighing divergent grammatical arguments to form independent conclusions."
+            }
+          ]
+        },
+        {
+          "id": "m04-patristic-and-early-christian-greek",
+          "title": "Patristic and Early Christian Greek",
+          "summary": "Trace the evolution of Christian Greek literature through the Apostolic Fathers and early ecclesiastical writers.",
+          "lessons": [
+            {
+              "id": "l01-apostolic-fathers-and-transitional-greek",
+              "title": "The Apostolic Fathers and Transitional Greek",
+              "summary": "The learner will identify the linguistic shifts from canonical Koine to the emerging style of first and second-century Christian writers."
+            },
+            {
+              "id": "l02-ignatian-epistolary-rhetoric",
+              "title": "Ignatian Epistolary Rhetoric",
+              "summary": "The learner will parse the intense rhetorical style, hyperbaton, and martyrdom vocabulary in the letters of Ignatius."
+            },
+            {
+              "id": "l03-apologetic-literature-and-atticizing-trends",
+              "title": "Apologetic Literature and Atticizing Trends",
+              "summary": "The learner will recognize second-century atticizing tendencies and philosophical terminology in early Christian apologists."
+            },
+            {
+              "id": "l04-didache-and-early-liturgical-greek",
+              "title": "Didache and Early Liturgical Greek",
+              "summary": "The learner will analyze the simplified syntax, instructional imperatives, and early liturgical formulas found in the Didache."
+            },
+            {
+              "id": "l05-lexical-evolution-in-patristic-theology",
+              "title": "Lexical Evolution in Patristic Theology",
+              "summary": "The learner will track how secular Greek terms acquired specialized theological definitions in early Christian doctrinal debates."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-rhetorical-criticism",
+          "title": "Advanced Rhetorical Criticism",
+          "summary": "Examine classical Greco-Roman rhetorical categories and their application to New Testament persuasive writing.",
+          "lessons": [
+            {
+              "id": "l01-classical-rhetorical-categories-and-genres",
+              "title": "Classical Rhetorical Categories and Genres",
+              "summary": "The learner will classify New Testament documents within deliberative, demonstrative, or judicial Greco-Roman rhetorical genres."
+            },
+            {
+              "id": "l02-arrangement-and-argumentation-structures",
+              "title": "Arrangement and Argumentation Structures",
+              "summary": "The learner will identify classical structural units such as the exordium, narratio, and peroratio within Pauline letters."
+            },
+            {
+              "id": "l03-figures-of-speech-and-thought",
+              "title": "Figures of Speech and Thought",
+              "summary": "The learner will recognize and interpret stylistic devices including asyndeton, hendiadys, litotes, and paronomasia."
+            },
+            {
+              "id": "l04-ethos-pathos-and-logos-in-epistles",
+              "title": "Ethos, Pathos, and Logos in Epistles",
+              "summary": "The learner will analyze how authors establish authorial credibility, emotional appeal, and logical demonstration through grammatical choices."
+            },
+            {
+              "id": "l05-rhetorical-analysis-of-sermon-literature",
+              "title": "Rhetorical Analysis of Sermon Literature",
+              "summary": "The learner will evaluate the oral delivery style, syncopated arguments, and deliberative rhetoric of the Epistle to the Hebrews."
+            }
+          ]
+        },
+        {
+          "id": "m06-theological-lexicography-and-semantics",
+          "title": "Theological Lexicography and Semantics",
+          "summary": "Investigate the history, development, and methodology of compiling Greek lexicons and tracking theological concepts.",
+          "lessons": [
+            {
+              "id": "l01-history-of-new-testament-lexicography",
+              "title": "History of New Testament Lexicography",
+              "summary": "The learner will trace the development of Greek lexicons from early glossaries to modern comprehensive reference works like BDAG."
+            },
+            {
+              "id": "l02-diachronic-semantic-shift-analysis",
+              "title": "Diachronic Semantic Shift Analysis",
+              "summary": "The learner will trace how word meanings evolve across classical, Hellenistic, biblical, and patristic periods."
+            },
+            {
+              "id": "l03-semantic-domain-lexicons-in-practice",
+              "title": "Semantic Domain Lexicons in Practice",
+              "summary": "The learner will group and analyze related lexical items using Louw and Nida's domain-based structural framework."
+            },
+            {
+              "id": "l04-etymology-versus-contextual-usage",
+              "title": "Etymology Versus Contextual Usage",
+              "summary": "The learner will weigh historical word roots against actual pragmatic usage when determining word meaning in specific contexts."
+            },
+            {
+              "id": "l05-handling-controversial-theological-terms",
+              "title": "Handling Controversial Theological Terms",
+              "summary": "The learner will evaluate scholarly disputes over loaded theological vocabulary by examining primary text evidence and parallel literature."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

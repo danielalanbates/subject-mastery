@@ -457,5 +457,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "agy:claude-sonnet-5-5-low"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
 }

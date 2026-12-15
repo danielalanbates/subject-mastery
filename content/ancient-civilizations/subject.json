@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Ancient Civilizations at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-theoretical-frameworks-in-ancient-studies",
+          "title": "Theoretical Frameworks in Ancient Studies",
+          "summary": "This module surveys the major theoretical paradigms that shape contemporary graduate research in ancient history and archaeology.",
+          "lessons": [
+            {
+              "id": "l01-positivism-to-post-processualism",
+              "title": "From Positivism to Post-Processualism",
+              "summary": "The learner will understand the historical trajectory of archaeological theory from culture history through processual science to post-processual critiques of objectivity."
+            },
+            {
+              "id": "l02-marxist-and-political-economy-approaches",
+              "title": "Marxist and Political Economy Approaches",
+              "summary": "The learner will understand how concepts of mode of production, class struggle, and surplus extraction illuminate ancient state formation and collapse."
+            },
+            {
+              "id": "l03-gender-agency-and-identity-studies",
+              "title": "Gender, Agency, and Identity Studies",
+              "summary": "The learner will understand how feminist and gender theory moved the discipline beyond elite males to recover women, children, and non-binary roles in the material record."
+            },
+            {
+              "id": "l04-post-colonial-and-indigenous-archaeologies",
+              "title": "Post-Colonial and Indigenous Archaeologies",
+              "summary": "The learner will understand the ethical and epistemological shifts required to decolonize narratives of empire and center descendant community voices."
+            },
+            {
+              "id": "l05-network-theory-and-complexity-science",
+              "title": "Network Theory and Complexity Science",
+              "summary": "The learner will understand how graph theory and agent-based modeling reveal connectivity, resilience, and systemic risk in ancient globalization."
+            }
+          ]
+        },
+        {
+          "id": "m02-research-design-and-digital-methods",
+          "title": "Research Design and Digital Methods",
+          "summary": "This module equips learners with the technical and professional skills to design fundable projects and manage digital data workflows.",
+          "lessons": [
+            {
+              "id": "l01-formulating-research-questions-and-grant",
+              "title": "Formulating Research Questions and Grant Writing",
+              "summary": "The learner will understand the anatomy of a successful research proposal, from literature gap identification to feasible methodology and budget justification."
+            },
+            {
+              "id": "l02-gis-and-spatial-analysis-in-archaeology",
+              "title": "GIS and Spatial Analysis in Archaeology",
+              "summary": "The learner will understand how Geographic Information Systems model settlement patterns, visibility, least-cost paths, and territorial boundaries."
+            },
+            {
+              "id": "l03-3d-modeling-photogrammetry-and-virtual",
+              "title": "3D Modeling, Photogrammetry, and Virtual Reconstruction",
+              "summary": "The learner will understand the pipeline from structure-from-motion capture to scholarly 3D publication and the metadata standards that ensure reproducibility."
+            },
+            {
+              "id": "l04-database-design-and-linked-open-data",
+              "title": "Database Design and Linked Open Data",
+              "summary": "The learner will understand relational database principles, CIDOC-CRM ontology, and how to publish datasets as Linked Open Data for interoperability."
+            },
+            {
+              "id": "l05-digital-publication-and-public-engagement",
+              "title": "Digital Publication and Public Engagement",
+              "summary": "The learner will understand the shifting landscape of peer review, pre-print servers, interactive narratives, and ethical outreach to descendant communities."
+            }
+          ]
+        },
+        {
+          "id": "m03-imperial-borderlands-and-frontiers",
+          "title": "Imperial Borderlands and Frontiers",
+          "summary": "This module examines the dynamic zones of interaction between ancient empires and their neighbors through comparative archaeology and textual evidence.",
+          "lessons": [
+            {
+              "id": "l01-defining-frontiers-core-periphery-vs-network",
+              "title": "Defining Frontiers: Core-Periphery vs. Network Models",
+              "summary": "The learner will understand the theoretical shift from static border lines to fluid contact zones shaped by trade, diplomacy, and violence."
+            },
+            {
+              "id": "l02-roman-limes-archaeology-of-military-zones",
+              "title": "The Roman Limes: Archaeology of Military Zones",
+              "summary": "The learner will understand how forts, watchtowers, and civilian settlements reveal the daily reality of military occupation and cross-border exchange."
+            },
+            {
+              "id": "l03-sasanian-and-steppe-frontiers-central-asia",
+              "title": "The Sasanian and Steppe Frontiers: Central Asia",
+              "summary": "The learner will understand the Sasanian defense system, the Hephthalite wars, and the role of Sogdian merchants as cultural intermediaries on the Silk Road."
+            },
+            {
+              "id": "l04-han-china-and-the-xiongnu-diplomacy-and-wall",
+              "title": "Han China and the Xiongnu: Diplomacy and Wall Building",
+              "summary": "The learner will understand the heqin marriage treaties, the economics of the Great Wall, and the archaeological signature of nomadic confederacies."
+            },
+            {
+              "id": "l05-borderland-identities-material-culture",
+              "title": "Borderland Identities: Material Culture and Hybridity",
+              "summary": "The learner will understand how ceramics, burial rites, and bilingual inscriptions express negotiated identities in liminal spaces like Dura-Europos or the Tarim Basin."
+            }
+          ]
+        },
+        {
+          "id": "m04-ancient-economies-models-and-evidence",
+          "title": "Ancient Economies: Models and Evidence",
+          "summary": "This module advances beyond descriptive economic history to test formal models against quantified archaeological and documentary datasets.",
+          "lessons": [
+            {
+              "id": "l01-formalist-substantivist-debate-revisited",
+              "title": "The Formalist-Substantivist Debate Revisited",
+              "summary": "The learner will understand the Polanyi-Finley orthodoxy, the neoclassical counter-attack, and why the debate structures current monetary and market studies."
+            },
+            {
+              "id": "l02-new-institutional-economics-in-antiquity",
+              "title": "New Institutional Economics in Antiquity",
+              "summary": "The learner will understand how transaction costs, property rights, and contract enforcement explain the behavior of Greek poleis, Roman contractors, and temple estates."
+            },
+            {
+              "id": "l03-quantifying-trade-amphorae-shipwrecks",
+              "title": "Quantifying Trade: Amphorae, Shipwrecks, and Lead Isotopes",
+              "summary": "The learner will understand how ceramic quantification, wreck cargo statistics, and provenance science reconstruct volume, direction, and intensity of long-distance exchange."
+            },
+            {
+              "id": "l04-money-credit-and-financial-intermediation",
+              "title": "Money, Credit, and Financial Intermediation",
+              "summary": "The learner will understand the evolution from bullion to coinage, the role of trapezitai and argentarii, and the evidence for banking in temple and private archives."
+            },
+            {
+              "id": "l05-labor-slavery-and-the-great-divergence",
+              "title": "Labor, Slavery, and the Great Divergence Debate",
+              "summary": "The learner will understand the scale of chattel slavery versus dependent tenancy, wage labor in Hellenistic Egypt, and why Roman per capita GDP estimates matter for modern economic history."
+            }
+          ]
+        },
+        {
+          "id": "m05-bioarchaeology-and-archaeological-science",
+          "title": "Bioarchaeology and Archaeological Science",
+          "summary": "This module introduces the laboratory methods that transform human, animal, and plant remains into data on health, diet, migration, and environment.",
+          "lessons": [
+            {
+              "id": "l01-human-osteology-and-paleopathology-basics",
+              "title": "Human Osteology and Paleopathology Basics",
+              "summary": "The learner will understand how to age and sex skeletons, identify trauma and disease, and interpret the osteological paradox in demographic reconstruction."
+            },
+            {
+              "id": "l02-isotope-analysis-diet-mobility",
+              "title": "Isotope Analysis: Diet, Mobility, and Environment",
+              "summary": "The learner will understand the principles of strontium, oxygen, carbon, and nitrogen isotopes to trace weaning, migration, and millet versus wheat consumption."
+            },
+            {
+              "id": "l03-ancient-dna-and-population-history",
+              "title": "Ancient DNA and Population History",
+              "summary": "The learner will understand the revolution in genome-wide sequencing, contamination controls, and the ethical frameworks for sampling human remains."
+            },
+            {
+              "id": "l04-zooarchaeology-and-paleoethnobotany",
+              "title": "Zooarchaeology and Paleoethnobotany: Reconstructing Subsistence",
+              "summary": "The learner will understand quantification methods (NISP, MNI, ubiquity) and how animal management and crop regimes signal intensification or collapse."
+            },
+            {
+              "id": "l05-integrating-scientific-and-textual-evidence",
+              "title": "Integrating Scientific and Textual Evidence",
+              "summary": "The learner will understand case studies where aDNA, isotopes, and cuneiform or papyri converge or conflict on questions of plague, famine, and ethnicity."
+            }
+          ]
+        },
+        {
+          "id": "m06-comparative-early-states-global-perspectives",
+          "title": "Comparative Early States: Global Perspectives",
+          "summary": "This module applies comparative methodology to complex societies omitted from standard Mediterranean and Near Eastern curricula.",
+          "lessons": [
+            {
+              "id": "l01-nubia-and-aksum-african-state-formation",
+              "title": "Nubia and Aksum: African State Formation",
+              "summary": "The learner will understand the Kerma culture, Napatan and Meroitic kingdoms, and Aksum's unique monetization and Christianization in the Horn of Africa."
+            },
+            {
+              "id": "l02-steppe-empires-xiongnu-to-g-kt-rks",
+              "title": "The Steppe Empires: Xiongnu to Göktürks",
+              "summary": "The learner will understand how mobile pastoralists built imperial confederacies without cities, using tribute systems and dual administration."
+            },
+            {
+              "id": "l03-early-southeast-asia-funan-dvaravati",
+              "title": "Early Southeast Asia: Funan, Dvaravati, and Maritime Networks",
+              "summary": "The learner will understand the role of entrepôt trade, Indian religious models, and hydraulic adaptation in the rise of mainland and insular polities."
+            },
+            {
+              "id": "l04-pre-roman-europe-hallstatt-la-t-ne",
+              "title": "Pre-Roman Europe: Hallstatt, La Tène, and the Etruscans",
+              "summary": "The learner will understand the 'Celtic' elite exchange networks, oppida urbanization, and Etruscan city-state federation before Roman conquest."
+            },
+            {
+              "id": "l05-comparative-synthesis-variables",
+              "title": "Comparative Synthesis: Variables and Trajectories",
+              "summary": "The learner will understand how to code cross-cultural variables—writing, bureaucracy, urbanism, ideology—to test theories of primary versus secondary state formation."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

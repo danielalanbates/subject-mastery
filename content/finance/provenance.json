@@ -455,5 +455,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "agy:claude-sonnet-5-5-low"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

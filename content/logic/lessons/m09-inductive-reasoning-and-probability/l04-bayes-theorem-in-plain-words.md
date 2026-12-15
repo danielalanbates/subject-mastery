@@ -14,7 +14,7 @@ Notice the two questions that people confuse. One is: if you are sick, how likel
 
 A second example is an email spam filter. Suppose ten percent of incoming mail is spam. The word "free" appears in eighty percent of spam but only five percent of legitimate mail. Take the spam world first. Ten percent times eighty percent gives eight percent. Take the legitimate world next. Ninety percent times five percent gives four and a half percent. The total is twelve and a half percent. Divide eight by twelve and a half, and you get about sixty four percent, nearly two thirds. One clue moved the estimate a long way, because the prior was not tiny.
 
-The posterior from one round becomes the prior for the next piece of evidence. Suppose a second test is run and it also comes back positive. Suppose also that the two tests make errors independently, given whether the person is truly sick or healthy. That condition matters. Then you start from two percent and update again. The result is about twenty eight percent. That is higher, but still far from certain. A negative result would have pushed the number down instead. Evidence helps only when it favors the hypothesis.
+The posterior from one round becomes the prior for the next piece of evidence. Suppose a second test is run and it also comes back positive. Suppose also that the two tests make errors independently, given whether the person is truly sick or healthy. That condition matters. Then you start from two percent and update again. The result is about twenty eight percent. That is higher, but still far from certain. A negative result would have pushed the number down instead. Evidence raises a probability when it is more likely if the hypothesis is true, and lowers it when it is more likely if the hypothesis is false.
 
 The lesson of Bayes is that sound belief revision is disciplined arithmetic, not a gut feeling. The base rate must stay in the calculation. Evidence is never absolute. Its force depends on how much more likely it is under one hypothesis than under its rivals. Keeping that in mind makes your confidence honest and easy to check.
 
@@ -25,4 +25,4 @@ Next we turn from updating beliefs to choosing actions, using expected value and
 - A likelihood is the chance of the evidence under one assumption, so it is not a belief about the hypothesis.
 - The chance of a positive test given disease is different from the chance of disease given a positive test.
 - With a rare condition, even an accurate test can leave a positive result at only about two percent.
-- Repeated updating helps only when evidence favors the hypothesis and is independent given the truth, and a second positive here reaches just about twenty eight percent.
+- Repeated updating can raise or lower a probability, reusing the same test figures assumes the errors are independent, and a second positive here reaches only about twenty eight percent.

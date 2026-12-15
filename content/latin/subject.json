@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Latin at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-epigraphy-and-palaeography",
+          "title": "Advanced Epigraphy and Palaeography",
+          "summary": "Learners will master reading monumental inscriptions, deciphering medieval manuscripts, and understanding the physical transmission of Latin texts across centuries.",
+          "lessons": [
+            {
+              "id": "l01-deciphering-early-roman-inscriptions",
+              "title": "Deciphering Early Roman Inscriptions",
+              "summary": "Learners will understand how to read and interpret archaic inscriptions on stone and metal from the early Roman Republic."
+            },
+            {
+              "id": "l02-manuscript-tradition-and-transmission",
+              "title": "Manuscript Tradition and Transmission",
+              "summary": "Learners will explore how classical texts survived through medieval manuscript copies, monastic scribal traditions, and stemmatic descent."
+            },
+            {
+              "id": "l03-introduction-to-latin-palaeography",
+              "title": "Introduction to Latin Palaeography",
+              "summary": "Learners will study the evolution of scripts from Roman square capitals through uncial and minuscule to humanistic hands."
+            },
+            {
+              "id": "l04-decoding-medieval-abbreviations",
+              "title": "Decoding Medieval Abbreviations",
+              "summary": "Learners will master the complex system of suspension, contraction, and special signs used by medieval scribes to save parchment."
+            },
+            {
+              "id": "l05-principles-of-textual-emendation",
+              "title": "Principles of Textual Emendation",
+              "summary": "Learners will understand how modern philologists weigh manuscript variants to reconstruct and edit original authorial texts."
+            }
+          ]
+        },
+        {
+          "id": "m02-mastery-of-latin-metrics-and-rhythm",
+          "title": "Mastery of Latin Metrics and Rhythm",
+          "summary": "Learners will thoroughly analyze complex quantitative and accentual verse structures across various literary genres.",
+          "lessons": [
+            {
+              "id": "l01-advanced-dactylic-hexameter-mechanics",
+              "title": "Advanced Dactylic Hexameter Mechanics",
+              "summary": "Learners will master caesura, diaeresis, and metrical constraints in epic verse beyond basic scansion."
+            },
+            {
+              "id": "l02-lyric-meters-of-horace-and-catullus",
+              "title": "Lyric Meters of Horace and Catullus",
+              "summary": "Learners will understand the structure of Asclepiad, Alcaic, and Sapphic stanzas and how rhythm reinforces lyric meaning."
+            },
+            {
+              "id": "l03-evolution-of-elegiac-couplets",
+              "title": "The Evolution of Elegiac Couplets",
+              "summary": "Learners will examine the formal relationship between the hexameter and the pentameter in classical elegy."
+            },
+            {
+              "id": "l04-plautine-meter-and-conversational-rhythm",
+              "title": "Plautine Meter and Conversational Rhythm",
+              "summary": "Learners will explore the dramatic meters of early comedy and how spoken Latin adapts to musical accompaniment."
+            },
+            {
+              "id": "l05-medieval-accentual-latin-verse",
+              "title": "Medieval Accentual Latin Verse",
+              "summary": "Learners will analyze the shift from quantitative classical meters to accentual and rhymed medieval hymnody."
+            }
+          ]
+        },
+        {
+          "id": "m03-historiography-and-historical-methodology",
+          "title": "Historiography and Historical Methodology",
+          "summary": "Learners will analyze how Roman historians constructed narrative, evaluated sources, and deployed rhetorical speeches to shape political memory.",
+          "lessons": [
+            {
+              "id": "l01-sallust-and-the-moral-crisis",
+              "title": "Sallust and the Moral Crisis",
+              "summary": "Learners will analyze Sallust's concise, archaizing style and his interpretation of the moral decline of the Roman Republic."
+            },
+            {
+              "id": "l02-livy-and-the-monumental-past",
+              "title": "Livy and the Monumental Past",
+              "summary": "Learners will explore Livy's patriotic narrative technique and his use of historical exempla in Ab Urbe Condita."
+            },
+            {
+              "id": "l03-tacitean-irony-and-psychological-insight",
+              "title": "Tacitean Irony and Psychological Insight",
+              "summary": "Learners will examine Tacitus's compressed syntax, biting irony, and penetrating analysis of imperial court politics."
+            },
+            {
+              "id": "l04-suetonius-and-biographical-anecdote",
+              "title": "Suetonius and Biographical Anecdote",
+              "summary": "Learners will study the thematic structure of imperial biography and the use of trivia in character portrayal."
+            },
+            {
+              "id": "l05-historical-speeches-as-rhetorical-constructs",
+              "title": "Historical Speeches as Rhetorical Constructs",
+              "summary": "Learners will understand how Roman historians invented speeches to articulate political philosophies and historical causation."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-prose-composition-and-stylistics",
+          "title": "Advanced Prose Composition and Stylistics",
+          "summary": "Learners will develop the ability to write idiomatic, complex Latin prose modeled on classical standards of balance and architecture.",
+          "lessons": [
+            {
+              "id": "l01-structuring-the-periodic-sentence",
+              "title": "Structuring the Periodic Sentence",
+              "summary": "Learners will master the art of suspending meaning across subordinate clauses until a climactic main verb in professional Latin."
+            },
+            {
+              "id": "l02-subordination-and-indirect-discourse-mastery",
+              "title": "Subordination and Indirect Discourse Mastery",
+              "summary": "Learners will navigate deeply nested hypothetical scenarios and complex reported speech without ambiguity."
+            },
+            {
+              "id": "l03-lexical-precision-and-synonym-selection",
+              "title": "Lexical Precision and Synonym Selection",
+              "summary": "Learners will distinguish between nuanced synonyms in Latin to capture precise conceptual shades in translation and composition."
+            },
+            {
+              "id": "l04-rhetorical-rhythm-and-clausulae",
+              "title": "Rhetorical Rhythm and Clausulae",
+              "summary": "Learners will study the metrical cadence of prose sentence endings favored by Cicero and other master orators."
+            },
+            {
+              "id": "l05-translating-modern-concepts-into-latin",
+              "title": "Translating Modern Concepts into Latin",
+              "summary": "Learners will apply classical idiom and word-formation strategies to express contemporary ideas in authentic Latin style."
+            }
+          ]
+        },
+        {
+          "id": "m05-comparative-indo-european-philology",
+          "title": "Comparative Indo-European Philology",
+          "summary": "Learners will understand the historical development of Latin from its Indo-European roots through sound changes and morphological evolution.",
+          "lessons": [
+            {
+              "id": "l01-indo-european-origins-and-sound-laws",
+              "title": "Indo-European Origins and Sound Laws",
+              "summary": "Learners will trace how proto-language sounds shifted into Latin through regular phonological laws like Grimm's and Verner's parallels."
+            },
+            {
+              "id": "l02-vowel-gradation-and-ablaut-in-latin",
+              "title": "Vowel Gradation and Ablaut in Latin",
+              "summary": "Learners will analyze qualitative and quantitative vowel variations in root structures and verbal inflection."
+            },
+            {
+              "id": "l03-morphological-evolution-of-verb-stems",
+              "title": "Morphological Evolution of Verb Stems",
+              "summary": "Learners will examine the historical development of thematic and athematic verb conjugations from prehistoric forms."
+            },
+            {
+              "id": "l04-case-system-origins-and-syncretism",
+              "title": "Case System Origins and Syncretism",
+              "summary": "Learners will understand how the six Latin cases absorbed the functions of lost Indo-European cases like the instrumental and locative."
+            },
+            {
+              "id": "l05-italic-dialects-and-epigraphic-precursors",
+              "title": "Italic Dialects and Epigraphic Precursors",
+              "summary": "Learners will compare Latin with Faliscan, Oscan, and Umbrian to contextualize its emergence as the dominant language of Italy."
+            }
+          ]
+        },
+        {
+          "id": "m06-neo-latin-and-humanist-literature",
+          "title": "Neo-Latin and Humanist Literature",
+          "summary": "Learners will explore the post-classical renaissance of Latin as a living international language of science, philosophy, and literature.",
+          "lessons": [
+            {
+              "id": "l01-petrarch-and-the-revival-of-classical-style",
+              "title": "Petrarch and the Revival of Classical Style",
+              "summary": "Learners will study how early humanists rejected medieval Latin in favor of reconstructed Ciceronian standards."
+            },
+            {
+              "id": "l02-erasmus-and-humanist-satire",
+              "title": "Erasmus and Humanist Satire",
+              "summary": "Learners will analyze the witty, flexible Latin prose used by Erasmus to critique contemporary society and church practices."
+            },
+            {
+              "id": "l03-scientific-revolution-latin-treatises",
+              "title": "Scientific Revolution Latin Treatises",
+              "summary": "Learners will examine how figures like Copernicus and Newton adapted Latin to communicate complex empirical and mathematical discoveries."
+            },
+            {
+              "id": "l04-thomas-more-and-neo-latin-fiction",
+              "title": "Thomas More and Neo-Latin Fiction",
+              "summary": "Learners will explore the creation of utopian literature and political theory written in fluent early modern Latin."
+            },
+            {
+              "id": "l05-modern-spoken-latin-and-pedagogy",
+              "title": "Modern Spoken Latin and Pedagogy",
+              "summary": "Learners will understand contemporary methods of active spoken Latin used to maintain the language as a living medium of exchange."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

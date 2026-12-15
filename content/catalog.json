@@ -55,7 +55,7 @@
       "title": "Logic",
       "tagline": "Valid reasoning, fallacies, propositional and predicate logic.",
       "category": "Mathematics & Computing",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "computer-science",
@@ -153,7 +153,7 @@
       "title": "Political Science",
       "tagline": "Power, government, political systems and how public decisions are made.",
       "category": "Social Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "law-basics",

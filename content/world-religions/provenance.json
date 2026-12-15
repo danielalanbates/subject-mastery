@@ -400,5 +400,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
 }

@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Electronics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-semiconductor-device-physics",
+          "title": "Advanced Semiconductor Device Physics",
+          "summary": "The learner will understand the quantum mechanical and transport phenomena governing modern nanoscale semiconductor devices.",
+          "lessons": [
+            {
+              "id": "l01-quantum-mechanics-in-semiconductors",
+              "title": "Quantum Mechanics in Semiconductors",
+              "summary": "The learner will understand energy band formation, density of states, and Fermi-Dirac statistics in crystalline solids."
+            },
+            {
+              "id": "l02-carrier-transport-phenomena",
+              "title": "Carrier Transport Phenomena",
+              "summary": "The learner will understand drift, diffusion, generation, and recombination mechanisms of charge carriers in semiconductors."
+            },
+            {
+              "id": "l03-advanced-metal-oxide-semiconductor-physics",
+              "title": "Advanced Metal Oxide Semiconductor Physics",
+              "summary": "The learner will understand MOS capacitor electrostatics, work function differences, and threshold voltage tuning."
+            },
+            {
+              "id": "l04-short-channel-effects-in-transistors",
+              "title": "Short Channel Effects in Transistors",
+              "summary": "The learner will understand drain-induced barrier lowering, velocity saturation, and quantum confinement in nanoscale transistors."
+            },
+            {
+              "id": "l05-compound-semiconductor-and-heterostructures",
+              "title": "Compound Semiconductor and Heterostructures",
+              "summary": "The learner will understand bandgap engineering and high electron mobility characteristics in gallium arsenide and related materials."
+            }
+          ]
+        },
+        {
+          "id": "m02-nanoscale-vlsi-circuit-design",
+          "title": "Nanoscale VLSI Circuit Design",
+          "summary": "The learner will understand the methodologies for designing high-density, low-power integrated circuits at nanometer process nodes.",
+          "lessons": [
+            {
+              "id": "l01-advanced-cmos-inverter-dynamics",
+              "title": "Advanced CMOS Inverter Dynamics",
+              "summary": "The learner will understand propagation delay, switching energy, and short-circuit power dissipation in scaled inverters."
+            },
+            {
+              "id": "l02-static-and-dynamic-interconnect-modeling",
+              "title": "Static and Dynamic Interconnect Modeling",
+              "summary": "The learner will understand Elmore delay, crosstalk capacitance, and inductive effects in deep submicron metal routing."
+            },
+            {
+              "id": "l03-low-power-design-methodologies",
+              "title": "Low Power Design Methodologies",
+              "summary": "The learner will understand clock gating, multi-threshold CMOS techniques, and dynamic voltage and frequency scaling."
+            },
+            {
+              "id": "l04-static-timing-analysis-principles",
+              "title": "Static Timing Analysis Principles",
+              "summary": "The learner will understand setup and hold time constraints, clock skew, and arrival time propagation in synchronous circuits."
+            },
+            {
+              "id": "l05-finfet-and-emerging-transistor-architectures",
+              "title": "FinFET and Emerging Transistor Architectures",
+              "summary": "The learner will understand three-dimensional multi-gate structures and gate-all-around nanowire transistor layouts."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-mixed-signal-processing",
+          "title": "Advanced Mixed Signal Processing",
+          "summary": "The learner will understand the architectural principles and non-idealities of high-performance analog-to-digital and digital-to-analog interfaces.",
+          "lessons": [
+            {
+              "id": "l01-data-converter-performance-metrics",
+              "title": "Data Converter Performance Metrics",
+              "summary": "The learner will understand integral nonlinearity, differential nonlinearity, spurious-free dynamic range, and effective number of bits."
+            },
+            {
+              "id": "l02-nyquist-rate-converter-architectures",
+              "title": "Nyquist Rate Converter Architectures",
+              "summary": "The learner will understand successive approximation register and flash analog-to-digital converter topologies."
+            },
+            {
+              "id": "l03-oversampling-and-sigma-delta-modulation",
+              "title": "Oversampling and Sigma Delta Modulation",
+              "summary": "The learner will understand noise shaping, quantization error distribution, and digital decimation filtering."
+            },
+            {
+              "id": "l04-continuous-time-filter-synthesis",
+              "title": "Continuous Time Filter Synthesis",
+              "summary": "The learner will understand operational transconductance amplifier-capacitor and active-RC filter realizations."
+            },
+            {
+              "id": "l05-jitter-and-phase-noise-in-mixed-signal",
+              "title": "Jitter and Phase Noise in Mixed Signal Systems",
+              "summary": "The learner will understand clock jitter propagation, phase noise origins, and their impact on data conversion fidelity."
+            }
+          ]
+        },
+        {
+          "id": "m04-microwave-and-millimeter-wave-engineering",
+          "title": "Microwave and Millimeter Wave Engineering",
+          "summary": "The learner will understand electromagnetic wave propagation, scattering parameters, and high-frequency passive and active circuit design.",
+          "lessons": [
+            {
+              "id": "l01-distributed-transmission-line-theory",
+              "title": "Distributed Transmission Line Theory",
+              "summary": "The learner will understand wave equations, characteristic impedance, and reflection coefficients on high-frequency lines."
+            },
+            {
+              "id": "l02-scattering-parameters-and-signal-flow",
+              "title": "Scattering Parameters and Signal Flow",
+              "summary": "The learner will understand two-port network characterization using incident and reflected wave power ratios."
+            },
+            {
+              "id": "l03-planar-microwave-passive-components",
+              "title": "Planar Microwave Passive Components",
+              "summary": "The learner will understand microstrip lines, directional couplers, power dividers, and lumped-distributed transformations."
+            },
+            {
+              "id": "l04-high-frequency-amplifier-design-principles",
+              "title": "High Frequency Amplifier Design Principles",
+              "summary": "The learner will understand transducer power gain circles, stability factor evaluation, and noise figure optimization."
+            },
+            {
+              "id": "l05-millimeter-wave-antenna-integration",
+              "title": "Millimeter Wave Antenna Integration",
+              "summary": "The learner will understand patch antennas, phased array beamforming concepts, and substrate-integrated waveguides."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-optoelectronics-and-photonics",
+          "title": "Advanced Optoelectronics and Photonics",
+          "summary": "The learner will understand the generation, modulation, and detection of light for optical communication and sensing applications.",
+          "lessons": [
+            {
+              "id": "l01-optoelectronic-semiconductor-sources",
+              "title": "Optoelectronic Semiconductor Sources",
+              "summary": "The learner will understand stimulated emission, population inversion, and quantum well laser diode operations."
+            },
+            {
+              "id": "l02-high-speed-photodetectors",
+              "title": "High Speed Photodetectors",
+              "summary": "The learner will understand PIN photodiodes, avalanche photodiode multiplication noise, and carrier transit time limitations."
+            },
+            {
+              "id": "l03-integrated-silicon-photonics",
+              "title": "Integrated Silicon Photonics",
+              "summary": "The learner will understand silicon waveguides, ring resonators, and electro-optic modulators on chip."
+            },
+            {
+              "id": "l04-fiber-optic-communication-links",
+              "title": "Fiber Optic Communication Links",
+              "summary": "The learner will understand chromatic dispersion, attenuation mechanisms, and optical signal-to-noise ratio budgets."
+            },
+            {
+              "id": "l05-optical-sensors-and-imaging-arrays",
+              "title": "Optical Sensors and Imaging Arrays",
+              "summary": "The learner will understand charge-coupled devices, complementary metal-oxide-semiconductor image sensors, and photonic crystal sensors."
+            }
+          ]
+        },
+        {
+          "id": "m06-neuromorphic-and-quantum-electronics",
+          "title": "Neuromorphic and Quantum Electronics",
+          "summary": "The learner will understand brain-inspired computing hardware and fundamental quantum electronic device principles.",
+          "lessons": [
+            {
+              "id": "l01-memristive-devices-and-crossbar-arrays",
+              "title": "Memristive Devices and Crossbar Arrays",
+              "summary": "The learner will understand resistive switching mechanisms, hysteresis loops, and in-memory computing architectures."
+            },
+            {
+              "id": "l02-spiking-neural-network-hardware",
+              "title": "Spiking Neural Network Hardware",
+              "summary": "The learner will understand integrate-and-fire neuron circuits, axon-synapse connections, and event-driven processing."
+            },
+            {
+              "id": "l03-introduction-to-quantum-electronic-devices",
+              "title": "Introduction to Quantum Electronic Devices",
+              "summary": "The learner will understand quantum dots, single-electron transistors, and Coulomb blockade phenomena."
+            },
+            {
+              "id": "l04-superconducting-electronics-and-josephson",
+              "title": "Superconducting Electronics and Josephson Junctions",
+              "summary": "The learner will understand Cooper pairs, the Josephson effect, and rapid single-flux quantum logic principles."
+            },
+            {
+              "id": "l05-cryogenic-cmos-control-electronics",
+              "title": "Cryogenic CMOS Control Electronics",
+              "summary": "The learner will understand transistor operation at millikelvin temperatures and interfaces for quantum processors."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

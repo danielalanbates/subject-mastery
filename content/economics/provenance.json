@@ -680,6 +680,18 @@
       "revise": "skipped (review passed)",
       "seconds": 36,
       "words": 875
+    },
+    "economics/m81-upper-division/m01-advanced-microeconomic-theory/l01-constrained-optimization-and-consumer-choice": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 160,
+      "words": 929
     }
   },
   "outline": {

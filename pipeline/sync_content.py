@@ -137,9 +137,10 @@ def main():
             print("  ", r)
         return
     failed = copy(src, dst, rels)
-    for rel, _action, h in changes:
-        if rel in rels and rel not in failed and h:
-            manifest[rel] = h
+    for rel, _action, _h in changes:
+        if rel in rels and rel not in failed:
+            # What landed, not what was hashed earlier: a running writer can change the source in between.
+            manifest[rel] = _hash(os.path.join(dst, rel))
     save_manifest(manifest)
     print(f"{cmd}: copied {len(rels) - len(failed)}, failed {len(failed)}")
     for r in failed:

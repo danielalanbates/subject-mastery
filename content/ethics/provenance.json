@@ -461,5 +461,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3.8-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
 }

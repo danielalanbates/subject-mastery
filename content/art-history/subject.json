@@ -585,6 +585,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Art History at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-research-methods",
+          "title": "Advanced Research Methods",
+          "summary": "Equips learners with the practical research, writing, and digital skills required for original graduate-level art historical scholarship.",
+          "lessons": [
+            {
+              "id": "l01-archival-research-strategies",
+              "title": "Archival Research Strategies",
+              "summary": "Teaches how to locate, access, and interpret primary source documents in physical and digital archives for original arguments."
+            },
+            {
+              "id": "l02-bibliographic-management-and-mapping",
+              "title": "Bibliographic Management and Mapping",
+              "summary": "Demonstrates advanced citation software use and historiographic mapping techniques to track scholarly debates visually."
+            },
+            {
+              "id": "l03-digital-art-history-tools",
+              "title": "Digital Art History Tools",
+              "summary": "Introduces computational methods like network analysis, GIS mapping, and IIIF image viewers for new research questions."
+            },
+            {
+              "id": "l04-academic-writing-and-argumentation",
+              "title": "Academic Writing and Argumentation",
+              "summary": "Guides the structuring of thesis chapters, literature reviews, and sustained scholarly arguments across long-form writing."
+            },
+            {
+              "id": "l05-grant-writing-fellowship-applications",
+              "title": "Grant Writing Fellowship Applications",
+              "summary": "Details the rhetoric and budgeting strategies for successful research funding applications in the humanities."
+            }
+          ]
+        },
+        {
+          "id": "m02-global-art-histories",
+          "title": "Global Art Histories",
+          "summary": "Reorients the discipline beyond the Western canon through decolonial methodologies and deep dives into historically marginalized regions.",
+          "lessons": [
+            {
+              "id": "l01-decolonizing-the-discipline",
+              "title": "Decolonizing the Discipline",
+              "summary": "Explores theoretical frameworks from Mignolo to Enwezor that dismantle Eurocentric periodization and categories of analysis."
+            },
+            {
+              "id": "l02-arts-of-africa-methodologies",
+              "title": "Arts of Africa Methodologies",
+              "summary": "Surveys the historiography of African art history, emphasizing indigenous epistemologies, masquerade, and the ethics of collection."
+            },
+            {
+              "id": "l03-arts-of-ancient-americas",
+              "title": "Arts of Ancient Americas",
+              "summary": "Examines Mesoamerican and Andean visual cultures through archaeology, codices, and the challenge of pre-contact historiography."
+            },
+            {
+              "id": "l04-modern-contemporary-asian-art",
+              "title": "Modern Contemporary Asian Art",
+              "summary": "Analyzes 20th and 21st-century art across East, South, and Southeast Asia through nationalism, diaspora, and global biennials."
+            },
+            {
+              "id": "l05-global-biennials-exhibition-histories",
+              "title": "Global Biennials Exhibition Histories",
+              "summary": "Traces the rise of the biennial model from Venice to Sharjah as a primary site for constructing global contemporary art."
+            }
+          ]
+        },
+        {
+          "id": "m03-technical-art-history",
+          "title": "Technical Art History",
+          "summary": "Integrates scientific analysis and material literacy into art historical interpretation to reveal process, authenticity, and change.",
+          "lessons": [
+            {
+              "id": "l01-scientific-analysis-of-paintings",
+              "title": "Scientific Analysis of Paintings",
+              "summary": "Explains non-invasive imaging (X-radiography, infrared reflectography) and elemental mapping (XRF) for understanding underdrawings and pentimenti."
+            },
+            {
+              "id": "l02-pigments-paint-making-cultures",
+              "title": "Pigments Paint Making Cultures",
+              "summary": "Traces the global trade, chemistry, and symbolic value of colorants from lapis lazuli to synthetic aniline dyes."
+            },
+            {
+              "id": "l03-conservation-ethics-decision-making",
+              "title": "Conservation Ethics Decision Making",
+              "summary": "Debates the theoretical tensions between preservation, restoration, and the 'cult of the original' in treatment protocols."
+            },
+            {
+              "id": "l04-sculpture-materials-techniques",
+              "title": "Sculpture Materials Techniques",
+              "summary": "Details the physical properties and working processes of bronze casting, marble carving, polychromed wood, and wax modeling."
+            },
+            {
+              "id": "l05-technical-art-history-practice",
+              "title": "Technical Art History Practice",
+              "summary": "Synthesizes scientific data and connoisseurship through a case study resolving attribution or dating disputes."
+            }
+          ]
+        },
+        {
+          "id": "m04-curatorial-museum-studies",
+          "title": "Curatorial Museum Studies",
+          "summary": "Prepares learners for museum professions by covering exhibition history, ethics, collection care, and public engagement writing.",
+          "lessons": [
+            {
+              "id": "l01-exhibition-history-critical-curating",
+              "title": "Exhibition History Critical Curating",
+              "summary": "Analyzes landmark exhibitions from the 1863 Salon des Refusés to Documenta 11 as arguments in spatial form."
+            },
+            {
+              "id": "l02-provenance-research-restitution",
+              "title": "Provenance Research Restitution",
+              "summary": "Teaches the methodology of tracing ownership histories to address Nazi-looted art and colonial-era acquisitions."
+            },
+            {
+              "id": "l03-collection-management-preventive",
+              "title": "Collection Management Preventive Conservation",
+              "summary": "Covers environmental monitoring, integrated pest management, and storage solutions for long-term object stability."
+            },
+            {
+              "id": "l04-digital-curation-virtual-exhibitions",
+              "title": "Digital Curation Virtual Exhibitions",
+              "summary": "Evaluates platforms for online exhibitions, 3D scanning, and digital storytelling beyond the physical gallery walls."
+            },
+            {
+              "id": "l05-writing-wall-texts-catalogs",
+              "title": "Writing Wall Texts Catalogs",
+              "summary": "Practices translating complex scholarship into accessible didactic labels, audio guides, and scholarly catalog entries."
+            }
+          ]
+        },
+        {
+          "id": "m05-early-modern-global-exchange",
+          "title": "Early Modern Global Exchange",
+          "summary": "Investigates the movement of objects, artists, and styles across the Iberian, African, and Asian worlds from 1492 to 1800.",
+          "lessons": [
+            {
+              "id": "l01-iberian-world-colonial-latin-america",
+              "title": "Iberian World Colonial Latin America",
+              "summary": "Explores the hybrid visual culture of the Viceroyalties, focusing on indigenous agency, mestizo baroque, and featherwork."
+            },
+            {
+              "id": "l02-african-ivories-afro-portuguese-exchange",
+              "title": "African Ivories Afro-Portuguese Exchange",
+              "summary": "Analyzes Luso-African ivories, saltcellars, and oliphants as diplomatic gifts negotiating power on the West African coast."
+            },
+            {
+              "id": "l03-jesuit-missions-visual-culture-asia",
+              "title": "Jesuit Missions Visual Culture Asia",
+              "summary": "Examines the accommodation strategy in Japanese nanban art, Chinese Christian paintings, and Goan ivory sculptures."
+            },
+            {
+              "id": "l04-orientalism-european-fantasy",
+              "title": "Orientalism European Fantasy",
+              "summary": "Critiques the construction of the 'Orient' in 18th-century European decorative arts, opera, and travel imagery."
+            },
+            {
+              "id": "l05-mapping-global-trade-objects",
+              "title": "Mapping Global Trade Objects",
+              "summary": "Follows the material trajectories of porcelain, textiles, and prints to reveal early modern consumer networks."
+            }
+          ]
+        },
+        {
+          "id": "m06-contemporary-critical-debates",
+          "title": "Contemporary Critical Debates",
+          "summary": "Engages the most urgent theoretical conversations shaping art practice, criticism, and curation in the present moment.",
+          "lessons": [
+            {
+              "id": "l01-art-in-the-anthropocene",
+              "title": "Art in the Anthropocene",
+              "summary": "Surveys ecocritical art history and artistic responses to climate change, deep time, and petroculture."
+            },
+            {
+              "id": "l02-post-digital-ai-aesthetics",
+              "title": "Post-Digital AI Aesthetics",
+              "summary": "Analyzes generative art, blockchain aesthetics, and the collapse of the digital/analog distinction in post-internet practice."
+            },
+            {
+              "id": "l03-social-practice-relational-aesthetics",
+              "title": "Social Practice Relational Aesthetics",
+              "summary": "Evaluates participatory art, community engagement, and the ethical complexities of the 'social turn' since the 1990s."
+            },
+            {
+              "id": "l04-decolonial-curating-institutional-critique",
+              "title": "Decolonial Curating Institutional Critique",
+              "summary": "Assesses current museum deaccessioning, land acknowledgments, and structural reform movements within major institutions."
+            },
+            {
+              "id": "l05-writing-masters-thesis-prospectus",
+              "title": "Writing Masters Thesis Prospectus",
+              "summary": "Guides the development of a viable research question, methodology chapter, and bibliography for the culminating thesis."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

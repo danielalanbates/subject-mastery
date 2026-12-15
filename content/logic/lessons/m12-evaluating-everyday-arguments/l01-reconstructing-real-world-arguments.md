@@ -13,10 +13,11 @@ Let us practice with an argument about urban traffic. An author writes: "Our cit
 To reconstruct this, we first identify the conclusion: the city must tax downtown parking to fund light rail. Next, we rewrite the supporting reasons as clear, declarative sentences. We also need to bridge the gap between the evidence and the conclusion. The author assumes that a parking tax is a viable funding source and that light rail will effectively reduce gridlock. We make these assumptions explicit.
 
 Our standardized form now looks like this:
-Premise one: Building more highway lanes increases traffic.
-Premise two: Public transit is currently crumbling.
-Premise three: A parking tax is an appropriate way to fund public transit infrastructure.
-Premise four: Light rail is an effective solution for relieving city gridlock.
+Premise one: Our city streets are gridlocked.
+Premise two: Building more highway lanes increases traffic.
+Premise three: Public transit is currently crumbling.
+Premise four: A parking tax is an appropriate way to fund public transit infrastructure.
+Premise five: Light rail is an effective solution for relieving city gridlock.
 Conclusion: Therefore, the city must tax downtown parking to fund a light rail system.
 
 Consider a second example from a corporate sustainability report. The report states: "Consumers are demanding eco-friendly products. Our competitors have already shifted their supply chains. Our profit margins will shrink if we fail to adapt. Therefore, our firm must transition entirely to biodegradable packaging by next year."

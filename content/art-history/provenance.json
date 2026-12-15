@@ -447,6 +447,140 @@
       "revise": "skipped (review passed)",
       "seconds": 21,
       "words": 826
+    },
+    "art-history/m09-long-nineteenth-century/l01-neoclassicism-and-the-enlightenment": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 959
+    },
+    "art-history/m09-long-nineteenth-century/l02-romanticism-and-the-sublime": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 89,
+      "words": 808
+    },
+    "art-history/m09-long-nineteenth-century/l03-rise-of-realism": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 816
+    },
+    "art-history/m09-long-nineteenth-century/l04-photography-and-the-new-image": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 122,
+      "words": 819
+    },
+    "art-history/m10-impressionism-and-post-impressionism/l01-monet-and-the-fleeting-moment": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 834
+    },
+    "art-history/m10-impressionism-and-post-impressionism/l02-degas-and-the-modern-gaze": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 841
+    },
+    "art-history/m10-impressionism-and-post-impressionism/l03-seurat-and-optical-mixing": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 181,
+      "words": 772
+    },
+    "art-history/m10-impressionism-and-post-impressionism/l04-van-gogh-and-expressive-color": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 75,
+      "words": 709
+    },
+    "art-history/m10-impressionism-and-post-impressionism/l05-c-zanne-and-modern-structure": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 186,
+      "words": 734
+    },
+    "art-history/m11-modern-and-contemporary-art/l01-picasso-and-the-cubist-fragment": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 83,
+      "words": 807
+    },
+    "art-history/m11-modern-and-contemporary-art/l02-kandinsky-and-pure-abstraction": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 132,
+      "words": 904
+    },
+    "art-history/m11-modern-and-contemporary-art/l03-duchamp-and-the-readymade": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 739
     }
   },
   "outline": {
@@ -459,5 +593,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
 }

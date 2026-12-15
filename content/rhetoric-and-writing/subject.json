@@ -585,6 +585,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Rhetoric & Writing at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-classical-and-contemporary-theory",
+          "title": "Classical And Contemporary Theory",
+          "summary": "Master foundational and modern theoretical frameworks that govern how meaning and persuasion operate across human institutions.",
+          "lessons": [
+            {
+              "id": "l01-revisiting-the-platonic-sophist-debate",
+              "title": "Revisiting The Platonic Sophist Debate",
+              "summary": "You will understand the historical tension between absolute truth and contingent discourse, framing the ethical scope of graduate rhetorical study."
+            },
+            {
+              "id": "l02-habermas-and-the-public-sphere",
+              "title": "Habermas And The Public Sphere",
+              "summary": "You will analyze how rational-critical discourse shapes democratic legitimacy and structural transformations in modern societies."
+            },
+            {
+              "id": "l03-perelman-and-the-new-rhetoric",
+              "title": "Perelman And The New Rhetoric",
+              "summary": "You will apply the concept of the universal audience to construct arguments that transcend specific cultural prejudices."
+            },
+            {
+              "id": "l04-foucault-and-discourse-power",
+              "title": "Foucault And Discourse Power",
+              "summary": "You will examine how institutionalized systems of knowledge constrain what can be spoken, written, or thought."
+            },
+            {
+              "id": "l05-bourdieu-and-linguistic-capital",
+              "title": "Bourdieu And Linguistic Capital",
+              "summary": "You will evaluate how speech acts function as currency within socially stratified fields of power."
+            }
+          ]
+        },
+        {
+          "id": "m02-empirical-research-methodologies",
+          "title": "Empirical Research Methodologies",
+          "summary": "Design and execute rigorous qualitative and quantitative studies to investigate real-world writing practices and rhetorical artifacts.",
+          "lessons": [
+            {
+              "id": "l01-designing-empirical-writing-studies",
+              "title": "Designing Empirical Writing Studies",
+              "summary": "You will formulate testable research questions and select appropriate methodologies for investigating literacy and composition."
+            },
+            {
+              "id": "l02-conducting-qualitative-case-studies",
+              "title": "Conducting Qualitative Case Studies",
+              "summary": "You will master interview protocols, observational note-taking, and thick description for rich contextual analysis."
+            },
+            {
+              "id": "l03-coding-textual-data-thematically",
+              "title": "Coding Textual Data Thematically",
+              "summary": "You will develop codebooks to systematically categorize qualitative themes across large corpora of texts."
+            },
+            {
+              "id": "l04-administering-writing-center-surveys",
+              "title": "Administering Writing Center Surveys",
+              "summary": "You will design valid survey instruments and analyze statistical trends in institutional writing data."
+            },
+            {
+              "id": "l05-synthesizing-mixed-methods-findings",
+              "title": "Synthesizing Mixed Methods Findings",
+              "summary": "You will integrate qualitative insights with quantitative metrics to produce comprehensive empirical research reports."
+            }
+          ]
+        },
+        {
+          "id": "m03-pedagogy-and-composition-theory",
+          "title": "Pedagogy And Composition Theory",
+          "summary": "Develop evidence-based approaches to teaching writing, grading student work, and designing effective university curricula.",
+          "lessons": [
+            {
+              "id": "l01-history-of-composition-studies",
+              "title": "The History Of Composition Studies",
+              "summary": "You will trace the pedagogical shifts from current-traditional rhetoric to process-oriented writing instruction."
+            },
+            {
+              "id": "l02-designing-process-oriented-syllabi",
+              "title": "Designing Process-Oriented Syllabi",
+              "summary": "You will structure multi-stage writing assignments that emphasize invention, drafting, and recursive revision."
+            },
+            {
+              "id": "l03-responding-to-student-writing",
+              "title": "Responding To Student Writing",
+              "summary": "You will formulate constructive marginal feedback that prioritizes global conceptual issues over local mechanical corrections."
+            },
+            {
+              "id": "l04-implementing-peer-review-workshops",
+              "title": "Implementing Peer Review Workshops",
+              "summary": "You will facilitate structured peer evaluation sessions that build student metacognition and critical self-assessment."
+            },
+            {
+              "id": "l05-assessing-student-portfolios",
+              "title": "Assessing Student Portfolios",
+              "summary": "You will design holistic grading rubrics and portfolio evaluations that capture longitudinal student growth."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-stylistics-and-aesthetics",
+          "title": "Advanced Stylistics And Aesthetics",
+          "summary": "Manipulate sentence architecture, rhythm, and linguistic texture to elevate prose beyond mere clarity into compelling artistry.",
+          "lessons": [
+            {
+              "id": "l01-micro-syntax-and-prose-rhythm",
+              "title": "Micro-Syntax And Prose Rhythm",
+              "summary": "You will orchestrate sentence cadences, stress patterns, and clausal length to create visceral reading experiences."
+            },
+            {
+              "id": "l02-figurative-networks-and-motifs",
+              "title": "Figurative Networks And Motifs",
+              "summary": "You will extend metaphors and motifs across entire manuscripts to unify abstract thematic arguments."
+            },
+            {
+              "id": "l03-subverting-syntactic-expectations",
+              "title": "Subverting Syntactic Expectations",
+              "summary": "You will utilize periodic sentences, suspension, and intentional asymmetry to command reader attention."
+            },
+            {
+              "id": "l04-voice-of-academic-authority",
+              "title": "The Voice Of Academic Authority",
+              "summary": "You will calibrate scholarly tone to project confidence and intellectual rigor without resorting to dry jargon."
+            },
+            {
+              "id": "l05-translating-complex-theory-smoothly",
+              "title": "Translating Complex Theory Smoothly",
+              "summary": "You will render dense philosophical concepts accessible through vivid narrative scaffolding and concrete examples."
+            }
+          ]
+        },
+        {
+          "id": "m05-global-and-translingual-practices",
+          "title": "Global And Translingual Practices",
+          "summary": "Navigate linguistic diversity, cross-cultural communication challenges, and globalized text production in an interconnected world.",
+          "lessons": [
+            {
+              "id": "l01-challenging-standard-english-ideology",
+              "title": "Challenging Standard English Ideology",
+              "summary": "You will deconstruct monolingual biases in composition theory to embrace translingual and code-meshing practices."
+            },
+            {
+              "id": "l02-translating-rhetorical-strategies",
+              "title": "Translating Rhetorical Strategies",
+              "summary": "You will adapt persuasive appeals across cultural boundaries where foundational assumptions radically differ."
+            },
+            {
+              "id": "l03-localizing-technical-documentation",
+              "title": "Localizing Technical Documentation",
+              "summary": "You will modify user interfaces and instruction manuals for international markets with distinct cultural expectations."
+            },
+            {
+              "id": "l04-post-colonial-discourse-analysis",
+              "title": "Post-Colonial Discourse Analysis",
+              "summary": "You will examine how historical power dynamics shape contemporary global writing practices and institutional norms."
+            },
+            {
+              "id": "l05-designing-cross-cultural-dialogues",
+              "title": "Designing Cross-Cultural Dialogues",
+              "summary": "You will facilitate collaborative international writing projects that leverage diverse linguistic repertoires."
+            }
+          ]
+        },
+        {
+          "id": "m06-thesis-prospectus-and-defense",
+          "title": "Thesis Prospectus And Defense",
+          "summary": "Synthesize advanced scholarship, formulate an original research contribution, and defend your master's thesis proposal.",
+          "lessons": [
+            {
+              "id": "l01-identifying-the-scholarly-gap",
+              "title": "Identifying The Scholarly Gap",
+              "summary": "You will conduct exhaustive literature reviews to locate unaddressed theoretical or empirical holes in current research."
+            },
+            {
+              "id": "l02-drafting-the-thesis-statement",
+              "title": "Drafting The Thesis Statement",
+              "summary": "You will crystallize your primary research contribution into a precise, defensible central proposition."
+            },
+            {
+              "id": "l03-structuring-the-chapter-outline",
+              "title": "Structuring The Chapter Outline",
+              "summary": "You will map out the architectural arc of your proposed master's thesis from introduction to conclusion."
+            },
+            {
+              "id": "l04-anticipating-committee-objections",
+              "title": "Anticipating Committee Objections",
+              "summary": "You will stress-test your methodological design against likely scholarly critiques and counterarguments."
+            },
+            {
+              "id": "l05-defending-the-research-prospectus",
+              "title": "Defending The Research Prospectus",
+              "summary": "You will deliver a concise academic pitch and field graduate committee questions with poise and precision."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Accounting at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-financial-statement-analysis",
+          "title": "Advanced Financial Statement Analysis",
+          "summary": "Master sophisticated techniques for evaluating corporate performance and creditworthiness through multi-year financial statement adjustments.",
+          "lessons": [
+            {
+              "id": "l01-quality-of-earnings-evaluation",
+              "title": "Quality of Earnings Evaluation",
+              "summary": "You will understand how to distinguish between high-quality earnings backed by cash and low-quality earnings driven by aggressive accounting accruals."
+            },
+            {
+              "id": "l02-off-balance-sheet-financing",
+              "title": "Off Balance Sheet Financing",
+              "summary": "You will understand how to identify and quantify hidden liabilities, operating leases, and special purpose entities omitted from traditional balance sheets."
+            },
+            {
+              "id": "l03-credit-risk-assessment-models",
+              "title": "Credit Risk Assessment Models",
+              "summary": "You will understand how to apply Z-scores and probability of default metrics to gauge corporate financial distress and insolvency risks."
+            },
+            {
+              "id": "l04-sustainable-growth-rate-analytics",
+              "title": "Sustainable Growth Rate Analytics",
+              "summary": "You will understand how to calculate sustainable growth by linking profit margins, asset turnover, financial leverage, and dividend payout policies."
+            },
+            {
+              "id": "l05-multi-year-restatements-and-adjustments",
+              "title": "Multi Year Restatements and Adjustments",
+              "summary": "You will understand how to normalize financial statements across periods by removing non-recurring gains, losses, and accounting policy shifts."
+            }
+          ]
+        },
+        {
+          "id": "m02-strategic-cost-management",
+          "title": "Strategic Cost Management",
+          "summary": "Explore how advanced cost frameworks drive organizational strategy, operational efficiency, and competitive advantage.",
+          "lessons": [
+            {
+              "id": "l01-strategic-costing-and-value-chains",
+              "title": "Strategic Costing and Value Chains",
+              "summary": "You will understand how to map industry value chains to identify cost reduction opportunities and competitive differentiation points."
+            },
+            {
+              "id": "l02-target-costing-and-life-cycle",
+              "title": "Target Costing and Life Cycle",
+              "summary": "You will understand how to design products to meet strict market price points while achieving desired profit margins over their life cycle."
+            },
+            {
+              "id": "l03-customer-profitability-analysis",
+              "title": "Customer Profitability Analysis",
+              "summary": "You will understand how to trace revenues and service costs to individual customers to eliminate unprofitable relationships and reward core buyers."
+            },
+            {
+              "id": "l04-capacity-cost-management",
+              "title": "Capacity Cost Management",
+              "summary": "You will understand how to distinguish between used and unused capacity expenses to avoid misallocating overhead costs during economic downturns."
+            },
+            {
+              "id": "l05-environmental-and-sustainability-costing",
+              "title": "Environmental and Sustainability Costing",
+              "summary": "You will understand how to measure and internalize environmental compliance costs and sustainability initiatives into managerial reporting."
+            }
+          ]
+        },
+        {
+          "id": "m03-empirical-capital-markets-research",
+          "title": "Empirical Capital Markets Research",
+          "summary": "Examine how accounting information is priced by capital markets and tested through modern econometric techniques.",
+          "lessons": [
+            {
+              "id": "l01-market-efficiency-and-accounting-data",
+              "title": "Market Efficiency and Accounting Data",
+              "summary": "You will understand how semi-strong market efficiency posits that publicly available financial data is rapidly and fully incorporated into stock prices."
+            },
+            {
+              "id": "l02-event-studies-in-accounting",
+              "title": "Event Studies in Accounting",
+              "summary": "You will understand how to measure abnormal stock returns around earnings announcements to gauge the market impact of unexpected financial news."
+            },
+            {
+              "id": "l03-earnings-response-coefficients",
+              "title": "Earnings Response Coefficients",
+              "summary": "You will understand how market reactions to unexpected earnings depend on interest rates, firm risk, and earnings persistence."
+            },
+            {
+              "id": "l04-value-relevance-of-financial-disclosures",
+              "title": "Value Relevance of Financial Disclosures",
+              "summary": "You will understand how statistical models test whether book values and earnings explain cross-sectional differences in market equity values."
+            },
+            {
+              "id": "l05-behavioral-finance-and-mispricing",
+              "title": "Behavioral Finance and Mispricing",
+              "summary": "You will understand how cognitive biases and investor sentiment cause temporary market mispricing of complex accounting disclosures."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-corporate-taxation",
+          "title": "Advanced Corporate Taxation",
+          "summary": "Analyze complex federal tax codes governing corporate reorganizations, multi-state operations, and international transactions.",
+          "lessons": [
+            {
+              "id": "l01-corporate-reorganizations-and-mergers",
+              "title": "Corporate Reorganizations and Mergers",
+              "summary": "You will understand how tax-free reorganizations and asset acquisitions alter the tax basis and carryover attributes of merging firms."
+            },
+            {
+              "id": "l02-multi-state-tax-apportionment",
+              "title": "Multi State Tax Apportionment",
+              "summary": "You will understand how nexus rules and formula apportionment divide corporate taxable income among various state jurisdictions."
+            },
+            {
+              "id": "l03-international-taxation-and-transfer-pricing",
+              "title": "International Taxation and Transfer Pricing",
+              "summary": "You will understand how multinational corporations set arm's length prices for cross-border transactions between related subsidiaries."
+            },
+            {
+              "id": "l04-controlled-foreign-corporations",
+              "title": "Controlled Foreign Corporations",
+              "summary": "You will understand how subpart F income and global intangible low-taxed income provisions tax foreign subsidiary earnings currently."
+            },
+            {
+              "id": "l05-tax-shelters-and-judicial-doctrines",
+              "title": "Tax Shelters and Judicial Doctrines",
+              "summary": "You will understand how economic substance doctrines and anti-abuse rules distinguish legitimate tax planning from abusive shelters."
+            }
+          ]
+        },
+        {
+          "id": "m05-data-analytics-and-forensic-accounting",
+          "title": "Data Analytics and Forensic Accounting",
+          "summary": "Leverage modern data analytics and investigative methods to detect fraud, manipulate models, and ensure reporting integrity.",
+          "lessons": [
+            {
+              "id": "l01-benfords-law-in-fraud-detection",
+              "title": "Benfords Law in Fraud Detection",
+              "summary": "You will understand how statistical frequency distributions of digits reveal anomalies and potential manipulation in financial datasets."
+            },
+            {
+              "id": "l02-machine-learning-for-fraud-prediction",
+              "title": "Machine Learning for Fraud Prediction",
+              "summary": "You will understand how supervised classification algorithms analyze historical fraud indicators to predict misstatement risks in new audits."
+            },
+            {
+              "id": "l03-textual-analysis-of-disclosures",
+              "title": "Textual Analysis of Disclosures",
+              "summary": "You will understand how natural language processing evaluates tone, sentiment, and obfuscation in management discussion and analysis sections."
+            },
+            {
+              "id": "l04-digital-ledger-forensics",
+              "title": "Digital Ledger Forensics",
+              "summary": "You will understand how to trace digital audit trails and identify unauthorized journal entries within enterprise resource planning systems."
+            },
+            {
+              "id": "l05-continuous-auditing-and-monitoring",
+              "title": "Continuous Auditing and Monitoring",
+              "summary": "You will understand how automated transaction testing and real-time controls transform traditional periodic auditing into continuous monitoring."
+            }
+          ]
+        },
+        {
+          "id": "m06-ethics-and-contemporary-issues",
+          "title": "Ethics and Contemporary Issues",
+          "summary": "Navigate the ethical dilemmas, governance structures, and emerging standards shaping the future of the global accounting profession.",
+          "lessons": [
+            {
+              "id": "l01-virtue-ethics-and-professional-judgment",
+              "title": "Virtue Ethics and Professional Judgment",
+              "summary": "You will understand how philosophical frameworks guide professional accountants when facing difficult ethical gray areas in practice."
+            },
+            {
+              "id": "l02-whistleblower-protection-and-culture",
+              "title": "Whistleblower Protection and Culture",
+              "summary": "You will understand how corporate ethical culture and statutory whistleblower protections deter fraud and encourage internal reporting."
+            },
+            {
+              "id": "l03-esg-reporting-and-assurance-standards",
+              "title": "ESG Reporting and Assurance Standards",
+              "summary": "You will understand how environmental, social, and governance metrics are measured, disclosed, and assured alongside financial statements."
+            },
+            {
+              "id": "l04-cryptocurrency-and-digital-assets",
+              "title": "Cryptocurrency and Digital Assets",
+              "summary": "You will understand how blockchain-based tokens, cryptocurrencies, and decentralized finance protocols are classified and measured under current rules."
+            },
+            {
+              "id": "l05-future-of-the-profession",
+              "title": "The Future of the Profession",
+              "summary": "You will understand how artificial intelligence, automation, and global standard convergence are redefining the role of the master accountant."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

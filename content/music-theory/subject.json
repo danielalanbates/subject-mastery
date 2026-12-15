@@ -585,6 +585,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Music Theory at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-schenkerian-analysis-and-tonal-structure",
+          "title": "Schenkerian Analysis and Tonal Structure",
+          "summary": "Learners will understand the theoretical foundations and analytical practice of Heinrich Schenker's multi-layered approach to tonal structure.",
+          "lessons": [
+            {
+              "id": "l01-fundamental-structure-and-the-ursatz",
+              "title": "Fundamental Structure and the Ursatz",
+              "summary": "Learners will understand the background-level archetype of tonic triad unfolding through the fundamental line and bass arpeggiation."
+            },
+            {
+              "id": "l02-prolongation-and-the-middleground",
+              "title": "Prolongation and the Middleground",
+              "summary": "Learners will understand how middleground elaborations — neighbor notes, passing motions, and register transfers — expand the background structure."
+            },
+            {
+              "id": "l03-graphic-notation-and-analytical-protocol",
+              "title": "Graphic Notation and Analytical Protocol",
+              "summary": "Learners will understand the conventions of stem-beam graphs, slur hierarchies, and Roman numeral integration in Schenkerian notation."
+            },
+            {
+              "id": "l04-schenkerian-analysis-of-sonata-form",
+              "title": "Schenkerian Analysis of Sonata Form",
+              "summary": "Learners will understand how large-scale tonal trajectories map onto exposition, development, and recapitulation in classical sonata movements."
+            },
+            {
+              "id": "l05-critiques-and-extensions-of-schenkerian",
+              "title": "Critiques and Extensions of Schenkerian Theory",
+              "summary": "Learners will understand post-Schenkerian debates including Salzer's structural hearing, Rothstein's phrase rhythm, and feminist and corpus-based critiques."
+            }
+          ]
+        },
+        {
+          "id": "m02-transformational-and-neo-riemannian-theory",
+          "title": "Transformational and Neo-Riemannian Theory",
+          "summary": "Learners will understand modern geometric and transformational models of harmonic motion that transcend functional tonality.",
+          "lessons": [
+            {
+              "id": "l01-tonnetz-and-triadic-transformations",
+              "title": "The Tonnetz and Triadic Transformations",
+              "summary": "Learners will understand the planar lattice of major and minor triads connected by parallel, leading-tone, and relative operations."
+            },
+            {
+              "id": "l02-harmonic-systems-and-dualistic-theory",
+              "title": "Harmonic Systems and Dualistic Theory",
+              "summary": "Learners will understand the historical lineage from Hugo Riemann's dualism through Lewin's generalized interval systems to contemporary transformation theory."
+            },
+            {
+              "id": "l03-voice-leading-parsimony-and-geometric-models",
+              "title": "Voice-Leading Parsimony and Geometric Models",
+              "summary": "Learners will understand how minimal voice-leading distance generates harmonic syntax in chromatic music via cube and torus topologies."
+            },
+            {
+              "id": "l04-analyzing-chromatic-music",
+              "title": "Analyzing Chromatic Music with Transformations",
+              "summary": "Learners will understand analytical strategies for Schubert, Wagner, and Brahms using PLR networks and contextual inversion."
+            },
+            {
+              "id": "l05-extensions-to-seventh-chords-and-beyond",
+              "title": "Extensions to Seventh Chords and Beyond",
+              "summary": "Learners will understand recent expansions including tetrachordal Tonnetze, voice-leading spaces for seventh chords, and scale-theoretic generalizations."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-post-tonal-analysis",
+          "title": "Advanced Post-Tonal Analysis",
+          "summary": "Learners will understand sophisticated analytical frameworks for atonal, serial, and post-serial repertoires beyond introductory set theory.",
+          "lessons": [
+            {
+              "id": "l01-generalized-interval-systems-and-gis",
+              "title": "Generalized Interval Systems and GIS",
+              "summary": "Learners will understand Lewin's mathematical framework for modeling intervallic relationships in any musical space, not just pitch-class."
+            },
+            {
+              "id": "l02-klumpenhouwer-networks-and-isography",
+              "title": "Klumpenhouwer Networks and Isography",
+              "summary": "Learners will understand network analysis that maps transformational isographies between pitch-class sets and their internal structure."
+            },
+            {
+              "id": "l03-serial-analysis-row-structure-and-strategy",
+              "title": "Serial Analysis: Row Structure and Strategy",
+              "summary": "Learners will understand combinatoriality, invariance, partitioning, and row-derived form in Schoenberg, Webern, and Babbitt."
+            },
+            {
+              "id": "l04-set-class-theory-in-analytical-practice",
+              "title": "Set-Class Theory in Analytical Practice",
+              "summary": "Learners will understand Fortean and Morrisian set-class taxonomy, Z-relations, and segmental analysis in works by Stravinsky and Bartók."
+            },
+            {
+              "id": "l05-analyzing-post-tonal-form-and-process",
+              "title": "Analyzing Post-Tonal Form and Process",
+              "summary": "Learners will understand formal strategies — associational, parametric, and proportional — in music without tonal teleology."
+            }
+          ]
+        },
+        {
+          "id": "m04-rhythm-meter-and-form-in-contemporary-music",
+          "title": "Rhythm, Meter, and Form in Contemporary Music",
+          "summary": "Learners will understand advanced theories of temporal organization in twentieth- and twenty-first-century repertoires.",
+          "lessons": [
+            {
+              "id": "l01-meter-and-grouping-beyond-isoperiodicity",
+              "title": "Meter and Grouping Beyond Isoperiodicity",
+              "summary": "Learners will understand Hasty's projective meter, London's many meters hypothesis, and Krebs's metrical dissonance in non-regular pulse streams."
+            },
+            {
+              "id": "l02-metric-dissonance-and-conflict-types",
+              "title": "Metric Dissonance and Conflict Types",
+              "summary": "Learners will understand displacement, grouping, and pulse-layer dissonances as structural agents in Brahms, Stravinsky, and Carter."
+            },
+            {
+              "id": "l03-form-in-post-tonal-and-contemporary-music",
+              "title": "Form in Post-Tonal and Contemporary Music",
+              "summary": "Learners will understand Caplin's formal functions, Hepokoski and Darcy's sonata theory, and newer models for through-composed and open forms."
+            },
+            {
+              "id": "l04-rhythm-in-spectral-and-minimalist-music",
+              "title": "Rhythm in Spectral and Minimalist Music",
+              "summary": "Learners will understand process-based temporal design in Grisey's periodicity, Reich's phasing, and Glass's additive rhythm."
+            },
+            {
+              "id": "l05-computational-and-cognitive-models-of-rhythm",
+              "title": "Computational and Cognitive Models of Rhythm",
+              "summary": "Learners will understand empirical approaches including entrainment theory, corpus-based meter finding, and performance timing analysis."
+            }
+          ]
+        },
+        {
+          "id": "m05-history-of-music-theory-and-historiography",
+          "title": "History of Music Theory and Historiography",
+          "summary": "Learners will understand the intellectual genealogy of theoretical concepts from antiquity to current disciplinary debates.",
+          "lessons": [
+            {
+              "id": "l01-ancient-and-medieval-foundations",
+              "title": "Ancient and Medieval Foundations",
+              "summary": "Learners will understand Pythagorean ratios, Boethian transmission, modal theory, and the emergence of polyphonic treatise traditions."
+            },
+            {
+              "id": "l02-rameau-weber-and-functional-harmony",
+              "title": "Rameau, Weber, and Functional Harmony",
+              "summary": "Learners will understand the shift from thoroughbass to fundamental bass, root progression theory, and Roman numeral analysis."
+            },
+            {
+              "id": "l03-riemann-schenker-and-the-german-tradition",
+              "title": "Riemann, Schenker, and the German Tradition",
+              "summary": "Learners will understand harmonic dualism, functional theory, and structural hearing as competing frameworks for tonal coherence."
+            },
+            {
+              "id": "l04-american-theory-from-piston-to-forte",
+              "title": "American Theory: From Piston to Forte",
+              "summary": "Learners will understand the institutional rise of music theory in the US, the textbook tradition, and the set-theoretic revolution."
+            },
+            {
+              "id": "l05-current-debates-pluralism-and-public",
+              "title": "Current Debates: Pluralism and Public Musicology",
+              "summary": "Learners will understand challenges to the canon, corpus studies, global music theory, and the field's engagement with social justice."
+            }
+          ]
+        },
+        {
+          "id": "m06-research-methods-and-professional-practice",
+          "title": "Research Methods and Professional Practice",
+          "summary": "Learners will understand the scholarly tools, writing conventions, and career pathways for professional music theorists.",
+          "lessons": [
+            {
+              "id": "l01-bibliography-sources-and-digital-tools",
+              "title": "Bibliography, Sources, and Digital Tools",
+              "summary": "Learners will understand RILM, JSTOR, music encoding initiatives, reference managers, and critical editing of theoretical texts."
+            },
+            {
+              "id": "l02-analytical-writing-from-observation",
+              "title": "Analytical Writing: From Observation to Argument",
+              "summary": "Learners will understand the rhetoric of analytical prose: claim, evidence, graphical support, and engagement with secondary literature."
+            },
+            {
+              "id": "l03-corpus-studies-and-computational-musicology",
+              "title": "Corpus Studies and Computational Musicology",
+              "summary": "Learners will understand statistical analysis of symbolic scores, Python music21 workflows, and reproducibility in empirical research."
+            },
+            {
+              "id": "l04-pedagogy-of-music-theory-curriculum",
+              "title": "Pedagogy of Music Theory: Curriculum and Assessment",
+              "summary": "Learners will understand learning objectives, spiral curriculum design, aural skills integration, and inclusive assessment practices."
+            },
+            {
+              "id": "l05-professional-portfolio-conferences",
+              "title": "Professional Portfolio: Conferences, Publications, Career",
+              "summary": "Learners will understand abstract writing, peer review, journal selection, dissertation-to-book pipelines, and academic job markets."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

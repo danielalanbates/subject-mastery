@@ -565,6 +565,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "World Religions at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-methodologies-in-religious-studies",
+          "title": "Advanced Methodologies in Religious Studies",
+          "summary": "Master graduate-level research tools, phenomenological approaches, and the philosophy of religion necessary for advanced academic inquiry.",
+          "lessons": [
+            {
+              "id": "l01-phenomenology-and-lived-experience",
+              "title": "Phenomenology and Lived Experience",
+              "summary": "The learner will understand how the phenomenological epoché allows scholars to examine religious experiences from the perspective of the believer."
+            },
+            {
+              "id": "l02-genealogy-and-power-dynamics",
+              "title": "Genealogy and Power Dynamics",
+              "summary": "The learner will understand Foucault's genealogical method and how it tracks the institutionalized construction of religious categories over time."
+            },
+            {
+              "id": "l03-cognitive-science-of-religion",
+              "title": "Cognitive Science of Religion",
+              "summary": "The learner will understand evolutionary and cognitive frameworks that explain recurring patterns of belief and ritual across disparate cultures."
+            },
+            {
+              "id": "l04-spatial-theory-and-sacred-geography",
+              "title": "Spatial Theory and Sacred Geography",
+              "summary": "The learner will understand how sacred spaces are socially produced, mapped, and transformed through ritualized human geography."
+            },
+            {
+              "id": "l05-ethnography-in-religious-studies",
+              "title": "Ethnography in Religious Studies",
+              "summary": "The learner will understand participant observation and qualitative fieldwork methodologies used to study contemporary lived religion."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-philosophy-of-religion",
+          "title": "Advanced Philosophy of Religion",
+          "summary": "Explore rigorous metaphysical debates, existentialist philosophy, and epistemological problems regarding the divine.",
+          "lessons": [
+            {
+              "id": "l01-analytic-philosophy-of-religion",
+              "title": "Analytic Philosophy of Religion",
+              "summary": "The learner will understand logical formulations of divine attributes, modal logic, and modern defenses of classical theism."
+            },
+            {
+              "id": "l02-problem-of-evil-and-theodicy",
+              "title": "Problem of Evil and Theodicy",
+              "summary": "The learner will understand classical and contemporary defenses, from Leibniz to skeptical theism, addressing suffering in structured cosmos."
+            },
+            {
+              "id": "l03-existentialism-and-religious-faith",
+              "title": "Existentialism and Religious Faith",
+              "summary": "The learner will understand Kierkegaardian subjective truth, absurdity, and the leap of faith in modern existential philosophy."
+            },
+            {
+              "id": "l04-epistemology-of-religious-belief",
+              "title": "Epistemology of Religious Belief",
+              "summary": "The learner will understand reformed epistemology, properly basic beliefs, and the rationality of religious adherence."
+            },
+            {
+              "id": "l05-pluralism-and-religious-diversity",
+              "title": "Pluralism and Religious Diversity",
+              "summary": "The learner will understand Hick's religious pluralism and competing exclusivist, inclusivist, and pluralist philosophical models."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-comparative-theologies",
+          "title": "Advanced Comparative Theologies",
+          "summary": "Investigate sophisticated cross-cultural theological dialogues and structural comparisons between major religious worldviews.",
+          "lessons": [
+            {
+              "id": "l01-comparative-soteriology-across-traditions",
+              "title": "Comparative Soteriology Across Traditions",
+              "summary": "The learner will understand structural similarities and metaphysical differences in liberation, salvation, and awakening across global traditions."
+            },
+            {
+              "id": "l02-monistic-metaphysics-and-non-dualism",
+              "title": "Monistic Metaphysics and Non Dualism",
+              "summary": "The learner will understand Advaita Vedanta, Mahayana Madhyamaka, and Sufi Wahdat al Wujud as comparative non-dual systems."
+            },
+            {
+              "id": "l03-creation-ex-nihilo-versus-emanationism",
+              "title": "Creation Ex Nihilo Versus Emanationism",
+              "summary": "The learner will understand the theological mechanics of creation from nothing versus cosmic emanation models in Abrahamic and Dharmic thought."
+            },
+            {
+              "id": "l04-prophecy-and-revelation-comparative-models",
+              "title": "Prophecy and Revelation Comparative Models",
+              "summary": "The learner will understand how prophetic authority, scripture transmission, and divine revelation are conceptualized across traditions."
+            },
+            {
+              "id": "l05-asceticism-and-monasticism-compared",
+              "title": "Asceticism and Monasticism Compared",
+              "summary": "The learner will understand ascetic discipline, renunciation, and communal monastic structures in Christian, Buddhist, and Jain traditions."
+            }
+          ]
+        },
+        {
+          "id": "m04-sociology-of-religion-and-secularization",
+          "title": "Sociology of Religion and Secularization",
+          "summary": "Examine advanced sociological models of secularization, religious markets, and the shifting role of faith in modern states.",
+          "lessons": [
+            {
+              "id": "l01-classical-and-modern-secularization-theory",
+              "title": "Classical and Modern Secularization Theory",
+              "summary": "The learner will understand the evolution of secularization paradigms from Weber and Berger to contemporary revisions of the thesis."
+            },
+            {
+              "id": "l02-rational-choice-and-religious-economies",
+              "title": "Rational Choice and Religious Economies",
+              "summary": "The learner will understand supply side economic models applied to religious institutions, pluralism, and consumer choice."
+            },
+            {
+              "id": "l03-religion-and-nationalism-in-modern-states",
+              "title": "Religion and Nationalism in Modern States",
+              "summary": "The learner will understand the entanglement of religious identity with nationalist movements across post colonial and Western states."
+            },
+            {
+              "id": "l04-new-age-and-holistic-milieus",
+              "title": "New Age and Holistic Milieus",
+              "summary": "The learner will understand expressive individualism and holistic spiritual markets as sociological phenomena of late modernity."
+            },
+            {
+              "id": "l05-globalized-fundamentalisms",
+              "title": "Globalized Fundamentalisms",
+              "summary": "The learner will understand the sociological and reactive characteristics of fundamentalist movements within globalized contexts."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-hermeneutics-and-textual-analysis",
+          "title": "Advanced Hermeneutics and Textual Analysis",
+          "summary": "Master graduate-level theories of interpretation, deconstruction, and ideological critique applied to sacred canons.",
+          "lessons": [
+            {
+              "id": "l01-philosophical-hermeneutics-and-gadamer",
+              "title": "Philosophical Hermeneutics and Gadamer",
+              "summary": "The learner will understand the fusion of horizons, historical consciousness, and the role of tradition in textual interpretation."
+            },
+            {
+              "id": "l02-deconstruction-and-radical-theology",
+              "title": "Deconstruction and Radical Theology",
+              "summary": "The learner will understand Derridean deconstruction, apophatic theology, and readings of sacred texts without absolute foundations."
+            },
+            {
+              "id": "l03-post-colonial-biblical-and-quranc-reading",
+              "title": "Post Colonial Biblical and Quranc Reading",
+              "summary": "The learner will understand how marginalized scholars subvert imperialist readings of foundational Western and Islamic texts."
+            },
+            {
+              "id": "l04-psychoanalytic-approaches-to-scripture",
+              "title": "Psychoanalytic Approaches to Scripture",
+              "summary": "The learner will understand Lacanian and Freudian readings of sacred narratives, ritual prohibitions, and divine figures."
+            },
+            {
+              "id": "l05-reader-response-and-affective-poetics",
+              "title": "Reader Response and Affective Poetics",
+              "summary": "The learner will understand how reader response theory shifts textual authority toward the community of interpreters."
+            }
+          ]
+        },
+        {
+          "id": "m06-religion-ethics-and-global-crises",
+          "title": "Religion, Ethics, and Global Crises",
+          "summary": "Analyze how religious communities engage with contemporary planetary crises, bioethical dilemmas, and global justice.",
+          "lessons": [
+            {
+              "id": "l01-global-eco-theology-and-climate-ethics",
+              "title": "Global Eco Theology and Climate Ethics",
+              "summary": "The learner will understand religious environmental ethics, eco-justice initiatives, and sacred ecology frameworks worldwide."
+            },
+            {
+              "id": "l02-transhumanism-and-posthumanist-religions",
+              "title": "Transhumanism and Posthumanist Religions",
+              "summary": "The learner will understand emerging religious responses to cybernetic enhancement, artificial intelligence, and bodily transcendence."
+            },
+            {
+              "id": "l03-comparative-just-war-and-pacifism",
+              "title": "Comparative Just War and Pacifism",
+              "summary": "The learner will understand normative frameworks of violence, holy war, and pacifism across Abrahamic and Dharmic ethics."
+            },
+            {
+              "id": "l04-global-justice-and-economic-ethics",
+              "title": "Global Justice and Economic Ethics",
+              "summary": "The learner will understand religious critiques of global capitalism, poverty alleviation models, and distributive justice doctrines."
+            },
+            {
+              "id": "l05-human-rights-and-religious-particularism",
+              "title": "Human Rights and Religious Particularism",
+              "summary": "The learner will understand the theoretical tensions between universal human rights frameworks and traditional religious moral laws."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

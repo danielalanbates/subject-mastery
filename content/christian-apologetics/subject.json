@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Christian Apologetics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-philosophy-of-religion",
+          "title": "Advanced Philosophy of Religion",
+          "summary": "Graduate-level exploration of divine attributes, timelessness, divine simplicity, and modal ontological frameworks.",
+          "lessons": [
+            {
+              "id": "l01-divine-aseity-and-necessary-being",
+              "title": "Divine Aseity and Necessary Being",
+              "summary": "The learner will understand how advocates define God's absolute self-existence and how critics challenge modal necessity."
+            },
+            {
+              "id": "l02-doctrine-of-divine-simplicity",
+              "title": "The Doctrine of Divine Simplicity",
+              "summary": "The learner will understand the classical metaphysical view that God has no parts and the contemporary analytical objections to it."
+            },
+            {
+              "id": "l03-divine-omniscience-and-human-freedom",
+              "title": "Divine Omniscience and Human Freedom",
+              "summary": "The learner will understand how open theism, middle knowledge, and eternalism resolve the tension between foreknowledge and free will."
+            },
+            {
+              "id": "l04-omnipotence-and-paradox-resolution",
+              "title": "Omnipotence and Paradox Resolution",
+              "summary": "The learner will understand how philosophers handle traditional paradoxes of power and the logical bounds of divine action."
+            },
+            {
+              "id": "l05-divine-eternity-and-temporal-relations",
+              "title": "Divine Eternity and Temporal Relations",
+              "summary": "The learner will understand the debate between timeless divine eternity and everlasting temporal presence within the created order."
+            }
+          ]
+        },
+        {
+          "id": "m02-comparative-religion-and-polemics",
+          "title": "Comparative Religion and Polemics",
+          "summary": "Rigorous engagement with non-Christian theological systems, focused on historical and metaphysical points of divergence.",
+          "lessons": [
+            {
+              "id": "l01-rabbinic-judaism-and-messianic-prophecy",
+              "title": "Rabbinic Judaism and Messianic Prophecy",
+              "summary": "The learner will understand traditional Jewish counter-arguments to Christian interpretations of Hebrew prophetic texts."
+            },
+            {
+              "id": "l02-islamic-christology-and-textual-corruption",
+              "title": "Islamic Christology and Textual Corruption",
+              "summary": "The learner will understand the Muslim doctrine of tahrif and the historical defenses mounted by Christian apologists."
+            },
+            {
+              "id": "l03-vedanta-hinduism-and-monistic-pantheism",
+              "title": "Vedanta Hinduism and Monistic Pantheism",
+              "summary": "The learner will understand Advaita Vedanta metaphysics and how Christian theology defends distinct creation."
+            },
+            {
+              "id": "l04-theravada-buddhism-and-anatta",
+              "title": "Theravada Buddhism and Anatta",
+              "summary": "The learner will understand the Buddhist rejection of a permanent soul and Christian responses regarding personal identity."
+            },
+            {
+              "id": "l05-mormonism-and-historic-christian-orthodoxy",
+              "title": "Mormonism and Historic Christian Orthodoxy",
+              "summary": "The learner will understand Latter-day Saint theology regarding eternal progression and traditional trinitarian counter-critiques."
+            }
+          ]
+        },
+        {
+          "id": "m03-apologetic-methodology-and-schools",
+          "title": "Apologetic Methodology and Schools",
+          "summary": "Systematic comparison of presuppositionalism, classical apologetics, evidentialism, and radical reformed approaches.",
+          "lessons": [
+            {
+              "id": "l01-van-til-and-transcendental",
+              "title": "Van Til and Transcendental Presuppositionalism",
+              "summary": "The learner will understand the presuppositional method of arguing for the impossibility of the contrary."
+            },
+            {
+              "id": "l02-edinburgh-school-of-evidentialism",
+              "title": "The Edinburgh School of Evidentialism",
+              "summary": "The learner will understand the empirical foundation-building approach championed by historical Scottish commonsense realists."
+            },
+            {
+              "id": "l03-dialectical-apologetics-and-francis",
+              "title": "Dialectical Apologetics and Francis Schaeffer",
+              "summary": "The learner will understand how Schaeffer combined presuppositional critique with cultural pre-evangelism."
+            },
+            {
+              "id": "l04-radical-orthodoxy-and-secular-critique",
+              "title": "Radical Orthodoxy and Secular Critique",
+              "summary": "The learner will understand the theological project of reclaiming narrative metanarrative against secular sociological reduction."
+            },
+            {
+              "id": "l05-comparative-synthesis-of-apologetic-systems",
+              "title": "Comparative Synthesis of Apologetic Systems",
+              "summary": "The learner will understand how different methodological frameworks can be integrated into a unified pastoral strategy."
+            }
+          ]
+        },
+        {
+          "id": "m04-hermeneutics-and-historical-jesus",
+          "title": "Hermeneutics and Historical Jesus",
+          "summary": "Advanced textual criticism, criteria of authenticity, and historical-critical methodologies applied to the New Testament.",
+          "lessons": [
+            {
+              "id": "l01-criterion-of-dissimilarity-debated",
+              "title": "The Criterion of Dissimilarity Debated",
+              "summary": "The learner will understand the methodological limits and historical utility of isolating distinctively Jesus-like sayings."
+            },
+            {
+              "id": "l02-memory-theory-in-oral-tradition",
+              "title": "Memory Theory in Oral Tradition",
+              "summary": "The learner will understand how ancient mnemonic cultures preserved sayings and events prior to written fixation."
+            },
+            {
+              "id": "l03-second-temple-messianic-expectations",
+              "title": "Second Temple Messianic Expectations",
+              "summary": "The learner will understand the diverse Jewish hopes for a messiah and how early Christology emerged from them."
+            },
+            {
+              "id": "l04-pauline-epistles-and-pre-pauline-creeds",
+              "title": "Pauline Epistles and Pre-Pauline Creeds",
+              "summary": "The learner will understand the early creedal formulas embedded in Pauline letters dating to months after the crucifixion."
+            },
+            {
+              "id": "l05-apocalypticism-and-the-historical-jesus",
+              "title": "Apocalypticism and the Historical Jesus",
+              "summary": "The learner will understand Schweitzer's apocalyptic thesis and modern scholarly correctives on kingdom theology."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-science-and-creation-models",
+          "title": "Advanced Science and Creation Models",
+          "summary": "Deep dive into cosmology, thermodynamics, biological complexity, and theological interpretations of origins.",
+          "lessons": [
+            {
+              "id": "l01-borde-guth-vilenkin-theorem-implications",
+              "title": "Borde Guth Vilenkin Theorem Implications",
+              "summary": "The learner will understand the cosmological singularity theorem and its application to cosmological arguments."
+            },
+            {
+              "id": "l02-information-theory-and-biological-origin",
+              "title": "Information Theory and Biological Origin",
+              "summary": "The learner will understand the role of specified complexity in genetic codes and the debates over natural generation."
+            },
+            {
+              "id": "l03-theistic-evolution-and-biologos-perspectives",
+              "title": "Theistic Evolution and BioLogos Perspectives",
+              "summary": "The learner will understand how evolutionary science is harmonized with orthodox theology by Christian scientists."
+            },
+            {
+              "id": "l04-old-earth-creationism-and-day-age-theory",
+              "title": "Old Earth Creationism and Day Age Theory",
+              "summary": "The learner will understand how concordist models reconcile geological time scales with Genesis narratives."
+            },
+            {
+              "id": "l05-quantum-mechanics-and-divine-action",
+              "title": "Quantum Mechanics and Divine Action",
+              "summary": "The learner will understand indeterminacy at the quantum level as a potential locus for hidden divine intervention."
+            }
+          ]
+        },
+        {
+          "id": "m06-contemporary-cultural-apologetics",
+          "title": "Contemporary Cultural Apologetics",
+          "summary": "Addressing modern ideological currents including gender theory, transhumanism, systemic injustice, and pluralism.",
+          "lessons": [
+            {
+              "id": "l01-gender-identity-and-embodied-creation",
+              "title": "Gender Identity and Embodied Creation",
+              "summary": "The learner will understand Christian anthropological responses to modern expressive individualism and transgender theory."
+            },
+            {
+              "id": "l02-transhumanism-and-the-posthuman-future",
+              "title": "Transhumanism and the Posthuman Future",
+              "summary": "The learner will understand technological enhancement movements and theological boundaries regarding human limits."
+            },
+            {
+              "id": "l03-systemic-injustice-and-public-theology",
+              "title": "Systemic Injustice and Public Theology",
+              "summary": "The learner will understand how Christian ethics addresses structural oppression while maintaining theological distinctives."
+            },
+            {
+              "id": "l04-rise-of-the-nones-and-secularization",
+              "title": "The Rise of the Nones and Secularization",
+              "summary": "The learner will understand the sociological factors driving religious disaffiliation in the Western world."
+            },
+            {
+              "id": "l05-pluralism-and-the-particularity-of-christ",
+              "title": "Pluralism and the Particularity of Christ",
+              "summary": "The learner will understand how to defend exclusive Christian truth claims in a relativistic global culture."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

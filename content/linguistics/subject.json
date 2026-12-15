@@ -585,6 +585,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Linguistics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-research-design-and-quantitative-methods",
+          "title": "Research Design and Quantitative Methods",
+          "summary": "Learners will understand how to design rigorous linguistic studies, collect and analyze quantitative data, and apply ethical standards to ensure reproducible research.",
+          "lessons": [
+            {
+              "id": "l01-formulating-linguistic-research-questions",
+              "title": "Formulating Linguistic Research Questions",
+              "summary": "Learners will understand how to transform broad linguistic curiosities into precise, testable research questions."
+            },
+            {
+              "id": "l02-designing-quantitative-data-collection",
+              "title": "Designing Quantitative Data Collection",
+              "summary": "Learners will understand principles for sampling, instrument design, and data management in quantitative linguistic research."
+            },
+            {
+              "id": "l03-statistical-inference-for-linguistic-data",
+              "title": "Statistical Inference for Linguistic Data",
+              "summary": "Learners will understand core statistical concepts such as hypothesis testing, confidence intervals, and model selection as applied to language data."
+            },
+            {
+              "id": "l04-mixed-methods-and-triangulation",
+              "title": "Mixed Methods and Triangulation",
+              "summary": "Learners will understand how to combine qualitative and quantitative evidence to strengthen linguistic arguments."
+            },
+            {
+              "id": "l05-research-ethics-and-reproducibility",
+              "title": "Research Ethics and Reproducibility",
+              "summary": "Learners will understand ethical guidelines for human subjects, data sharing practices, and computational reproducibility."
+            }
+          ]
+        },
+        {
+          "id": "m02-laboratory-phonology",
+          "title": "Laboratory Phonology",
+          "summary": "Learners will understand experimental techniques for measuring speech production and perception, acoustic analysis methods, statistical modeling of phonological variation, and how to integrate phonetic data into phonological theory.",
+          "lessons": [
+            {
+              "id": "l01-measuring-articulatory-dynamics",
+              "title": "Measuring Articulatory Dynamics",
+              "summary": "Learners will understand instrumental methods such as electromagnetic articulography and ultrasound for tracking speech organ movements."
+            },
+            {
+              "id": "l02-phonetic-perception-and-categorical",
+              "title": "Phonetic Perception and Categorical Boundaries",
+              "summary": "Learners will understand how listeners categorize continuous speech sounds and how to design perception experiments."
+            },
+            {
+              "id": "l03-acoustic-analysis-of-segmental",
+              "title": "Acoustic Analysis of Segmental and Suprasegmental Features",
+              "summary": "Learners will understand techniques for extracting formant frequencies, pitch contours, and duration from speech recordings."
+            },
+            {
+              "id": "l04-statistical-modeling-of-phonological",
+              "title": "Statistical Modeling of Phonological Alternations",
+              "summary": "Learners will understand how to use mixed-effects models and Bayesian inference to analyze phonological variation."
+            },
+            {
+              "id": "l05-bridging-phonetic-data-and-phonological",
+              "title": "Bridging Phonetic Data and Phonological Theory",
+              "summary": "Learners will understand how experimental phonetic evidence informs theoretical representations in phonology."
+            }
+          ]
+        },
+        {
+          "id": "m03-experimental-syntax",
+          "title": "Experimental Syntax",
+          "summary": "Learners will understand experimental methods for probing syntactic knowledge, including acceptability judgments, eye-tracking, ERP, cross-linguistic processing comparisons, and the theoretical implications of processing data.",
+          "lessons": [
+            {
+              "id": "l01-acceptability-judgment-design-and-magnitude",
+              "title": "Acceptability Judgment Design and Magnitude Estimation",
+              "summary": "Learners will understand how to construct reliable acceptability judgment tasks and analyze gradient grammaticality data."
+            },
+            {
+              "id": "l02-eye-tracking-methods-for-syntactic-ambiguity",
+              "title": "Eye-Tracking Methods for Syntactic Ambiguity",
+              "summary": "Learners will understand how eye-movement recordings reveal real-time syntactic parsing decisions."
+            },
+            {
+              "id": "l03-event-related-potentials-in-syntax-research",
+              "title": "Event-Related Potentials in Syntax Research",
+              "summary": "Learners will understand how ERP components such as P600 and ELAN index syntactic processing difficulty."
+            },
+            {
+              "id": "l04-cross-linguistic-sentence-processing",
+              "title": "Cross-Linguistic Sentence Processing Comparisons",
+              "summary": "Learners will understand how processing preferences vary across languages and what they reveal about universal parsing mechanisms."
+            },
+            {
+              "id": "l05-theoretical-implications-of-processing",
+              "title": "Theoretical Implications of Processing Evidence",
+              "summary": "Learners will understand how experimental results constrain competing syntactic theories."
+            }
+          ]
+        },
+        {
+          "id": "m04-formal-pragmatics",
+          "title": "Formal Pragmatics",
+          "summary": "Learners will understand formal frameworks for discourse meaning, including dynamic semantics, presupposition projection, implicature calculation, discourse coherence, and formal models of politeness.",
+          "lessons": [
+            {
+              "id": "l01-dynamic-semantics-and-discourse",
+              "title": "Dynamic Semantics and Discourse Representation",
+              "summary": "Learners will understand how dynamic semantics models context change and anaphora resolution across sentences."
+            },
+            {
+              "id": "l02-presupposition-projection-and-accommodation",
+              "title": "Presupposition Projection and Accommodation",
+              "summary": "Learners will understand the mechanisms by which presuppositions project from embedded clauses and are accommodated by listeners."
+            },
+            {
+              "id": "l03-formal-models-of-implicature-calculation",
+              "title": "Formal Models of Implicature Calculation",
+              "summary": "Learners will understand game-theoretic and Bayesian approaches to deriving conversational implicatures."
+            },
+            {
+              "id": "l04-discourse-structure-and-coherence-relations",
+              "title": "Discourse Structure and Coherence Relations",
+              "summary": "Learners will understand formal theories of discourse segmentation and coherence relations such as Rhetorical Structure Theory."
+            },
+            {
+              "id": "l05-formal-approaches-to-politeness-phenomena",
+              "title": "Formal Approaches to Politeness Phenomena",
+              "summary": "Learners will understand how politeness strategies can be modeled within formal pragmatic frameworks."
+            }
+          ]
+        },
+        {
+          "id": "m05-language-documentation",
+          "title": "Language Documentation",
+          "summary": "Learners will understand best practices for ethical community-based documentation, audio-visual recording standards, metadata and archiving, building annotated corpora, and collaborative analysis with speaker communities.",
+          "lessons": [
+            {
+              "id": "l01-ethical-frameworks-for-community-based",
+              "title": "Ethical Frameworks for Community-Based Documentation",
+              "summary": "Learners will understand principles of informed consent, data sovereignty, and collaborative research design with language communities."
+            },
+            {
+              "id": "l02-audio-and-video-recording-standards",
+              "title": "Audio and Video Recording Standards",
+              "summary": "Learners will understand technical standards for high-quality linguistic recordings in field settings."
+            },
+            {
+              "id": "l03-metadata-schemas-and-digital-archiving",
+              "title": "Metadata Schemas and Digital Archiving",
+              "summary": "Learners will understand metadata standards such as OLAC and CMDI and strategies for long-term digital preservation."
+            },
+            {
+              "id": "l04-building-annotated-corpora-for-understudied",
+              "title": "Building Annotated Corpora for Understudied Languages",
+              "summary": "Learners will understand workflows for morphological glossing, syntactic annotation, and alignment of multimodal data."
+            },
+            {
+              "id": "l05-collaborative-analysis-and-material-return",
+              "title": "Collaborative Analysis and Material Return",
+              "summary": "Learners will understand methods for involving community members in analysis and returning accessible language materials."
+            }
+          ]
+        },
+        {
+          "id": "m06-cognitive-linguistics",
+          "title": "Cognitive Linguistics",
+          "summary": "Learners will understand core cognitive linguistics theories including conceptual metaphor, construction grammar, embodied cognition, cognitive approaches to grammaticalization, and experimental methods for testing cognitive linguistic hypotheses.",
+          "lessons": [
+            {
+              "id": "l01-conceptual-metaphor-theory-and-thought",
+              "title": "Conceptual Metaphor Theory and Thought",
+              "summary": "Learners will understand how systematic metaphor mappings structure abstract thought and language."
+            },
+            {
+              "id": "l02-construction-grammar-foundations",
+              "title": "Construction Grammar Foundations",
+              "summary": "Learners will understand the architecture of construction grammar and its treatment of form-meaning pairings at all levels."
+            },
+            {
+              "id": "l03-embodied-cognition-and-language-structure",
+              "title": "Embodied Cognition and Language Structure",
+              "summary": "Learners will understand how sensorimotor experience shapes grammatical categories and linguistic expression."
+            },
+            {
+              "id": "l04-cognitive-approaches-to-grammaticalization",
+              "title": "Cognitive Approaches to Grammaticalization",
+              "summary": "Learners will understand how cognitive processes such as metaphor and metonymy drive grammatical change."
+            },
+            {
+              "id": "l05-experimental-methods-in-cognitive",
+              "title": "Experimental Methods in Cognitive Linguistics",
+              "summary": "Learners will understand behavioral and neuroimaging methods for empirically testing cognitive linguistic claims."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

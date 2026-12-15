@@ -430,6 +430,17 @@
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 108,
       "words": 1008
+    },
+    "latin/m08-infinitives-indirect-statement/l05-concessive-and-comparative-clauses": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 234,
+      "words": 950
     }
   },
   "outline": {

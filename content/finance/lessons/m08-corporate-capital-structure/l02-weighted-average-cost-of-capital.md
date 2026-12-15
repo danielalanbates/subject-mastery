@@ -1,0 +1,24 @@
+# Weighted Average Cost of Capital
+
+Imagine a midsize manufacturer that wants to build a new production line. The plant will cost fifty million dollars, and the firm can borrow some of that money, sell new shares, or use cash it already has. Each source of funds carries its own price tag, and the managers need a single figure that tells them the average cost of every dollar they will spend. That figure is the weighted average cost of capital, and it becomes the benchmark for deciding whether the new line will earn enough to justify the investment.
+
+In the previous lesson we compared debt financing with equity financing, noting that debt usually carries a lower stated interest rate because lenders have a senior claim, while equity demands a higher return to compensate shareholders for risk. The weighted average cost of capital, often called WACC, blends those separate costs into one number that reflects the firm’s overall financing mix. It is the average rate a company pays to all its security holders — bondholders, preferred shareholders, and common shareholders — to finance its assets.
+
+The first component is the cost of debt. This is the interest rate the firm pays on its borrowings, but because interest payments are tax-deductible in most jurisdictions, the effective cost is lower than the stated rate. To capture the tax benefit we multiply the pre-tax cost of debt by one minus the corporate tax rate. For example, if the firm’s bonds yield five percent and the tax rate is thirty percent, the after-tax cost of debt becomes five percent times (one minus zero point three zero), which equals three point five percent.
+
+The second component is the cost of equity. Unlike debt, equity has no fixed payment, so we estimate the return shareholders require. A common approach uses the capital asset pricing model, which adds a risk-free rate to a risk premium that depends on the stock’s beta, or sensitivity to market movements. If the risk-free rate is three percent, the market risk premium is five percent, and the firm’s beta is one point two, the cost of equity works out to three percent plus one point two times five percent, or nine percent. This figure already reflects the risk that equity holders bear.
+
+To combine the two costs we need weights that represent the proportion of each financing source in the firm’s capital structure. The weights are based on market values, not book values, because market values show what investors are actually willing to pay today. If the market value of debt is sixty million dollars and the market value of equity is forty million dollars, the total capital is one hundred million dollars. The debt weight is sixty percent and the equity weight is forty percent.
+
+Now we can calculate WACC with a simple weighted sum. Using the numbers from our example: the after-tax cost of debt is three point five percent, the cost of equity is nine percent, the debt weight is sixty percent, and the equity weight is forty percent. Multiply each cost by its weight and add the results. Sixty percent times three point five percent gives two point one percent. Forty percent times nine percent gives three point six percent. Adding them yields a weighted average cost of capital of five point seven percent. This means that, on average, the firm must earn at least five point seven percent on any new project to create value for all its investors.
+
+The WACC serves as a hurdle rate in capital budgeting. If a project’s expected return exceeds the WACC, the project adds value; if it falls short, the project destroys value. Because the WACC incorporates the risk of both debt and equity, it automatically adjusts for the firm’s overall risk profile. A higher proportion of debt lowers the WACC through the tax shield but also raises financial risk, a topic we will explore next.
+
+Understanding how to compute and interpret the weighted average cost of capital gives you a powerful tool for evaluating investment decisions. In the next lesson we will examine how changing the mix of debt and equity — financial leverage — affects both the potential returns and the risk faced by shareholders.
+
+## Key ideas
+- The weighted average cost of capital blends the after-tax cost of debt and the cost of equity into a single discount rate that reflects the firm’s overall financing mix.
+- The after-tax cost of debt is the stated interest rate multiplied by one minus the corporate tax rate, capturing the tax shield on interest payments.
+- The cost of equity is commonly estimated with the capital asset pricing model, which adds a risk premium proportional to the stock’s beta to a risk-free rate.
+- Weights for each component are based on current market values of debt and equity, not on historical book values.
+- A project should only be accepted if its expected return exceeds the WACC, because the WACC represents the minimum return required to satisfy all capital providers.

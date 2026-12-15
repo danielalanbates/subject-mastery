@@ -1,0 +1,27 @@
+# Debt Versus Equity Financing
+
+Imagine a founder of a young technology company standing at a whiteboard, staring at two columns of numbers. One column shows a bank loan of one million dollars at five percent interest, the other shows a plan to sell ten percent of the company for the same amount. The decision will shape every future cash flow, every hiring plan, and every risk the firm can bear. This moment captures the core tension between borrowing and selling ownership.
+
+In the last lesson we compared mutually exclusive projects by calculating net present value and internal rate of return, assuming the firm already had a fixed pool of capital. Now we turn the lens around: where does that capital come from, and how does the source change the risk and return profile of every project? The choice between debt and equity is itself a capital budgeting decision, because each source carries its own cost, its own contractual obligations, and its own impact on the firm’s value.
+
+Debt financing means the firm borrows money and promises to repay the principal plus interest on a set schedule. The lender receives a contractual claim that is senior to any owner’s claim, so in a liquidation the debt holders are paid first. Interest payments are usually tax deductible, which lowers the effective cost of borrowing. Common forms include bank loans, corporate bonds, and commercial paper, each with a maturity date and a coupon rate that reflects the firm’s credit risk.
+
+Equity financing means the firm sells ownership stakes, called shares, to investors in exchange for cash. The new shareholders receive a residual claim on profits and assets, which means they are paid only after all debts are satisfied. There is no fixed repayment schedule; instead, investors expect a return through dividends and capital gains. Because equity holders bear the greatest risk, they typically demand a higher expected return than lenders, and issuing new shares dilutes the ownership percentage of existing shareholders.
+
+The main advantage of debt is the tax shield: interest expense reduces taxable income, so the after-tax cost of a five percent loan might be only three and a half percent for a firm in a thirty percent tax bracket. Debt also leaves control unchanged because lenders do not vote on corporate strategy. When the firm’s cash flows are stable and predictable, the fixed payment schedule is easy to meet, and the lower required return makes debt cheaper than equity on a marginal basis.
+
+The downside is the obligation to pay interest and principal regardless of earnings. If revenue falls, the firm must still service the debt, which can force asset sales or bankruptcy. High leverage also raises the probability of financial distress, and lenders often impose covenants that restrict dividends, additional borrowing, or asset purchases. In extreme cases, the cost of financial distress can outweigh the tax benefit, making excessive borrowing value-destroying rather than value-creating.
+
+Equity’s chief advantage is flexibility: there are no mandatory payments, so the firm can conserve cash during downturns. Shareholders share in the upside, aligning their interests with long-term value creation. Because equity does not create a fixed claim, the firm’s bankruptcy risk is lower, and the absence of covenants gives management more strategic freedom. For high-growth ventures with uncertain cash flows, equity can be the only viable source of capital.
+
+The cost of that flexibility is dilution. Every new share reduces the earnings per share and voting power of existing owners. Investors also require a higher expected return—often ten to twelve percent for a mature firm and even more for a risky startup—so the implicit cost of equity is usually above the after-tax cost of debt. Moreover, issuing shares can signal that management believes the stock is overvalued, which may depress the price further.
+
+Consider a manufacturing firm that needs one million dollars for a new plant. It can borrow the full amount at a five percent coupon, yielding an after-tax cost of three and a half percent assuming a thirty percent tax rate. The annual interest charge would be thirty-five thousand dollars. Alternatively, it could issue one hundred thousand new shares at ten dollars each, giving up ten percent ownership. If investors require a twelve percent return, the firm’s expected equity cost is one hundred twenty thousand dollars per year in foregone earnings, far higher than the debt service.
+
+Understanding the separate costs of debt and equity sets the stage for the next lesson, where we combine them into a single measure called the weighted average cost of capital. That metric tells the firm the minimum return a new project must earn to satisfy both lenders and shareholders, and it becomes the benchmark for every capital budgeting decision we studied earlier. It also reveals how the optimal mix of financing can shift as market conditions change.
+
+## Key ideas
+- Debt financing provides a tax shield and preserves ownership but creates fixed payment obligations that increase bankruptcy risk.
+- Equity financing avoids mandatory payments and lowers financial distress risk, yet it dilutes existing owners and typically carries a higher required return.
+- The after-tax cost of debt is usually lower than the cost of equity, so firms with stable cash flows often prefer borrowing.
+- Choosing the right mix of debt and equity determines the firm’s weighted average cost of capital, which we will calculate next.

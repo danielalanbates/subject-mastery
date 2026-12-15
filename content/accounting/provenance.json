@@ -418,6 +418,43 @@
       "revise": "skipped (review passed)",
       "seconds": 75,
       "words": 831
+    },
+    "accounting/m08-receivables-and-payables/l03-writing-off-bad-debt": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 944
+    },
+    "accounting/m08-receivables-and-payables/l04-managing-accounts-payable": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 604
+    },
+    "accounting/m08-receivables-and-payables/l05-notes-receivable-and-interest": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 921
     }
   },
   "outline": {

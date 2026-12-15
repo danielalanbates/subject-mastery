@@ -386,6 +386,63 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 101,
       "words": 746
+    },
+    "finance/m08-corporate-capital-structure/l01-debt-versus-equity-financing": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 124,
+      "words": 893
+    },
+    "finance/m08-corporate-capital-structure/l02-weighted-average-cost-of-capital": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 832
+    },
+    "finance/m08-corporate-capital-structure/l03-financial-leverage-and-risk": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 7,
+      "words": 1010
+    },
+    "finance/m08-corporate-capital-structure/l04-optimal-capital-structure-theory": {
+      "date": "2026-12-11",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 221,
+      "words": 874
+    },
+    "finance/m08-corporate-capital-structure/l05-dividend-policy-and-retained-earnings": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1,
+      "words": 828
     }
   },
   "outline": {

@@ -410,6 +410,61 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 103,
       "words": 846
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l01-inseparable-and-independent-prepositions": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 89,
+      "words": 858
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l02-absolute-and-construct-states": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 112,
+      "words": 781
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l03-vowel-reduction-in-construct-chains": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 52,
+      "words": 842
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l04-definiteness-rules-in-construct-relationship": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 83,
+      "words": 754
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l05-complex-multi-noun-construct-chains": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 8,
+      "words": 980
     }
   },
   "outline": {

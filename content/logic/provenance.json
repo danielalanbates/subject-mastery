@@ -441,6 +441,63 @@
       "revise": "skipped (review passed)",
       "seconds": 37,
       "words": 863
+    },
+    "logic/m09-inductive-reasoning-and-probability/l01-evaluating-inductive-strength": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 29,
+      "words": 684
+    },
+    "logic/m09-inductive-reasoning-and-probability/l02-samples-and-representative-data": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 793
+    },
+    "logic/m09-inductive-reasoning-and-probability/l03-base-rate-fallacy": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 13,
+      "words": 877
+    },
+    "logic/m09-inductive-reasoning-and-probability/l04-bayes-theorem-in-plain-words": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "agy:claude-sonnet-5-5-low",
+      "seconds": 34,
+      "words": 829
+    },
+    "logic/m09-inductive-reasoning-and-probability/l05-expected-value-and-decision-trees": {
+      "date": "2026-12-11",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 823
     }
   },
   "outline": {

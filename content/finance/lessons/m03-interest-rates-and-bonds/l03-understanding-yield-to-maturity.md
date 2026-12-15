@@ -16,7 +16,7 @@ Conversely, if the bond price rises above its face value to one thousand one hun
 
 It is critical to understand that yield to maturity is a projection, not a guarantee. It relies on two major assumptions. First, it assumes that you hold the bond until the very last payment date. Second, it assumes that all coupon payments you receive along the way are reinvested at the same yield to maturity rate. This is known as reinvestment risk, because if market rates fall, you may not be able to reinvest your interest payments at that same high rate. Furthermore, the calculation assumes the issuer does not default. If the company or government issuing the bond runs into financial trouble, those future payments might not arrive as expected. Therefore, yield to maturity is always a function of the time value of money, the reinvestment of cash flows, and the perceived risk of the borrower. Always weigh this potential return against the risk that the issuer might fail to pay.
 
-Understanding this metric allows you to compare bonds with different prices, coupons, and maturities on an equal basis. It strips away the complexity of the market price and focuses your attention on the bottom-line return. In our next lesson, we will examine why even a bond held to maturity can be sensitive to shifts in the broader economic environment.
+Understanding this metric allows you to compare bonds with different prices, coupons, and maturities on an equal basis. It strips away the complexity of the market price and focuses your attention on the bottom-line return. In our next lesson, we will examine why some bonds are far more sensitive to interest rate changes than others.
 
 ## Key ideas
 

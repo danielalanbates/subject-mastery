@@ -2,7 +2,7 @@
 
 Imagine you are watching a friend put together a complex puzzle. They place the pieces in a specific order, building the foundation first. But then, they decide that a specific piece—perhaps a decorative corner—actually belongs on the other side of the frame. They lift it up and move it to its new location. In linguistics, the human brain does something remarkably similar when we turn a simple statement into a question. We build the sentence, and then we physically move parts of it to create a new, grammatical structure.
 
-In our last session, we looked at how structural ambiguity arises when a single string of words can be interpreted in multiple ways because of the underlying tree diagram. Today, we move into the mechanics of that tree. We are going to explore how language takes a basic, underlying thought and rearranges it into the version we actually speak. This concept is central to the theory of generative syntax. It posits that there is a deep structure, where the meaning of the sentence is initially mapped out, and a surface structure, which is the final, audible form we produce after specific operations have taken place.
+In our last session, we looked at how structural ambiguity arises when a single string of words can be interpreted in multiple ways because of the underlying tree diagram. Today, we move into the mechanics of that tree. We are going to explore how language takes a basic, underlying thought and rearranges it into the version we actually speak. This concept is central to the theory of generative syntax. Early versions of the theory, in the nineteen sixties, posited a deep structure, where the basic arrangement of the sentence is initially mapped out, and a surface structure, which is the final, audible form we produce after specific operations have taken place. Since the nineteen nineties, the Minimalist Program has dropped deep structure as a separate level, though movement itself remains central.
 
 Let us look at a standard declarative sentence in English, such as, "The cat is sleeping." In our phrase structure rules, we arrange these words to reflect the subject and the predicate. When we want to ask a question, we transform the declarative into the interrogative: "Is the cat sleeping?" Notice what happened. The auxiliary verb "is" has migrated from its original position after the subject to the very front of the sentence. This is what linguists call movement. We are not just changing the words; we are applying a transformation rule that shifts a constituent to a new slot in the tree.
 
@@ -18,7 +18,7 @@ When we move elements, we leave behind a trace. Think of a trace as a silent foo
 
 ## Key ideas
 
-- Deep structure represents the initial, logical arrangement of a sentence, while surface structure is the final, audible form after transformations.
+- In early generative theory, deep structure was the initial arrangement of a sentence and surface structure the final audible form; later theories drop deep structure but keep movement.
 - Movement is a syntactic operation where a constituent shifts from its original position in the tree to a new, structurally distinct slot.
 - English uses head movement for auxiliaries and wh-movement for interrogative phrases, often requiring do-support when no auxiliary is available.
 - Traces are the mental placeholders left in the original position of a moved element, allowing the brain to connect the surface structure back to its underlying meaning.

@@ -14,13 +14,13 @@ In Japanese, the phrase “chotto…” literally means “a little,” but in a
 
 Grice distinguished generalized conversational implicatures from particularized ones. A generalized implicature, like the “some but not all” reading, arises without special context. A particularized implicature depends on a specific situation, such as the “cold in here” request to close a window. Both rely on the cooperative principle, but the latter needs the hearer to access unique contextual clues. Understanding this distinction helps analysts predict which inferences are default and which are context-bound.
 
-The inference process is rapid and largely unconscious. Listeners combine linguistic form, situational facts, and assumptions about the speaker’s goals. When a maxim is flouted, the hearer asks, “Why would a cooperative speaker say this?” The answer yields the implicature. Researchers have shown that even children as young as four can compute simple scalar implicatures, suggesting the mechanism is a core part of human pragmatic competence. This early emergence supports the view that pragmatic reasoning is not merely learned but also biologically prepared.
+The inference process is rapid and largely unconscious. Listeners combine linguistic form, situational facts, and assumptions about the speaker’s goals. When a maxim is flouted, the hearer asks, “Why would a cooperative speaker say this?” The answer yields the implicature. Research on children is mixed. In some simple tasks, children as young as three or four compute scalar implicatures, but in other tasks children up to about seven often accept “some” when “all” is true. Researchers still debate when this skill emerges and why.
 
 We have seen how speakers exploit the maxims to convey meanings beyond the literal words. In the next lesson we will turn to speech act theory, which classifies the actions performed by utterances—such as promising, ordering, or apologizing—and shows how those actions depend on the same pragmatic machinery we have just explored. Understanding speech acts will let us see how implicature and illocutionary force work together in everyday interaction. This connection deepens our picture of language as a tool for doing things, not just describing them.
 
 ## Key ideas
-- Implicature is a meaning that a speaker conveys by deliberately flouting a conversational maxim, prompting the hearer to infer the intended message.
+- Implicature is a meaning that a speaker conveys without stating it, often by flouting a conversational maxim, prompting the hearer to infer the intended message.
 - Scalar implicatures such as “some” implying “not all” arise from the maxim of quantity and are cancellable without contradiction.
 - Particularized implicatures depend on specific contextual clues, whereas generalized implicatures are default inferences that need no special situation.
-- The inference process is fast, largely unconscious, and emerges early in development, showing that pragmatic reasoning is a core human capacity.
+- The inference process is fast and largely unconscious, and researchers debate how early children master it.
 - Speech act theory, the topic of the next lesson, builds on these mechanisms by categorizing the actions performed through utterances.

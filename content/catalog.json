@@ -97,14 +97,14 @@
       "title": "Geology",
       "tagline": "Rocks, plate tectonics, deep time and the forces that shape the Earth.",
       "category": "Natural Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "environmental-science",
       "title": "Environmental Science",
       "tagline": "Ecosystems, resources, climate and how human activity shapes the planet.",
       "category": "Natural Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "anatomy-and-physiology",
@@ -118,14 +118,14 @@
       "title": "Medicine Basics",
       "tagline": "How disease works, how doctors diagnose, and how treatments are tested.",
       "category": "Health & Medicine",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "nutrition",
       "title": "Nutrition",
       "tagline": "Nutrients, digestion, energy balance and the evidence behind healthy eating.",
       "category": "Health & Medicine",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "public-health",

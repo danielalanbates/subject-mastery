@@ -17,4 +17,4 @@ By diversifying her holdings, Sarah effectively neutralizes the company-specific
 - Unsystematic risk can be significantly reduced or nearly eliminated by holding a diverse mix of different assets.
 - Systematic risk arises from broad macroeconomic forces like interest rate changes and recessions, and it cannot be avoided through diversification alone.
 - Because investors cannot diversify away systematic risk, financial markets typically demand a higher expected return for bearing it.
-- Understanding the boundary between these two types of risk forms the theoretical basis for why combining different assets protects capital without sacrificing return.
+- Understanding the boundary between these two types of risk forms the theoretical basis for why combining different assets reduces risk without necessarily sacrificing expected return.

@@ -16,7 +16,7 @@ To see how context resolves deixis, picture a dialogue. Speaker A, on a park ben
 
 Temporal deixis adds another layer. English “now,” “today,” “tomorrow,” and “yesterday” shift with the speech event. A news anchor saying “The election results will be announced tomorrow” means Tuesday if spoken on Monday, but a date in 1960 if read in a history book. The listener must align the utterance with the calendar date of the speech event.
 
-Person deixis involves the conversation’s participants. Pronouns “I,” “you,” “he,” and “she” are classic examples. Many languages encode social hierarchy or inclusivity in their pronoun systems. Korean, for instance, has distinct first-person pronouns signaling politeness or formality, so the choice reflects both speaker identity and social relationship.
+Person deixis involves the conversation’s participants. The pronouns “I” and “you” are the classic examples, and “he” and “she” work deictically when the speaker points to someone. Many languages encode social hierarchy or inclusivity in their pronoun systems. Korean, for instance, has distinct first-person pronouns signaling politeness or formality, so the choice reflects both speaker identity and social relationship.
 
 Why does this matter? Ignoring context leads to misinterpretation. Philosopher J. L. Austin noted that “I promise” does not merely describe a promise; it creates a commitment. Similarly, “Take this” is only actionable if the listener can identify the object. When you encounter deictic words, ask three questions: Who is speaking? Where are they? When are they speaking? The answers anchor the expressions to concrete referents, sharpening your ability to parse meaning in conversation, literature, and legal texts.
 

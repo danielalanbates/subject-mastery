@@ -445,6 +445,175 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 18,
       "words": 705
+    },
+    "ancient-civilizations/m09-roman-empire/l01-augustus-and-the-principate": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 179,
+      "words": 900
+    },
+    "ancient-civilizations/m09-roman-empire/l02-governing-the-provinces-and-romanization": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 72,
+      "words": 763
+    },
+    "ancient-civilizations/m09-roman-empire/l03-trade-and-economy-in-the-empire": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 123,
+      "words": 891
+    },
+    "ancient-civilizations/m09-roman-empire/l04-daily-life-in-the-roman-city": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 147,
+      "words": 970
+    },
+    "ancient-civilizations/m09-roman-empire/l05-crisis-of-the-third-century": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 171,
+      "words": 732
+    },
+    "ancient-civilizations/m10-ancient-india-beyond-the-indus/l01-vedic-age-and-social-stratification": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 127,
+      "words": 781
+    },
+    "ancient-civilizations/m10-ancient-india-beyond-the-indus/l02-rise-of-the-mauryan-empire": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 15,
+      "words": 899
+    },
+    "ancient-civilizations/m10-ancient-india-beyond-the-indus/l03-ashoka-the-great-and-buddhism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 189,
+      "words": 721
+    },
+    "ancient-civilizations/m10-ancient-india-beyond-the-indus/l04-trade-and-the-silk-road-connections": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 718
+    },
+    "ancient-civilizations/m10-ancient-india-beyond-the-indus/l05-golden-age-of-the-gupta": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 820
+    },
+    "ancient-civilizations/m11-civilizations-of-the-ancient-americas/l01-olmec-mother-culture": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 816
+    },
+    "ancient-civilizations/m11-civilizations-of-the-ancient-americas/l02-mayan-mathematics-and-astronomy": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 965
+    },
+    "ancient-civilizations/m11-civilizations-of-the-ancient-americas/l03-urbanism-at-teotihuacan": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 734
+    },
+    "ancient-civilizations/m11-civilizations-of-the-ancient-americas/l04-chavin-and-early-andean-societies": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 779
+    },
+    "ancient-civilizations/m11-civilizations-of-the-ancient-americas/l05-moche-and-nazca-traditions": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 8,
+      "words": 723
     }
   },
   "outline": {

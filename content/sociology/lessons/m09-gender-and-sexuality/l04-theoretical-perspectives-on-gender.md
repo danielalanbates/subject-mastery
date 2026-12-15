@@ -14,7 +14,7 @@ However, functionalism faces strong criticism for treating mid-twentieth-century
 
 Conflict theorists look at the exact same family dynamics and see something fundamentally different: power, exploitation, and domination. Rooted in the foundational ideas of Karl Marx and Friedrich Engels, conflict theory argues that social structure is defined by ongoing struggles between dominant and subordinate groups over scarce resources like wealth, prestige, and influence.
 
-In eighteen eighty-four, Friedrich Engels published a landmark conflict analysis proposing that the rise of private property fundamentally altered human gender relations. In early hunter-gatherer societies, labor was divided, but women's food gathering was valued equally alongside hunting. Once agricultural societies developed private land ownership and wealth accumulation, men wanted to ensure that their property passed down to their biological children. To guarantee paternity, men controlled female sexuality and restricted women to the household. Engels argued that this transition marked the historical defeat of the female sex, converting domestic work into private service.
+In eighteen eighty-four, Friedrich Engels published a landmark conflict analysis proposing that the rise of private property fundamentally altered human gender relations. Engels claimed that in early hunter-gatherer societies women's food gathering was valued equally alongside hunting. Once agricultural societies developed private property, he argued, men wanted their wealth to pass to their biological children, so they controlled female sexuality and restricted women to the household. He called this transition the historical defeat of the female sex. Modern anthropologists dispute much of the evidence he used.
 
 Modern conflict theorists continue to analyze gender as an unequal social structure. They view men as the dominant group that maintains privilege by denying women equal access to political power and high-paying careers. From this angle, gender roles are not functional arrangements that benefit everyone. They are ideological tools that justify male dominance and keep unpaid labor in the home.
 
@@ -28,7 +28,7 @@ Modern feminist theory also emphasizes intersectionality, a framework highlighte
 
 To see these three perspectives side by side, consider unpaid domestic labor. A functionalist sees housework as a complementary role that maintains family stability. A conflict theorist sees it as an unfair economic arrangement where one group extracts free labor from another. A radical feminist views it as evidence of patriarchal control over women's time and autonomy, while an intersectional theorist examines how wealthy families often shift domestic labor onto low-wage immigrant women.
 
-Understanding these theoretical lenses gives us a powerful toolkit for analyzing how societies construct and enforce gender expectations. But gender is closely connected to another fundamental aspect of human social life: sexual identity, desire, and behavior. In our next lesson, we will explore the sociology of sexuality.
+Each lens has critics. Opponents of conflict and feminist approaches argue that they underplay free choice, biological influences, and cooperation between the sexes. Gender is also closely connected to sexual identity, desire, and behavior. In our next lesson, we will explore the sociology of sexuality.
 
 ## Key ideas
 

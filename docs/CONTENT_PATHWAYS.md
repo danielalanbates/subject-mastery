@@ -3,7 +3,7 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Standing state (v0.10.0, 2026-12-15): 21 subjects, 1,327 pages, all in Hadley; the first 16 also in Trevor and Harper, Easton for 1,029. Waiting: 23 planned subjects and the higher levels. Published lesson IDs and
+Standing state (v0.11.0, 2026-12-15): 25 subjects, 1,566 pages, all in Hadley; the first 16 also in Trevor and Harper, Easton for 1,029. Waiting: 19 planned subjects and the higher levels. Published lesson IDs and
 voice ids are permanent; growth is additive. Nothing here overrides the license rules in
 docs/RELATED_PROJECTS.md (never paste textbook or copyleft text; facts and structure only).
 

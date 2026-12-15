@@ -10,10 +10,10 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md. Older handoff
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.10.0 adds Art History (59), Rhetoric and Writing (59) and Artificial Intelligence (60); v0.9.0 added Logic and Political Science |
-| Catalog | 21 available subjects, 1,327 pages; 23 planned (`content/catalog.json`) |
+| Live site | batesai.org/subjectmastery: v0.11.0 adds Geology (60), Environmental Science (60), Medicine Basics (59) and Nutrition (60); v0.10.0 added Art History, Rhetoric and Writing, and Artificial Intelligence; v0.9.0 added Logic and Political Science |
+| Catalog | 25 available subjects, 1,566 pages; 19 planned (`content/catalog.json`) |
 | Voices | Hadley on every page. Trevor and Harper on the original 1,032; Easton on 1,029; John on 756 |
-| Reviewed and being narrated | Geology, Environmental Science, Medicine Basics, Nutrition (all four fully written; strong-model read applied; Hadley queue) |
+| Reviewed, narration queued | Public Health, Sociology, Law Basics, Geography, Linguistics, Accounting, Finance (strong-model read applied; Hadley queue, about 33 minutes per subject). Business Management is in review; ten more are fully or mostly written |
 | Higher levels | Upper-division outlines exist for all 44 subjects; master's outlines are being written. Hidden (`status: planned`) |
 | Writers | Running on the Mac: `write_lessons.py --subject-major` over the planned subjects, and the level outliner |
 

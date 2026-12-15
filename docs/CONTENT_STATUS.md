@@ -2,11 +2,11 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-12-14 for v0.9.0. Eighteen subjects are available, 1,149 pages, every page recorded in Hadley (default). The first sixteen are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and twelve of them in John (legacy). Logic and Political Science were added after an AI full read of every lesson (docs/EXPERT_REVIEW.md); no human has reviewed them. Every written lesson has a record in its subject's provenance.json._
+_Updated 2026-12-15 for v0.10.0. Twenty-one subjects are available, 1,327 pages, every page recorded in Hadley (default). The first sixteen are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and twelve of them in John (legacy). Logic, Political Science, Art History, Rhetoric and Writing and Artificial Intelligence were added after an AI full read of every lesson (docs/EXPERT_REVIEW.md); no human has reviewed them. Every written lesson has a record in its subject's provenance.json._
 
 ## Planned subjects in progress (2026-12-14)
 
-Planned subjects stay out of the site build until every lesson is written, validated, reviewed and narrated (AGENTS.md). Drafts come from free models and are reviewed by a second one; a subject gets a full strong-model read before it becomes available. Logic and Political Science left this list on 2026-12-14.
+Planned subjects stay out of the site build until every lesson is written, validated, reviewed and narrated (AGENTS.md). Drafts come from free models and are reviewed by a second one; a subject gets a full strong-model read before it becomes available. Logic and Political Science left this list on 2026-12-14; Art History, Rhetoric and Writing and Artificial Intelligence on 2026-12-15.
 
 Current counts are in the generated table below (`pipeline/status.py --write-doc`). Writer: `write_lessons.py --subject-major` in the local mirror, then `sync_content.py push`.
 
@@ -30,13 +30,13 @@ Current counts are in the generated table below (`pipeline/status.py --write-doc
 | Astronomy | 12 | 60/60 | 60 | 60 | 60 | 59 | 60 | 0 | 309 | 60 | gemini:gemini-3.5-flash-lite (60) |
 | Anatomy & Physiology | 12 | 60/60 | 60 | 60 | 60 | 60 | 60 | 0 | 351 | 60 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.1-flash-lite (10) |
 | Logic | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 321 | 60 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3-flash-preview (5), gemini:gemini-3.7-flash (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), gemini:gemini-3.6-flash (2), agy:claude-sonnet-5-5-low (1), gemini:gemini-3.5-flash (1) |
-| Artificial Intelligence | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
-| Geology | 12 | 41/60 | 1 | 1 | 0 | 0 | 0 | 0 | 6 | 40 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (10), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.5-flash (3), gemini:gemini-3.8-flash (2), gemini:gemini-3.7-flash (1) |
-| Environmental Science | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 35 | gemini:gemini-3.1-flash-lite (17), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (7), gemini:gemini-3.7-flash (1) |
-| Medicine Basics | 12 | 39/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (25), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (2) |
-| Nutrition | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (22), gemini:gemini-2.5-flash (14), gemini:gemini-3.5-flash-lite (4) |
-| Public Health | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (17), gemini:gemini-2.5-flash (13), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.8-flash (1) |
-| Sociology | 12 | 41/61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (24), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (5) |
+| Artificial Intelligence | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 327 | 60 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
+| Geology | 12 | 60/60 | 7 | 7 | 0 | 0 | 0 | 0 | 40 | 60 | gemini:gemini-2.5-flash (27), gemini:gemini-3.1-flash-lite (22), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.5-flash (3), gemini:gemini-3.8-flash (2), gemini:gemini-3.7-flash (1) |
+| Environmental Science | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-2.5-flash (29), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3.5-flash-lite (13), gemini:gemini-3.7-flash (1) |
+| Medicine Basics | 12 | 59/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 59 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (9) |
+| Nutrition | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (25), gemini:gemini-3.5-flash-lite (7) |
+| Public Health | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-2.5-flash (21), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3-flash-preview (10), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.8-flash (1), gemini:gemini-3.5-flash (1), gemini:gemini-3.6-flash (1) |
+| Sociology | 12 | 55/61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (24), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.8-flash (4), gemini:gemini-3.6-flash (2), gemini:gemini-3.5-flash (2) |
 | Political Science | 12 | 57/57 | 57 | 57 | 0 | 0 | 0 | 0 | 325 | 57 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (12), gemini:gemini-3.8-flash (1) |
 | Law Basics | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (21), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (2), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (1), groq:openai/gpt-oss-120b (1) |
 | Geography | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (17), gemini:gemini-3.5-flash-lite (3) |
@@ -47,9 +47,9 @@ Current counts are in the generated table below (`pipeline/status.py --write-doc
 | Ancient Civilizations | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (10), gemini:gemini-3.5-flash-lite (4) |
 | Ethics | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (13) |
 | Literature | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (11), gemini:gemini-3.5-flash-lite (3) |
-| Art History | 12 | 59/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (12) |
+| Art History | 12 | 59/59 | 59 | 59 | 0 | 0 | 0 | 0 | 322 | 59 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (12) |
 | Music Theory | 12 | 39/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (23), gemini:gemini-3.5-flash-lite (11), gemini:gemini-2.5-flash (5) |
-| Rhetoric & Writing | 12 | 59/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (7), groq:openai/gpt-oss-120b (2), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (2) |
+| Rhetoric & Writing | 12 | 59/59 | 59 | 59 | 0 | 0 | 0 | 0 | 305 | 59 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (7), groq:openai/gpt-oss-120b (2), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (2) |
 | Latin | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (25), gemini:gemini-2.5-flash (7), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5), gemini:gemini-3.5-flash-lite (3) |
 | Koine Greek | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (21), gemini:gemini-2.5-flash (8), gemini:gemini-3.5-flash-lite (6), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
 | Biblical Hebrew | 12 | 42/62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (15), gemini:gemini-3.5-flash-lite (10), gemini:gemini-2.5-flash (10), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5), gemini:gemini-3.7-flash (1), gemini:gemini-3.6-flash (1) |
@@ -57,7 +57,7 @@ Current counts are in the generated table below (`pipeline/status.py --write-doc
 | World Religions | 12 | 35/55 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (16), gemini:gemini-3.5-flash-lite (9), gemini:gemini-2.5-flash (5), gemini:gemini-3.6-flash (3), gemini:gemini-3-flash-preview (2) |
 | Engineering Basics | 12 | 35/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (15), gemini:gemini-2.5-flash (9), gemini:gemini-3.5-flash-lite (6), gemini:gemini-3-flash-preview (5) |
 | Electronics | 12 | 35/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-2.5-flash (15), gemini:gemini-3.1-flash-lite (15), gemini:gemini-3-flash-preview (5) |
-| **All** | 534 | 2232/2703 | 1150 | 1150 | 1032 | 1029 | 1032 | 756 | 6455 | 974 | |
+| **All** | 534 | 2345/2703 | 1334 | 1334 | 1032 | 1029 | 1032 | 756 | 7444 | 1316 | |
 
 Upper-division and master's paths (hidden from the site until complete):
 
@@ -409,33 +409,33 @@ Per module:
 
 **Artificial Intelligence**
 
-- `m01-defining-artificial-intelligence` Defining Artificial Intelligence: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-search-and-problem-solving` Search and Problem Solving: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-knowledge-and-reasoning` Knowledge and Reasoning: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-foundations-of-machine-learning` Foundations of Machine Learning: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-linear-models-and-optimization` Linear Models and Optimization: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-artificial-neural-networks` Artificial Neural Networks: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-specialized-deep-learning-architectures` Specialized Deep Learning Architectures: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-large-language-models` Large Language Models: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-advanced-reinforcement-learning` Advanced Reinforcement Learning: 5/5 written, 0 audio, 0 hand-reviewed
-- `m10-evaluation-and-performance-metrics` Evaluation and Performance Metrics: 5/5 written, 0 audio, 0 hand-reviewed
-- `m11-ethics-safety-and-society` Ethics Safety and Society: 5/5 written, 0 audio, 0 hand-reviewed
-- `m12-future-of-ai` The Future of AI: 5/5 written, 0 audio, 0 hand-reviewed
+- `m01-defining-artificial-intelligence` Defining Artificial Intelligence: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-search-and-problem-solving` Search and Problem Solving: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-knowledge-and-reasoning` Knowledge and Reasoning: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-foundations-of-machine-learning` Foundations of Machine Learning: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-linear-models-and-optimization` Linear Models and Optimization: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-artificial-neural-networks` Artificial Neural Networks: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-specialized-deep-learning-architectures` Specialized Deep Learning Architectures: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-large-language-models` Large Language Models: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-advanced-reinforcement-learning` Advanced Reinforcement Learning: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-evaluation-and-performance-metrics` Evaluation and Performance Metrics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-ethics-safety-and-society` Ethics Safety and Society: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-future-of-ai` The Future of AI: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Geology**
 
-- `m01-earth-as-a-system` Earth as a System: 5/5 written, 1 audio, 5 hand-reviewed
-- `m02-minerals` Minerals: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-earth-as-a-system` Earth as a System: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-minerals` Minerals: 5/5 written, 2 audio, 5 hand-reviewed
 - `m03-igneous-rocks` Igneous Rocks: 5/5 written, 0 audio, 5 hand-reviewed
 - `m04-sedimentary-rocks` Sedimentary Rocks: 5/5 written, 0 audio, 5 hand-reviewed
 - `m05-metamorphic-rocks` Metamorphic Rocks: 5/5 written, 0 audio, 5 hand-reviewed
 - `m06-deep-time` Deep Time: 5/5 written, 0 audio, 5 hand-reviewed
 - `m07-plate-tectonics-evidence` Plate Tectonics Evidence: 5/5 written, 0 audio, 5 hand-reviewed
 - `m08-plate-boundaries` Plate Boundaries: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-earthquakes` Earthquakes: 1/5 written, 0 audio, 0 hand-reviewed
-- `m10-volcanoes` Volcanoes: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-surface-processes` Surface Processes: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone` Capstone: 0/5 written, 0 audio, 0 hand-reviewed
+- `m09-earthquakes` Earthquakes: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-volcanoes` Volcanoes: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-surface-processes` Surface Processes: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-capstone` Capstone: 5/5 written, 0 audio, 5 hand-reviewed
 
 **Environmental Science**
 
@@ -446,41 +446,41 @@ Per module:
 - `m05-water-resources` Water Resources: 5/5 written, 0 audio, 5 hand-reviewed
 - `m06-soil-and-land-use` Soil and Land Use: 5/5 written, 0 audio, 5 hand-reviewed
 - `m07-biodiversity-loss` Biodiversity Loss: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-pollution` Pollution: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-climate-science` Climate Science: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-climate-impacts-and-adaptation` Climate Impacts and Adaptation: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-environmental-policy-and-economics` Environmental Policy and Economics: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone` Capstone: 0/5 written, 0 audio, 0 hand-reviewed
+- `m08-pollution` Pollution: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-climate-science` Climate Science: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-climate-impacts-and-adaptation` Climate Impacts and Adaptation: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-environmental-policy-and-economics` Environmental Policy and Economics: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-capstone` Capstone: 5/5 written, 0 audio, 5 hand-reviewed
 
 **Medicine Basics**
 
-- `m01-defining-health-and-disease` Defining Health and Disease: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-immunity-and-inflammation` Immunity and Inflammation: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-infectious-diseases` Infectious Diseases: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-chronic-disease` Chronic Disease: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-genetics-and-disease` Genetics and Disease: 4/4 written, 0 audio, 0 hand-reviewed
-- `m06-how-doctors-diagnose` How Doctors Diagnose: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-imaging-and-laboratory-tests` Imaging and Laboratory Tests: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-medical-treatments` Medical Treatments: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-how-treatments-are-tested` How Treatments Are Tested: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-medical-evidence` Medical Evidence: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-health-systems-and-ethics` Health Systems and Ethics: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-thinking` Capstone Thinking: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-defining-health-and-disease` Defining Health and Disease: 5/5 written, 0 audio, 5 hand-reviewed
+- `m02-immunity-and-inflammation` Immunity and Inflammation: 5/5 written, 0 audio, 5 hand-reviewed
+- `m03-infectious-diseases` Infectious Diseases: 5/5 written, 0 audio, 5 hand-reviewed
+- `m04-chronic-disease` Chronic Disease: 5/5 written, 0 audio, 5 hand-reviewed
+- `m05-genetics-and-disease` Genetics and Disease: 4/4 written, 0 audio, 4 hand-reviewed
+- `m06-how-doctors-diagnose` How Doctors Diagnose: 5/5 written, 0 audio, 5 hand-reviewed
+- `m07-imaging-and-laboratory-tests` Imaging and Laboratory Tests: 5/5 written, 0 audio, 5 hand-reviewed
+- `m08-medical-treatments` Medical Treatments: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-how-treatments-are-tested` How Treatments Are Tested: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-medical-evidence` Medical Evidence: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-health-systems-and-ethics` Health Systems and Ethics: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-capstone-thinking` Capstone Thinking: 5/5 written, 0 audio, 5 hand-reviewed
 
 **Nutrition**
 
-- `m01-foundations-of-nutrients-and-energy` Foundations of Nutrients and Energy: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-carbohydrates-and-fiber` Carbohydrates and Fiber: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-proteins-and-amino-acids` Proteins and Amino Acids: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-lipids-and-essential-fats` Lipids and Essential Fats: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-world-of-vitamins` The World of Vitamins: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-minerals-and-hydration` Minerals and Hydration: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-digestion-and-the-microbiome` Digestion and the Microbiome: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-energy-balance-and-metabolism` Energy Balance and Metabolism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-evaluating-dietary-patterns` Evaluating Dietary Patterns: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-interpreting-nutrition-science` Interpreting Nutrition Science: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-nutrition-through-the-lifespan` Nutrition Through the Lifespan: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-synthesis-and-future-directions` Synthesis and Future Directions: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-foundations-of-nutrients-and-energy` Foundations of Nutrients and Energy: 5/5 written, 0 audio, 5 hand-reviewed
+- `m02-carbohydrates-and-fiber` Carbohydrates and Fiber: 5/5 written, 0 audio, 5 hand-reviewed
+- `m03-proteins-and-amino-acids` Proteins and Amino Acids: 5/5 written, 0 audio, 5 hand-reviewed
+- `m04-lipids-and-essential-fats` Lipids and Essential Fats: 5/5 written, 0 audio, 5 hand-reviewed
+- `m05-world-of-vitamins` The World of Vitamins: 5/5 written, 0 audio, 5 hand-reviewed
+- `m06-minerals-and-hydration` Minerals and Hydration: 5/5 written, 0 audio, 5 hand-reviewed
+- `m07-digestion-and-the-microbiome` Digestion and the Microbiome: 5/5 written, 0 audio, 5 hand-reviewed
+- `m08-energy-balance-and-metabolism` Energy Balance and Metabolism: 5/5 written, 0 audio, 5 hand-reviewed
+- `m09-evaluating-dietary-patterns` Evaluating Dietary Patterns: 5/5 written, 0 audio, 5 hand-reviewed
+- `m10-interpreting-nutrition-science` Interpreting Nutrition Science: 5/5 written, 0 audio, 5 hand-reviewed
+- `m11-nutrition-through-the-lifespan` Nutrition Through the Lifespan: 5/5 written, 0 audio, 5 hand-reviewed
+- `m12-synthesis-and-future-directions` Synthesis and Future Directions: 5/5 written, 0 audio, 5 hand-reviewed
 
 **Public Health**
 
@@ -492,10 +492,10 @@ Per module:
 - `m06-immunization-and-vaccines` Immunization and Vaccines: 5/5 written, 0 audio, 0 hand-reviewed
 - `m07-chronic-disease-prevention` Chronic Disease Prevention: 5/5 written, 0 audio, 0 hand-reviewed
 - `m08-environmental-health` Environmental Health: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-social-determinants-of-health` Social Determinants of Health: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-health-systems-and-policy` Health Systems and Policy: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-global-health-and-emergencies` Global Health and Emergencies: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-evaluating-public-health` Evaluating Public Health: 0/5 written, 0 audio, 0 hand-reviewed
+- `m09-social-determinants-of-health` Social Determinants of Health: 5/5 written, 0 audio, 0 hand-reviewed
+- `m10-health-systems-and-policy` Health Systems and Policy: 5/5 written, 0 audio, 0 hand-reviewed
+- `m11-global-health-and-emergencies` Global Health and Emergencies: 5/5 written, 0 audio, 0 hand-reviewed
+- `m12-evaluating-public-health` Evaluating Public Health: 5/5 written, 0 audio, 0 hand-reviewed
 
 **Sociology**
 
@@ -507,9 +507,9 @@ Per module:
 - `m06-deviance-and-social-control` Deviance and Social Control: 5/5 written, 0 audio, 0 hand-reviewed
 - `m07-social-stratification` Social Stratification: 5/5 written, 0 audio, 0 hand-reviewed
 - `m08-race-and-ethnicity` Race and Ethnicity: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-gender-and-sexuality` Gender and Sexuality: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-family-and-kinship` Family and Kinship: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-religion-education-and-economy` Religion Education and Economy: 0/5 written, 0 audio, 0 hand-reviewed
+- `m09-gender-and-sexuality` Gender and Sexuality: 5/5 written, 0 audio, 0 hand-reviewed
+- `m10-family-and-kinship` Family and Kinship: 5/5 written, 0 audio, 0 hand-reviewed
+- `m11-religion-education-and-economy` Religion Education and Economy: 4/5 written, 0 audio, 0 hand-reviewed
 - `m12-social-change-and-globalization` Social Change and Globalization: 0/5 written, 0 audio, 0 hand-reviewed
 
 **Political Science**
@@ -664,18 +664,18 @@ Per module:
 
 **Art History**
 
-- `m01-visual-analysis-and-foundations` Visual Analysis and Foundations: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-prehistoric-art-and-origins` Prehistoric Art and Origins: 4/4 written, 0 audio, 0 hand-reviewed
-- `m03-ancient-egypt-and-mesopotamia` Ancient Egypt and Mesopotamia: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-greek-art-and-idealism` Greek Art and Idealism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-roman-art-and-engineering` Roman Art and Engineering: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-byzantine-and-medieval-art` Byzantine and Medieval Art: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-renaissance-revolution` The Renaissance Revolution: 6/6 written, 0 audio, 0 hand-reviewed
-- `m08-baroque-and-dutch-painting` Baroque and Dutch Painting: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-long-nineteenth-century` The Long Nineteenth Century: 4/4 written, 0 audio, 0 hand-reviewed
-- `m10-impressionism-and-post-impressionism` Impressionism and Post-Impressionism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m11-modern-and-contemporary-art` Modern and Contemporary Art: 6/6 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-art-and-society` Capstone: Art and Society: 4/4 written, 0 audio, 0 hand-reviewed
+- `m01-visual-analysis-and-foundations` Visual Analysis and Foundations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-prehistoric-art-and-origins` Prehistoric Art and Origins: 4/4 written, 4 audio, 4 hand-reviewed
+- `m03-ancient-egypt-and-mesopotamia` Ancient Egypt and Mesopotamia: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-greek-art-and-idealism` Greek Art and Idealism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-roman-art-and-engineering` Roman Art and Engineering: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-byzantine-and-medieval-art` Byzantine and Medieval Art: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-renaissance-revolution` The Renaissance Revolution: 6/6 written, 6 audio, 6 hand-reviewed
+- `m08-baroque-and-dutch-painting` Baroque and Dutch Painting: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-long-nineteenth-century` The Long Nineteenth Century: 4/4 written, 4 audio, 4 hand-reviewed
+- `m10-impressionism-and-post-impressionism` Impressionism and Post-Impressionism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-modern-and-contemporary-art` Modern and Contemporary Art: 6/6 written, 6 audio, 6 hand-reviewed
+- `m12-capstone-art-and-society` Capstone: Art and Society: 4/4 written, 4 audio, 4 hand-reviewed
 
 **Music Theory**
 
@@ -694,18 +694,18 @@ Per module:
 
 **Rhetoric & Writing**
 
-- `m01-rhetorical-situation` The Rhetorical Situation: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-three-appeals` The Three Appeals: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-five-canons` The Five Canons: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-toulmin-model` The Toulmin Model: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-evidence-and-sources` Evidence And Sources: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-clarity-and-style` Clarity And Style: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-paragraphs-and-organization` Paragraphs And Organization: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-writing-for-different-audiences` Writing For Different Audiences: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-persuasive-writing-techniques` Persuasive Writing Techniques: 5/5 written, 0 audio, 0 hand-reviewed
-- `m10-revision-and-feedback` Revision And Feedback: 5/5 written, 0 audio, 0 hand-reviewed
-- `m11-speaking-and-presenting` Speaking And Presenting: 5/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-project` Capstone Project: 4/4 written, 0 audio, 0 hand-reviewed
+- `m01-rhetorical-situation` The Rhetorical Situation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-three-appeals` The Three Appeals: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-five-canons` The Five Canons: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-toulmin-model` The Toulmin Model: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-evidence-and-sources` Evidence And Sources: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-clarity-and-style` Clarity And Style: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-paragraphs-and-organization` Paragraphs And Organization: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-writing-for-different-audiences` Writing For Different Audiences: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-persuasive-writing-techniques` Persuasive Writing Techniques: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-revision-and-feedback` Revision And Feedback: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-speaking-and-presenting` Speaking And Presenting: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-project` Capstone Project: 4/4 written, 4 audio, 4 hand-reviewed
 
 **Latin**
 

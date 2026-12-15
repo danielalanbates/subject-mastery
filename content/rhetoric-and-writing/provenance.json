@@ -3,28 +3,49 @@
     "rhetoric-and-writing/m01-rhetorical-situation/l01-defining-rhetoric-beyond-persuasion": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 739
+      "words": 769
     },
     "rhetoric-and-writing/m01-rhetorical-situation/l02-identifying-your-primary-purpose": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 8,
-      "words": 759
+      "words": 800
     },
     "rhetoric-and-writing/m01-rhetorical-situation/l03-analyzing-audience-needs": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite",
         "gemini:gemini-3.1-flash-lite"
@@ -34,11 +55,18 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 19,
-      "words": 850
+      "words": 854
     },
     "rhetoric-and-writing/m01-rhetorical-situation/l04-navigating-social-and-physical-context": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -50,28 +78,49 @@
     "rhetoric-and-writing/m01-rhetorical-situation/l05-rhetorical-triangle": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 831
+      "words": 854
     },
     "rhetoric-and-writing/m02-three-appeals/l01-establishing-ethos-and-credibility": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 48,
-      "words": 703
+      "words": 704
     },
     "rhetoric-and-writing/m02-three-appeals/l02-using-pathos-to-connect": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -80,33 +129,54 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 51,
-      "words": 681
+      "words": 684
     },
     "rhetoric-and-writing/m02-three-appeals/l03-constructing-logos-with-reason": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 60,
-      "words": 763
+      "words": 765
     },
     "rhetoric-and-writing/m02-three-appeals/l04-balancing-the-three-appeals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 68,
-      "words": 799
+      "words": 816
     },
     "rhetoric-and-writing/m02-three-appeals/l05-identifying-logical-fallacies": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -118,28 +188,49 @@
     "rhetoric-and-writing/m03-five-canons/l01-invention-and-finding-ideas": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 37,
-      "words": 836
+      "words": 840
     },
     "rhetoric-and-writing/m03-five-canons/l02-arrangement-and-structural-flow": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 58,
-      "words": 851
+      "words": 859
     },
     "rhetoric-and-writing/m03-five-canons/l03-style-and-language-choice": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -151,6 +242,13 @@
     "rhetoric-and-writing/m03-five-canons/l04-memory-and-internalizing-content": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -162,6 +260,13 @@
     "rhetoric-and-writing/m03-five-canons/l05-delivery-and-physical-presence": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -173,6 +278,13 @@
     "rhetoric-and-writing/m04-toulmin-model/l01-making-specific-claims": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -184,6 +296,13 @@
     "rhetoric-and-writing/m04-toulmin-model/l02-supporting-claims-with-evidence": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -195,17 +314,31 @@
     "rhetoric-and-writing/m04-toulmin-model/l03-explaining-the-warrant": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 40,
-      "words": 815
+      "words": 828
     },
     "rhetoric-and-writing/m04-toulmin-model/l04-using-qualifiers-for-nuance": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -217,39 +350,67 @@
     "rhetoric-and-writing/m04-toulmin-model/l05-addressing-potential-rebuttals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 80,
-      "words": 822
+      "words": 824
     },
     "rhetoric-and-writing/m05-evidence-and-sources/l01-judging-source-credibility": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 17,
-      "words": 776
+      "words": 778
     },
     "rhetoric-and-writing/m05-evidence-and-sources/l02-integrating-quotes-seamlessly": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 45,
-      "words": 866
+      "words": 913
     },
     "rhetoric-and-writing/m05-evidence-and-sources/l03-citing-sources-fairly": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -261,17 +422,31 @@
     "rhetoric-and-writing/m05-evidence-and-sources/l04-avoiding-plagiarism": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 62,
-      "words": 945
+      "words": 988
     },
     "rhetoric-and-writing/m05-evidence-and-sources/l05-summarizing-and-paraphrasing": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -283,28 +458,49 @@
     "rhetoric-and-writing/m06-clarity-and-style/l01-writing-with-active-verbs": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 12,
-      "words": 796
+      "words": 812
     },
     "rhetoric-and-writing/m06-clarity-and-style/l02-cutting-wordy-clutter": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 861
+      "words": 864
     },
     "rhetoric-and-writing/m06-clarity-and-style/l03-mastering-sentence-variety": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -316,28 +512,49 @@
     "rhetoric-and-writing/m06-clarity-and-style/l04-choosing-precise-language": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-14",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 821
+      "words": 826
     },
     "rhetoric-and-writing/m06-clarity-and-style/l05-power-of-parallelism": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 872
+      "words": 891
     },
     "rhetoric-and-writing/m07-paragraphs-and-organization/l01-crafting-strong-topic-sentences": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -349,6 +566,13 @@
     "rhetoric-and-writing/m07-paragraphs-and-organization/l02-ensuring-paragraph-unity": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -360,17 +584,31 @@
     "rhetoric-and-writing/m07-paragraphs-and-organization/l03-using-effective-transitions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 45,
-      "words": 820
+      "words": 822
     },
     "rhetoric-and-writing/m07-paragraphs-and-organization/l04-creating-cohesion-and-coherence": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -382,17 +620,31 @@
     "rhetoric-and-writing/m07-paragraphs-and-organization/l05-designing-effective-introductions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 40,
-      "words": 851
+      "words": 864
     },
     "rhetoric-and-writing/m08-writing-for-different-audiences/l01-conventions-of-academic-essays": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -404,6 +656,13 @@
     "rhetoric-and-writing/m08-writing-for-different-audiences/l02-drafting-professional-reports": {
       "date": "2026-12-11",
       "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "applied": 10,
+        "date": "2026-12-14",
+        "proposed": 10,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "groq:openai/gpt-oss-120b"
       ],
@@ -412,11 +671,18 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 30,
-      "words": 858
+      "words": 903
     },
     "rhetoric-and-writing/m08-writing-for-different-audiences/l03-writing-for-the-public": {
       "date": "2026-12-11",
       "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
       ],
@@ -425,44 +691,72 @@
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 203,
-      "words": 827
+      "words": 890
     },
     "rhetoric-and-writing/m08-writing-for-different-audiences/l04-adjusting-tone-for-context": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 161,
-      "words": 843
+      "words": 853
     },
     "rhetoric-and-writing/m08-writing-for-different-audiences/l05-digital-rhetoric-and-social-media": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 65,
-      "words": 785
+      "words": 818
     },
     "rhetoric-and-writing/m09-persuasive-writing-techniques/l01-framing-the-issue": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 46,
-      "words": 720
+      "words": 750
     },
     "rhetoric-and-writing/m09-persuasive-writing-techniques/l02-art-of-concession": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -474,6 +768,13 @@
     "rhetoric-and-writing/m09-persuasive-writing-techniques/l03-refuting-counterarguments-respectfully": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -482,33 +783,54 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 51,
-      "words": 714
+      "words": 720
     },
     "rhetoric-and-writing/m09-persuasive-writing-techniques/l04-using-metaphor-and-analogy": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-14",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 39,
-      "words": 684
+      "words": 698
     },
     "rhetoric-and-writing/m09-persuasive-writing-techniques/l05-creating-a-call-to-action": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 47,
-      "words": 697
+      "words": 698
     },
     "rhetoric-and-writing/m10-revision-and-feedback/l01-separating-drafting-from-editing": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -517,11 +839,18 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 47,
-      "words": 792
+      "words": 784
     },
     "rhetoric-and-writing/m10-revision-and-feedback/l02-global-revision-strategies": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -533,17 +862,31 @@
     "rhetoric-and-writing/m10-revision-and-feedback/l03-local-editing-and-polishing": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 103,
-      "words": 863
+      "words": 875
     },
     "rhetoric-and-writing/m10-revision-and-feedback/l04-seeking-and-using-feedback": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -555,6 +898,13 @@
     "rhetoric-and-writing/m10-revision-and-feedback/l05-proofreading-for-final-polish": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash",
         "gemini:gemini-3.5-flash-lite",
@@ -565,11 +915,18 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 93,
-      "words": 771
+      "words": 799
     },
     "rhetoric-and-writing/m11-speaking-and-presenting/l01-structuring-spoken-arguments": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -581,6 +938,13 @@
     "rhetoric-and-writing/m11-speaking-and-presenting/l02-vocal-variety-and-pacing": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -592,17 +956,31 @@
     "rhetoric-and-writing/m11-speaking-and-presenting/l03-designing-visual-aids": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-14",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 94,
-      "words": 970
+      "words": 973
     },
     "rhetoric-and-writing/m11-speaking-and-presenting/l04-art-of-active-listening": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -614,17 +992,31 @@
     "rhetoric-and-writing/m11-speaking-and-presenting/l05-managing-presentation-anxiety": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 40,
-      "words": 708
+      "words": 719
     },
     "rhetoric-and-writing/m12-capstone-project/l01-selecting-a-research-question": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
       ],
@@ -638,6 +1030,13 @@
     "rhetoric-and-writing/m12-capstone-project/l02-building-the-argument-outline": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-14",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-3.1-flash-lite"
       ],
@@ -646,11 +1045,18 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 29,
-      "words": 827
+      "words": 828
     },
     "rhetoric-and-writing/m12-capstone-project/l03-drafting-the-full-argument": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-14",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -662,13 +1068,20 @@
     "rhetoric-and-writing/m12-capstone-project/l04-final-refinement-and-reflection": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-14",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 19,
-      "words": 981
+      "words": 1007
     }
   },
   "outline": {

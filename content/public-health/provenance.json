@@ -446,6 +446,236 @@
       "revise": "skipped (review passed)",
       "seconds": 61,
       "words": 873
+    },
+    "public-health/m09-social-determinants-of-health/l01-link-between-income-and-wellness": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 691
+    },
+    "public-health/m09-social-determinants-of-health/l02-educational-attainment-as-a-health-driver": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 772
+    },
+    "public-health/m09-social-determinants-of-health/l03-housing-stability-and-neighborhood-effects": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 51,
+      "words": 763
+    },
+    "public-health/m09-social-determinants-of-health/l04-root-causes-of-health-inequities": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 148,
+      "words": 1031
+    },
+    "public-health/m09-social-determinants-of-health/l05-community-empowerment-and-health-advocacy": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 102,
+      "words": 682
+    },
+    "public-health/m10-health-systems-and-policy/l01-models-of-health-care-financing": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 780
+    },
+    "public-health/m10-health-systems-and-policy/l02-principles-of-health-insurance-and-risk": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 719
+    },
+    "public-health/m10-health-systems-and-policy/l03-economic-tradeoffs-in-resource-allocation": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 158,
+      "words": 903
+    },
+    "public-health/m10-health-systems-and-policy/l04-legislative-frameworks-for-public-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 772
+    },
+    "public-health/m10-health-systems-and-policy/l05-comparing-global-health-care-delivery": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 839
+    },
+    "public-health/m11-global-health-and-emergencies/l01-preparing-for-pandemics-and-large-scale": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 1078
+    },
+    "public-health/m11-global-health-and-emergencies/l02-international-cooperation-and-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 1049
+    },
+    "public-health/m11-global-health-and-emergencies/l03-humanitarian-response-in-crisis-zones": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 1055
+    },
+    "public-health/m11-global-health-and-emergencies/l04-global-surveillance-of-emerging-pathogens": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 34,
+      "words": 950
+    },
+    "public-health/m11-global-health-and-emergencies/l05-ethics-of-resource-allocation-in-emergencies": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 901
+    },
+    "public-health/m12-evaluating-public-health/l01-critiquing-public-health-research-claims": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 25,
+      "words": 1056
+    },
+    "public-health/m12-evaluating-public-health/l02-balancing-civil-liberties-and-collective": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 998
+    },
+    "public-health/m12-evaluating-public-health/l03-cost-benefit-analysis-of-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 820
+    },
+    "public-health/m12-evaluating-public-health/l04-communicating-uncertainty-to-the-public": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3.6-flash"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 140,
+      "words": 816
+    },
+    "public-health/m12-evaluating-public-health/l05-future-directions-in-evidence-based-policy": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 74,
+      "words": 758
     }
   },
   "outline": {

@@ -1,6 +1,6 @@
 # Contact Metamorphism
 
-Imagine placing an unglazed clay mug into a potter's kiln. Inside the chamber, there is no mechanical vice crushing the clay from the sides. Instead, an envelope of blistering, dry heat radiates uniformly through the air, fusing microscopic clay particles into a rigid, waterproof ceramic. The clay does not melt into a puddle, but the thermal energy permanently reconstructs its crystal lattice.
+Imagine placing an unglazed clay mug into a potter's kiln. Inside the chamber, there is no mechanical vice crushing the clay from the sides. Instead, an envelope of blistering, dry heat radiates uniformly through the air, fusing microscopic clay particles into a rigid, hard ceramic. The clay does not melt into a puddle, but the thermal energy permanently reconstructs its crystal lattice.
 
 Deep beneath the surface of the Earth, a very similar baking process happens on a colossal scale. In our previous lesson, we saw how directional tectonic pressure shears and flattens rock minerals into the wavy, banded stripes of foliation. But metamorphism does not always require directional squeezing. When molten magma rises through the crust, it forces its way into cooler, solid country rock. The thermal energy from that molten body radiates into the surrounding formations, driving a process geologists call contact metamorphism, or thermal metamorphism.
 

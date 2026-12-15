@@ -12,11 +12,11 @@ When we combine these fossil markers with the principles of relative dating we d
 
 This method is not without its debates. Sometimes, a species might appear in one part of the world earlier than in another because it took time for the population to migrate or expand its range. Geologists must be careful to distinguish between the time a species evolved and the time it reached a particular basin. Despite these nuances, biostratigraphy remains the backbone of correlation. It allows us to piece together the global map of life through time, proving that Earth’s crust is a giant, scattered puzzle that can be reconstructed through the remains of the life that once inhabited it.
 
-By linking these distant rock layers, we begin to see that the continents themselves have not always been where they are today. The movement of these massive landmasses is the next great chapter in our study of the planet. As we look at how fossils align across vast oceans, we are essentially looking at the tracks left behind by the shifting foundations of the world.
+Marine fossils such as ammonites and plankton drifted through open oceans, so matching them does not by itself show that continents have moved. But some land and freshwater species, such as the seed fern Glossopteris and the freshwater reptile Mesosaurus, turn up on continents now separated by wide oceans. That puzzle leads into the next great chapter in our study of the planet: the movement of the continents.
 
 ## Key ideas
 
 - Biostratigraphy uses the predictable succession of fossilized life forms to correlate and date rock layers across different geographic regions.
 - Index fossils are the most valuable tools for geologists because they represent species that were widespread, abundant, and existed for only a short period of geologic time.
 - By matching fossil assemblages across different continents, geologists can prove that distinct rock types were deposited during the same interval of time.
-- The global distribution of identical fossil species across modern oceans provides critical evidence that the Earth's continents were once connected in different configurations.
+- Marine index fossils are widespread because they drifted through oceans, while identical land and freshwater fossils on separate continents later helped lead geologists to the idea that continents have moved.

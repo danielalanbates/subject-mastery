@@ -18,5 +18,5 @@ When evaluating these technologies, we must look beyond the cost per kilowatt-ho
 
 - Hydroelectric power uses varied configurations like large dams, run-of-river, and pumped-storage to provide dispatchable energy, though these systems can impact ecosystems and release methane from decomposing organic matter.
 - Geothermal energy taps into the Earth’s internal heat for electricity and direct-use applications, with binary-cycle technology and enhanced geothermal systems expanding its reach beyond volcanic regions.
-- Both hydroelectric and geothermal energy are characterized by high upfront capital costs, long operational lifespans, and high capacity factors, making them valuable for grid stability.
+- Both hydroelectric and geothermal energy are characterized by high upfront capital costs and long operational lifespans, and geothermal plants also run at very high capacity factors, making these sources valuable for grid stability.
 - Environmental trade-offs for these technologies include habitat disruption and sediment blockage for hydro, and concerns regarding induced seismicity and water usage for geothermal.

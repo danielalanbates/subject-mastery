@@ -5,10 +5,10 @@
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
@@ -24,11 +24,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -36,17 +36,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 76,
-      "words": 688
+      "words": 717
     },
     "environmental-science/m01-systems-and-sustainability/l03-thermodynamics-and-energy-flow": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -54,17 +54,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 121,
-      "words": 714
+      "words": 737
     },
     "environmental-science/m01-systems-and-sustainability/l04-matter-cycling-and-conservation-laws": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -72,17 +72,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 713,
-      "words": 696
+      "words": 697
     },
     "environmental-science/m01-systems-and-sustainability/l05-measuring-the-human-ecological-footprint": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 1,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 1,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -92,17 +92,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 175,
-      "words": 685
+      "words": 684
     },
     "environmental-science/m02-ecology-basics/l01-population-dynamics-and-growth-models": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -118,11 +118,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -136,11 +136,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -148,17 +148,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 117,
-      "words": 845
+      "words": 846
     },
     "environmental-science/m02-ecology-basics/l04-biodiversity-and-ecosystem-services": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -166,17 +166,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 105,
-      "words": 943
+      "words": 964
     },
     "environmental-science/m02-ecology-basics/l05-ecological-succession-and-resilience": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -193,10 +193,10 @@
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.6-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -210,11 +210,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.6-flash",
-        "verifier": "none needed"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -222,17 +222,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 9,
-      "words": 808
+      "words": 832
     },
     "environmental-science/m03-biogeochemical-cycles/l03-nitrogen-fixation-and-nutrient-loading": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.6-flash",
-        "verifier": "none needed"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -240,17 +240,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 37,
-      "words": 768
+      "words": 809
     },
     "environmental-science/m03-biogeochemical-cycles/l04-phosphorus-and-sulfur-cycles": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.6-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -258,17 +258,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 2899,
-      "words": 884
+      "words": 887
     },
     "environmental-science/m03-biogeochemical-cycles/l05-human-alteration-of-global-cycles": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.6-flash",
-        "verifier": "none needed"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -276,17 +276,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 16,
-      "words": 815
+      "words": 864
     },
     "environmental-science/m04-energy-resources/l01-fossil-fuel-formation-and-extraction": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "none needed"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -294,17 +294,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 29,
-      "words": 743
+      "words": 777
     },
     "environmental-science/m04-energy-resources/l02-nuclear-power-and-safety-tradeoffs": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "none needed"
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -312,17 +312,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 22,
-      "words": 818
+      "words": 855
     },
     "environmental-science/m04-energy-resources/l03-hydroelectric-and-geothermal-energy": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -330,17 +330,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 31,
-      "words": 734
+      "words": 742
     },
     "environmental-science/m04-energy-resources/l04-wind-and-solar-photovoltaic-power": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "none needed"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -348,17 +348,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 53,
-      "words": 864
+      "words": 882
     },
     "environmental-science/m04-energy-resources/l05-energy-return-on-investment-concepts": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -366,17 +366,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 32,
-      "words": 850
+      "words": 872
     },
     "environmental-science/m05-water-resources/l01-global-freshwater-distribution-and-scarcity": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.7-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "gemini:gemini-3-flash-preview"
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -390,11 +390,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
+        "applied": 1,
+        "date": "2026-12-15",
         "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "gemini:gemini-3-flash-preview"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -402,17 +402,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 46,
-      "words": 833
+      "words": 854
     },
     "environmental-science/m05-water-resources/l03-point-and-nonpoint-source-pollution": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "gemini:gemini-3-flash-preview"
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -427,10 +427,10 @@
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "gemini:gemini-3-flash-preview"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -447,10 +447,10 @@
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "gemini:gemini-3-flash-preview"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -464,11 +464,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -483,10 +483,10 @@
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -501,10 +501,10 @@
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 1,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash",
@@ -515,17 +515,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 120,
-      "words": 679
+      "words": 691
     },
     "environmental-science/m06-soil-and-land-use/l04-sustainable-farming-and-organic-methods": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -533,17 +533,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 94,
-      "words": 837
+      "words": 879
     },
     "environmental-science/m06-soil-and-land-use/l05-urbanization-and-land-use-planning": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -551,17 +551,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 115,
-      "words": 822
+      "words": 847
     },
     "environmental-science/m07-biodiversity-loss/l01-drivers-of-the-sixth-mass-extinction": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -569,17 +569,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 82,
-      "words": 739
+      "words": 812
     },
     "environmental-science/m07-biodiversity-loss/l02-habitat-fragmentation-and-island": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -587,17 +587,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 58,
-      "words": 728
+      "words": 744
     },
     "environmental-science/m07-biodiversity-loss/l03-invasive-species-and-ecosystem-disruption": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -607,17 +607,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 115,
-      "words": 740
+      "words": 779
     },
     "environmental-science/m07-biodiversity-loss/l04-endangered-species-act-and-legal-protections": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -625,17 +625,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 82,
-      "words": 786
+      "words": 923
     },
     "environmental-science/m07-biodiversity-loss/l05-restoration-ecology-and-wildlife-corridors": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "agy:claude-sonnet-5-5-low",
-        "verifier": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-2.5-flash",
@@ -652,6 +652,13 @@
     "environmental-science/m08-pollution/l01-primary-and-secondary-air-pollutants": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -663,6 +670,13 @@
     "environmental-science/m08-pollution/l02-particulate-matter-and-human-health": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -674,6 +688,13 @@
     "environmental-science/m08-pollution/l03-plastic-waste-and-marine-ecosystems": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -685,24 +706,403 @@
     "environmental-science/m08-pollution/l04-toxicology-and-dose-response-curves": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 55,
-      "words": 798
+      "words": 851
     },
     "environmental-science/m08-pollution/l05-bioaccumulation-and-biomagnification": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 43,
-      "words": 812
+      "words": 847
+    },
+    "environmental-science/m09-climate-science/l01-physics-of-the-greenhouse-effect": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 790
+    },
+    "environmental-science/m09-climate-science/l02-paleoclimatology-and-historical-temperature": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 44,
+      "words": 819
+    },
+    "environmental-science/m09-climate-science/l03-modern-observations-of-climate-change": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 97,
+      "words": 813
+    },
+    "environmental-science/m09-climate-science/l04-climate-modeling-and-future-projections": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 124,
+      "words": 988
+    },
+    "environmental-science/m09-climate-science/l05-positive-and-negative-feedback-loops": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 857
+    },
+    "environmental-science/m10-climate-impacts-and-adaptation/l01-sea-level-rise-and-coastal-vulnerability": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 774
+    },
+    "environmental-science/m10-climate-impacts-and-adaptation/l02-extreme-weather-and-agricultural-shifts": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 63,
+      "words": 863
+    },
+    "environmental-science/m10-climate-impacts-and-adaptation/l03-carbon-capture-and-sequestration": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 846
+    },
+    "environmental-science/m10-climate-impacts-and-adaptation/l04-renewable-energy-transition-costs": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 125,
+      "words": 764
+    },
+    "environmental-science/m10-climate-impacts-and-adaptation/l05-urban-adaptation-and-infrastructure": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 732
+    },
+    "environmental-science/m11-environmental-policy-and-economics/l01-externalities-and-market-failure-concepts": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 79,
+      "words": 831
+    },
+    "environmental-science/m11-environmental-policy-and-economics/l02-command-and-control-versus-market-incentives": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 798
+    },
+    "environmental-science/m11-environmental-policy-and-economics/l03-environmental-justice-and-equity": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 687,
+      "words": 882
+    },
+    "environmental-science/m11-environmental-policy-and-economics/l04-international-environmental-agreements": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 206,
+      "words": 870
+    },
+    "environmental-science/m11-environmental-policy-and-economics/l05-cost-benefit-analysis-in-regulation": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 841
+    },
+    "environmental-science/m12-capstone/l01-evaluating-personal-consumption-patterns": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 722
+    },
+    "environmental-science/m12-capstone/l02-corporate-sustainability-and-greenwashing": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 719
+    },
+    "environmental-science/m12-capstone/l03-community-action-and-local-governance": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 684
+    },
+    "environmental-science/m12-capstone/l04-global-cooperation-for-planetary-boundaries": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 901
+    },
+    "environmental-science/m12-capstone/l05-synthesizing-solutions-for-a-sustainable": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 13,
+      "words": 746
     }
   },
   "outline": {

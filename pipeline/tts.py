@@ -479,8 +479,9 @@ class Listener:
         except ValueError:
             ready = {}
         if not ready.get("ready"):
-            raise SystemExit("speech-recognition worker failed to start (is faster-whisper installed for "
-                             f"{py}? set SM_ASR_PYTHON; see docs/VOICE.md)")
+            raise SystemExit(f"speech-recognition worker failed to start for model {model!r} (is faster-whisper "
+                             f"installed for {py}, and the model downloaded if HF_HUB_OFFLINE is set? "
+                             "see SM_ASR_PYTHON in docs/VOICE.md)")
 
     def submit(self, wav, spans):
         self.p.stdin.write(json.dumps({"wav": wav, "spans": spans}) + "\n")

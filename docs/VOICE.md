@@ -114,6 +114,10 @@ python3 -B pipeline/voice_compare.py --out <dir> --mos --report
 | `SM_YIELD_TO` | A regex of program names; while one runs (a game), the render waits. |
 | `HF_HOME` | Where the model, voices and Whisper models are downloaded (about 0.7 GB). |
 
+The check uses two listener models: `base.en` for every page and `small.en` only when a segment fails the
+first listen. With `HF_HUB_OFFLINE=1` both must already be in `HF_HOME`, or the render stops at the first
+failing segment (seen 2026-12-14). Leave that variable unset on a fresh machine.
+
 Measured cost on this Mac: about 55 seconds a page while other work was running, so about 15 hours a
 voice for 995 pages. The time is the engine's; the listener and the encoder run beside it.
 

@@ -4,11 +4,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -16,17 +16,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash",
       "seconds": 68,
-      "words": 895
+      "words": 918
     },
     "geology/m01-earth-as-a-system/l02-probing-the-interior": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -34,17 +34,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash",
       "seconds": 99,
-      "words": 893
+      "words": 914
     },
     "geology/m01-earth-as-a-system/l03-solid-mantle": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -52,17 +52,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 32,
-      "words": 876
+      "words": 890
     },
     "geology/m01-earth-as-a-system/l04-core-and-magnetism": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 7,
+        "date": "2026-12-15",
+        "proposed": 7,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -70,17 +70,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 623,
-      "words": 895
+      "words": 916
     },
     "geology/m01-earth-as-a-system/l05-earth-as-a-heat-engine": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 2,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 2,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "groq:openai/gpt-oss-120b"
@@ -90,17 +90,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 257,
-      "words": 893
+      "words": 891
     },
     "geology/m02-minerals/l01-defining-a-mineral": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -108,17 +108,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 68,
-      "words": 756
+      "words": 803
     },
     "geology/m02-minerals/l02-architecture-of-crystals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -132,11 +132,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -144,17 +144,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 95,
-      "words": 876
+      "words": 901
     },
     "geology/m02-minerals/l04-silicate-family": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -162,17 +162,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 17,
-      "words": 950
+      "words": 959
     },
     "geology/m02-minerals/l05-carbonates-and-ores": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -180,17 +180,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 19,
-      "words": 924
+      "words": 955
     },
     "geology/m03-igneous-rocks/l01-magma-and-lava-origins": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -198,17 +198,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 7,
-      "words": 838
+      "words": 851
     },
     "geology/m03-igneous-rocks/l02-intrusive-giants-and-plutons": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -216,17 +216,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 831
+      "words": 829
     },
     "geology/m03-igneous-rocks/l03-extrusive-rocks-and-glass": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -234,17 +234,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 819
+      "words": 849
     },
     "geology/m03-igneous-rocks/l04-classifying-igneous-compositions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -252,17 +252,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 826
+      "words": 827
     },
     "geology/m03-igneous-rocks/l05-bowens-reaction-series": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.8-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -270,17 +270,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 937
+      "words": 941
     },
     "geology/m04-sedimentary-rocks/l01-weathering-and-rock-breakdown": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.7-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -295,10 +295,10 @@
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.7-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -313,10 +313,10 @@
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.7-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -331,10 +331,10 @@
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.7-flash",
-        "verifier": "none needed"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -348,11 +348,11 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.7-flash",
-        "verifier": "none needed"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -366,11 +366,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -378,17 +378,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 54,
-      "words": 777
+      "words": 776
     },
     "geology/m05-metamorphic-rocks/l02-foliation-and-tectonic-pressure": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.8-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -402,11 +402,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.8-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -421,10 +421,10 @@
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "gemini:gemini-3.7-flash",
@@ -438,11 +438,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.7-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -450,17 +450,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 32,
-      "words": 902
+      "words": 916
     },
     "geology/m06-deep-time/l01-principles-of-relative-dating": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -474,11 +474,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -486,17 +486,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 921
+      "words": 941
     },
     "geology/m06-deep-time/l03-radiometric-dating": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -504,17 +504,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 11,
-      "words": 782
+      "words": 800
     },
     "geology/m06-deep-time/l04-geologic-time-scale": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -522,17 +522,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 12,
-      "words": 819
+      "words": 870
     },
     "geology/m06-deep-time/l05-fossils-and-biostratigraphy": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -540,17 +540,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 80,
-      "words": 817
+      "words": 827
     },
     "geology/m07-plate-tectonics-evidence/l01-continental-drift": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -558,17 +558,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 75,
-      "words": 841
+      "words": 843
     },
     "geology/m07-plate-tectonics-evidence/l02-mapping-the-ocean-floor": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
         "applied": 0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [
         "gemini:gemini-3.5-flash-lite",
@@ -585,11 +585,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -597,17 +597,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 91,
-      "words": 787
+      "words": 791
     },
     "geology/m07-plate-tectonics-evidence/l04-magnetic-stripes": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
         "applied": 1,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "proposed": 1,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -615,17 +615,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 129,
-      "words": 738
+      "words": 734
     },
     "geology/m07-plate-tectonics-evidence/l05-modern-plate-measurements": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3.5-flash",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -633,17 +633,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 93,
-      "words": 752
+      "words": 760
     },
     "geology/m08-plate-boundaries/l01-divergent-boundaries": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -657,11 +657,11 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
+        "applied": 1,
+        "date": "2026-12-15",
         "proposed": 1,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -669,17 +669,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 73,
-      "words": 829
+      "words": 832
     },
     "geology/m08-plate-boundaries/l03-continental-collisions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -687,17 +687,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 32,
-      "words": 883
+      "words": 887
     },
     "geology/m08-plate-boundaries/l04-transform-faults": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -705,17 +705,17 @@
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 57,
-      "words": 836
+      "words": 865
     },
     "geology/m08-plate-boundaries/l05-engine-of-motion": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "gemini:gemini-3-flash-preview",
-        "verifier": "agy:claude-sonnet-5-5-low"
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -723,22 +723,36 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 49,
-      "words": 820
+      "words": 832
     },
     "geology/m09-earthquakes/l01-elastic-rebound-theory": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 42,
-      "words": 719
+      "words": 726
     },
     "geology/m09-earthquakes/l02-anatomy-of-a-fault": {
       "date": "2026-12-14",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -746,6 +760,330 @@
       "revise": "skipped (review passed)",
       "seconds": 118,
       "words": 768
+    },
+    "geology/m09-earthquakes/l03-measuring-magnitude": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 104,
+      "words": 813
+    },
+    "geology/m09-earthquakes/l04-earthquake-hazards": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 67,
+      "words": 833
+    },
+    "geology/m09-earthquakes/l05-tsunami-generation": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 60,
+      "words": 819
+    },
+    "geology/m10-volcanoes/l01-viscosity-and-gas": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 107,
+      "words": 732
+    },
+    "geology/m10-volcanoes/l02-shield-volcanoes": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 117,
+      "words": 858
+    },
+    "geology/m10-volcanoes/l03-composite-cones": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 127,
+      "words": 730
+    },
+    "geology/m10-volcanoes/l04-calderas-and-supervolcanoes": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 102,
+      "words": 789
+    },
+    "geology/m10-volcanoes/l05-volcanic-monitoring": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 751
+    },
+    "geology/m11-surface-processes/l01-rivers-and-floodplains": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 83,
+      "words": 808
+    },
+    "geology/m11-surface-processes/l02-groundwater-and-aquifers": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 89,
+      "words": 910
+    },
+    "geology/m11-surface-processes/l03-glaciers-and-ice-ages": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 852
+    },
+    "geology/m11-surface-processes/l04-wind-and-deserts": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 803
+    },
+    "geology/m11-surface-processes/l05-coastal-dynamics": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 76,
+      "words": 748
+    },
+    "geology/m12-capstone/l01-reading-a-landscape": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 836
+    },
+    "geology/m12-capstone/l02-geologic-mapping": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 89,
+      "words": 820
+    },
+    "geology/m12-capstone/l03-hazard-planning": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 13,
+      "words": 998
+    },
+    "geology/m12-capstone/l04-geology-and-climate": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 850
+    },
+    "geology/m12-capstone/l05-future-of-geology": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 59,
+      "words": 747
     }
   },
   "outline": {

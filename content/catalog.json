@@ -69,7 +69,7 @@
       "title": "Artificial Intelligence",
       "tagline": "Search, learning, neural networks and the ideas behind modern AI.",
       "category": "Mathematics & Computing",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "physics",
@@ -237,7 +237,7 @@
       "title": "Art History",
       "tagline": "Painting, sculpture and architecture from the caves to the modern era.",
       "category": "Humanities",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "music-theory",
@@ -251,7 +251,7 @@
       "title": "Rhetoric & Writing",
       "tagline": "How to argue, persuade and write clearly.",
       "category": "Humanities",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "latin",

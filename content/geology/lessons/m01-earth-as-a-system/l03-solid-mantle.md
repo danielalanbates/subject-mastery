@@ -14,7 +14,7 @@ Deeper down, major seismic discontinuities mark profound changes in mineral stru
 
 This entire layer of solid rock is constantly in motion through the process of mantle convection. Heat escaping from deep within Earth causes warm, less dense mantle rock to slowly rise in broad upwellings. As it reaches the upper mantle, it cools, increases in density, and eventually sinks back toward the base. A single convective cycle can take hundreds of millions of years, but this slow movement is the primary engine that shifts continents, opens oceans, and drives geological change across the planet.
 
-The continuous motion of the mantle depends entirely on a powerful supply of heat rising from below. To find the source of that thermal engine, we must descend beyond the mantle into the metallic heart of our planet, where molten iron creates both immense heat and the magnetic field that protects our world.
+The continuous motion of the mantle depends on a powerful supply of heat, some of it rising from the core below and some produced inside the mantle itself by radioactive decay. To find the source of that thermal engine, we must descend beyond the mantle into the metallic heart of our planet, where molten iron creates both immense heat and the magnetic field that protects our world.
 
 ## Key ideas
 

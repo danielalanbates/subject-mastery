@@ -10,10 +10,10 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md. Older handoff
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.9.0 adds Logic (60 pages) and Political Science (57) |
-| Catalog | 18 available subjects, 1,149 pages; 26 planned (`content/catalog.json`) |
+| Live site | batesai.org/subjectmastery: v0.10.0 adds Art History (59), Rhetoric and Writing (59) and Artificial Intelligence (60); v0.9.0 added Logic and Political Science |
+| Catalog | 21 available subjects, 1,327 pages; 23 planned (`content/catalog.json`) |
 | Voices | Hadley on every page. Trevor and Harper on the original 1,032; Easton on 1,029; John on 756 |
-| Written, awaiting full review | Art History (59), Rhetoric and Writing (59), Artificial Intelligence (60) |
+| Reviewed and being narrated | Geology, Environmental Science, Medicine Basics, Nutrition (all four fully written; strong-model read applied; Hadley queue) |
 | Higher levels | Upper-division outlines exist for all 44 subjects; master's outlines are being written. Hidden (`status: planned`) |
 | Writers | Running on the Mac: `write_lessons.py --subject-major` over the planned subjects, and the level outliner |
 
@@ -45,6 +45,7 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md. Older handoff
 - **Mac resources.** 8 GB of RAM, shared with other projects. One heavy job at a time; do not stop other projects' jobs.
 - **Disk.** Keep at least 8 GB free on the internal disk. Swap alone grew to 6 GB during narration.
 - **Sleep.** A closed lid on battery sleeps the Mac and pauses every job.
+- **Browser suites under load.** With narration running (load average above 100) single steps time out. Rerun the failed suite or `e2e_goal.py --only <group>` when the load drops before suspecting the player.
 - **Listener models.** With `HF_HUB_OFFLINE=1`, both `base.en` and `small.en` must already be cached.
 - **Lone letters** ("all S are P") fail the speech check. Write them out in words.
 - **Audio root for builds:** `build/audio-published`, links to published voices only.

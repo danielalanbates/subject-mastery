@@ -9,7 +9,13 @@ help@batesai.org · https://batesai.org
 |---|---|---:|---:|
 | Logic | Claude Sonnet 5.5 sub-agent, full read | 60 | 126 in 50 lessons (70 logic, 23 speech, 18 coherence, 13 factual, 2 numeric) |
 | Political Science | Claude Sonnet 5.5 sub-agent, full read | 57 | 204 in 54 lessons (115 factual, 47 balance, 27 logic, 11 coherence, 3 dated, 1 numeric) |
-| Geology | `expert_review.py`, Gemini with an agy verifier | 40 | 7 |
+| Art History | Claude Sonnet 5.5 sub-agent, full read | 59 | 210 in 58 lessons (119 factual, 54 contested, 21 coherence, 10 logic, 6 speech) |
+| Rhetoric and Writing | same | 59 | 90 in 39 lessons |
+| Artificial Intelligence | same | 60 | 82 in 41 lessons |
+| Geology | same (after a weak Gemini pass that found 7 in 40 lessons) | 60 | 75 in 41 lessons |
+| Environmental Science | same | 60 | 91 in 41 lessons |
+| Medicine Basics | same | 59 | 95 in 43 lessons (22 about safety) |
+| Nutrition | same | 60 | 104 in 48 lessons |
 
 The Logic drafts had already passed the writer's own AI review, yet they taught a valid argument as invalid,
 allowed universal generalization from an existential instance, and gave posterior odds wrong by a factor of

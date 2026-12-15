@@ -21,4 +21,4 @@ It is important to remember that this overview is for educational purposes. If y
 - Pathogens are categorized into four primary groups—bacteria, viruses, fungi, and parasites—each defined by distinct structural features and replication strategies.
 - Bacteria are self-sufficient organisms with peptidoglycan cell walls that replicate via binary fission and are typically susceptible to antibiotics.
 - Viruses are genetic material enclosed in a capsid that must hijack host cell machinery to replicate, rendering them unresponsive to antibiotics.
-- Fungi and parasites are complex, often eukaryotic organisms that require specialized treatments due to their biological similarities to human cells.
+- Fungi and parasites are complex eukaryotic organisms, with cells built more like our own, so they require specialized treatments.

@@ -5,27 +5,30 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.9.0** (adds Logic and Political Science)**:** 1,149 available lessons in 18 subjects, every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, and all but 3 of their pages in Easton. Logic and Political Science have Hadley only for now; a page without your chosen voice plays in Hadley, with a note. Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. The autoplay settings now sit on the Study Plan tab, a Settings tab in the header links to them, and the profile banner is gone. Any page can be heard in a different voice; the choice is remembered.
+**Version 0.10.0** (adds Art History, Rhetoric and Writing, and Artificial Intelligence)**:** 1,327 available lessons in 21 subjects, every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, and all but 3 of their pages in Easton. The five newest subjects have Hadley only for now; a page without your chosen voice plays in Hadley, with a note. Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. The autoplay settings now sit on the Study Plan tab, a Settings tab in the header links to them, and the profile banner is gone. Any page can be heard in a different voice; the choice is remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
 | Economics | 61 | 5.9 |
 | Biology | 61 | 6.0 |
-| World History | 63 | 6.5 |
+| World History | 63 | 6.4 |
 | Biblical Studies & Theology | 65 | 6.2 |
-| Mathematics | 102 | 9.6 |
-| Calculus | 59 | 5.6 |
-| Statistics | 60 | 5.7 |
-| Logic | 60 | 5.3 |
+| Mathematics | 102 | 9.5 |
+| Calculus | 59 | 5.7 |
+| Statistics | 60 | 5.8 |
+| Logic | 60 | 5.4 |
 | Computer Science | 60 | 5.2 |
+| Artificial Intelligence | 60 | 5.4 |
 | Physics | 58 | 5.4 |
-| Chemistry | 63 | 5.5 |
+| Chemistry | 63 | 5.6 |
 | Astronomy | 60 | 5.2 |
 | Anatomy & Physiology | 60 | 5.8 |
 | Psychology | 68 | 6.2 |
 | Political Science | 57 | 5.4 |
-| US History | 66 | 6.4 |
+| US History | 66 | 6.3 |
 | Philosophy | 60 | 5.5 |
+| Art History | 59 | 5.4 |
+| Rhetoric & Writing | 59 | 5.1 |
 | Church History | 66 | 6.0 |
 
 Lessons are original AI-assisted texts with review provenance. Further expert corrections are welcome. See [content status](docs/CONTENT_STATUS.md), [expert review](docs/EXPERT_REVIEW.md) and [Mathematics review](docs/MATH_REVIEW.md).

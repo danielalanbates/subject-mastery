@@ -453,6 +453,164 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 74,
       "words": 944
+    },
+    "sociology/m09-gender-and-sexuality/l01-sex-and-gender-distinction": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 72,
+      "words": 768
+    },
+    "sociology/m09-gender-and-sexuality/l02-gender-socialization": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 124,
+      "words": 751
+    },
+    "sociology/m09-gender-and-sexuality/l03-gender-pay-gap": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 528,
+      "words": 828
+    },
+    "sociology/m09-gender-and-sexuality/l04-theoretical-perspectives-on-gender": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 1000
+    },
+    "sociology/m09-gender-and-sexuality/l05-sociology-of-sexuality": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 215,
+      "words": 805
+    },
+    "sociology/m10-family-and-kinship/l01-defining-family-and-kinship": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 766,
+      "words": 845
+    },
+    "sociology/m10-family-and-kinship/l02-diverse-family-structures": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 265,
+      "words": 917
+    },
+    "sociology/m10-family-and-kinship/l03-marriage-and-divorce-trends": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 233,
+      "words": 921
+    },
+    "sociology/m10-family-and-kinship/l04-work-and-family-balance": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 636,
+      "words": 819
+    },
+    "sociology/m10-family-and-kinship/l05-future-of-the-family": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 97,
+      "words": 899
+    },
+    "sociology/m11-religion-education-and-economy/l01-sociological-perspectives-on-religion": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 113,
+      "words": 873
+    },
+    "sociology/m11-religion-education-and-economy/l02-secularization-and-religious-pluralism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 63,
+      "words": 776
+    },
+    "sociology/m11-religion-education-and-economy/l03-functions-and-conflicts-in-education": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 119,
+      "words": 885
+    },
+    "sociology/m11-religion-education-and-economy/l04-hidden-curriculum": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 275,
+      "words": 837
     }
   },
   "outline": {

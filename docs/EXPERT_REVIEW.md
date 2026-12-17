@@ -23,6 +23,7 @@ help@batesai.org · https://batesai.org
 | Linguistics | same | 59 | 130 in 51 lessons (60 factual, 30 balance) |
 | Accounting | same | 60 | 50 in 30 lessons (every worked example recomputed) |
 | Finance | same | 60 | 94 in 42 lessons |
+| Business Management | same | 61 | 68 in 36 lessons |
 
 The Logic drafts had already passed the writer's own AI review, yet they taught a valid argument as invalid,
 allowed universal generalization from an existential instance, and gave posterior odds wrong by a factor of

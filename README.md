@@ -5,7 +5,7 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.11.0** (adds Geology, Environmental Science, Medicine Basics and Nutrition)**:** 1,566 available lessons in 25 subjects, every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, and all but 3 of their pages in Easton. The nine newest subjects have Hadley only for now; a page without your chosen voice plays in Hadley, with a note. Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. The autoplay settings now sit on the Study Plan tab, a Settings tab in the header links to them, and the profile banner is gone. Any page can be heard in a different voice; the choice is remembered.
+**Version 0.12.0** (adds Public Health, Sociology, Law Basics, Geography, Linguistics, Accounting, Finance and Business Management)**:** 2,047 available lessons in 33 subjects, every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, and all but 3 of their pages in Easton. The seventeen newest subjects have Hadley only for now; a page without your chosen voice plays in Hadley, with a note. Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. The autoplay settings now sit on the Study Plan tab, a Settings tab in the header links to them, and the profile banner is gone. Any page can be heard in a different voice; the choice is remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
@@ -27,8 +27,16 @@ Learn a subject by listening or reading. Skip what you already know, resume wher
 | Anatomy & Physiology | 60 | 5.8 |
 | Medicine Basics | 59 | 5.6 |
 | Nutrition | 60 | 5.8 |
+| Public Health | 60 | 5.8 |
 | Psychology | 68 | 6.2 |
+| Sociology | 61 | 6.1 |
 | Political Science | 57 | 5.4 |
+| Law Basics | 60 | 5.5 |
+| Geography | 60 | 5.5 |
+| Linguistics | 59 | 5.3 |
+| Accounting | 60 | 5.3 |
+| Finance | 60 | 5.5 |
+| Business Management | 61 | 5.8 |
 | US History | 66 | 6.4 |
 | Philosophy | 60 | 5.5 |
 | Art History | 59 | 5.4 |

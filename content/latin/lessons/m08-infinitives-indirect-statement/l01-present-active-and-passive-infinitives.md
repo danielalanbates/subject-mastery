@@ -10,15 +10,15 @@ The present passive infinitive follows a parallel pattern. First-conjugation ver
 
 Let us work through a pair of sentences. Puer laudare vult means “The boy wants to praise.” Here laudare is the present active infinitive complementing vult. If we switch to the passive voice we say Puella laudari vult, “The girl wants to be praised.” The only change is the infinitive ending; the main verb vult stays the same. A second example: Milites ducere possunt “The soldiers can lead,” versus Milites duci possunt “The soldiers can be led.” Again the governing verb possunt supplies the subject and tense, while the infinitive supplies the voice.
 
-A famous line from Seneca illustrates both voices in one thought: Amare et sapere vix deo conceditur — “To love and to be wise is scarcely granted to a god.” Amare is the active infinitive “to love,” sapere the active infinitive “to be wise,” and conceditur is a passive finite verb “is granted.” The sentence shows how infinitives can serve as the subject of a passive verb, a construction we will meet again when we study the accusative-with-infinitive.
+A famous maxim from Publilius Syrus, a Roman writer of short sayings in the first century BCE, shows infinitives at work: Amare et sapere vix deo conceditur — “To love and to be wise is scarcely granted to a god.” Amare is the active infinitive “to love,” sapere the active infinitive “to be wise,” and conceditur is a passive finite verb “is granted.” The sentence shows how infinitives can serve as the subject of a passive verb, a construction we will meet again when we study the accusative-with-infinitive.
 
-When you parse a Latin sentence, first locate the finite verb; then ask whether an infinitive follows a verb of willing, ability, or obligation. If it does, identify its voice by the ending. The active endings -are, -ere, -ere, -ire and the passive endings -ari, -eri, -i, -iri are your reliable signposts. Practice by turning active infinitives into passive ones and back again, and by spotting them in short passages from Caesar or Cicero.
+When you parse a Latin sentence, first locate the finite verb; then ask whether an infinitive follows a verb of willing, ability, or obligation. If it does, identify its voice by the ending. The active infinitives end in are, ere with a long e, ere with a short e, and ire. The passive infinitives end in ari, eri, i, and iri. These endings are your reliable signposts. Practice by turning active infinitives into passive ones and back again, and by spotting them in short passages from Caesar or Cicero.
 
 Understanding these two infinitive forms prepares you for the next step: the accusative-with-infinitive construction, where a whole clause is reported indirectly. In that lesson we will see how the subject of the infinitive appears in the accusative case while the infinitive itself retains its voice and tense.
 
 ## Key ideas
-- The present active infinitive ends in -are, -ere, -ere, or -ire depending on the conjugation.
-- The present passive infinitive ends in -ari, -eri, -i, or -iri and signals that the subject receives the action.
+- The present active infinitive ends in are, long ere, short ere, or ire depending on the conjugation.
+- The present passive infinitive ends in ari, eri, i, or iri and signals that the subject receives the action.
 - A complementary infinitive completes verbs of wanting, ability, or obligation such as volo, possum, and debeo.
 - The voice of an infinitive is identified solely by its ending; the governing verb supplies person, number, and tense.
 - Mastery of active and passive infinitives is essential for the accusative-with-infinitive construction that follows.

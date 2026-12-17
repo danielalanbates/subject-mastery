@@ -6,7 +6,7 @@ In our previous module, we looked at how ethics can be rooted in divine commands
 
 For Kant, a will is good when it acts out of respect for duty. This is the heart of his ethical system, known as deontology, which comes from the Greek word for duty. To understand this, we must distinguish between two ways of acting. You might act merely in accordance with duty, doing the right thing for the wrong reason, such as returning the wallet to avoid a bad reputation. This action has no moral worth. In contrast, acting from duty means you do the right thing simply because it is the right thing to do. It is the commitment to follow a rule that your own reason tells you is right, regardless of your personal desires.
 
-To determine what our duty is, Kant proposes a test. He argues that your action must be based on a maxim, or a personal rule of conduct, that you could consistently will to become a universal law. If you cannot imagine a world where everyone follows your rule without creating a contradiction, then that action is not a duty. This is the core of his categorical imperative. It requires that we act only on principles that we would be willing to see everyone else follow as well.
+To determine what our duty is, Kant proposes a test. He argues that your action must be based on a maxim, or a personal rule of conduct, that you could consistently will to become a universal law. If you cannot consistently will a world where everyone follows your rule, then acting on that maxim is forbidden. This is the core of his categorical imperative. It requires that we act only on principles that we would be willing to see everyone else follow as well.
 
 Consider again the person who returns the lost wallet. If they return it despite wanting the money, and despite the fact that no one is watching, they are acting from duty. They are choosing to follow a moral rule because they recognize it as a necessary requirement of rational behavior. The moral worth of an action is located entirely in the motive, not in the result.
 
@@ -17,5 +17,5 @@ Kant does not mean we should ignore outcomes, but he insists that outcomes are o
 ## Key ideas
 - The only thing that is inherently good without qualification is a good will, which is the only unconditional good in Kant’s system.
 - Moral worth is found only when one acts from duty, rather than merely acting in accordance with duty for personal gain or emotional satisfaction.
-- An action has moral worth only if its underlying maxim can be willed as a universal law, a requirement known as the categorical imperative.
+- An action is permissible only if its underlying maxim can be willed as a universal law, a test known as the categorical imperative.
 - Because we cannot control the results of our actions, our moral responsibility is limited to the intentions we hold and the duties we fulfill.

@@ -19,4 +19,4 @@ We must remain humble, however. Archaeologists often debate the exact timing of 
 - Relative dating establishes the sequence of events using stratigraphy, while absolute dating provides a numerical age through the scientific analysis of physical samples.
 - Radiocarbon dating measures the decay of carbon isotopes, but these results must be calibrated against independent records to produce accurate calendar dates.
 - The Neolithic transition represents a major turning point in human history, characterized by the shift from nomadic foraging to the deliberate cultivation of crops and the domestication of animals.
-- The ability to produce and store a food surplus, made possible by Neolithic practices, was the essential prerequisite for the development of permanent human settlements and complex social structures.
+- Food surpluses from farming and herding made larger populations and complex social structures possible, although some foragers settled in villages before farming began.

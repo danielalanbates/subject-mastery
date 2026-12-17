@@ -10,7 +10,7 @@ We also see this pattern in the imperfect conjugation, which often refers to ong
 
 It is important to remember that these suffixes are not random additions. They follow consistent patterns that correspond to the person, gender, and number of the object. Because the Hebrew verb is already conjugated to show who performed the action, adding these suffixes creates a very precise statement. You are essentially packing a subject, an action, and an object into one single phonetic unit.
 
-There is also an alternative way to express a direct object in Hebrew. Instead of attaching a suffix to the verb, you can use the accusative particle "et" followed by a pronominal suffix. For instance, you might see the phrase "otani," which functions as "me" when it serves as the direct object of a verb. This particle acts as a bridge, allowing the speaker to keep the verb and the object separate while still maintaining clarity. Scholars often discuss whether the choice between a verbal suffix and the "et" particle carries subtle nuances in emphasis, but both are standard ways to express the same grammatical relationship.
+There is also an alternative way to express a direct object in Hebrew. Instead of attaching a suffix to the verb, you can use the direct object marker "et" followed by a pronominal suffix. For instance, you might see the form "oti," which functions as "me" when it serves as the direct object of a verb. This particle acts as a bridge, allowing the speaker to keep the verb and the object separate while still maintaining clarity. Scholars often discuss whether the choice between a verbal suffix and the "et" particle carries subtle nuances in emphasis, but both are standard ways to express the same grammatical relationship.
 
 When you attach a suffix, the stress of the word might shift, or the vowels within the verb might shorten to accommodate the new length of the word. Think of it like adding a weight to one end of a balanced scale. The rest of the structure has to adjust its position to maintain balance. As you practice reading these forms aloud, pay close attention to where the accent falls.
 
@@ -20,6 +20,6 @@ One challenge learners often face is distinguishing between a suffix that shows 
 
 - Direct object suffixes attach to verbs to indicate the person or thing receiving the action.
 - When suffixes are added to the perfect verb, internal vowels often undergo reduction, such as the change from a long vowel to a shewa.
-- Direct object pronouns can be expressed either by attaching a suffix to the verb or by using the accusative particle "et" with a suffix.
+- Direct object pronouns can be expressed either by attaching a suffix to the verb or by using the direct object marker "et" with a suffix.
 - These suffixes appear in both the perfect and imperfect verb conjugations, allowing for precise expression of tense and agency.
 - Context is the most reliable tool for distinguishing whether a suffix indicates possession on a noun or an object on a verb.

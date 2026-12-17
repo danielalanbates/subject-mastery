@@ -3,6 +3,13 @@
     "business-management/m01-foundations-of-management/l01-defining-management-and-organizational-goals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -14,17 +21,31 @@
     "business-management/m01-foundations-of-management/l02-four-functions-of-management": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 52,
-      "words": 815
+      "words": 839
     },
     "business-management/m01-foundations-of-management/l03-efficiency-versus-effectiveness": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -36,28 +57,49 @@
     "business-management/m01-foundations-of-management/l04-managerial-roles-and-skills": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 86,
-      "words": 810
+      "words": 909
     },
     "business-management/m01-foundations-of-management/l05-evolution-of-management-theory": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 78,
-      "words": 838
+      "words": 933
     },
     "business-management/m02-organizational-structure/l01-vertical-and-horizontal-specialization": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -71,6 +113,13 @@
     "business-management/m02-organizational-structure/l02-functional-and-divisional-structures": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -84,17 +133,31 @@
     "business-management/m02-organizational-structure/l03-matrix-organizational-form": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 26,
-      "words": 744
+      "words": 752
     },
     "business-management/m02-organizational-structure/l04-span-of-control-and-hierarchy": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -106,6 +169,13 @@
     "business-management/m02-organizational-structure/l05-centralization-versus-decentralization": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -119,6 +189,13 @@
     "business-management/m03-strategic-management/l01-concept-of-competitive-advantage": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -130,6 +207,13 @@
     "business-management/m03-strategic-management/l02-analyzing-industry-forces-with-porter": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -141,6 +225,13 @@
     "business-management/m03-strategic-management/l03-internal-analysis-and-swot-framework": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -152,28 +243,49 @@
     "business-management/m03-strategic-management/l04-limits-of-strategic-planning-models": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 26,
-      "words": 860
+      "words": 873
     },
     "business-management/m03-strategic-management/l05-generic-strategies-for-market-positioning": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 33,
-      "words": 821
+      "words": 859
     },
     "business-management/m04-business-models-and-value/l01-defining-the-business-model": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -185,6 +297,13 @@
     "business-management/m04-business-models-and-value/l02-customer-segments-and-value-propositions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -196,6 +315,13 @@
     "business-management/m04-business-models-and-value/l03-revenue-streams-and-cost-structures": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -207,28 +333,49 @@
     "business-management/m04-business-models-and-value/l04-creating-and-capturing-economic-value": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 59,
-      "words": 866
+      "words": 904
     },
     "business-management/m04-business-models-and-value/l05-business-model-innovation-and-adaptation": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 41,
-      "words": 804
+      "words": 825
     },
     "business-management/m05-operations-and-process-management/l01-production-systems-and-workflow-design": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -240,6 +387,13 @@
     "business-management/m05-operations-and-process-management/l02-principles-of-quality-management": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -251,6 +405,13 @@
     "business-management/m05-operations-and-process-management/l03-supply-chain-coordination-and-logistics": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -262,6 +423,13 @@
     "business-management/m05-operations-and-process-management/l04-lean-thinking-and-waste-reduction": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -275,6 +443,13 @@
     "business-management/m05-operations-and-process-management/l05-inventory-management-and-just-in-time": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -283,11 +458,18 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 691
+      "words": 718
     },
     "business-management/m06-marketing-management/l01-market-segmentation-and-targeting": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -299,6 +481,13 @@
     "business-management/m06-marketing-management/l02-brand-positioning-and-differentiation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -310,6 +499,13 @@
     "business-management/m06-marketing-management/l03-product-and-price-mix": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -321,6 +517,13 @@
     "business-management/m06-marketing-management/l04-distribution-channels-and-promotion": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -332,6 +535,13 @@
     "business-management/m06-marketing-management/l05-customer-relationship-management": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -343,6 +553,13 @@
     "business-management/m07-human-resource-management/l01-strategic-human-resource-planning": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -354,50 +571,85 @@
     "business-management/m07-human-resource-management/l02-recruitment-and-selection-processes": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 36,
-      "words": 864
+      "words": 924
     },
     "business-management/m07-human-resource-management/l03-performance-appraisal-and-feedback-systems": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 54,
-      "words": 710
+      "words": 737
     },
     "business-management/m07-human-resource-management/l04-compensation-and-benefit-structures": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 44,
-      "words": 754
+      "words": 775
     },
     "business-management/m07-human-resource-management/l05-content-theories-of-motivation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 54,
-      "words": 865
+      "words": 933
     },
     "business-management/m07-human-resource-management/l06-process-theories-of-motivation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -409,61 +661,103 @@
     "business-management/m08-leadership-and-team-dynamics/l01-trait-and-behavioral-leadership-theories": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 39,
-      "words": 878
+      "words": 916
     },
     "business-management/m08-leadership-and-team-dynamics/l02-contingency-and-situational-leadership": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 47,
-      "words": 857
+      "words": 893
     },
     "business-management/m08-leadership-and-team-dynamics/l03-transformational-and-transactional-styles": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 58,
-      "words": 846
+      "words": 895
     },
     "business-management/m08-leadership-and-team-dynamics/l04-stages-of-team-development": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 16,
-      "words": 816
+      "words": 886
     },
     "business-management/m08-leadership-and-team-dynamics/l05-managing-conflict-within-groups": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 60,
-      "words": 805
+      "words": 831
     },
     "business-management/m09-managerial-decision-making/l01-rational-and-administrative-decision-models": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 1,
@@ -475,28 +769,49 @@
     "business-management/m09-managerial-decision-making/l02-data-driven-decision-making-processes": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 11,
-      "words": 822
+      "words": 863
     },
     "business-management/m09-managerial-decision-making/l03-managing-risk-and-uncertainty": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 1,
       "review_verdict": "pass",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 10,
-      "words": 837
+      "words": 867
     },
     "business-management/m09-managerial-decision-making/l04-cognitive-biases-in-business-decisions": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -508,28 +823,49 @@
     "business-management/m09-managerial-decision-making/l05-group-decision-making-and-consensus": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 7,
-      "words": 789
+      "words": 830
     },
     "business-management/m10-organizational-culture-and-change/l01-elements-of-organizational-culture": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 18,
-      "words": 853
+      "words": 866
     },
     "business-management/m10-organizational-culture-and-change/l02-lewin-three-step-change-model": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -541,105 +877,175 @@
     "business-management/m10-organizational-culture-and-change/l03-kotter-eight-step-process-for-change": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 840
+      "words": 865
     },
     "business-management/m10-organizational-culture-and-change/l04-identifying-and-overcoming-resistance": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 872
+      "words": 882
     },
     "business-management/m10-organizational-culture-and-change/l05-sustaining-cultural-change-over-time": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 7,
-      "words": 900
+      "words": 902
     },
     "business-management/m11-ethics-governance-and-responsibility/l01-ethical-frameworks-for-business-decisions": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 12,
-      "words": 795
+      "words": 805
     },
     "business-management/m11-ethics-governance-and-responsibility/l02-corporate-governance-and-board-oversight": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 24,
-      "words": 847
+      "words": 880
     },
     "business-management/m11-ethics-governance-and-responsibility/l03-stakeholder-theory-and-engagement": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 8,
-      "words": 895
+      "words": 958
     },
     "business-management/m11-ethics-governance-and-responsibility/l04-corporate-social-responsibility-models": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 813
+      "words": 841
     },
     "business-management/m11-ethics-governance-and-responsibility/l05-compliance-and-regulatory-environments": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 845
+      "words": 927
     },
     "business-management/m12-integrated-organizational-management/l01-aligning-strategy-with-structure": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 9,
-      "words": 847
+      "words": 896
     },
     "business-management/m12-integrated-organizational-management/l02-balancing-short-and-long-term-goals": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -651,35 +1057,56 @@
     "business-management/m12-integrated-organizational-management/l03-managing-interdepartmental-dependencies": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 11,
-      "words": 872
+      "words": 887
     },
     "business-management/m12-integrated-organizational-management/l04-performance-measurement-and-balanced": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 58,
-      "words": 844
+      "words": 876
     },
     "business-management/m12-integrated-organizational-management/l05-navigating-global-management-challenges": {
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 163,
-      "words": 802
+      "words": 848
     }
   },
   "outline": {

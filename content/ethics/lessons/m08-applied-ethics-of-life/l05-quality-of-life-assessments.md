@@ -17,6 +17,6 @@ Ultimately, balancing these values requires a deep humility. We must recognize t
 ## Key ideas
 
 - Quality of life assessments focus on the individual's experience and capacity for awareness rather than just biological survival.
-- The tension in this field exists between the duty to preserve life at all costs and the moral imperative to prevent unnecessary suffering.
+- The tension in this field exists between the duty to preserve life and the moral imperative to prevent unnecessary suffering.
 - Subjective standards for quality of life rely on the patient's own values and definitions of a life worth living, while critics fear these metrics could lead to the devaluation of vulnerable groups.
 - Advance directives and health care proxies serve as practical mechanisms for individuals to communicate their own quality of life thresholds to medical professionals.

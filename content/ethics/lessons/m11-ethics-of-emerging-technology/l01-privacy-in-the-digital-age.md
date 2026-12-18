@@ -16,6 +16,6 @@ As we continue our journey through the ethics of emerging technology, the quiet 
 
 ## Key ideas
 - Privacy is fundamentally about controlling the boundaries of our relationships and the flow of our personal information, rather than merely hiding wrongdoing.
-- Mass data collection and surveillance capitalism undermine moral autonomy by eroding the contextual boundaries necessary for human self-development.
+- Critics argue that mass data collection and surveillance capitalism undermine moral autonomy by eroding the contextual boundaries necessary for human self-development.
 - Digital consent through lengthy terms of service agreements is often illusory when modern social and economic participation requires constant connectivity.
 - The loss of privacy creates severe power imbalances, exposing intimate human vulnerabilities to corporate and institutional manipulation.

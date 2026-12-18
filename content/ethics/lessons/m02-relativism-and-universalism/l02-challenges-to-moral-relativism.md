@@ -12,6 +12,6 @@ These logical knots and heavy social costs do not mean we must instantly embrace
 
 ## Key ideas
 - Cultural relativism struggles with the fact that individuals belong to multiple overlapping groups with conflicting moral standards.
-- A strict relativist framework makes moral reform impossible, because existing social norms can never be genuinely criticized from within.
+- A strict relativist framework makes moral reform hard to explain as genuine progress, because existing social norms can never be genuinely criticized from within.
 - Rejecting all universal moral standards strips us of the philosophical tools needed to condemn atrocities like oppression and genocide across cultural boundaries.
 - Recognizing the limits of cultural relativism pushes ethicists to search for standards that can transcend local customs and traditions.

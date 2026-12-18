@@ -349,7 +349,7 @@
         {
           "id": "l04-structural-failures-and-lessons-learned",
           "title": "Structural Failures and Lessons Learned",
-          "summary": "Analyze famous historical structural collapses to understand preventing cataclysmic errors."
+          "summary": "Analyze famous historical structural collapses to learn how to prevent catastrophic errors."
         },
         {
           "id": "l05-system-safety-and-risk-mitigation",
@@ -366,7 +366,7 @@
         {
           "id": "l01-translating-needs-into-system-architecture",
           "title": "Translating Needs into System Architecture",
-          "summary": "Decompose a overall system requirement into simple mechanical, thermal, and electrical subsystems."
+          "summary": "Decompose an overall system requirement into simple mechanical, thermal, and electrical subsystems."
         },
         {
           "id": "l02-modeling-system-subcomponents",

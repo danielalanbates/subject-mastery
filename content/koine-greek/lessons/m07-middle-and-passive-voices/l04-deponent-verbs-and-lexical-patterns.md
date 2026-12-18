@@ -10,7 +10,7 @@ This phenomenon often confuses students because it seems to break the rules of v
 
 Let us look at a practical example. Take the verb apokrinomai, spelled a-p-o-k-r-i-n-o-m-a-i. It carries the middle-passive ending, yet it consistently translates as I answer. If you try to force a middle or passive meaning onto it, you will likely mistranslate the sentence. Instead, when you encounter a verb, check your lexicon. For non-deponent verbs, the dictionary lists the first person singular present active indicative. For deponent verbs, the dictionary lists the first person singular present middle or passive indicative.
 
-We must also be careful with tense. Some verbs are deponent in certain tenses but not in others. Furthermore, deponent verbs use middle endings, not passive endings, in the future and aorist tenses. In those specific tenses, middle and passive forms are morphologically distinct. You must learn to recognize these specific middle-voice forms to identify the tense correctly.
+We must also be careful with tense. Some verbs are deponent in certain tenses but not in others. Furthermore, in the future and aorist tenses, middle and passive forms are distinct, and deponent verbs differ in which they use. Some have middle forms, like egenomen, meaning I became, from ginomai. Others have passive forms with a theta, like apekrithen, meaning I answered, from apokrinomai. The lexicon records which a verb prefers, so learn these along with the verb.
 
 Scholars sometimes debate whether these verbs truly lack middle meaning. Some linguists argue that even in deponent verbs, the middle form carries a subtle sense of the subject’s involvement in the action. Others insist that for the purposes of translation, we should treat them exactly like active verbs to avoid over-interpreting the text. For your study, the safest path is to treat them as active unless the context clearly demands a different reading.
 
@@ -21,5 +21,5 @@ As you move forward, you will find that identifying these patterns becomes secon
 - Deponent verbs are verbs that use middle or passive forms to convey an active meaning.
 - Deponency is a lexical feature, meaning it is a property of the specific word as listed in the dictionary rather than a grammatical choice made by the author.
 - The lexical form for a deponent verb is the first person singular present middle or passive indicative.
-- Deponent verbs use middle endings, rather than passive endings, in the future and aorist tenses.
+- Deponent verbs may use middle forms or passive forms in the future and aorist tenses, and the lexicon records which.
 - You should treat deponent verbs as active in translation unless the context provides a compelling reason to do otherwise.

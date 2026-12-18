@@ -28,6 +28,7 @@ audio check uses a new seed). Every segment is synthesized with seed + its index
 is reproducible. The per-segment speech lengths let tts.py spot a clipped or runaway segment.
 """
 import json
+import os
 import sys
 import wave
 
@@ -46,8 +47,16 @@ def main():
     if "phonon-40m" in model:
         raise SystemExit("phonon-40m models are CC BY-NC: not allowed for Subject Mastery narration")
     ptts.set_num_threads(threads)
+    # Hosts that block Hugging Face's Xet storage (some cloud sandboxes) can't let ptts download.
+    # There, fetch the same pinned revisions with huggingface_hub (HF_HUB_DISABLE_XET=1) and point
+    # these at the local snapshots. The voices.json settings, and so the freshness hash, stay the same.
+    extra = {}
+    if os.environ.get("SM_PHONON_LOCAL_MODEL"):
+        model = os.environ["SM_PHONON_LOCAL_MODEL"]
+    if os.environ.get("SM_PHONON_VOICE_CATALOG"):
+        extra["voice_catalog"] = os.environ["SM_PHONON_VOICE_CATALOG"]
     tts = ptts.TTS(model, device=device, quant=quant, voice=voice, temperature=temperature, seed=seed,
-                   cfg_coef=cfg, lang=None if lang == "none" else lang, rewrites=rewrites)
+                   cfg_coef=cfg, lang=None if lang == "none" else lang, rewrites=rewrites, **extra)
     rate = tts.sample_rate
     tts.synth("Ready.", voice=voice, seed=seed)   # warm up, and fail now if the voice is missing
     sys.stdout.write(json.dumps({"ready": True, "sample_rate": rate, "device": tts.device, "quant": tts.quant}) + "\n")

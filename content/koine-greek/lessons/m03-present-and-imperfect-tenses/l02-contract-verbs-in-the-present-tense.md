@@ -4,11 +4,11 @@ Imagine you are trying to combine two drops of water on a tabletop. As they touc
 
 A contract verb is defined by its stem vowel, which is always alpha, epsilon, or omicron. When these vowels collide with the vowels in the personal endings, they follow predictable rules to merge into a single, long vowel or a diphthong. This process is a way for the language to smooth out pronunciation. Greek speakers preferred a fluid sound, and these contractions prevent awkward clusters of vowels that would otherwise be difficult to say quickly.
 
-It is vital to note that dictionaries always cite these verbs in their contracted first-person singular form. For example, the verb for love is cited as agapao, and the verb for reveal is cited as deloo. You will not find the uncontracted forms in a standard lexicon.
+It is vital to note that dictionaries cite these verbs in their uncontracted first person singular form. For example, the verb for love is listed as agapao, and the verb for reveal is listed as deloo. The forms that actually appear in the text are contracted, such as agapo, so you must learn to work backward from the contracted form to the entry in the lexicon.
 
-Let us look at the mechanics. When an epsilon-stem verb meets an ending, several things happen. Epsilon plus epsilon becomes ei. Epsilon plus omicron becomes ou. Epsilon plus alpha becomes a. For the verb agapao, the first person singular is agapo, the second is agapas, and the third is agapa. The plural forms follow similar patterns, such as agapomen, agapate, and agaposi.
+Let us look at the mechanics, beginning with epsilon-stem verbs. Epsilon plus epsilon becomes ei. Epsilon plus omicron becomes ou. Epsilon plus omega becomes omega. Epsilon plus the ei of the third person singular stays ei. Take poieo, which means I do or I make. The first person singular is poio, the second is poieis, and the third is poiei. The plural forms are poioumen, poieite, and poiousi.
 
-Alpha-stem verbs follow their own logic. Alpha plus epsilon becomes alpha with an iota subscript. Alpha plus omicron becomes omega. Alpha plus eta becomes eta. For the verb for honor, timao, the first person singular is timo, the second is timas, and the third is tima. The plural forms are timomen, timate, and timosi.
+Alpha-stem verbs follow their own logic. Alpha plus epsilon becomes a long alpha. Alpha plus the ei of the third person singular becomes alpha with an iota subscript. Alpha plus omicron or omega becomes omega. Alpha plus eta becomes a long alpha. For the verb for love, agapao, the first person singular is agapo, the second is agapas, and the third is agapa. The plural forms are agapomen, agapate, and agaposi. The verb for honor, timao, works the same way: timo, timas, and tima, with the plural timomen, timate, and timosi.
 
 Finally, omicron-stem verbs like deloo involve omicron merging with other vowels. Omicron plus epsilon becomes ou. Omicron plus omicron becomes ou. Omicron plus alpha becomes omega. For deloo, the first person singular is delo, the second is delois, and the third is deloi. The plural forms are deloumen, deloute, and delousi.
 
@@ -21,6 +21,6 @@ As we move forward, we will explore how these verbs behave when they shift into 
 ## Key ideas
 
 - Contract verbs are characterized by stems ending in alpha, epsilon, or omicron, which merge with personal endings to form long vowels or diphthongs.
-- Dictionaries cite these verbs in their contracted first-person singular form, so students must learn to recognize the underlying stem within the contracted result.
+- Dictionaries cite these verbs in their uncontracted first-person singular form, so students must learn to work backward from the contracted form to the underlying stem.
 - Systematic contraction rules govern how stem vowels interact with the primary active personal endings to produce consistent, predictable forms.
 - Understanding these vowel mergers is essential for accurate parsing and identifying common verbs throughout New Testament texts.

@@ -3,6 +3,12 @@
     "ethics/m01-nature-of-ethics/l01-defining-the-moral-domain": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -14,6 +20,12 @@
     "ethics/m01-nature-of-ethics/l02-descriptive-versus-normative-inquiry": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -25,6 +37,14 @@
     "ethics/m01-nature-of-ethics/l03-role-of-moral-intuitions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -38,17 +58,29 @@
     "ethics/m01-nature-of-ethics/l04-constructing-a-moral-argument": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 14,
-      "words": 865
+      "words": 897
     },
     "ethics/m01-nature-of-ethics/l05-objectivity-and-moral-truth": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -60,6 +92,12 @@
     "ethics/m02-relativism-and-universalism/l01-case-for-cultural-relativism": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -71,6 +109,14 @@
     "ethics/m02-relativism-and-universalism/l02-challenges-to-moral-relativism": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash",
         "gemini:gemini-3.5-flash-lite"
@@ -80,11 +126,19 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 68,
-      "words": 686
+      "words": 727
     },
     "ethics/m02-relativism-and-universalism/l03-subjectivism-and-individual-opinion": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -96,17 +150,29 @@
     "ethics/m02-relativism-and-universalism/l04-seeking-universal-moral-claims": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 61,
-      "words": 760
+      "words": 783
     },
     "ethics/m02-relativism-and-universalism/l05-pluralism-and-moral-tolerance": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash",
         "gemini:gemini-3.5-flash-lite"
@@ -116,11 +182,17 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 46,
-      "words": 721
+      "words": 736
     },
     "ethics/m03-divine-command-and-natural-law/l01-divine-command-theory": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -132,6 +204,14 @@
     "ethics/m03-divine-command-and-natural-law/l02-euthyphro-dilemma": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -143,61 +223,99 @@
     "ethics/m03-divine-command-and-natural-law/l03-foundations-of-natural-law": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 95,
-      "words": 808
+      "words": 834
     },
     "ethics/m03-divine-command-and-natural-law/l04-doctrine-of-double-effect": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 32,
-      "words": 816
+      "words": 843
     },
     "ethics/m03-divine-command-and-natural-law/l05-secular-and-sacred-intersections": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 70,
-      "words": 852
+      "words": 849
     },
     "ethics/m04-kantian-ethics-and-deontology/l01-duty-and-the-good-will": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 35,
-      "words": 835
+      "words": 831
     },
     "ethics/m04-kantian-ethics-and-deontology/l02-categorical-imperative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 1567,
-      "words": 792
+      "words": 788
     },
     "ethics/m04-kantian-ethics-and-deontology/l03-respect-for-persons": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 6,
@@ -209,6 +327,14 @@
     "ethics/m04-kantian-ethics-and-deontology/l04-autonomy-and-moral-agency": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 4,
@@ -220,6 +346,12 @@
     "ethics/m04-kantian-ethics-and-deontology/l05-criticisms-of-rigid-deontology": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -231,6 +363,12 @@
     "ethics/m05-consequentialism-and-utilitarianism/l01-principle-of-utility": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -242,17 +380,33 @@
     "ethics/m05-consequentialism-and-utilitarianism/l02-bentham-and-quantitative-hedonism": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 1040,
-      "words": 890
+      "words": 893
     },
     "ethics/m05-consequentialism-and-utilitarianism/l03-mill-and-higher-pleasures": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -261,33 +415,51 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 763
+      "words": 780
     },
     "ethics/m05-consequentialism-and-utilitarianism/l04-act-versus-rule-utilitarianism": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 27,
-      "words": 798
+      "words": 809
     },
     "ethics/m05-consequentialism-and-utilitarianism/l05-demandingness-objection": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 784
+      "words": 779
     },
     "ethics/m06-virtue-ethics/l01-aristotle-and-eudaimonia": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -299,6 +471,12 @@
     "ethics/m06-virtue-ethics/l02-doctrine-of-the-mean": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -310,6 +488,12 @@
     "ethics/m06-virtue-ethics/l03-developing-moral-character": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -321,6 +505,12 @@
     "ethics/m06-virtue-ethics/l04-practical-wisdom-and-phronesis": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -332,28 +522,50 @@
     "ethics/m06-virtue-ethics/l05-modern-virtue-ethics": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 112,
-      "words": 827
+      "words": 838
     },
     "ethics/m07-contractualism-and-fairness/l01-social-contract-tradition": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 74,
-      "words": 890
+      "words": 943
     },
     "ethics/m07-contractualism-and-fairness/l02-hobbes-and-the-state-of-nature": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -365,17 +577,29 @@
     "ethics/m07-contractualism-and-fairness/l03-rawls-and-the-original-position": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 69,
-      "words": 884
+      "words": 887
     },
     "ethics/m07-contractualism-and-fairness/l04-scanlon-and-justifiable-rules": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -387,6 +611,12 @@
     "ethics/m07-contractualism-and-fairness/l05-critiques-of-contract-theory": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 10,
@@ -398,17 +628,33 @@
     "ethics/m08-applied-ethics-of-life/l01-moral-status-of-fetuses": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
       "review_verdict": "pass",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 104,
-      "words": 870
+      "words": 875
     },
     "ethics/m08-applied-ethics-of-life/l02-bodily-autonomy-and-rights": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -420,17 +666,31 @@
     "ethics/m08-applied-ethics-of-life/l03-euthanasia-and-assisted-dying": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 63,
-      "words": 867
+      "words": 890
     },
     "ethics/m08-applied-ethics-of-life/l04-sanctity-of-life": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -442,13 +702,384 @@
     "ethics/m08-applied-ethics-of-life/l05-quality-of-life-assessments": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 53,
-      "words": 819
+      "words": 846
+    },
+    "ethics/m09-animals-and-the-environment/l01-moral-status-of-animals": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 726
+    },
+    "ethics/m09-animals-and-the-environment/l02-speciesism-and-equal-consideration": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 863
+    },
+    "ethics/m09-animals-and-the-environment/l03-anthropocentrism-versus-ecocentrism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 807
+    },
+    "ethics/m09-animals-and-the-environment/l04-obligations-to-future-generations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 785
+    },
+    "ethics/m09-animals-and-the-environment/l05-climate-change-and-responsibility": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 732
+    },
+    "ethics/m10-justice-and-global-poverty/l01-theories-of-distributive-justice": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 700
+    },
+    "ethics/m10-justice-and-global-poverty/l02-libertarianism-and-property-rights": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 725
+    },
+    "ethics/m10-justice-and-global-poverty/l03-duty-to-aid": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 882
+    },
+    "ethics/m10-justice-and-global-poverty/l04-cosmopolitanism-versus-nationalism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 827
+    },
+    "ethics/m10-justice-and-global-poverty/l05-structural-injustice-and-responsibility": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 719
+    },
+    "ethics/m11-ethics-of-emerging-technology/l01-privacy-in-the-digital-age": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 799
+    },
+    "ethics/m11-ethics-of-emerging-technology/l02-algorithmic-bias-and-fairness": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 805
+    },
+    "ethics/m11-ethics-of-emerging-technology/l03-responsibility-for-autonomous-systems": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 803
+    },
+    "ethics/m11-ethics-of-emerging-technology/l04-human-enhancement-and-bioethics": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 703
+    },
+    "ethics/m11-ethics-of-emerging-technology/l05-persuasive-technology-and-autonomy": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 781
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l01-identifying-moral-conflict": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 787
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l02-applying-multiple-frameworks": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 715
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l03-art-of-moral-persuasion": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 794
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l04-navigating-deep-disagreement": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 830
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l05-final-case-study-analysis": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 24,
+      "words": 774
     }
   },
   "outline": {

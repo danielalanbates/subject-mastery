@@ -3,8 +3,9 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-Everything needed to write, review and test content is in this repository. Narration and publishing need
-Daniel's Mac.
+Everything needed to write, review and test content is in this repository. Narration and publishing were
+Mac-only until 2026-12-18; [`CLOUD.md`](CLOUD.md) shows how to narrate in a cloud workspace and what it
+needs to upload.
 
 Read first: [`../AGENTS.md`](../AGENTS.md), [`GOAL.md`](GOAL.md), [`CONTRACT.md`](CONTRACT.md),
 [`HANDOFF.md`](HANDOFF.md).
@@ -17,8 +18,10 @@ Read first: [`../AGENTS.md`](../AGENTS.md), [`GOAL.md`](GOAL.md), [`CONTRACT.md`
 | Review and correct lessons | Yes | |
 | Outline new subjects or levels | Yes | |
 | Change the player (`web/`) and run unit tests | Yes | |
-| Narrate (voice masters are on an external drive) | | Yes |
-| Upload audio, open the website PR, go live | | Yes (Cloudflare login) |
+| Narrate new pages (Hadley) | Yes, see CLOUD.md | Or here |
+| Re-render old pages (masters are on an external drive) | | Yes |
+| Upload audio | If `api.cloudflare.com` is reachable (CLOUD.md) | Yes (Cloudflare login) |
+| Open the website PR, go live | Yes | Yes |
 
 ## Setup
 

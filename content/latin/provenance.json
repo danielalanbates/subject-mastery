@@ -4,11 +4,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -22,11 +21,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -40,11 +40,13 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -58,11 +60,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -76,11 +79,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -94,11 +98,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -112,11 +115,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -130,11 +132,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -150,11 +153,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -168,11 +172,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -186,11 +191,13 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -204,11 +211,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -222,11 +230,14 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -240,11 +251,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -258,11 +270,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -276,11 +287,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -294,11 +304,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -312,11 +323,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -330,11 +342,10 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -348,11 +359,12 @@
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -366,11 +378,10 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -384,11 +395,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -402,11 +414,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -420,11 +433,10 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -438,11 +450,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -456,11 +469,10 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -474,11 +486,13 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -492,11 +506,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -510,11 +525,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -528,11 +544,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -546,11 +563,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -564,11 +582,10 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -582,11 +599,10 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -600,11 +616,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -618,11 +635,12 @@
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
@@ -636,11 +654,12 @@
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "expert_review": {
-        "applied": 4,
-        "date": "2026-12-15",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -654,11 +673,13 @@
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -672,11 +693,10 @@
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -690,11 +710,13 @@
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -708,11 +730,12 @@
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -726,11 +749,13 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
@@ -744,11 +769,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [
         "gemini:gemini-2.5-flash"
@@ -764,11 +788,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -782,11 +805,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -800,11 +822,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -818,11 +839,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -836,11 +858,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -854,11 +875,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -872,11 +894,13 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -890,11 +914,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -908,11 +933,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -926,11 +950,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -944,11 +969,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
@@ -962,11 +986,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.1-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
@@ -980,11 +1005,12 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -998,11 +1024,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1016,11 +1041,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-2.5-flash",
       "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1034,11 +1058,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
@@ -1054,11 +1077,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
@@ -1072,11 +1094,10 @@
       "date": "2026-12-15",
       "draft": "gemini:gemini-3.5-flash-lite",
       "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
       },
       "fixes": [
         "gemini:gemini-3.5-flash-lite",

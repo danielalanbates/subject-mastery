@@ -22,6 +22,6 @@ As we move forward, you will see that these personal pronouns are the foundation
 
 - Personal pronouns serve as the grammatical anchors for the speaker, the listener, and the third parties mentioned in a sentence.
 - Latin personal pronouns decline irregularly and do not follow the standard declension patterns of nouns.
-- The third-person pronoun "is, ea, id" is used to specify "he, she, or it" and declines to match the gender and case of the noun it replaces.
+- The third-person pronoun "is, ea, id" is used to specify "he, she, or it" and declines to match the gender and number of the noun it replaces.
 - Possessive adjectives such as meus and tuus must agree in gender, number, and case with the noun they modify, while the genitive forms mei and tui are not used to show possession.
 - Latin frequently omits subject pronouns because the verb ending often makes the identity of the actor clear.

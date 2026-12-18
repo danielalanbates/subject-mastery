@@ -15,7 +15,7 @@ Notice how the ending changes instantly clarify who is doing what. If you hear p
 Now that we possess the complete set of endings for both singular and plural first declension nouns, we are ready to assemble them into real, working Latin sentences. In our next lesson, we will put these case forms into action by building complete sentences and translating them fluently.
 
 ## Key ideas
-- The first declension consists primarily of feminine nouns whose dictionary entries end in a in the nominative singular and ae in the genitive singular.
+- The first declension consists primarily of feminine nouns whose dictionary entries end in a short ah sound in the nominative singular and A E in the genitive singular.
 - Every case form serves a distinct grammatical function, from the subject nominative to the direct object accusative and the possessive genitive.
-- The dative and ablative plural forms share the identical ending īs, while other cases rely on specific vowels and consonants to signal number and function.
+- The dative and ablative plural forms share the identical ending long I S, while other cases rely on specific vowels and consonants to signal number and function.
 - Mastering this single paradigm allows learners to instantly parse and translate hundreds of common Latin nouns belonging to the first declension family.

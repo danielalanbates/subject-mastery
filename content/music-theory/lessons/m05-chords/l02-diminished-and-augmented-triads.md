@@ -18,7 +18,7 @@ As you begin to identify these by ear, look for that "tilted" sensation. A dimin
 
 ## Key ideas
 
-- Diminished triads are constructed by stacking a minor third and a diminished fifth, resulting in a sound that is tense and requires resolution.
-- Augmented triads are constructed by stacking a major third and an augmented fifth, creating a wide, shimmering, and highly unstable harmonic quality.
+- Diminished triads are built from a root with a minor third and a diminished fifth above it, resulting in a sound that is tense and requires resolution.
+- Augmented triads are built from a root with a major third and an augmented fifth above it, creating a wide, shimmering, and highly unstable harmonic quality.
 - Altering the perfect fifth interval is the primary method for creating these "unstable" chords, which serve as essential tools for building musical suspense and motion.
 - While major and minor triads provide stability, diminished and augmented triads act as harmonic bridges that pull the listener toward new destinations.

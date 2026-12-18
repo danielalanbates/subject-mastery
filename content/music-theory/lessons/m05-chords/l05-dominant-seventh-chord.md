@@ -16,7 +16,7 @@ As you listen to music today, try to hunt for that unmistakable feeling of music
 
 ## Key ideas
 
-- The dominant seventh chord is a major-minor seventh structure built on the fifth degree of a major or harmonic minor scale, commonly labeled as V seven.
+- The dominant seventh chord is a major-minor seventh structure built on the fifth degree of a major or harmonic minor scale, commonly labeled five seven.
 - Its tritone, between the third and the seventh, creates intense acoustic friction and directional momentum.
 - The voice-leading tendencies of the tritone demand resolution, with the third stepping up to the tonic and the seventh stepping down to the third of the tonic chord.
 - The dominant seventh can also function as a secondary dominant to resolve to chords other than the main tonic.

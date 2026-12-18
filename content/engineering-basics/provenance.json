@@ -393,6 +393,256 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 66,
       "words": 910
+    },
+    "engineering-basics/m08-dynamics-and-motion/l01-kinematics-of-moving-bodies": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 988
+    },
+    "engineering-basics/m08-dynamics-and-motion/l02-newtons-laws-in-dynamic-systems": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1031
+    },
+    "engineering-basics/m08-dynamics-and-motion/l03-work-energy-and-power": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 989
+    },
+    "engineering-basics/m08-dynamics-and-motion/l04-impulse-momentum-and-collisions": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 998
+    },
+    "engineering-basics/m08-dynamics-and-motion/l05-introduction-to-mechanical-vibration": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1045
+    },
+    "engineering-basics/m09-fundamentals-of-electrical-engineering/l01-charge-voltage-and-current": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 987
+    },
+    "engineering-basics/m09-fundamentals-of-electrical-engineering/l02-resistance-and-ohms-law": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1018
+    },
+    "engineering-basics/m09-fundamentals-of-electrical-engineering/l03-direct-current-circuit-basics": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1023
+    },
+    "engineering-basics/m09-fundamentals-of-electrical-engineering/l04-power-dissipation-and-electrical-energy": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1027
+    },
+    "engineering-basics/m09-fundamentals-of-electrical-engineering/l05-alternating-current-and-basic-components": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1051
+    },
+    "engineering-basics/m10-engineering-design-process/l01-defining-functional-requirements": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 952
+    },
+    "engineering-basics/m10-engineering-design-process/l02-conceptual-design-and-solution-generation": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1004
+    },
+    "engineering-basics/m10-engineering-design-process/l03-rapid-prototyping-and-physical-models": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 954
+    },
+    "engineering-basics/m10-engineering-design-process/l04-verification-and-system-testing": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 935
+    },
+    "engineering-basics/m10-engineering-design-process/l05-root-cause-and-failure-analysis": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 958
+    },
+    "engineering-basics/m11-safety-reliability-and-risk/l01-designing-with-factors-of-safety": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1019
+    },
+    "engineering-basics/m11-safety-reliability-and-risk/l02-reliability-engineering-and-redundancy": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1061
+    },
+    "engineering-basics/m11-safety-reliability-and-risk/l03-quantitative-risk-assessment-methods": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1062
+    },
+    "engineering-basics/m11-safety-reliability-and-risk/l04-structural-failures-and-lessons-learned": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1035
+    },
+    "engineering-basics/m11-safety-reliability-and-risk/l05-system-safety-and-risk-mitigation": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1057
+    },
+    "engineering-basics/m12-system-engineering-capstone/l01-translating-needs-into-system-architecture": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1022
+    },
+    "engineering-basics/m12-system-engineering-capstone/l02-modeling-system-subcomponents": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1059
+    },
+    "engineering-basics/m12-system-engineering-capstone/l03-trade-off-analysis-and-system-optimization": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1045
+    },
+    "engineering-basics/m12-system-engineering-capstone/l04-developing-a-comprehensive-test-plan": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1060
+    },
+    "engineering-basics/m12-system-engineering-capstone/l05-evaluating-performance-against-design": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1052
     }
   },
   "outline": {

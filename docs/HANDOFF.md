@@ -4,7 +4,7 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
 Read AGENTS.md, docs/GOAL.md and docs/CONTRACT.md first. Published lesson IDs and voice IDs are permanent.
-Remote agents (no Mac, no audio masters): start with docs/MUSE.md. Older handoffs are under `archive/`.
+Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narration is in docs/CLOUD.md. Older handoffs are under `archive/`.
 
 ## State
 
@@ -13,7 +13,8 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md. Older handoff
 | Live site | batesai.org/subjectmastery: v0.12.0 (verified 2026-12-16: catalog shows 33 available; a Hadley recording serves audio/mpeg). v0.12.0 adds Public Health (60), Sociology (61), Law Basics (60), Geography (60), Linguistics (59), Accounting (60), Finance (60) and Business Management (61). v0.11.0 added Geology, Environmental Science, Medicine Basics and Nutrition; v0.10.0 added Art History, Rhetoric and Writing, and Artificial Intelligence; v0.9.0 added Logic and Political Science |
 | Catalog | 33 available subjects, 2,047 pages; 11 planned (`content/catalog.json`) |
 | Voices | Hadley on every page. Trevor and Harper on the original 1,032; Easton on 1,029; John on 756 |
-| v0.13 candidates | Ancient Civilizations, Ethics, Literature, Music Theory, Latin, Koine Greek, Biblical Hebrew, World Religions. Their review edits and upper-division drafts are on branch `content/v0.13-wip-2026-12-16` (not on `main`). Hadley narration exists for Ancient Civilizations, Ethics, Literature, Music Theory and Latin (finished 2026-12-15). Latin has one page that failed the audio check: `latin/m07-pronouns-and-demonstratives/l04-intensive-pronoun-ipse-and-identity-pronoun`. Koine Greek, Biblical Hebrew and World Religions are not narrated yet. `docs/EXPERT_REVIEW.md` has no rows for these eight: confirm each has a strong-model full read before it goes live |
+| v0.13 candidates | Ancient Civilizations, Ethics, Literature, Music Theory, Latin: strong read redone in the cloud on 2026-12-18 and merged from branch `release/v0.13.0-cloud` (`docs/EXPERT_REVIEW.md`, 162 edits). The Mac's 2026-12-17 corrections and recordings were never committed and are superseded. Hadley narration is being redone in the cloud (docs/CLOUD.md); catalog statuses stay `planned` until the recordings are uploaded and the release is cut |
+| Next six | Koine Greek, Biblical Hebrew, World Religions, Christian Apologetics, Engineering Basics, Electronics: written: Koine Greek 60/60, Biblical Hebrew 62/62, World Religions 52/55, Christian Apologetics 38/60, Engineering Basics 35/60, Electronics 35/60 (`pipeline/status.py`). No strong read yet. Biblical Hebrew `m01/l03` and `m05/l01` fail the audio check (lone transliterated letters). Koine Greek: the voice reads Greek with English sounds, so it needs respellings or recorded audio |
 | Still being written | Christian Apologetics, Engineering Basics, Electronics (planned) |
 | Higher levels | Upper-division outlines exist for all 44 subjects; master's outlines are being written. Hidden (`status: planned`) |
 | Writers | Stopped. The last run finished 2026-12-15 10:45 (563 written, 1,108 skipped, 0 failed). Nothing is running as of 2026-12-16 |

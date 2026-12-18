@@ -3,6 +3,32 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
+## 2026-12-18: v0.13.0 candidates, strong read redone in the cloud
+
+The 2026-12-17 corrections to these five subjects were made on the Mac and never committed, so the read was
+done again from the 2026-12-16 text, in a cloud workspace. Each subject had one full read by a Claude Opus 5.5
+reviewer sub-agent, then an independent Claude Opus 5.5 verifier that checked every proposed edit against
+the lesson and added any it found itself. `tools/apply_review.py` applied the accepted edits and recorded
+`expert_review` in each `provenance.json`.
+
+| Subject | Lessons | Proposed | Rejected | Extra found by verifier | Applied |
+|---|---:|---:|---:|---:|---:|
+| Ancient Civilizations | 60 | 29 | 3 | 2 | 28 in 23 lessons (18 factual, 4 coherence, 4 speech, 2 clarity) |
+| Ethics | 60 | 22 | 2 | 2 | 22 in 20 lessons (12 factual, 3 quotation, 3 coherence, 2 clarity, 2 speech) |
+| Literature | 60 | 22 | 0 | 1 | 23 in 21 lessons (13 factual, 3 quotation, 3 coherence, 2 clarity, 1 numeric, 1 speech) |
+| Music Theory | 59 | 32 | 3 | 0 | 29 in 24 lessons (12 factual, 7 speech, 5 clarity, 4 coherence, 1 numeric) |
+| Latin | 60 | 60 | 2 | 2 | 60 in 36 lessons (29 speech, 17 factual, 8 clarity, 6 coherence), plus one hand fix to `m08/l03` |
+
+Left for a later pass (noted by the verifiers, not edited):
+
+- Ancient Civilizations: Chinese names may need respellings in the speech normaliser; the Athenian assembly
+  figures describe the 4th century BC.
+- Ethics: Greek terms may need entries in the respelling table.
+- Literature: `m10/l05` is thin and would benefit from a fuller rewrite.
+- Music Theory: a lone note letter "A" can be read as "uh"; listen, and add a normaliser rule if needed.
+- Latin: `m08/l04` and `m08/l05` use the subjunctive before module 10 teaches it; "us, a, um" in `m09/l01`
+  and the hyphenated endings in `m05/l01` should be checked by ear.
+
 ## 2026-12-14: free-model review is not enough to publish from
 
 | Subject | Reviewer | Lessons | Corrections applied |

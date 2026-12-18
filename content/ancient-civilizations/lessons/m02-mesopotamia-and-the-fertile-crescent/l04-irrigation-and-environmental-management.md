@@ -13,7 +13,7 @@ This delicate balancing act between human ambition and environmental reality als
 Some scholars have argued that falling yields helped shift political power northward, toward Babylon and Assyria. Others doubt that salt alone explains this, because the texts are limited and wars, shifting rivers and changing rainfall also mattered. The leaders of Mesopotamia learned a hard lesson that would echo through history. Environmental management is never neutral; it reshapes the landscape, alters political hierarchies, and ultimately tests the resilience of civilization itself. As we move next into the rise of the Assyrian military machine, we will see how these struggles for resources evolved into vast, aggressive imperial expansion.
 
 ## Key ideas
-- The volatile and unpredictable flooding of the Tigris and Euphrates rivers required massive, coordinated public works to make agriculture possible in ancient Mesopotamia.
+- The volatile and unpredictable flooding of the Tigris and Euphrates rivers required constant irrigation work, much of it organized by local communities, to make agriculture possible in ancient Mesopotamia.
 - Some scholars argue that irrigation labor drove early centralized authority, but others find that cities and rulers came before the largest canal systems.
 - Water was a common cause of conflict between rival Sumerian city-states, as in the border wars of Lagash and Umma.
 - Long-term heavy irrigation raised soil salt, and texts show barley replacing wheat, but scholars debate how far salinization explains regional decline.

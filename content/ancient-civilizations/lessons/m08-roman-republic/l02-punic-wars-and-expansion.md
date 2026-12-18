@@ -21,7 +21,7 @@ The wars kept citizen soldiers away from home for years. Over the next century, 
 ## Key ideas
 
 - The Punic Wars were a series of three major conflicts between Rome and Carthage that transformed Rome from a regional Italian power into the dominant force in the Mediterranean.
-- Rome’s victory in the First Punic War forced the Republic to build a large navy and acquire its first overseas provinces, challenging the traditional limits of its governance.
+- The First Punic War forced the Republic to build a large navy, and victory brought its first overseas provinces, challenging the traditional limits of its governance.
 - The devastating invasion of Italy by Hannibal Barca during the Second Punic War tested the resilience of Roman institutions and kept Roman soldiers away from home for years.
 - The destruction of Carthage in the Third Punic War finalized Roman control over North Africa and removed their primary Mediterranean rival.
 - The spoils of war, including massive wealth and enslaved labor, led to the rise of large estates called latifundia, which displaced small farmers and created severe economic inequality within the Roman Republic.

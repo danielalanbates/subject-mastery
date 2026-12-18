@@ -2,7 +2,7 @@
 
 When you tell a story about yourself, you rarely repeat your own name over and over. Instead, you use words like I, me, and my. These are personal and possessive pronouns. They act as placeholders for nouns, allowing us to communicate efficiently without sounding repetitive. In our last lesson, we looked at how nouns and adjectives function in the attributive and predicate positions. Now, we are shifting our focus to these essential pronouns, which function much like nouns but provide a different kind of precision in Koine Greek.
 
-In Greek, personal pronouns refer to specific people or things. They are categorized by person, just like in English. First person refers to the speaker, such as ego, meaning I. Second person refers to the person being spoken to, such as su, meaning you. Third person refers to someone or something else, like autos, meaning he, she, or it. A crucial feature of Greek personal pronouns is that they are inflected. They change their endings to indicate their case, number, and gender, just like the nouns we have already studied.
+In Greek, personal pronouns refer to specific people or things. They are categorized by person, just like in English. First person refers to the speaker, such as ego, meaning I. Second person refers to the person being spoken to, such as su, meaning you. Third person refers to someone or something else, like autos, meaning he, she, or it. A crucial feature of Greek personal pronouns is that they are inflected. They change their endings to indicate case and number, and the third person pronoun also shows gender.
 
 Let us look at the first and second person pronouns. For the first person, the nominative is ego. The genitive is emou or the enclitic mou, meaning of me or my. The dative is emoi or moi, meaning to me. The accusative is eme or me, meaning me. The second person singular follows a similar pattern. The nominative is su, the genitive is sou, the dative is soi, and the accusative is se. When you see the genitive forms mou or sou, they often function as possessive pronouns. For instance, the phrase for the word of me simply translates to my.
 
@@ -17,7 +17,7 @@ As you begin to memorize these paradigms, remember that their case is determined
 ## Key ideas
 
 - Personal pronouns function as placeholders for nouns and are categorized by person, including first, second, and third person.
-- Greek personal pronouns are inflected to show case, number, and gender, requiring you to parse them just as you would a noun.
+- Greek personal pronouns are inflected to show case and number, and the third person also shows gender, so you parse them just as you would a noun.
 - The third person pronoun autos is uniquely flexible, functioning as a personal pronoun, an intensive pronoun, or the adjective same depending on its syntax.
 - The position of autos relative to the definite article and the noun determines whether it means the same or acts as an emphatic intensive.
 - Some pronouns act as enclitics, which are shortened forms that lean on the preceding word for their accentuation.

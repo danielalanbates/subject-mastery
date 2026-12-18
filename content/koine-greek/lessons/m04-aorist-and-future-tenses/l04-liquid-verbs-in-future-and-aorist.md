@@ -6,7 +6,7 @@ Normally, to form a future tense, we add a sigma to the verb stem. For a standar
 
 This pattern holds for all liquid verbs, whatever their stem vowel. The verb krino, meaning I judge, has a stem with an iota, yet its future is krino as well, with the same circumflex pattern on the final syllable. Because the future of these verbs is so similar to the present, you must rely on the accent pattern and the context of the sentence to identify the tense.
 
-The aorist tense undergoes a similar, though distinct, transformation. The first aorist typically uses a sigma-alpha suffix. However, when a liquid verb encounters that sigma, the sigma drops out entirely. To compensate for the loss of that sound, the stem vowel undergoes lengthening. If the stem vowel is epsilon, it lengthens to the diphthong ei. If the stem vowel is alpha, it lengthens to eta. If the stem vowel is omicron, it lengthens to omega. For example, the verb meno becomes emeina in the aorist, while krino becomes ekrina. Note the epsilon prefix, which is the augment signaling past time.
+The aorist tense undergoes a similar, though distinct, transformation. The first aorist typically uses a sigma-alpha suffix. However, when a liquid verb encounters that sigma, the sigma drops out entirely. To compensate for the loss of that sound, the stem vowel undergoes lengthening. If the stem vowel is epsilon, it lengthens to the diphthong epsilon iota. If the stem vowel is alpha, it usually lengthens to eta. If the stem vowel is iota, it simply becomes a long iota, which looks the same on the page. For example, the verb meno becomes emeina in the aorist, while krino becomes ekrina. Note the epsilon prefix, which is the augment signaling past time.
 
 Some liquid verbs do not use this first aorist pattern at all. Instead, they form what we call a second aorist, using a different stem entirely. A common example is the verb ballo, meaning I throw. Its aorist is ebalon. In these cases, the liquid consonant does not dictate the tense formation; rather, the verb relies on its unique second aorist root.
 
@@ -18,6 +18,6 @@ When you encounter a verb in your reading that looks like a present tense but fu
 
 - Liquid and nasal verbs are defined by stems ending in lambda, mu, nu, or rho, which alter standard tense formations to maintain phonetic smoothness.
 - In the future tense, liquid verbs drop the sigma and contract, resulting in a form that mimics the present indicative but carries a circumflex accent on the final syllable.
-- The first aorist of liquid verbs frequently omits the sigma and uses compensatory vowel lengthening, such as epsilon becoming the diphthong ei, to indicate the past tense.
+- The first aorist of liquid verbs frequently omits the sigma and uses compensatory vowel lengthening, such as epsilon becoming the diphthong epsilon iota, to indicate the past tense.
 - Some liquid verbs bypass the first aorist pattern entirely by using a second aorist stem, such as the verb ballo forming ebalon.
 - Recognizing these stems is essential for accurate parsing, as the absence of standard tense markers like sigma can otherwise lead to misidentification of the verb’s tense.

@@ -384,6 +384,256 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 129,
       "words": 900
+    },
+    "electronics/m08-operational-amplifier-foundations/l01-characteristics-of-ideal-operational": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1091
+    },
+    "electronics/m08-operational-amplifier-foundations/l02-negative-feedback-and-stability": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1101
+    },
+    "electronics/m08-operational-amplifier-foundations/l03-inverting-and-non-inverting-amplifiers": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1048
+    },
+    "electronics/m08-operational-amplifier-foundations/l04-voltage-followers-and-signal-buffering": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1070
+    },
+    "electronics/m08-operational-amplifier-foundations/l05-summing-and-difference-amplifiers": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1074
+    },
+    "electronics/m09-digital-electronics-and-logic-gates/l01-logic-levels-and-binary-representation": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1058
+    },
+    "electronics/m09-digital-electronics-and-logic-gates/l02-fundamental-logic-gates": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1015
+    },
+    "electronics/m09-digital-electronics-and-logic-gates/l03-combinational-logic-networks": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1063
+    },
+    "electronics/m09-digital-electronics-and-logic-gates/l04-binary-arithmetic-circuits": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1057
+    },
+    "electronics/m09-digital-electronics-and-logic-gates/l05-sequential-logic-and-digital-memory": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1058
+    },
+    "electronics/m10-sensors-and-signal-processing/l01-transducers-and-physical-sensing": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 985
+    },
+    "electronics/m10-sensors-and-signal-processing/l02-analog-signal-conditioning": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1044
+    },
+    "electronics/m10-sensors-and-signal-processing/l03-analog-to-digital-conversion-mechanics": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1094
+    },
+    "electronics/m10-sensors-and-signal-processing/l04-sampling-rate-and-resolution": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1009
+    },
+    "electronics/m10-sensors-and-signal-processing/l05-digital-to-analog-signal-reconstruction": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1048
+    },
+    "electronics/m11-power-electronics-and-energy-storage/l01-linear-voltage-regulators": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1059
+    },
+    "electronics/m11-power-electronics-and-energy-storage/l02-switching-power-converters": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1085
+    },
+    "electronics/m11-power-electronics-and-energy-storage/l03-battery-chemistries-and-storage": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1101
+    },
+    "electronics/m11-power-electronics-and-energy-storage/l04-battery-charging-and-protection": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1058
+    },
+    "electronics/m11-power-electronics-and-energy-storage/l05-high-voltage-hazards-and-professional": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1066
+    },
+    "electronics/m12-capstone-device-deconstruction/l01-system-architecture-of-a-smart-thermostat": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 996
+    },
+    "electronics/m12-capstone-device-deconstruction/l02-power-management-and-distribution": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1102
+    },
+    "electronics/m12-capstone-device-deconstruction/l03-sensor-signal-processing-pipeline": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1066
+    },
+    "electronics/m12-capstone-device-deconstruction/l04-microcontroller-logic-and-driver-actuation": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1049
+    },
+    "electronics/m12-capstone-device-deconstruction/l05-tracing-complete-circuit-pathways": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 1090
     }
   },
   "outline": {

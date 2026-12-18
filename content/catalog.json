@@ -132,7 +132,7 @@
       "title": "Public Health",
       "tagline": "Epidemiology, prevention and the health of whole populations.",
       "category": "Health & Medicine",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "psychology",
@@ -146,7 +146,7 @@
       "title": "Sociology",
       "tagline": "How societies are organized: groups, institutions, culture and change.",
       "category": "Social Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "political-science",
@@ -160,42 +160,42 @@
       "title": "Law Basics",
       "tagline": "How legal systems work: contracts, torts, property, criminal and constitutional law.",
       "category": "Social Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "geography",
       "title": "Geography",
       "tagline": "Places, landscapes, populations and how people and environments interact.",
       "category": "Social Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "linguistics",
       "title": "Linguistics",
       "tagline": "How language works: sounds, words, grammar, meaning and change.",
       "category": "Social Sciences",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "accounting",
       "title": "Accounting",
       "tagline": "Recording, reporting and reading the financial life of a business.",
       "category": "Business",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "finance",
       "title": "Finance",
       "tagline": "Time value of money, risk, markets and how companies and households invest.",
       "category": "Business",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "business-management",
       "title": "Business Management",
       "tagline": "Strategy, organizations, operations and leading people.",
       "category": "Business",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "us-history",

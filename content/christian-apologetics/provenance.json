@@ -425,6 +425,226 @@
       "revise": "skipped (review passed)",
       "seconds": 47,
       "words": 781
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l04-religious-pluralism-and-exclusivism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 956
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l05-problem-of-divine-hiddenness": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 882
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l01-foundations-of-christian-moral-philosophy": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 906
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l02-human-dignity-and-the-image-of-god": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 882
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l03-natural-law-in-public-discourse": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 879
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l04-christian-engagement-in-pluralistic": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 863
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l05-secular-critiques-of-religious-morality": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 842
+    },
+    "christian-apologetics/m10-responding-to-objections/l01-critiques-from-new-atheism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 851
+    },
+    "christian-apologetics/m10-responding-to-objections/l02-scientism-and-the-limits-of-empiricism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 888
+    },
+    "christian-apologetics/m10-responding-to-objections/l03-psychological-and-evolutionary-reductionism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 902
+    },
+    "christian-apologetics/m10-responding-to-objections/l04-meaningfulness-of-secular-worldviews": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 917
+    },
+    "christian-apologetics/m10-responding-to-objections/l05-postmodern-critiques-of-metanarratives": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 886
+    },
+    "christian-apologetics/m11-apologetics-in-history/l01-augustine-and-early-church-defense": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 910
+    },
+    "christian-apologetics/m11-apologetics-in-history/l02-thomas-aquinas-and-medieval-synthesis": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 969
+    },
+    "christian-apologetics/m11-apologetics-in-history/l03-blaise-pascal-and-existential-apologetics": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 933
+    },
+    "christian-apologetics/m11-apologetics-in-history/l04-c-s-lewis-and-twentieth-century-defense": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 975
+    },
+    "christian-apologetics/m11-apologetics-in-history/l05-historical-shifts-in-method-and-scope": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 916
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l01-assessing-validity-soundness-and-cumulative": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 898
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l02-identifying-fallacies-in-theological-debates": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 931
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l03-principle-of-charity-in-disagreement": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 921
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l04-constructive-dialogue-across-worldview": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 922
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l05-integrating-intellectual-rigor-with-personal": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "fixes": [],
+      "review": "pending (separate cloud verifier)",
+      "review_issues": 0,
+      "review_verdict": "pending",
+      "revise": "not yet (awaiting verifier)",
+      "words": 946
     }
   },
   "outline": {

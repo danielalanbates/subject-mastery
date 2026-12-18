@@ -6,9 +6,9 @@ The construct noun behaves somewhat like a proclitic, a word that leans forward 
 
 Consider the noun bayit, meaning “house.” In its absolute form it is stressed on the first syllable, and it has two vowel sounds, a patach and a hireq. When it enters a construct chain, as in bet lechem, “house of bread,” the diphthong ay contracts into a single long vowel, a tsere, and the word becomes bet, which sounds like “bait.” So not every change is a simple shortening; here two sounds merge into one.
 
-A second example is davar, “word.” In its absolute form it has a qamats in each syllable, da-VAR. In the construct phrase devar YHWH, “the word of the LORD,” the stress shifts to the divine name, the first qamats reduces to a shewa, and the second shortens to a patach, giving dvar. The King James Version renders a sentence built on this phrase in Jeremiah one, verse four, as “the word of the LORD came unto me.”
+A second example is davar, “word.” In its absolute form it has a qamats in each syllable and is stressed on the last syllable. In the construct phrase devar Adonai, “the word of the Lord,” with the divine name read as Adonai in Jewish reading tradition, the stress shifts to the divine name, the first qamats reduces to a shewa, and the second shortens to a patach, giving dvar. The King James Version renders a sentence built on this phrase in Jeremiah one, verse four, as “the word of the Lord came unto me.”
 
-Feminine nouns ending in the sound -ah display a slightly different contraction. Torah, “law,” becomes torat in the construct, as in torat Moshe, “the law of Moses.” The final he is replaced by tav, and the preceding qamats shortens to patach. The vowel reduction accompanies the morphological change, but the underlying principle is the same: loss of stress triggers shortening.
+Feminine nouns ending in the sound ah display a slightly different contraction. Torah, “law,” becomes torat in the construct, as in torat Moshe, “the law of Moses.” The final he is replaced by tav, and the preceding qamats shortens to patach. The vowel reduction accompanies the morphological change, but the underlying principle is the same: loss of stress triggers shortening.
 
 Not every noun undergoes a visible vowel change. Melek, “king,” retains its segol in both absolute and construct because its vowel is already short. Sus, “horse,” and ish, “man,” also stay the same, because long vowels written with a vowel letter are fixed and do not reduce. These stable forms remind us that reduction applies mainly to the changeable long vowels, the qamats and the tsere. When the vowel is already short or fixed, the construct state may be identical to the absolute.
 
@@ -21,6 +21,6 @@ As you practice, listen for the shortened vowel in the first noun of a pair. Whe
 ## Key ideas
 - In a construct chain the first noun loses primary stress, causing its long vowels to shorten to their short counterparts.
 - Typical reductions include qamats to patach or shewa, tsere to segol, and the contraction of bayit to bet.
-- Feminine nouns ending in -ah replace the final he with tav while also shortening the preceding vowel.
+- Feminine nouns ending in ah replace the final he with tav while also shortening the preceding vowel.
 - Nouns whose vowel is already short, such as melek, or fixed, such as sus, show no vowel change in the construct state.
 - The prosodic shift — rapid pronunciation of the construct noun followed by a stressed genitive — is the audible hallmark of the construction.

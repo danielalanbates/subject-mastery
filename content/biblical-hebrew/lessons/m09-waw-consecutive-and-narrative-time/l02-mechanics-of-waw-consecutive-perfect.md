@@ -4,7 +4,7 @@ Imagine you are reading a prophecy about a future restoration. In English, we mi
 
 To understand this, we must first recall the standard function of the perfect conjugation. In Biblical Hebrew, the perfect—often called the qatal form—typically represents a completed action or a state of being in the past. If you see the verb form katav, which means "he wrote," it is a simple statement of a completed event. However, when we attach the prefixed conjunction waw to this perfect verb, the meaning can shift. The waw acts as a catalyst, transforming the completed aspect of the perfect into a form that signals future events, commands, or recurring patterns.
 
-It is vital to understand that the Weqatal form is morphologically identical to a simple conjunction waw attached to a standard perfect verb. They are spelled the same. There is no unique prefix or spelling change to signal that you are looking at a Waw-Consecutive Perfect. Because of this, context is the sole differentiator. You must look at the surrounding verbs to determine if the form is functioning as a simple "and" or as a consecutive marker that continues a future-oriented sequence.
+It is vital to understand that the Weqatal form is morphologically identical to a simple conjunction waw attached to a standard perfect verb. They are spelled the same. There is no unique prefix or spelling change to signal that you are looking at a Waw-Consecutive Perfect. Because of this, context is the main differentiator. You must look at the surrounding verbs to determine if the form is functioning as a simple "and" or as a consecutive marker that continues a future-oriented sequence.
 
 Think of the waw here as a bridge. When it attaches to a perfect verb, it creates a sequence that follows a preceding imperfect or future-oriented verb. For example, consider Genesis chapter two, verse twenty-four, in the King James Version: "Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh." The first verb, "shall leave," is an imperfect. The next verbs, "shall cleave" and "shall be," are perfect forms with a prefixed waw. By using this construction, the author links the later actions to the first, ensuring the future time frame is maintained. It is a way of saying that the second action is a logical or sequential result of the first.
 
@@ -19,6 +19,6 @@ Mastering this construction requires practice in identifying the verbal roots an
 ## Key ideas
 
 - The Waw-Consecutive Perfect, or Weqatal, is formed by attaching the conjunction waw to a perfect verb to shift its temporal meaning into the future or to indicate habitual action.
-- The Weqatal form is morphologically identical to a simple conjunction waw plus a perfect verb, meaning context is the only way to distinguish between them.
+- The Weqatal form is morphologically identical to a simple conjunction waw plus a perfect verb, so context is the main way to distinguish between them, helped in two persons by a shift of stress.
 - This construction typically follows an initial imperfect or future-tense verb, extending that future time frame throughout a sequence of events.
 - Scholars debate whether this form is primarily a tense-shifting mechanism or an aspectual marker, but it consistently functions to link future or habitual actions in a flowing sequence.

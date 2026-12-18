@@ -4,11 +4,11 @@ Imagine you are holding a book. In English, you simply say, "my book," "your boo
 
 In our last lesson, we explored independent personal pronouns, such as "ani" for I, or "hu" for he. You might remember that these stand alone as separate words. Pronominal suffixes, however, are dependent. They cannot stand alone. They are like shadows that must always cling to a noun, a verb, or a preposition. Today, we are focusing on how these ten suffixes attach to singular, masculine nouns.
 
-Let us look at a standard example using the word "sus," which means horse. If you want to say "my horse," you add the suffix "i." The resulting word is "susi." The "i" ending functions as "my." For the second person masculine, "your horse," we add the suffix "kha." The word becomes "suskha." For the second person feminine, "your horse," we use the suffix "ekh," resulting in "susekh."
+Let us look at a standard example using the word "sus," which means horse. If you want to say "my horse," you add the suffix "ee," written with a hireq and a yod. The resulting word is "susi." The "ee" ending functions as "my." For the second person masculine, "your horse," we add the suffix "kha." The word becomes "suskha." For the second person feminine, "your horse," we use the suffix "ekh," resulting in "susekh."
 
 Moving to the third person, "his horse" becomes "suso," using the suffix "o." The "her horse" uses the suffix "ah," resulting in "susah." We must pause here for a note of caution. The form "susah" can mean "her horse," but it is also the standard form for the feminine noun "mare." Context is your guide when determining if you are seeing a possessive suffix or a feminine noun.
 
-Hebrew also expresses possession for plural owners. For "our horse," we add the suffix "enu," creating "susenu." For "your horse," when addressing a group of men, we use "chem," making "suschem." For a group of women, we use "chen," making "suschen." Finally, for "their horse," we use "am" for men, "susam," or "an" for women, "susan."
+Hebrew also expresses possession for plural owners. For "our horse," we add the suffix "enu," creating "susenu." For "your horse," when addressing a group of men, we use "khem," making "suskhem." For a group of women, we use "khen," making "suskhen." Finally, for "their horse," we use "am" for men, "susam," or "an" for women, "susan."
 
 You might wonder how these suffixes affect the vowel sounds within the word. When you attach a suffix, the noun often undergoes changes. Sometimes, the vowel under the first letter of the noun will shift or reduce to a vocal shewa, which is a very brief, slight vowel sound. This happens because the stress of the word shifts toward the end where the suffix is attached.
 

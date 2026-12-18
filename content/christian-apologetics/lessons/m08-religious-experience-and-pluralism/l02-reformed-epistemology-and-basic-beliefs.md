@@ -2,11 +2,11 @@
 
 Think about the beliefs you hold without ever arguing for them. You believe you had breakfast this morning. You believe the person across the table has a mind of her own. You did not reach these beliefs by building an argument. In the previous lesson we looked at religious experience as a possible source of evidence. Here we ask a different question: can belief in God be rational even if the believer has no argument at all?
 
-Alvin Plantinga, who taught for many years at Calvin University and later at the University of Notre Dame, gave an influential yes to that question. His view is called Reformed Epistemology. The name reflects its roots in the Reformed tradition of John Calvin. Epistemology is the study of knowledge and rational belief.
+Alvin Plantinga, who taught for many years at Calvin College, now Calvin University, and later at the University of Notre Dame, gave an influential yes to that question. His view is called Reformed Epistemology. The name reflects its roots in the Reformed tradition of John Calvin. Epistemology is the study of knowledge and rational belief.
 
 Start with a basic idea. A belief is basic when you do not hold it on the basis of other beliefs. When you feel a sharp pain in your forearm, you immediately believe "my arm hurts." You infer that from nothing. Memory, perception, and the belief that other people have minds work in much the same way. Plantinga says a belief can be properly basic when it is basic and also appropriately grounded, for example in experience or in the working of our natural faculties.
 
-Plantinga's target was evidentialism. W. K. Clifford, a nineteenth-century English philosopher, wrote that it is wrong always, everywhere, and for anyone to believe anything on insufficient evidence. Evidentialists applied this to religion. Belief in God, they said, is rational only if supported by arguments, such as an argument from the existence of the universe or from its order.
+Plantinga's target was evidentialism. William Kingdon Clifford, a nineteenth-century English mathematician and philosopher, wrote that it is wrong always, everywhere, and for anyone to believe anything on insufficient evidence. Evidentialists applied this to religion. Belief in God, they said, is rational only if supported by arguments, such as an argument from the existence of the universe or from its order.
 
 Plantinga's reply has two parts. First, he distinguishes two kinds of objection to belief in God. A de facto objection says that the belief is false or unlikely. A de jure objection says that, true or not, the belief is irrational or unjustified. He argues that the de jure objections usually depend on a hidden standard of rationality.
 

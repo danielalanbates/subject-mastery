@@ -12,7 +12,7 @@ The ad hominem fallacy attacks the person rather than the argument. Calling a sc
 
 The fallacy of equivocation uses a key word in two different senses. The word faith can mean trust grounded in reasons or belief without evidence, and arguments often slide between the two. The word nothing can mean absolute nonbeing or a quantum vacuum, as we saw in the debate over a universe from nothing. The word theory means a well-tested explanation in science but a mere guess in casual speech.
 
-The argument from ignorance claims something is true because it has not been proven false, or false because it has not been proven true. A believer commits a version called the god of the gaps when they argue that because science cannot yet explain something, God must be the cause. Many Christian thinkers warn against this, since scientific progress can close the gap. A skeptic commits the mirror error by assuming that because we see no reason for an evil, no reason exists. As we saw in the module on evil, this inference is debated.
+The argument from ignorance claims something is true because it has not been proven false, or false because it has not been proven true. A believer commits a version called the god of the gaps when they argue that because science cannot yet explain something, God must be the cause. Many Christian thinkers warn against this, since scientific progress can close the gap. A skeptic risks the mirror error by assuming that because we see no reason for an evil, no reason exists. Defenders of William Rowe's argument reply that it is a reasonable inductive inference from careful looking, not a mere appeal to ignorance, and as we saw in the module on evil, the point is debated.
 
 The false dilemma presents only two options when more exist. "Either you accept science or you accept religion" ignores the many models of interaction we studied earlier. Special pleading applies a rule to others while exempting oneself without good reason. Critics often accuse cosmological arguments of saying everything needs a cause except God. Defenders reply that the Kalam argument says only that things which begin to exist need a cause, so an eternal God is not an exception but outside the rule's scope. Whether that reply succeeds, the dispute shows the value of stating an argument precisely before charging it with a fallacy.
 
@@ -25,5 +25,5 @@ These tools should be used first on ourselves. The book of Proverbs warns, in ch
 - Informal fallacies such as the straw man, begging the question, and ad hominem appear on every side of religious debate.
 - The genetic fallacy judges a belief by its origin, and the tu quoque dismisses a criticism by accusing the critic of the same fault.
 - Equivocation exploits double meanings of words such as faith, nothing, and theory.
-- The god of the gaps and the inference from unseen reasons to no reasons are mirror forms of arguing from ignorance.
+- The god of the gaps and a careless inference from unseen reasons to no reasons can become mirror forms of arguing from ignorance.
 - Showing that an argument is fallacious does not prove its conclusion false, a mistake known as the fallacy fallacy.

@@ -8,7 +8,7 @@ The leading modern version comes from the Canadian philosopher John Schellenberg
 
 Notice how this argument differs from the problem of evil. It does not focus on pain. It focuses on love and relationship. Schellenberg presses the point with analogies. A loving parent does not hide from a child who is crying out for them. Why would a perfect parent do so?
 
-Christian philosophers have offered several responses. The first questions the third premise. Some theologians, reading Paul in Romans chapter one, argue that God's existence is evident enough that unbelief always involves some resistance, perhaps hidden even from the person. Most contemporary apologists are reluctant to say this about every case, because it seems to accuse sincere people of a fault they cannot find in themselves.
+Christian philosophers have offered several responses. The first questions the claim that nonresistant nonbelief exists. Some theologians, reading Paul in Romans chapter one, argue that God's existence is evident enough that unbelief always involves some resistance, perhaps hidden even from the person. Most contemporary apologists are reluctant to say this about every case, because it seems to accuse sincere people of a fault they cannot find in themselves.
 
 A second response argues that hiddenness serves real goods. The philosopher Michael Murray argued in 1993 that if God's presence were overwhelming, people might obey out of something like fear or compulsion rather than free love. A certain distance protects morally significant freedom. Others suggest that a little hiddenness allows people to grow in seeking, trust, and character in ways that constant certainty would not.
 

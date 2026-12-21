@@ -100,7 +100,7 @@ def run(out, voice_ids, keys, asr_model):
                 for key in todo:
                     with open(lesson_path(key)) as f:
                         md = f.read()
-                    segs = tts.speech_segments(md, cfg.get("normaliser", 1))
+                    segs = tts.speech_segments(md, cfg.get("normaliser", 1), key.split("/", 1)[0])
                     name = key.replace("/", "__")
                     os.makedirs(os.path.join(out, cfg["id"]), exist_ok=True)
                     wav = os.path.join(out, cfg["id"], name + ".wav")

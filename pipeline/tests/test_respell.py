@@ -1,0 +1,60 @@
+# Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
+# help@batesai.org · https://batesai.org
+"""Subject-scoped respellings (tts.RESPELL_SUBJECT): they apply only to their own subject, only from
+normaliser profile 2, and build.py's freshness check sees the same text as tts.py. No TTS required."""
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import build
+
+tts = build.tts
+GREEK = ("In Koine Greek, he hemera means the day, and theos means God. A word like phone, meaning voice, "
+         "keeps its eta. The verb for was is en, spelled eta nu. He answered the phone in the evening.")
+
+
+class SubjectRespellingTests(unittest.TestCase):
+    def test_koine_greek_respellings_apply_only_with_its_subject_id(self):
+        spoken = tts.normalise(GREEK, 2, "koine-greek")
+        self.assertIn("In koy nay Greek, hay hay meh rah means the day, and theh oss means God.", spoken)
+        self.assertIn("A word like foh nay, meaning voice", spoken)
+        self.assertIn("The verb for was is ayn, spelled eta nu.", spoken)
+        # the same words in English stay English: "He answered the phone"
+        self.assertIn("He answered the phone in the evening.", spoken)
+        self.assertRegex(spoken, r"^[ -~]*$")   # plain ASCII for the voice
+
+    def test_other_subjects_and_profile_one_are_unchanged(self):
+        plain = tts.normalise(GREEK, 2)
+        for subject in (None, "philosophy", "biblical-studies", "no-such-subject"):
+            with self.subTest(subject=subject):
+                self.assertEqual(tts.normalise(GREEK, 2, subject), plain)
+        self.assertIn("Koine", plain)
+        self.assertEqual(tts.normalise(GREEK, 1, "koine-greek"), tts.normalise(GREEK, 1))
+        md = "# Logos and Theos\n\n" + GREEK + "\n\n## Key ideas\n- Koine Greek has seven vowels\n"
+        self.assertEqual(tts.speech_segments(md, 2, "philosophy"), tts.speech_segments(md, 2))
+        self.assertNotEqual(tts.speech_segments(md, 2, "koine-greek"), tts.speech_segments(md, 2))
+
+    def test_build_judges_freshness_with_the_same_respelled_text_as_tts(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        cfg = dict(id="hadley", engine="phonon", model="31m-en-hadley", normaliser=2, settings={"voice": "Hadley"})
+        key, md = "koine-greek/m01-alphabet/l01-vowels", "# Vowels\n\n" + GREEK + "\n"
+        with tempfile.TemporaryDirectory(dir=scratch) as folder, patch.object(tts, "AUDIO_ROOT", folder):
+            sha = tts.text_hash(cfg, tts.speech_segments(md, 2, "koine-greek"))   # what tts.py run() records
+            for k in (key, "philosophy/m01-alphabet/l01-vowels"):
+                side = Path(tts.audio_dir(cfg)) / (k + ".json")
+                side.parent.mkdir(parents=True)
+                side.with_suffix(".mp3").write_bytes(b"ID3")
+                side.write_text(json.dumps({"textSha256": sha, "voice": tts.voice_tag(cfg)}))
+            self.assertTrue(build.audio_info(cfg, key, md)[0])
+            # the same page text in a subject without respellings hashes the plain text
+            self.assertFalse(build.audio_info(cfg, "philosophy/m01-alphabet/l01-vowels", md)[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -73,7 +73,54 @@ letter-digit codes such as G3P, p53, COVID-19). Phonon's own word rewrites are *
 (`"rewrites": "none"`), because they read 1054 as "1 thousand 54" and turn "the Sun." into "the Sunday"
 (44 places in this library). Profile 1 is frozen: John's recordings hash its exact output.
 `RESPELL` in `tts.py` is the place for pronunciation respellings once a mispronunciation is confirmed
-by ear; it is empty today.
+by ear; it is empty today. Respellings for one subject go in `RESPELL_SUBJECT` (below).
+
+### Subject respellings (Koine Greek, 2026-12-18)
+
+**Why per subject.** The freshness hash covers the normalised text, so a global `RESPELL` entry for
+"logos" or "theos" would make every published philosophy and biblical studies recording stale.
+`RESPELL_SUBJECT = {"koine-greek": {2: [...]}}` runs after the global rules, only when
+`normalise(text, profile, subject)` / `speech_segments(md, profile, subject)` get that subject id.
+Every caller that knows the subject passes it: `tts.py` (render and `speak`), `build.py` (freshness;
+it must match `tts.py` or every Koine Greek page looks stale), `voice_compare.py`, `tools/asr_diff.py`,
+`tools/adopt_audio.py`. With no subject, or another subject, the output is byte-identical to before
+(checked on all 5,288 other-subject lesson/profile pairs; `pipeline/tests/test_respell.py`).
+
+**Scheme.** Erasmian, as module m01 teaches it: eta "ay", epsilon "eh", omega "oh", omicron "o",
+alpha "ah", iota "ee", upsilon "oo", ai "eye" (after a consonant an English word: my, tie, sigh, kye),
+ei "ay", oi "oy", ou "oo", au "ow", eu "ew", chi "k", phi "f", gamma before e or i "gh", gamma before
+gamma or kappa a nasal. Lowercase ASCII syllables separated by spaces; a closed omicron that would read
+as an English word is written "aw" (ton "tawn", hon "hawn", luson "loo sawn"). The plain transliteration
+drops the eta/omega marks, so each entry was spelled from the Greek word, not from the letters.
+Two lists in `tts.py`:
+- `KOINE_GREEK_WORDS` (321 words): Greek wherever they occur in the subject, e.g. Koine "koy nay",
+  hemera "hay meh rah", erchomai "er ko my", ginetai "ghee neh tie", theos "theh oss".
+- `KOINE_GREEK_CONTEXT` (35 regexes): words that are also English (he, to, me, te, en, an, ton, phone,
+  pan, sun, nun, ego...) are respelled only in the phrases where the lesson quotes Greek: "he hemera",
+  "the feminine article he", "en arche en ho logos" (the verb en is "ayn", the preposition stays),
+  "me genoito", "te phone". They run first, on the plain spelling.
+Left as written because the voice already reads them acceptably: eimi, kai, mou, logos, lego, echo,
+gar, ho, men, ek, the preposition en. Capitalised MAI, SAI, TAI... stay letter-by-letter on purpose.
+
+**How it was checked.** Test sentences only, rendered with Hadley to /tmp and heard back with
+faster-whisper base.en and small.en. Raw, Koine is heard as "coin", phone as "phone", ouden as
+"you'd in"; respelled, "koiné", "phoné", "uden". Spaced syllables beat hyphenated ones on 6 of 8
+contested words (agathe, genoito, egeneto: hyphens made the voice read "eh-gheh" as the letters
+"A G"); on the rest they tied. "gheh" not "geh" (heard as the letter G); "tawn" not "ton" (heard as
+"tonne"). Unsure: theos "theh oss" is heard as "the oss"; the voice may say "thuh".
+
+**Audio check caveat.** Respelling turns one Greek word into 2 to 5 script words, and Whisper hears
+fewer, so a long quoted phrase can count as "5+ script words not heard". On three Greek-dense
+paragraphs the segment word error went from about 10-15% (raw) to 18-22% (spaced), and one
+paragraph (John 15:7 quoted in Greek) failed base.en with 5 missing words. Respelling with the
+syllables joined ("haymehrah") kept the error near the raw level but read worse (theos, pisteuo,
+egeneto). Before rendering the subject, either judge Koine Greek segments against the text with the
+respelled spans collapsed, or accept that a few pages may be withheld for a manual listen.
+
+**Add a word.** Spell it from the Greek with the scheme above and add it to `KOINE_GREEK_WORDS`
+(or a phrase regex to `KOINE_GREEK_CONTEXT` if it is also an English word); render a test sentence
+to /tmp and hear it back; then compare `speech_segments` for every other subject before and after
+(they must not change). Changing an entry makes that subject's recordings stale, by design.
 
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 

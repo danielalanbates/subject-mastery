@@ -8,7 +8,7 @@ repo, key, tx = sys.argv[1:4]
 sys.path.insert(0, os.path.join(repo, "pipeline"))
 import tts
 sid, rest = key.split("/", 1)
-segs = tts.speech_segments(open(os.path.join(repo, "content", sid, "lessons", rest + ".md")).read())
+segs = tts.speech_segments(open(os.path.join(repo, "content", sid, "lessons", rest + ".md")).read(), 1, sid)
 NUM = {w: w for w in []}
 def words(t):
     t = t.lower().replace("-", " ")

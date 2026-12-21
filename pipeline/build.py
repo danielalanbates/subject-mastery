@@ -148,7 +148,8 @@ def audio_info(cfg, key, md_text):
         sc = read_json(side)
     except (OSError, ValueError):
         return False, None
-    sha = tts.text_hash(cfg, tts.speech_segments(md_text, cfg.get("normaliser", 1)))
+    # the subject id leads the key; it must reach speech_segments exactly as tts.py passes it
+    sha = tts.text_hash(cfg, tts.speech_segments(md_text, cfg.get("normaliser", 1), key.split("/", 1)[0]))
     return sc.get("textSha256") == sha and sc.get("voice") == tts.voice_tag(cfg), sc
 
 

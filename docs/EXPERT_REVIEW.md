@@ -3,6 +3,40 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
+## 2026-12-18 to 2026-12-21: the last six subjects, written out and strong-read in the cloud
+
+Missing lessons were written first by Claude sub-agents (World Religions 3, Christian Apologetics 22,
+Engineering Basics 25, Electronics 25). Then each subject had one full read by a Claude reviewer sub-agent
+and an independent Claude verifier, the same method as the five above; the lessons written in this pass got
+the same scrutiny and are marked `review_verdict: pass` in `provenance.json` once verified. No proposed edit
+was rejected in these six; the verifiers corrected the wording of a few and added their own.
+
+| Subject | Lessons | Written in this pass | Proposed | Extra found by verifier | Applied (main categories) |
+|---|---:|---:|---:|---:|---|
+| Koine Greek | 60 | 0 | 124 | 1 | 125 (87 speech, 19 factual, 10 coherence, 7 clarity) |
+| Biblical Hebrew | 62 | 0 | 127 | 7 | 134 (90 speech, 24 factual, 8 clarity, 5 coherence); fixes the two pages that failed the audio check |
+| World Religions | 55 | 3 | 73 | 5 | 78 (51 factual, 10 coherence, 5 speech, 4 clarity) |
+| Christian Apologetics | 60 | 22 | 65 | 1 | 66 (37 factual, 9 coherence, 7 clarity, 7 speech) |
+| Engineering Basics | 60 | 25 | 43 | 3 | 46 (14 clarity, 12 factual, 8 speech, 5 numeric); a layer-of-protection risk figure was off tenfold |
+| Electronics | 60 | 25 | 30 | 5 | 35 (14 factual, 6 numeric, 6 clarity, 3 coherence); impedance arithmetic and safety wording |
+
+Quotations of the Bible were checked with `pipeline/check_quotes.py` against KJV, WEB and ASV texts rebuilt
+from the eBible corpus on Hugging Face (ebible.org itself was not reachable from the cloud workspace).
+
+Left for a later pass (noted by the verifiers, not edited):
+
+- Koine Greek: the perfect tense and the mi-verbs are never taught; the genitive absolute appears early.
+  Respellings for the voice are in `RESPELL_SUBJECT` (docs/VOICE.md); Greek-dense pages may need a manual listen.
+- Biblical Hebrew: transliteration spellings vary between lessons; if a page fails the audio check, add a
+  subject respelling rather than editing the lesson.
+- Christian Apologetics: Habermas has no first name; `m09/l01` says Aquinas "added" the theological virtues;
+  `m04/l02` dates Paul's letters "50 and 65".
+- World Religions: possible additions (the Shia list of obligations, the potlatch ban, Reform Judaism's
+  return to ritual).
+- Engineering Basics: older lessons capitalise unit names and many open the same way ("Imagine standing...").
+- Electronics: `m04/l03` to `l05` repeat the car and flywheel analogy; generic mains disclaimers remain in m03
+  and m07.
+
 ## 2026-12-18: v0.13.0 candidates, strong read redone in the cloud
 
 The 2026-12-17 corrections to these five subjects were made on the Mac and never committed, so the read was

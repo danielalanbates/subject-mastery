@@ -1,0 +1,24 @@
+# Alignment Systems and Ergativity
+
+When you say “the cat chased the mouse” you instinctively know which participant is the doer and which is the undergoer. English marks that distinction only by word order, but many languages use overt case endings or verb agreement to signal the same roles. In the previous lesson we saw how implicational universals let us predict that a language with a certain feature will often have another; alignment patterns are a classic testing ground for those predictions.
+
+Alignment refers to the way a language groups the three core arguments of a clause: the sole argument of an intransitive verb, the agent of a transitive verb, and the patient of a transitive verb. In a nominative-accusative system the intransitive subject and the transitive agent share the same marking, called nominative, while the transitive patient receives a distinct accusative marker. In an ergative-absolutive system the intransitive subject and the transitive patient share a single marking, the absolutive, and the transitive agent gets a special ergative marker.
+
+English illustrates the nominative-accusative pattern. In “She-NOM sees him-ACC” the pronoun “she” carries nominative case and “him” carries accusative case; the intransitive “She-NOM sleeps” uses the same nominative form. Spanish works similarly: “Ella-NOM ve a él-ACC” and “Ella-NOM duerme”. The shared nominative case for the two “she” roles is the hallmark of this alignment.
+
+Basque provides a clear ergative-absolutive example. “Gizon-ABS etorri da” means “the man-ABS arrived”, while “Gizon-ERG mutil-ABS ikusi du” means “the man-ERG saw the boy-ABS”. The intransitive subject “gizon” and the transitive patient “mutil” both appear in the absolutive form, whereas the transitive agent “gizon” takes the ergative suffix. The same pattern appears in Dyirbal, an Australian language, where “ŋuma-ABS banaga-nyu” (“father-ABS returned”) contrasts with “ŋuma-ERG yabu-ABS bura-n” (“father-ERG mother-ABS saw”).
+
+Many languages do not stick to a single alignment across the board. Split ergativity occurs when the choice of alignment depends on factors such as tense, aspect, or the person of the arguments. In Hindi, perfective clauses show ergative marking on the agent (“Ram-ERG kitaab-ABS paṛh-ā” “Ram read the book”) while imperfective clauses revert to nominative-accusative (“Ram-NOM kitaab-ACC paṛh-tā hai” “Ram reads the book”). Georgian splits on the basis of verb series, and some Austronesian languages split according to the animacy of the subject.
+
+The split can be morphological, syntactic, or both. Morphological ergativity is visible in case affixes or agreement markers on the verb, as in the Basque and Hindi examples. Syntactic ergativity shows up in processes like relativization or control: in some ergative languages only absolutive arguments can be relativized, while ergative agents cannot. The antipassive construction is a syntactic device that demotes the ergative agent to an absolutive subject and optionally adds the former patient as an oblique, allowing the verb to behave like an intransitive.
+
+Typological surveys reveal strong implicational tendencies. Languages with ergative case marking often also display ergative agreement, and they frequently lack a dedicated passive voice, relying instead on the antipassive. Conversely, languages that are consistently nominative-accusative tend to have robust passive constructions. These correlations echo the sampling methods discussed earlier: when we sample a diverse set of languages, the co-occurrence of ergative morphology and certain syntactic properties emerges as a robust statistical pattern.
+
+Understanding alignment systems equips us to ask why languages organize their core arguments the way they do. The next lesson will turn to another major dimension of cross-linguistic variation: the order of words and the direction in which heads project their phrases, a topic that interacts closely with the alignment choices we have just explored.
+
+## Key ideas
+- Alignment describes how a language groups the sole argument of an intransitive verb with either the agent or the patient of a transitive verb.
+- Nominative-accusative systems mark the intransitive subject and transitive agent alike, while ergative-absolutive systems mark the intransitive subject and transitive patient alike.
+- Split ergativity shows that a single language can use different alignments depending on tense, aspect, person, or other grammatical factors.
+- Morphological ergativity appears in case or agreement forms, whereas syntactic ergativity shows up in constructions such as relativization and the antipassive.
+- Typological data reveal implicational links between ergative marking, agreement patterns, and the presence or absence of passive voice.

@@ -3,9 +3,9 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-## 2026-12-21: Upper-Division flagship cohort (11 subjects, 330 lessons)
+## 2026-12-21: Upper-Division flagship cohort (12 subjects, 360 lessons)
 
-Every lesson in the `m81-upper-division` node of 11 core subjects was read in full, checked for factual,
+Every lesson in the `m81-upper-division` node of 12 core subjects was read in full, checked for factual,
 mathematical, numeric, conceptual, coherence, and text-to-speech accuracy, and then verified by an independent
 skeptical reviewer sub-agent that checked every proposed edit against the source lesson and audited additional
 high-risk lessons for missed defects. Accepted and extra edits were applied deterministically with
@@ -24,7 +24,8 @@ high-risk lessons for missed defects. Accepted and extra edits were applied dete
 | Calculus | 30 | 22 | 0 | 1 | 11 | 33 |
 | Statistics | 30 | 17 | 0 | 0 | 7 | 24 |
 | Artificial Intelligence | 30 | 29 | 0 | 1 | 12 | 41 |
-| **All** | **330** | **297** | **3** | **21** | **114** | **408** |
+| Astronomy | 30 | 45 | 0 | 5 | 16 | 61 |
+| **All** | **360** | **342** | **3** | **26** | **130** | **469** |
 
 `statistics/m81-upper-division/m01-probability-theory-and-distributions/l01-joint-and-conditional-distributions`
 was also expanded from 592 to ~785 words so every lesson meets the minimum spoken length. Full review journals

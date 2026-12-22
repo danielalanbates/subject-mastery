@@ -6,7 +6,7 @@ Where legal realism unmasked the subjective and political choices behind judicia
 
 The primary tool for evaluating these rules is cost-benefit analysis, a systematic approach to estimating the total monetary and social expenses and gains of a proposed legal standard. The field relies on specific definitions of efficiency. Pareto efficiency describes a state where no one can be made better off without making someone else worse off. Because such pure states are rare in law, scholars typically rely on Kaldor-Hicks efficiency, where a legal rule is deemed efficient if the winners gain enough that they could theoretically compensate the losers, even if no actual compensation changes hands.
 
-Economic analysis generally categorizes legal enforcement through three basic rule types. A property rule prohibits non-consensual infringement unless the right holder agrees to a voluntary transfer, protected by injunctions. A liability rule allows infringement without prior consent, provided the actor pays an objectively determined damages fee after the fact. A contract rule governs voluntary exchanges between private parties.
+Economic analysis generally categorizes legal enforcement through three basic rule types. A property rule prohibits non-consensual infringement unless the right holder agrees to a voluntary transfer, protected by injunctions. A liability rule allows infringement without prior consent, provided the actor pays an objectively determined damages fee after the fact. An inalienability rule prohibits transfer of an entitlement altogether—even when both parties consent—as in bans on selling votes or human organs.
 
 Consider how property and liability rules apply to the environment through the polluter-pays principle, or the optimal nuisance rule. If transaction costs are low, the initial legal assignment of a right does not matter as much as you might think. Parties will bargain around the law to place the resource in its highest-valued use. This insight is known as the Coase Theorem. If the factory owner values polluting more than the town values clean water, and bargaining is free, the factory will pay the town for the right to pollute.
 
@@ -21,6 +21,6 @@ As with most areas of law, rules and economic impacts vary significantly dependi
 ## Key ideas
 - Law and economics evaluates legal rules through the lens of microeconomic reasoning, utilizing cost-benefit analysis to measure incentives and efficiency.
 - Pareto efficiency requires that no one can be made better off without making someone else worse off, while Kaldor-Hicks efficiency allows actions where potential gains exceed losses.
-- Legal systems enforce rights through property rules, liability rules, and contract rules, shaping how resources are allocated when transaction costs are high or low.
+- Legal systems protect entitlements through property rules, liability rules, and inalienability rules, shaping how resources are allocated when transaction costs are high or low.
 - Concrete applications of economic analysis span diverse fields, including environmental policy through the polluter-pays principle, antitrust enforcement, and corporate governance.
 - Critics argue that prioritizing wealth maximization often neglects distributive justice, human rights, and non-monetary values.

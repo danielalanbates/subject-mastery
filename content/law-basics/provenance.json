@@ -1085,6 +1085,15 @@
     "law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l01-rise-of-the-administrative-state": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-3.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-3-flash-preview",
@@ -1097,6 +1106,12 @@
     "law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l02-rulemaking-and-public-notice": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1109,6 +1124,15 @@
     "law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l03-agency-adjudication-and-enforcement": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1121,6 +1145,15 @@
     "law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l04-judicial-review-of-agency-action": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1133,6 +1166,15 @@
     "law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l05-nondelegation-and-agency-accountability": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1147,6 +1189,14 @@
     "law-basics/m81-upper-division/m02-evidence/l01-relevance-and-its-limits": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1159,6 +1209,14 @@
     "law-basics/m81-upper-division/m02-evidence/l02-hearsay-rule-explained": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1171,6 +1229,14 @@
     "law-basics/m81-upper-division/m02-evidence/l03-hearsay-exceptions-and-exemptions": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1183,6 +1249,14 @@
     "law-basics/m81-upper-division/m02-evidence/l04-witnesses-credibility-and-privilege": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1195,6 +1269,15 @@
     "law-basics/m81-upper-division/m02-evidence/l05-expert-testimony-and-scientific-proof": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1207,6 +1290,15 @@
     "law-basics/m81-upper-division/m03-civil-procedure-in-depth/l01-pleading-standards-and-motions-to-dismiss": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 5
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1219,6 +1311,15 @@
     "law-basics/m81-upper-division/m03-civil-procedure-in-depth/l02-discovery-tools-and-disputes": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1231,6 +1332,15 @@
     "law-basics/m81-upper-division/m03-civil-procedure-in-depth/l03-summary-judgment-strategy": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1243,6 +1353,12 @@
     "law-basics/m81-upper-division/m03-civil-procedure-in-depth/l04-class-actions-and-joinder": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1255,6 +1371,12 @@
     "law-basics/m81-upper-division/m03-civil-procedure-in-depth/l05-res-judicata-and-appeals": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1267,6 +1389,12 @@
     "law-basics/m81-upper-division/m04-advanced-constitutional-rights/l01-substantive-due-process-and-privacy": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1279,6 +1407,15 @@
     "law-basics/m81-upper-division/m04-advanced-constitutional-rights/l02-fourth-amendment-searches-and-seizures": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1291,6 +1428,14 @@
     "law-basics/m81-upper-division/m04-advanced-constitutional-rights/l03-exclusionary-rule-and-its-exceptions": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1303,6 +1448,12 @@
     "law-basics/m81-upper-division/m04-advanced-constitutional-rights/l04-takings-and-property-protections": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1315,6 +1466,12 @@
     "law-basics/m81-upper-division/m04-advanced-constitutional-rights/l05-free-speech-in-the-digital-age": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1329,6 +1486,12 @@
     "law-basics/m81-upper-division/m05-remedies-and-complex-torts/l01-causation-in-difficult-cases": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1341,6 +1504,15 @@
     "law-basics/m81-upper-division/m05-remedies-and-complex-torts/l02-defamation-and-privacy-torts": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1353,6 +1525,12 @@
     "law-basics/m81-upper-division/m05-remedies-and-complex-torts/l03-economic-torts-and-fraud": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1365,6 +1543,12 @@
     "law-basics/m81-upper-division/m05-remedies-and-complex-torts/l04-mass-torts-and-toxic-harm": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1377,6 +1561,12 @@
     "law-basics/m81-upper-division/m05-remedies-and-complex-torts/l05-punitive-damages-and-tort-reform": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1391,6 +1581,14 @@
     "law-basics/m81-upper-division/m06-jurisprudence-and-legal-theory/l01-natural-law-and-legal-positivism": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1403,6 +1601,12 @@
     "law-basics/m81-upper-division/m06-jurisprudence-and-legal-theory/l02-legal-realism-and-judicial-behavior": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1415,6 +1619,14 @@
     "law-basics/m81-upper-division/m06-jurisprudence-and-legal-theory/l03-law-and-economics": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1427,6 +1639,12 @@
     "law-basics/m81-upper-division/m06-jurisprudence-and-legal-theory/l04-critical-legal-theories": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1439,6 +1657,14 @@
     "law-basics/m81-upper-division/m06-jurisprudence-and-legal-theory/l05-theories-of-punishment-and-justice": {
       "date": "2026-12-19",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",

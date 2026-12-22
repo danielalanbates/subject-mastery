@@ -2,62 +2,60 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-12-15 for v0.11.0. Twenty-five subjects are available, 1,566 pages, every page recorded in Hadley (default). The first sixteen are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and twelve of them in John (legacy). Logic, Political Science, Art History, Rhetoric and Writing and Artificial Intelligence were added after an AI full read of every lesson (docs/EXPERT_REVIEW.md); no human has reviewed them. Every written lesson has a record in its subject's provenance.json._
+_Updated 2026-12-21 for v0.14.0. All 44 entry-level subjects are available (2,703 pages, 14,999 audio minutes / 250.0 hours), every page recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every newly added subject underwent an independent AI strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`); no human has reviewed them. Every written lesson has a record in its subject's provenance.json._
 
-## Planned subjects in progress (2026-12-14)
+## Entry-level catalog complete (2026-12-21)
 
-Planned subjects stay out of the site build until every lesson is written, validated, reviewed and narrated (AGENTS.md). Drafts come from free models and are reviewed by a second one; a subject gets a full strong-model read before it becomes available. Logic and Political Science left this list on 2026-12-14; Art History, Rhetoric and Writing and Artificial Intelligence on 2026-12-15.
-
-Current counts are in the generated table below (`pipeline/status.py --write-doc`). Writer: `write_lessons.py --subject-major` in the local mirror, then `sync_content.py push`.
+All 44 entry-level subjects in `content/catalog.json` are now written, reviewed, verified, narrated with Hadley, and set to `available` for v0.14.0 (2,703 lessons). Upper-division and master's-level content is in active development on branch `content/higher-levels` and stays hidden (`status: planned`) until each subject's level is written, independently verified, and narrated.
 
 <!-- STATUS-TABLE -->
 | Subject | Modules | Lessons written | With audio | Hadley | Trevor | Easton | Harper | John | Audio minutes | Hand-reviewed | Draft models |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Economics | 12 | 61/61 | 61 | 61 | 61 | 61 | 61 | 61 | 355 | 0 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
-| Biology | 12 | 61/61 | 61 | 61 | 61 | 61 | 61 | 61 | 362 | 0 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
-| World History | 12 | 63/63 | 63 | 63 | 63 | 62 | 63 | 63 | 387 | 0 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
-| Biblical Studies & Theology | 12 | 65/65 | 65 | 65 | 65 | 64 | 65 | 65 | 372 | 0 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (7), groq:openai/gpt-oss-120b (3), gemini:gemini-3-flash-preview (1), gemini:gemini-3.5-flash (1) |
-| Mathematics | 18 | 102/102 | 102 | 102 | 102 | 102 | 102 | 66 | 569 | 102 | gemini:gemini-3.5-flash-lite (56), gemini:gemini-3.1-flash-lite (13), gemini:gemini-3-flash-preview (9), gemini:gemini-3.6-flash (8), gemini:gemini-2.5-flash (8), gemini:gemini-3.8-flash (6), gemini:gemini-3.7-flash (2) |
-| Psychology | 12 | 68/68 | 68 | 68 | 68 | 68 | 68 | 68 | 374 | 68 | gemini:gemini-3.1-flash-lite (68) |
-| US History | 12 | 66/66 | 66 | 66 | 66 | 66 | 66 | 66 | 377 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Chemistry | 12 | 63/63 | 63 | 63 | 63 | 63 | 63 | 63 | 336 | 63 | gemini:gemini-3.1-flash-lite (63) |
-| Computer Science | 12 | 60/60 | 60 | 60 | 60 | 60 | 60 | 60 | 314 | 60 | gemini:gemini-3.1-flash-lite (60) |
-| Church History | 12 | 66/66 | 66 | 66 | 66 | 66 | 66 | 66 | 361 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Calculus | 12 | 59/59 | 59 | 59 | 59 | 59 | 59 | 59 | 339 | 59 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
-| Physics | 12 | 58/58 | 58 | 58 | 58 | 58 | 58 | 58 | 322 | 58 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
-| Statistics | 12 | 60/60 | 60 | 60 | 60 | 60 | 60 | 0 | 345 | 60 | gemini:gemini-3.5-flash-lite (26), gemini:gemini-3.1-flash-lite (11), gemini:gemini-3.6-flash (9), gemini:gemini-2.5-flash (7), gemini:gemini-3-flash-preview (5), groq:openai/gpt-oss-120b (2) |
-| Philosophy | 12 | 60/60 | 60 | 60 | 60 | 60 | 60 | 0 | 328 | 60 | gemini:gemini-3.1-flash-lite (50), gemini:gemini-3.5-flash-lite (10) |
-| Astronomy | 12 | 60/60 | 60 | 60 | 60 | 59 | 60 | 0 | 309 | 60 | gemini:gemini-3.5-flash-lite (60) |
-| Anatomy & Physiology | 12 | 60/60 | 60 | 60 | 60 | 60 | 60 | 0 | 351 | 60 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.1-flash-lite (10) |
-| Logic | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 321 | 60 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3-flash-preview (5), gemini:gemini-3.7-flash (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), gemini:gemini-3.6-flash (2), agy:claude-sonnet-5-5-low (1), gemini:gemini-3.5-flash (1) |
-| Artificial Intelligence | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 327 | 60 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
-| Geology | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 326 | 60 | gemini:gemini-2.5-flash (27), gemini:gemini-3.1-flash-lite (22), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.5-flash (3), gemini:gemini-3.8-flash (2), gemini:gemini-3.7-flash (1) |
-| Environmental Science | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 337 | 60 | gemini:gemini-2.5-flash (29), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3.5-flash-lite (13), gemini:gemini-3.7-flash (1) |
-| Medicine Basics | 12 | 59/59 | 59 | 59 | 0 | 0 | 0 | 0 | 332 | 59 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (9) |
-| Nutrition | 12 | 60/60 | 60 | 60 | 0 | 0 | 0 | 0 | 347 | 60 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (25), gemini:gemini-3.5-flash-lite (7) |
-| Public Health | 12 | 60/60 | 7 | 7 | 0 | 0 | 0 | 0 | 39 | 60 | gemini:gemini-2.5-flash (21), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3-flash-preview (10), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.8-flash (1), gemini:gemini-3.5-flash (1), gemini:gemini-3.6-flash (1) |
-| Sociology | 12 | 61/61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 61 | gemini:gemini-3.1-flash-lite (25), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.8-flash (5), gemini:gemini-3.5-flash (4), gemini:gemini-3.6-flash (2), gemini:gemini-3.7-flash (2) |
-| Political Science | 12 | 57/57 | 57 | 57 | 0 | 0 | 0 | 0 | 325 | 57 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (12), gemini:gemini-3.8-flash (1) |
-| Law Basics | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (40), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (3), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (1), groq:openai/gpt-oss-120b (1) |
-| Geography | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (39), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (3) |
-| Linguistics | 12 | 59/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 59 | gemini:gemini-3.1-flash-lite (35), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), groq:openai/gpt-oss-120b (1) |
-| Accounting | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (30), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (9), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
-| Finance | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60 | gemini:gemini-3.1-flash-lite (29), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (10), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), groq:openai/gpt-oss-120b (1) |
-| Business Management | 12 | 61/61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (5) |
-| Ancient Civilizations | 12 | 60/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-2.5-flash (30), gemini:gemini-3.1-flash-lite (26), gemini:gemini-3.5-flash-lite (4) |
-| Ethics | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (13) |
-| Literature | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (11), gemini:gemini-3.5-flash-lite (3) |
-| Art History | 12 | 59/59 | 59 | 59 | 0 | 0 | 0 | 0 | 322 | 59 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (12) |
-| Music Theory | 12 | 39/59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (23), gemini:gemini-3.5-flash-lite (11), gemini:gemini-2.5-flash (5) |
-| Rhetoric & Writing | 12 | 59/59 | 59 | 59 | 0 | 0 | 0 | 0 | 305 | 59 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (7), groq:openai/gpt-oss-120b (2), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (2) |
-| Latin | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (25), gemini:gemini-2.5-flash (7), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5), gemini:gemini-3.5-flash-lite (3) |
-| Koine Greek | 12 | 40/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (21), gemini:gemini-2.5-flash (8), gemini:gemini-3.5-flash-lite (6), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
-| Biblical Hebrew | 12 | 42/62 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (15), gemini:gemini-3.5-flash-lite (10), gemini:gemini-2.5-flash (10), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5), gemini:gemini-3.7-flash (1), gemini:gemini-3.6-flash (1) |
-| Christian Apologetics | 12 | 38/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (14), gemini:gemini-2.5-flash (8), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3.6-flash (5), groq:openai/gpt-oss-120b (1), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (1), agy:claude-sonnet-5-5-low (1) |
-| World Religions | 12 | 35/55 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (16), gemini:gemini-3.5-flash-lite (9), gemini:gemini-2.5-flash (5), gemini:gemini-3.6-flash (3), gemini:gemini-3-flash-preview (2) |
-| Engineering Basics | 12 | 35/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-3.1-flash-lite (15), gemini:gemini-2.5-flash (9), gemini:gemini-3.5-flash-lite (6), gemini:gemini-3-flash-preview (5) |
-| Electronics | 12 | 35/60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | gemini:gemini-2.5-flash (15), gemini:gemini-3.1-flash-lite (15), gemini:gemini-3-flash-preview (5) |
-| **All** | 534 | 2491/2703 | 1573 | 1573 | 1032 | 1029 | 1032 | 756 | 8784 | 1736 | |
+| Economics | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 355 | 0 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
+| Biology | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 362 | 0 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
+| World History | 12 | 63/63 | 63 | 0 | 0 | 0 | 0 | 0 | 387 | 0 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
+| Biblical Studies & Theology | 12 | 65/65 | 65 | 0 | 0 | 0 | 0 | 0 | 372 | 0 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (7), groq:openai/gpt-oss-120b (3), gemini:gemini-3-flash-preview (1), gemini:gemini-3.5-flash (1) |
+| Mathematics | 18 | 102/102 | 102 | 0 | 0 | 0 | 0 | 0 | 569 | 102 | gemini:gemini-3.5-flash-lite (56), gemini:gemini-3.1-flash-lite (13), gemini:gemini-3-flash-preview (9), gemini:gemini-3.6-flash (8), gemini:gemini-2.5-flash (8), gemini:gemini-3.8-flash (6), gemini:gemini-3.7-flash (2) |
+| Psychology | 12 | 68/68 | 68 | 0 | 0 | 0 | 0 | 0 | 374 | 68 | gemini:gemini-3.1-flash-lite (68) |
+| US History | 12 | 66/66 | 66 | 0 | 0 | 0 | 0 | 0 | 377 | 66 | gemini:gemini-3.1-flash-lite (66) |
+| Chemistry | 12 | 63/63 | 63 | 0 | 0 | 0 | 0 | 0 | 336 | 63 | gemini:gemini-3.1-flash-lite (63) |
+| Computer Science | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 314 | 60 | gemini:gemini-3.1-flash-lite (60) |
+| Church History | 12 | 66/66 | 66 | 0 | 0 | 0 | 0 | 0 | 361 | 66 | gemini:gemini-3.1-flash-lite (66) |
+| Calculus | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 339 | 59 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
+| Physics | 12 | 58/58 | 58 | 0 | 0 | 0 | 0 | 0 | 322 | 58 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
+| Statistics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 345 | 60 | gemini:gemini-3.5-flash-lite (26), gemini:gemini-3.1-flash-lite (11), gemini:gemini-3.6-flash (9), gemini:gemini-2.5-flash (7), gemini:gemini-3-flash-preview (5), groq:openai/gpt-oss-120b (2) |
+| Philosophy | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 328 | 60 | gemini:gemini-3.1-flash-lite (50), gemini:gemini-3.5-flash-lite (10) |
+| Astronomy | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 309 | 60 | gemini:gemini-3.5-flash-lite (60) |
+| Anatomy & Physiology | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 351 | 60 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.1-flash-lite (10) |
+| Logic | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 321 | 60 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3-flash-preview (5), gemini:gemini-3.7-flash (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), gemini:gemini-3.6-flash (2), agy:claude-sonnet-5-5-low (1), gemini:gemini-3.5-flash (1) |
+| Artificial Intelligence | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 327 | 60 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
+| Geology | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 326 | 60 | gemini:gemini-2.5-flash (27), gemini:gemini-3.1-flash-lite (22), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.5-flash (3), gemini:gemini-3.8-flash (2), gemini:gemini-3.7-flash (1) |
+| Environmental Science | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 337 | 60 | gemini:gemini-2.5-flash (29), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3.5-flash-lite (13), gemini:gemini-3.7-flash (1) |
+| Medicine Basics | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 332 | 59 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (9) |
+| Nutrition | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 347 | 60 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (25), gemini:gemini-3.5-flash-lite (7) |
+| Public Health | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 352 | 60 | gemini:gemini-2.5-flash (21), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3-flash-preview (10), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.8-flash (1), gemini:gemini-3.5-flash (1), gemini:gemini-3.6-flash (1) |
+| Sociology | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 360 | 61 | gemini:gemini-3.1-flash-lite (25), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.8-flash (5), gemini:gemini-3.5-flash (4), gemini:gemini-3.6-flash (2), gemini:gemini-3.7-flash (2) |
+| Political Science | 12 | 57/57 | 57 | 0 | 0 | 0 | 0 | 0 | 325 | 57 | gemini:gemini-3.1-flash-lite (28), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (12), gemini:gemini-3.8-flash (1) |
+| Law Basics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 332 | 60 | gemini:gemini-3.1-flash-lite (40), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (3), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (1), groq:openai/gpt-oss-120b (1) |
+| Geography | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 329 | 60 | gemini:gemini-3.1-flash-lite (39), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (3) |
+| Linguistics | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 322 | 59 | gemini:gemini-3.1-flash-lite (35), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), groq:openai/gpt-oss-120b (1) |
+| Accounting | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 317 | 60 | gemini:gemini-3.1-flash-lite (30), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (9), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
+| Finance | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 326 | 60 | gemini:gemini-3.1-flash-lite (29), gemini:gemini-2.5-flash (16), gemini:gemini-3.5-flash-lite (10), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), groq:openai/gpt-oss-120b (1) |
+| Business Management | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 344 | 61 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (18), gemini:gemini-3.5-flash-lite (5) |
+| Ancient Civilizations | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 340 | 60 | gemini:gemini-2.5-flash (30), gemini:gemini-3.1-flash-lite (26), gemini:gemini-3.5-flash-lite (4) |
+| Ethics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 316 | 60 | gemini:gemini-2.5-flash (33), gemini:gemini-3.1-flash-lite (27) |
+| Literature | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 316 | 60 | gemini:gemini-2.5-flash (31), gemini:gemini-3.1-flash-lite (26), gemini:gemini-3.5-flash-lite (3) |
+| Art History | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 322 | 59 | gemini:gemini-3.1-flash-lite (26), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (12) |
+| Music Theory | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 297 | 59 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (23), gemini:gemini-3.5-flash-lite (11) |
+| Rhetoric & Writing | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 305 | 59 | gemini:gemini-3.1-flash-lite (27), gemini:gemini-2.5-flash (21), gemini:gemini-3.5-flash-lite (7), groq:openai/gpt-oss-120b (2), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (2) |
+| Latin | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 309 | 60 | gemini:gemini-3.1-flash-lite (36), gemini:gemini-2.5-flash (13), gemini:gemini-3.5-flash-lite (6), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
+| Koine Greek | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 324 | 60 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (9), gemini:gemini-3.5-flash-lite (8), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5) |
+| Biblical Hebrew | 12 | 62/62 | 62 | 0 | 0 | 0 | 0 | 0 | 324 | 62 | gemini:gemini-3.1-flash-lite (33), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (10), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (5), gemini:gemini-3.7-flash (1), gemini:gemini-3.6-flash (1) |
+| Christian Apologetics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 345 | 60 | claude-opus-5-5 (cloud sub-agent) (22), gemini:gemini-3.1-flash-lite (14), gemini:gemini-2.5-flash (8), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3.6-flash (5), groq:openai/gpt-oss-120b (1), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (1), agy:claude-sonnet-5-5-low (1) |
+| World Religions | 12 | 55/55 | 55 | 0 | 0 | 0 | 0 | 0 | 309 | 55 | gemini:gemini-3.1-flash-lite (33), gemini:gemini-3.5-flash-lite (9), gemini:gemini-2.5-flash (5), gemini:gemini-3.6-flash (3), claude-opus-5-5 (cloud sub-agent) (3), gemini:gemini-3-flash-preview (2) |
+| Engineering Basics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 343 | 60 | claude-opus-5-5 (cloud sub-agent) (25), gemini:gemini-3.1-flash-lite (15), gemini:gemini-2.5-flash (9), gemini:gemini-3.5-flash-lite (6), gemini:gemini-3-flash-preview (5) |
+| Electronics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 349 | 60 | claude-opus-5-5 (cloud sub-agent) (25), gemini:gemini-2.5-flash (15), gemini:gemini-3.1-flash-lite (15), gemini:gemini-3-flash-preview (5) |
+| **All** | 534 | 2703/2703 | 2703 | 0 | 0 | 0 | 0 | 0 | 14998 | 2453 | |
 
 Upper-division and master's paths (hidden from the site until complete):
 
@@ -485,32 +483,32 @@ Per module:
 **Public Health**
 
 - `m01-foundations-of-public-health` Foundations of Public Health: 5/5 written, 5 audio, 5 hand-reviewed
-- `m02-epidemiology-fundamentals` Epidemiology Fundamentals: 5/5 written, 2 audio, 5 hand-reviewed
-- `m03-measuring-population-health` Measuring Population Health: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-understanding-causality` Understanding Causality: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-infectious-disease-control` Infectious Disease Control: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-immunization-and-vaccines` Immunization and Vaccines: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-chronic-disease-prevention` Chronic Disease Prevention: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-environmental-health` Environmental Health: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-social-determinants-of-health` Social Determinants of Health: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-health-systems-and-policy` Health Systems and Policy: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-global-health-and-emergencies` Global Health and Emergencies: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-evaluating-public-health` Evaluating Public Health: 5/5 written, 0 audio, 5 hand-reviewed
+- `m02-epidemiology-fundamentals` Epidemiology Fundamentals: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-measuring-population-health` Measuring Population Health: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-understanding-causality` Understanding Causality: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-infectious-disease-control` Infectious Disease Control: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-immunization-and-vaccines` Immunization and Vaccines: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-chronic-disease-prevention` Chronic Disease Prevention: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-environmental-health` Environmental Health: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-social-determinants-of-health` Social Determinants of Health: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-health-systems-and-policy` Health Systems and Policy: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-global-health-and-emergencies` Global Health and Emergencies: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-evaluating-public-health` Evaluating Public Health: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Sociology**
 
-- `m01-sociological-perspective` The Sociological Perspective: 5/5 written, 0 audio, 5 hand-reviewed
-- `m02-sociological-research-methods` Sociological Research Methods: 6/6 written, 0 audio, 6 hand-reviewed
-- `m03-culture-and-society` Culture and Society: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-socialization-and-the-self` Socialization and the Self: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-groups-and-organizations` Groups and Organizations: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-deviance-and-social-control` Deviance and Social Control: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-social-stratification` Social Stratification: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-race-and-ethnicity` Race and Ethnicity: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-gender-and-sexuality` Gender and Sexuality: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-family-and-kinship` Family and Kinship: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-religion-education-and-economy` Religion Education and Economy: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-social-change-and-globalization` Social Change and Globalization: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-sociological-perspective` The Sociological Perspective: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-sociological-research-methods` Sociological Research Methods: 6/6 written, 6 audio, 6 hand-reviewed
+- `m03-culture-and-society` Culture and Society: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-socialization-and-the-self` Socialization and the Self: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-groups-and-organizations` Groups and Organizations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-deviance-and-social-control` Deviance and Social Control: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-social-stratification` Social Stratification: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-race-and-ethnicity` Race and Ethnicity: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-gender-and-sexuality` Gender and Sexuality: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-family-and-kinship` Family and Kinship: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-religion-education-and-economy` Religion Education and Economy: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-social-change-and-globalization` Social Change and Globalization: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Political Science**
 
@@ -529,138 +527,138 @@ Per module:
 
 **Law Basics**
 
-- `m01-foundations-and-sources-of-law` Foundations and Sources of Law: 5/5 written, 0 audio, 5 hand-reviewed
-- `m02-court-system-and-procedure` The Court System and Procedure: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-legal-reasoning-and-interpretation` Legal Reasoning and Interpretation: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-contract-formation` Contract Formation: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-contract-performance-and-remedies` Contract Performance and Remedies: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-law-of-torts` The Law of Torts: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-property-law` Property Law: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-criminal-law-and-process` Criminal Law and Process: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-constitutional-law` Constitutional Law: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-civil-rights-and-equal-protection` Civil Rights and Equal Protection: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-business-and-employment-law` Business and Employment Law: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-capstone-in-legal-thinking` Capstone in Legal Thinking: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-foundations-and-sources-of-law` Foundations and Sources of Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-court-system-and-procedure` The Court System and Procedure: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-legal-reasoning-and-interpretation` Legal Reasoning and Interpretation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-contract-formation` Contract Formation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-contract-performance-and-remedies` Contract Performance and Remedies: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-law-of-torts` The Law of Torts: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-property-law` Property Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-criminal-law-and-process` Criminal Law and Process: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-constitutional-law` Constitutional Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-civil-rights-and-equal-protection` Civil Rights and Equal Protection: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-business-and-employment-law` Business and Employment Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-in-legal-thinking` Capstone in Legal Thinking: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Geography**
 
-- `m01-foundations-of-geography` Foundations of Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m02-maps-and-spatial-data` Maps and Spatial Data: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-earths-physical-systems` Earths Physical Systems: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-landforms-and-landscapes` Landforms and Landscapes: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-biogeography` Biogeography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-population-geography` Population Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-urban-geography` Urban Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-economic-geography` Economic Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-cultural-geography` Cultural Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-political-geography` Political Geography: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-human-environment-interaction` Human Environment Interaction: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-regional-case-study` Regional Case Study: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-foundations-of-geography` Foundations of Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-maps-and-spatial-data` Maps and Spatial Data: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-earths-physical-systems` Earths Physical Systems: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-landforms-and-landscapes` Landforms and Landscapes: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-biogeography` Biogeography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-population-geography` Population Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-urban-geography` Urban Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-economic-geography` Economic Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-cultural-geography` Cultural Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-political-geography` Political Geography: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-human-environment-interaction` Human Environment Interaction: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-regional-case-study` Regional Case Study: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Linguistics**
 
-- `m01-what-language-is` What Language Is: 4/4 written, 0 audio, 4 hand-reviewed
-- `m02-phonetics` Phonetics: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-phonology` Phonology: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-morphology` Morphology: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-syntax-i` Syntax I: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-syntax-ii` Syntax II: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-semantics` Semantics: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-pragmatics` Pragmatics: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-language-acquisition` Language Acquisition: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-language-variation` Language Variation: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-language-change` Language Change: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-capstone` Capstone: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-what-language-is` What Language Is: 4/4 written, 4 audio, 4 hand-reviewed
+- `m02-phonetics` Phonetics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-phonology` Phonology: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-morphology` Morphology: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-syntax-i` Syntax I: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-syntax-ii` Syntax II: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-semantics` Semantics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-pragmatics` Pragmatics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-language-acquisition` Language Acquisition: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-language-variation` Language Variation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-language-change` Language Change: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone` Capstone: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Accounting**
 
-- `m01-foundations-of-accounting` The Foundations of Accounting: 5/5 written, 0 audio, 5 hand-reviewed
-- `m02-recording-business-transactions` Recording Business Transactions: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-adjusting-process` The Adjusting Process: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-income-statement` The Income Statement: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-balance-sheet` The Balance Sheet: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-statement-of-cash-flows` The Statement of Cash Flows: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-inventory-and-cost-management` Inventory and Cost Management: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-receivables-and-payables` Receivables and Payables: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-long-lived-assets` Long Lived Assets: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-financial-statement-analysis` Financial Statement Analysis: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-management-accounting-foundations` Management Accounting Foundations: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-interpreting-the-financial-story` Interpreting the Financial Story: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-foundations-of-accounting` The Foundations of Accounting: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-recording-business-transactions` Recording Business Transactions: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-adjusting-process` The Adjusting Process: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-income-statement` The Income Statement: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-balance-sheet` The Balance Sheet: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-statement-of-cash-flows` The Statement of Cash Flows: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-inventory-and-cost-management` Inventory and Cost Management: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-receivables-and-payables` Receivables and Payables: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-long-lived-assets` Long Lived Assets: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-financial-statement-analysis` Financial Statement Analysis: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-management-accounting-foundations` Management Accounting Foundations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-interpreting-the-financial-story` Interpreting the Financial Story: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Finance**
 
-- `m01-foundations-of-financial-systems` Foundations of Financial Systems: 5/5 written, 0 audio, 5 hand-reviewed
-- `m02-time-value-of-money` Time Value of Money: 5/5 written, 0 audio, 5 hand-reviewed
-- `m03-interest-rates-and-bonds` Interest Rates and Bonds: 5/5 written, 0 audio, 5 hand-reviewed
-- `m04-quantifying-risk-and-return` Quantifying Risk and Return: 5/5 written, 0 audio, 5 hand-reviewed
-- `m05-power-of-diversification` The Power of Diversification: 5/5 written, 0 audio, 5 hand-reviewed
-- `m06-principles-of-equity-valuation` Principles of Equity Valuation: 5/5 written, 0 audio, 5 hand-reviewed
-- `m07-capital-budgeting-decisions` Capital Budgeting Decisions: 5/5 written, 0 audio, 5 hand-reviewed
-- `m08-corporate-capital-structure` Corporate Capital Structure: 5/5 written, 0 audio, 5 hand-reviewed
-- `m09-financial-markets-and-institutions` Financial Markets and Institutions: 5/5 written, 0 audio, 5 hand-reviewed
-- `m10-efficiency-and-behavioral-finance` Efficiency and Behavioral Finance: 5/5 written, 0 audio, 5 hand-reviewed
-- `m11-personal-finance-foundations` Personal Finance Foundations: 5/5 written, 0 audio, 5 hand-reviewed
-- `m12-capstone-financial-thinking` Capstone Financial Thinking: 5/5 written, 0 audio, 5 hand-reviewed
+- `m01-foundations-of-financial-systems` Foundations of Financial Systems: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-time-value-of-money` Time Value of Money: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-interest-rates-and-bonds` Interest Rates and Bonds: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-quantifying-risk-and-return` Quantifying Risk and Return: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-power-of-diversification` The Power of Diversification: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-principles-of-equity-valuation` Principles of Equity Valuation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-capital-budgeting-decisions` Capital Budgeting Decisions: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-corporate-capital-structure` Corporate Capital Structure: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-financial-markets-and-institutions` Financial Markets and Institutions: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-efficiency-and-behavioral-finance` Efficiency and Behavioral Finance: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-personal-finance-foundations` Personal Finance Foundations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-financial-thinking` Capstone Financial Thinking: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Business Management**
 
-- `m01-foundations-of-management` Foundations of Management: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-organizational-structure` Organizational Structure: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-strategic-management` Strategic Management: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-business-models-and-value` Business Models and Value: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-operations-and-process-management` Operations and Process Management: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-marketing-management` Marketing Management: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-human-resource-management` Human Resource Management: 6/6 written, 0 audio, 0 hand-reviewed
-- `m08-leadership-and-team-dynamics` Leadership and Team Dynamics: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-managerial-decision-making` Managerial Decision Making: 5/5 written, 0 audio, 0 hand-reviewed
-- `m10-organizational-culture-and-change` Organizational Culture and Change: 5/5 written, 0 audio, 0 hand-reviewed
-- `m11-ethics-governance-and-responsibility` Ethics Governance and Responsibility: 5/5 written, 0 audio, 0 hand-reviewed
-- `m12-integrated-organizational-management` Integrated Organizational Management: 5/5 written, 0 audio, 0 hand-reviewed
+- `m01-foundations-of-management` Foundations of Management: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-organizational-structure` Organizational Structure: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-strategic-management` Strategic Management: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-business-models-and-value` Business Models and Value: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-operations-and-process-management` Operations and Process Management: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-marketing-management` Marketing Management: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-human-resource-management` Human Resource Management: 6/6 written, 6 audio, 6 hand-reviewed
+- `m08-leadership-and-team-dynamics` Leadership and Team Dynamics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-managerial-decision-making` Managerial Decision Making: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-organizational-culture-and-change` Organizational Culture and Change: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-ethics-governance-and-responsibility` Ethics Governance and Responsibility: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-integrated-organizational-management` Integrated Organizational Management: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Ancient Civilizations**
 
-- `m01-foundations-of-ancient-history` Foundations of Ancient History: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-mesopotamia-and-the-fertile-crescent` Mesopotamia and the Fertile Crescent: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-gift-of-the-nile` The Gift of the Nile: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-indus-valley-civilization` The Indus Valley Civilization: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-early-dynastic-china` Early Dynastic China: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-world-of-the-greek-city-states` The World of the Greek City States: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-persian-empire` The Persian Empire: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-roman-republic` The Roman Republic: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-roman-empire` The Roman Empire: 5/5 written, 0 audio, 0 hand-reviewed
-- `m10-ancient-india-beyond-the-indus` Ancient India Beyond the Indus: 5/5 written, 0 audio, 0 hand-reviewed
-- `m11-civilizations-of-the-ancient-americas` Civilizations of the Ancient Americas: 5/5 written, 0 audio, 0 hand-reviewed
-- `m12-comparative-history-and-legacy` Comparative History and Legacy: 5/5 written, 0 audio, 0 hand-reviewed
+- `m01-foundations-of-ancient-history` Foundations of Ancient History: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-mesopotamia-and-the-fertile-crescent` Mesopotamia and the Fertile Crescent: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-gift-of-the-nile` The Gift of the Nile: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-indus-valley-civilization` The Indus Valley Civilization: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-early-dynastic-china` Early Dynastic China: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-world-of-the-greek-city-states` The World of the Greek City States: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-persian-empire` The Persian Empire: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-roman-republic` The Roman Republic: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-roman-empire` The Roman Empire: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-ancient-india-beyond-the-indus` Ancient India Beyond the Indus: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-civilizations-of-the-ancient-americas` Civilizations of the Ancient Americas: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-comparative-history-and-legacy` Comparative History and Legacy: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Ethics**
 
-- `m01-nature-of-ethics` The Nature of Ethics: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-relativism-and-universalism` Relativism and Universalism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-divine-command-and-natural-law` Divine Command and Natural Law: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-kantian-ethics-and-deontology` Kantian Ethics and Deontology: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-consequentialism-and-utilitarianism` Consequentialism and Utilitarianism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-virtue-ethics` Virtue Ethics: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-contractualism-and-fairness` Contractualism and Fairness: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-applied-ethics-of-life` Applied Ethics of Life: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-animals-and-the-environment` Animals and the Environment: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-justice-and-global-poverty` Justice and Global Poverty: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-ethics-of-emerging-technology` Ethics of Emerging Technology: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-in-moral-reasoning` Capstone in Moral Reasoning: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-nature-of-ethics` The Nature of Ethics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-relativism-and-universalism` Relativism and Universalism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-divine-command-and-natural-law` Divine Command and Natural Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-kantian-ethics-and-deontology` Kantian Ethics and Deontology: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-consequentialism-and-utilitarianism` Consequentialism and Utilitarianism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-virtue-ethics` Virtue Ethics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-contractualism-and-fairness` Contractualism and Fairness: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-applied-ethics-of-life` Applied Ethics of Life: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-animals-and-the-environment` Animals and the Environment: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-justice-and-global-poverty` Justice and Global Poverty: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-ethics-of-emerging-technology` Ethics of Emerging Technology: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-in-moral-reasoning` Capstone in Moral Reasoning: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Literature**
 
-- `m01-foundations-of-literary-analysis` Foundations of Literary Analysis: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-epic-tradition` The Epic Tradition: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-greek-drama-and-performance` Greek Drama and Performance: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-classical-and-medieval-masterworks` Classical and Medieval Masterworks: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-renaissance-drama-and-shakespeare` Renaissance Drama and Shakespeare: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-rise-of-the-novel` The Rise of the Novel: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-romanticism-and-the-self` Romanticism and the Self: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-nineteenth-century-social-novel` The Nineteenth Century Social Novel: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-modernism-and-the-fragmented-mind` Modernism and the Fragmented Mind: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-twentieth-century-world-literature` Twentieth Century World Literature: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-poetry-across-the-ages` Poetry Across the Ages: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-in-literary-theory` Capstone in Literary Theory: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-foundations-of-literary-analysis` Foundations of Literary Analysis: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-epic-tradition` The Epic Tradition: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-greek-drama-and-performance` Greek Drama and Performance: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-classical-and-medieval-masterworks` Classical and Medieval Masterworks: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-renaissance-drama-and-shakespeare` Renaissance Drama and Shakespeare: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-rise-of-the-novel` The Rise of the Novel: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-romanticism-and-the-self` Romanticism and the Self: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-nineteenth-century-social-novel` The Nineteenth Century Social Novel: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-modernism-and-the-fragmented-mind` Modernism and the Fragmented Mind: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-twentieth-century-world-literature` Twentieth Century World Literature: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-poetry-across-the-ages` Poetry Across the Ages: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-in-literary-theory` Capstone in Literary Theory: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Art History**
 
@@ -679,18 +677,18 @@ Per module:
 
 **Music Theory**
 
-- `m01-sound-and-pitch` Sound and Pitch: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-scales-and-keys` Scales and Keys: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-intervals` Intervals: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-rhythm-and-meter` Rhythm and Meter: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-chords` Chords: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-harmony-and-function` Harmony and Function: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-voice-leading` Voice Leading: 4/4 written, 0 audio, 0 hand-reviewed
-- `m08-melody-and-phrase` Melody and Phrase: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-form` Form: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-modes-and-other-systems` Modes and Other Systems: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-twentieth-century-approaches` Twentieth Century Approaches: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone` Capstone: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-sound-and-pitch` Sound and Pitch: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-scales-and-keys` Scales and Keys: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-intervals` Intervals: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-rhythm-and-meter` Rhythm and Meter: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-chords` Chords: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-harmony-and-function` Harmony and Function: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-voice-leading` Voice Leading: 4/4 written, 4 audio, 4 hand-reviewed
+- `m08-melody-and-phrase` Melody and Phrase: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-form` Form: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-modes-and-other-systems` Modes and Other Systems: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-twentieth-century-approaches` Twentieth Century Approaches: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone` Capstone: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Rhetoric & Writing**
 
@@ -709,108 +707,108 @@ Per module:
 
 **Latin**
 
-- `m01-latin-alphabet-and-pronunciation` Latin Alphabet and Pronunciation: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-nouns-cases-and-first-declension` Nouns, Cases, and First Declension: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-second-declension-and-adjective-agreement` Second Declension and Adjective Agreement: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-present-tense-verbs-and-conjugations` Present Tense Verbs and Conjugations: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-third-declension-nouns-and-irregular` Third Declension Nouns and Irregular Patterns: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-imperfect-future-and-perfect-tenses` Imperfect Future and Perfect Tenses: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-pronouns-and-demonstratives` Pronouns and Demonstratives: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-infinitives-indirect-statement` Infinitives Indirect Statement and Subordinate Clauses: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-participles-and-the-ablative-absolute` Participles and the Ablative Absolute: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-subjunctive-mood-clauses-and-conditionals` The Subjunctive Mood Clauses and Conditionals: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-reading-latin-prose-in-original-context` Reading Latin Prose in Original Context: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-latins-legacy-in-english-law-and-church` Latins Legacy in English Law and Church: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-latin-alphabet-and-pronunciation` Latin Alphabet and Pronunciation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-nouns-cases-and-first-declension` Nouns, Cases, and First Declension: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-second-declension-and-adjective-agreement` Second Declension and Adjective Agreement: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-present-tense-verbs-and-conjugations` Present Tense Verbs and Conjugations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-third-declension-nouns-and-irregular` Third Declension Nouns and Irregular Patterns: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-imperfect-future-and-perfect-tenses` Imperfect Future and Perfect Tenses: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-pronouns-and-demonstratives` Pronouns and Demonstratives: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-infinitives-indirect-statement` Infinitives Indirect Statement and Subordinate Clauses: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-participles-and-the-ablative-absolute` Participles and the Ablative Absolute: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-subjunctive-mood-clauses-and-conditionals` The Subjunctive Mood Clauses and Conditionals: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-reading-latin-prose-in-original-context` Reading Latin Prose in Original Context: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-latins-legacy-in-english-law-and-church` Latins Legacy in English Law and Church: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Koine Greek**
 
-- `m01-alphabet-and-pronunciation` The Alphabet and Pronunciation: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-first-and-second-declension-nouns` First and Second Declension Nouns: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-present-and-imperfect-tenses` Present and Imperfect Tenses: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-aorist-and-future-tenses` The Aorist and Future Tenses: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-third-declension-nouns-and-adjectives` Third Declension Nouns and Adjectives: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-pronouns-and-prepositions` Pronouns and Prepositions: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-middle-and-passive-voices` Middle and Passive Voices: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-participles-and-common-constructions` Participles and Common Constructions: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-subjunctive-and-imperative-moods` The Subjunctive and Imperative Moods: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-relative-clauses-and-advanced-syntax` Relative Clauses and Advanced Syntax: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-reading-short-passages-from-john` Reading Short Passages from John: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-impact-and-exegetical-tools` Impact and Exegetical Tools: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-alphabet-and-pronunciation` The Alphabet and Pronunciation: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-first-and-second-declension-nouns` First and Second Declension Nouns: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-present-and-imperfect-tenses` Present and Imperfect Tenses: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-aorist-and-future-tenses` The Aorist and Future Tenses: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-third-declension-nouns-and-adjectives` Third Declension Nouns and Adjectives: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-pronouns-and-prepositions` Pronouns and Prepositions: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-middle-and-passive-voices` Middle and Passive Voices: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-participles-and-common-constructions` Participles and Common Constructions: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-subjunctive-and-imperative-moods` The Subjunctive and Imperative Moods: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-relative-clauses-and-advanced-syntax` Relative Clauses and Advanced Syntax: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-reading-short-passages-from-john` Reading Short Passages from John: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-impact-and-exegetical-tools` Impact and Exegetical Tools: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Biblical Hebrew**
 
-- `m01-consonants-and-transliteration` The Consonants and Transliteration: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-vowels-pointing-and-syllabification` Vowels, Pointing, and Syllabification: 6/6 written, 0 audio, 0 hand-reviewed
-- `m03-nouns-gender-number-and-articles` Nouns, Gender, Number, and Articles: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-adjectives-and-noun-phrases` Adjectives and Noun Phrases: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-qal-stem-perfect-and-imperfect` The Qal Stem Perfect and Imperfect: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-derived-verbal-stems-overview` Derived Verbal Stems Overview: 6/6 written, 0 audio, 0 hand-reviewed
-- `m07-pronouns-and-pronominal-suffixes` Pronouns and Pronominal Suffixes: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-prepositions-and-the-construct-chain` Prepositions and the Construct Chain: 5/5 written, 0 audio, 0 hand-reviewed
-- `m09-waw-consecutive-and-narrative-time` The Waw-Consecutive and Narrative Time: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-clause-types-and-word-order` Clause Types and Word Order: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-reading-genesis-one-in-transliteration` Reading Genesis One in Transliteration: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-grammar-lexicons-and-reference-tools` Grammar, Lexicons, and Reference Tools: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-consonants-and-transliteration` The Consonants and Transliteration: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-vowels-pointing-and-syllabification` Vowels, Pointing, and Syllabification: 6/6 written, 6 audio, 6 hand-reviewed
+- `m03-nouns-gender-number-and-articles` Nouns, Gender, Number, and Articles: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-adjectives-and-noun-phrases` Adjectives and Noun Phrases: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-qal-stem-perfect-and-imperfect` The Qal Stem Perfect and Imperfect: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-derived-verbal-stems-overview` Derived Verbal Stems Overview: 6/6 written, 6 audio, 6 hand-reviewed
+- `m07-pronouns-and-pronominal-suffixes` Pronouns and Pronominal Suffixes: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-prepositions-and-the-construct-chain` Prepositions and the Construct Chain: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-waw-consecutive-and-narrative-time` The Waw-Consecutive and Narrative Time: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-clause-types-and-word-order` Clause Types and Word Order: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-reading-genesis-one-in-transliteration` Reading Genesis One in Transliteration: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-grammar-lexicons-and-reference-tools` Grammar, Lexicons, and Reference Tools: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Christian Apologetics**
 
-- `m01-what-apologetics-is` What Apologetics Is: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-arguments-for-gods-existence` Arguments for God's Existence: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-moral-argument-and-evil` The Moral Argument and Evil: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-reliability-of-the-new-testament` Reliability of the New Testament: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-resurrection-of-jesus` The Resurrection of Jesus: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-miracles-and-natural-law` Miracles and Natural Law: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-science-and-faith` Science and Faith: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-religious-experience-and-pluralism` Religious Experience and Pluralism: 3/5 written, 0 audio, 0 hand-reviewed
-- `m09-christian-ethics-and-public-life` Christian Ethics and Public Life: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-responding-to-objections` Responding to Objections: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-apologetics-in-history` Apologetics in History: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-argument-evaluation-and-charity` Argument Evaluation and Charity: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-what-apologetics-is` What Apologetics Is: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-arguments-for-gods-existence` Arguments for God's Existence: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-moral-argument-and-evil` The Moral Argument and Evil: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-reliability-of-the-new-testament` Reliability of the New Testament: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-resurrection-of-jesus` The Resurrection of Jesus: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-miracles-and-natural-law` Miracles and Natural Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-science-and-faith` Science and Faith: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-religious-experience-and-pluralism` Religious Experience and Pluralism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-christian-ethics-and-public-life` Christian Ethics and Public Life: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-responding-to-objections` Responding to Objections: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-apologetics-in-history` Apologetics in History: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-argument-evaluation-and-charity` Argument Evaluation and Charity: 5/5 written, 5 audio, 5 hand-reviewed
 
 **World Religions**
 
-- `m01-defining-and-studying-religion` Defining and Studying Religion: 4/4 written, 0 audio, 0 hand-reviewed
-- `m02-foundations-of-hinduism` Foundations of Hinduism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-buddhist-core-and-traditions` Buddhist Core and Traditions: 6/6 written, 0 audio, 0 hand-reviewed
-- `m04-sacred-history-and-practices-of-judaism` Sacred History and Practices of Judaism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-core-beliefs-and-history-of-christianity` Core Beliefs and History of Christianity: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-islamic-faith-and-life` Islamic Faith and Life: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-foundations-of-sikhism` Foundations of Sikhism: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-chinese-religious-traditions` Chinese Religious Traditions: 0/4 written, 0 audio, 0 hand-reviewed
-- `m09-indigenous-sacred-traditions` Indigenous Sacred Traditions: 0/4 written, 0 audio, 0 hand-reviewed
-- `m10-secular-worldviews-and-new-religious` Secular Worldviews and New Religious Movements: 0/4 written, 0 audio, 0 hand-reviewed
-- `m11-religion-and-society` Religion and Society: 0/4 written, 0 audio, 0 hand-reviewed
-- `m12-comparative-religion-and-global-dialogue` Comparative Religion and Global Dialogue: 0/4 written, 0 audio, 0 hand-reviewed
+- `m01-defining-and-studying-religion` Defining and Studying Religion: 4/4 written, 4 audio, 4 hand-reviewed
+- `m02-foundations-of-hinduism` Foundations of Hinduism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-buddhist-core-and-traditions` Buddhist Core and Traditions: 6/6 written, 6 audio, 6 hand-reviewed
+- `m04-sacred-history-and-practices-of-judaism` Sacred History and Practices of Judaism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-core-beliefs-and-history-of-christianity` Core Beliefs and History of Christianity: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-islamic-faith-and-life` Islamic Faith and Life: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-foundations-of-sikhism` Foundations of Sikhism: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-chinese-religious-traditions` Chinese Religious Traditions: 4/4 written, 4 audio, 4 hand-reviewed
+- `m09-indigenous-sacred-traditions` Indigenous Sacred Traditions: 4/4 written, 4 audio, 4 hand-reviewed
+- `m10-secular-worldviews-and-new-religious` Secular Worldviews and New Religious Movements: 4/4 written, 4 audio, 4 hand-reviewed
+- `m11-religion-and-society` Religion and Society: 4/4 written, 4 audio, 4 hand-reviewed
+- `m12-comparative-religion-and-global-dialogue` Comparative Religion and Global Dialogue: 4/4 written, 4 audio, 4 hand-reviewed
 
 **Engineering Basics**
 
-- `m01-foundations-of-engineering` Foundations of Engineering: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-units-and-dimensional-analysis` Units and Dimensional Analysis: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-statics-and-force-equilibrium` Statics and Force Equilibrium: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-materials-and-mechanics` Materials and Mechanics: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-beams-and-structural-systems` Beams and Structural Systems: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-fluid-mechanics-foundations` Fluid Mechanics Foundations: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-thermodynamics-and-heat-transfer` Thermodynamics and Heat Transfer: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-dynamics-and-motion` Dynamics and Motion: 0/5 written, 0 audio, 0 hand-reviewed
-- `m09-fundamentals-of-electrical-engineering` Fundamentals of Electrical Engineering: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-engineering-design-process` The Engineering Design Process: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-safety-reliability-and-risk` Safety, Reliability, and Risk: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-system-engineering-capstone` System Engineering Capstone: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-foundations-of-engineering` Foundations of Engineering: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-units-and-dimensional-analysis` Units and Dimensional Analysis: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-statics-and-force-equilibrium` Statics and Force Equilibrium: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-materials-and-mechanics` Materials and Mechanics: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-beams-and-structural-systems` Beams and Structural Systems: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-fluid-mechanics-foundations` Fluid Mechanics Foundations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-thermodynamics-and-heat-transfer` Thermodynamics and Heat Transfer: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-dynamics-and-motion` Dynamics and Motion: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-fundamentals-of-electrical-engineering` Fundamentals of Electrical Engineering: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-engineering-design-process` The Engineering Design Process: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-safety-reliability-and-risk` Safety, Reliability, and Risk: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-system-engineering-capstone` System Engineering Capstone: 5/5 written, 5 audio, 5 hand-reviewed
 
 **Electronics**
 
-- `m01-electric-charge-current-and-voltage` Electric Charge, Current, and Voltage: 5/5 written, 0 audio, 0 hand-reviewed
-- `m02-resistance-and-ohms-law` Resistance and Ohm's Law: 5/5 written, 0 audio, 0 hand-reviewed
-- `m03-kirchhoffs-circuit-laws` Kirchhoff's Circuit Laws: 5/5 written, 0 audio, 0 hand-reviewed
-- `m04-capacitors-and-inductors` Capacitors and Inductors: 5/5 written, 0 audio, 0 hand-reviewed
-- `m05-alternating-current-fundamentals` Alternating Current Fundamentals: 5/5 written, 0 audio, 0 hand-reviewed
-- `m06-semiconductor-diodes` Semiconductor Diodes: 5/5 written, 0 audio, 0 hand-reviewed
-- `m07-transistors-for-switching-and-amplification` Transistors for Switching and Amplification: 5/5 written, 0 audio, 0 hand-reviewed
-- `m08-operational-amplifier-foundations` Operational Amplifier Foundations: 0/5 written, 0 audio, 0 hand-reviewed
-- `m09-digital-electronics-and-logic-gates` Digital Electronics and Logic Gates: 0/5 written, 0 audio, 0 hand-reviewed
-- `m10-sensors-and-signal-processing` Sensors and Signal Processing: 0/5 written, 0 audio, 0 hand-reviewed
-- `m11-power-electronics-and-energy-storage` Power Electronics and Energy Storage: 0/5 written, 0 audio, 0 hand-reviewed
-- `m12-capstone-device-deconstruction` Capstone Device Deconstruction: 0/5 written, 0 audio, 0 hand-reviewed
+- `m01-electric-charge-current-and-voltage` Electric Charge, Current, and Voltage: 5/5 written, 5 audio, 5 hand-reviewed
+- `m02-resistance-and-ohms-law` Resistance and Ohm's Law: 5/5 written, 5 audio, 5 hand-reviewed
+- `m03-kirchhoffs-circuit-laws` Kirchhoff's Circuit Laws: 5/5 written, 5 audio, 5 hand-reviewed
+- `m04-capacitors-and-inductors` Capacitors and Inductors: 5/5 written, 5 audio, 5 hand-reviewed
+- `m05-alternating-current-fundamentals` Alternating Current Fundamentals: 5/5 written, 5 audio, 5 hand-reviewed
+- `m06-semiconductor-diodes` Semiconductor Diodes: 5/5 written, 5 audio, 5 hand-reviewed
+- `m07-transistors-for-switching-and-amplification` Transistors for Switching and Amplification: 5/5 written, 5 audio, 5 hand-reviewed
+- `m08-operational-amplifier-foundations` Operational Amplifier Foundations: 5/5 written, 5 audio, 5 hand-reviewed
+- `m09-digital-electronics-and-logic-gates` Digital Electronics and Logic Gates: 5/5 written, 5 audio, 5 hand-reviewed
+- `m10-sensors-and-signal-processing` Sensors and Signal Processing: 5/5 written, 5 audio, 5 hand-reviewed
+- `m11-power-electronics-and-energy-storage` Power Electronics and Energy Storage: 5/5 written, 5 audio, 5 hand-reviewed
+- `m12-capstone-device-deconstruction` Capstone Device Deconstruction: 5/5 written, 5 audio, 5 hand-reviewed
 <!-- /STATUS-TABLE -->
 
 ## How to resume

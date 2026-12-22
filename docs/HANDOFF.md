@@ -1,4 +1,4 @@
-# Successor handoff: Subject Mastery, 2026-12-16
+# Successor handoff: Subject Mastery, 2026-12-21
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
@@ -10,28 +10,23 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narrati
 
 | Part | State |
 |---|---|
-| Live site | batesai.org/subjectmastery: v0.12.0 (verified 2026-12-16: catalog shows 33 available; a Hadley recording serves audio/mpeg). v0.12.0 adds Public Health (60), Sociology (61), Law Basics (60), Geography (60), Linguistics (59), Accounting (60), Finance (60) and Business Management (61). v0.11.0 added Geology, Environmental Science, Medicine Basics and Nutrition; v0.10.0 added Art History, Rhetoric and Writing, and Artificial Intelligence; v0.9.0 added Logic and Political Science |
-| Catalog | 33 available subjects, 2,047 pages; 11 planned (`content/catalog.json`) |
-| Voices | Hadley on every page. Trevor and Harper on the original 1,032; Easton on 1,029; John on 756 |
-| v0.13 candidates | Ancient Civilizations, Ethics, Literature, Music Theory, Latin: strong read redone in the cloud on 2026-12-18 and merged from branch `release/v0.13.0-cloud` (`docs/EXPERT_REVIEW.md`, 162 edits). The Mac's 2026-12-17 corrections and recordings were never committed and are superseded. Hadley narration is being redone in the cloud (docs/CLOUD.md); catalog statuses stay `planned` until the recordings are uploaded and the release is cut |
-| Next six | Koine Greek, Biblical Hebrew, World Religions, Christian Apologetics, Engineering Basics, Electronics: all lessons written and strong-read (reviewer + independent verifier, see EXPERT_REVIEW 2026-12-18 to 2026-12-21) on branch `content/next-six-cloud`. Koine Greek has subject respellings for the voice (docs/VOICE.md). Narration with Hadley runs in the cloud workspace after the five v0.13.0 subjects; audio upload and the release wait on the workspace network allowing api.cloudflare.com (and cdn.playwright.dev for browser tests). Target release: v0.14.0 = 44 subjects |
-| Still being written | Christian Apologetics, Engineering Basics, Electronics (planned) |
-| Higher levels | Upper-division outlines exist for all 44 subjects; master's outlines are being written. Hidden (`status: planned`) |
-| Writers | Stopped. The last run finished 2026-12-15 10:45 (563 written, 1,108 skipped, 0 failed). Nothing is running as of 2026-12-16 |
+| Live site | `batesai.org/subjectmastery`: v0.14.0 — **all 44/44 entry-level subjects available** (2,703 lessons, 250.0 recorded hours). Adds Ancient Civilizations (60), Ethics (60), Literature (60), Music Theory (59), Latin (60), Koine Greek (60), Biblical Hebrew (62), World Religions (55), Christian Apologetics (60), Engineering Basics (60), and Electronics (60), plus a player voice-swap stuck-muted race fix and dual-origin Cloudflare audio fallback (`subjectmastery-audio` + `subjectmastery-audio-2`). |
+| Catalog | 44 available entry-level subjects, 0 planned (`content/catalog.json`). All 44 upper-division (`m81-upper-division`) and master's-level (`m91-masters-level`) nodes remain `planned` until each subject's level is written, verified, and narrated. |
+| Voices | Hadley on all 2,703 pages. Trevor and Harper on the original 1,032; Easton on 1,029; John on 756. New Hadley recordings (656 MP3s for v0.14.0) live on `subjectmastery-audio-2.pages.dev` and are served seamlessly through `batesai.org/subjectmastery/audio/...` via `functions/subjectmastery/audio/[[path]].js`. |
+| Higher levels | Active on branch `content/higher-levels` (worktree on external drive). Upper-division lessons are drafted, independently expert-reviewed + skeptically verified, and applied via `tools/apply_review.py` (`docs/EXPERT_REVIEW.md`). Target release `v0.15.0` publishes the first verified, Hadley-narrated upper-division flagship wave. |
+| Build & tooling | `pipeline/build.py --live-data <website/public/subjectmastery/data>` preserves existing published multi-voice metadata without needing all legacy voice masters unpacked on local disk. `pipeline/tts.py` honors `SM_MIN_FREE_GB` (default 9 GB). `tools/deploy_audio.sh` honors `SM_AUDIO_PROJECT` and `SM_AUDIO_ORIGINS`. |
 
 ## Do next, in order
 
-1. **Latin:** retry the failed page: `python3 -B pipeline/tts.py --voice hadley latin --retry-failed` (or `--only` with that lesson). Then check the audio gate passes for all 60 lessons.
-2. **Koine Greek, Biblical Hebrew, World Religions:** after a strong-model full read is recorded in `docs/EXPERT_REVIEW.md`, narrate each with Hadley: `python3 -B pipeline/tts.py --voice hadley <subject>` (about 35 minutes each; one at a time).
-3. **For each fully written planned subject** (one at a time):
-   1. A strong model or a person reads every lesson and fixes it (`docs/EXPERT_REVIEW.md`; `expert_review.py` alone is not enough).
-   2. Narrate with Hadley: `python3 -B pipeline/tts.py --voice hadley <subject>`.
-   3. Set its catalog status to `available` and publish (below).
-4. **Keep the writers going:** `python3 -B pipeline/write_lessons.py <planned ids> --subject-major --wait-hours 72`
-   (env `SM_BUILD`, `SM_CONTENT_DIR=$SM_BUILD/work-content`). Resumable.
-5. **Higher levels:** once entry level is complete, the writer moves on to upper-division, then master's.
-6. **Voices for the new subjects** (Trevor, Harper) when the Mac is free; mind the audio ceiling in `docs/CONTENT_PATHWAYS.md`.
-7. **Depth pass** on the first 16 subjects.
+1. **Upper-Division wave (`v0.15.0`+):**
+   1. Rebase `content/higher-levels` onto `main` (`v0.14.0`).
+   2. Narrate each independently verified upper-division subject with Hadley (`--modules 13`, or `--modules 19` for `mathematics`).
+   3. Flip ONLY verified and narrated `m81-upper-division` nodes to `available`, build with `--live-data`, upload to `subjectmastery-audio-2`, test Cloudflare preview, deploy via `danielalanbates/website` PR, and tag `v0.15.0`.
+2. **Continue Upper-Division & Master's drafting + independent verification:**
+   - Keep free-tier `pipeline/write_lessons.py --subject-major` drafting remaining upper-division and master's lessons.
+   - Verify each completed subject with a primary read + independent skeptical verifier + `tools/apply_review.py`, recording every pass in `docs/EXPERT_REVIEW.md`.
+3. **Additional voices** (Trevor, Harper) for newer subjects when the Mac is free, staying within Cloudflare Pages asset/size ceilings (`docs/CONTENT_PATHWAYS.md`).
+4. **Depth pass** on the first 16 entry-level subjects and eventual human listening review.
 
 ## Publish
 

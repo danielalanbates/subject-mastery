@@ -21,7 +21,7 @@ You will also meet the aorist participle in the genitive absolute construction. 
 When you see an aorist active participle, ask two questions: what noun does it modify, and does its action logically precede the main verb? The answer will guide your translation and interpretation. Sometimes the participle expresses cause, sometimes condition, sometimes concession. The context decides. In the next lesson we will examine how participles function as adverbial and temporal modifiers, expanding the ways they shape the flow of a Greek sentence.
 
 ## Key ideas
-- The aorist active participle is a verbal adjective formed from the aorist stem; first aorist forms are lusas, lusasa, and lusan, while second aorist forms such as labon, labousa, and labon use the endings of the present participle.
+- The aorist active participle is a verbal adjective built on the aorist stem: first aorist forms take masculine lusas, feminine lusasa, and neuter lusan, while second aorist forms such as masculine labon, feminine labousa, and neuter labon borrow the endings of the present participle.
 - Its perfective aspect presents the action as a completed whole rather than an ongoing process.
 - In most contexts the participle describes an action that occurs before the action of the main verb.
 - The participle agrees in gender, number, and case with the noun it modifies, with third declension endings in the masculine and neuter and first declension endings in the feminine.

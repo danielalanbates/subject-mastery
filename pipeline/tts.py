@@ -53,7 +53,7 @@ LOGS = os.environ.get("SM_LOGS_DIR") or LOGS   # keeps a side render's log out o
 LENGTH_SCALE = 1.15   # Piper John's pace, part of his v1 freshness hash; other voices set pace in voices.json
 SENTENCE_SILENCE = 0.30
 PAUSE_TITLE, PAUSE_PARA, PAUSE_KEY_HEAD, PAUSE_BULLET, PAUSE_END = 1.0, 0.65, 0.6, 0.55, 1.0
-MIN_FREE_GB = 9.0
+MIN_FREE_GB = float(os.environ.get("SM_MIN_FREE_GB", "9.0"))
 # A courtesy for a shared machine: while a process matching this pgrep -f pattern runs (a game, a
 # video export), the render waits and checks again every minute. Empty = never wait.
 YIELD_TO = os.environ.get("SM_YIELD_TO", "")

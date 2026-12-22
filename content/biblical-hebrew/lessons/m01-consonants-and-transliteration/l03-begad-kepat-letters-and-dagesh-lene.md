@@ -15,7 +15,7 @@ Why did ancient speakers make this distinction? Linguists tell us this is a natu
 As you practice reading transliterated Hebrew, you will quickly learn to spot when a BeGaD KePaT letter requires its hard stop sound and when it takes its soft fricative sound. Generally speaking, a dagesh lene appears when the consonant begins a word, or when it comes right after a consonant that has no vowel of its own, that is, after a silent shewa. There are exceptions at the start of a word that follows a closely linked word ending in a vowel. When the letter comes right after a vowel, the soft pronunciation naturally takes over. Mastering this balance brings your pronunciation out of a flat mechanical reading and into the flowing, musical rhythm of ancient speech.
 
 ## Key ideas
-- The BeGaD KePaT mnemonic covers six specific Hebrew consonants: Beth, Gimel, Daleth, Kaph, Pe, and Taw.
+- The Begad-Kepat mnemonic covers six specific Hebrew consonants—Beth, Gimel, Daleth, Kaph, Pe, and Taw—that alternate between hard stop sounds and softer fricative sounds depending on whether a dot appears inside the letter.
 - A dagesh lene is a dot placed inside one of these six letters to indicate its hard, stop pronunciation.
-- When a dagesh lene is absent from a BeGaD KePaT letter, it shifts to a soft, breathy fricative sound.
+- When the soft dagesh dot is absent from one of these six consonants, its pronunciation shifts from a hard stop to a soft, breathy fricative sound.
 - This phonetic shift, known as spirantization, helps create the natural, flowing rhythm of traditional Hebrew reading.

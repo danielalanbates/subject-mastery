@@ -20,6 +20,6 @@ Now that we have established the skeletal nature of the triliteral root and the 
 
 ## Key ideas
 - Most Hebrew verbs are constructed from a core root consisting of three consonants that carry the primary semantic meaning.
-- Verbal stems function as templates or frameworks that organize these roots into seven primary patterns, including the Qal, Niphal, Piel, Pual, Hiphil, Hophal, and Hitpael.
+- Verbal stems function as templates or frameworks that organize these three-consonant roots into seven primary patterns: the simple active Qal, passive Niphal, intensive active Piel, intensive passive Pual, causative active Hiphil, causative passive Hophal, and reflexive Hitpael.
 - The Qal stem is the most basic and common verbal pattern, representing the simple active voice of a root.
 - By identifying the three-consonant root, learners can deduce the meaning of unfamiliar words and understand the relationship between different verbal forms.

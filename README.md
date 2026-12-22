@@ -5,7 +5,7 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.12.0** (adds Public Health, Sociology, Law Basics, Geography, Linguistics, Accounting, Finance and Business Management)**:** 2,047 available lessons in 33 subjects, every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, and all but 3 of their pages in Easton. The seventeen newest subjects have Hadley only for now; a page without your chosen voice plays in Hadley, with a note. Mathematics now runs to eighteen modules, adding sets and relations, counting, graph theory, number theory and cryptography, logic, and induction. Account settings let you choose subjects to play one after another in your own order, and playback speed goes up to 3x. The autoplay settings now sit on the Study Plan tab, a Settings tab in the header links to them, and the profile banner is gone. Any page can be heard in a different voice; the choice is remembered.
+**Version 0.14.0:** 2,703 available lessons across all 44 entry-level college subjects (250 recorded hours), every one recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
@@ -38,10 +38,21 @@ Learn a subject by listening or reading. Skip what you already know, resume wher
 | Finance | 60 | 5.5 |
 | Business Management | 61 | 5.8 |
 | US History | 66 | 6.4 |
+| Ancient Civilizations | 60 | 5.7 |
 | Philosophy | 60 | 5.5 |
+| Ethics | 60 | 5.3 |
+| Literature | 60 | 5.3 |
 | Art History | 59 | 5.4 |
+| Music Theory | 59 | 4.9 |
 | Rhetoric & Writing | 59 | 5.1 |
+| Latin | 60 | 5.1 |
+| Koine Greek | 60 | 5.4 |
+| Biblical Hebrew | 62 | 5.4 |
 | Church History | 66 | 6.0 |
+| Christian Apologetics | 60 | 5.8 |
+| World Religions | 55 | 5.2 |
+| Engineering Basics | 60 | 5.7 |
+| Electronics | 60 | 5.9 |
 
 Lessons are original AI-assisted texts with review provenance. Further expert corrections are welcome. See [content status](docs/CONTENT_STATUS.md), [expert review](docs/EXPERT_REVIEW.md) and [Mathematics review](docs/MATH_REVIEW.md).
 
@@ -121,7 +132,7 @@ GitHub is the permanent home of the source, and a copy is kept in Daniel's Googl
 
 ## Next development paths
 
-- Finish recording Hadley and Trevor across the library, then publish Statistics, Philosophy, Astronomy and Anatomy & Physiology (see docs/HANDOFF.md).
+- Publish upper-division and master's-level paths while preserving published lesson IDs, and record additional voices across the full library (see docs/HANDOFF.md).
 - Have a person listen to the new voices; the choice so far rests on measurements (docs/VOICE.md).
 - Add quick knowledge checks and spaced repetition to distinguish completion from retained understanding.
 - Expand the catalog into deeper college and advanced paths, preserving published lesson IDs.

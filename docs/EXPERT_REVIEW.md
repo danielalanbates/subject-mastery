@@ -3,6 +3,34 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
+## 2026-12-21: Upper-Division flagship cohort (11 subjects, 330 lessons)
+
+Every lesson in the `m81-upper-division` node of 11 core subjects was read in full, checked for factual,
+mathematical, numeric, conceptual, coherence, and text-to-speech accuracy, and then verified by an independent
+skeptical reviewer sub-agent that checked every proposed edit against the source lesson and audited additional
+high-risk lessons for missed defects. Accepted and extra edits were applied deterministically with
+`tools/apply_review.py` and recorded under `expert_review` in each subject's `provenance.json`.
+
+| Subject (Upper-Division) | Lessons | Proposed | Rejected | Corrected by verifier | Extra found by verifier | Applied |
+|---|---:|---:|---:|---:|---:|---:|
+| Economics | 30 | 27 | 0 | 2 | 11 | 38 |
+| Biology | 30 | 29 | 1 | 4 | 11 | 39 |
+| Mathematics | 30 | 23 | 0 | 3 | 15 | 38 |
+| Computer Science | 30 | 24 | 0 | 3 | 11 | 35 |
+| Physics | 30 | 38 | 2 | 2 | 10 | 46 |
+| Chemistry | 30 | 43 | 0 | 1 | 9 | 52 |
+| World History | 30 | 18 | 0 | 2 | 9 | 27 |
+| Psychology | 30 | 27 | 0 | 2 | 8 | 35 |
+| Calculus | 30 | 22 | 0 | 1 | 11 | 33 |
+| Statistics | 30 | 17 | 0 | 0 | 7 | 24 |
+| Artificial Intelligence | 30 | 29 | 0 | 1 | 12 | 41 |
+| **All** | **330** | **297** | **3** | **21** | **114** | **408** |
+
+`statistics/m81-upper-division/m01-probability-theory-and-distributions/l01-joint-and-conditional-distributions`
+was also expanded from 592 to ~785 words so every lesson meets the minimum spoken length. Full review journals
+are stored in the build logs (`review-<subject>-ud.jsonl`). Unreviewed `m81-upper-division` nodes and all
+`m91-masters-level` nodes remain `"planned"` until they pass the same independent read and narration pipeline.
+
 ## 2026-12-18 to 2026-12-21: the last six subjects, written out and strong-read in the cloud
 
 Missing lessons were written first by Claude sub-agents (World Religions 3, Christian Apologetics 22,

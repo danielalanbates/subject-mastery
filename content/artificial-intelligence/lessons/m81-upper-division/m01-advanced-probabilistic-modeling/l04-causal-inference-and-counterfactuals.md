@@ -14,7 +14,7 @@ Answering a counterfactual question requires a three-step process called abducti
 
 Consider an automated system evaluating loan applications. A purely predictive machine learning model trained on historical data might learn that zip code correlates with repayment rates. If the system denies a loan based on that correlation, it is acting on passive association, which often bakes historical discrimination into the algorithm. A structural causal model forces the system to ask whether zip code is a true causal mechanism of default, or merely a proxy for unobserved economic variables. By mapping the true causal pathways, automated decision systems can avoid punishing individuals for mere correlations.
 
-As we push these frameworks further into complex domains, we will need to evaluate how to gather and refine data when direct interventions are expensive or impossible. Next, we will examine how monte carlo sampling methods allow us to approximate complex probabilities and evaluate these intricate causal models under deep uncertainty.
+As we push these frameworks further into complex domains, we will need to evaluate how to gather and refine data when direct interventions are expensive or impossible. Next, we will examine how Monte Carlo sampling methods allow us to approximate complex probabilities and evaluate these intricate causal models under deep uncertainty.
 
 ## Key ideas
 - Structural causal models use directed acyclic graphs and functional equations to distinguish between mere statistical correlation and true causal mechanisms.

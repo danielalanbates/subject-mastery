@@ -17,6 +17,6 @@ As software systems grow more deeply intertwined with physical infrastructure an
 ## Key ideas
 - Automated program verification uses algorithmic model checking to systematically traverse a system state space and prove whether it satisfies formal specifications.
 - Core explicit-state algorithms rely on depth-first search for reachability analysis and fixpoint computations for evaluating temporal logic properties.
-- An invariant violation occurs when an exhaustive search discovers a reachable system state that breaks a mandated safety or liveness property.
+- An invariant violation occurs when an exhaustive search discovers a reachable system state that breaks a mandated safety property.
 - The state explosion problem limits naive verification because state spaces grow exponentially with the number of system variables.
 - Symbolic model checking and bounded techniques bypass explicit enumeration by manipulating entire sets of states using compact logical formulas and satisfiability solvers.

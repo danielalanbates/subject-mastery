@@ -1229,6 +1229,12 @@
     "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l01-evolution-of-american-historiography": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1241,6 +1247,12 @@
     "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l02-primary-sources-and-archival-evidence": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -1255,6 +1267,12 @@
     "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l03-consensus-school-and-its-critics": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1267,6 +1285,14 @@
     "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l04-oral-history-and-marginalized-voices": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1279,6 +1305,12 @@
     "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l05-digital-history-and-quantitative-analysis": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -1293,6 +1325,15 @@
     "us-history/m81-upper-division/m02-power-and-law-in-early-america/l01-legal-origins-of-racial-slavery": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1305,6 +1346,14 @@
     "us-history/m81-upper-division/m02-power-and-law-in-early-america/l02-indigenous-sovereignty-and-colonial-law": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -1319,6 +1368,14 @@
     "us-history/m81-upper-division/m02-power-and-law-in-early-america/l03-gender-and-the-law-of-coverture": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [
         "gemini:gemini-3-flash-preview"
       ],
@@ -1333,6 +1390,12 @@
     "us-history/m81-upper-division/m02-power-and-law-in-early-america/l04-federalist-papers-and-constitutional-intent": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-3.7-flash",
@@ -1345,6 +1408,14 @@
     "us-history/m81-upper-division/m02-power-and-law-in-early-america/l05-marshall-court-and-federal-supremacy": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1357,6 +1428,14 @@
     "us-history/m81-upper-division/m03-transformation-of-the-state/l01-bureau-of-indian-affairs": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1369,6 +1448,12 @@
     "us-history/m81-upper-division/m03-transformation-of-the-state/l02-civil-war-as-constitutional-crisis": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-3.6-flash",
@@ -1381,6 +1466,12 @@
     "us-history/m81-upper-division/m03-transformation-of-the-state/l03-reconstruction-and-the-fourteenth-amendment": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1393,6 +1484,14 @@
     "us-history/m81-upper-division/m03-transformation-of-the-state/l04-rise-of-the-administrative-state": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1405,6 +1504,16 @@
     "us-history/m81-upper-division/m03-transformation-of-the-state/l05-new-deal-and-judicial-review": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 6
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1417,6 +1526,16 @@
     "us-history/m81-upper-division/m04-social-movements-and-legal-change/l01-long-civil-rights-movement": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1429,6 +1548,14 @@
     "us-history/m81-upper-division/m04-social-movements-and-legal-change/l02-labor-law-and-collective-bargaining": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1441,6 +1568,16 @@
     "us-history/m81-upper-division/m04-social-movements-and-legal-change/l03-legal-fight-for-womens-equality": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 6
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1453,6 +1590,15 @@
     "us-history/m81-upper-division/m04-social-movements-and-legal-change/l04-warren-court-and-individual-rights": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1465,6 +1611,14 @@
     "us-history/m81-upper-division/m04-social-movements-and-legal-change/l05-environmental-law-and-federal-regulation": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1477,6 +1631,12 @@
     "us-history/m81-upper-division/m05-america-in-a-global-context/l01-monroe-doctrine-in-practice": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1489,6 +1649,14 @@
     "us-history/m81-upper-division/m05-america-in-a-global-context/l02-spanish-american-war-historiography": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1501,6 +1669,15 @@
     "us-history/m81-upper-division/m05-america-in-a-global-context/l03-wilsonianism-and-the-league-of-nations": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 5
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1513,6 +1690,15 @@
     "us-history/m81-upper-division/m05-america-in-a-global-context/l04-global-cold-war-strategy": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1527,6 +1713,14 @@
     "us-history/m81-upper-division/m05-america-in-a-global-context/l05-united-states-and-human-rights": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1539,6 +1733,12 @@
     "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l01-great-migration-and-urban-change": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1551,6 +1751,12 @@
     "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l02-redlining-and-the-architecture": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1563,6 +1769,14 @@
     "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l03-rise-of-the-sunbelt": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1575,6 +1789,14 @@
     "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l04-mass-media-and-national-culture": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1587,6 +1809,12 @@
     "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l05-politics-of-identity-and-culture": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",

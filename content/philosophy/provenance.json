@@ -1120,6 +1120,12 @@
     "philosophy/m81-upper-division/m01-social-epistemology-and-evidence/l01-testimony-and-social-trust": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1132,6 +1138,16 @@
     "philosophy/m81-upper-division/m01-social-epistemology-and-evidence/l02-epistemic-injustice-and-credibility": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1144,6 +1160,14 @@
     "philosophy/m81-upper-division/m01-social-epistemology-and-evidence/l03-problem-of-peer-disagreement": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1156,6 +1180,15 @@
     "philosophy/m81-upper-division/m01-social-epistemology-and-evidence/l04-bayesianism-and-probabilistic-reasoning": {
       "date": "2026-12-21",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1168,6 +1201,15 @@
     "philosophy/m81-upper-division/m01-social-epistemology-and-evidence/l05-virtue-epistemology-and-intellectual": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1180,6 +1222,15 @@
     "philosophy/m81-upper-division/m02-modality-and-metaphysical-structure/l01-modal-realism-and-possible-worlds": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 5
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1192,6 +1243,15 @@
     "philosophy/m81-upper-division/m02-modality-and-metaphysical-structure/l02-essentialism-and-necessary-properties": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1204,6 +1264,16 @@
     "philosophy/m81-upper-division/m02-modality-and-metaphysical-structure/l03-grounding-and-metaphysical-dependence": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 7
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1216,6 +1286,14 @@
     "philosophy/m81-upper-division/m02-modality-and-metaphysical-structure/l04-realism-and-nominalism-about-universals": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1228,6 +1306,16 @@
     "philosophy/m81-upper-division/m02-modality-and-metaphysical-structure/l05-endurantism-and-perdurantism": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1240,6 +1328,14 @@
     "philosophy/m81-upper-division/m03-metaethics-and-moral-psychology/l01-open-question-and-non-naturalism": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1252,6 +1348,15 @@
     "philosophy/m81-upper-division/m03-metaethics-and-moral-psychology/l02-emotivism-and-moral-expressivism": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1264,6 +1369,15 @@
     "philosophy/m81-upper-division/m03-metaethics-and-moral-psychology/l03-moral-error-theory-and-fictionalism": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1276,6 +1390,14 @@
     "philosophy/m81-upper-division/m03-metaethics-and-moral-psychology/l04-internalism-and-the-motivating-state": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1288,6 +1410,14 @@
     "philosophy/m81-upper-division/m03-metaethics-and-moral-psychology/l05-moral-luck-and-agency": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1300,6 +1430,17 @@
     "philosophy/m81-upper-division/m04-philosophy-of-language/l01-reference-and-rigid-designators": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "contract",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 5
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1312,6 +1453,15 @@
     "philosophy/m81-upper-division/m04-philosophy-of-language/l02-speech-acts-and-performative-utterances": {
       "date": "2026-12-21",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1324,6 +1474,14 @@
     "philosophy/m81-upper-division/m04-philosophy-of-language/l03-private-language-and-rule-following": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1338,6 +1496,14 @@
     "philosophy/m81-upper-division/m04-philosophy-of-language/l04-grice-and-conversational-implicature": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1350,6 +1516,12 @@
     "philosophy/m81-upper-division/m04-philosophy-of-language/l05-holism-and-the-indeterminacy-of-translation": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1362,6 +1534,14 @@
     "philosophy/m81-upper-division/m05-advanced-political-philosophy/l01-justice-as-fairness-and-its-critics": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "speech"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1374,6 +1554,14 @@
     "philosophy/m81-upper-division/m05-advanced-political-philosophy/l02-entitlement-theory-of-justice": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1386,6 +1574,17 @@
     "philosophy/m81-upper-division/m05-advanced-political-philosophy/l03-capabilities-approach-to-well-being": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "contract",
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1398,6 +1597,14 @@
     "philosophy/m81-upper-division/m05-advanced-political-philosophy/l04-critical-theory-and-communicative": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1410,6 +1617,14 @@
     "philosophy/m81-upper-division/m05-advanced-political-philosophy/l05-feminist-epistemology-and-standpoint-theory": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
       ],
@@ -1424,6 +1639,14 @@
     "philosophy/m81-upper-division/m06-philosophy-of-science-and-biology/l01-underdetermination-and-theory-choice": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1436,6 +1659,16 @@
     "philosophy/m81-upper-division/m06-philosophy-of-science-and-biology/l02-structural-realism-and-scientific-change": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1448,6 +1681,15 @@
     "philosophy/m81-upper-division/m06-philosophy-of-science-and-biology/l03-units-of-selection": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1460,6 +1702,15 @@
     "philosophy/m81-upper-division/m06-philosophy-of-science-and-biology/l04-biological-function-and-teleology": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1472,6 +1723,15 @@
     "philosophy/m81-upper-division/m06-philosophy-of-science-and-biology/l05-species-problem-and-classification": {
       "date": "2026-12-21",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",

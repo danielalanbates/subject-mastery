@@ -1094,6 +1094,12 @@
     "logic/m81-upper-division/m01-advanced-predicate-logic/l01-identity-and-definite-descriptions": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1106,6 +1112,15 @@
     "logic/m81-upper-division/m01-advanced-predicate-logic/l02-function-symbols-in-logic": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "contract",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1118,6 +1133,12 @@
     "logic/m81-upper-division/m01-advanced-predicate-logic/l03-advanced-quantifier-scope-ambiguity": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1130,6 +1151,14 @@
     "logic/m81-upper-division/m01-advanced-predicate-logic/l04-translating-relative-clauses-and-anaphora": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1142,6 +1171,14 @@
     "logic/m81-upper-division/m01-advanced-predicate-logic/l05-monadic-versus-polyadic-logic-limits": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1154,6 +1191,12 @@
     "logic/m81-upper-division/m02-metatheory-and-advanced-derivations/l01-mathematical-induction-in-proofs": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1166,6 +1209,12 @@
     "logic/m81-upper-division/m02-metatheory-and-advanced-derivations/l02-syntax-versus-semantics-in-depth": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1178,6 +1227,12 @@
     "logic/m81-upper-division/m02-metatheory-and-advanced-derivations/l03-soundness-proofs-for-propositional-logic": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1190,6 +1245,14 @@
     "logic/m81-upper-division/m02-metatheory-and-advanced-derivations/l04-completeness-proofs-via-hintikka-sets": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1202,6 +1265,15 @@
     "logic/m81-upper-division/m02-metatheory-and-advanced-derivations/l05-metatheory-of-predicate-logic": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 5
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1214,6 +1286,12 @@
     "logic/m81-upper-division/m03-modal-and-deontic-logics/l01-introduction-to-possible-worlds": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1226,6 +1304,15 @@
     "logic/m81-upper-division/m03-modal-and-deontic-logics/l02-axiom-systems-t-s-four-and-s-five": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1238,6 +1325,14 @@
     "logic/m81-upper-division/m03-modal-and-deontic-logics/l03-deontic-logic-and-moral-obligations": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1250,6 +1345,14 @@
     "logic/m81-upper-division/m03-modal-and-deontic-logics/l04-tense-logic-and-temporal-flow": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1262,6 +1365,12 @@
     "logic/m81-upper-division/m03-modal-and-deontic-logics/l05-epistemic-logic-and-knowledge": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1274,6 +1383,12 @@
     "logic/m81-upper-division/m04-alternative-and-non-classical-logics/l01-many-valued-logics-and-fuzzy-truth": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1286,6 +1401,15 @@
     "logic/m81-upper-division/m04-alternative-and-non-classical-logics/l02-intuitionistic-logic-and-constructivism": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1298,6 +1422,14 @@
     "logic/m81-upper-division/m04-alternative-and-non-classical-logics/l03-paraconsistent-logic-and-contradictions": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1310,6 +1442,14 @@
     "logic/m81-upper-division/m04-alternative-and-non-classical-logics/l04-relevance-logic-and-implication": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1322,6 +1462,12 @@
     "logic/m81-upper-division/m04-alternative-and-non-classical-logics/l05-free-logic-and-empty-names": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1334,6 +1480,12 @@
     "logic/m81-upper-division/m05-philosophy-of-logic/l01-status-of-logical-truth": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1346,6 +1498,12 @@
     "logic/m81-upper-division/m05-philosophy-of-logic/l02-quine-versus-carnap-on-ontology": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1358,6 +1516,14 @@
     "logic/m81-upper-division/m05-philosophy-of-logic/l03-logical-pluralism-versus-monism": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1370,6 +1536,12 @@
     "logic/m81-upper-division/m05-philosophy-of-logic/l04-paradox-of-logical-revision": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1382,6 +1554,14 @@
     "logic/m81-upper-division/m05-philosophy-of-logic/l05-meaning-holism-and-inferentialism": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1394,6 +1574,12 @@
     "logic/m81-upper-division/m06-decision-theory-and-epistemic-logic/l01-dutch-book-arguments-and-probability": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1406,6 +1592,14 @@
     "logic/m81-upper-division/m06-decision-theory-and-epistemic-logic/l02-decision-theory-under-uncertainty": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1418,6 +1612,15 @@
     "logic/m81-upper-division/m06-decision-theory-and-epistemic-logic/l03-game-theory-and-strategic-reasoning": {
       "date": "2026-12-17",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1430,6 +1633,15 @@
     "logic/m81-upper-division/m06-decision-theory-and-epistemic-logic/l04-common-knowledge-and-epistemic-games": {
       "date": "2026-12-17",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 7
+      },
       "fixes": [],
       "level": "advanced",
       "review": "gemini:gemini-2.5-flash",
@@ -1442,6 +1654,15 @@
     "logic/m81-upper-division/m06-decision-theory-and-epistemic-logic/l05-paradoxes-of-rational-choice": {
       "date": "2026-12-17",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",

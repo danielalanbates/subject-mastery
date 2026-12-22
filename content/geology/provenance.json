@@ -1088,6 +1088,14 @@
     "geology/m81-upper-division/m01-advanced-structural-geology/l01-stress-and-strain-in-rocks": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1100,6 +1108,14 @@
     "geology/m81-upper-division/m01-advanced-structural-geology/l02-measuring-folds-and-fractures": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1112,6 +1128,12 @@
     "geology/m81-upper-division/m01-advanced-structural-geology/l03-brittle-fault-mechanics": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1124,6 +1146,14 @@
     "geology/m81-upper-division/m01-advanced-structural-geology/l04-ductile-shear-zones": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1136,6 +1166,12 @@
     "geology/m81-upper-division/m01-advanced-structural-geology/l05-kinematic-analysis-of-orogeny": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1148,6 +1184,15 @@
     "geology/m81-upper-division/m02-petrology-and-magmatic-systems/l01-phase-diagrams-and-melting": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1160,6 +1205,15 @@
     "geology/m81-upper-division/m02-petrology-and-magmatic-systems/l02-trace-element-geochemistry": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1172,6 +1226,12 @@
     "geology/m81-upper-division/m02-petrology-and-magmatic-systems/l03-magmatic-differentiation-processes": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1184,6 +1244,14 @@
     "geology/m81-upper-division/m02-petrology-and-magmatic-systems/l04-advanced-metamorphic-facies": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1196,6 +1264,14 @@
     "geology/m81-upper-division/m02-petrology-and-magmatic-systems/l05-metasomatism-and-fluid-flow": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1208,6 +1284,12 @@
     "geology/m81-upper-division/m03-stratigraphy-and-basin-analysis/l01-lithostratigraphy-and-correlation": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1220,6 +1302,14 @@
     "geology/m81-upper-division/m03-stratigraphy-and-basin-analysis/l02-sequence-stratigraphy-principles": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1232,6 +1322,14 @@
     "geology/m81-upper-division/m03-stratigraphy-and-basin-analysis/l03-biostratigraphic-zonations": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1244,6 +1342,12 @@
     "geology/m81-upper-division/m03-stratigraphy-and-basin-analysis/l04-tectonic-basin-genesis": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1256,6 +1360,14 @@
     "geology/m81-upper-division/m03-stratigraphy-and-basin-analysis/l05-paleogeographic-reconstruction": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1268,6 +1380,12 @@
     "geology/m81-upper-division/m04-geophysics-and-earth-imaging/l01-seismic-wave-tomography": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1280,6 +1398,14 @@
     "geology/m81-upper-division/m04-geophysics-and-earth-imaging/l02-gravity-anomalies-and-isostasy": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
       "fixes": [],
       "level": "advanced",
       "review": "groq:openai/gpt-oss-120b",
@@ -1292,6 +1418,12 @@
     "geology/m81-upper-division/m04-geophysics-and-earth-imaging/l03-paleomagnetism-and-polar-wandering": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1304,6 +1436,12 @@
     "geology/m81-upper-division/m04-geophysics-and-earth-imaging/l04-electrical-and-electromagnetic-methods": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1316,6 +1454,12 @@
     "geology/m81-upper-division/m04-geophysics-and-earth-imaging/l05-integrated-crustal-geophysics": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1328,6 +1472,14 @@
     "geology/m81-upper-division/m05-geochemistry-and-isotope-geology/l01-advanced-radiometric-dating": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1340,6 +1492,14 @@
     "geology/m81-upper-division/m05-geochemistry-and-isotope-geology/l02-stable-isotope-fractionation": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1352,6 +1512,15 @@
     "geology/m81-upper-division/m05-geochemistry-and-isotope-geology/l03-radiogenic-mantle-geochemistry": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1364,6 +1533,12 @@
     "geology/m81-upper-division/m05-geochemistry-and-isotope-geology/l04-evolution-of-the-atmosphere": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -1378,6 +1553,14 @@
     "geology/m81-upper-division/m05-geochemistry-and-isotope-geology/l05-marine-carbonate-geochemistry": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1390,6 +1573,14 @@
     "geology/m81-upper-division/m06-tectonics-and-geodynamic-evolution/l01-mantle-convection-dynamics": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1402,6 +1593,14 @@
     "geology/m81-upper-division/m06-tectonics-and-geodynamic-evolution/l02-subduction-zone-geodynamics": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1414,6 +1613,12 @@
     "geology/m81-upper-division/m06-tectonics-and-geodynamic-evolution/l03-continental-collision-mechanics": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1426,6 +1631,12 @@
     "geology/m81-upper-division/m06-tectonics-and-geodynamic-evolution/l04-supercontinent-cycles": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [],
       "level": "advanced",
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1438,6 +1649,12 @@
     "geology/m81-upper-division/m06-tectonics-and-geodynamic-evolution/l05-planetary-tectonics-comparison": {
       "date": "2026-12-18",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],

@@ -1323,6 +1323,116 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 18,
       "words": 809
+    },
+    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l02-language-change-in-progress": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 1430,
+      "words": 793
+    },
+    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l03-code-switching-and-bilingualism": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 107,
+      "words": 909
+    },
+    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l04-language-policy-and-planning": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 51,
+      "words": 1016
+    },
+    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l05-linguistic-anthropology-and-identity": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 1062
+    },
+    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l01-psycholinguistic-experimental-methods": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 33,
+      "words": 1072
+    },
+    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l02-sentence-processing-and-garden-paths": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 1017
+    },
+    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l03-neurolinguistics-and-aphasia": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 27,
+      "words": 1050
+    },
+    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l04-corpus-methods-and-computation": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 14,
+      "words": 1023
+    },
+    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l05-sign-languages-as-natural-languages": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 917
     }
   },
   "outline": {

@@ -1095,6 +1095,197 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 93,
       "words": 884
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l01-conceptual-framework-revisited": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 1046
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l02-fair-value-measurement-hierarchy": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 116,
+      "words": 902
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l03-revenue-recognition-five-steps": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 860
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l04-time-value-of-money-reasoning": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 287,
+      "words": 944
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l05-earnings-quality-and-estimates": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 288,
+      "words": 915
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l01-bonds-payable-and-effective-interest": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 20,
+      "words": 1095
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l02-lease-accounting-under-modern-standards": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1025
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l03-deferred-income-taxes-explained": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 191,
+      "words": 1005
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l04-pensions-and-postretirement-obligations": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 241,
+      "words": 822
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l05-stock-compensation-and-equity-transactions": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 47,
+      "words": 879
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l01-investments-in-debt-and-equity": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 938
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l02-equity-method": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 313,
+      "words": 937
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l03-business-combinations-and-goodwill": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 856,
+      "words": 908
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l04-consolidated-financial-statements": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 980
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l05-foreign-currency-translation": {
+      "date": "2026-12-22",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 8,
+      "words": 881
     }
   },
   "outline": {

@@ -384,7 +384,7 @@
       "id": "m81-upper-division",
       "title": "Upper Division",
       "level": "advanced",
-      "status": "planned",
+      "status": "available",
       "summary": "Physics at the level of the upper-division courses a major takes in the third and fourth years.",
       "modules": [
         {
@@ -576,6 +576,207 @@
               "id": "l05-spacetime-curvature-and-general-relativity",
               "title": "Spacetime Curvature and General Relativity",
               "summary": "Learners will understand how gravity is described as the curvature of spacetime caused by mass and energy distribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Physics at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-quantum-field-theory-foundations",
+          "title": "Quantum Field Theory Foundations",
+          "summary": "Quantizing relativistic fields, Feynman diagrams, and the meaning of renormalization.",
+          "lessons": [
+            {
+              "id": "l01-second-quantization-and-free-fields",
+              "title": "Second Quantization and Free Fields",
+              "summary": "Understand how promoting classical fields to operators naturally produces indistinguishable particles."
+            },
+            {
+              "id": "l02-path-integrals-in-quantum-mechanics",
+              "title": "Path Integrals in Quantum Mechanics",
+              "summary": "Learn Feynman's sum-over-histories formulation and how classical trajectories emerge by stationary phase."
+            },
+            {
+              "id": "l03-perturbation-theory-and-feynman-diagrams",
+              "title": "Perturbation Theory and Feynman Diagrams",
+              "summary": "Explore how scattering amplitudes expand systematically in powers of interaction couplings."
+            },
+            {
+              "id": "l04-regularization-and-the-renormalization-group",
+              "title": "Regularization and the Renormalization Group",
+              "summary": "Discover why coupling constants run with energy scale and how effective field theories work."
+            },
+            {
+              "id": "l05-spontaneous-symmetry-breaking-and-higgs",
+              "title": "Spontaneous Symmetry Breaking and Higgs Mechanism",
+              "summary": "Understand how hidden symmetries generate Goldstone modes and endow gauge bosons with mass."
+            }
+          ]
+        },
+        {
+          "id": "m02-general-relativity-and-gravitation",
+          "title": "General Relativity and Gravitation",
+          "summary": "Curved spacetime geometry, Einstein's field equations, black holes, and gravitational waves.",
+          "lessons": [
+            {
+              "id": "l01-equivalence-principle-and-curved-manifolds",
+              "title": "Equivalence Principle and Curved Manifolds",
+              "summary": "Understand how free fall eliminates gravity locally and motivates Riemannian spacetime geometry."
+            },
+            {
+              "id": "l02-geodesics-curvature-and-einstein-equations",
+              "title": "Geodesics Curvature and Einstein Equations",
+              "summary": "Learn how stress-energy curves spacetime and guides the motion of matter and light."
+            },
+            {
+              "id": "l03-schwarzschild-and-kerr-black-holes",
+              "title": "Schwarzschild and Kerr Black Holes",
+              "summary": "Explore event horizons, ergospheres, frame dragging, and causal structure around rotating black holes."
+            },
+            {
+              "id": "l04-gravitational-waves-and-binary-inspirals",
+              "title": "Gravitational Waves and Binary Inspirals",
+              "summary": "Understand quadrupole radiation, interferometric detection, and what waveforms reveal about compact mergers."
+            },
+            {
+              "id": "l05-black-hole-thermodynamics-and-hawking",
+              "title": "Black Hole Thermodynamics and Hawking Radiation",
+              "summary": "Discover how quantum fields near horizons link area to entropy and raise the information paradox."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-condensed-matter-physics",
+          "title": "Advanced Condensed Matter Physics",
+          "summary": "Emergent many-body phases, topological matter, and strongly correlated electron systems.",
+          "lessons": [
+            {
+              "id": "l01-fermi-liquid-theory-and-quasiparticles",
+              "title": "Fermi Liquid Theory and Quasiparticles",
+              "summary": "Understand why strongly interacting electrons in metals still behave like weakly interacting quasiparticles."
+            },
+            {
+              "id": "l02-broken-symmetry-and-landau-ginzburg-theory",
+              "title": "Broken Symmetry and Landau-Ginzburg Theory",
+              "summary": "Learn how order parameters and fluctuations classify continuous phase transitions and universality."
+            },
+            {
+              "id": "l03-berry-phase-and-topological-insulators",
+              "title": "Berry Phase and Topological Insulators",
+              "summary": "Explore geometric phases in momentum space and protected edge states immune to disorder."
+            },
+            {
+              "id": "l04-quantum-hall-effects-and-anyons",
+              "title": "Quantum Hall Effects and Anyons",
+              "summary": "Discover quantized Hall conductance and fractional excitations with non-standard exchange statistics."
+            },
+            {
+              "id": "l05-strongly-correlated-systems-and-mott",
+              "title": "Strongly Correlated Systems and Mott Insulators",
+              "summary": "Examine how electron repulsion halts conduction and drives unconventional superconductivity."
+            }
+          ]
+        },
+        {
+          "id": "m04-nonlinear-dynamics-and-chaos",
+          "title": "Nonlinear Dynamics and Chaos",
+          "summary": "Deterministic unpredictability, attractors, bifurcations, and pattern formation in physical systems.",
+          "lessons": [
+            {
+              "id": "l01-phase-space-stability-and-bifurcations",
+              "title": "Phase Space Stability and Bifurcations",
+              "summary": "Understand how smooth parameter changes trigger sudden qualitative shifts in dynamical behavior."
+            },
+            {
+              "id": "l02-strange-attractors-and-lyapunov-exponents",
+              "title": "Strange Attractors and Lyapunov Exponents",
+              "summary": "Learn how exponential sensitivity to initial conditions coexists with bounded fractal geometry."
+            },
+            {
+              "id": "l03-routes-to-chaos-and-universality",
+              "title": "Routes to Chaos and Universality",
+              "summary": "Explore period-doubling cascades and Feigenbaum constants shared across disparate physical systems."
+            },
+            {
+              "id": "l04-hamiltonian-chaos-and-kam-theory",
+              "title": "Hamiltonian Chaos and KAM Theory",
+              "summary": "Discover which regular orbits survive small perturbations in conservative mechanical systems."
+            },
+            {
+              "id": "l05-solitons-turbulence-and-pattern-formation",
+              "title": "Solitons Turbulence and Pattern Formation",
+              "summary": "Examine coherent nonlinear waves and energy cascades in complex fluid flows."
+            }
+          ]
+        },
+        {
+          "id": "m05-quantum-information-and-open-systems",
+          "title": "Quantum Information and Open Systems",
+          "summary": "Entanglement, decoherence, quantum error correction, and the physics of quantum computing.",
+          "lessons": [
+            {
+              "id": "l01-density-matrices-and-quantum-entanglement",
+              "title": "Density Matrices and Quantum Entanglement",
+              "summary": "Understand mixed states, Bell inequalities, and quantitative measures of quantum correlations."
+            },
+            {
+              "id": "l02-decoherence-and-master-equations",
+              "title": "Decoherence and Master Equations",
+              "summary": "Learn how environmental coupling suppresses interference and drives the quantum-to-classical transition."
+            },
+            {
+              "id": "l03-quantum-algorithms-and-computational",
+              "title": "Quantum Algorithms and Computational Advantage",
+              "summary": "Explore phase estimation, amplitude amplification, and Hamiltonian simulation."
+            },
+            {
+              "id": "l04-quantum-error-correction-and-fault-tolerance",
+              "title": "Quantum Error Correction and Fault Tolerance",
+              "summary": "Discover how stabilizer codes protect fragile quantum states without measuring stored information."
+            },
+            {
+              "id": "l05-physical-realizations-of-qubits",
+              "title": "Physical Realizations of Qubits",
+              "summary": "Compare superconducting circuits, trapped ions, neutral atoms, and photonic architectures."
+            }
+          ]
+        },
+        {
+          "id": "m06-particle-physics-and-modern-cosmology",
+          "title": "Particle Physics and Modern Cosmology",
+          "summary": "Gauge theories of fundamental forces, neutrino physics, dark matter, and early-universe physics.",
+          "lessons": [
+            {
+              "id": "l01-non-abelian-gauge-theories-and-qcd",
+              "title": "Non-Abelian Gauge Theories and QCD",
+              "summary": "Understand asymptotic freedom at high energy and color confinement at low energy."
+            },
+            {
+              "id": "l02-electroweak-unification-and-flavor-mixing",
+              "title": "Electroweak Unification and Flavor Mixing",
+              "summary": "Learn how chiral symmetry, CKM mixing, and CP violation govern weak decays."
+            },
+            {
+              "id": "l03-neutrino-oscillations-and-mass-mechanisms",
+              "title": "Neutrino Oscillations and Mass Mechanisms",
+              "summary": "Explore why neutrino flavor conversion proves physics beyond the minimal Standard Model."
+            },
+            {
+              "id": "l04-dark-matter-candidates-and-detection",
+              "title": "Dark Matter Candidates and Detection",
+              "summary": "Compare WIMPs, axions, and primordial candidates alongside direct and indirect search strategies."
+            },
+            {
+              "id": "l05-early-universe-baryogenesis-and-inflation",
+              "title": "Early Universe Baryogenesis and Inflation",
+              "summary": "Examine how quantum fluctuations seed cosmic structure and why matter outnumbers antimatter."
             }
           ]
         }

@@ -1,0 +1,29 @@
+# Organizational Culture and Change
+
+Imagine two hospitals with the same equipment, the same pay scales, and the same written safety rules. In one, a junior nurse who spots a possible medication error speaks up at once. In the other, she hesitates, checks whether anyone else has noticed, and says nothing. The rules are identical. Something else is shaping what people do. That something is organizational culture, and it is the subject of this lesson.
+
+Last time we looked at leaders and groups. Culture is the larger setting in which they operate. Organizational culture is the set of shared assumptions, values, and unwritten rules that tell members what counts as normal here. Edgar Schein, a long-influential organizational psychologist, described three layers. The first is artifacts, the visible things: dress, office layout, rituals, and stories. The second is espoused values, what the organization says it believes. The third is basic assumptions, the taken-for-granted beliefs people no longer notice.
+
+The layers matter because they can disagree. A company may post a value of integrity on every wall, yet reward the manager who hits targets by cutting corners. Employees read the rewards, not the poster. Psychologists describe this as the gap between espoused values and enacted values. Newcomers learn the enacted version quickly, through watching what gets praised, what gets ignored, and what quietly ends someone's career. This learning is called organizational socialization.
+
+How does culture reach individual behavior? One route is social norms, the shared expectations about acceptable conduct. Another is the distinction between strong and weak cultures. In a strong culture, intense agreement on values and norms creates high behavioral consistency across the organization. In a weak culture, values are fragmented, leading to more individual variation. While strong cultures can drive efficiency, they can also become a liability. They create barriers to change, stifle diversity, and often cause friction during mergers or acquisitions when two strong, incompatible cultures collide.
+
+Back to the hospitals. Amy Edmondson, a researcher at Harvard, studied hospital units and introduced the idea of psychological safety: a shared belief that one can speak up with questions, concerns, or mistakes without being punished or humiliated. In her early work, teams that seemed better actually reported more errors. The likeliest explanation was that they felt safe admitting them. Later studies, mostly correlational surveys, link psychological safety with learning and team performance. A caution applies. Much of this evidence is self-reported, and the direction of cause can run both ways, since successful teams may also feel safer.
+
+Researchers also disagree about how to measure culture. Some use surveys that place organizations on dimensions, such as a focus on innovation versus a focus on stability. Others, often anthropologists and qualitative psychologists, argue that surveys miss the deeper assumptions and that culture is better studied through interviews and long observation. Neither approach is clearly superior. Surveys allow comparison across many firms. Observation captures meaning. Good work often combines them.
+
+Now consider change. Organizations constantly try to shift their culture through mergers, new technology, or restructuring. Many of these efforts fall short. You will sometimes see claims that seventy percent of change efforts fail. That figure has been traced to weak sources and should be treated as a myth-like rule of thumb, not a measured fact. What we can say is that failure is common and well documented in case studies.
+
+Why is change hard? Culture is held in place by habits, rewards, and identity, so changing a policy without changing those supports often changes nothing. Employees also feel real losses: status, skills, and familiar routines. Kurt Lewin, a pioneer of social psychology, offered a classic model of unfreezing old habits, moving to new ones, and refreezing them. It is a useful teaching frame, though critics say real organizations are never so tidy and change is continuous and messy.
+
+Consider a worked example. A manufacturer merges with a rival and announces a shared culture of collaboration. Yet each plant keeps its own bonus system, based on its own output. Staff trust their pay, not the announcement, so cooperation stays low. Evidence-based approaches suggest aligning rewards, having leaders visibly model the new behavior, explaining the reasons honestly, and involving employees, since participation tends to reduce resistance. These recommendations rest mostly on case studies and moderate-quality field research, so they are informed guidance rather than guarantees.
+
+Culture is powerful, but it is never perfectly shared. Subcultures form in departments and shifts, and they can help or hinder the whole. Notice that culture also affects how safe and healthy people are at work. That leads naturally to our next lesson, on occupational health and well-being, where we ask how workplaces can protect the people inside them.
+
+## Key ideas
+
+- Organizational culture consists of shared assumptions, values, and norms, with the deepest layer often remaining invisible to members.
+- Strong cultures create high behavioral consistency but can become liabilities by resisting change and hindering diversity or integration during mergers.
+- Psychological safety is linked to team learning and performance, though evidence is primarily correlational and relies on self-reports.
+- Change efforts frequently fail because culture is reinforced by deep-seated habits and incentives, and the commonly cited seventy percent failure rate is a myth.
+- Effective organizational change requires aligning rewards with new values and involving employees, though these strategies are supported more by case studies than by universal laws.

@@ -1080,6 +1080,613 @@
       "revise": "skipped (review passed)",
       "seconds": 26,
       "words": 910
+    },
+    "medicine-basics/m81-upper-division/m01-advanced-diagnostic-reasoning/l01-bayesian-reasoning-in-clinical-practice": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 74,
+      "words": 863
+    },
+    "medicine-basics/m81-upper-division/m01-advanced-diagnostic-reasoning/l02-heuristics-and-cognitive-biases": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 732
+    },
+    "medicine-basics/m81-upper-division/m01-advanced-diagnostic-reasoning/l03-managing-diagnostic-uncertainty": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 48,
+      "words": 737
+    },
+    "medicine-basics/m81-upper-division/m01-advanced-diagnostic-reasoning/l04-rare-diseases-and-pattern-recognition": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 78,
+      "words": 704
+    },
+    "medicine-basics/m81-upper-division/m01-advanced-diagnostic-reasoning/l05-longitudinal-diagnostic-tracking": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 838
+    },
+    "medicine-basics/m81-upper-division/m02-clinical-pharmacology-and-therapeutics/l01-pharmacodynamics-and-receptor-theory": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 784
+    },
+    "medicine-basics/m81-upper-division/m02-clinical-pharmacology-and-therapeutics/l02-drug-metabolism-and-genetic-variation": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 117,
+      "words": 798
+    },
+    "medicine-basics/m81-upper-division/m02-clinical-pharmacology-and-therapeutics/l03-adverse-drug-reactions-and-toxicity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 6
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 31,
+      "words": 751
+    },
+    "medicine-basics/m81-upper-division/m02-clinical-pharmacology-and-therapeutics/l04-polypharmacy-and-drug-interactions": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 39,
+      "words": 743
+    },
+    "medicine-basics/m81-upper-division/m02-clinical-pharmacology-and-therapeutics/l05-targeted-therapeutics-and-biologics": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 89,
+      "words": 706
+    },
+    "medicine-basics/m81-upper-division/m03-pathophysiology-of-complex-systems/l01-mechanisms-of-shock-and-perfusion": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 93,
+      "words": 770
+    },
+    "medicine-basics/m81-upper-division/m03-pathophysiology-of-complex-systems/l02-acute-respiratory-distress-syndrome": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 5
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 795
+    },
+    "medicine-basics/m81-upper-division/m03-pathophysiology-of-complex-systems/l03-acid-base-balance-and-electrolytes": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 111,
+      "words": 812
+    },
+    "medicine-basics/m81-upper-division/m03-pathophysiology-of-complex-systems/l04-hepatic-failure-and-portal-hypertension": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 81,
+      "words": 846
+    },
+    "medicine-basics/m81-upper-division/m03-pathophysiology-of-complex-systems/l05-multiorgan-dysfunction-syndrome": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 734
+    },
+    "medicine-basics/m81-upper-division/m04-epidemiology-and-public-health/l01-measures-of-disease-frequency": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual",
+          "numeric"
+        ],
+        "date": "2026-12-22",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 85,
+      "words": 934
+    },
+    "medicine-basics/m81-upper-division/m04-epidemiology-and-public-health/l02-study-designs-in-observational-research": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 921
+    },
+    "medicine-basics/m81-upper-division/m04-epidemiology-and-public-health/l03-confounding-and-bias-in-epidemiology": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 65,
+      "words": 787
+    },
+    "medicine-basics/m81-upper-division/m04-epidemiology-and-public-health/l04-outbreak-investigation-and-surveillance": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 95,
+      "words": 871
+    },
+    "medicine-basics/m81-upper-division/m04-epidemiology-and-public-health/l05-translating-research-to-policy": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 62,
+      "words": 720
+    },
+    "medicine-basics/m81-upper-division/m05-clinical-immunology-and-oncology/l01-mechanisms-of-autoimmune-disease": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 791
+    },
+    "medicine-basics/m81-upper-division/m05-clinical-immunology-and-oncology/l02-primary-and-secondary-immunodeficiencies": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 711
+    },
+    "medicine-basics/m81-upper-division/m05-clinical-immunology-and-oncology/l03-hypersensitivity-reactions-explained": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 63,
+      "words": 812
+    },
+    "medicine-basics/m81-upper-division/m05-clinical-immunology-and-oncology/l04-tumor-microenvironment-and-metastasis": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 724
+    },
+    "medicine-basics/m81-upper-division/m05-clinical-immunology-and-oncology/l05-immunotherapy-and-cancer-treatment": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 727
+    },
+    "medicine-basics/m81-upper-division/m06-medical-ethics-and-healthcare-systems/l01-advanced-bioethical-frameworks": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 40,
+      "words": 714
+    },
+    "medicine-basics/m81-upper-division/m06-medical-ethics-and-healthcare-systems/l02-allocation-of-scarce-medical-resources": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-22",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 82,
+      "words": 798
+    },
+    "medicine-basics/m81-upper-division/m06-medical-ethics-and-healthcare-systems/l03-end-of-life-decision-making": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 43,
+      "words": 889
+    },
+    "medicine-basics/m81-upper-division/m06-medical-ethics-and-healthcare-systems/l04-health-economics-and-resource-utilization": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "contract",
+          "numeric"
+        ],
+        "date": "2026-12-22",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 50,
+      "words": 954
+    },
+    "medicine-basics/m81-upper-division/m06-medical-ethics-and-healthcare-systems/l05-global-health-equity-and-delivery": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-22",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 133,
+      "words": 766
     }
   },
   "outline": {

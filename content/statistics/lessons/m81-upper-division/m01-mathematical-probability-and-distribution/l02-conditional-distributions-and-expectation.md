@@ -1,0 +1,25 @@
+# Conditional Distributions and Expectation
+
+Imagine you are tracking daily weather conditions, and you know both the temperature and the humidity as a pair of random variables. If you step outside and feel a sudden, heavy wave of moisture, your understanding of the temperature shifts instantly. You no longer consider the full range of possible temperatures for that season; instead, you restrict your focus to what is likely given that specific humidity. That act of updating your probabilistic model based on partial information is the heart of conditional distributions and conditional expectation.
+
+In our previous session on joint distributions and marginal densities, we mapped out how two or more random variables behave together and how to isolate each one by integrating out the others. But marginal distributions ignore relationships. They tell you the overall behavior of temperature on its own and humidity on its own. Conditioning goes a step further by slicing through a joint probability density function.
+
+To formalize this, suppose we have two continuous random variables, let us call them variable X and variable Y. The joint probability density function describes their combined likelihood. If we want to find the conditional probability density function of variable X given that variable Y takes a specific value, we take the joint density and divide it by the marginal density of variable Y evaluated at that specific value. Think of this as rescaling a cross section of our joint distribution so that the total area under that specific slice equals one, satisfying the fundamental rule of any valid probability density.
+
+Once we have this updated conditional density, we can calculate how variable X behaves on average under this new restriction. This brings us to conditional expectation. The conditional expectation of variable X given variable Y is the integral of variable X multiplied by its conditional density function, integrated over all possible values of variable X. Notice something profound about this result. Because the conditioning variable, variable Y, can take various values, the conditional expectation is not a single fixed number. It is a function of variable Y.
+
+Let us make this concrete with a simple, made up example. Suppose we study a small machine that operates under variable temperature and variable pressure, jointly distributed over a simple triangular region. If we observe that the pressure variable takes a value of two, we can substitute that value into our joint density, find the marginal density of the pressure at two, and divide the two expressions. This yields a brand new, one-dimensional probability density function for the temperature restricted to that exact pressure.
+
+Integrating this new density against the temperature gives us the conditional expected temperature given that pressure. It tells us the exact average temperature we should expect to see whenever the machine runs at a pressure of two. We find that the conditional expectation acts as a bridge, letting us use partial observations to make optimal guesses about unobserved quantities.
+
+One of the most powerful properties of conditional expectation is how it interacts with unconditional averages through the law of total expectation. This law states that the unconditional expected value of variable X is equal to the expected value of the conditional expectation of variable X given variable Y. In plain words, if you want to find the overall average of a variable, you can first find its average within every possible subgroup defined by another variable, and then average those subgroup averages together, weighted by their probabilities. This principle simplifies complex multi-stage stochastic problems by breaking them down into nested layers of conditioning.
+
+We also use conditional variance to measure the remaining uncertainty in variable X after we have already accounted for variable Y. The law of total variance combines the variance of the conditional expectation with the expected value of the conditional variance, showing how total uncertainty splits between the variability explained by the conditioning variable and the residual variability left over.
+
+As we move forward into our next session, we will shift from conditioning on existing variables to creating entirely new variables through mathematical functions, exploring how probability distributions transform when we apply algebraic rules to random variables.
+
+## Key ideas
+- Conditioning on a random variable updates its joint density by dividing by the marginal density of the conditioning variable.
+- Conditional expectation is a function of the conditioning variable rather than a single fixed constant.
+- The law of total expectation allows us to compute overall expected values by averaging conditional expectations across all possible values of the conditioning variable.
+- Conditional variance captures the residual uncertainty that remains in a variable even after another variable has been observed.

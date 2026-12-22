@@ -1038,6 +1038,595 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 13,
       "words": 793
+    },
+    "political-science/m81-upper-division/m01-political-theory-and-normative-debates/l01-rawls-and-justice-as-fairness": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 115,
+      "words": 877
+    },
+    "political-science/m81-upper-division/m01-political-theory-and-normative-debates/l02-libertarian-critiques-of-redistribution": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 910
+    },
+    "political-science/m81-upper-division/m01-political-theory-and-normative-debates/l03-communitarian-and-republican-challenges": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 785
+    },
+    "political-science/m81-upper-division/m01-political-theory-and-normative-debates/l04-deliberative-and-agonistic-democracy": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 225,
+      "words": 859
+    },
+    "political-science/m81-upper-division/m01-political-theory-and-normative-debates/l05-multiculturalism-and-group-rights": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 822
+    },
+    "political-science/m81-upper-division/m02-research-design-and-causal-inference/l01-theory-hypotheses-and-concepts": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 790
+    },
+    "political-science/m81-upper-division/m02-research-design-and-causal-inference/l02-measurement-validity-and-reliability": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 72,
+      "words": 845
+    },
+    "political-science/m81-upper-division/m02-research-design-and-causal-inference/l03-experiments-and-natural-experiments": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 61,
+      "words": 817
+    },
+    "political-science/m81-upper-division/m02-research-design-and-causal-inference/l04-observational-data-and-confounding": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 103,
+      "words": 789
+    },
+    "political-science/m81-upper-division/m02-research-design-and-causal-inference/l05-qualitative-methods-and-process-tracing": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "speech"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 46,
+      "words": 786
+    },
+    "political-science/m81-upper-division/m03-legislative-and-executive-politics/l01-presidential-versus-parliamentary-government": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 64,
+      "words": 784
+    },
+    "political-science/m81-upper-division/m03-legislative-and-executive-politics/l02-legislative-organization-and-committees": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 102,
+      "words": 900
+    },
+    "political-science/m81-upper-division/m03-legislative-and-executive-politics/l03-coalition-formation-and-cabinet-durability": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 946
+    },
+    "political-science/m81-upper-division/m03-legislative-and-executive-politics/l04-veto-players-and-policy-stability": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 294,
+      "words": 921
+    },
+    "political-science/m81-upper-division/m03-legislative-and-executive-politics/l05-bureaucracy-and-delegation-problems": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 348,
+      "words": 1027
+    },
+    "political-science/m81-upper-division/m04-political-behavior-and-communication/l01-partisan-identity-and-motivated-reasoning": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 45,
+      "words": 817
+    },
+    "political-science/m81-upper-division/m04-political-behavior-and-communication/l02-polarization-elite-and-mass-evidence": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 804
+    },
+    "political-science/m81-upper-division/m04-political-behavior-and-communication/l03-media-effects-and-framing-research": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 23,
+      "words": 745
+    },
+    "political-science/m81-upper-division/m04-political-behavior-and-communication/l04-campaigns-and-persuasion-evidence": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 17,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 24,
+      "words": 744
+    },
+    "political-science/m81-upper-division/m04-political-behavior-and-communication/l05-misinformation-and-information-environments": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 16,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 27,
+      "words": 712
+    },
+    "political-science/m81-upper-division/m05-advanced-international-relations/l01-bargaining-theory-of-war": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 19,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 272,
+      "words": 890
+    },
+    "political-science/m81-upper-division/m05-advanced-international-relations/l02-democratic-peace-debate": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 18,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 225,
+      "words": 917
+    },
+    "political-science/m81-upper-division/m05-advanced-international-relations/l03-civil-war-causes-and-termination": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 18,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 201,
+      "words": 930
+    },
+    "political-science/m81-upper-division/m05-advanced-international-relations/l04-international-political-economy-of-trade": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 196,
+      "words": 934
+    },
+    "political-science/m81-upper-division/m05-advanced-international-relations/l05-nuclear-deterrence-and-its-critics": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 278,
+      "words": 867
+    },
+    "political-science/m81-upper-division/m06-inequality-identity-and-contentious-politics/l01-economic-inequality-and-political-voice": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 869
+    },
+    "political-science/m81-upper-division/m06-inequality-identity-and-contentious-politics/l02-race-ethnicity-and-political-institutions": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 285,
+      "words": 853
+    },
+    "political-science/m81-upper-division/m06-inequality-identity-and-contentious-politics/l03-gender-and-political-representation": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 341,
+      "words": 813
+    },
+    "political-science/m81-upper-division/m06-inequality-identity-and-contentious-politics/l04-populism-definitions-and-explanations": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 211,
+      "words": 746
+    },
+    "political-science/m81-upper-division/m06-inequality-identity-and-contentious-politics/l05-revolutions-and-protest-dynamics": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Antigravity expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 159,
+      "words": 754
     }
   },
   "outline": {

@@ -1160,6 +1160,593 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 243,
       "words": 824
+    },
+    "statistics/m81-upper-division/m01-mathematical-probability-and-distribution/l01-joint-distributions-and-marginal-densities": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 93,
+      "words": 696
+    },
+    "statistics/m81-upper-division/m01-mathematical-probability-and-distribution/l02-conditional-distributions-and-expectation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 81,
+      "words": 765
+    },
+    "statistics/m81-upper-division/m01-mathematical-probability-and-distribution/l03-transformations-of-random-variables": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 98,
+      "words": 926
+    },
+    "statistics/m81-upper-division/m01-mathematical-probability-and-distribution/l04-moment-generating-functions-and-joint": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 100,
+      "words": 736
+    },
+    "statistics/m81-upper-division/m01-mathematical-probability-and-distribution/l05-modes-of-convergence-and-limit-theorems": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 131,
+      "words": 753
+    },
+    "statistics/m81-upper-division/m02-theory-of-statistical-inference/l01-likelihood-function-and-maximum-likelihood": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 872
+    },
+    "statistics/m81-upper-division/m02-theory-of-statistical-inference/l02-evaluating-estimators-with-bias-and-variance": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 117,
+      "words": 735
+    },
+    "statistics/m81-upper-division/m02-theory-of-statistical-inference/l03-sufficient-statistics-and-minimal": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 91,
+      "words": 940
+    },
+    "statistics/m81-upper-division/m02-theory-of-statistical-inference/l04-neyman-pearson-lemma-and-optimal-tests": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 34,
+      "words": 917
+    },
+    "statistics/m81-upper-division/m02-theory-of-statistical-inference/l05-generalized-likelihood-ratio-tests": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 36,
+      "words": 957
+    },
+    "statistics/m81-upper-division/m03-generalized-linear-models/l01-exponential-family-of-distributions": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 127,
+      "words": 789
+    },
+    "statistics/m81-upper-division/m03-generalized-linear-models/l02-link-functions-and-model-structure": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 789
+    },
+    "statistics/m81-upper-division/m03-generalized-linear-models/l03-poisson-regression-for-count-data": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 93,
+      "words": 765
+    },
+    "statistics/m81-upper-division/m03-generalized-linear-models/l04-logistic-and-binomial-regression-theory": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 59,
+      "words": 901
+    },
+    "statistics/m81-upper-division/m03-generalized-linear-models/l05-deviance-and-goodness-of-fit": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 79,
+      "words": 969
+    },
+    "statistics/m81-upper-division/m04-time-series-and-forecasting/l01-stationarity-and-autocovariance-functions": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 894
+    },
+    "statistics/m81-upper-division/m04-time-series-and-forecasting/l02-autoregressive-models-and-difference": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 904
+    },
+    "statistics/m81-upper-division/m04-time-series-and-forecasting/l03-moving-average-models-and-invertibility": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 857
+    },
+    "statistics/m81-upper-division/m04-time-series-and-forecasting/l04-combined-autoregressive-moving-average": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 108,
+      "words": 807
+    },
+    "statistics/m81-upper-division/m04-time-series-and-forecasting/l05-forecasting-and-model-evaluation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 79,
+      "words": 1065
+    },
+    "statistics/m81-upper-division/m05-multivariate-statistical-analysis/l01-multivariate-normal-distribution": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 63,
+      "words": 879
+    },
+    "statistics/m81-upper-division/m05-multivariate-statistical-analysis/l02-principal-component-analysis": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 96,
+      "words": 868
+    },
+    "statistics/m81-upper-division/m05-multivariate-statistical-analysis/l03-factor-analysis-and-latent-variables": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 130,
+      "words": 882
+    },
+    "statistics/m81-upper-division/m05-multivariate-statistical-analysis/l04-linear-discriminant-analysis": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 111,
+      "words": 877
+    },
+    "statistics/m81-upper-division/m05-multivariate-statistical-analysis/l05-multivariate-analysis-of-variance": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 85,
+      "words": 985
+    },
+    "statistics/m81-upper-division/m06-computational-statistics-and-simulation/l01-monte-carlo-integration-and-simulation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 758
+    },
+    "statistics/m81-upper-division/m06-computational-statistics-and-simulation/l02-rejection-and-importance-sampling": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 52,
+      "words": 1020
+    },
+    "statistics/m81-upper-division/m06-computational-statistics-and-simulation/l03-markov-chains-and-metropolis-hastings": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 1024
+    },
+    "statistics/m81-upper-division/m06-computational-statistics-and-simulation/l04-gibbs-sampling-and-bayesian-computation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 125,
+      "words": 785
+    },
+    "statistics/m81-upper-division/m06-computational-statistics-and-simulation/l05-cross-validation-and-model-validation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 730
     }
   },
   "outline": {

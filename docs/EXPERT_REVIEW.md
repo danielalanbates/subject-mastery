@@ -3,6 +3,48 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
+## 2026-12-21 to 2026-12-22: Upper-Division verified cohort (21 subjects, 630 lessons)
+
+Every lesson in the `m81-upper-division` node of 21 subjects was read in full, checked for factual,
+mathematical, numeric, conceptual, coherence, and text-to-speech accuracy, and then verified by an independent
+skeptical reviewer sub-agent that checked every proposed edit against the source lesson and audited all 30
+lessons for missed defects. Accepted and extra edits were applied deterministically with
+`tools/apply_review.py` and recorded under `expert_review` in each subject's `provenance.json`. The first
+12 flagship subjects (`360` lessons) are narrated in Hadley and published in `v0.15.0`; the remaining 9
+verified subjects stay `"planned"` until narrated in `v0.16.0`.
+
+| Subject (Upper-Division) | Lessons | Proposed | Rejected | Corrected by verifier | Extra found by verifier | Applied |
+|---|---:|---:|---:|---:|---:|---:|
+| Economics | 30 | 27 | 0 | 2 | 11 | 38 |
+| Biology | 30 | 29 | 1 | 4 | 11 | 39 |
+| Mathematics | 30 | 23 | 0 | 3 | 15 | 38 |
+| Computer Science | 30 | 24 | 0 | 3 | 11 | 35 |
+| Physics | 30 | 38 | 2 | 2 | 10 | 46 |
+| Chemistry | 30 | 43 | 0 | 1 | 9 | 52 |
+| World History | 30 | 18 | 0 | 2 | 9 | 27 |
+| Psychology | 30 | 27 | 0 | 2 | 8 | 35 |
+| Calculus | 30 | 22 | 0 | 1 | 11 | 33 |
+| Statistics | 30 | 17 | 0 | 0 | 7 | 24 |
+| Artificial Intelligence | 30 | 29 | 0 | 1 | 12 | 41 |
+| Astronomy | 30 | 45 | 0 | 5 | 16 | 61 |
+| Logic | 30 | 33 | 0 | 7 | 10 | 43 |
+| US History | 30 | 31 | 0 | 1 | 13 | 44 |
+| Anatomy & Physiology | 30 | 32 | 0 | 3 | 12 | 44 |
+| Political Science | 30 | 14 | 0 | 2 | 6 | 20 |
+| Law Basics | 30 | 22 | 0 | 1 | 16 | 38 |
+| Geology | 30 | 15 | 0 | 0 | 12 | 27 |
+| Environmental Science | 30 | 11 | 0 | 0 | 17 | 28 |
+| Philosophy | 30 | 61 | 0 | 2 | 12 | 73 |
+| Medicine Basics | 30 | 48 | 0 | 2 | 6 | 54 |
+| **All** | **630** | **609** | **3** | **44** | **234** | **840** |
+
+`statistics/m81-upper-division/m01-probability-theory-and-distributions/l01-joint-and-conditional-distributions`
+was expanded from 592 to ~785 words so every lesson meets the minimum spoken length, and
+`law-basics/m81-upper-division/m01-administrative-and-regulatory-law/l03-agency-adjudication-and-enforcement`
+was tightened from 1,016 to ~810 prose words so every lesson stays under the 940-word limit. Full review journals
+are stored in the build logs (`review-<subject>-ud.jsonl`). Unreviewed `m81-upper-division` nodes and all
+`m91-masters-level` nodes remain `"planned"` until they pass the same independent read and narration pipeline.
+
 ## 2026-12-18 to 2026-12-21: the last six subjects, written out and strong-read in the cloud
 
 Missing lessons were written first by Claude sub-agents (World Religions 3, Christian Apologetics 22,

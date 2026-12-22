@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Philosophy at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-formal-epistemology-and-decision-theory",
+          "title": "Formal Epistemology and Decision Theory",
+          "summary": "Mathematical frameworks for belief revision, rational choice, and epistemic utility.",
+          "lessons": [
+            {
+              "id": "l01-dutch-books-and-accuracy-first-epistemology",
+              "title": "Dutch Books and Accuracy-First Epistemology",
+              "summary": "Understand pragmatic and purely epistemic justifications for obeying the axioms of probability."
+            },
+            {
+              "id": "l02-conditionalization-imprecise-credences",
+              "title": "Conditionalization Imprecise Credences and Reflection",
+              "summary": "Learn how agents update degrees of belief and why sharp probabilities face philosophical objections."
+            },
+            {
+              "id": "l03-causal-versus-evidential-decision-theory",
+              "title": "Causal versus Evidential Decision Theory",
+              "summary": "Explore Newcomb's problem and the deep rift over what makes an action rational."
+            },
+            {
+              "id": "l04-epistemic-logic-and-common-knowledge",
+              "title": "Epistemic Logic and Common Knowledge",
+              "summary": "Discover how modal logic formalizes what agents know about each other's knowledge."
+            },
+            {
+              "id": "l05-agm-belief-revision-and-non-monotonic",
+              "title": "AGM Belief Revision and Non-Monotonic Reasoning",
+              "summary": "Examine formal postulates governing how rational agents retract beliefs when new evidence conflicts."
+            }
+          ]
+        },
+        {
+          "id": "m02-contemporary-metaphysics-and-ontology",
+          "title": "Contemporary Metaphysics and Ontology",
+          "summary": "Metaontology, composition, laws of nature, and the nature of time.",
+          "lessons": [
+            {
+              "id": "l01-metaontology-and-ontological-commitment",
+              "title": "Metaontology and Ontological Commitment",
+              "summary": "Compare Quinean quantificational criteria with Carnapian frameworks and neo-Aristotelian grounding."
+            },
+            {
+              "id": "l02-mereology-and-the-special-composition",
+              "title": "Mereology and the Special Composition Question",
+              "summary": "Explore nihilism, universalism, and restricted answers to when parts compose a whole object."
+            },
+            {
+              "id": "l03-laws-of-nature-humeanism",
+              "title": "Laws of Nature Humeanism and Necessitarianism",
+              "summary": "Understand the debate between best-system summaries of regularities and governing modal relations."
+            },
+            {
+              "id": "l04-counterfactuals-and-metaphysics-of-causation",
+              "title": "Counterfactuals and Metaphysics of Causation",
+              "summary": "Examine Lewis's counterfactual analysis, preemption puzzles, and interventionist accounts of causation."
+            },
+            {
+              "id": "l05-philosophy-of-time-presentism-and-growing",
+              "title": "Philosophy of Time Presentism and Growing Block",
+              "summary": "Evaluate A-theories and B-theories of temporal passage in light of special relativity."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-philosophy-of-mind",
+          "title": "Advanced Philosophy of Mind and Consciousness",
+          "summary": "The hard problem, mental causation, representation, and cognitive architecture.",
+          "lessons": [
+            {
+              "id": "l01-conceivability-arguments-and-phenomenal",
+              "title": "Conceivability Arguments and Phenomenal Concepts",
+              "summary": "Analyze Chalmers's zombie argument alongside the phenomenal concept strategy defending physicalism."
+            },
+            {
+              "id": "l02-mental-causation-and-the-exclusion-problem",
+              "title": "Mental Causation and the Exclusion Problem",
+              "summary": "Understand Kim's challenge to non-reductive physicalism and how causal overdetermination debates respond."
+            },
+            {
+              "id": "l03-intentionality-and-teleosemantic-theories",
+              "title": "Intentionality and Teleosemantic Theories",
+              "summary": "Explore how evolutionary function and causal covariation attempt to naturalize mental content."
+            },
+            {
+              "id": "l04-higher-order-and-global-workspace-theories",
+              "title": "Higher-Order and Global Workspace Theories",
+              "summary": "Compare leading philosophical and cognitive accounts of what makes a mental state conscious."
+            },
+            {
+              "id": "l05-extended-mind-predictive-processing",
+              "title": "Extended Mind Predictive Processing and Panpsychism",
+              "summary": "Examine active externalism, Bayesian brain philosophies, and the combination problem for panpsychism."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-philosophy-of-language-and-logic",
+          "title": "Advanced Philosophy of Language and Logic",
+          "summary": "Truth, semantic paradoxes, vagueness, and context sensitivity in formal semantics.",
+          "lessons": [
+            {
+              "id": "l01-tarskis-theory-of-truth-and-deflationism",
+              "title": "Tarski's Theory of Truth and Deflationism",
+              "summary": "Understand semantic truth definitions and why deflationists deny truth has a hidden metaphysical nature."
+            },
+            {
+              "id": "l02-liar-paradox-and-kripkean-fixed-points",
+              "title": "The Liar Paradox and Kripkean Fixed Points",
+              "summary": "Explore hierarchical, paracomplete, and dialetheic responses to self-referential semantic paradoxes."
+            },
+            {
+              "id": "l03-vagueness-sorites-paradox",
+              "title": "Vagueness Sorites Paradox and Supervaluationism",
+              "summary": "Compare epistemicism, supervaluationism, and degree theories of borderline predicates."
+            },
+            {
+              "id": "l04-dynamic-semantics-and-context-sensitivity",
+              "title": "Dynamic Semantics and Context Sensitivity",
+              "summary": "Learn how indexicals, presuppositions, and conversational scoreboards update meaning across discourse."
+            },
+            {
+              "id": "l05-two-dimensional-semantics-and-modal",
+              "title": "Two-Dimensional Semantics and Modal Epistemology",
+              "summary": "Examine how primary and secondary intensions map the relationship between a priority and necessity."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-normative-ethics-and-population",
+          "title": "Advanced Normative Ethics and Population Theory",
+          "summary": "Contractualism, moral uncertainty, aggregation, and obligations to future people.",
+          "lessons": [
+            {
+              "id": "l01-scanlonian-contractualism-and-reasonable",
+              "title": "Scanlonian Contractualism and Reasonable Rejection",
+              "summary": "Understand how justifying principles to each individual challenges aggregative utilitarianism."
+            },
+            {
+              "id": "l02-population-ethics-and-the-repugnant",
+              "title": "Population Ethics and the Repugnant Conclusion",
+              "summary": "Explore Parfit's impossibility theorems when comparing lives of different quality and population sizes."
+            },
+            {
+              "id": "l03-non-identity-problem-and-future-generations",
+              "title": "The Non-Identity Problem and Future Generations",
+              "summary": "Analyze why policies that change who gets born complicate person-affecting accounts of harm."
+            },
+            {
+              "id": "l04-moral-uncertainty-and-intertheoretic",
+              "title": "Moral Uncertainty and Intertheoretic Comparisons",
+              "summary": "Learn how agents should act when uncertain not just about facts, but about which moral theory is true."
+            },
+            {
+              "id": "l05-deontic-constraints-thresholds-and-doing",
+              "title": "Deontic Constraints Thresholds and Doing Versus Allowing",
+              "summary": "Examine rights-based side constraints, the doctrine of double effect, and threshold deontology."
+            }
+          ]
+        },
+        {
+          "id": "m06-continental-phenomenology-and-comparative",
+          "title": "Continental Phenomenology and Comparative Philosophy",
+          "summary": "Husserl, Heidegger, hermeneutics, and rigorous cross-traditional philosophical dialogue.",
+          "lessons": [
+            {
+              "id": "l01-husserlian-phenomenology-and-intentional",
+              "title": "Husserlian Phenomenology and Intentional Structure",
+              "summary": "Understand the phenomenological reduction and first-person analysis of consciousness and lifeworld."
+            },
+            {
+              "id": "l02-heidegger-being-in-the-world-and-temporality",
+              "title": "Heidegger Being-in-the-World and Temporality",
+              "summary": "Explore how practical engagement and finitude challenge Cartesian subject-object dualism."
+            },
+            {
+              "id": "l03-philosophical-hermeneutics-and-gadamerian",
+              "title": "Philosophical Hermeneutics and Gadamerian Dialogue",
+              "summary": "Learn how historical horizon and interpretive fusion condition understanding across texts and eras."
+            },
+            {
+              "id": "l04-madhyamaka-emptiness-and-buddhist",
+              "title": "Madhyamaka Emptiness and Buddhist Epistemology",
+              "summary": "Examine Nagarjuna's anti-foundationalist dialectic alongside Dharmakirti's theory of perception and inference."
+            },
+            {
+              "id": "l05-comparative-metaphysics-in-classical-chinese",
+              "title": "Comparative Metaphysics in Classical Chinese Thought",
+              "summary": "Explore process ontology, relational ethics, and language debates in Confucian, Daoist, and Mohist texts."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

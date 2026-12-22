@@ -620,6 +620,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "US History at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-atlantic-world-and-colonial-borderlands",
+          "title": "Atlantic World and Colonial Borderlands",
+          "summary": "Graduate historiography of empires, Indigenous nations, and contested North American frontiers.",
+          "lessons": [
+            {
+              "id": "l01-middle-ground-and-indigenous-diplomacy",
+              "title": "The Middle Ground and Indigenous Diplomacy",
+              "summary": "Understand how Native nations shaped European imperial rivalries through accommodation and power."
+            },
+            {
+              "id": "l02-atlantic-slavery-and-racial-capitalism",
+              "title": "Atlantic Slavery and Racial Capitalism Debates",
+              "summary": "Examine historiographical arguments linking plantation slavery to Atlantic finance and industrialization."
+            },
+            {
+              "id": "l03-spanish-and-french-borderlands-in-north",
+              "title": "Spanish and French Borderlands in North America",
+              "summary": "Explore how non-English empires built enduring legal, religious, and demographic worlds."
+            },
+            {
+              "id": "l04-early-american-print-culture-and-public",
+              "title": "Early American Print Culture and Public Spheres",
+              "summary": "Learn how pamphlets, newspapers, and correspondence networks forged colonial political consciousness."
+            },
+            {
+              "id": "l05-loyalism-and-the-revolutionary-atlantic",
+              "title": "Loyalism and the Revolutionary Atlantic",
+              "summary": "Discover how the American Revolution displaced loyalists and reshaped empires from Canada to the Caribbean."
+            }
+          ]
+        },
+        {
+          "id": "m02-constitutional-history-and-american",
+          "title": "Constitutional History and American Political Thought",
+          "summary": "Changing interpretations of federalism, rights, and executive power from ratification to today.",
+          "lessons": [
+            {
+              "id": "l01-republicanism-liberalism-and-revolutionary",
+              "title": "Republicanism Liberalism and Revolutionary Ideology",
+              "summary": "Examine the classic historiographical debate over civic virtue versus Lockean individualism at the founding."
+            },
+            {
+              "id": "l02-antebellum-constitutionalism-and-slavery",
+              "title": "Antebellum Constitutionalism and Slavery Jurisprudence",
+              "summary": "Understand how fugitive slave statutes, territorial disputes, and judicial rulings fractured the union."
+            },
+            {
+              "id": "l03-second-founding-and-reconstruction-law",
+              "title": "The Second Founding and Reconstruction Law",
+              "summary": "Explore how the Thirteenth, Fourteenth, and Fifteenth Amendments rewrote federal citizenship and rights."
+            },
+            {
+              "id": "l04-lochner-era-police-power-and-substantive-due",
+              "title": "Lochner Era Police Power and Substantive Due Process",
+              "summary": "Learn how Gilded Age and Progressive courts contested economic regulation and labor rights."
+            },
+            {
+              "id": "l05-imperial-presidency-and-modern",
+              "title": "The Imperial Presidency and Modern Constitutional Debate",
+              "summary": "Examine the growth of executive authority alongside competing theories of originalism and living constitutionalism."
+            }
+          ]
+        },
+        {
+          "id": "m03-american-capitalism-labor-and-political",
+          "title": "American Capitalism Labor and Political Economy",
+          "summary": "Structural transformations of American markets, finance, corporations, and work.",
+          "lessons": [
+            {
+              "id": "l01-market-revolution-and-household-economies",
+              "title": "The Market Revolution and Household Economies",
+              "summary": "Understand how transportation canals, credit, and wage labor reshaped family production and class."
+            },
+            {
+              "id": "l02-corporate-personhood-and-managerial",
+              "title": "Corporate Personhood and Managerial Capitalism",
+              "summary": "Learn how railroads and vertical integration created modern corporate governance and antitrust law."
+            },
+            {
+              "id": "l03-great-depression-and-new-deal-political",
+              "title": "The Great Depression and New Deal Political Economy",
+              "summary": "Examine competing economic explanations of the slump and how New Deal institutions reshaped risk."
+            },
+            {
+              "id": "l04-postwar-embedded-liberalism",
+              "title": "Postwar Embedded Liberalism and Deindustrialization",
+              "summary": "Explore the rise and unraveling of the mid-century accord among labor, management, and the state."
+            },
+            {
+              "id": "l05-financialization-neoliberalism-and-late",
+              "title": "Financialization Neoliberalism and Late-Century Inequality",
+              "summary": "Analyze deregulation, global supply chains, and shifting tax and monetary regimes since the 1970s."
+            }
+          ]
+        },
+        {
+          "id": "m04-race-citizenship-and-immigration-history",
+          "title": "Race Citizenship and Immigration History",
+          "summary": "Comparative study of racial formation, exclusion, naturalization, and civil rights struggles.",
+          "lessons": [
+            {
+              "id": "l01-whiteness-studies-and-european-immigrant",
+              "title": "Whiteness Studies and European Immigrant Assimilation",
+              "summary": "Understand how racial boundaries shifted for Irish, Italian, and Eastern European migrants."
+            },
+            {
+              "id": "l02-chinese-exclusion-and-plenary-power-doctrine",
+              "title": "Chinese Exclusion and Plenary Power Doctrine",
+              "summary": "Learn how nineteenth-century Asian exclusion created modern federal immigration enforcement law."
+            },
+            {
+              "id": "l03-mexican-american-borderlands-and-bracero",
+              "title": "Mexican American Borderlands and Bracero Labor",
+              "summary": "Explore transnational migration, deportation campaigns, and civil rights organizing in the Southwest."
+            },
+            {
+              "id": "l04-black-internationalism-and-anticolonial",
+              "title": "Black Internationalism and Anticolonial Solidarity",
+              "summary": "Discover how African American activists connected domestic civil rights to global decolonization."
+            },
+            {
+              "id": "l05-1965-immigration-act-and-multicultural",
+              "title": "The 1965 Immigration Act and Multicultural America",
+              "summary": "Examine how abolishing national-origins quotas transformed American demographics and politics."
+            }
+          ]
+        },
+        {
+          "id": "m05-american-foreign-relations-and-empire",
+          "title": "American Foreign Relations and Empire",
+          "summary": "Historiography of US grand strategy, soft power, covert intervention, and global order.",
+          "lessons": [
+            {
+              "id": "l01-continental-expansion-and-settler",
+              "title": "Continental Expansion and Settler Colonialism",
+              "summary": "Analyze westward expansion through comparative frameworks of land, sovereignty, and state capacity."
+            },
+            {
+              "id": "l02-open-door-policy-and-informal-empire",
+              "title": "Open Door Policy and Informal Empire",
+              "summary": "Examine revisionist debates over commercial access, dollar diplomacy, and intervention in Latin America."
+            },
+            {
+              "id": "l03-bretton-woods-and-the-postwar-liberal-order",
+              "title": "Bretton Woods and the Postwar Liberal Order",
+              "summary": "Understand how American policymakers designed multilateral financial and security institutions after 1945."
+            },
+            {
+              "id": "l04-cold-war-modernization-theory-and-third",
+              "title": "Cold War Modernization Theory and Third World Intervention",
+              "summary": "Explore how social science models of development shaped US policy in Asia, Africa, and Latin America."
+            },
+            {
+              "id": "l05-post-cold-war-hegemony-and-twenty-first",
+              "title": "Post-Cold War Hegemony and Twenty-First Century Realignment",
+              "summary": "Assess debates over unipolarity, counterterrorism, and great-power competition since 1991."
+            }
+          ]
+        },
+        {
+          "id": "m06-environmental-cultural-and-public-history",
+          "title": "Environmental Cultural and Public History",
+          "summary": "Ecology, memory, gender, and the politics of how Americans interpret their past.",
+          "lessons": [
+            {
+              "id": "l01-ecological-imperialism-and-environmental",
+              "title": "Ecological Imperialism and Environmental History",
+              "summary": "Understand how biota, water regimes, and energy transitions acted as historical forces in North America."
+            },
+            {
+              "id": "l02-conservation-preservation-and-environmental",
+              "title": "Conservation Preservation and Environmental Justice",
+              "summary": "Trace shifts from progressive resource management to urban pollution and equity movements."
+            },
+            {
+              "id": "l03-gender-history-and-separate-spheres",
+              "title": "Gender History and Separate Spheres Historiography",
+              "summary": "Examine how historians moved from women's biography to analyzing gender as a category of power."
+            },
+            {
+              "id": "l04-historical-memory-monuments-and-public",
+              "title": "Historical Memory Monuments and Public Commemoration",
+              "summary": "Explore how Civil War memory, museums, and memorials shape contested national narratives."
+            },
+            {
+              "id": "l05-archival-silences-and-graduate-historical",
+              "title": "Archival Silences and Graduate Historical Craft",
+              "summary": "Master methods for reading archives against the grain and framing original historiographical arguments."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

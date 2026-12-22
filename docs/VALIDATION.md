@@ -1,9 +1,22 @@
-# Validation and release record: v0.14.0, 2026-12-22
+# Validation and release record: v0.15.0, 2026-12-22
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
 The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.2.0.md`.
+
+## Release record: v0.15.0 (Upper-Division Flagship Wave — 12 subjects, +360 lessons -> 3,063 total), 2026-12-22 — released
+
+Shipped: PR `danielalanbates/website#123` merged; live at `https://batesai.org/subjectmastery/` with all **44 entry-level subjects + 12 independently verified, Hadley-narrated Upper-Division flagship subjects** (`3,063` available lessons, `17,164` audio minutes / `286.1` recorded hours). Publishes `m81-upper-division` (30 lessons each, 360 total) for Economics, Biology, World History, Mathematics, Calculus, Statistics, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, and Psychology; enforces `minSubjectCoverage` per course level in `pipeline/build.py` so all multi-voice entry-level narrations (Trevor, Harper, Easton, John) remain intact. Nine additional Upper-Division subjects (`270` lessons) are independently verified and committed on `main` (`docs/EXPERT_REVIEW.md`) while remaining `"planned"` until narrated in `v0.16.0`.
+
+| Check | Result |
+|---|---|
+| Recordings | All `360/360` new Upper-Division Hadley recordings passed Whisper ASR (`0` `.failed.json`); all `6,912/6,912` recordings across all 5 voices verified HTTP `200 audio/mpeg` across `subjectmastery-audio.pages.dev` + `subjectmastery-audio-2.pages.dev` (`812ac3f8.subjectmastery-audio-2.pages.dev`). |
+| Build (`dist-v015`) | `pipeline/build.py --live-data` OK: 44 available subjects, 3,063 lessons, 3,063 with audio (`hadley`: 3,063, `trevor`: 1,032, `easton`: 1,029, `harper`: 1,032, `john`: 756), `1,016` MP3s in `dist-v015/audio` (`2,430.2 MB`). Data diff against live v0.14.0: strictly `360` added UD lesson JSONs + `14` changed JSONs (`catalog.json`, `search.json`, 12 flagship `subjects/<id>.json`), `0` removed, `0` entry-level lessons altered. |
+| `tools/verify.sh` | OK: `118/118` player unit tests, pipeline tests OK (including new per-level coverage test in `test_build.py`), content contract OK, privacy scan `0` findings over `3,819` files. |
+| Browser: Cloudflare preview | Preview `3e3b3412.website-8lz.pages.dev`: `44` subjects / `3,063` lessons; entry-level Economics retains all 5 voices; `12/12` flagship Upper-Division lessons returned `206 audio/mpeg`; `e2e_goal.py --only kbar,topics,autoplay,plan` **54/54** passed across 1280px & 390px, including nested sub-topic bar check (`biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics`) and 3× Biology + 1× Economics Study Plan playback (`0` console errors). |
+| Website tests | `38/38` passing on `danielalanbates/website#123`. |
+| Live production checks (`batesai.org`) | Root `/` 200, `/subjectmastery/` 200, `/api/subjectmastery/me` 200 `{"signedIn":false}`, live catalog `44` available subjects / `3,063` lessons, entry-level Economics retains all 5 voices (`hadley`, `trevor`, `easton`, `harper`, `john`), and `12/12` flagship Upper-Division lessons served `206 audio/mpeg` byte ranges through `/subjectmastery/audio/...`. |
 
 ## Release record: v0.14.0 (all 44/44 entry-level subjects live), 2026-12-22 — released
 

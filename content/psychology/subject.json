@@ -434,7 +434,7 @@
       "id": "m81-upper-division",
       "title": "Upper Division",
       "level": "advanced",
-      "status": "planned",
+      "status": "available",
       "summary": "Psychology at the level of the upper-division courses a major takes in the third and fourth years.",
       "modules": [
         {
@@ -626,6 +626,207 @@
               "id": "l05-future-of-psychological-science",
               "title": "The Future of Psychological Science",
               "summary": "Explore how big data, artificial intelligence, and integrative biology are shaping the field in the mid-2020s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Psychology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-graduate-quantitative-methods-and-latent",
+          "title": "Graduate Quantitative Methods and Latent Variables",
+          "summary": "Multilevel modeling, structural equations, causal inference, and modern psychometric theory.",
+          "lessons": [
+            {
+              "id": "l01-multilevel-and-longitudinal-mixed-models",
+              "title": "Multilevel and Longitudinal Mixed Models",
+              "summary": "Understand nested data structures, random slopes, and separating within-person from between-person effects."
+            },
+            {
+              "id": "l02-structural-equation-modeling",
+              "title": "Structural Equation Modeling and Confirmatory Analysis",
+              "summary": "Learn how latent-variable models test theoretical pathways while accounting for measurement error."
+            },
+            {
+              "id": "l03-item-response-theory-and-adaptive-testing",
+              "title": "Item Response Theory and Adaptive Testing",
+              "summary": "Explore how item difficulty and discrimination parameters power precision psychological assessment."
+            },
+            {
+              "id": "l04-causal-inference-in-observational-psychology",
+              "title": "Causal Inference in Observational Psychology",
+              "summary": "Discover directed acyclic graphs, propensity methods, and why controlling for colliders introduces bias."
+            },
+            {
+              "id": "l05-meta-analysis-and-publication-bias",
+              "title": "Meta-Analysis and Publication Bias Correction",
+              "summary": "Examine random-effects synthesis, heterogeneity metrics, and detecting selective reporting in literatures."
+            }
+          ]
+        },
+        {
+          "id": "m02-computational-cognitive-science",
+          "title": "Computational Cognitive Science",
+          "summary": "Formal models of perception, learning, decision making, and probabilistic mind.",
+          "lessons": [
+            {
+              "id": "l01-bayesian-models-of-perception-and-cognition",
+              "title": "Bayesian Models of Perception and Cognition",
+              "summary": "Understand how combining prior expectations with sensory likelihoods explains illusions and inference."
+            },
+            {
+              "id": "l02-reinforcement-learning-in-humans-and-brains",
+              "title": "Reinforcement Learning in Humans and Brains",
+              "summary": "Learn how reward prediction errors and model-based versus model-free systems guide choice."
+            },
+            {
+              "id": "l03-drift-diffusion-models-of-decision-making",
+              "title": "Drift-Diffusion Models of Decision Making",
+              "summary": "Explore how noisy evidence accumulation explains both accuracy and response-time distributions."
+            },
+            {
+              "id": "l04-computational-models-of-memory-and-concept",
+              "title": "Computational Models of Memory and Concept Learning",
+              "summary": "Compare exemplar, prototype, and complementary learning systems models of generalization."
+            },
+            {
+              "id": "l05-bounded-rationality-and-resource-rational",
+              "title": "Bounded Rationality and Resource-Rational Analysis",
+              "summary": "Discover how cognitive heuristics can emerge as optimal adaptations to finite mental computation."
+            }
+          ]
+        },
+        {
+          "id": "m03-developmental-psychobiology-and-lifespan",
+          "title": "Developmental Psychobiology and Lifespan Systems",
+          "summary": "Gene-environment interplay, sensitive periods, and socioemotional development across life.",
+          "lessons": [
+            {
+              "id": "l01-gene-environment-correlation-and-epigenetic",
+              "title": "Gene-Environment Correlation and Epigenetic Embedding",
+              "summary": "Understand why heritability varies by context and how early adversity leaves biological traces."
+            },
+            {
+              "id": "l02-sensitive-periods-and-experience-dependent",
+              "title": "Sensitive Periods and Experience-Dependent Plasticity",
+              "summary": "Learn how neural circuits open and close windows of heightened responsiveness to input."
+            },
+            {
+              "id": "l03-attachment-systems-and-stress-neurobiology",
+              "title": "Attachment Systems and Stress Neurobiology",
+              "summary": "Explore caregiver co-regulation, HPA-axis calibration, and longitudinal developmental outcomes."
+            },
+            {
+              "id": "l04-adolescent-brain-development-and-dual",
+              "title": "Adolescent Brain Development and Dual Systems",
+              "summary": "Examine socioemotional sensitivity, cognitive control maturation, and nuanced views of risk taking."
+            },
+            {
+              "id": "l05-cognitive-aging-reserve-and-lifespan",
+              "title": "Cognitive Aging Reserve and Lifespan Compensation",
+              "summary": "Discover how neural scaffolding and lifestyle factors preserve function in late adulthood."
+            }
+          ]
+        },
+        {
+          "id": "m04-clinical-science-and-evidence-based",
+          "title": "Clinical Science and Evidence-Based Intervention",
+          "summary": "Mechanisms of psychotherapy, clinical assessment, implementation science, and precision care.",
+          "lessons": [
+            {
+              "id": "l01-mechanisms-of-change-in-psychotherapy",
+              "title": "Mechanisms of Change in Psychotherapy",
+              "summary": "Understand how dismantling studies distinguish specific therapeutic techniques from common alliance factors."
+            },
+            {
+              "id": "l02-transdiagnostic-models-and-hitop-taxonomy",
+              "title": "Transdiagnostic Models and HiTOP Taxonomy",
+              "summary": "Learn how dimensional symptom hierarchies address comorbidity and diagnostic heterogeneity."
+            },
+            {
+              "id": "l03-exposure-extinction-and-inhibitory-learning",
+              "title": "Exposure Extinction and Inhibitory Learning",
+              "summary": "Explore how modern learning theory optimizes exposure therapies for anxiety and trauma."
+            },
+            {
+              "id": "l04-psychopharmacology-and-combined-treatment",
+              "title": "Psychopharmacology and Combined Treatment Evidence",
+              "summary": "Examine placebo dynamics, relapse prevention, and when combined medication and therapy outperform monotherapy."
+            },
+            {
+              "id": "l05-implementation-science-and-digital-mental",
+              "title": "Implementation Science and Digital Mental Health",
+              "summary": "Discover why validated interventions struggle in community clinics and how stepped care scales access."
+            }
+          ]
+        },
+        {
+          "id": "m05-advanced-social-and-cultural-psychology",
+          "title": "Advanced Social and Cultural Psychology",
+          "summary": "Moral psychology, collective action, cultural evolution, and polarization dynamics.",
+          "lessons": [
+            {
+              "id": "l01-moral-foundations-and-intuitive-ethics",
+              "title": "Moral Foundations and Intuitive Ethics",
+              "summary": "Understand how fast affective intuitions interact with deliberative reasoning in moral judgment."
+            },
+            {
+              "id": "l02-cultural-evolution-and-cumulative-knowledge",
+              "title": "Cultural Evolution and Cumulative Knowledge",
+              "summary": "Learn how social learning biases and prestige transmission generate complex cultural adaptations."
+            },
+            {
+              "id": "l03-group-polarization-and-information-cascades",
+              "title": "Group Polarization and Information Cascades",
+              "summary": "Explore how identity-protective cognition and social networks amplify ideological sorting."
+            },
+            {
+              "id": "l04-norm-change-and-collective-action-dilemmas",
+              "title": "Norm Change and Collective Action Dilemmas",
+              "summary": "Discover how pluralistic ignorance sustains unpopular norms and what triggers rapid tipping points."
+            },
+            {
+              "id": "l05-cross-cultural-validity-and-beyond-weird",
+              "title": "Cross-Cultural Validity and Beyond WEIRD Samples",
+              "summary": "Examine which psychological findings generalize globally and which reflect local cultural ecologies."
+            }
+          ]
+        },
+        {
+          "id": "m06-behavioral-neuroscience-and-neuropsychology",
+          "title": "Behavioral Neuroscience and Neuropsychology",
+          "summary": "Lesion-symptom mapping, neuromodulatory systems, and translational brain-behavior links.",
+          "lessons": [
+            {
+              "id": "l01-lesion-symptom-mapping-and-double",
+              "title": "Lesion-Symptom Mapping and Double Dissociations",
+              "summary": "Understand how focal brain injuries establish causal necessity for specific cognitive functions."
+            },
+            {
+              "id": "l02-neuromodulatory-systems-and-behavioral-state",
+              "title": "Neuromodulatory Systems and Behavioral State",
+              "summary": "Learn how dopamine, norepinephrine, serotonin, and acetylcholine tune arousal, precision, and flexibility."
+            },
+            {
+              "id": "l03-prefrontal-networks-and-cognitive",
+              "title": "Prefrontal Networks and Cognitive Flexibility",
+              "summary": "Explore hierarchical prefrontal organization supporting goal maintenance and rule switching."
+            },
+            {
+              "id": "l04-affective-neuroscience-of-emotion-regulation",
+              "title": "Affective Neuroscience of Emotion Regulation",
+              "summary": "Discover fronto-limbic pathways mediating reappraisal, interoception, and emotional resilience."
+            },
+            {
+              "id": "l05-neurodegenerative-syndromes-and-biomarker",
+              "title": "Neurodegenerative Syndromes and Biomarker Staging",
+              "summary": "Examine cognitive profiles and network vulnerability in Alzheimer's, frontotemporal, and Lewy body dementias."
             }
           ]
         }

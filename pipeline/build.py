@@ -345,27 +345,34 @@ def build(check_only=False, with_web=True, live_data=None):
         drop_planned(subj)
         flat = []
         walk_modules(sid, subj, [sid], Problems(), flat)
-        # A voice with minSubjectCoverage arrives a whole subject at a time: until it has current
-        # recordings of that share of the subject's written pages, none of them are published here.
-        held[sid] = set()
+        # A voice with minSubjectCoverage arrives a whole level at a time (entry-level, upper-division,
+        # master's): publishing an upper-division level recorded in one voice never withdraws voices
+        # that already cover the subject's entry-level path.
+        level_of = {m["id"]: (m.get("level") or "intro") for m in subj.get("modules", []) or []}
         texts = {}
         live_by_key = {}
+        texts_by_level = {}
         for key, _ls in flat:
             md_path = os.path.join(CONTENT, sid, "lessons", *key.split("/")[1:]) + ".md"
             if os.path.exists(md_path):
                 with open(md_path, encoding="utf-8") as f:
                     texts[key] = f.read()
                 live_by_key[key] = live_narrations(live_data, key, texts[key])
-        for v in voices:
-            need = float(v.get("minSubjectCoverage") or 0)
-            if need > 0 and texts:
-                have = sum(1 for key, md in texts.items()
-                           if audio_info(v, key, md)[0] or live_voice_ok(v, key, live_by_key[key].get(v["id"])))
-                if have < need * len(texts):
-                    held[sid].add(v["id"])
-                    if have:
-                        print(f"note: voice {v['id']} is held back from {sid} until it has read {need:.0%} of it "
-                              f"({have} of {len(texts)} pages so far)")
+                lvl = level_of.get(key.split("/")[1], "intro")
+                texts_by_level.setdefault(lvl, {})[key] = texts[key]
+        for lvl, lvl_texts in texts_by_level.items():
+            held[(sid, lvl)] = set()
+            for v in voices:
+                need = float(v.get("minSubjectCoverage") or 0)
+                if need > 0 and lvl_texts:
+                    have = sum(1 for key, md in lvl_texts.items()
+                               if audio_info(v, key, md)[0] or live_voice_ok(v, key, live_by_key[key].get(v["id"])))
+                    if have < need * len(lvl_texts):
+                        held[(sid, lvl)].add(v["id"])
+                        if have:
+                            label = sid if lvl == "intro" else f"{sid} ({lvl})"
+                            print(f"note: voice {v['id']} is held back from {label} until it has read {need:.0%} of it "
+                                  f"({have} of {len(lvl_texts)} pages so far)")
         for key, ls in flat:
             if not LESSON_KEY_V1.match(key):
                 pass  # nested (v2) keys are allowed; v1 regex only applies to flat 3-part keys
@@ -382,8 +389,9 @@ def build(check_only=False, with_web=True, live_data=None):
             check_markdown(md_path, md, ls["title"], sid, P)
             prose, total = prose_and_total_words(md)
             narrations = []
+            lvl = level_of.get(key.split("/")[1], "intro")
             for v in voices:
-                if v["id"] in held[sid]:
+                if v["id"] in held.get((sid, lvl), ()):
                     continue
                 fresh, sc = audio_info(v, key, md)
                 if sc and not fresh:

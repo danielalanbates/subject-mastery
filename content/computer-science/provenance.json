@@ -1097,6 +1097,591 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 25,
       "words": 855
+    },
+    "computer-science/m81-upper-division/m01-computer-architecture-and-organization/l01-instruction-set-architectures": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 865
+    },
+    "computer-science/m81-upper-division/m01-computer-architecture-and-organization/l02-processor-pipelining-and-hazards": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 887
+    },
+    "computer-science/m81-upper-division/m01-computer-architecture-and-organization/l03-branch-prediction-and-speculative-execution": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 104,
+      "words": 697
+    },
+    "computer-science/m81-upper-division/m01-computer-architecture-and-organization/l04-memory-hierarchies-and-cache-coherence": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 1036
+    },
+    "computer-science/m81-upper-division/m01-computer-architecture-and-organization/l05-superscalar-execution-and-instruction": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 766
+    },
+    "computer-science/m81-upper-division/m02-operating-systems-and-concurrency/l01-kernel-space-and-system-calls": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 843
+    },
+    "computer-science/m81-upper-division/m02-operating-systems-and-concurrency/l02-threads-and-synchronization-primitives": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 836
+    },
+    "computer-science/m81-upper-division/m02-operating-systems-and-concurrency/l03-deadlocks-and-concurrency-hazards": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 61,
+      "words": 734
+    },
+    "computer-science/m81-upper-division/m02-operating-systems-and-concurrency/l04-virtual-memory-and-page-replacement": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 760
+    },
+    "computer-science/m81-upper-division/m02-operating-systems-and-concurrency/l05-file-system-internals-and-crash-consistency": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 782
+    },
+    "computer-science/m81-upper-division/m03-advanced-algorithm-design/l01-amortized-analysis-and-potential-functions": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 123,
+      "words": 871
+    },
+    "computer-science/m81-upper-division/m03-advanced-algorithm-design/l02-greedy-choice-and-matroid-theory": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 63,
+      "words": 755
+    },
+    "computer-science/m81-upper-division/m03-advanced-algorithm-design/l03-dynamic-programming-and-optimal-substructure": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 635,
+      "words": 759
+    },
+    "computer-science/m81-upper-division/m03-advanced-algorithm-design/l04-network-flow-and-minimum-cuts": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 802
+    },
+    "computer-science/m81-upper-division/m03-advanced-algorithm-design/l05-randomized-algorithms-and-probabilistic": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 772
+    },
+    "computer-science/m81-upper-division/m04-theory-of-computation/l01-deterministic-and-nondeterministic-finite": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 803
+    },
+    "computer-science/m81-upper-division/m04-theory-of-computation/l02-regular-expressions-and-pumping-lemmas": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 39,
+      "words": 783
+    },
+    "computer-science/m81-upper-division/m04-theory-of-computation/l03-context-free-grammars-and-pushdown-automata": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 120,
+      "words": 825
+    },
+    "computer-science/m81-upper-division/m04-theory-of-computation/l04-turing-equivalence-and-the-church-turing": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 74,
+      "words": 903
+    },
+    "computer-science/m81-upper-division/m04-theory-of-computation/l05-mapping-reductions-and-undecidability-proofs": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 748
+    },
+    "computer-science/m81-upper-division/m05-compilers-and-program-translation/l01-lexical-analysis-and-scanning": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 839
+    },
+    "computer-science/m81-upper-division/m05-compilers-and-program-translation/l02-syntax-analysis-and-context-free-parsing": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 87,
+      "words": 846
+    },
+    "computer-science/m81-upper-division/m05-compilers-and-program-translation/l03-semantic-analysis-and-type-checking": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 59,
+      "words": 876
+    },
+    "computer-science/m81-upper-division/m05-compilers-and-program-translation/l04-intermediate-representations-and-control": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 866
+    },
+    "computer-science/m81-upper-division/m05-compilers-and-program-translation/l05-code-generation-and-optimization": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 56,
+      "words": 711
+    },
+    "computer-science/m81-upper-division/m06-distributed-systems-and-consensus/l01-distributed-system-models-and-failure-modes": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 66,
+      "words": 1011
+    },
+    "computer-science/m81-upper-division/m06-distributed-systems-and-consensus/l02-logical-time-and-causality": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 86,
+      "words": 765
+    },
+    "computer-science/m81-upper-division/m06-distributed-systems-and-consensus/l03-state-machine-replication-and-consensus": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 66,
+      "words": 778
+    },
+    "computer-science/m81-upper-division/m06-distributed-systems-and-consensus/l04-distributed-consistency-models-and-trade": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 621,
+      "words": 981
+    },
+    "computer-science/m81-upper-division/m06-distributed-systems-and-consensus/l05-byzantine-fault-tolerance-and-peer-networks": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 1013
     }
   },
   "outline": {
@@ -1111,5 +1696,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3.8-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-21",
+    "hand_reviewed": true,
+    "model": "gemini-neon-high"
   }
 }

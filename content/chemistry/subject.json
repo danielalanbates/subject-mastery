@@ -409,7 +409,7 @@
       "id": "m81-upper-division",
       "title": "Upper Division",
       "level": "advanced",
-      "status": "planned",
+      "status": "available",
       "summary": "Chemistry at the level of the upper-division courses a major takes in the third and fourth years.",
       "modules": [
         {
@@ -601,6 +601,207 @@
               "id": "l05-chemical-probes-and-molecular-imaging",
               "title": "Chemical Probes and Molecular Imaging",
               "summary": "Learners will understand how small-molecule probes interact with biological targets to monitor living systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Chemistry at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-physical-organic-chemistry",
+          "title": "Physical Organic Chemistry",
+          "summary": "Quantitative relationships linking molecular structure, energetics, and reaction mechanisms.",
+          "lessons": [
+            {
+              "id": "l01-linear-free-energy-relationships",
+              "title": "Linear Free Energy Relationships",
+              "summary": "Understand how Hammett and Taft correlations quantify electronic and steric effects on reactivity."
+            },
+            {
+              "id": "l02-kinetic-isotope-effects-in-mechanisms",
+              "title": "Kinetic Isotope Effects in Mechanisms",
+              "summary": "Learn how isotopic substitution reveals bond-breaking geometry at the rate-determining transition state."
+            },
+            {
+              "id": "l03-reactive-intermediates-and-carbene-chemistry",
+              "title": "Reactive Intermediates and Carbene Chemistry",
+              "summary": "Explore the structure, spin states, and lifetimes of carbocations, radicals, carbenes, and arynes."
+            },
+            {
+              "id": "l04-solvent-effects-and-non-covalent-catalysis",
+              "title": "Solvent Effects and Non-Covalent Catalysis",
+              "summary": "Understand how solvation shells, hydrogen bonding, and ion pairing reshape reaction energy landscapes."
+            },
+            {
+              "id": "l05-photochemical-mechanisms-and-excited-states",
+              "title": "Photochemical Mechanisms and Excited States",
+              "summary": "Examine conical intersections, triplet sensitization, and radical pathways driven by light."
+            }
+          ]
+        },
+        {
+          "id": "m02-graduate-organometallic-chemistry",
+          "title": "Graduate Organometallic Chemistry and Catalysis",
+          "summary": "Transition-metal bonding, catalytic cycles, and modern selective bond activation.",
+          "lessons": [
+            {
+              "id": "l01-oxidative-addition-and-reductive-elimination",
+              "title": "Oxidative Addition and Reductive Elimination",
+              "summary": "Master the core bond-making and bond-breaking steps that open and close metal catalytic cycles."
+            },
+            {
+              "id": "l02-cross-coupling-and-palladacycle-mechanisms",
+              "title": "Cross-Coupling and Palladacycle Mechanisms",
+              "summary": "Understand ligand sterics and electronics governing Suzuki, Heck, and Buchwald-Hartwig couplings."
+            },
+            {
+              "id": "l03-olefin-metathesis-and-metal-carbenes",
+              "title": "Olefin Metathesis and Metal Carbenes",
+              "summary": "Learn how Chauvin's metallacyclobutane mechanism revolutionized polymer and ring synthesis."
+            },
+            {
+              "id": "l04-carbon-hydrogen-bond-activation",
+              "title": "Carbon-Hydrogen Bond Activation",
+              "summary": "Explore directing groups and concerted metalation-deprotonation for functionalizing inert bonds."
+            },
+            {
+              "id": "l05-photoredox-and-dual-metal-catalysis",
+              "title": "Photoredox and Dual Metal Catalysis",
+              "summary": "Discover how visible-light single-electron transfer pairs with transition-metal cycles."
+            }
+          ]
+        },
+        {
+          "id": "m03-computational-and-theoretical-chemistry",
+          "title": "Computational and Theoretical Chemistry",
+          "summary": "Electronic structure methods, molecular dynamics, and predictive chemical modeling.",
+          "lessons": [
+            {
+              "id": "l01-hartree-fock-and-electron-correlation",
+              "title": "Hartree-Fock and Electron Correlation",
+              "summary": "Understand mean-field orbital theory and why post-Hartree-Fock methods capture dynamic correlation."
+            },
+            {
+              "id": "l02-density-functional-theory-foundations",
+              "title": "Density Functional Theory Foundations",
+              "summary": "Learn how Hohenberg-Kohn theorems and exchange-correlation functionals scale quantum chemistry."
+            },
+            {
+              "id": "l03-potential-energy-surfaces-and-transition",
+              "title": "Potential Energy Surfaces and Transition States",
+              "summary": "Explore saddle-point searches, intrinsic reaction coordinates, and zero-point energy corrections."
+            },
+            {
+              "id": "l04-classical-force-fields-and-molecular",
+              "title": "Classical Force Fields and Molecular Dynamics",
+              "summary": "Understand atomistic simulations, thermostats, and enhanced sampling of conformational landscapes."
+            },
+            {
+              "id": "l05-machine-learning-potentials-in-chemistry",
+              "title": "Machine Learning Potentials in Chemistry",
+              "summary": "Examine how equivariant neural networks approach quantum accuracy at classical simulation speeds."
+            }
+          ]
+        },
+        {
+          "id": "m04-materials-and-solid-state-chemistry",
+          "title": "Materials and Solid-State Chemistry",
+          "summary": "Design of crystalline frameworks, soft matter, nanomaterials, and energy-conversion materials.",
+          "lessons": [
+            {
+              "id": "l01-defect-chemistry-and-non-stoichiometry",
+              "title": "Defect Chemistry and Non-Stoichiometry",
+              "summary": "Understand how point defects, vacancies, and doping govern conductivity and reactivity in solids."
+            },
+            {
+              "id": "l02-metal-organic-frameworks-and-reticular",
+              "title": "Metal-Organic Frameworks and Reticular Design",
+              "summary": "Learn how modular coordination nodes create ultrahigh-porosity materials for capture and catalysis."
+            },
+            {
+              "id": "l03-polymer-physics-and-controlled",
+              "title": "Polymer Physics and Controlled Polymerization",
+              "summary": "Explore living radical polymerization, block copolymer self-assembly, and viscoelastic properties."
+            },
+            {
+              "id": "l04-nanocrystals-and-quantum-confinement",
+              "title": "Nanocrystals and Quantum Confinement",
+              "summary": "Discover how nanoscale dimensions tune band gaps, surface plasmons, and catalytic activity."
+            },
+            {
+              "id": "l05-battery-electrodes-and-solid-electrolytes",
+              "title": "Battery Electrodes and Solid Electrolytes",
+              "summary": "Examine intercalation chemistry, solid-electrolyte interphases, and ion transport in energy storage."
+            }
+          ]
+        },
+        {
+          "id": "m05-graduate-chemical-biology-and-drug-discovery",
+          "title": "Graduate Chemical Biology and Drug Discovery",
+          "summary": "Molecular design of therapeutics, targeted degradation, and bioorthogonal chemistry.",
+          "lessons": [
+            {
+              "id": "l01-bioorthogonal-chemistry-in-living-systems",
+              "title": "Bioorthogonal Chemistry in Living Systems",
+              "summary": "Understand selective click reactions engineered to proceed inside cells without biological interference."
+            },
+            {
+              "id": "l02-structure-based-and-fragment-drug-design",
+              "title": "Structure-Based and Fragment Drug Design",
+              "summary": "Learn how binding thermodynamics, water networks, and medicinal chemistry optimize drug leads."
+            },
+            {
+              "id": "l03-covalent-inhibitors-and-targeted-protein",
+              "title": "Covalent Inhibitors and Targeted Protein Degradation",
+              "summary": "Explore irreversible warheads and molecular glues that hijack cellular ubiquitination."
+            },
+            {
+              "id": "l04-chemical-proteomics-and-activity-profiling",
+              "title": "Chemical Proteomics and Activity Profiling",
+              "summary": "Discover how chemoproteomic probes map reactive sites and off-target binding across whole proteomes."
+            },
+            {
+              "id": "l05-nucleic-acid-therapeutics-and-delivery",
+              "title": "Nucleic Acid Therapeutics and Delivery",
+              "summary": "Examine chemical modifications and lipid nanoparticles enabling antisense, siRNA, and mRNA drugs."
+            }
+          ]
+        },
+        {
+          "id": "m06-advanced-spectroscopy-and-ultrafast-dynamics",
+          "title": "Advanced Spectroscopy and Ultrafast Dynamics",
+          "summary": "Multidimensional resonance, X-ray probes, and watching chemical bonds form in real time.",
+          "lessons": [
+            {
+              "id": "l01-multidimensional-nmr-and-protein-structure",
+              "title": "Multidimensional NMR and Protein Structure",
+              "summary": "Understand how correlated nuclear spin transfers resolve three-dimensional molecular structures."
+            },
+            {
+              "id": "l02-femtosecond-spectroscopy-and-wavepackets",
+              "title": "Femtosecond Spectroscopy and Wavepackets",
+              "summary": "Learn how pump-probe laser pulses track nuclear motion and energy transfer on bond-vibration timescales."
+            },
+            {
+              "id": "l03-synchrotron-x-ray-absorption-and-scattering",
+              "title": "Synchrotron X-Ray Absorption and Scattering",
+              "summary": "Explore element-specific oxidation-state and local-geometry probes for working catalysts."
+            },
+            {
+              "id": "l04-single-molecule-fluorescence-and-force",
+              "title": "Single-Molecule Fluorescence and Force Spectroscopy",
+              "summary": "Discover how measuring individual molecules uncovers hidden heterogeneity masked by ensemble averages."
+            },
+            {
+              "id": "l05-cryo-em-and-microcrystal-electron",
+              "title": "Cryo-EM and Microcrystal Electron Diffraction",
+              "summary": "Examine how electron scattering determines atomic structures of tiny crystals and large assemblies."
             }
           ]
         }

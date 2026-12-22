@@ -275,6 +275,48 @@ class NarrationTests(unittest.TestCase):
             self.assertTrue((dist / f"audio/v/nova/{k}l03-three.mp3").exists())
             self.assertFalse((dist / f"audio/v/nova/{k}l01-one.mp3").exists(), "preserved external audio is not duplicated locally")
 
+    def test_coverage_floor_is_per_level_so_upper_division_keeps_entry_level_voices(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as folder:
+            root = Path(folder)
+            self._site(root)
+            # Add an available upper-division level node with 2 lessons
+            sp = root / "content/example/subject.json"
+            subj = json.loads(sp.read_text())
+            subj["modules"].append({
+                "id": "m81-upper-division", "title": "Upper Division", "level": "advanced", "status": "available",
+                "summary": "Advanced topics.",
+                "modules": [{"id": "m01-adv", "title": "Advanced One", "summary": "Adv",
+                             "lessons": [{"id": "l01-a", "title": "Adv A", "summary": "s"},
+                                         {"id": "l02-b", "title": "Adv B", "summary": "s"}]}],
+            })
+            sp.write_text(json.dumps(subj))
+            ud_dir = root / "content/example/lessons/m81-upper-division/m01-adv"
+            ud_dir.mkdir(parents=True)
+            body = (root / "content/example/lessons/m01-start/l01-one.md").read_text().split("\n", 1)[1]
+            for lid, title in (("l01-a", "Adv A"), ("l02-b", "Adv B")):
+                (ud_dir / f"{lid}.md").write_text(f"# {title}\n{body}")
+            reg = json.loads(json.dumps(self.VOICES))
+            reg["voices"][0]["minSubjectCoverage"] = 0.95
+            reg["voices"][1]["status"] = "active"
+            reg["voices"][1]["minSubjectCoverage"] = 0.95
+            (root / "voices.json").write_text(json.dumps(reg))
+            # Entry level has both nova and john; upper division has only nova
+            for lid in ("l01-one", "l02-two", "l03-three", "l04-four"):
+                self._record(root, "nova", f"example/m01-start/{lid}", 300)
+                self._record(root, "john", f"example/m01-start/{lid}", 320)
+            for lid in ("l01-a", "l02-b"):
+                self._record(root, "nova", f"example/m81-upper-division/m01-adv/{lid}", 300)
+            self._build(root)
+            dist = root / "dist"
+            intro = json.loads((dist / "data/lessons/example/m01-start/l01-one.json").read_text())
+            adv = json.loads((dist / "data/lessons/example/m81-upper-division/m01-adv/l01-a.json").read_text())
+            self.assertEqual([n["id"] for n in intro["narrations"]], ["nova", "john"],
+                             "entry-level keeps both voices even when upper division has only nova")
+            self.assertEqual([n["id"] for n in adv["narrations"]], ["nova"],
+                             "upper-division publishes nova cleanly")
+
     def test_the_registry_refuses_duplicate_ids_tags_and_site_folders(self):
         scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
         scratch.mkdir(parents=True, exist_ok=True)

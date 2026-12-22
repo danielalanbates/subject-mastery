@@ -1,0 +1,22 @@
+# Game Theory and Strategic Reasoning
+
+Imagine two neighboring coffee shops deciding whether to lower their prices for the morning rush. Each owner knows that a price cut will attract more customers, but only if the rival keeps the higher price. If both cut, profits shrink for everyone. This everyday standoff captures the essence of interactive decision-making, where the outcome for each agent depends on the choices of others. In the previous lesson we examined how a single decision-maker evaluates uncertain prospects; now we turn to situations where several rational agents choose simultaneously, each anticipating the other's reasoning.
+
+A game in the formal sense consists of a set of players, a list of strategies available to each player, and a payoff function that assigns a numerical outcome to every combination of strategies. The most common representation is the normal-form matrix, where rows correspond to one player’s actions and columns to the other’s, and each cell contains the pair of payoffs. For our coffee shops, the strategies are “keep price” or “cut price,” and the payoffs are the expected profits measured in thousands of dollars.
+
+A strategy is strictly dominated if there exists another strategy that yields a higher payoff against every possible choice of the opponents. When a strictly dominated strategy is removed, the game shrinks, and the process can be repeated. In the coffee-shop example, suppose cutting price always yields a higher profit regardless of the rival’s move; then “keep price” is strictly dominated and can be eliminated. After one round of elimination the remaining strategies form a smaller game that is easier to analyze. When this iterated elimination of strictly dominated strategies leaves a single unique strategy profile, the game is called dominance solvable.
+
+Even when no strategy is strictly dominated, rational players may still converge on a stable outcome. A Nash equilibrium is a profile of strategies such that each player’s choice is a best response to the others’ choices. In the coffee-shop matrix, if both shops cut price, neither can improve its profit by unilaterally switching back to the higher price; thus the strategy pair in which both shops cut price is a Nash equilibrium. Notice that the equilibrium does not require the outcome to be socially optimal—both shops would earn more if they both kept the higher price, but the incentive to undercut makes the lower-price profile self-enforcing.
+
+Some games have no equilibrium in pure strategies. Consider matching pennies: each player simultaneously shows heads or tails, and player one wins if the faces match while player two wins if they differ. No pure-strategy pair is mutually best-responding. The solution is a mixed strategy, where each player randomizes with a specific probability distribution—in this case, one half heads and one half tails. The expected payoff to each player under this mixture is zero, and neither can gain by deviating to any other randomization. Mixed-strategy equilibria extend the Nash concept to all finite games.
+
+John Nash proved in 1950 that every finite game possesses at least one equilibrium in mixed strategies. The proof uses a fixed-point argument on the space of probability distributions. While existence is guaranteed, many games admit multiple equilibria, raising the question of which one rational players will select. Refinements such as subgame perfection, trembling-hand perfection, and risk dominance have been proposed to narrow the set, but no single criterion commands universal agreement among theorists.
+
+Understanding equilibria and dominance gives us a toolkit for analyzing strategic interaction, yet it leaves open how players come to know that others are rational, that they know that others know, and so on. The next lesson will explore common knowledge and epistemic games, showing how layers of mutual belief shape the very possibility of equilibrium play.
+
+## Key ideas
+- A game specifies players, strategies, and payoffs, and can be represented in normal-form matrices.
+- A strictly dominated strategy is never a best response and can be eliminated iteratively to simplify analysis.
+- A Nash equilibrium is a strategy profile where each player’s choice is a best response to the others.
+- Mixed strategies allow randomization, guaranteeing at least one equilibrium in every finite game.
+- Multiple equilibria often arise, motivating further refinements that will be examined through common knowledge in the next lesson.

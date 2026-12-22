@@ -1,0 +1,29 @@
+# Dual Process Models
+
+Imagine you are walking down a street and a stranger approaches. Before you have said a word, you have a feeling about them. Maybe you feel at ease, maybe wary. You did not decide to have that feeling. It simply arrived. A minute later, you may stop and think: "Wait, why did I react that way? Is that fair?" Those two moments, the quick arrival and the slower reconsideration, are the heart of dual process models.
+
+In the last lesson, we saw how the brain reorganizes itself after injury. That flexibility rests on a basic fact: the brain runs many kinds of processing at once, some fast and some slow. Social psychologists have built that fact into theory. A dual process model says that judgments and behavior come from two broad kinds of mental operation. Automatic processing is fast, effortless, and often outside awareness. Controlled processing is slower, takes effort, and depends on working memory and intention.
+
+These labels bundle several features, and the features do not always travel together. Researchers such as John Bargh argued that automaticity has components: processing may be unintentional, uncontrollable, efficient, or unconscious. A process can have some of these and not others. Reading a familiar word is fast and hard to stop, yet you are fully aware of the result. So the picture is less a clean split than a set of dimensions. Keep that caution in mind, because critics return to it often.
+
+Now a worked example. Susan Fiske and Steven Neuberg proposed the continuum model of impression formation. When you meet someone, you first categorize them quickly, by apparent age, sex, or group. If you are not motivated to look further, or you lack the time or attention, the judgment stays close to that category. If the person matters to you, say a new teammate or a landlord, you invest effort and attend to their individual traits. Motivation and capacity decide which route wins. That is the central claim, and it has been tested with experiments that vary both.
+
+A second family of models focuses on persuasion. Richard Petty and John Cacioppo's elaboration likelihood model, and Shelly Chaiken's heuristic-systematic model, describe two routes to attitude change. When people are motivated and able to think, they weigh the quality of arguments. When they are distracted or uninterested, they lean on cues such as the speaker's apparent expertise, the number of arguments, or a pleasant mood. In classic experiments, strong arguments beat weak ones only when participants cared about the topic. When they did not care, a credible source mattered more than the argument.
+
+What evidence shows these processes interact, rather than merely coexisting? Daniel Gilbert's work on correction is one case. In studies from the late 1980s and 1990s, people seemed to understand a behavior by first attributing it to the person's character, almost automatically. Correcting for the situation then took effort. When participants were made busy, for example by memorizing numbers, the correction often failed, and their judgments stayed biased toward character. Automatic first, controlled second, and the second step is fragile under load.
+
+Another line of evidence concerns control itself. Patricia Devine's 1989 research distinguished knowing a stereotype from endorsing it. Her argument was that stereotypes can be activated automatically for almost everyone, while low-prejudice people can deliberately set them aside. Later work asks when that control succeeds. Under fatigue, time pressure, or distraction, control tends to weaken. This does not mean people are helpless. It means good intentions need cognitive resources to work.
+
+Now the honest caveats. Many early claims about automatic social behavior came from priming studies, in which subtle cues supposedly changed later actions. A number of the best known ones, such as priming people with words about old age to make them walk slower, failed in careful replication attempts, and the field has revised its confidence. The broad idea of automatic evaluation holds up better than those dramatic behavioral effects. Also, Keith Payne and others have argued that the two systems are probably not neatly separable, and some scholars, such as Arie Kruglanski and Erik Thompson, propose a single unified process instead. Evidence for strict two-system anatomy in the brain remains limited.
+
+Daniel Kahneman popularized the labels System One and System Two, but those are metaphors, not brain regions. A fair reading as of the mid-2020s is this. Researchers agree that processing varies in speed, effort, and awareness. They disagree on whether that requires two distinct systems, and on how large automatic influences are in everyday behavior.
+
+So the working lesson is practical. Fast reactions supply a starting point, and slower thought can revise it when we have motivation, time, and attention. Yet some fast reactions concern groups of people, and they can be measured in ways that people cannot easily report. That is exactly where our later work heads, but first we turn to how we feel what others feel, in the social neuroscience of empathy.
+
+## Key ideas
+
+- Dual process models distinguish fast, effortless automatic processing from slower, effortful controlled processing, though the features of automaticity can come apart.
+- The continuum model and persuasion models show that motivation and mental capacity determine whether people rely on quick cues or careful thought.
+- Experiments on correction and stereotype control suggest automatic first impressions arise easily, while correcting them needs resources that distraction or fatigue can remove.
+- Many dramatic social priming effects have failed to replicate, so claims about automatic influence on behavior deserve caution.
+- Scholars still debate whether two separate systems exist or whether one process varies along continuous dimensions.

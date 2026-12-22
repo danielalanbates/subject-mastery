@@ -1,0 +1,28 @@
+# Postmodern and Postcolonial Critiques
+
+Open a typical sociology textbook and look at the maps, the timelines, and the examples. Many of them follow one story. Societies move from tradition to modernity, from the village to the factory to the city, and the story usually runs through Europe. Who decided that this was the story of everyone? That question sits at the center of this lesson, and it follows naturally from the last one. The Frankfurt School criticized modern reason from within. Postmodern and postcolonial thinkers push the criticism further.
+
+Start with postmodernism. The term covers a loose group of thinkers, and many of them disliked the label. A helpful starting point is the French philosopher Jean-François Lyotard, who described postmodernity as incredulity toward grand narratives. A grand narrative is a sweeping story that claims to explain all of history and to justify knowledge. Progress through reason is one. The liberation of the working class is another. Lyotard argued that people had lost faith in such stories.
+
+Why would that matter for sociology? The discipline was born inside these stories. Auguste Comte imagined stages of human progress. Marx described a movement through modes of production. Durkheim and Weber, more cautiously, traced a shift toward modern, rationalized societies. A postmodern critic asks whether these frameworks describe reality or impose an order on it. They also ask whose experience is treated as typical, and whose is treated as a deviation.
+
+Jean Baudrillard went further. He argued that in a media-saturated world, images and signs can detach from anything they represent. He called this the simulacrum, meaning a copy with no original. His claim is provocative, and critics find it exaggerated. Yet his argument has a testable core. Consider a brand that sells authenticity, or a social media persona that circulates more widely than the person behind it. In those cases the sign does shape social life, whatever it refers to.
+
+Postcolonial thought comes from a different history, though it often overlaps with postmodern ideas. It asks how colonial rule shaped the world and the knowledge we hold about it. Edward Said's book Orientalism, published in 1978, argued that European scholarship often portrayed the Middle East and Asia as timeless, irrational, and opposite to a rational West. Said did not simply say that individual scholars were prejudiced. He argued that the whole style of describing the region was tied to power.
+
+Now consider a worked example from sociology itself. The classical canon often treated colonialism as a side topic, a footnote to the story of European industrial growth. Yet the factories of Britain relied on cotton grown by enslaved people in the Americas and on markets in colonized lands. The sociologist Gurminder Bhambra calls the resulting blind spot a problem of connected histories. Her point is that you cannot explain modernity in Europe alone, because it was built through relations with the colonized world.
+
+Other scholars press the point in different ways. Raewyn Connell has argued that sociology has largely drawn its theory from the global North while treating the global South as a source of data. She calls for what she names southern theory, meaning ideas developed in places such as Africa, Latin America, and South Asia. Gayatri Spivak asked, in a famous essay, whether the subaltern can speak. A subaltern is someone pushed to the margins of power. Her worry was that even well-meaning scholars can end up speaking for people instead of listening to them.
+
+These critiques are contested, and fairly so. One objection concerns self-contradiction. If all grand claims are suspect, is the claim that they are suspect also suspect? Jürgen Habermas pressed a version of this, arguing that critique needs some standard of reason to work at all. Another objection is political. If no account is better than another, how do we condemn genocide or defend human rights? Defenders of postmodern thought reply that doubting universals is not the same as giving up on judgment.
+
+A second dispute concerns the classics themselves. Some scholars say the critics caricature Marx, Weber, and Durkheim, who did write about empire, race, and difference at times. Others reply that those writings were marginal to the theories they built. There is also a practical worry. Comparative research needs shared concepts, and a pure rejection of universals could make comparison impossible. Many sociologists therefore take a middle path. They keep general concepts but test them against varied cases and revise them.
+
+So these critiques leave sociology with a more demanding habit. Ask where a concept came from, whom it describes well, and whom it leaves out. That habit does not replace evidence. It sharpens how we gather and weigh it. Which brings us to the next module's starting question: once we have chosen our concepts carefully, how do we show that one thing really causes another? That is the work of causal inference and research design.
+
+## Key ideas
+
+- Postmodern thinkers such as Lyotard question grand narratives, the sweeping stories of progress that shaped early sociology.
+- Postcolonial scholars such as Said, Bhambra, and Connell argue that sociology often ignored colonialism and treated the global South as data instead of a source of theory.
+- Critics of these approaches raise the problem of self-contradiction and the worry that rejecting universals weakens moral judgment and comparison.
+- Many sociologists take a middle path, keeping general concepts while testing and revising them against varied cases.

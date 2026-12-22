@@ -1100,6 +1100,609 @@
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 101,
       "words": 724
+    },
+    "artificial-intelligence/m81-upper-division/m01-advanced-probabilistic-modeling/l01-directed-graphical-models": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 675
+    },
+    "artificial-intelligence/m81-upper-division/m01-advanced-probabilistic-modeling/l02-undirected-markov-random-fields": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 736
+    },
+    "artificial-intelligence/m81-upper-division/m01-advanced-probabilistic-modeling/l03-inference-in-latent-variable-models": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 53,
+      "words": 787
+    },
+    "artificial-intelligence/m81-upper-division/m01-advanced-probabilistic-modeling/l04-causal-inference-and-counterfactuals": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 737
+    },
+    "artificial-intelligence/m81-upper-division/m01-advanced-probabilistic-modeling/l05-monte-carlo-sampling-methods": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 921
+    },
+    "artificial-intelligence/m81-upper-division/m02-automated-reasoning-and-verification/l01-propositional-logic-and-satisfiability": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 814
+    },
+    "artificial-intelligence/m81-upper-division/m02-automated-reasoning-and-verification/l02-first-order-predicate-calculus": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 26,
+      "words": 810
+    },
+    "artificial-intelligence/m81-upper-division/m02-automated-reasoning-and-verification/l03-temporal-logic-for-system-dynamics": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 38,
+      "words": 736
+    },
+    "artificial-intelligence/m81-upper-division/m02-automated-reasoning-and-verification/l04-automated-program-verification": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 53,
+      "words": 753
+    },
+    "artificial-intelligence/m81-upper-division/m02-automated-reasoning-and-verification/l05-neural-network-formal-verification": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 887
+    },
+    "artificial-intelligence/m81-upper-division/m03-advanced-statistical-learning-theory/l01-pac-learning-framework": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 54,
+      "words": 808
+    },
+    "artificial-intelligence/m81-upper-division/m03-advanced-statistical-learning-theory/l02-vc-dimension-and-model-complexity": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 48,
+      "words": 1065
+    },
+    "artificial-intelligence/m81-upper-division/m03-advanced-statistical-learning-theory/l03-kernel-methods-and-hilbert-spaces": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 67,
+      "words": 984
+    },
+    "artificial-intelligence/m81-upper-division/m03-advanced-statistical-learning-theory/l04-non-parametric-density-estimation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 623,
+      "words": 687
+    },
+    "artificial-intelligence/m81-upper-division/m03-advanced-statistical-learning-theory/l05-information-theory-in-learning": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 50,
+      "words": 806
+    },
+    "artificial-intelligence/m81-upper-division/m04-deep-learning-optimization-and-scaling/l01-advanced-stochastic-optimization": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 804
+    },
+    "artificial-intelligence/m81-upper-division/m04-deep-learning-optimization-and-scaling/l02-regularization-and-generalization-strategies": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 817
+    },
+    "artificial-intelligence/m81-upper-division/m04-deep-learning-optimization-and-scaling/l03-distributed-training-architectures": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 87,
+      "words": 838
+    },
+    "artificial-intelligence/m81-upper-division/m04-deep-learning-optimization-and-scaling/l04-quantization-and-model-compression": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 701,
+      "words": 834
+    },
+    "artificial-intelligence/m81-upper-division/m04-deep-learning-optimization-and-scaling/l05-generative-adversarial-dynamics": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 65,
+      "words": 784
+    },
+    "artificial-intelligence/m81-upper-division/m05-multi-agent-systems-and-game-theory/l01-non-cooperative-game-theory": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 852
+    },
+    "artificial-intelligence/m81-upper-division/m05-multi-agent-systems-and-game-theory/l02-mechanism-design-and-auctions": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 886
+    },
+    "artificial-intelligence/m81-upper-division/m05-multi-agent-systems-and-game-theory/l03-cooperative-game-theory-and-coalition": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 100,
+      "words": 806
+    },
+    "artificial-intelligence/m81-upper-division/m05-multi-agent-systems-and-game-theory/l04-multi-agent-reinforcement-learning": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 950
+    },
+    "artificial-intelligence/m81-upper-division/m05-multi-agent-systems-and-game-theory/l05-social-choice-and-voting-theory": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 71,
+      "words": 751
+    },
+    "artificial-intelligence/m81-upper-division/m06-robotics-and-embodied-ai/l01-kinematics-and-dynamics-modeling": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 617,
+      "words": 847
+    },
+    "artificial-intelligence/m81-upper-division/m06-robotics-and-embodied-ai/l02-simultaneous-localization-and-mapping": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 885
+    },
+    "artificial-intelligence/m81-upper-division/m06-robotics-and-embodied-ai/l03-motion-planning-and-trajectory-generation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 721
+    },
+    "artificial-intelligence/m81-upper-division/m06-robotics-and-embodied-ai/l04-model-predictive-control": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 243,
+      "words": 790
+    },
+    "artificial-intelligence/m81-upper-division/m06-robotics-and-embodied-ai/l05-vision-language-action-models": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 38,
+      "words": 880
     }
   },
   "outline": {

@@ -394,7 +394,7 @@
       "id": "m81-upper-division",
       "title": "Upper Division",
       "level": "advanced",
-      "status": "planned",
+      "status": "available",
       "summary": "Computer Science at the level of the upper-division courses a major takes in the third and fourth years.",
       "modules": [
         {
@@ -586,6 +586,207 @@
               "id": "l05-byzantine-fault-tolerance-and-peer-networks",
               "title": "Byzantine Fault Tolerance and Peer Networks",
               "summary": "Learners will understand how systems reach agreement when participating nodes can exhibit arbitrary, deceptive, or malicious behavior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Computer Science at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-advanced-complexity-theory",
+          "title": "Advanced Complexity Theory",
+          "summary": "Graduate complexity classes, interactive proofs, and fine-grained computational barriers.",
+          "lessons": [
+            {
+              "id": "l01-time-and-space-hierarchy-theorems",
+              "title": "Time and Space Hierarchy Theorems",
+              "summary": "Understand how diagonalization proves that strictly more time or memory solves strictly harder problems."
+            },
+            {
+              "id": "l02-polynomial-hierarchy-and-oracles",
+              "title": "Polynomial Hierarchy and Oracles",
+              "summary": "Learn how alternating quantifiers generalize NP and why relativization blocks naive proof techniques."
+            },
+            {
+              "id": "l03-randomized-complexity-and-derandomization",
+              "title": "Randomized Complexity and Derandomization",
+              "summary": "Explore bounded-error probabilistic computation and how hardness assumptions enable pseudorandom generators."
+            },
+            {
+              "id": "l04-interactive-proofs-and-pcp-theorem",
+              "title": "Interactive Proofs and PCP Theorem",
+              "summary": "Discover how randomized verifiers check massive proofs with tiny spot checks and imply hardness of approximation."
+            },
+            {
+              "id": "l05-circuit-complexity-and-natural-proofs",
+              "title": "Circuit Complexity and Natural Proofs",
+              "summary": "Examine Boolean circuit lower bounds and the Razborov-Rudich barrier to proving P does not equal NP."
+            }
+          ]
+        },
+        {
+          "id": "m02-formal-verification-and-type-systems",
+          "title": "Formal Verification and Type Systems",
+          "summary": "Mathematical methods for proving software correctness and designing expressive type systems.",
+          "lessons": [
+            {
+              "id": "l01-lambda-calculus-and-normalization",
+              "title": "Lambda Calculus and Normalization",
+              "summary": "Understand simply typed lambda calculus and why well-typed programs always terminate."
+            },
+            {
+              "id": "l02-polymorphism-and-system-f",
+              "title": "Polymorphism and System F",
+              "summary": "Learn how parametric polymorphism gives rise to free theorems about generic functions."
+            },
+            {
+              "id": "l03-dependent-types-and-proof-assistants",
+              "title": "Dependent Types and Proof Assistants",
+              "summary": "See how the Curry-Howard correspondence turns program types into machine-checked mathematical theorems."
+            },
+            {
+              "id": "l04-hoare-logic-and-separation-logic",
+              "title": "Hoare Logic and Separation Logic",
+              "summary": "Master modular reasoning about mutable memory, aliasing, and pointer invariants."
+            },
+            {
+              "id": "l05-model-checking-and-temporal-logic",
+              "title": "Model Checking and Temporal Logic",
+              "summary": "Explore automated state-space exploration for verifying safety and liveness in concurrent systems."
+            }
+          ]
+        },
+        {
+          "id": "m03-large-scale-systems-and-storage",
+          "title": "Large-Scale Systems and Storage",
+          "summary": "Architecture of planet-scale databases, log-structured storage, and resilient cloud infrastructure.",
+          "lessons": [
+            {
+              "id": "l01-log-structured-merge-trees",
+              "title": "Log-Structured Merge Trees",
+              "summary": "Understand how write-optimized storage engines trade read amplification against write and space amplification."
+            },
+            {
+              "id": "l02-distributed-transactions-and-snapshot",
+              "title": "Distributed Transactions and Snapshot Isolation",
+              "summary": "Learn how multi-version concurrency control and two-phase commit handle global consistency anomalies."
+            },
+            {
+              "id": "l03-geo-replication-and-conflict-free-data-types",
+              "title": "Geo-Replication and Conflict-Free Data Types",
+              "summary": "Discover how convergent replicated data types achieve strong eventual consistency without coordination."
+            },
+            {
+              "id": "l04-dataflow-and-stream-processing-engines",
+              "title": "Dataflow and Stream Processing Engines",
+              "summary": "Examine event-time watermarks, windowing, and exactly-once semantics in unbounded data streams."
+            },
+            {
+              "id": "l05-datacenter-networking-and-tail-latency",
+              "title": "Datacenter Networking and Tail Latency",
+              "summary": "Understand congestion control, hedged requests, and why ninety-ninth percentile latency governs scale."
+            }
+          ]
+        },
+        {
+          "id": "m04-cryptography-and-zero-knowledge-protocols",
+          "title": "Cryptography and Zero-Knowledge Protocols",
+          "summary": "Provable security reductions, post-quantum primitives, and privacy-preserving computation.",
+          "lessons": [
+            {
+              "id": "l01-provable-security-and-reductionist-proofs",
+              "title": "Provable Security and Reductionist Proofs",
+              "summary": "Learn how cryptographers prove schemes secure by reducing attacks to hard mathematical problems."
+            },
+            {
+              "id": "l02-lattice-cryptography-and-learning",
+              "title": "Lattice Cryptography and Learning With Errors",
+              "summary": "Explore worst-case to average-case hardness on geometric lattices that resist quantum computers."
+            },
+            {
+              "id": "l03-zero-knowledge-proofs-and-succinct-arguments",
+              "title": "Zero-Knowledge Proofs and Succinct Arguments",
+              "summary": "Understand how a prover convinces a verifier of a computation without revealing private inputs."
+            },
+            {
+              "id": "l04-secure-multi-party-computation",
+              "title": "Secure Multi-Party Computation",
+              "summary": "Learn how mutually distrusting parties jointly compute functions while keeping inputs secret."
+            },
+            {
+              "id": "l05-differential-privacy-and-composition-bounds",
+              "title": "Differential Privacy and Composition Bounds",
+              "summary": "Master rigorous mathematical guarantees bounding what statistical queries reveal about individuals."
+            }
+          ]
+        },
+        {
+          "id": "m05-computer-systems-security",
+          "title": "Computer Systems Security",
+          "summary": "Hardware-software trust boundaries, isolation mechanisms, and defensive program analysis.",
+          "lessons": [
+            {
+              "id": "l01-memory-safety-and-control-flow-integrity",
+              "title": "Memory Safety and Control Flow Integrity",
+              "summary": "Understand how spatial and temporal memory bugs enable exploitation and how modern mitigations block them."
+            },
+            {
+              "id": "l02-microarchitectural-side-channel-attacks",
+              "title": "Microarchitectural Side-Channel Attacks",
+              "summary": "Explore how speculative execution and cache timing leak secrets across hardware privilege boundaries."
+            },
+            {
+              "id": "l03-virtualization-and-hardware-enclaves",
+              "title": "Virtualization and Hardware Enclaves",
+              "summary": "Learn how hypervisors and trusted execution environments isolate untrusted workloads."
+            },
+            {
+              "id": "l04-fuzzing-and-symbolic-execution",
+              "title": "Fuzzing and Symbolic Execution",
+              "summary": "Discover automated bug-finding methods that combine coverage guidance with constraint solving."
+            },
+            {
+              "id": "l05-supply-chain-and-protocol-security",
+              "title": "Supply Chain and Protocol Security",
+              "summary": "Examine reproducible builds, transparency logs, and formal analysis of network protocols."
+            }
+          ]
+        },
+        {
+          "id": "m06-parallel-and-heterogeneous-computing",
+          "title": "Parallel and Heterogeneous Computing",
+          "summary": "High-performance computation across multicore processors, graphics accelerators, and clusters.",
+          "lessons": [
+            {
+              "id": "l01-memory-consistency-models-in-hardware",
+              "title": "Memory Consistency Models in Hardware",
+              "summary": "Understand sequential consistency, release-acquire ordering, and why processors reorder memory operations."
+            },
+            {
+              "id": "l02-lock-free-and-wait-free-data-structures",
+              "title": "Lock-Free and Wait-Free Data Structures",
+              "summary": "Learn how atomic compare-and-swap primitives build progress guarantees without mutual exclusion."
+            },
+            {
+              "id": "l03-gpu-architecture-and-simt-execution",
+              "title": "GPU Architecture and SIMT Execution",
+              "summary": "Explore warp scheduling, memory coalescing, and occupancy optimization on massively parallel hardware."
+            },
+            {
+              "id": "l04-communication-avoiding-parallel-algorithms",
+              "title": "Communication-Avoiding Parallel Algorithms",
+              "summary": "Discover why data movement dominates energy and time costs more than arithmetic operations."
+            },
+            {
+              "id": "l05-domain-specific-compilers-and-accelerators",
+              "title": "Domain-Specific Compilers and Accelerators",
+              "summary": "Examine polyhedral optimization and hardware-software co-design for tensor and signal workloads."
             }
           ]
         }

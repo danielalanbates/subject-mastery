@@ -1088,6 +1088,609 @@
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 96,
       "words": 1047
+    },
+    "physics/m81-upper-division/m01-classical-mechanics-and-analytical-dynamics/l01-principle-of-least-action": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 808
+    },
+    "physics/m81-upper-division/m01-classical-mechanics-and-analytical-dynamics/l02-generalized-coordinates-and-euler-lagrange": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 99,
+      "words": 884
+    },
+    "physics/m81-upper-division/m01-classical-mechanics-and-analytical-dynamics/l03-symmetries-and-noethers-theorem": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 127,
+      "words": 753
+    },
+    "physics/m81-upper-division/m01-classical-mechanics-and-analytical-dynamics/l04-hamiltonian-mechanics-and-phase-space": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "coherence"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 908
+    },
+    "physics/m81-upper-division/m01-classical-mechanics-and-analytical-dynamics/l05-central-forces-and-orbital-precession": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 5
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 15,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 13,
+      "words": 892
+    },
+    "physics/m81-upper-division/m02-advanced-electrodynamics-and-vector-fields/l01-boundary-value-problems-in-electrostatics": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 772
+    },
+    "physics/m81-upper-division/m02-advanced-electrodynamics-and-vector-fields/l02-electric-and-magnetic-fields-in-matter": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 132,
+      "words": 968
+    },
+    "physics/m81-upper-division/m02-advanced-electrodynamics-and-vector-fields/l03-gauge-transformations-and-electromagnetic": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 732,
+      "words": 1043
+    },
+    "physics/m81-upper-division/m02-advanced-electrodynamics-and-vector-fields/l04-electromagnetic-waves-in-conductors": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 190,
+      "words": 850
+    },
+    "physics/m81-upper-division/m02-advanced-electrodynamics-and-vector-fields/l05-radiation-from-accelerating-charges": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 134,
+      "words": 1044
+    },
+    "physics/m81-upper-division/m03-quantum-mechanics-and-formalism/l01-hilbert-space-and-state-vectors": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 200,
+      "words": 1051
+    },
+    "physics/m81-upper-division/m03-quantum-mechanics-and-formalism/l02-quantum-operators-and-observables": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 227,
+      "words": 877
+    },
+    "physics/m81-upper-division/m03-quantum-mechanics-and-formalism/l03-quantum-harmonic-oscillator": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 58,
+      "words": 962
+    },
+    "physics/m81-upper-division/m03-quantum-mechanics-and-formalism/l04-quantum-angular-momentum-and-spin": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 30,
+      "words": 942
+    },
+    "physics/m81-upper-division/m03-quantum-mechanics-and-formalism/l05-quantum-perturbation-theory": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 115,
+      "words": 872
+    },
+    "physics/m81-upper-division/m04-statistical-mechanics-and-ensembles/l01-microstates-and-the-microcanonical-ensemble": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 575,
+      "words": 910
+    },
+    "physics/m81-upper-division/m04-statistical-mechanics-and-ensembles/l02-canonical-ensemble-and-partition-functions": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 163,
+      "words": 871
+    },
+    "physics/m81-upper-division/m04-statistical-mechanics-and-ensembles/l03-quantum-statistics-of-bosons-and-fermions": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1954,
+      "words": 815
+    },
+    "physics/m81-upper-division/m04-statistical-mechanics-and-ensembles/l04-degenerate-fermi-gases-and-bose-condensates": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 117,
+      "words": 890
+    },
+    "physics/m81-upper-division/m04-statistical-mechanics-and-ensembles/l05-phase-transitions-and-order-parameters": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 199,
+      "words": 831
+    },
+    "physics/m81-upper-division/m05-solid-state-and-condensed-matter-physics/l01-crystal-structures-and-reciprocal-lattices": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 138,
+      "words": 936
+    },
+    "physics/m81-upper-division/m05-solid-state-and-condensed-matter-physics/l02-phonons-and-lattice-thermal-capacity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 65,
+      "words": 978
+    },
+    "physics/m81-upper-division/m05-solid-state-and-condensed-matter-physics/l03-electronic-band-structure-of-solids": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 195,
+      "words": 923
+    },
+    "physics/m81-upper-division/m05-solid-state-and-condensed-matter-physics/l04-semiconductor-dynamics-and-carrier-transport": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 223,
+      "words": 952
+    },
+    "physics/m81-upper-division/m05-solid-state-and-condensed-matter-physics/l05-cooper-pairing-and-superconductivity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 1084
+    },
+    "physics/m81-upper-division/m06-relativistic-physics-and-quantum-fields/l01-four-vectors-and-relativistic-kinematics": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 833
+    },
+    "physics/m81-upper-division/m06-relativistic-physics-and-quantum-fields/l02-relativistic-electrodynamics-and-field": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 799
+    },
+    "physics/m81-upper-division/m06-relativistic-physics-and-quantum-fields/l03-nuclear-structure-and-radioactive-decay": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 33,
+      "words": 1059
+    },
+    "physics/m81-upper-division/m06-relativistic-physics-and-quantum-fields/l04-elementary-particles-and-the-standard-model": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 458,
+      "words": 938
+    },
+    "physics/m81-upper-division/m06-relativistic-physics-and-quantum-fields/l05-spacetime-curvature-and-general-relativity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 226,
+      "words": 998
     }
   },
   "outline": {
@@ -1100,5 +1703,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-21",
+    "hand_reviewed": true,
+    "model": "gemini-neon-high"
   }
 }

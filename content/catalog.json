@@ -209,7 +209,7 @@
       "title": "Ancient Civilizations",
       "tagline": "Mesopotamia, Egypt, Greece, Rome, India and China in depth.",
       "category": "History",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "philosophy",
@@ -223,14 +223,14 @@
       "title": "Ethics",
       "tagline": "Major moral theories and how they apply to real decisions.",
       "category": "Humanities",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "literature",
       "title": "Literature",
       "tagline": "Reading the great works of world literature and how stories mean.",
       "category": "Humanities",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "art-history",
@@ -244,7 +244,7 @@
       "title": "Music Theory",
       "tagline": "Notes, scales, harmony, rhythm and form, explained for the ear.",
       "category": "Arts",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "rhetoric-and-writing",
@@ -258,21 +258,21 @@
       "title": "Latin",
       "tagline": "The language of Rome, the church and centuries of scholarship.",
       "category": "Languages",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "koine-greek",
       "title": "Koine Greek",
       "tagline": "The Greek of the New Testament and the early church.",
       "category": "Languages",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "biblical-hebrew",
       "title": "Biblical Hebrew",
       "tagline": "The language of the Hebrew Bible, from alphabet to reading.",
       "category": "Languages",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "church-history",
@@ -286,28 +286,28 @@
       "title": "Christian Apologetics",
       "tagline": "The classic arguments and evidence offered for the Christian faith.",
       "category": "Theology & Religion",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "world-religions",
       "title": "World Religions",
       "tagline": "The beliefs, practices and histories of the world's major religions.",
       "category": "Theology & Religion",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "engineering-basics",
       "title": "Engineering Basics",
       "tagline": "Forces, materials, circuits and how engineers design things that work.",
       "category": "Engineering & Technology",
-      "status": "planned"
+      "status": "available"
     },
     {
       "id": "electronics",
       "title": "Electronics",
       "tagline": "Current, voltage, components and the circuits inside every device.",
       "category": "Engineering & Technology",
-      "status": "planned"
+      "status": "available"
     }
   ]
 }

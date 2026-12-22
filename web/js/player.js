@@ -33,13 +33,15 @@ function emitter() {
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-export function createAudioEngine(src, { rate = 1 } = {}) {
+export function createAudioEngine(src, { rate = 1, muted = false } = {}) {
   const ev = emitter();
   const audio = new Audio();
+  audio.playsInline = true;
   audio.preload = 'metadata';
-  audio.src = src;
+  audio.muted = Boolean(muted);
   audio.defaultPlaybackRate = rate;
   audio.playbackRate = rate;
+  audio.src = src;
   let destroyed = false;
   let buffering = false;
 
@@ -47,7 +49,9 @@ export function createAudioEngine(src, { rate = 1 } = {}) {
   audio.addEventListener('play', onState);
   audio.addEventListener('pause', onState);
   audio.addEventListener('playing', () => { buffering = false; onState(); });
+  audio.addEventListener('canplay', () => { buffering = false; onState(); });
   audio.addEventListener('waiting', () => { buffering = true; onState(); });
+  audio.addEventListener('stalled', () => { buffering = true; onState(); });
   audio.addEventListener('timeupdate', () => ev.emit('time'));
   audio.addEventListener('seeked', () => ev.emit('time'));
   audio.addEventListener('durationchange', () => ev.emit('time'));

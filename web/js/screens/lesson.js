@@ -411,14 +411,23 @@ export async function renderLesson(ctx, route) {
       }),
     ];
     if (e.kind === 'audio') {
-      offs.push(e.on('ready', () => {
-        if (!pendingSwap) { applyResume(); return; }
+      const onReady = () => {
+        if (!pendingSwap) {
+          if (e.el && e.el.muted) e.el.muted = false;
+          applyResume();
+          return;
+        }
         // A voice change: carry on from the same point in the page.
         const swap = pendingSwap;
         pendingSwap = null;
         if (e.duration && swap.frac > 0) e.seekTo(Math.max(0, swap.frac * e.duration - 1));
-        e.el.muted = false;
+        if (e.el) e.el.muted = false;
+      };
+      offs.push(e.on('ready', onReady));
+      offs.push(e.on('time', () => {
+        if (!pendingSwap && e.el && e.el.muted) e.el.muted = false;
       }));
+      if (e.el && e.el.readyState >= 1) onReady();
     }
     unbindEngine = () => offs.forEach((off) => off());
     updateControls();
@@ -436,11 +445,10 @@ export async function renderLesson(ctx, route) {
     setSourceNote('audio');
     controls.hidden = false;
     resumeNote.hidden = true;
-    const e = createAudioEngine(next.audio, { rate: ctx.prefs.get().rate });
+    const e = createAudioEngine(next.audio, { rate: ctx.prefs.get().rate, muted: keepPlaying && pendingSwap.frac > 0 });
     bind(e);
     if (keepPlaying) {
       // Start inside this user gesture (Safari), silently until the seek lands.
-      if (pendingSwap.frac > 0) e.el.muted = true;
       e.play();
     }
     drawVoice();

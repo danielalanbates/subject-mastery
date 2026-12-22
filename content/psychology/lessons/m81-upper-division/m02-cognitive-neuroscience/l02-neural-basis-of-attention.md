@@ -1,0 +1,25 @@
+# The Neural Basis of Attention
+
+You are at a loud party, deep in conversation. Across the room, someone says your name. Your head turns before you consciously decide to turn it. How did your brain pick one voice out of dozens, ignore the rest, and still catch something important in the noise? That puzzle is the core of attention research.
+
+Attention is the set of processes that favor some information over other information. Because the brain cannot process everything at full depth, it must select. Selective attention means boosting what matters for your current goal and dampening what does not. The biased competition model offers a leading theoretical framework here. It suggests that various stimuli in our environment compete for neural representation. Attention resolves this competition by biasing the system toward the stimuli that are most relevant to our goals.
+
+Two broad networks do much of this work. The dorsal attention network runs from the intraparietal sulcus, located in the upper parietal lobe, to the frontal eye fields, situated in the frontal cortex. This network is linked to voluntary, goal-driven, top-down attention, such as searching a crowd for a friend in a red coat. The second system is the ventral attention network. It involves the temporoparietal junction and the inferior frontal gyrus. This network is linked to reorienting, or the jolt when something unexpected and relevant appears, such as hearing your name. While top-down refers to your goals steering attention and bottom-up refers to a stimulus grabbing it, researchers continue to study how these networks interact dynamically.
+
+How do we know these regions matter? Lesion evidence provides a powerful argument for necessity. After damage to the right parietal lobe, some people show hemispatial neglect. They fail to notice the left side of space. A patient may eat food from only the right half of the plate or shave only the right side of the face. Their eyes and vision are intact. The problem is attending, not seeing. This phenomenon is strikingly asymmetrical; severe neglect is far more common and persistent after right hemisphere damage than after left hemisphere damage. Because lesion studies demonstrate that damage to a specific region leads to a specific functional deficit, this evidence supports the causal claim that these regions are necessary for spatial attention.
+
+Imaging adds a different kind of evidence. In classic experiments, people keep their eyes fixed on a center point while covertly attending to one side. Functional magnetic resonance imaging, which tracks blood flow as a proxy for neural activity, shows increased activity in visual areas that represent the attended side, located in the opposite hemisphere, even though the visual input has not changed. Attention changes how strongly sensory areas respond. Frontal and parietal regions appear to send signals that bias those areas, like a manager telling a team where to look.
+
+Consider a task where you search for a single tilted line among many vertical ones. If the tilted line is bright and unique, it seems to pop out, which is largely a bottom-up process. Make it harder—look for a green tilted line among green vertical and red tilted lines—and you must apply a rule. This search slows down and recruits frontal and parietal regions more strongly. The same eyes and the same screen lead to different neural demands.
+
+Be careful about one tempting conclusion. Brain activity during attention does not mean one spot is the attention center. Attention involves many regions working together. While imaging shows association, stronger causal evidence comes from lesions and methods that temporarily disrupt a region, such as transcranial magnetic stimulation, which uses a magnetic pulse to briefly interfere with local activity. Disrupting parietal areas can shift how people handle competing items.
+
+There are open problems too. Scientists still argue about how attention relates to awareness. Also, popular claims that multitasking works well are a myth. Most evidence shows that attending to two demanding tasks at once usually costs speed or accuracy in both. Once the brain selects what to attend to, a next question arises: what gets stored? That leads us to memory and the hippocampus in the next lesson.
+
+## Key ideas
+
+- The biased competition model explains how the brain resolves competition between stimuli by favoring those most relevant to current goals.
+- The dorsal attention network, involving the intraparietal sulcus and frontal eye fields, supports voluntary top-down control.
+- The ventral attention network, involving the temporoparietal junction and inferior frontal gyrus, supports reorienting to unexpected stimuli.
+- Hemispatial neglect, which is far more severe after right-hemisphere damage, demonstrates that attention is a distinct process from basic vision.
+- Multitasking is a myth because the brain cannot process multiple demanding tasks simultaneously without a cost to performance.

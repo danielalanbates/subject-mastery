@@ -700,6 +700,583 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 59,
       "words": 911
+    },
+    "world-history/m81-upper-division/m01-comparative-historiography-and-global/l01-global-microhistory-and-scale": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 624,
+      "words": 691
+    },
+    "world-history/m81-upper-division/m01-comparative-historiography-and-global/l02-subaltern-studies-and-postcolonial": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 7,
+      "words": 859
+    },
+    "world-history/m81-upper-division/m01-comparative-historiography-and-global/l03-spatial-history-and-cartographic-analysis": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 621,
+      "words": 788
+    },
+    "world-history/m81-upper-division/m01-comparative-historiography-and-global/l04-comparative-approaches-to-world-history": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 15,
+      "words": 780
+    },
+    "world-history/m81-upper-division/m01-comparative-historiography-and-global/l05-oral-traditions-and-alternative-archives": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 608,
+      "words": 821
+    },
+    "world-history/m81-upper-division/m02-environmental-history-and-global-ecologies/l01-little-ice-age-and-global-crisis": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 949
+    },
+    "world-history/m81-upper-division/m02-environmental-history-and-global-ecologies/l02-irrigation-regimes-and-hydraulic-empires": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 70,
+      "words": 790
+    },
+    "world-history/m81-upper-division/m02-environmental-history-and-global-ecologies/l03-disease-vectors-and-planetary-epizootics": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 53,
+      "words": 698
+    },
+    "world-history/m81-upper-division/m02-environmental-history-and-global-ecologies/l04-forestry-and-pre-industrial-resource-regimes": {
+      "date": "2026-12-16",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 6
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 773
+    },
+    "world-history/m81-upper-division/m02-environmental-history-and-global-ecologies/l05-historiography-of-the-anthropocene": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 871
+    },
+    "world-history/m81-upper-division/m03-maritime-worlds-and-oceanic-history/l01-mediterranean-as-a-contact-zone": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 840
+    },
+    "world-history/m81-upper-division/m03-maritime-worlds-and-oceanic-history/l02-indian-ocean-arena": {
+      "date": "2026-12-16",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 110,
+      "words": 852
+    },
+    "world-history/m81-upper-division/m03-maritime-worlds-and-oceanic-history/l03-red-sea-and-persian-gulf-networks": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 233,
+      "words": 801
+    },
+    "world-history/m81-upper-division/m03-maritime-worlds-and-oceanic-history/l04-trans-pacific-encounters-and-manila-galleons": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 132,
+      "words": 821
+    },
+    "world-history/m81-upper-division/m03-maritime-worlds-and-oceanic-history/l05-indigenous-seafaring-and-oceanic-navigation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 94,
+      "words": 882
+    },
+    "world-history/m81-upper-division/m04-frontiers-borderlands-and-imperial/l01-nomadic-sedentary-interactions-in-inner": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 87,
+      "words": 794
+    },
+    "world-history/m81-upper-division/m04-frontiers-borderlands-and-imperial/l02-middle-grounds-in-north-american-borderlands": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 169,
+      "words": 771
+    },
+    "world-history/m81-upper-division/m04-frontiers-borderlands-and-imperial/l03-ottoman-habsburg-military-frontier": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 248,
+      "words": 882
+    },
+    "world-history/m81-upper-division/m04-frontiers-borderlands-and-imperial/l04-zomia-and-upland-southeast-asia": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 133,
+      "words": 951
+    },
+    "world-history/m81-upper-division/m04-frontiers-borderlands-and-imperial/l05-extraterritoriality-and-imperial-treaty": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 123,
+      "words": 941
+    },
+    "world-history/m81-upper-division/m05-global-commodity-chains-and-capital/l01-global-silver-trade": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 58,
+      "words": 877
+    },
+    "world-history/m81-upper-division/m05-global-commodity-chains-and-capital/l02-sugar-slavery-and-capital-formation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 1033
+    },
+    "world-history/m81-upper-division/m05-global-commodity-chains-and-capital/l03-indian-textile-global-empire": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 962
+    },
+    "world-history/m81-upper-division/m05-global-commodity-chains-and-capital/l04-opium-trade-and-free-trade-imperialism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 201,
+      "words": 1008
+    },
+    "world-history/m81-upper-division/m05-global-commodity-chains-and-capital/l05-rubber-oil-and-modern-resource-extractivism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 120,
+      "words": 972
+    },
+    "world-history/m81-upper-division/m06-comparative-revolutions-and-state/l01-structural-causes-of-state-collapse": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 67,
+      "words": 1011
+    },
+    "world-history/m81-upper-division/m06-comparative-revolutions-and-state/l02-eurasian-revolutions-of-1905-to-1911": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 170,
+      "words": 1042
+    },
+    "world-history/m81-upper-division/m06-comparative-revolutions-and-state/l03-peasant-insurgencies-and-social-revolutions": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 1021
+    },
+    "world-history/m81-upper-division/m06-comparative-revolutions-and-state/l04-cold-war-in-the-global-south": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1022
+    },
+    "world-history/m81-upper-division/m06-comparative-revolutions-and-state/l05-transitional-justice-and-historical-memory": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 1016
     }
   },
   "outline": {

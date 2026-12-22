@@ -1,0 +1,23 @@
+# Epistemic Logic and Knowledge
+
+Imagine two people sitting across from each other in a brightly lit train carriage. A sudden gust of wind blows mud against the windowpane, and both passengers instantly have mud smeared across their foreheads. The first passenger looks at the second, laughs at the muddy mark, yet remains entirely oblivious to the identical streak on their own face. In our previous journey through temporal logic, we tracked how propositions change truth values across time. Now, in epistemic logic, we shift our focus from the timeline to the mind. We investigate what agents know, what they believe, and how those mental states shift as they interact with one another.
+
+To formalize these concepts within possible world semantics, we adapt the machinery of modal logic. Recall that necessity and possibility rely on accessibility relations between possible worlds. Epistemic logic adopts this exact architecture, but reinterprets accessibility through the lens of information and epistemic indistinguishability. For a given agent, a possible world is accessible from the current world if, for all that the agent knows, they could be in that world. If your evidence does not allow you to tell the difference between the actual room and an alternative room where your keys are in the drawer instead of on the table, both worlds are equally accessible to your epistemic state.
+
+We use specialized modal operators to capture these cognitive stances. We write capital K to represent that an agent knows a proposition, and capital B to represent that an agent believes it. When we say an agent knows that a statement is true, we mean more than just that the statement happens to be true and the agent believes it. Epistemic logic inherits the classical philosophical requirement that knowledge must be truthful.
+
+In our possible world semantics, this truth requirement corresponds to a fundamental axiom of epistemic systems, often called axiom T. This axiom states that if an agent knows a proposition, then that proposition is true in the actual world. You cannot know something that is false. In terms of accessibility, axiom T requires that the actual world must always be accessible from itself for every agent. An agent can never successfully partition the actual world out of their epistemic alternatives because reality itself constrains what can be known.
+
+Belief, however, operates under looser rules. An agent can hold false beliefs, which means belief systems drop axiom T. Instead, standard systems of belief, known as doxastic logics, typically adopt a consistency requirement, known as axiom D. This axiom dictates that if an agent believes a proposition, they cannot simultaneously believe its negation. You cannot logically maintain a state of belief that forces you into an explicit contradiction across all your accessible doxastic alternatives.
+
+When we transition from individual knowledge to interactive scenarios, epistemic logic reveals its true power. Consider a group of agents trying to solve a puzzle, such as our muddy train passengers. As each passenger observes the other, they do not merely process raw data. They reason about what the other person knows, and what the other person knows about their knowledge. Epistemic logic models this interactive depth by indexing our knowledge operators with agent subscripts, allowing us to construct complex chains of mutual awareness.
+
+These formal models allow philosophers and computer scientists to rigorously analyze protocols in distributed systems, game theory, and artificial intelligence. By mapping out the web of accessibility relations, we can prove precisely when a piece of information becomes common knowledge among a group, meaning everyone knows it, everyone knows that everyone knows it, and so on ad infinitum.
+
+As we leave the architecture of beliefs and knowledge behind, we must prepare to question the very binary nature of truth itself. In our next session, we will step away from classical bivalued systems to explore many-valued logics and fuzzy truth, where statements can inhabit gradients between absolute truth and absolute falsehood.
+
+## Key ideas
+- Epistemic logic models what agents know and believe by adapting the possible worlds semantics of modal logic.
+- The knowledge operator requires that whatever an agent knows must be true in the actual world, reflecting the accessibility axiom T.
+- Belief systems drop the truth requirement while maintaining internal consistency through doxastic axioms.
+- Indexing modal operators with agent subscripts allows formal systems to capture interactive reasoning and mutual awareness.

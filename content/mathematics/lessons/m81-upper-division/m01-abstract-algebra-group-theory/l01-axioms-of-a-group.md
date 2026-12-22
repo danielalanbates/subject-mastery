@@ -1,0 +1,26 @@
+# The Axioms of a Group
+
+Imagine you are holding a plain square piece of paper in your hands. You can rotate it by ninety degrees, or flip it over, and you can perform one of these actions right after another. If you rotate it twice, you get the same result as a single rotation of one hundred eighty degrees. If you flip it and then rotate it, you get a different arrangement than if you rotate it first and then flip it. This collection of physical movements, along with the rule of combining them one after another, forms a rigid and reliable algebraic pattern. In abstract algebra, we strip away the physical paper and study the pure skeleton of this pattern, which mathematicians call a group.
+
+To build a group, we start with a set of elements and a binary operation that combines any two elements in that set to produce a third element. For the structure to earn the name of a group, this operation must satisfy four precise conditions, known as the group axioms. Think of these axioms as the foundational bylaws of an exclusive club. If an operation and a set violate even one of these four bylaws, the club membership is denied.
+
+The first axiom is closure. Closure means that when you take any two elements from your set and apply your operation, the resulting element must also live inside that exact same set. If you multiply two integers under ordinary multiplication, you always get another integer, so the set of integers is closed under multiplication. But if you take two integers and divide them, you might get a fraction, which means the set of integers is not closed under division. Closure guarantees that your mathematical universe has no sudden exits; you never wander outside the boundaries when you combine things.
+
+The second axiom is associativity. For any three elements in your set, the way you group them when applying the operation does not matter. If you have three elements, say, the first combined with the result of the second combined with the third, that yields the exact same final outcome as combining the result of the first combined with the second, with the third element. Think of the operation as an assembly line where the order of operations within parentheses can shift freely without changing the final product.
+
+The third axiom requires the existence of a special element called the identity. Every group must contain one unique element that acts like a mirror. When you combine this identity element with any other element in the set, using the operation in either direction, that other element remains completely unchanged. Under ordinary addition, the number zero serves as this identity because adding zero to any number leaves that number alone. Under ordinary multiplication, the number one plays the exact same role.
+
+The fourth and final axiom is the existence of inverses. For every single element in your group, there must be a matching partner in the same set, known as its inverse. When you combine an element with its inverse, the operation neutralizes them both and yields the identity element. If your operation is addition, the inverse of seven is negative seven, because seven plus negative seven gives you zero, the additive identity. If your operation is multiplication, the inverse of four is one fourth, because four times one fourth gives you one, the multiplicative identity.
+
+Let us check these four rules on a concrete example. Consider the set of all integers under the operation of ordinary addition. Closure holds because the sum of any two integers is always an integer. Associativity holds because the grouping of integers in addition never changes the sum. The identity element is zero, because adding zero to any integer leaves it unchanged. And every integer has an additive inverse, which is its negative counterpart. Because all four axioms are satisfied, the integers under addition form a group.
+
+If an operation happens to be commutative, meaning the order of combination never matters, mathematicians call the resulting structure an abelian group, honoring the brilliant nineteenth-century mathematician Niels Henrik Abel. Not all groups are abelian, however, and the non-commutative cases often reveal deeper geometric structures. As you move forward, you will see how these four simple axioms govern everything from the symmetries of geometric shapes to the cryptography securing digital communication.
+
+In our next lesson, we will look inside these structures by examining subgroups, which are smaller groups living safely within larger ones, and explore how a handful of elements can generate an entire group.
+
+## Key ideas
+- A group consists of a set paired with a binary operation that satisfies the four foundational axioms of closure, associativity, identity, and inverses.
+- Closure ensures that combining any two elements within the set always yields another element that also belongs to the set.
+- Associativity guarantees that the grouping of elements during successive operations does not alter the final result.
+- The identity element acts as a neutral partner that leaves any element unchanged when combined with it.
+- Inverses ensure that every element has a matching counterpart in the set that neutralizes it back to the identity element.

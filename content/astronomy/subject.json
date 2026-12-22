@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Astronomy at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-radiative-processes-in-astrophysics",
+          "title": "Radiative Processes in Astrophysics",
+          "summary": "How cosmic matter emits, absorbs, scatters, and polarizes electromagnetic radiation.",
+          "lessons": [
+            {
+              "id": "l01-radiative-transfer-and-source-functions",
+              "title": "Radiative Transfer and Source Functions",
+              "summary": "Understand optical depth, local thermodynamic equilibrium, and how emergent spectra encode physical conditions."
+            },
+            {
+              "id": "l02-bremsstrahlung-and-free-free-emission",
+              "title": "Bremsstrahlung and Free-Free Emission",
+              "summary": "Learn how hot ionized plasmas in galaxy clusters and nebulae radiate thermal continuum light."
+            },
+            {
+              "id": "l03-inverse-compton-scattering-and-sunyaev",
+              "title": "Inverse Compton Scattering and Sunyaev-Zeldovich Effect",
+              "summary": "Explore how relativistic electrons upscatter low-energy photons and imprint galaxy clusters on the CMB."
+            },
+            {
+              "id": "l04-astrophysical-masers-and-non-lte-lines",
+              "title": "Astrophysical Masers and Non-LTE Lines",
+              "summary": "Discover how population inversions in cosmic clouds enable precision distance and magnetic-field measurements."
+            },
+            {
+              "id": "l05-polarization-and-cosmic-magnetic-fields",
+              "title": "Polarization and Cosmic Magnetic Fields",
+              "summary": "Understand Faraday rotation, dust alignment, and synchrotron polarization across galaxies."
+            }
+          ]
+        },
+        {
+          "id": "m02-astrophysical-fluid-dynamics-and-mhd",
+          "title": "Astrophysical Fluid Dynamics and MHD",
+          "summary": "Shocks, instabilities, turbulence, and magnetic dynamos shaping stars and galaxies.",
+          "lessons": [
+            {
+              "id": "l01-supersonic-shocks-and-supernova-remnants",
+              "title": "Supersonic Shocks and Supernova Remnants",
+              "summary": "Understand Rankine-Hugoniot jump conditions, Sedov-Taylor expansion, and radiative shock cooling."
+            },
+            {
+              "id": "l02-fluid-instabilities-in-cosmic-flows",
+              "title": "Fluid Instabilities in Cosmic Flows",
+              "summary": "Learn how Rayleigh-Taylor, Kelvin-Helmholtz, and thermal instabilities mix astrophysical gases."
+            },
+            {
+              "id": "l03-magnetohydrodynamics-and-flux-freezing",
+              "title": "Magnetohydrodynamics and Flux Freezing",
+              "summary": "Explore how conducting cosmic plasmas couple magnetic fields to gas motion and launch jets."
+            },
+            {
+              "id": "l04-magnetorotational-instability-and-accretion",
+              "title": "Magnetorotational Instability and Accretion",
+              "summary": "Discover how weak magnetic fields drive angular momentum transport inside accretion disks."
+            },
+            {
+              "id": "l05-astrophysical-turbulence-and-dynamos",
+              "title": "Astrophysical Turbulence and Dynamos",
+              "summary": "Examine compressible turbulence in molecular clouds and magnetic field amplification in stars and galaxies."
+            }
+          ]
+        },
+        {
+          "id": "m03-exoplanets-and-planet-formation-theory",
+          "title": "Exoplanets and Planet Formation Theory",
+          "summary": "Protoplanetary disk evolution, planetary migration, atmospheric spectroscopy, and habitability.",
+          "lessons": [
+            {
+              "id": "l01-dust-growth-and-planetesimal-formation",
+              "title": "Dust Growth and Planetesimal Formation",
+              "summary": "Understand radial drift barriers, streaming instabilities, and how millimeter grains build planetesimals."
+            },
+            {
+              "id": "l02-core-accretion-pebble-accretion",
+              "title": "Core Accretion Pebble Accretion and Migration",
+              "summary": "Learn how gas giants assemble rapidly and how disk torques rearrange planetary architectures."
+            },
+            {
+              "id": "l03-exoplanet-atmospheric-retrieval",
+              "title": "Exoplanet Atmospheric Retrieval",
+              "summary": "Explore transmission, emission, and phase-curve spectroscopy for inferring composition and clouds."
+            },
+            {
+              "id": "l04-atmospheric-escape-and-demographics",
+              "title": "Atmospheric Escape and Demographics",
+              "summary": "Discover how photoevaporation and core-powered mass loss carve the radius valley of small planets."
+            },
+            {
+              "id": "l05-biosignatures-and-false-positives",
+              "title": "Biosignatures and False Positives",
+              "summary": "Examine disequilibrium atmospheric chemistry and rigorous criteria for evaluating signs of life."
+            }
+          ]
+        },
+        {
+          "id": "m04-compact-objects-and-gravitational-wave",
+          "title": "Compact Objects and Gravitational-Wave Astronomy",
+          "summary": "Degenerate matter, neutron star interiors, binary evolution, and multi-messenger astrophysics.",
+          "lessons": [
+            {
+              "id": "l01-white-dwarf-cooling-and-type-ia-progenitors",
+              "title": "White Dwarf Cooling and Type Ia Progenitors",
+              "summary": "Understand crystallization in white dwarfs and the competing single- and double-degenerate explosion channels."
+            },
+            {
+              "id": "l02-neutron-star-equation-of-state",
+              "title": "Neutron Star Equation of State",
+              "summary": "Learn how pulsar masses, radii, and tidal deformability constrain ultradense nuclear matter."
+            },
+            {
+              "id": "l03-pulsar-magnetospheres-and-fast-radio-bursts",
+              "title": "Pulsar Magnetospheres and Fast Radio Bursts",
+              "summary": "Explore coherent radio emission, magnetar flares, and propagation through intergalactic plasma."
+            },
+            {
+              "id": "l04-binary-compact-object-formation-channels",
+              "title": "Binary Compact Object Formation Channels",
+              "summary": "Compare isolated common-envelope evolution with dynamical assembly inside dense star clusters."
+            },
+            {
+              "id": "l05-kilonovae-and-heavy-element-nucleosynthesis",
+              "title": "Kilonovae and Heavy Element Nucleosynthesis",
+              "summary": "Discover how neutron-star mergers power rapid neutron capture and multi-messenger cosmology."
+            }
+          ]
+        },
+        {
+          "id": "m05-galaxy-formation-and-large-scale-structure",
+          "title": "Galaxy Formation and Large-Scale Structure",
+          "summary": "Hierarchical dark-matter assembly, baryonic feedback, and cosmological simulations.",
+          "lessons": [
+            {
+              "id": "l01-linear-perturbation-growth-and-halo-mass",
+              "title": "Linear Perturbation Growth and Halo Mass Function",
+              "summary": "Understand how tiny primordial density fluctuations collapse into the cosmic hierarchy of dark-matter halos."
+            },
+            {
+              "id": "l02-gas-cooling-and-stellar-feedback",
+              "title": "Gas Cooling and Stellar Feedback",
+              "summary": "Learn why supernova winds and radiation regulate star formation efficiency in low-mass galaxies."
+            },
+            {
+              "id": "l03-agn-feedback-and-quenching-of-massive",
+              "title": "AGN Feedback and Quenching of Massive Galaxies",
+              "summary": "Explore how supermassive black holes heat cluster gas and shut down star formation."
+            },
+            {
+              "id": "l04-gravitational-lensing-and-dark-matter",
+              "title": "Gravitational Lensing and Dark Matter Mapping",
+              "summary": "Discover how strong, weak, and microlensing weigh invisible mass across cosmic scales."
+            },
+            {
+              "id": "l05-cosmological-hydrodynamical-simulations",
+              "title": "Cosmological Hydrodynamical Simulations",
+              "summary": "Examine subgrid physics, resolution limits, and comparing synthetic universes with deep sky surveys."
+            }
+          ]
+        },
+        {
+          "id": "m06-observational-instrumentation",
+          "title": "Observational Instrumentation and Astrostatistics",
+          "summary": "Adaptive optics, interferometry, survey pipelines, and Bayesian inference in modern astronomy.",
+          "lessons": [
+            {
+              "id": "l01-adaptive-optics-and-high-contrast-imaging",
+              "title": "Adaptive Optics and High-Contrast Imaging",
+              "summary": "Understand wavefront sensing, deformable mirrors, and coronagraphs that cancel atmospheric blurring."
+            },
+            {
+              "id": "l02-radio-and-optical-interferometry",
+              "title": "Radio and Optical Interferometry",
+              "summary": "Learn aperture synthesis, visibility planes, and very-long-baseline imaging of black hole shadows."
+            },
+            {
+              "id": "l03-time-domain-surveys-and-transient",
+              "title": "Time-Domain Surveys and Transient Classification",
+              "summary": "Explore difference imaging, alert brokers, and real-time follow-up of millions of nightly alerts."
+            },
+            {
+              "id": "l04-bayesian-inference-and-hierarchical-models",
+              "title": "Bayesian Inference and Hierarchical Models",
+              "summary": "Master likelihood construction, selection biases, and population inference from noisy astronomical data."
+            },
+            {
+              "id": "l05-spectrographs-detectors-and-systematic",
+              "title": "Spectrographs Detectors and Systematic Calibration",
+              "summary": "Examine quantum efficiency, radial-velocity precision limits, and mitigating instrumental systematics."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -590,6 +590,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Anatomy & Physiology at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-cellular-signaling-and-membrane-biophysics",
+          "title": "Cellular Signaling and Membrane Biophysics",
+          "summary": "Quantitative membrane transport, ion-channel gating, and intracellular signaling dynamics.",
+          "lessons": [
+            {
+              "id": "l01-patch-clamp-biophysics-and-channel-gating",
+              "title": "Patch-Clamp Biophysics and Channel Gating",
+              "summary": "Understand single-channel conductance, voltage sensors, and Markov models of ion-channel kinetics."
+            },
+            {
+              "id": "l02-calcium-microdomains-and-oscillatory",
+              "title": "Calcium Microdomains and Oscillatory Signaling",
+              "summary": "Learn how localized calcium sparks and frequency-encoded waves direct distinct cellular outcomes."
+            },
+            {
+              "id": "l03-g-protein-coupled-receptor-biased-signaling",
+              "title": "G-Protein Coupled Receptor Biased Signaling",
+              "summary": "Explore arrestin pathways, receptor desensitization, and how different ligands steer downstream cascades."
+            },
+            {
+              "id": "l04-mechanotransduction-and-cytoskeletal-tension",
+              "title": "Mechanotransduction and Cytoskeletal Tension",
+              "summary": "Discover how Piezo channels and focal adhesions convert physical forces into gene expression."
+            },
+            {
+              "id": "l05-epithelial-polarity-and-tight-junction",
+              "title": "Epithelial Polarity and Tight Junction Regulation",
+              "summary": "Examine paracellular permeability barriers and coordinated vectorial transport across mucosal sheets."
+            }
+          ]
+        },
+        {
+          "id": "m02-systems-neuroscience-and-neural-circuits",
+          "title": "Systems Neuroscience and Neural Circuits",
+          "summary": "Network-level brain computation, sleep physiology, pain modulation, and autonomic integration.",
+          "lessons": [
+            {
+              "id": "l01-cortical-microcircuits-and-canonical",
+              "title": "Cortical Microcircuits and Canonical Computation",
+              "summary": "Understand how layered excitatory and inhibitory neuron classes balance gain and sparse coding."
+            },
+            {
+              "id": "l02-neural-oscillations-and-cross-frequency",
+              "title": "Neural Oscillations and Cross-Frequency Coupling",
+              "summary": "Learn how theta, gamma, and sharp-wave ripples coordinate information routing and consolidation."
+            },
+            {
+              "id": "l03-circadian-clocks-and-sleep-architecture",
+              "title": "Circadian Clocks and Sleep Architecture",
+              "summary": "Explore suprachiasmatic molecular feedback loops, glymphatic clearance, and homeostatic sleep drive."
+            },
+            {
+              "id": "l04-descending-pain-modulation-and-central",
+              "title": "Descending Pain Modulation and Central Sensitization",
+              "summary": "Discover how brainstem circuits amplify or suppress nociception and how chronic pain persists."
+            },
+            {
+              "id": "l05-central-autonomic-network-integration",
+              "title": "Central Autonomic Network Integration",
+              "summary": "Examine how insular, hypothalamic, and medullary nuclei coordinate visceral homeostasis under stress."
+            }
+          ]
+        },
+        {
+          "id": "m03-cardiopulmonary-and-vascular-mechanobiology",
+          "title": "Cardiopulmonary and Vascular Mechanobiology",
+          "summary": "Hemodynamic coupling, endothelial mechanobiology, and vascular remodeling in health and disease.",
+          "lessons": [
+            {
+              "id": "l01-ventricular-arterial-coupling-and-pressure",
+              "title": "Ventricular-Arterial Coupling and Pressure-Volume Loops",
+              "summary": "Understand elastance, preload recruitable stroke work, and matching cardiac pumping to arterial load."
+            },
+            {
+              "id": "l02-endothelial-shear-stress-and-vascular-tone",
+              "title": "Endothelial Shear Stress and Vascular Tone",
+              "summary": "Learn how laminar versus disturbed blood flow regulates nitric oxide signaling and atherosclerosis."
+            },
+            {
+              "id": "l03-pulmonary-vascular-remodeling-and-hypoxic",
+              "title": "Pulmonary Vascular Remodeling and Hypoxic Vasoconstriction",
+              "summary": "Explore oxygen sensing in pulmonary arterioles and the progression to pulmonary hypertension."
+            },
+            {
+              "id": "l04-coronary-microcirculation-and-myocardial",
+              "title": "Coronary Microcirculation and Myocardial Metabolism",
+              "summary": "Discover how metabolic autoregulation and substrate switching sustain continuous cardiac work."
+            },
+            {
+              "id": "l05-lymphatic-pumping-and-interstitial-fluid",
+              "title": "Lymphatic Pumping and Interstitial Fluid Homeostasis",
+              "summary": "Examine intrinsic lymphatic contractility, tissue edema dynamics, and immune cell trafficking."
+            }
+          ]
+        },
+        {
+          "id": "m04-renal-electrolyte-and-endocrine-systems",
+          "title": "Renal Electrolyte and Endocrine Systems Integration",
+          "summary": "Systems-level feedback control of body fluids, bone metabolism, and reproductive neuroendocrinology.",
+          "lessons": [
+            {
+              "id": "l01-tubuloglomerular-feedback-and-macula-densa",
+              "title": "Tubuloglomerular Feedback and Macula Densa Signaling",
+              "summary": "Understand single-nephron autoregulation linking distal salt delivery to glomerular filtration."
+            },
+            {
+              "id": "l02-renin-angiotensin-aldosterone-axis",
+              "title": "Renin-Angiotensin-Aldosterone Axis Regulation",
+              "summary": "Learn the multilayered systemic and intrarenal control of blood volume and potassium balance."
+            },
+            {
+              "id": "l03-integrative-bone-remodeling-and-mineral-axes",
+              "title": "Integrative Bone Remodeling and Mineral Axes",
+              "summary": "Explore osteocyte mechanosensing, RANKL signaling, and fibroblast growth factor twenty-three control."
+            },
+            {
+              "id": "l04-adipose-tissue-as-an-endocrine-organ",
+              "title": "Adipose Tissue as an Endocrine Organ",
+              "summary": "Discover how adipokines, browning, and hypothalamic circuits defend body energy stores."
+            },
+            {
+              "id": "l05-hypothalamic-pituitary-gonadal-pulsatility",
+              "title": "Hypothalamic-Pituitary-Gonadal Pulsatility",
+              "summary": "Examine kisspeptin pulse generators and feedback shifts across reproductive cycles and pregnancy."
+            }
+          ]
+        },
+        {
+          "id": "m05-mucosal-immunology-and-microbiome-physiology",
+          "title": "Mucosal Immunology and Microbiome Physiology",
+          "summary": "Barrier immunity, host-microbe metabolic crosstalk, and neuro-immune interactions.",
+          "lessons": [
+            {
+              "id": "l01-gut-barrier-architecture-and-enteric-nervous",
+              "title": "Gut Barrier Architecture and Enteric Nervous System",
+              "summary": "Understand how mucus layers, Paneth cells, and intrinsic enteric circuits coordinate digestion and defense."
+            },
+            {
+              "id": "l02-microbial-metabolites-and-host-physiology",
+              "title": "Microbial Metabolites and Host Physiology",
+              "summary": "Learn how short-chain fatty acids and secondary bile acids regulate immunity and metabolism."
+            },
+            {
+              "id": "l03-immune-tolerance-and-autoimmune-breakdown",
+              "title": "Immune Tolerance and Autoimmune Breakdown",
+              "summary": "Explore central thymic selection, regulatory T cells, and how self-tolerance fails."
+            },
+            {
+              "id": "l04-inflammaging-and-cellular-senescence",
+              "title": "Inflammaging and Cellular Senescence",
+              "summary": "Discover how senescent cell secretomes drive chronic low-grade inflammation and organ decline."
+            },
+            {
+              "id": "l05-neuro-immune-reflexes-and-sickness-behavior",
+              "title": "Neuro-Immune Reflexes and Sickness Behavior",
+              "summary": "Examine vagal anti-inflammatory pathways and how cytokines reshape brain state during infection."
+            }
+          ]
+        },
+        {
+          "id": "m06-translational-human-physiology-and-extreme",
+          "title": "Translational Human Physiology and Extreme Environments",
+          "summary": "Physiological limits under microgravity, diving, aging, and precision physiological modeling.",
+          "lessons": [
+            {
+              "id": "l01-microgravity-deconditioning-and-spaceflight",
+              "title": "Microgravity Deconditioning and Spaceflight Physiology",
+              "summary": "Understand cephalad fluid shifts, bone loss, vestibular adaptation, and countermeasure physiology."
+            },
+            {
+              "id": "l02-hyperbaric-physiology-and-decompression",
+              "title": "Hyperbaric Physiology and Decompression Dynamics",
+              "summary": "Learn dissolved gas kinetics, nitrogen narcosis, oxygen toxicity, and bubble-formation mechanics."
+            },
+            {
+              "id": "l03-molecular-mechanisms-of-skeletal-muscle",
+              "title": "Molecular Mechanisms of Skeletal Muscle Adaptation",
+              "summary": "Explore mTOR, AMPK, satellite cells, and mitochondrial biogenesis in hypertrophy and endurance."
+            },
+            {
+              "id": "l04-physiology-of-human-aging-and-frailty",
+              "title": "Physiology of Human Aging and Frailty",
+              "summary": "Discover how reserve capacity declines across cardiovascular, renal, immune, and neuromuscular systems."
+            },
+            {
+              "id": "l05-quantitative-physiological-modeling",
+              "title": "Quantitative Physiological Modeling and Digital Twins",
+              "summary": "Examine multi-compartment systems models used to predict clinical responses to interventions."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -724,6 +724,380 @@
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 14,
       "words": 721
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l01-historical-critical-method-and-its-limits": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 950
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l02-literary-and-narrative-criticism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 23,
+      "words": 1087
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l03-canonical-criticism-and-theological": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 137,
+      "words": 1096
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l04-social-scientific-approaches-to-biblical": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 17,
+      "words": 1036
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l05-philosophical-hermeneutics-and-the-reader": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3.7-flash"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 140,
+      "words": 848
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l01-israelite-religion-and-ancient-near-eastern": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 273,
+      "words": 867
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l02-deuteronomistic-history-and-israelite": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 107,
+      "words": 747
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l03-prophetic-literature-and-social-justice": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 706
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l04-structure-and-theology-of-the-psalter": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 748,
+      "words": 837
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l05-wisdom-literature-and-the-problem": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 80,
+      "words": 714
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l01-second-temple-literature-and-apocalypticism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 90,
+      "words": 785
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l02-exegesis-of-the-pauline-epistles": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 770
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l03-new-perspective-on-paul": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 864
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l04-johannine-theology-and-the-corpus-johannicum": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 322,
+      "words": 730
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l05-early-jewish-christian-debates-and-hebrews": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 156,
+      "words": 758
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l01-patristic-trinitarian-and-christological": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 115,
+      "words": 821
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l02-medieval-scholasticism-and-thomas-aquinas": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 102,
+      "words": 826
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l03-reformation-and-post-reformation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 844
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l04-enlightenment-rationalism-and-liberal": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 753
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l05-neo-orthodoxy-and-twentieth-century-theology": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 824
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l01-trinitarian-revival-in-modern-thought": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 310,
+      "words": 852
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l02-divine-action-sovereignty-and-providence": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 177,
+      "words": 907
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l03-contemporary-models-of-atonement": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 147,
+      "words": 838
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l04-ecumenical-approaches-to-sacraments": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 787,
+      "words": 985
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l05-theological-anthropology-and-modern-theodicy": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1313,
+      "words": 906
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l01-global-and-contextual-theological-movements": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 205,
+      "words": 750
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l02-political-theology-and-the-public-sphere": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 693,
+      "words": 870
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l03-theology-and-the-natural-sciences": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 584,
+      "words": 1042
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l04-postmodernity-and-christian-faith": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 601,
+      "words": 868
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l05-christian-theology-and-interreligious": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 94,
+      "words": 822
     }
   },
   "outline": {

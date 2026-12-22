@@ -1265,6 +1265,585 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 66,
       "words": 736
+    },
+    "psychology/m81-upper-division/m01-advanced-research-methods-and-psychometrics/l01-logic-of-inference": {
+      "date": "2026-12-18",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 6
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 6,
+      "words": 1008
+    },
+    "psychology/m81-upper-division/m01-advanced-research-methods-and-psychometrics/l02-principles-of-psychological-measurement": {
+      "date": "2026-12-18",
+      "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 46,
+      "words": 1002
+    },
+    "psychology/m81-upper-division/m01-advanced-research-methods-and-psychometrics/l03-factorial-designs-and-interactions": {
+      "date": "2026-12-18",
+      "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 48,
+      "words": 1078
+    },
+    "psychology/m81-upper-division/m01-advanced-research-methods-and-psychometrics/l04-open-science-movement": {
+      "date": "2026-12-18",
+      "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 46,
+      "words": 899
+    },
+    "psychology/m81-upper-division/m01-advanced-research-methods-and-psychometrics/l05-ethical-challenges-in-modern-research": {
+      "date": "2026-12-18",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 4
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 29,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 27,
+      "words": 837
+    },
+    "psychology/m81-upper-division/m02-cognitive-neuroscience/l01-methods-of-brain-imaging": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 65,
+      "words": 876
+    },
+    "psychology/m81-upper-division/m02-cognitive-neuroscience/l02-neural-basis-of-attention": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 135,
+      "words": 777
+    },
+    "psychology/m81-upper-division/m02-cognitive-neuroscience/l03-memory-systems-and-the-hippocampus": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 74,
+      "words": 868
+    },
+    "psychology/m81-upper-division/m02-cognitive-neuroscience/l04-executive-function-and-cognitive-control": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 906
+    },
+    "psychology/m81-upper-division/m02-cognitive-neuroscience/l05-neural-plasticity-and-recovery": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 67,
+      "words": 867
+    },
+    "psychology/m81-upper-division/m03-social-cognition-and-intergroup-relations/l01-dual-process-models": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 927
+    },
+    "psychology/m81-upper-division/m03-social-cognition-and-intergroup-relations/l02-social-neuroscience-of-empathy": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 85,
+      "words": 914
+    },
+    "psychology/m81-upper-division/m03-social-cognition-and-intergroup-relations/l03-implicit-bias-and-its-measurement": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 816
+    },
+    "psychology/m81-upper-division/m03-social-cognition-and-intergroup-relations/l04-social-identity-and-conflict": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 87,
+      "words": 825
+    },
+    "psychology/m81-upper-division/m03-social-cognition-and-intergroup-relations/l05-evidence-for-prejudice-reduction": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 824
+    },
+    "psychology/m81-upper-division/m04-advanced-psychopathology/l01-research-domain-criteria-framework": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 871
+    },
+    "psychology/m81-upper-division/m04-advanced-psychopathology/l02-genetics-of-mental-illness": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 62,
+      "words": 792
+    },
+    "psychology/m81-upper-division/m04-advanced-psychopathology/l03-neurobiology-of-mood-disorders": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 64,
+      "words": 976
+    },
+    "psychology/m81-upper-division/m04-advanced-psychopathology/l04-cognitive-models-of-anxiety": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 65,
+      "words": 950
+    },
+    "psychology/m81-upper-division/m04-advanced-psychopathology/l05-developmental-origins-of-psychopathology": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 96,
+      "words": 908
+    },
+    "psychology/m81-upper-division/m05-industrial-and-organizational-psychology/l01-evidence-based-personnel-selection": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 79,
+      "words": 812
+    },
+    "psychology/m81-upper-division/m05-industrial-and-organizational-psychology/l02-work-motivation-and-engagement": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 78,
+      "words": 921
+    },
+    "psychology/m81-upper-division/m05-industrial-and-organizational-psychology/l03-leadership-and-group-dynamics": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 816
+    },
+    "psychology/m81-upper-division/m05-industrial-and-organizational-psychology/l04-organizational-culture-and-change": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 98,
+      "words": 891
+    },
+    "psychology/m81-upper-division/m05-industrial-and-organizational-psychology/l05-occupational-health-and-well-being": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 874
+    },
+    "psychology/m81-upper-division/m06-history-and-philosophy-of-psychology/l01-evolution-of-psychological-thought": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [],
+        "date": "2026-12-21",
+        "edits": 0
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 88,
+      "words": 802
+    },
+    "psychology/m81-upper-division/m06-history-and-philosophy-of-psychology/l02-behaviorist-revolution-and-beyond": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 1
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 838
+    },
+    "psychology/m81-upper-division/m06-history-and-philosophy-of-psychology/l03-cognitive-revolution": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "factual"
+        ],
+        "date": "2026-12-21",
+        "edits": 5
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 93,
+      "words": 896
+    },
+    "psychology/m81-upper-division/m06-history-and-philosophy-of-psychology/l04-cultural-psychology-and-global-diversity": {
+      "date": "2026-12-18",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio",
+          "clarity"
+        ],
+        "date": "2026-12-21",
+        "edits": 3
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 27,
+      "words": 844
+    },
+    "psychology/m81-upper-division/m06-history-and-philosophy-of-psychology/l05-future-of-psychological-science": {
+      "date": "2026-12-18",
+      "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude expert reviewer + independent verifier",
+        "categories": [
+          "audio"
+        ],
+        "date": "2026-12-21",
+        "edits": 2
+      },
+      "fixes": [],
+      "level": "advanced",
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 29,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 27,
+      "words": 991
     }
   },
   "outline": {
@@ -1280,5 +1859,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-21",
+    "hand_reviewed": true,
+    "model": "gemini-neon-high"
   }
 }

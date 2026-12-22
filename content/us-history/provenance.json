@@ -1225,6 +1225,376 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 75,
       "words": 731
+    },
+    "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l01-evolution-of-american-historiography": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 195,
+      "words": 913
+    },
+    "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l02-primary-sources-and-archival-evidence": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 186,
+      "words": 845
+    },
+    "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l03-consensus-school-and-its-critics": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1082
+    },
+    "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l04-oral-history-and-marginalized-voices": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 29,
+      "words": 1085
+    },
+    "us-history/m81-upper-division/m01-historical-methods-and-interpretations/l05-digital-history-and-quantitative-analysis": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 49,
+      "words": 806
+    },
+    "us-history/m81-upper-division/m02-power-and-law-in-early-america/l01-legal-origins-of-racial-slavery": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 39,
+      "words": 1009
+    },
+    "us-history/m81-upper-division/m02-power-and-law-in-early-america/l02-indigenous-sovereignty-and-colonial-law": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 117,
+      "words": 890
+    },
+    "us-history/m81-upper-division/m02-power-and-law-in-early-america/l03-gender-and-the-law-of-coverture": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 55,
+      "words": 979
+    },
+    "us-history/m81-upper-division/m02-power-and-law-in-early-america/l04-federalist-papers-and-constitutional-intent": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 131,
+      "words": 982
+    },
+    "us-history/m81-upper-division/m02-power-and-law-in-early-america/l05-marshall-court-and-federal-supremacy": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 162,
+      "words": 908
+    },
+    "us-history/m81-upper-division/m03-transformation-of-the-state/l01-bureau-of-indian-affairs": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 166,
+      "words": 961
+    },
+    "us-history/m81-upper-division/m03-transformation-of-the-state/l02-civil-war-as-constitutional-crisis": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 480,
+      "words": 979
+    },
+    "us-history/m81-upper-division/m03-transformation-of-the-state/l03-reconstruction-and-the-fourteenth-amendment": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 399,
+      "words": 914
+    },
+    "us-history/m81-upper-division/m03-transformation-of-the-state/l04-rise-of-the-administrative-state": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 29,
+      "words": 1078
+    },
+    "us-history/m81-upper-division/m03-transformation-of-the-state/l05-new-deal-and-judicial-review": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 804
+    },
+    "us-history/m81-upper-division/m04-social-movements-and-legal-change/l01-long-civil-rights-movement": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 22,
+      "words": 898
+    },
+    "us-history/m81-upper-division/m04-social-movements-and-legal-change/l02-labor-law-and-collective-bargaining": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 17,
+      "words": 834
+    },
+    "us-history/m81-upper-division/m04-social-movements-and-legal-change/l03-legal-fight-for-womens-equality": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 23,
+      "words": 782
+    },
+    "us-history/m81-upper-division/m04-social-movements-and-legal-change/l04-warren-court-and-individual-rights": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 17,
+      "words": 1047
+    },
+    "us-history/m81-upper-division/m04-social-movements-and-legal-change/l05-environmental-law-and-federal-regulation": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.8-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 327,
+      "words": 889
+    },
+    "us-history/m81-upper-division/m05-america-in-a-global-context/l01-monroe-doctrine-in-practice": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 876
+    },
+    "us-history/m81-upper-division/m05-america-in-a-global-context/l02-spanish-american-war-historiography": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 18,
+      "words": 737
+    },
+    "us-history/m81-upper-division/m05-america-in-a-global-context/l03-wilsonianism-and-the-league-of-nations": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 15,
+      "words": 789
+    },
+    "us-history/m81-upper-division/m05-america-in-a-global-context/l04-global-cold-war-strategy": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 789
+    },
+    "us-history/m81-upper-division/m05-america-in-a-global-context/l05-united-states-and-human-rights": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 705
+    },
+    "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l01-great-migration-and-urban-change": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 16,
+      "words": 859
+    },
+    "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l02-redlining-and-the-architecture": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 22,
+      "words": 816
+    },
+    "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l03-rise-of-the-sunbelt": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 22,
+      "words": 811
+    },
+    "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l04-mass-media-and-national-culture": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 19,
+      "words": 816
+    },
+    "us-history/m81-upper-division/m06-urbanization-and-modern-identity/l05-politics-of-identity-and-culture": {
+      "date": "2026-12-21",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 429,
+      "words": 779
     }
   },
   "outline": {
@@ -1240,5 +1610,10 @@
     "date": "2026-12-14",
     "hand_reviewed": false,
     "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-21",
+    "hand_reviewed": true,
+    "model": "gemini-neon-high"
   }
 }

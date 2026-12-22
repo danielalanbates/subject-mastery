@@ -620,6 +620,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m91-masters-level",
+      "title": "Master's Level",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Church History at the level of the core and common elective courses of a master's degree.",
+      "modules": [
+        {
+          "id": "m01-patristic-exegesis-and-late-antique",
+          "title": "Patristic Exegesis and Late Antique Christianity",
+          "summary": "Graduate study of patristic biblical interpretation, asceticism, and Mediterranean diversity.",
+          "lessons": [
+            {
+              "id": "l01-alexandrian-allegory-and-antiochene-theoria",
+              "title": "Alexandrian Allegory and Antiochene Theoria",
+              "summary": "Understand the nuanced interpretive methods of Origen, Chrysostom, and Theodore of Mopsuestia."
+            },
+            {
+              "id": "l02-athanasius-augustine-and-the-latin-patristic",
+              "title": "Athanasius Augustine and the Latin Patristic Synthesis",
+              "summary": "Trace how North African theology reshaped Western views of grace, church, and political order."
+            },
+            {
+              "id": "l03-monastic-rule-and-desert-ascetic-culture",
+              "title": "Monastic Rule and Desert Ascetic Culture",
+              "summary": "Explore Pachomian cenobitism, Basil's rules, and Benedictine stability in late antique society."
+            },
+            {
+              "id": "l04-chalcedonian-and-non-chalcedonian",
+              "title": "Chalcedonian and Non-Chalcedonian Christological Sources",
+              "summary": "Examine primary conciliar texts and how Miaphysite and East Syriac traditions articulated Christology."
+            },
+            {
+              "id": "l05-christianization-of-late-roman-law-and-civic",
+              "title": "Christianization of Late Roman Law and Civic Life",
+              "summary": "Analyze how bishops assumed judicial, charitable, and diplomatic roles in transforming cities."
+            }
+          ]
+        },
+        {
+          "id": "m02-medieval-scholasticism-monasticism",
+          "title": "Medieval Scholasticism Monasticism and Reform",
+          "summary": "University theology, mendicant movements, canon law, and late medieval piety.",
+          "lessons": [
+            {
+              "id": "l01-gregorian-reform-and-the-making-of-canon-law",
+              "title": "Gregorian Reform and the Making of Canon Law",
+              "summary": "Understand Gratian's Decretum and the institutional restructuring of papal and episcopal authority."
+            },
+            {
+              "id": "l02-cistercian-renewal-and-mendicant-orders",
+              "title": "Cistercian Renewal and Mendicant Orders",
+              "summary": "Learn how Franciscans and Dominicans transformed urban preaching, poverty ideals, and university life."
+            },
+            {
+              "id": "l03-thomism-scotism-and-late-medieval-nominalism",
+              "title": "Thomism Scotism and Late Medieval Nominalism",
+              "summary": "Compare Aquinas, Duns Scotus, and William of Ockham on universals, divine will, and salvation."
+            },
+            {
+              "id": "l04-conciliarism-and-the-western-schism",
+              "title": "Conciliarism and the Western Schism",
+              "summary": "Explore the crisis of rival popes and conciliar theories of representative church governance."
+            },
+            {
+              "id": "l05-lay-devotion-mysticism-and-vernacular-piety",
+              "title": "Lay Devotion Mysticism and Vernacular Piety",
+              "summary": "Examine Books of Hours, Beguines, devotio moderna, and late medieval religious vitality."
+            }
+          ]
+        },
+        {
+          "id": "m03-reformation-sources-and-confessionalization",
+          "title": "Reformation Sources and Confessionalization",
+          "summary": "Close historical analysis of Protestant, Catholic, and Radical reformations across Europe.",
+          "lessons": [
+            {
+              "id": "l01-humanism-print-and-early-evangelical",
+              "title": "Humanism Print and Early Evangelical Pamphlets",
+              "summary": "Understand how Erasmus's philology and vernacular printing accelerated Reformation controversies."
+            },
+            {
+              "id": "l02-luther-zwingli-and-the-eucharistic-divide",
+              "title": "Luther Zwingli and the Eucharistic Divide",
+              "summary": "Analyze the Marburg Colloquy and why sacramental theology permanently split Protestantism."
+            },
+            {
+              "id": "l03-reformed-internationalism-and-genevas",
+              "title": "Reformed Internationalism and Geneva's Institutions",
+              "summary": "Explore Calvin's consistory, academy, and refugee networks across France, Scotland, and the Netherlands."
+            },
+            {
+              "id": "l04-tridentine-reform-and-early-modern",
+              "title": "Tridentine Reform and Early Modern Catholicism",
+              "summary": "Assess how the Council of Trent, seminaries, and Jesuits reshaped Catholic worship and global missions."
+            },
+            {
+              "id": "l05-confessionalization-state-building",
+              "title": "Confessionalization State Building and Religious Coexistence",
+              "summary": "Examine how early modern states enforced doctrinal identity while negotiating pragmatic toleration."
+            }
+          ]
+        },
+        {
+          "id": "m04-early-modern-global-missions",
+          "title": "Early Modern Global Missions and Enculturation",
+          "summary": "Indigenous agency, translation, and cross-cultural encounters from Asia to the Americas.",
+          "lessons": [
+            {
+              "id": "l01-iberian-patronato-and-colonial-latin",
+              "title": "Iberian Patronato and Colonial Latin American Christianity",
+              "summary": "Analyze debates over Indigenous rights, Bartolome de las Casas, and local Catholic devotion."
+            },
+            {
+              "id": "l02-jesuit-accommodation-and-the-chinese-rites",
+              "title": "Jesuit Accommodation and the Chinese Rites Controversy",
+              "summary": "Explore Matteo Ricci's cultural strategy and the papal rulings that halted early Qing missions."
+            },
+            {
+              "id": "l03-kongo-christianity-and-early-african-agency",
+              "title": "Kongo Christianity and Early African Agency",
+              "summary": "Discover how Kongolese kings and lay teachers indigenized Christianity centuries before modern colonialism."
+            },
+            {
+              "id": "l04-pietism-moravians-and-protestant-missionary",
+              "title": "Pietism Moravians and Protestant Missionary Networks",
+              "summary": "Trace how Halle and Herrnhut launched cross-confessional revivalism and early Protestant missions."
+            },
+            {
+              "id": "l05-bible-translation-and-vernacular-linguistic",
+              "title": "Bible Translation and Vernacular Linguistic Preservation",
+              "summary": "Examine how vernacular translation empowered indigenous theological leadership and reshaped local languages."
+            }
+          ]
+        },
+        {
+          "id": "m05-modern-theology-secularization-and-ecumenism",
+          "title": "Modern Theology Secularization and Ecumenism",
+          "summary": "Christian intellectual and institutional responses to Enlightenment, totalitarianism, and pluralism.",
+          "lessons": [
+            {
+              "id": "l01-liberal-protestantism-and-historical",
+              "title": "Liberal Protestantism and Historical-Critical Scholarship",
+              "summary": "Understand Schleiermacher, Troeltsch, and nineteenth-century attempts to reconcile faith with modernity."
+            },
+            {
+              "id": "l02-fundamentalism-modernism-and-american",
+              "title": "Fundamentalism Modernism and American Evangelicalism",
+              "summary": "Analyze the doctrinal, institutional, and cultural realignments of twentieth-century American Protestantism."
+            },
+            {
+              "id": "l03-confessing-church-and-resistance",
+              "title": "The Confessing Church and Resistance to Totalitarianism",
+              "summary": "Explore the Barmen Declaration, Dietrich Bonhoeffer, and church compromises under Nazi and Soviet rule."
+            },
+            {
+              "id": "l04-ressourcement-nouvelle-theologie-and-vatican",
+              "title": "Ressourcement Nouvelle Theologie and Vatican II",
+              "summary": "Trace the patristic and liturgical scholarship that reshaped twentieth-century Catholic ecclesiology."
+            },
+            {
+              "id": "l05-modern-ecumenical-movement-and-bilateral",
+              "title": "The Modern Ecumenical Movement and Bilateral Dialogues",
+              "summary": "Examine the World Council of Churches and historic agreements on justification and ministry."
+            }
+          ]
+        },
+        {
+          "id": "m06-world-christianity-in-the-global-south",
+          "title": "World Christianity in the Global South",
+          "summary": "Demographic shift, independent movements, and contemporary theological historiography.",
+          "lessons": [
+            {
+              "id": "l01-african-independent-churches",
+              "title": "African Independent Churches and Decolonization",
+              "summary": "Understand how charismatic African founders forged indigenous churches beyond Western missionary control."
+            },
+            {
+              "id": "l02-latin-american-base-communities",
+              "title": "Latin American Base Communities and Charismatic Growth",
+              "summary": "Analyze the twin movements of Catholic social renewal and rapid Pentecostal expansion."
+            },
+            {
+              "id": "l03-chinese-house-churches-and-state-registered",
+              "title": "Chinese House Churches and State-Registered Christianity",
+              "summary": "Explore the remarkable post-1978 resurgence of Chinese Christianity in urban and rural contexts."
+            },
+            {
+              "id": "l04-korean-and-south-asian-christian",
+              "title": "Korean and South Asian Christian Historiography",
+              "summary": "Examine how Korean Protestantism and ancient Indian St Thomas churches shaped Asian Christianity."
+            },
+            {
+              "id": "l05-demographic-shifts-and-polycentric-world",
+              "title": "Demographic Shifts and Polycentric World Christianity",
+              "summary": "Assess how reverse mission, migration, and non-Western theology define twenty-first century church history."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

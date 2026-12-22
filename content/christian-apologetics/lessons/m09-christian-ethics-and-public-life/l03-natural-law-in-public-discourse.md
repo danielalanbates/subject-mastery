@@ -1,0 +1,27 @@
+# Natural Law in Public Discourse
+
+In April 1963, Martin Luther King Junior sat in a jail cell in Birmingham, Alabama, and wrote a letter defending civil disobedience. How, his critics asked, could he urge people to obey some laws and break others? King answered by drawing on Thomas Aquinas. A just law, he explained, is one that squares with the moral law, and an unjust law is a human law not rooted in eternal law and natural law. A Baptist minister appealed to a medieval Catholic theologian, in a public letter, to persuade a divided nation. That moment shows what the natural law tradition hopes to offer: moral reasoning that people of different faiths can share.
+
+In the last lesson we looked at the image of God as a ground for human dignity. That argument draws directly on scripture. Natural law takes a different path. It holds that basic moral truths can be known by human reason reflecting on human nature, even without revelation.
+
+The idea is older than Christianity. Stoic philosophers taught that a rational order runs through the universe. The Roman statesman Cicero, writing in the first century before Christ, described true law as right reason in agreement with nature, the same in Rome and in Athens. Christian writers found a similar thought in Paul. Romans chapter two, verses fourteen and fifteen, says in the King James Version: "For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves: Which shew the work of the law written in their hearts." Paul suggests that people without the Bible still have moral knowledge.
+
+Thomas Aquinas gave the classic Christian account in the thirteenth century. In his Summa Theologiae, he described natural law as the rational creature's share in the eternal law by which God governs all things. Its first principle is simple: good is to be done and pursued, and evil is to be avoided. Reason then recognizes particular goods through our natural inclinations. Aquinas named the preservation of life, the bearing and raising of children, knowing the truth about God, and living in society. From these, more specific moral rules follow, though Aquinas admitted that the further reasoning goes from first principles, the more room there is for error.
+
+In the seventeenth century, the Dutch jurist Hugo Grotius argued that natural law would still have some validity even if one supposed, wrongly, that God did not exist. This helped natural law become a shared language of international law. After the Second World War, appeals to a higher law helped justify trying officials who had obeyed unjust national laws.
+
+In the twentieth century, philosophers such as Germain Grisez and John Finnis developed what is called new natural law theory. In his 1980 book Natural Law and Natural Rights, Finnis listed basic goods that any reasonable person can recognize: life, knowledge, play, aesthetic experience, friendship, practical reasonableness, and religion, by which he meant some relation to the ultimate source of meaning. Moral reasoning, on this view, means never acting directly against any basic good. The American legal scholar Robert George has carried this approach into debates about law and public policy.
+
+Consider a worked example. Suppose a city debates whether to permit a dangerous practice that harms the people who choose it. A natural law thinker would not quote the Bible in the city council. She would argue from shared goods, such as health and life, and from the community's duty to protect them. Her neighbors need not share her faith to weigh her reasons.
+
+The tradition faces strong objections. David Hume's warning about moving from what is to what ought to be, which we met earlier, challenges any attempt to read morality off nature. After Darwin, critics say, nature no longer appears to have built-in purposes. New natural law theorists reply that they do not derive values from biological facts but recognize basic goods directly as self-evident to practical reason. A second objection is that natural law conclusions, especially about marriage and sexuality, are not actually shared, which suggests that hidden theology drives them. Defenders answer that disagreement does not prove a claim false, and that many natural law conclusions, such as the wrongness of slavery or torture, are widely accepted. A third objection comes from some Protestant theologians, who doubt that fallen human reason can reliably discover moral truth without scripture.
+
+Even critics often grant that natural law has given religious and secular people a shared vocabulary of goods, rights, and justice. The next lesson asks how Christians can present their convictions fairly and persuasively in democratic societies made up of many faiths and none.
+
+## Key ideas
+
+- Natural law holds that basic moral truths can be known by human reason reflecting on human nature, even without revelation.
+- Thomas Aquinas taught that the first principle of natural law is that good is to be done and pursued and evil avoided.
+- New natural law theorists such as John Finnis identify basic goods, including life, knowledge, friendship, and practical reasonableness.
+- Critics raise the gap between facts and values, doubts about purpose in nature, and the charge that hidden theology drives contested conclusions.
+- Defenders argue that natural law offers a shared moral language for people of different faiths.

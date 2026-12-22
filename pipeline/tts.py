@@ -53,7 +53,7 @@ LOGS = os.environ.get("SM_LOGS_DIR") or LOGS   # keeps a side render's log out o
 LENGTH_SCALE = 1.15   # Piper John's pace, part of his v1 freshness hash; other voices set pace in voices.json
 SENTENCE_SILENCE = 0.30
 PAUSE_TITLE, PAUSE_PARA, PAUSE_KEY_HEAD, PAUSE_BULLET, PAUSE_END = 1.0, 0.65, 0.6, 0.55, 1.0
-MIN_FREE_GB = 9.0
+MIN_FREE_GB = float(os.environ.get("SM_MIN_FREE_GB", "9.0"))
 # A courtesy for a shared machine: while a process matching this pgrep -f pattern runs (a game, a
 # video export), the render waits and checks again every minute. Empty = never wait.
 YIELD_TO = os.environ.get("SM_YIELD_TO", "")
@@ -251,6 +251,139 @@ ABBREV = [
 # frozen profile 1 keeps every pre-v4 recording current. Each entry is (regex, replacement) and is
 # added only after a recording of the word was checked by ear or by speech recognition (docs/VOICE.md).
 RESPELL = {2: []}
+
+# Respellings for one subject only, applied after RESPELL when normalise() is given that subject's id.
+# They are kept out of RESPELL because the freshness hash (text_hash) covers the normalised text: a
+# global entry for "logos" or "theos" would make every published philosophy or biblical studies
+# recording stale. Plain lowercase syllables separated by spaces (no capitals, which a voice may spell
+# out letter by letter); checked by synthesis and speech recognition as docs/VOICE.md describes.
+#
+# Koine Greek: Erasmian values as module m01 teaches them (eta "ay", epsilon "eh", omega "oh", alpha
+# "ah", iota "ee", upsilon "oo", ai "eye", ei "ay", oi "oy", ou "oo", au "ow", eu "ew", chi "k").
+# KOINE_GREEK_CONTEXT handles transliterations that are also English words (he, to, me, en, an,
+# phone, ton...): each matches only where the lesson is quoting Greek. It runs first, on the plain
+# transliteration. KOINE_GREEK_WORDS then respells words that are Greek wherever they occur in the
+# subject. Left as written because the voice already reads them acceptably: eimi, kai, mou, logos,
+# lego, echo, gar, ho, men, ek and the preposition en.
+KOINE_GREEK_CONTEXT = [
+    # the article: he (eta) "hay", to "toh", te (eta) "tay", ten "tayn", ta "tah", ton "tawn"
+    (r"\b[Hh]e(?= (?:hemera|phone|asthenes|sarx|lusasa|graphousa)\b)", "hay"),
+    (r"(?<=\barticle )he\b|(?<=\barticle, )he\b(?=\.)", "hay"),
+    (r"\bho for masculine, he,", "ho for masculine, hay,"),
+    (r"\bhos, he, ho\b", "hos, hay, ho"),
+    (r"\b[Tt]o(?= (?:lusan|graphon|kurio)\b)|\bto(?=, spelled tau omicron)|(?<=\barticle )to(?= plus\b)", "toh"),
+    (r"\bte(?= phone\b)|(?<=\barticle )te\b", "tay"),
+    (r"\bte(?= for (?:the )?second person)", "teh"),
+    (r"\bten(?= phonen\b)", "tayn"),
+    (r"\bta(?= rhemata\b)", "tah"),
+    (r"\bton(?= (?:logon|desmon|theon)\b)", "tawn"),
+    # the secondary middle endings in m07 (men here is -men with eta)
+    (r"\bmen, so, to, metha, sthe, or nto\b", "mayn, soh, toh, meh thah, stheh, or n toh"),
+    (r"\bmai, sai, and tai\b", "my, sigh, and tie"),
+    # me (eta) "may" before the word it negates; me (epsilon) "meh" as the pronoun
+    (r"\b[Mm]e(?= (?:phobou|oun|genoito|thaumases|dipsesei)\b)", "may"),
+    (r"\bou me\b", "oo may"),
+    (r"\beme or me\b", "eh meh or meh"),
+    (r"(?<=\baccusative is )se\b", "seh"),
+    # the verb en (eta nu, "was") "ayn"; the preposition en stays
+    (r"\b(En arche) en(?= ho logos\b)", r"\1 ayn"),
+    (r"(?<=\blogos )en(?= pros\b)|(?<=\btheos )en(?= ho logos\b)|\b[Ee]n(?= legon\b)", "ayn"),
+    (r"(?<=\bwas is )en\b|(?<=\bThe verb )en\b|(?<=\bimperfect )en\b|(?<=\bsingular )en\b", "ayn"),
+    (r"(?<=\bauxiliary )en\b|(?<=\bauxiliary to )en\b", "ayn"),
+    # the particle an "ahn"; pan, sun, nun, ego, es, poll, phone, the long and short o of two participles
+    (r"(?<=\bparticle )an\b|(?<=\bhos )an\b|(?<=\bei and )an\b|(?<=\bverb with )an\b(?=\.)", "ahn"),
+    (r"(?<=\bpasa, )pan\b|(?<=\bneuter form, )pan\b", "pahn"),
+    (r"(?<=\ben and )sun\b|\bsun(?=, spelled sigma)", "soon"),
+    (r"(?<=\bara )nun\b", "noon"),
+    (r"\bdi(?= autou\b)", "dee"),
+    (r"\bego(?= eimi\b)|(?<=\bsuch as )ego\b|(?<=\bnominative is )ego\b|(?<=\buse of )ego\b", "eh goh"),
+    (r"(?<=\bends in )es(?= for the neuter)|(?<=\bthe )es(?= pattern)", "ess"),
+    (r"(?<=\bstem )poll\b", "pol"),
+    (r"(?<=\bgenitive plural )on\b", "ohn"),
+    (r"(?<=\b(?:he|te|is) )phone\b|(?<=\blike )phone\b", "foh nay"),
+    (r"\blabon(?= with a short o)|(?<=\blabousa, and )labon\b", "lah bon"),
+    (r"(?<=\bneuter )luon\b", "loo on"),
+    (r"\bluomen(?= spelled with omega)", "loo oh men"),
+]
+KOINE_GREEK_WORDS = {
+    "agapa": "ah gah pah", "agapao": "ah gah pah oh", "agapas": "ah gah pahs", "agapate": "ah gah pah teh",
+    "agape": "ah gah pay", "agapo": "ah gah poh", "agapomen": "ah gah poh men", "agaposi": "ah gah poh see",
+    "agathe": "ah gah thay", "agathon": "ah gah thon", "agathos": "ah gah thoss", "aionios": "eye oh nee oss",
+    "akousantes": "ah koo sahn tess", "akousas": "ah koo sahs", "aletheia": "ah lay thay ah",
+    "alethes": "ah lay thays", "alla": "ahl lah", "allelois": "ahl lay loys", "allelon": "ahl lay lohn",
+    "allelous": "ahl lay loos", "ana": "ah nah", "anaginosko": "ah nah ghee nohs koh", "andros": "ahn dross",
+    "aner": "ah nayr", "angelos": "ahng gheh loss", "anothen": "ah noh then", "anthropo": "ahn throh poh",
+    "anthropoi": "ahn throh poy", "anthropon": "ahn throh pon", "anthropos": "ahn throh poss",
+    "anthropou": "ahn throh poo", "aoristos": "ah o rees toss", "apekrithen": "ah peh kree thayn",
+    "apelthen": "ah payl then", "apelthontos": "ah pel thon toss", "aperchomai": "ah per ko my",
+    "aphron": "ah frohn", "apo": "ah po", "apokrinomai": "ah po kree no my", "ara": "ah rah", "arche": "ahr kay",
+    "asthenes": "ahs theh nays", "auton": "ow tawn", "autos": "ow toss", "autou": "ow too", "autous": "ow toos",
+    "ballo": "bahl loh", "baptizetai": "bahp tee zeh tie", "baptizo": "bahp tee zoh", "baptizon": "bahp tee zohn",
+    "choris": "koh rees", "Christo": "krees toh", "Christos": "krees toss", "de": "deh", "delo": "day loh",
+    "deloi": "day loy", "delois": "day loys", "deloo": "day lo oh", "deloumen": "day loo men",
+    "delousi": "day loo see", "deloute": "day loo teh", "desmon": "des mon", "dia": "dee ah", "didask": "dee dahsk",
+    "didasko": "dee dahs koh", "didomi": "dee doh mee", "dikaiosune": "dee kye o soo nay", "dioko": "dee oh koh",
+    "dioxo": "dee ohk soh", "dipsao": "deep sah oh", "dipsesei": "deep say say", "dora": "doh rah",
+    "doron": "doh ron", "dos": "doss", "dunamai": "doo nah my", "dunasthe": "doo nahs theh", "ean": "eh ahn",
+    "ebalon": "eh bah lon", "eche": "eh kay", "echei": "eh kay", "edidaske": "eh dee dahs keh",
+    "edoken": "eh doh ken", "egapesen": "ay gah pay sen", "egeneto": "eh gheh neh toh",
+    "egenomen": "eh gheh no mayn", "egraphen": "eh grah fayn", "ei": "ay", "eie": "ay ay", "eis": "ays",
+    "eiserchomai": "ays er ko my", "ekballo": "ek bahl loh", "ekeinos": "eh kay noss", "ekrina": "eh kree nah",
+    "elipon": "eh lee pon", "elpidos": "el pee doss", "elpis": "el pees", "elthe": "el theh", "elthon": "ayl thon",
+    "elu": "eh loo", "eluon": "eh loo on", "elusa": "eh loo sah", "elusamen": "eh loo sah men",
+    "elusan": "eh loo sahn", "elusas": "eh loo sahs", "elusate": "eh loo sah teh", "eluse": "eh loo seh",
+    "eluthen": "eh loo thayn", "emautou": "eh mau too", "emeina": "eh may nah", "emoi": "eh moy", "emou": "eh moo",
+    "ephugen": "eh foo ghen", "episteusa": "eh pees tew sah", "erchomai": "er ko my", "erchomenon": "er ko meh non",
+    "erchomenos": "er ko meh noss", "ergon": "er gon", "esomai": "eh so my", "Esomai": "eh so my",
+    "esplagchnisthe": "es plahnk nees thay", "estai": "es tie", "estin": "es teen", "Estin": "es teen",
+    "etheka": "eh thay kah", "genoito": "gheh noy toh", "ginetai": "ghee neh tie", "ginomai": "ghee no my",
+    "ginosko": "ghee nohs koh", "glossa": "glohs sah", "glossan": "glohs sahn", "glosse": "glohs say",
+    "glosses": "glohs says", "gnon": "gnon", "gnous": "gnoos", "gnousa": "gnoo sah", "gos": "goss",
+    "graphe": "grah fay", "grapho": "grah foh", "graphon": "grah fohn", "graphousa": "grah foo sah",
+    "grapso": "grahp soh", "hagios": "hah ghee oss", "hapax": "hah pahx", "heautois": "heh ow toys",
+    "heauton": "heh ow tohn", "heautou": "heh ow too", "heautous": "heh ow toos", "hemera": "hay meh rah",
+    "hemeran": "hay meh rahn", "hemeras": "hay meh rahs", "hina": "hee nah", "Hina": "hee nah", "hoi": "hoy",
+    "hon": "hawn", "hopos": "ho pohs", "hos": "hoss", "hoste": "hohs teh", "hotan": "ho tahn", "hoti": "ho tee",
+    "houtos": "hoo toss", "hudor": "hoo dohr", "huios": "hwee oss", "humin": "hoo meen", "hupo": "hoo po",
+    "hypo": "hoo po", "Iesou": "ee ay soo", "Ioannes": "ee oh ahn nays", "kaiper": "kye per", "kalos": "kah loss",
+    "kata": "kah tah", "kataballo": "kah tah bahl loh", "katakrima": "kah tah kree mah",
+    "kateuthunai": "kah tew thoo nye", "Koine": "koy nay", "koine": "koy nay", "kosmos": "kos moss",
+    "krino": "kree noh", "kurio": "koo ree oh", "lab": "lahb", "labon": "lah bohn", "labousa": "lah boo sah",
+    "lailapos": "lie lah poss", "lailaps": "lie lahps", "lalesei": "lah lay say", "laleso": "lah lay soh",
+    "lalounton": "lah loon tohn", "lalountos": "lah loon toss", "lambano": "lahm bah noh",
+    "legomenon": "leh go meh non", "legon": "leh gohn", "leipo": "lay poh", "leluka": "leh loo kah",
+    "lelukos": "leh loo kohs", "logon": "lo gon", "lu": "loo", "lue": "loo eh", "lueai": "loo eh eye",
+    "luei": "loo ay", "lueis": "loo ays", "luesai": "loo eh sigh", "luesthe": "loo es theh", "luetai": "loo eh tie",
+    "luete": "loo eh teh", "lueto": "loo eh toh", "luon": "loo ohn", "luetosan": "loo eh toh sahn", "luo": "loo oh",
+    "luomai": "loo o my", "luomen": "loo o men", "luometha": "loo o meh thah", "luontai": "loo on tie",
+    "luontos": "loo on toss", "luousa": "loo oo sah", "luousi": "loo oo see", "luousin": "loo oo seen",
+    "lus": "loos", "lusan": "loo sahn", "lusantos": "loo sahn toss", "lusas": "loo sahs", "lusasa": "loo sah sah",
+    "lusate": "loo sah teh", "lusei": "loo say", "luseis": "loo says", "lusete": "loo seh teh", "luso": "loo soh",
+    "lusomen": "loo so men", "luson": "loo sawn", "lusousi": "loo soo see", "luthes": "loo thays",
+    "luthesomai": "loo thay so my", "martureo": "mahr too reh oh", "marturia": "mahr too ree ah",
+    "meinate": "may nah teh", "meine": "may nay", "meinete": "may nay teh", "mene": "meh nay",
+    "meneso": "meh neh soh", "menete": "meh nay teh", "meno": "meh noh", "menon": "meh nohn",
+    "menoumen": "meh noo men", "merimnon": "meh reem nohn", "meta": "meh tah", "moi": "moy", "nika": "nee kah",
+    "nomos": "no moss", "oi": "oy", "os": "oss", "ou": "oo", "ouden": "oo den", "oun": "oon", "ous": "oos",
+    "pais": "pice", "panta": "pahn tah", "para": "pah rah", "pas": "pahs", "pasa": "pah sah", "patros": "pah tross",
+    "peiso": "pay soh", "peitho": "pay thoh", "peri": "peh ree", "phobeomai": "fo beh o my",
+    "phobethete": "fo bay thay teh", "phobou": "fo boo", "phonen": "foh nayn", "phones": "foh nays",
+    "phrear": "freh ahr", "pisteu": "pees tew", "pisteuo": "pees tew oh", "pisteuon": "pees tew ohn",
+    "pisteus": "pees tews", "pisteusei": "pees tew say", "pneumati": "pnew mah tee", "podos": "po doss",
+    "poiei": "poy ay", "poieis": "poy ays", "poieite": "poy ay teh", "poieo": "poy eh oh", "poimen": "poy mayn",
+    "poio": "poy oh", "poioumen": "poy oo men", "poiousi": "poy oo see", "polle": "pol lay", "pollon": "pol lohn",
+    "pollou": "pol loo", "polu": "po loo", "polun": "po loon", "polus": "po loos",
+    "poreuthentes": "po rew then tess", "pous": "poos", "pros": "pross", "proskuneo": "pros koo neh oh",
+    "rhemata": "ray mah tah", "sarkos": "sahr koss", "sarx": "sahrx", "seautou": "seh ow too", "soi": "soy",
+    "sothe": "soh thay", "sou": "soo", "su": "soo", "tauta": "tau tah", "tes": "tays", "thaumases": "thau mah says",
+    "theon": "theh on", "theos": "theh oss", "theou": "theh oo", "tima": "tee mah", "timao": "tee mah oh",
+    "timas": "tee mahs", "timate": "tee mah teh", "timeso": "tee may soh", "timo": "tee moh",
+    "timomen": "tee moh men", "timosi": "tee moh see", "tithemi": "tee thay mee", "tois": "toys", "tou": "too",
+    "touto": "too toh", "trecho": "treh koh", "trechon": "treh kohn", "zon": "zohn",
+}
+RESPELL_SUBJECT = {"koine-greek": {2: KOINE_GREEK_CONTEXT + [
+    (re.compile(r"\b(?:" + "|".join(sorted(KOINE_GREEK_WORDS, key=len, reverse=True)) + r")\b"),
+     lambda m: KOINE_GREEK_WORDS[m.group(0)])]}}
 DIGIT_WORDS = "zero one two three four five six seven eight nine".split()
 # Names that take a regnal number. Profile 2 reads a lone V or X as a numeral only after one of
 # these or a CARDINAL_BEFORE_ROMAN word, so "Let X be", "Malcolm X" and "Cygnus X" keep their letter.
@@ -326,15 +459,22 @@ def spell_numbers(t):
     return re.sub(r"\s{2,}", " ", t).strip()
 
 
-def normalise(text, profile=1):
+def normalise(text, profile=1, subject=None):
     """Lesson prose -> text a speech engine reads correctly. Profile 1 is frozen (John's recordings
-    depend on it byte for byte); profile 2 adds spell_numbers, the regnal-name guard and RESPELL."""
+    depend on it byte for byte); profile 2 adds spell_numbers, the regnal-name guard and RESPELL.
+    `subject` (a subject id) adds that subject's RESPELL_SUBJECT rules; None or a subject without
+    rules gives exactly the text it gave before subject rules existed."""
     t = _normalise_base(text, profile)
     if profile >= 2:
         t = spell_numbers(t)
     for level in sorted(RESPELL):
         if level <= profile:
             for pat, repl in RESPELL[level]:
+                t = re.sub(pat, repl, t)
+    rules = RESPELL_SUBJECT.get(subject) or {}
+    for level in sorted(rules):
+        if level <= profile:
+            for pat, repl in rules[level]:
                 t = re.sub(pat, repl, t)
     return t
 
@@ -383,10 +523,12 @@ def _normalise_base(text, profile=1):
     return t.strip()
 
 
-def speech_segments(md, profile=1):
-    """Markdown lesson -> [(text, pause_after_seconds)]. `profile` is the voice's normaliser profile."""
-    def normalise(t):   # every segment below goes through the same profile
-        return globals()["normalise"](t, profile)
+def speech_segments(md, profile=1, subject=None):
+    """Markdown lesson -> [(text, pause_after_seconds)]. `profile` is the voice's normaliser profile;
+    `subject` is the lesson's subject id, for its RESPELL_SUBJECT rules (pass it wherever it is known,
+    or a subject's recordings will look stale or be rendered without its respellings)."""
+    def normalise(t):   # every segment below goes through the same profile and subject rules
+        return globals()["normalise"](t, profile, subject)
     lines = md.strip().splitlines()
     title = re.sub(r"^#\s+", "", lines[0]).strip()
     segs = [(normalise(title.rstrip(".") + "."), PAUSE_TITLE)]
@@ -631,7 +773,7 @@ def run(args):
                 continue
             with open(md) as f:
                 text = f.read()
-            segs = speech_segments(text, cfg.get("normaliser", 1))
+            segs = speech_segments(text, cfg.get("normaliser", 1), sid)
             sha = text_hash(cfg, segs)
             mp3 = os.path.join(out_dir, key + ".mp3")
             side = os.path.join(out_dir, key + ".json")
@@ -991,8 +1133,9 @@ def main():
     a = ap.parse_args()
     if a.subjects and a.subjects[0] == "speak":
         cfg = find_voice(a.voice) if a.voice else default_voice()
+        m = re.search(r"([^/\\]+)[/\\]lessons[/\\]", os.path.abspath(a.subjects[1]))   # .../<subject>/lessons/...
         with open(a.subjects[1]) as f:
-            for s, p in speech_segments(f.read(), cfg.get("normaliser", 1)):
+            for s, p in speech_segments(f.read(), cfg.get("normaliser", 1), m.group(1) if m else None):
                 print(f"[{p}] {s}\n")
         return
     if a.subjects and a.subjects[0] == "voices":

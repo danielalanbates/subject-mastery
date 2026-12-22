@@ -15,5 +15,5 @@ When we weigh the historical data regarding the vacant grave and the robust earl
 ## Key ideas
 - The empty tomb is supported by the historical criterion of embarrassment, as women are uniquely cast as the primary witnesses despite their low legal status in the ancient world.
 - Early hostile polemics, such as the claim that disciples stole the body, implicitly concede that the tomb was indeed empty rather than producing a corpse to refute the resurrection claims.
-- The early creed recorded in first Corinthians dates back within years of the crucifixion, proving that belief in the post-mortem appearances was immediate rather than a late-developing legend.
+- The early creed recorded in First Corinthians is widely dated to within a few years of the crucifixion, indicating that belief in the post-mortem appearances arose early rather than as a late-developing legend.
 - Psychological objections like grief hallucinations fail to account for group sightings, sensory verification, and the radical conversion of hostile skeptics like Paul and James.

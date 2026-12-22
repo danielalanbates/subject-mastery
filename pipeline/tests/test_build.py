@@ -5,6 +5,7 @@ import contextlib
 import io
 import json
 import os
+import shutil
 from pathlib import Path
 import sys
 import tempfile
@@ -239,6 +240,40 @@ class NarrationTests(unittest.TestCase):
         faster = dict(nova, settings={"speed": 1.1})
         self.assertNotEqual(build.tts.text_hash(nova, segs), build.tts.text_hash(faster, segs))
         self.assertNotEqual(build.tts.text_hash(nova, segs), legacy)
+
+    def test_live_data_preserves_unchanged_recordings_and_drops_edited_ones(self):
+        scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as folder:
+            root = Path(folder)
+            self._site(root)
+            k = "example/m01-start/"
+            self._record(root, "nova", k + "l01-one", 300)
+            self._record(root, "john", k + "l01-one", 420)
+            self._record(root, "nova", k + "l02-two", 310)
+            self._build(root)
+            live_data = root / "live-data"
+            shutil.copytree(root / "dist" / "data", live_data)
+            # Clear local audio masters (simulating cloud/split-host build) and edit lesson 2
+            shutil.rmtree(root / "audio")
+            (root / "audio").mkdir()
+            l2 = root / "content/example/lessons/m01-start/l02-two.md"
+            l2.write_text(l2.read_text() + "\nExtra sentence makes live audio stale.\n", encoding="utf-8")
+            self._record(root, "nova", k + "l03-three", 250)
+            with patch.object(build, "CONTENT", str(root / "content")), \
+                    patch.object(build, "DIST", str(root / "dist")), \
+                    patch.object(build.tts, "AUDIO_ROOT", str(root / "audio")), \
+                    patch.object(build.tts, "VOICES_FILE", str(root / "voices.json")):
+                build.build(check_only=False, with_web=False, live_data=str(live_data))
+            dist = root / "dist"
+            one = json.loads((dist / "data/lessons" / (k + "l01-one.json")).read_text())
+            two = json.loads((dist / "data/lessons" / (k + "l02-two.json")).read_text())
+            three = json.loads((dist / "data/lessons" / (k + "l03-three.json")).read_text())
+            self.assertEqual([n["id"] for n in one["narrations"]], ["nova", "john"], "unchanged lesson preserves live narrations")
+            self.assertEqual(two["narrations"], [], "edited lesson drops stale live narration")
+            self.assertEqual([n["id"] for n in three["narrations"]], ["nova"], "newly narrated local lesson is published")
+            self.assertTrue((dist / f"audio/v/nova/{k}l03-three.mp3").exists())
+            self.assertFalse((dist / f"audio/v/nova/{k}l01-one.mp3").exists(), "preserved external audio is not duplicated locally")
 
     def test_the_registry_refuses_duplicate_ids_tags_and_site_folders(self):
         scratch = Path(os.environ.get("SM_TEST_TMP", "~/Downloads/subject-mastery-build/tmp")).expanduser()

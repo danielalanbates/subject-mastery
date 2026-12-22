@@ -12,11 +12,11 @@ Critics of this doctrine often argue that the distinction between intention and 
 
 Defenders, however, argue that intention is essential to moral agency. They contend that human beings are defined by what they aim for, not just by the predictable fallout of a complex world. Without this distinction, we might be paralyzed by the fear of unintended side effects, unable to act even when an outcome is overwhelmingly positive. If we were held equally responsible for every side effect as we are for our primary goals, the burden of moral life would become impossible to navigate.
 
-The Doctrine of Double Effect remains a cornerstone of ethical reasoning in medicine, law, and warfare. It forces us to slow down and interrogate our own motivations. It demands that we ask not just what is happening, but why we are doing it, and whether we have exhausted every other path before accepting a harmful result. As we move forward, we will see how these structured, traditional frameworks of morality interact with the complex, shifting landscape of modern secular society, where the boundaries between sacred duties and human autonomy are constantly being renegotiated.
+The Doctrine of Double Effect, which traces back to Thomas Aquinas, has been influential in Catholic medical ethics, in debates about end-of-life care, and in thinking about harm to civilians in war, though many philosophers doubt that it can be defended. It forces us to slow down and interrogate our own motivations. It demands that we ask not just what is happening, but why we are doing it, and whether we have exhausted every other path before accepting a harmful result. As we move forward, we will see how these structured, traditional frameworks of morality interact with the complex, shifting landscape of modern secular society, where the boundaries between sacred duties and human autonomy are constantly being renegotiated.
 
 ## Key ideas
 
-- The Doctrine of Double Effect provides a framework for evaluating actions that produce both a intended good outcome and an unintended but foreseen harmful outcome.
+- The Doctrine of Double Effect provides a framework for evaluating actions that produce both an intended good outcome and an unintended but foreseen harmful outcome.
 - For an action to be permissible under this doctrine, the good effect must not be achieved through the harmful effect, and the harm must not be the agent's intent.
 - The action itself must be morally neutral or good, and there must be a proportionately serious reason for allowing the negative side effect to occur.
 - Critics argue that the doctrine relies on a subjective distinction between intention and foresight, potentially allowing agents to avoid responsibility for predictable harm.

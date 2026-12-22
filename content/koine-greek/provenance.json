@@ -3,193 +3,339 @@
     "koine-greek/m01-alphabet-and-pronunciation/l01-vowel-system-and-diphthongs": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 93,
-      "words": 748
+      "words": 804
     },
     "koine-greek/m01-alphabet-and-pronunciation/l02-consonant-groups-and-breathing-marks": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 137,
-      "words": 833
+      "words": 852
     },
     "koine-greek/m01-alphabet-and-pronunciation/l03-syllabification-and-accentuation-basics": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 139,
-      "words": 803
+      "words": 831
     },
     "koine-greek/m01-alphabet-and-pronunciation/l04-standard-transliteration-system": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 6
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 9,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 17,
-      "words": 791
+      "words": 825
     },
     "koine-greek/m01-alphabet-and-pronunciation/l05-transliterating-essential-biblical": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 25,
-      "words": 832
+      "words": 844
     },
     "koine-greek/m02-first-and-second-declension-nouns/l01-inflection-and-the-five-cases": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 795
+      "words": 796
     },
     "koine-greek/m02-first-and-second-declension-nouns/l02-definite-article-system": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 9,
-      "words": 665
+      "words": 691
     },
     "koine-greek/m02-first-and-second-declension-nouns/l03-second-declension-masculine-and-neuter-nouns": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 736
+      "words": 780
     },
     "koine-greek/m02-first-and-second-declension-nouns/l04-first-declension-feminine-nouns": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 5,
-      "words": 721
+      "words": 740
     },
     "koine-greek/m02-first-and-second-declension-nouns/l05-parsing-nouns-in-sentences": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 763
+      "words": 741
     },
     "koine-greek/m03-present-and-imperfect-tenses/l01-verbal-aspect-and-present-active-indicative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 9,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 62,
-      "words": 741
+      "words": 822
     },
     "koine-greek/m03-present-and-imperfect-tenses/l02-contract-verbs-in-the-present-tense": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 9,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 107,
-      "words": 701
+      "words": 764
     },
     "koine-greek/m03-present-and-imperfect-tenses/l03-secondary-endings-and-the-past-augment": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 70,
-      "words": 780
+      "words": 814
     },
     "koine-greek/m03-present-and-imperfect-tenses/l04-imperfect-active-indicative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 32,
-      "words": 806
+      "words": 830
     },
     "koine-greek/m03-present-and-imperfect-tenses/l05-building-active-verb-paradigms": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 66,
-      "words": 833
+      "words": 866
     },
     "koine-greek/m04-aorist-and-future-tenses/l01-future-active-indicative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 13,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 631,
-      "words": 798
+      "words": 842
     },
     "koine-greek/m04-aorist-and-future-tenses/l02-first-aorist-active-indicative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 154,
-      "words": 785
+      "words": 779
     },
     "koine-greek/m04-aorist-and-future-tenses/l03-second-aorist-active-indicative": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
@@ -201,61 +347,129 @@
     "koine-greek/m04-aorist-and-future-tenses/l04-liquid-verbs-in-future-and-aorist": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 12,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 119,
-      "words": 822
+      "words": 792
     },
     "koine-greek/m04-aorist-and-future-tenses/l05-aspectual-distinctions-in-past-tenses": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 167,
-      "words": 860
+      "words": 908
     },
     "koine-greek/m05-third-declension-nouns-and-adjectives/l01-introduction-to-third-declension-stems": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 7,
-      "words": 744
+      "words": 748
     },
     "koine-greek/m05-third-declension-nouns-and-adjectives/l02-common-third-declension-patterns": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 10,
-      "words": 769
+      "words": 778
     },
     "koine-greek/m05-third-declension-nouns-and-adjectives/l03-first-and-second-declension-adjectives": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 10,
-      "words": 759
+      "words": 785
     },
     "koine-greek/m05-third-declension-nouns-and-adjectives/l04-third-declension-and-irregular-adjectives": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 9,
+      "words": 835
+    },
+    "koine-greek/m05-third-declension-nouns-and-adjectives/l05-attributive-and-predicate-positions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 3,
@@ -264,86 +478,130 @@
       "seconds": 9,
       "words": 791
     },
-    "koine-greek/m05-third-declension-nouns-and-adjectives/l05-attributive-and-predicate-positions": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 9,
-      "words": 785
-    },
     "koine-greek/m06-pronouns-and-prepositions/l01-personal-and-possessive-pronouns": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 12,
-      "words": 782
+      "words": 794
     },
     "koine-greek/m06-pronouns-and-prepositions/l02-demonstrative-pronouns": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 10,
-      "words": 817
+      "words": 816
     },
     "koine-greek/m06-pronouns-and-prepositions/l03-prepositions-and-case-governance": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 8,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 9,
-      "words": 939
+      "words": 962
     },
     "koine-greek/m06-pronouns-and-prepositions/l04-compound-verbs-with-prepositional-prefixes": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 187,
-      "words": 689
+      "words": 712
     },
     "koine-greek/m06-pronouns-and-prepositions/l05-reflexive-and-reciprocal-pronouns": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 11,
-      "words": 734
+      "words": 761
     },
     "koine-greek/m07-middle-and-passive-voices/l01-primary-middle-passive-endings": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 97,
-      "words": 755
+      "words": 780
     },
     "koine-greek/m07-middle-and-passive-voices/l02-distinguishing-middle-and-passive-meaning": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -355,50 +613,87 @@
     "koine-greek/m07-middle-and-passive-voices/l03-future-and-aorist-passive-systems": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 32,
-      "words": 830
+      "words": 873
     },
     "koine-greek/m07-middle-and-passive-voices/l04-deponent-verbs-and-lexical-patterns": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 56,
-      "words": 764
+      "words": 788
     },
     "koine-greek/m07-middle-and-passive-voices/l05-parsing-voice-in-complex-sentences": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 76,
-      "words": 858
+      "words": 882
     },
     "koine-greek/m08-participles-and-common-constructions/l01-present-active-participles": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 60,
-      "words": 882
+      "words": 928
     },
     "koine-greek/m08-participles-and-common-constructions/l02-aorist-active-participles": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [
         "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
       ],
@@ -407,40 +702,432 @@
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 136,
-      "words": 838
+      "words": 903
     },
     "koine-greek/m08-participles-and-common-constructions/l03-adverbial-and-temporal-participles": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 132,
-      "words": 875
+      "words": 877
     },
     "koine-greek/m08-participles-and-common-constructions/l04-adjectival-and-substantival-participles": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 10
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 97,
-      "words": 997
+      "words": 994
     },
     "koine-greek/m08-participles-and-common-constructions/l05-periphrastic-verb-formations": {
       "date": "2026-12-11",
       "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 10
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 9,
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "seconds": 164,
-      "words": 994
+      "words": 995
+    },
+    "koine-greek/m09-subjunctive-and-imperative-moods/l01-form-and-function-of-the-subjunctive": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 6
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 921
+    },
+    "koine-greek/m09-subjunctive-and-imperative-moods/l02-subjunctive-syntax-in-clauses": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 216,
+      "words": 713
+    },
+    "koine-greek/m09-subjunctive-and-imperative-moods/l03-imperative-mood-formations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 192,
+      "words": 938
+    },
+    "koine-greek/m09-subjunctive-and-imperative-moods/l04-prohibitions-and-exhortations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 895
+    },
+    "koine-greek/m09-subjunctive-and-imperative-moods/l05-overview-of-the-rare-optative-mood": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 15,
+      "words": 846
+    },
+    "koine-greek/m10-relative-clauses-and-advanced-syntax/l01-relative-pronouns-and-clauses": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 835
+    },
+    "koine-greek/m10-relative-clauses-and-advanced-syntax/l02-genitive-absolute-construction": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 9,
+      "words": 836
+    },
+    "koine-greek/m10-relative-clauses-and-advanced-syntax/l03-infinitives-and-indirect-discourse": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 835
+    },
+    "koine-greek/m10-relative-clauses-and-advanced-syntax/l04-conditional-sentence-classes": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 62,
+      "words": 791
+    },
+    "koine-greek/m10-relative-clauses-and-advanced-syntax/l05-discourse-markers-and-conjunctions": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 43,
+      "words": 848
+    },
+    "koine-greek/m11-reading-short-passages-from-john/l01-prologue-in-john-one": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 44,
+      "words": 881
+    },
+    "koine-greek/m11-reading-short-passages-from-john/l02-witness-terminology-in-john-one": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 27,
+      "words": 792
+    },
+    "koine-greek/m11-reading-short-passages-from-john/l03-key-statements-in-john-three": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 60,
+      "words": 896
+    },
+    "koine-greek/m11-reading-short-passages-from-john/l04-dialogue-syntax-in-john-four": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "quotation",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 9
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 26,
+      "words": 854
+    },
+    "koine-greek/m11-reading-short-passages-from-john/l05-allegorical-grammar-in-john-fifteen": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 38,
+      "words": 805
+    },
+    "koine-greek/m12-impact-and-exegetical-tools/l01-historical-context-of-hellenistic-greek": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 22,
+      "words": 851
+    },
+    "koine-greek/m12-impact-and-exegetical-tools/l02-navigating-greek-lexicons-and-concordances": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 33,
+      "words": 866
+    },
+    "koine-greek/m12-impact-and-exegetical-tools/l03-understanding-the-textual-apparatus": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 29,
+      "words": 957
+    },
+    "koine-greek/m12-impact-and-exegetical-tools/l04-comparing-historical-english-translations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 120,
+      "words": 1022
+    },
+    "koine-greek/m12-impact-and-exegetical-tools/l05-synthesizing-grammar-for-exegesis": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 48,
+      "words": 875
     }
   },
   "outline": {

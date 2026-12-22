@@ -3,6 +3,14 @@
     "music-theory/m01-sound-and-pitch/l01-vibration-frequency-and-pitch": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite",
         "gemini:gemini-3.1-flash-lite"
@@ -12,11 +20,19 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 30,
-      "words": 720
+      "words": 719
     },
     "music-theory/m01-sound-and-pitch/l02-magic-of-the-octave": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-3.5-flash-lite"
       ],
@@ -25,11 +41,19 @@
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 82,
-      "words": 805
+      "words": 803
     },
     "music-theory/m01-sound-and-pitch/l03-twelve-half-steps": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -41,72 +65,120 @@
     "music-theory/m01-sound-and-pitch/l04-naming-the-same-sound-twice": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 13,
-      "words": 721
+      "words": 739
     },
     "music-theory/m01-sound-and-pitch/l05-equal-temperament-and-tuning": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 8,
-      "words": 806
+      "words": 830
     },
     "music-theory/m02-scales-and-keys/l01-major-scale-pattern": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 10,
-      "words": 902
+      "words": 927
     },
     "music-theory/m02-scales-and-keys/l02-three-minor-scales": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 12,
-      "words": 983
+      "words": 982
     },
     "music-theory/m02-scales-and-keys/l03-circle-of-fifths": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 11,
-      "words": 919
+      "words": 911
     },
     "music-theory/m02-scales-and-keys/l04-relative-and-parallel-keys": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 35,
-      "words": 765
+      "words": 764
     },
     "music-theory/m02-scales-and-keys/l05-scale-degrees-and-solfege": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 6,
@@ -118,28 +190,50 @@
     "music-theory/m03-intervals/l01-measuring-musical-distance": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 53,
-      "words": 828
+      "words": 840
     },
     "music-theory/m03-intervals/l02-perfect-and-major-intervals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 46,
-      "words": 900
+      "words": 913
     },
     "music-theory/m03-intervals/l03-minor-diminished-and-augmented": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -151,61 +245,101 @@
     "music-theory/m03-intervals/l04-art-of-inversion": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 49,
-      "words": 717
+      "words": 733
     },
     "music-theory/m03-intervals/l05-consonance-and-dissonance": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 8,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 39,
-      "words": 786
+      "words": 815
     },
     "music-theory/m04-rhythm-and-meter/l01-pulse-and-note-values": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 87,
-      "words": 792
+      "words": 784
     },
     "music-theory/m04-rhythm-and-meter/l02-simple-and-compound-meters": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 123,
-      "words": 835
+      "words": 861
     },
     "music-theory/m04-rhythm-and-meter/l03-time-signatures-and-accents": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 93,
-      "words": 878
+      "words": 905
     },
     "music-theory/m04-rhythm-and-meter/l04-syncopation-and-offbeats": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -217,6 +351,12 @@
     "music-theory/m04-rhythm-and-meter/l05-polyrhythms-and-hemiola": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -228,83 +368,142 @@
     "music-theory/m05-chords/l01-building-major-and-minor-triads": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 8,
-      "words": 887
+      "words": 898
     },
     "music-theory/m05-chords/l02-diminished-and-augmented-triads": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 4,
-      "words": 848
+      "words": 855
     },
     "music-theory/m05-chords/l03-triad-inversions-and-bass": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 6,
-      "words": 856
+      "words": 848
     },
     "music-theory/m05-chords/l04-introduction-to-seventh-chords": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 12,
-      "words": 869
+      "words": 881
     },
     "music-theory/m05-chords/l05-dominant-seventh-chord": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:openai/gpt-oss-120b",
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 20,
-      "words": 844
+      "words": 861
     },
     "music-theory/m06-harmony-and-function/l01-three-primary-functions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 416,
-      "words": 720
+      "words": 729
     },
     "music-theory/m06-harmony-and-function/l02-roman-numeral-analysis": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
       "seconds": 101,
-      "words": 792
+      "words": 827
     },
     "music-theory/m06-harmony-and-function/l03-authentic-and-plagal-cadences": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 7,
@@ -316,6 +515,12 @@
     "music-theory/m06-harmony-and-function/l04-half-and-deceptive-cadences": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 1,
@@ -327,17 +532,29 @@
     "music-theory/m06-harmony-and-function/l05-functional-substitutions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 216,
-      "words": 746
+      "words": 774
     },
     "music-theory/m07-voice-leading/l01-principles-of-smooth-motion": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -349,28 +566,52 @@
     "music-theory/m07-voice-leading/l02-independence-of-voices": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 107,
-      "words": 872
+      "words": 903
     },
     "music-theory/m07-voice-leading/l03-resolving-tendency-notes": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 45,
-      "words": 845
+      "words": 854
     },
     "music-theory/m07-voice-leading/l04-common-tone-connections": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -382,6 +623,14 @@
     "music-theory/m08-melody-and-phrase/l01-motives-and-melodic-cells": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -393,17 +642,31 @@
     "music-theory/m08-melody-and-phrase/l02-phrase-structure-and-length": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 18,
-      "words": 890
+      "words": 906
     },
     "music-theory/m08-melody-and-phrase/l03-period-form": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 1,
@@ -415,24 +678,390 @@
     "music-theory/m08-melody-and-phrase/l04-sequence-and-variation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 12,
-      "words": 860
+      "words": 875
     },
     "music-theory/m08-melody-and-phrase/l05-melodic-contour-and-range": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
       "seconds": 18,
-      "words": 879
+      "words": 880
+    },
+    "music-theory/m09-form/l01-binary-and-ternary-structures": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 805
+    },
+    "music-theory/m09-form/l02-theme-and-variations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 799
+    },
+    "music-theory/m09-form/l03-rondo-form": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 705
+    },
+    "music-theory/m09-form/l04-sonata-allegro-form": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 774
+    },
+    "music-theory/m09-form/l05-compound-and-hybrid-forms": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 778
+    },
+    "music-theory/m10-modes-and-other-systems/l01-church-modes": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 705
+    },
+    "music-theory/m10-modes-and-other-systems/l02-mixolydian-and-aeolian": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 729
+    },
+    "music-theory/m10-modes-and-other-systems/l03-pentatonic-scales": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 726
+    },
+    "music-theory/m10-modes-and-other-systems/l04-blues-scale": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 753
+    },
+    "music-theory/m10-modes-and-other-systems/l05-symmetrical-scales": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 772
+    },
+    "music-theory/m11-twentieth-century-approaches/l01-impressionism-and-planing": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 717
+    },
+    "music-theory/m11-twentieth-century-approaches/l02-rise-of-atonality": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 826
+    },
+    "music-theory/m11-twentieth-century-approaches/l03-twelve-tone-serialism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 767
+    },
+    "music-theory/m11-twentieth-century-approaches/l04-pandiatonism-and-polytonality": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 161,
+      "words": 751
+    },
+    "music-theory/m11-twentieth-century-approaches/l05-minimalism-and-process": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 130,
+      "words": 848
+    },
+    "music-theory/m12-capstone/l01-active-listening-strategies": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 185,
+      "words": 707
+    },
+    "music-theory/m12-capstone/l02-identifying-progressions-by-ear": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 750
+    },
+    "music-theory/m12-capstone/l03-structural-analysis-of-songs": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 731
+    },
+    "music-theory/m12-capstone/l04-connecting-theory-to-performance": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 780
+    },
+    "music-theory/m12-capstone/l05-future-of-music-theory": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 894
     }
   },
   "outline": {

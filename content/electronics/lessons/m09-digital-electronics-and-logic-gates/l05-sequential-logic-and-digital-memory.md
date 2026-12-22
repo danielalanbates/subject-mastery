@@ -1,0 +1,29 @@
+# Sequential Logic and Digital Memory
+
+Every circuit in this module so far has had a short memory, in fact no memory at all. The adder from the last lesson shows the right sum while its inputs are held, and forgets it the instant they change. A computer needs more. It must remember the instruction it is running, the numbers it is working on, and what it was doing a moment ago. Circuits whose outputs depend on past inputs as well as present ones are called sequential logic, and the ingredient that gives them memory is feedback.
+
+In the op-amp module, negative feedback steadied a circuit. Here we use positive feedback, which pushes a circuit firmly into one state and holds it there. Take two Nor gates and cross-connect them, so the output of each gate feeds one input of the other. The remaining input of the first gate is called reset, and the remaining input of the second is called set. The output of the first gate is the stored bit.
+
+Walk through its behavior. Raise the set input to one briefly. A Nor gate with any input at one outputs zero, so the second gate's output drops to zero. That zero feeds back to the first gate, whose inputs are now both zero, so its output, the stored bit, rises to one. That one feeds back to the second gate and holds its output at zero even after set returns to zero. The circuit is now stuck, happily, with a stored one. Pulse the reset input instead, and the same chain of events flips the circuit the other way, leaving a stored zero. With both inputs at zero, the circuit simply holds whichever state it was last given. This circuit is called a set-reset latch, and it stores exactly one bit for as long as power stays on. Raising both inputs at once is not allowed, because it forces both outputs to zero and leaves the final state unpredictable when the inputs are released.
+
+A set-reset latch has an everyday use. Mechanical push buttons bounce. When you press one, its metal contacts slap together and spring apart several times within a few thousandths of a second, so a digital circuit may see a dozen presses instead of one. Feeding the button into a latch, or handling it with a short delay in software, captures the first contact and ignores the chatter. This is called debouncing.
+
+Most memory in a computer is organized around a single data input rather than separate set and reset lines. A data latch has one data input and an enable input. While enable is one, the output follows the data input; when enable drops to zero, the output freezes at whatever value it had. A refinement called the edge-triggered flip-flop goes further. It ignores its data input almost all the time and captures it only at the precise instant a control signal, called the clock, rises from zero to one. Between those instants, the stored value cannot change no matter what the data input does.
+
+The clock is the heartbeat of a digital system. It is a steady square wave, and every flip-flop in a processor captures its new value on the same edge. Between edges, combinational logic such as adders has time to work and for any glitches to die away. On the next edge, the settled results are captured all at once. This tidy rhythm is why clock speed matters. A processor clocked at three gigahertz has three billion edges each second, so all the logic between flip-flops must settle in about a third of a billionth of a second. Each flip-flop also needs its data to be steady for a short time before the clock edge, called the setup time, or it may capture the wrong value.
+
+Flip-flops combine into larger structures. A row of eight sharing one clock forms a register that holds a byte. Connect flip-flops so that each one toggles when the previous one finishes a cycle, and you have a counter: four flip-flops count from zero to fifteen and then roll over to zero, which is how digital clocks and timers keep time from a crystal oscillator. Connect them in a chain where each passes its bit to the next on every clock edge, and you have a shift register, used to move data in and out one bit at a time.
+
+Large memories use the same ideas with smaller cells. Static memory, the fast kind inside a processor, stores each bit in a tiny cross-connected latch made of about six transistors. It holds its data as long as power is applied. Dynamic memory, the main memory of a computer, stores each bit as charge on a tiny capacitor guarded by a single transistor. That is far denser, but the charge leaks away, so the memory chips must read and rewrite every bit regularly, typically within every sixty-four milliseconds, a process called refresh. Both kinds forget everything when power is removed, which is why they are called volatile.
+
+Flash memory, used in phones, memory cards, and solid-state drives, keeps its data with the power off. Each cell traps electric charge on an insulated layer inside a transistor, and that trapped charge shifts the voltage at which the transistor turns on. Reading the cell means testing that turn-on voltage. Flash cells wear out after many thousands of erase cycles, so drives spread writes across all their cells to extend their life.
+
+With gates for decisions, adders for arithmetic, and flip-flops for memory, you have every essential ingredient of a computer. The next module turns outward, to how such systems sense the physical world.
+
+## Key ideas
+
+- Sequential logic depends on past inputs as well as present ones, and positive feedback gives it memory.
+- A set-reset latch made of two cross-connected Nor gates stores one bit and holds it until it is set or reset again.
+- An edge-triggered flip-flop captures its data input only at the rising edge of a clock, which keeps a whole system in step.
+- Registers, counters, and shift registers are built from groups of flip-flops sharing a clock.
+- Static and dynamic memory lose their data without power, while flash memory keeps it by trapping charge inside each transistor.

@@ -24,7 +24,7 @@ for root, _, files in os.walk(os.path.join(site, "data", "lessons")):
             changed += 1; print("CHANGED", key); continue
         if d.get("voice") != "piper:" + voice:
             print("VOICE", key, d.get("voice")); continue
-        segs = tts.speech_segments(text)
+        segs = tts.speech_segments(text, 1, sid)
         sha = tts.text_hash(cfg, segs)
         src = os.path.join(site, d["audio"]); mp3 = os.path.join(out, key + ".mp3")
         os.makedirs(os.path.dirname(mp3), exist_ok=True); shutil.copy2(src, mp3)

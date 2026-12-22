@@ -3,6 +3,14 @@
     "world-religions/m01-defining-and-studying-religion/l01-academic-approaches-to-defining-religion": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -14,6 +22,14 @@
     "world-religions/m01-defining-and-studying-religion/l02-beliefs-rituals-and-community-structure": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -25,6 +41,14 @@
     "world-religions/m01-defining-and-studying-religion/l03-sacred-texts-and-oral-traditions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -36,6 +60,14 @@
     "world-religions/m01-defining-and-studying-religion/l04-methodologies-for-respectful-religious": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 2,
@@ -47,6 +79,14 @@
     "world-religions/m02-foundations-of-hinduism/l01-vedas-and-early-vedic-rituals": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -60,6 +100,14 @@
     "world-religions/m02-foundations-of-hinduism/l02-philosophical-insights-of-the-upanishads": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -71,6 +119,14 @@
     "world-religions/m02-foundations-of-hinduism/l03-understanding-karma-dharma-and-moksha": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -82,6 +138,14 @@
     "world-religions/m02-foundations-of-hinduism/l04-paths-of-devotion-in-bhakti-traditions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [
         "gemini:gemini-2.5-flash"
       ],
@@ -95,6 +159,14 @@
     "world-religions/m02-foundations-of-hinduism/l05-major-denominations-of-modern-hinduism": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash-lite",
       "review_issues": 0,
@@ -106,6 +178,14 @@
     "world-religions/m03-buddhist-core-and-traditions/l01-life-of-the-buddha-and-awakening": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -117,6 +197,12 @@
     "world-religions/m03-buddhist-core-and-traditions/l02-four-noble-truths-explained": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -128,6 +214,12 @@
     "world-religions/m03-buddhist-core-and-traditions/l03-walking-the-eightfold-path": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -139,6 +231,14 @@
     "world-religions/m03-buddhist-core-and-traditions/l04-theravada-and-monastic-traditions": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -150,6 +250,14 @@
     "world-religions/m03-buddhist-core-and-traditions/l05-mahayana-philosophy-and-the-bodhisattva": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -161,6 +269,14 @@
     "world-religions/m03-buddhist-core-and-traditions/l06-vajrayana-rituals-and-esoteric-practice": {
       "date": "2026-12-10",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -172,6 +288,16 @@
     "world-religions/m04-sacred-history-and-practices-of-judaism/l01-concept-of-covenant-in-hebrew-scripture": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "quotation",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash",
       "review_issues": 1,
@@ -183,6 +309,16 @@
     "world-religions/m04-sacred-history-and-practices-of-judaism/l02-torah-talmud-and-rabbinic-interpretation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual",
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "gemini:gemini-3.5-flash",
       "review_issues": 0,
@@ -194,6 +330,14 @@
     "world-religions/m04-sacred-history-and-practices-of-judaism/l03-weekly-sabbath-and-sacred-calendar": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "gemini:gemini-3-flash-preview",
       "review_issues": 4,
@@ -205,6 +349,14 @@
     "world-religions/m04-sacred-history-and-practices-of-judaism/l04-jewish-diaspora-and-historical-dispersion": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
       "review_issues": 0,
@@ -216,6 +368,15 @@
     "world-religions/m04-sacred-history-and-practices-of-judaism/l05-modern-movements-from-orthodox-to-reform": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "gemini:gemini-2.5-flash",
       "review_issues": 0,
@@ -227,6 +388,14 @@
     "world-religions/m05-core-beliefs-and-history-of-christianity/l01-historical-context-of-jesus-of-nazareth": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -238,6 +407,14 @@
     "world-religions/m05-core-beliefs-and-history-of-christianity/l02-creation-of-the-christian-bible-and-canon": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -249,6 +426,14 @@
     "world-religions/m05-core-beliefs-and-history-of-christianity/l03-core-doctrines-of-trinity-and-incarnation": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -260,6 +445,14 @@
     "world-religions/m05-core-beliefs-and-history-of-christianity/l04-eastern-orthodox-theology-and-worship": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -271,6 +464,14 @@
     "world-religions/m05-core-beliefs-and-history-of-christianity/l05-western-catholic-and-protestant-traditions": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "gemini:gemini-3.1-flash-lite",
       "review_issues": 0,
@@ -282,6 +483,15 @@
     "world-religions/m06-islamic-faith-and-life/l01-revelation-and-structure-of-the-quran": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -293,6 +503,14 @@
     "world-religions/m06-islamic-faith-and-life/l02-practice-of-the-five-pillars-of-islam": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -304,6 +522,16 @@
     "world-religions/m06-islamic-faith-and-life/l03-origins-of-sunni-and-shia-denominations": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -315,6 +543,14 @@
     "world-religions/m06-islamic-faith-and-life/l04-sharia-law-and-ethical-frameworks": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -326,6 +562,12 @@
     "world-religions/m06-islamic-faith-and-life/l05-sufism-and-mystical-dimensions-of-islam": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "groq:qwen/qwen3.8-27b",
       "review_issues": 0,
@@ -337,6 +579,14 @@
     "world-religions/m07-foundations-of-sikhism/l01-life-and-teachings-of-guru-nanak": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -348,6 +598,14 @@
     "world-religions/m07-foundations-of-sikhism/l02-lineage-of-ten-human-gurus": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -359,6 +617,14 @@
     "world-religions/m07-foundations-of-sikhism/l03-authority-of-the-guru-granth-sahib": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 0,
@@ -370,6 +636,12 @@
     "world-religions/m07-foundations-of-sikhism/l04-khalsa-and-the-five-ks": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 3,
@@ -381,6 +653,14 @@
     "world-religions/m07-foundations-of-sikhism/l05-community-practice-and-the-langar": {
       "date": "2026-12-11",
       "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
       "fixes": [],
       "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "review_issues": 4,
@@ -388,6 +668,367 @@
       "revise": "gemini:gemini-3.1-flash-lite",
       "seconds": 76,
       "words": 938
+    },
+    "world-religions/m08-chinese-religious-traditions/l01-ancestor-veneration-and-traditional": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 787
+    },
+    "world-religions/m08-chinese-religious-traditions/l02-confucian-ethics-and-social-harmony": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 410,
+      "words": 875
+    },
+    "world-religions/m08-chinese-religious-traditions/l03-daoist-philosophy-and-living-in-flow": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 255,
+      "words": 856
+    },
+    "world-religions/m08-chinese-religious-traditions/l04-syncretic-harmony-of-three-teachings": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 26,
+      "words": 844
+    },
+    "world-religions/m09-indigenous-sacred-traditions/l01-diversity-of-indigenous-worldviews": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "quotation",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 62,
+      "words": 899
+    },
+    "world-religions/m09-indigenous-sacred-traditions/l02-oral-traditions-and-sacred-storytelling": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 844
+    },
+    "world-religions/m09-indigenous-sacred-traditions/l03-sacred-land-and-reciprocal-environmental": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 40,
+      "words": 827
+    },
+    "world-religions/m09-indigenous-sacred-traditions/l04-rituals-of-renewal-and-community-belonging": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 878
+    },
+    "world-religions/m10-secular-worldviews-and-new-religious/l01-history-of-secularism-and-humanism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 40,
+      "words": 829
+    },
+    "world-religions/m10-secular-worldviews-and-new-religious/l02-agnosticism-atheism-and-non-affiliation": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 24,
+      "words": 895
+    },
+    "world-religions/m10-secular-worldviews-and-new-religious/l03-emergence-of-new-religious-movements": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 841
+    },
+    "world-religions/m10-secular-worldviews-and-new-religious/l04-modern-spiritualities-and-individual-seeking": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 44,
+      "words": 856
+    },
+    "world-religions/m11-religion-and-society/l01-religious-freedom-law-and-governance": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 30,
+      "words": 792
+    },
+    "world-religions/m11-religion-and-society/l02-intersection-of-religion-and-political-power": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 30,
+      "words": 842
+    },
+    "world-religions/m11-religion-and-society/l03-gender-roles-and-feminist-religious-critique": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 47,
+      "words": 851
+    },
+    "world-religions/m11-religion-and-society/l04-sacred-art-architecture-and-expressions": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 31,
+      "words": 812
+    },
+    "world-religions/m12-comparative-religion-and-global-dialogue/l01-principles-of-fair-comparative-study": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 19,
+      "words": 824
+    },
+    "world-religions/m12-comparative-religion-and-global-dialogue/l02-universal-themes-across-sacred-traditions": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "note": "replaces an earlier gemini:gemini-3.1-flash-lite draft recorded 2026-12-15 whose lesson file was never committed",
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 984
+    },
+    "world-religions/m12-comparative-religion-and-global-dialogue/l03-key-differences-and-unbridgeable-divergences": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 992
+    },
+    "world-religions/m12-comparative-religion-and-global-dialogue/l04-history-and-future-of-interfaith-dialogue": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 1005
     }
   },
   "outline": {

@@ -12,7 +12,7 @@ Now, let us flip our voltage source around and look at what happens in reverse b
 
 Instead of shrinking the depletion region, this movement stretches it out. The widened depletion region becomes a barren zone devoid of mobile charge carriers, creating an even stronger internal barrier than the one formed naturally at manufacture. The external voltage reinforces the internal field, blocking current from crossing the junction. In an ideal world, the diode remains entirely non-conductive, acting like an open switch. In the real world, a tiny, almost imperceptible leakage current composed of minority charge carriers might slip through, measured only in microamperes or nanoamperes, but for all practical purposes, the circuit is broken.
 
-Controlling this stark transition between acting as an open barrier and acting as an open pathway is what makes the diode such a fundamental building block in electronics. By managing these bias states, engineers can take fluctuating electrical energy and begin molding its shape. In our next lesson, we will see how this directional switching ability allows us to build rectification circuits that convert alternating current into direct current.
+Controlling this stark transition between blocking current and conducting it is what makes the diode such a fundamental building block in electronics. By managing these bias states, engineers can take fluctuating electrical energy and begin molding its shape. In our next lesson, we will see how this directional switching ability allows us to build rectification circuits that convert alternating current into direct current.
 
 ## Key ideas
 - Biasing involves applying an external voltage across a semiconductor diode to either allow or block current flow.

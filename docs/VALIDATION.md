@@ -1,10 +1,23 @@
-# Validation and release record: v0.4.0, 2026-12-09
+# Validation and release record: v0.14.0, 2026-12-22
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
 The v0.2.0 record (2026-10-27) is archived in `archive/2026-11-29/VALIDATION_v0.2.0.md`.
 
+## Release record: v0.14.0 (all 44/44 entry-level subjects live), 2026-12-22 — released
+
+Shipped: PR `danielalanbates/website#122` merged (merge commit `b697129a`); live at `https://batesai.org/subjectmastery/` with all **44/44 entry-level subjects available** (`2,703` lessons, `14,999` audio minutes / `250.0` recorded hours, `0` planned entry-level subjects). Adds Ancient Civilizations (60), Ethics (60), Literature (60), Music Theory (59), Latin (60), Koine Greek (60), Biblical Hebrew (62), World Religions (55), Christian Apologetics (60), Engineering Basics (60), and Electronics (60); dual-origin audio fallback (`subjectmastery-audio` -> `subjectmastery-audio-2`); player voice-swap stuck-muted race fix; and scrollable Study Plan subject palette (`max-height: min(44vh, 360px)`) so pointer/touch drag-and-drop stays on screen with 44 subjects.
+
+| Check | Result |
+|---|---|
+| Recordings | 656 of 656 new Hadley recordings rendered and passed Whisper ASR (`0` `.failed.json`); all `6,552/6,552` recordings across all 5 voices verified HTTP `200 audio/mpeg` across `subjectmastery-audio.pages.dev` + `subjectmastery-audio-2.pages.dev` (`606d4cd5.subjectmastery-audio-2.pages.dev`). |
+| Build (`dist-v014`) | `pipeline/build.py --live-data` OK: 44 available, 0 planned, 2,703 lessons, 2,703 with audio, 656 new MP3s copied (`1,520.1 MB`). Data diff against live v0.12.0: strictly `667` added JSON files + `catalog.json` and `search.json` (`0` removed, `0` existing lessons altered). |
+| `tools/verify.sh` | OK: `118/118` player unit tests, pipeline tests OK, content contract OK, privacy scan `0` findings over `2,965` files. |
+| Browser: fixture suites | `e2e_playwright.py`: **96/96**; `e2e_search.py`: **52/52**; `e2e_voices.py`: **88/88**; `e2e_subject_order.py`: **51/51** (`287/287` total, `0` failed, muted headless Chromium). |
+| Browser: Cloudflare preview | Preview `fb2d8a62.website-8lz.pages.dev`: `44/44` available catalog; `13/13` legacy + all 11 new subjects returned `206 audio/mpeg` byte ranges through `/subjectmastery/audio/...`; `e2e_goal.py --only plan` **24/24** (1280 & 390, pointer drag, reorder, touch drag, keyboard, 3× Biology + 1× Economics playback); `e2e_goal.py --only known --viewports 390` **4/4**; full preview sweep passed autoplay, topics, resume, profile, IQ, About voice credits, WCAG AA light/dark contrast, 360px layout, reduced-motion, keyboard focus, and API resilience (`0` console errors). |
+| Website tests | `38/38` passing on `danielalanbates/website#122` (including dual-origin audio fallback unit tests). |
+| Live production checks (`batesai.org`) | Root `/` 200, `/subjectmastery/` 200, `/api/subjectmastery/me` 200 `{"signedIn":false}`, live catalog `44` available / `0` planned, `13/13` legacy + all 11 new subjects served `206 audio/mpeg` byte ranges through `/subjectmastery/audio/...`. |
 
 ## Release record: v0.5.0, 2026-12-09 (in progress, not yet released)
 

@@ -1,0 +1,31 @@
+# Summing and Difference Amplifiers
+
+The first op-amps earned their name by doing arithmetic with voltages, and this lesson returns to that origin. With the inverting and non-inverting amplifiers from earlier in this module as a starting point, a few more resistors let a single op-amp add several signals together or subtract one signal from another. These circuits sit inside audio mixers, measurement instruments, and the converters that link analog signals to digital systems.
+
+Begin with the summing amplifier. It is an inverting amplifier with more than one input. The plus input is grounded, a single feedback resistor runs from the output to the minus input, and each signal arrives at the minus input through its own input resistor. Because negative feedback holds the minus input at virtual ground, zero volts, each input resistor has its own signal on one end and zero volts on the other. Each therefore carries a current equal to its signal voltage divided by its resistance, completely independent of the other inputs.
+
+All of those currents meet at the minus input. None can enter the op-amp, so together they must flow through the feedback resistor. The output settles at the voltage that carries their total. In words, the output voltage equals the negative of the feedback resistance times the sum of each input voltage divided by its own input resistance.
+
+When every resistor has the same value, say ten kilohms, the formula becomes very clean: the output equals the negative of the sum of the inputs. Feed in one volt, half a volt, and negative three tenths of a volt, and the inputs add up to one point two volts, so the output is negative one point two volts. If you want the sum without the minus sign, you follow the summer with a second inverting amplifier that has a gain of negative one, which flips the signal back.
+
+Different input resistors give different weights. Keep the feedback resistor at ten kilohms and the first input resistor at ten kilohms, but make the second input resistor one hundred kilohms. The first input now counts fully, while the second counts only one tenth as much. With two volts on the first input and three volts on the second, the output is the negative of two plus three tenths, which is negative two point three volts. This is exactly what an audio mixer does with its channel controls: each microphone or instrument is scaled by its own amount and then added into one output.
+
+The virtual ground gives the summing amplifier a valuable property. Because the junction point never moves, one input cannot leak into another. A guitar plugged into one channel does not push signal backward into the microphone on the next channel. Each source sees only its own input resistor, as if the others were not there. The same idea, with resistors whose values double from one input to the next, forms a simple way to turn a binary number into a voltage, which we will meet again in the module on sensors and signals.
+
+Now subtraction. The difference amplifier uses four resistors. The first signal enters the minus input through an input resistor, and a feedback resistor connects the output to the minus input, just as in an inverting amplifier. The second signal enters the plus input through a resistor equal to the first input resistor, and another resistor, equal to the feedback resistor, connects the plus input down to ground. When those pairs are matched, the output equals the ratio of the feedback resistance to the input resistance, times the second signal minus the first. With all four resistors equal, the output is simply the plus-side signal minus the minus-side signal.
+
+Why is subtraction so valuable? Because many real signals ride on top of a large, uninteresting voltage. Consider a strain gauge bridge, a sensor arrangement used in electronic scales. Powered from five volts, both of its output points sit near two and a half volts, and the weight on the scale makes them differ by only a few millivolts. The two and a half volts both points share is called the common-mode voltage, and it carries no information. The few millivolts of difference carry everything.
+
+A difference amplifier with input resistors of ten kilohms and feedback resistors of one megohm has a gain of one hundred. A difference of ten millivolts between the bridge outputs becomes one volt at the output, while the shared two and a half volts is ignored. If both inputs drift up together by a tenth of a volt, perhaps because the supply wanders, the output does not change. This ability to ignore what the inputs have in common is called common-mode rejection. It also rejects electrical hum picked up equally on both wires, which is why professional audio cables carry signals as a pair and subtract them at the far end.
+
+The rejection is only as good as the resistor matching. If the four resistors are each off by up to one percent, part of the common-mode voltage slips through, so precise instruments use carefully matched resistor networks. There is a second weakness: the two inputs present different and fairly modest resistances to the sources, which can load a sensor and upset the balance. The standard remedy is to place a voltage follower or a non-inverting amplifier in front of each input, exactly the buffering idea from the last lesson. The resulting three op-amp circuit is called an instrumentation amplifier, and it is the workhorse of medical and industrial measurement.
+
+You have now seen op-amps amplify, buffer, add, and subtract. The next module leaves continuous voltages behind and enters the world of digital electronics, where a voltage means only one of two things.
+
+## Key ideas
+
+- A summing amplifier adds several inputs at a virtual ground, and its output equals the negative of the feedback resistance times the sum of each input voltage divided by its resistor.
+- Unequal input resistors weight the inputs differently, which is how an audio mixer sets the level of each channel.
+- Because the summing point stays at zero volts, the inputs of a summing amplifier do not interact.
+- A difference amplifier with matched resistor pairs outputs the resistor ratio times the difference between its two inputs.
+- Common-mode rejection lets a difference amplifier ignore voltage shared by both inputs, and an instrumentation amplifier adds input buffers to improve it further.

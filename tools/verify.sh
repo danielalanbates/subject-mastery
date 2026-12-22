@@ -11,7 +11,7 @@ cd "$(dirname "$0")/.."
 export SM_TEST_TMP="${SM_TEST_TMP:-${TMPDIR:-/tmp}/subject-mastery-tests}"
 mkdir -p "$SM_TEST_TMP"
 echo "== player unit tests"
-node --test web/tests/*.test.mjs 2>&1 | grep -E "^ℹ (tests|pass|fail)"
+node --test web/tests/*.test.mjs 2>&1 | grep -E "^(ℹ|#) (tests|pass|fail) "
 echo "== pipeline tests"
 python3 -B -m unittest discover -s pipeline/tests 2>&1 | tail -3
 echo "== content contract"

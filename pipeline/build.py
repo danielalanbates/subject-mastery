@@ -148,7 +148,8 @@ def audio_info(cfg, key, md_text):
         sc = read_json(side)
     except (OSError, ValueError):
         return False, None
-    sha = tts.text_hash(cfg, tts.speech_segments(md_text, cfg.get("normaliser", 1)))
+    # the subject id leads the key; it must reach speech_segments exactly as tts.py passes it
+    sha = tts.text_hash(cfg, tts.speech_segments(md_text, cfg.get("normaliser", 1), key.split("/", 1)[0]))
     return sc.get("textSha256") == sha and sc.get("voice") == tts.voice_tag(cfg), sc
 
 
@@ -269,13 +270,43 @@ def search_index(catalog, subjects_out):
     return {"version": 1, "entries": entries}
 
 
-def build(check_only=False, with_web=True):
+def live_narrations(live_data, key, md):
+    """Preserved recordings from a verified live build when the lesson text is byte-identical."""
+    if not live_data:
+        return {}
+    lp = os.path.join(live_data, "lessons", key + ".json")
+    if not os.path.exists(lp):
+        return {}
+    try:
+        lj = read_json(lp)
+    except (OSError, ValueError):
+        return {}
+    if lj.get("markdown") != md:
+        return {}
+    out = {}
+    for n in lj.get("narrations") or []:
+        if isinstance(n, dict) and isinstance(n.get("id"), str):
+            out[n["id"]] = n
+    return out
+
+
+def live_voice_ok(v, key, ln):
+    if not ln:
+        return False
+    d = ln.get("durationSec")
+    return (ln.get("voice") == tts.voice_tag(v)
+            and ln.get("audio") == tts.site_prefix(v) + key + ".mp3"
+            and not isinstance(d, bool) and isinstance(d, (int, float)) and 0 < d <= 600)
+
+
+def build(check_only=False, with_web=True, live_data=None):
     P = Problems()
     catalog = read_json(os.path.join(CONTENT, "catalog.json"))
     if catalog.get("version") != 1:
         P.add("catalog.json", "version must be 1")
     ids = set()
     subjects_out, lessons_out, audio_out = {}, {}, []
+    external_audio = set()
     stats = {}
     voices = [v for v in tts.load_voices() if v["status"] in tts.PUBLISHED_STATUSES]
     voice_count = {v["id"]: 0 for v in voices}
@@ -318,15 +349,18 @@ def build(check_only=False, with_web=True):
         # recordings of that share of the subject's written pages, none of them are published here.
         held[sid] = set()
         texts = {}
+        live_by_key = {}
         for key, _ls in flat:
             md_path = os.path.join(CONTENT, sid, "lessons", *key.split("/")[1:]) + ".md"
             if os.path.exists(md_path):
                 with open(md_path, encoding="utf-8") as f:
                     texts[key] = f.read()
+                live_by_key[key] = live_narrations(live_data, key, texts[key])
         for v in voices:
             need = float(v.get("minSubjectCoverage") or 0)
             if need > 0 and texts:
-                have = sum(1 for key, md in texts.items() if audio_info(v, key, md)[0])
+                have = sum(1 for key, md in texts.items()
+                           if audio_info(v, key, md)[0] or live_voice_ok(v, key, live_by_key[key].get(v["id"])))
                 if have < need * len(texts):
                     held[sid].add(v["id"])
                     if have:
@@ -354,18 +388,25 @@ def build(check_only=False, with_web=True):
                 fresh, sc = audio_info(v, key, md)
                 if sc and not fresh:
                     stale[v["id"]] += 1
-                if not fresh:
-                    continue
-                d = sc.get("durationSec")
-                if isinstance(d, bool) or not isinstance(d, (int, float)) or not 0 < d <= 600:
-                    P.add(key, f"recorded page must have a duration greater than zero and at most 600 seconds "
-                               f"(voice {v['id']})")
-                    continue
-                rel = tts.site_prefix(v) + key + ".mp3"
-                narrations.append({"id": v["id"], "voice": tts.voice_tag(v), "audio": rel,
-                                   "durationSec": max(1, round(d))})
-                audio_out.append((os.path.join(tts.audio_dir(v), key + ".mp3"), rel))
-                voice_count[v["id"]] += 1
+                if fresh:
+                    d = sc.get("durationSec")
+                    if isinstance(d, bool) or not isinstance(d, (int, float)) or not 0 < d <= 600:
+                        P.add(key, f"recorded page must have a duration greater than zero and at most 600 seconds "
+                                   f"(voice {v['id']})")
+                        continue
+                    rel = tts.site_prefix(v) + key + ".mp3"
+                    narrations.append({"id": v["id"], "voice": tts.voice_tag(v), "audio": rel,
+                                       "durationSec": max(1, round(d))})
+                    audio_out.append((os.path.join(tts.audio_dir(v), key + ".mp3"), rel))
+                    voice_count[v["id"]] += 1
+                else:
+                    ln = live_by_key.get(key, {}).get(v["id"])
+                    if live_voice_ok(v, key, ln):
+                        rel = ln["audio"]
+                        narrations.append({"id": v["id"], "voice": ln["voice"], "audio": rel,
+                                           "durationSec": max(1, round(ln["durationSec"]))})
+                        external_audio.add(rel)
+                        voice_count[v["id"]] += 1
             first = narrations[0] if narrations else None
             dur = first["durationSec"] if first else None
             minutes = max(1, round(dur / 60)) if dur else max(1, round(total / WPM))
@@ -447,7 +488,7 @@ def build(check_only=False, with_web=True):
         dump(f"data/lessons/{key}.json", les)
     for src, rel in audio_out:
         link_or_copy(src, os.path.join(stage, rel))
-    verify(stage)
+    verify(stage, external_audio)
     old = DIST + ".old"
     shutil.rmtree(old, ignore_errors=True)
     if os.path.exists(DIST):
@@ -459,8 +500,9 @@ def build(check_only=False, with_web=True):
           f"{size / 1e6:.1f} MB -> {DIST}")
 
 
-def verify(stage):
+def verify(stage, external_audio=None):
     """Re-read what was written and check it against the contract shapes the player relies on."""
+    external_audio = external_audio or set()
     errs = []
     cat = read_json(os.path.join(stage, "data/catalog.json"))
     voice_ids = {}
@@ -507,7 +549,7 @@ def verify(stage):
                             if n.get("id") in seen or voice_ids.get(n.get("id")) != n.get("voice") \
                                     or not AUDIO_REL.match(rel) or ".." in rel.split("/") \
                                     or not rel.endswith("/" + ls["key"] + ".mp3") \
-                                    or not os.path.exists(os.path.join(stage, rel)):
+                                    or (not os.path.exists(os.path.join(stage, rel)) and rel not in external_audio):
                                 errs.append(f"{ls['key']} narration {n.get('id')} voice/audio")
                             if isinstance(n.get("durationSec"), bool) or not isinstance(n.get("durationSec"), int) \
                                     or not 0 < n["durationSec"] <= 600:
@@ -566,5 +608,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--no-web", action="store_true")
+    ap.add_argument("--live-data", default=None,
+                    help="path to a live build's data/ folder; preserves unchanged recordings hosted elsewhere")
     a = ap.parse_args()
-    build(a.check, not a.no_web)
+    build(a.check, not a.no_web, live_data=a.live_data)

@@ -1,6 +1,6 @@
 # The Third and Fourth Conjugations
 
-Imagine you are looking at a row of ancient Roman stone inscriptions. You notice that while many verbs follow the predictable patterns we learned in our previous lesson, others behave differently. They do not use the long, stable vowels we saw in the first and second conjugations. Instead, they shift their endings, creating a sharper, more concise sound. These are the third and fourth conjugations. Understanding them is the key to unlocking the vast majority of Latin literature, as these patterns are incredibly common in classical prose.
+Imagine you are looking at a row of ancient Roman stone inscriptions. You notice that while many verbs follow the predictable patterns we learned in our previous lesson, others behave differently. The third conjugation in particular does not use the long, stable vowels we saw in the first and second conjugations. Instead, it shifts its vowels, creating a sharper, more concise sound. This lesson covers the third and fourth conjugations. Understanding them is the key to unlocking the vast majority of Latin literature, as these patterns are incredibly common in classical prose.
 
 To identify a verb’s conjugation, look at the infinitive form, which is the dictionary entry. First conjugation verbs end in a long ARE. Second conjugation verbs end in a long ERE. Third conjugation verbs end in a short ERE, while fourth conjugation verbs end in a long IRE. This infinitive ending is your primary guide for knowing which pattern to follow.
 

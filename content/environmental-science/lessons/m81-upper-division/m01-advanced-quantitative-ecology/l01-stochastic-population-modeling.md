@@ -19,4 +19,4 @@ As you design these models, you will find that capturing rare, catastrophic even
 - Demographic stochasticity drives extinction risks in small populations through random variations in individual births, deaths, and sex ratios.
 - Environmental stochasticity subjects all individuals simultaneously to unpredictable external pressures like weather anomalies and resource crashes.
 - Allee effects introduce a deterministic drop in per capita growth at low population density, accelerating the decline of small groups.
-- Monte Carlo simulations generate probability distributions of extinction times, exposing risks that hidden deterministic models miss entirely.
+- Monte Carlo simulations generate probability distributions of extinction times, exposing hidden risks that deterministic models miss entirely.

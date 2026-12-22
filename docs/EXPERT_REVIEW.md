@@ -3,13 +3,15 @@
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
 
-## 2026-12-21 to 2026-12-22: Upper-Division verified cohort (19 subjects, 570 lessons)
+## 2026-12-21 to 2026-12-22: Upper-Division verified cohort (21 subjects, 630 lessons)
 
-Every lesson in the `m81-upper-division` node of 19 core subjects was read in full, checked for factual,
+Every lesson in the `m81-upper-division` node of 21 subjects was read in full, checked for factual,
 mathematical, numeric, conceptual, coherence, and text-to-speech accuracy, and then verified by an independent
 skeptical reviewer sub-agent that checked every proposed edit against the source lesson and audited all 30
 lessons for missed defects. Accepted and extra edits were applied deterministically with
-`tools/apply_review.py` and recorded under `expert_review` in each subject's `provenance.json`.
+`tools/apply_review.py` and recorded under `expert_review` in each subject's `provenance.json`. The first
+12 flagship subjects (`360` lessons) are narrated in Hadley and published in `v0.15.0`; the remaining 9
+verified subjects stay `"planned"` until narrated in `v0.16.0`.
 
 | Subject (Upper-Division) | Lessons | Proposed | Rejected | Corrected by verifier | Extra found by verifier | Applied |
 |---|---:|---:|---:|---:|---:|---:|
@@ -32,7 +34,9 @@ lessons for missed defects. Accepted and extra edits were applied deterministica
 | Law Basics | 30 | 22 | 0 | 1 | 16 | 38 |
 | Geology | 30 | 15 | 0 | 0 | 12 | 27 |
 | Environmental Science | 30 | 11 | 0 | 0 | 17 | 28 |
-| **All** | **570** | **500** | **3** | **40** | **216** | **713** |
+| Philosophy | 30 | 61 | 0 | 2 | 12 | 73 |
+| Medicine Basics | 30 | 48 | 0 | 2 | 6 | 54 |
+| **All** | **630** | **609** | **3** | **44** | **234** | **840** |
 
 `statistics/m81-upper-division/m01-probability-theory-and-distributions/l01-joint-and-conditional-distributions`
 was expanded from 592 to ~785 words so every lesson meets the minimum spoken length, and

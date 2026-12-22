@@ -2,33 +2,33 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-12-21 for v0.14.0. All 44 entry-level subjects are available (2,703 pages, 14,999 audio minutes / 250.0 hours), every page recorded in Hadley (default). The first 16 subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every newly added subject underwent an independent AI strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`); no human has reviewed them. Every written lesson has a record in its subject's provenance.json._
+_Updated 2026-12-22 for v0.15.0. All 44 entry-level subjects plus 12 Upper-Division flagship subjects are available (3,063 pages, 17,164 audio minutes / 286.1 hours), every page recorded in Hadley (default). The first 16 entry-level subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every published upper-division subject underwent a full strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`); 9 more upper-division subjects (270 lessons) are verified and queued for v0.16.0 narration. Every written lesson has a record in its subject's provenance.json._
 
-## Entry-level catalog complete (2026-12-21)
+## Entry-level complete + Upper-Division Flagship Wave live (2026-12-22)
 
-All 44 entry-level subjects in `content/catalog.json` are now written, reviewed, verified, narrated with Hadley, and set to `available` for v0.14.0 (2,703 lessons). Upper-division and master's-level content is in active development on branch `content/higher-levels` and stays hidden (`status: planned`) until each subject's level is written, independently verified, and narrated.
+All 44 entry-level subjects (2,703 lessons) plus 12 verified, Hadley-narrated Upper-Division flagship subjects (360 lessons; 3,063 total) are available in v0.15.0. Nine more independently verified Upper-Division subjects (270 lessons) are committed and ready for narration in v0.16.0; all remaining upper-division and master's-level nodes stay hidden (`status: planned`) until written, independently verified, and narrated.
 
 <!-- STATUS-TABLE -->
 | Subject | Modules | Lessons written | With audio | Hadley | Trevor | Easton | Harper | John | Audio minutes | Hand-reviewed | Draft models |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Economics | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 355 | 0 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
-| Biology | 12 | 61/61 | 61 | 0 | 0 | 0 | 0 | 0 | 362 | 0 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
-| World History | 12 | 63/63 | 63 | 0 | 0 | 0 | 0 | 0 | 387 | 0 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
+| Economics | 13 | 91/91 | 91 | 0 | 0 | 0 | 0 | 0 | 547 | 30 | gemini:gemini-3.5-flash-lite (55), groq:openai/gpt-oss-120b (3), gemini:gemini-3.5-flash (2), gemini:gemini-3-flash-preview (1) |
+| Biology | 13 | 91/91 | 91 | 0 | 0 | 0 | 0 | 0 | 553 | 30 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3-flash-preview (5), gemini:gemini-3.1-flash-lite (4), groq:openai/gpt-oss-120b (1), gemini:gemini-3.6-flash (1) |
+| World History | 13 | 93/93 | 93 | 0 | 0 | 0 | 0 | 0 | 579 | 30 | gemini:gemini-3.5-flash-lite (47), gemini:gemini-3.1-flash-lite (10), groq:openai/gpt-oss-120b (4), gemini:gemini-3.5-flash (2) |
 | Biblical Studies & Theology | 12 | 65/65 | 65 | 0 | 0 | 0 | 0 | 0 | 372 | 0 | gemini:gemini-3.5-flash-lite (53), gemini:gemini-3.1-flash-lite (7), groq:openai/gpt-oss-120b (3), gemini:gemini-3-flash-preview (1), gemini:gemini-3.5-flash (1) |
-| Mathematics | 18 | 102/102 | 102 | 0 | 0 | 0 | 0 | 0 | 569 | 102 | gemini:gemini-3.5-flash-lite (56), gemini:gemini-3.1-flash-lite (13), gemini:gemini-3-flash-preview (9), gemini:gemini-3.6-flash (8), gemini:gemini-2.5-flash (8), gemini:gemini-3.8-flash (6), gemini:gemini-3.7-flash (2) |
-| Psychology | 12 | 68/68 | 68 | 0 | 0 | 0 | 0 | 0 | 374 | 68 | gemini:gemini-3.1-flash-lite (68) |
+| Mathematics | 19 | 132/132 | 132 | 0 | 0 | 0 | 0 | 0 | 737 | 132 | gemini:gemini-3.5-flash-lite (56), gemini:gemini-3.1-flash-lite (13), gemini:gemini-3-flash-preview (9), gemini:gemini-3.6-flash (8), gemini:gemini-2.5-flash (8), gemini:gemini-3.8-flash (6), gemini:gemini-3.7-flash (2) |
+| Psychology | 13 | 98/98 | 98 | 0 | 0 | 0 | 0 | 0 | 556 | 98 | gemini:gemini-3.1-flash-lite (68) |
 | US History | 12 | 66/66 | 66 | 0 | 0 | 0 | 0 | 0 | 377 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Chemistry | 12 | 63/63 | 63 | 0 | 0 | 0 | 0 | 0 | 336 | 63 | gemini:gemini-3.1-flash-lite (63) |
-| Computer Science | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 314 | 60 | gemini:gemini-3.1-flash-lite (60) |
+| Chemistry | 13 | 93/93 | 93 | 0 | 0 | 0 | 0 | 0 | 532 | 93 | gemini:gemini-3.1-flash-lite (63) |
+| Computer Science | 13 | 90/90 | 90 | 0 | 0 | 0 | 0 | 0 | 479 | 90 | gemini:gemini-3.1-flash-lite (60) |
 | Church History | 12 | 66/66 | 66 | 0 | 0 | 0 | 0 | 0 | 361 | 66 | gemini:gemini-3.1-flash-lite (66) |
-| Calculus | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 339 | 59 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
-| Physics | 12 | 58/58 | 58 | 0 | 0 | 0 | 0 | 0 | 322 | 58 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
-| Statistics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 345 | 60 | gemini:gemini-3.5-flash-lite (26), gemini:gemini-3.1-flash-lite (11), gemini:gemini-3.6-flash (9), gemini:gemini-2.5-flash (7), gemini:gemini-3-flash-preview (5), groq:openai/gpt-oss-120b (2) |
+| Calculus | 13 | 89/89 | 89 | 0 | 0 | 0 | 0 | 0 | 506 | 89 | gemini:gemini-3.5-flash-lite (45), gemini:gemini-3-flash-preview (8), gemini:gemini-3.6-flash (3), gemini:gemini-2.5-flash (1), gemini:gemini-3.8-flash (1), gemini:gemini-3.7-flash (1) |
+| Physics | 13 | 88/88 | 88 | 0 | 0 | 0 | 0 | 0 | 508 | 88 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.5-flash (4), gemini:gemini-2.5-flash (3), gemini:gemini-3-flash-preview (1) |
+| Statistics | 13 | 90/90 | 90 | 0 | 0 | 0 | 0 | 0 | 519 | 90 | gemini:gemini-3.5-flash-lite (26), gemini:gemini-3.1-flash-lite (11), gemini:gemini-3.6-flash (9), gemini:gemini-2.5-flash (7), gemini:gemini-3-flash-preview (5), groq:openai/gpt-oss-120b (2) |
 | Philosophy | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 328 | 60 | gemini:gemini-3.1-flash-lite (50), gemini:gemini-3.5-flash-lite (10) |
-| Astronomy | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 309 | 60 | gemini:gemini-3.5-flash-lite (60) |
+| Astronomy | 13 | 90/90 | 90 | 0 | 0 | 0 | 0 | 0 | 483 | 90 | gemini:gemini-3.5-flash-lite (60) |
 | Anatomy & Physiology | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 351 | 60 | gemini:gemini-3.5-flash-lite (50), gemini:gemini-3.1-flash-lite (10) |
 | Logic | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 321 | 60 | gemini:gemini-3.1-flash-lite (20), gemini:gemini-2.5-flash (15), gemini:gemini-3.5-flash-lite (8), gemini:gemini-3-flash-preview (5), gemini:gemini-3.7-flash (4), openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (4), gemini:gemini-3.6-flash (2), agy:claude-sonnet-5-5-low (1), gemini:gemini-3.5-flash (1) |
-| Artificial Intelligence | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 327 | 60 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
+| Artificial Intelligence | 13 | 90/90 | 90 | 0 | 0 | 0 | 0 | 0 | 499 | 90 | gemini:gemini-2.5-flash (25), gemini:gemini-3.1-flash-lite (24), gemini:gemini-3.5-flash-lite (9), gemini:gemini-3.5-flash (1), agy:claude-sonnet-5-5-low (1) |
 | Geology | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 326 | 60 | gemini:gemini-2.5-flash (27), gemini:gemini-3.1-flash-lite (22), gemini:gemini-3.5-flash-lite (5), gemini:gemini-3.5-flash (3), gemini:gemini-3.8-flash (2), gemini:gemini-3.7-flash (1) |
 | Environmental Science | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 337 | 60 | gemini:gemini-2.5-flash (29), gemini:gemini-3.1-flash-lite (17), gemini:gemini-3.5-flash-lite (13), gemini:gemini-3.7-flash (1) |
 | Medicine Basics | 12 | 59/59 | 59 | 0 | 0 | 0 | 0 | 0 | 332 | 59 | gemini:gemini-3.1-flash-lite (38), gemini:gemini-2.5-flash (12), gemini:gemini-3.5-flash-lite (9) |
@@ -55,92 +55,101 @@ All 44 entry-level subjects in `content/catalog.json` are now written, reviewed,
 | World Religions | 12 | 55/55 | 55 | 0 | 0 | 0 | 0 | 0 | 309 | 55 | gemini:gemini-3.1-flash-lite (33), gemini:gemini-3.5-flash-lite (9), gemini:gemini-2.5-flash (5), gemini:gemini-3.6-flash (3), claude-opus-5-5 (cloud sub-agent) (3), gemini:gemini-3-flash-preview (2) |
 | Engineering Basics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 343 | 60 | claude-opus-5-5 (cloud sub-agent) (25), gemini:gemini-3.1-flash-lite (15), gemini:gemini-2.5-flash (9), gemini:gemini-3.5-flash-lite (6), gemini:gemini-3-flash-preview (5) |
 | Electronics | 12 | 60/60 | 60 | 0 | 0 | 0 | 0 | 0 | 349 | 60 | claude-opus-5-5 (cloud sub-agent) (25), gemini:gemini-2.5-flash (15), gemini:gemini-3.1-flash-lite (15), gemini:gemini-3-flash-preview (5) |
-| **All** | 534 | 2703/2703 | 2703 | 0 | 0 | 0 | 0 | 0 | 14998 | 2453 | |
+| **All** | 546 | 3063/3063 | 3063 | 0 | 0 | 0 | 0 | 0 | 17158 | 2813 | |
 
-Upper-division and master's paths (hidden from the site until complete):
+Upper-division and master's paths (12 verified upper-division flagships live in v0.15.0; remaining nodes hidden until verified and narrated):
 
-| Subject | Level | Lessons written |
-|---|---|---|
-| Economics | Upper Division | 1/30 |
-| Economics | Master's Level | 0/30 |
-| Biology | Upper Division | 0/30 |
-| Biology | Master's Level | 0/30 |
-| World History | Upper Division | 0/30 |
-| World History | Master's Level | 0/30 |
-| Biblical Studies & Theology | Upper Division | 0/30 |
-| Biblical Studies & Theology | Master's Level | 0/30 |
-| Mathematics | Upper Division | 0/30 |
-| Mathematics | Master's Level | 0/30 |
-| Psychology | Upper Division | 0/30 |
-| US History | Upper Division | 0/30 |
-| Chemistry | Upper Division | 0/30 |
-| Computer Science | Upper Division | 0/30 |
-| Church History | Upper Division | 0/30 |
-| Calculus | Upper Division | 0/30 |
-| Calculus | Master's Level | 0/30 |
-| Physics | Upper Division | 0/30 |
-| Statistics | Upper Division | 0/30 |
-| Statistics | Master's Level | 0/30 |
-| Philosophy | Upper Division | 0/30 |
-| Astronomy | Upper Division | 0/30 |
-| Anatomy & Physiology | Upper Division | 0/30 |
-| Logic | Upper Division | 0/30 |
-| Logic | Master's Level | 0/30 |
-| Artificial Intelligence | Upper Division | 0/30 |
-| Artificial Intelligence | Master's Level | 0/30 |
-| Geology | Upper Division | 0/30 |
-| Geology | Master's Level | 0/30 |
-| Environmental Science | Upper Division | 0/30 |
-| Environmental Science | Master's Level | 0/30 |
-| Medicine Basics | Upper Division | 0/30 |
-| Medicine Basics | Master's Level | 0/30 |
-| Nutrition | Upper Division | 0/30 |
-| Nutrition | Master's Level | 0/30 |
-| Public Health | Upper Division | 0/30 |
-| Public Health | Master's Level | 0/30 |
-| Sociology | Upper Division | 0/30 |
-| Sociology | Master's Level | 0/30 |
-| Political Science | Upper Division | 0/30 |
-| Political Science | Master's Level | 0/30 |
-| Law Basics | Upper Division | 0/30 |
-| Law Basics | Master's Level | 0/30 |
-| Geography | Upper Division | 0/30 |
-| Geography | Master's Level | 0/30 |
-| Linguistics | Upper Division | 0/30 |
-| Linguistics | Master's Level | 0/30 |
-| Accounting | Upper Division | 0/30 |
-| Accounting | Master's Level | 0/30 |
-| Finance | Upper Division | 0/30 |
-| Finance | Master's Level | 0/30 |
-| Business Management | Upper Division | 0/30 |
-| Business Management | Master's Level | 0/30 |
-| Ancient Civilizations | Upper Division | 0/30 |
-| Ancient Civilizations | Master's Level | 0/30 |
-| Ethics | Upper Division | 0/30 |
-| Ethics | Master's Level | 0/30 |
-| Literature | Upper Division | 0/30 |
-| Literature | Master's Level | 0/30 |
-| Art History | Upper Division | 0/30 |
-| Art History | Master's Level | 0/30 |
-| Music Theory | Upper Division | 0/30 |
-| Music Theory | Master's Level | 0/30 |
-| Rhetoric & Writing | Upper Division | 0/30 |
-| Rhetoric & Writing | Master's Level | 0/30 |
-| Latin | Upper Division | 0/30 |
-| Latin | Master's Level | 0/30 |
-| Koine Greek | Upper Division | 0/30 |
-| Koine Greek | Master's Level | 0/30 |
-| Biblical Hebrew | Upper Division | 0/30 |
-| Biblical Hebrew | Master's Level | 0/30 |
-| Christian Apologetics | Upper Division | 0/30 |
-| Christian Apologetics | Master's Level | 0/30 |
-| World Religions | Upper Division | 0/30 |
-| World Religions | Master's Level | 0/30 |
-| Engineering Basics | Upper Division | 0/30 |
-| Engineering Basics | Master's Level | 0/30 |
-| Electronics | Upper Division | 0/30 |
-| Electronics | Master's Level | 0/30 |
-| **All** | | 1/2370 |
+| Subject | Level | Lessons written | Status |
+|---|---|---|---|
+| Economics | Upper Division | 30/30 | available |
+| Economics | Master's Level | 0/30 | planned |
+| Biology | Upper Division | 30/30 | available |
+| Biology | Master's Level | 0/30 | planned |
+| World History | Upper Division | 30/30 | available |
+| World History | Master's Level | 0/30 | planned |
+| Biblical Studies & Theology | Upper Division | 30/30 | planned |
+| Biblical Studies & Theology | Master's Level | 0/30 | planned |
+| Mathematics | Upper Division | 30/30 | available |
+| Mathematics | Master's Level | 0/30 | planned |
+| Psychology | Upper Division | 30/30 | available |
+| Psychology | Master's Level | 0/30 | planned |
+| US History | Upper Division | 30/30 | planned |
+| US History | Master's Level | 0/30 | planned |
+| Chemistry | Upper Division | 30/30 | available |
+| Chemistry | Master's Level | 0/30 | planned |
+| Computer Science | Upper Division | 30/30 | available |
+| Computer Science | Master's Level | 0/30 | planned |
+| Church History | Upper Division | 30/30 | planned |
+| Church History | Master's Level | 0/30 | planned |
+| Calculus | Upper Division | 30/30 | available |
+| Calculus | Master's Level | 0/30 | planned |
+| Physics | Upper Division | 30/30 | available |
+| Physics | Master's Level | 0/30 | planned |
+| Statistics | Upper Division | 30/30 | available |
+| Statistics | Master's Level | 0/30 | planned |
+| Philosophy | Upper Division | 30/30 | planned |
+| Philosophy | Master's Level | 0/30 | planned |
+| Astronomy | Upper Division | 30/30 | available |
+| Astronomy | Master's Level | 0/30 | planned |
+| Anatomy & Physiology | Upper Division | 30/30 | planned |
+| Anatomy & Physiology | Master's Level | 0/30 | planned |
+| Logic | Upper Division | 30/30 | planned |
+| Logic | Master's Level | 0/30 | planned |
+| Artificial Intelligence | Upper Division | 30/30 | available |
+| Artificial Intelligence | Master's Level | 0/30 | planned |
+| Geology | Upper Division | 30/30 | planned |
+| Geology | Master's Level | 0/30 | planned |
+| Environmental Science | Upper Division | 30/30 | planned |
+| Environmental Science | Master's Level | 0/30 | planned |
+| Medicine Basics | Upper Division | 30/30 | planned |
+| Medicine Basics | Master's Level | 0/30 | planned |
+| Nutrition | Upper Division | 30/30 | planned |
+| Nutrition | Master's Level | 0/30 | planned |
+| Public Health | Upper Division | 30/30 | planned |
+| Public Health | Master's Level | 0/30 | planned |
+| Sociology | Upper Division | 30/30 | planned |
+| Sociology | Master's Level | 0/30 | planned |
+| Political Science | Upper Division | 30/30 | planned |
+| Political Science | Master's Level | 0/30 | planned |
+| Law Basics | Upper Division | 30/30 | planned |
+| Law Basics | Master's Level | 0/30 | planned |
+| Geography | Upper Division | 30/30 | planned |
+| Geography | Master's Level | 0/30 | planned |
+| Linguistics | Upper Division | 30/30 | planned |
+| Linguistics | Master's Level | 0/30 | planned |
+| Accounting | Upper Division | 15/30 | planned |
+| Accounting | Master's Level | 0/30 | planned |
+| Finance | Upper Division | 0/30 | planned |
+| Finance | Master's Level | 0/30 | planned |
+| Business Management | Upper Division | 0/30 | planned |
+| Business Management | Master's Level | 0/30 | planned |
+| Ancient Civilizations | Upper Division | 0/30 | planned |
+| Ancient Civilizations | Master's Level | 0/30 | planned |
+| Ethics | Upper Division | 0/30 | planned |
+| Ethics | Master's Level | 0/30 | planned |
+| Literature | Upper Division | 0/30 | planned |
+| Literature | Master's Level | 0/30 | planned |
+| Art History | Upper Division | 0/30 | planned |
+| Art History | Master's Level | 0/30 | planned |
+| Music Theory | Upper Division | 0/30 | planned |
+| Music Theory | Master's Level | 0/30 | planned |
+| Rhetoric & Writing | Upper Division | 0/30 | planned |
+| Rhetoric & Writing | Master's Level | 0/30 | planned |
+| Latin | Upper Division | 0/30 | planned |
+| Latin | Master's Level | 0/30 | planned |
+| Koine Greek | Upper Division | 0/30 | planned |
+| Koine Greek | Master's Level | 0/30 | planned |
+| Biblical Hebrew | Upper Division | 0/30 | planned |
+| Biblical Hebrew | Master's Level | 0/30 | planned |
+| Christian Apologetics | Upper Division | 0/30 | planned |
+| Christian Apologetics | Master's Level | 0/30 | planned |
+| World Religions | Upper Division | 0/30 | planned |
+| World Religions | Master's Level | 0/30 | planned |
+| Engineering Basics | Upper Division | 0/30 | planned |
+| Engineering Basics | Master's Level | 0/30 | planned |
+| Electronics | Upper Division | 0/30 | planned |
+| Electronics | Master's Level | 0/30 | planned |
+| **All** | | 855/2640 | |
 
 Per module:
 

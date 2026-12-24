@@ -112,9 +112,11 @@ only pages whose text changed) and publish as in docs/HANDOFF.md.
   openings and worked cases to a per-subject cases file in the build workspace so that the next writer does
   not reuse them. Verifiers of one subject also run one at a time, because `accept` rewrites that subject's
   `provenance.json`.
-- **Prompts.** The writer's brief is `tools/rewrite_brief.md`. The verifier's checklist is the six checks in
-  `LESSON_STANDARD.md` "How a lesson is accepted", in this order: facts, numbers, reasoning, scope and level,
-  the standard, the ear; then Bible quotations with `pipeline/check_quotes.py` for the subjects that quote.
+- **Prompts.** The writer's brief is `tools/rewrite_brief.md` (with the notes by subject at its end); the
+  verifier's is `tools/verify_brief.md`.
+- **Narration follows module by module.** `python3 -B tools/rewrite.py ready <subject> entry` prints the
+  modules that wholly meet the standard; those are recorded with
+  `python3 -B pipeline/tts.py --voice hadley --modules <numbers> <subject>`, one render at a time.
 - **Records.** Each verifier appends what it found, lesson by lesson, to `verify-<subject>.jsonl` in the build
   logs. `python3 -B tools/rewrite.py paths` lists exactly the files that are safe to commit while other
   batches are still being written.

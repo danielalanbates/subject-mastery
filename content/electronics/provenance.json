@@ -1248,6 +1248,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1059
     },
     "electronics/m11-power-electronics-and-energy-storage/l02-switching-power-converters": {
@@ -1264,6 +1271,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1085
     },
     "electronics/m11-power-electronics-and-energy-storage/l03-battery-chemistries-and-storage": {
@@ -1280,6 +1294,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 920,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1101
     },
     "electronics/m11-power-electronics-and-energy-storage/l04-battery-charging-and-protection": {
@@ -1296,6 +1317,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1058
     },
     "electronics/m11-power-electronics-and-energy-storage/l05-high-voltage-hazards-and-professional": {
@@ -1314,6 +1342,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 943,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1066
     },
     "electronics/m12-capstone-device-deconstruction/l01-system-architecture-of-a-smart-thermostat": {
@@ -1330,6 +1365,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 893,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 996
     },
     "electronics/m12-capstone-device-deconstruction/l02-power-management-and-distribution": {
@@ -1346,6 +1388,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1102
     },
     "electronics/m12-capstone-device-deconstruction/l03-sensor-signal-processing-pipeline": {
@@ -1364,6 +1413,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 926,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1066
     },
     "electronics/m12-capstone-device-deconstruction/l04-microcontroller-logic-and-driver-actuation": {
@@ -1380,6 +1436,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1049
     },
     "electronics/m12-capstone-device-deconstruction/l05-tracing-complete-circuit-pathways": {
@@ -1398,6 +1461,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 938,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1090
     }
   },

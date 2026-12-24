@@ -11,7 +11,7 @@ from the far end of the catalog, on its own branch, with the same standard, tool
 
 | Subject | Level | Groups | Branch | State |
 |---|---|---|---|---|
-| Electronics | Entry level | 1-12 (all 60 lessons) | `content/rewrite-electronics` | in progress |
+| Electronics | Entry level | 1-12 (all 60 lessons) | `content/rewrite-electronics` | done: 60 of 60 at the standard, awaiting merge (PR 29) |
 
 Writers on the main pass: skip these subjects. `python3 -B tools/rewrite.py list electronics` shows which
 groups are already at the standard once this branch is merged.
@@ -42,3 +42,14 @@ earlier text and recordings on the live site until all 60 entry lessons are rewr
 | 5-6 | Alternating current; semiconductor diodes | 10 | Rewrite Electronics modules 5 and 6 |
 | 7-8 | Transistors; operational amplifiers | 10 | Rewrite Electronics modules 7 and 8 |
 | 9-10 | Digital logic; sensors and signal processing | 10 | Rewrite Electronics modules 9 and 10 |
+| 11-12 | Power electronics and energy storage; capstone device deconstruction | 10 | Rewrite Electronics modules 11 and 12 |
+
+## After merge
+
+- All 60 Electronics entry-level pages changed, so all 60 lost their recordings. Re-narrate with
+  `pipeline/tts.py --voice hadley electronics` (it renders only changed pages), then rebuild.
+- Outline notes for a later pass (not changed here, to keep scope to the lesson text):
+  - m01 l05 mentions resistance before m02 defines it.
+  - The current-law and single-loop titles in m03 overlap ground already covered in m02.
+  - The bridge rectifier recurs as an example across several modules by design of the outline.
+  - Upper-division and master's Electronics lessons were not part of this pass.

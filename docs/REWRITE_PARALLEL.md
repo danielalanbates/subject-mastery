@@ -38,3 +38,4 @@ earlier text and recordings on the live site until all 60 entry lessons are rewr
 | Groups | Modules | Lessons | Commit |
 |---|---|---|---|
 | 1-2 | Charge, current and voltage; resistance and Ohm's law | 10 | Rewrite Electronics modules 1 and 2 |
+| 3-4 | Kirchhoff's laws; capacitors and inductors | 10 | Rewrite Electronics modules 3 and 4 |

@@ -16,10 +16,12 @@
 <groups> is a list of group numbers from `list`: "3", "1,2" or "4-6". No pip packages needed.
 """
 import collections
+import fcntl
 import json
 import os
 import re
 import sys
+import tempfile
 import time
 
 sys.dont_write_bytecode = True
@@ -263,6 +265,9 @@ def cmd_lint(subject_id, groups_text, fix=False, quiet=False):
 def cmd_accept(subject_id, groups_text, writer, verifier):
     subject = load(subject_id)
     batch = lessons_of(subject_id, subject, parse_groups(groups_text, len(subject["_groups"])))
+    # two verifiers of one subject may finish together: the record is read, changed and written under a lock
+    lock = open(os.path.join(tempfile.gettempdir(), f"sm-accept-{subject_id}.lock"), "w")
+    fcntl.flock(lock, fcntl.LOCK_EX)
     path, prov = provenance(subject_id)
     refused = []
     for key, les, md_path, _lvl, _fmt in batch:
@@ -281,6 +286,7 @@ def cmd_accept(subject_id, groups_text, writer, verifier):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(prov, f, indent=2, sort_keys=True)
         f.write("\n")
+    lock.close()
     for key, why in refused:
         print(f"refused {key}: {why}")
     print(f"accept: {len(batch) - len(refused)} of {len(batch)} recorded in {os.path.relpath(path, REPO)}")

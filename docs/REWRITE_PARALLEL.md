@@ -41,3 +41,4 @@ earlier text and recordings on the live site until all 60 entry lessons are rewr
 | 3-4 | Kirchhoff's laws; capacitors and inductors | 10 | Rewrite Electronics modules 3 and 4 |
 | 5-6 | Alternating current; semiconductor diodes | 10 | Rewrite Electronics modules 5 and 6 |
 | 7-8 | Transistors; operational amplifiers | 10 | Rewrite Electronics modules 7 and 8 |
+| 9-10 | Digital logic; sensors and signal processing | 10 | Rewrite Electronics modules 9 and 10 |

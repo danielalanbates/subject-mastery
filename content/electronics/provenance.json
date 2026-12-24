@@ -1012,6 +1012,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 939,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1058
     },
     "electronics/m09-digital-electronics-and-logic-gates/l02-fundamental-logic-gates": {
@@ -1030,6 +1037,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 935,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1015
     },
     "electronics/m09-digital-electronics-and-logic-gates/l03-combinational-logic-networks": {
@@ -1046,6 +1060,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 914,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1063
     },
     "electronics/m09-digital-electronics-and-logic-gates/l04-binary-arithmetic-circuits": {
@@ -1064,6 +1085,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 921,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1057
     },
     "electronics/m09-digital-electronics-and-logic-gates/l05-sequential-logic-and-digital-memory": {
@@ -1080,6 +1108,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 937,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1058
     },
     "electronics/m10-sensors-and-signal-processing/l01-transducers-and-physical-sensing": {
@@ -1098,6 +1133,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 882,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 985
     },
     "electronics/m10-sensors-and-signal-processing/l02-analog-signal-conditioning": {
@@ -1114,6 +1156,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 922,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1044
     },
     "electronics/m10-sensors-and-signal-processing/l03-analog-to-digital-conversion-mechanics": {
@@ -1130,6 +1179,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 954,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1094
     },
     "electronics/m10-sensors-and-signal-processing/l04-sampling-rate-and-resolution": {
@@ -1146,6 +1202,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 887,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1009
     },
     "electronics/m10-sensors-and-signal-processing/l05-digital-to-analog-signal-reconstruction": {
@@ -1162,6 +1225,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1048
     },
     "electronics/m11-power-electronics-and-energy-storage/l01-linear-voltage-regulators": {

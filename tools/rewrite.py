@@ -11,6 +11,7 @@
                                                  record the pass in provenance.json (lint must be clean)
     rewrite.py status [--doc]                    progress per subject; --doc refreshes docs/REWRITE_STATUS.md
     rewrite.py done <subject> entry|ud|ms        exit 0 when every written lesson of that level is at the standard
+    rewrite.py ready <subject> entry|ud|ms       module numbers of that level that are wholly at the standard (for tts.py --modules)
     rewrite.py paths                             files to commit: lessons at the standard and their provenance
 
 <groups> is a list of group numbers from `list`: "3", "1,2" or "4-6". No pip packages needed.
@@ -388,6 +389,25 @@ def cmd_done(subject_id, level):
     return 0 if keys and not left else 1
 
 
+def cmd_ready(subject_id, level):
+    """Top-level module numbers (as tts.py --modules takes them) of the level whose written lessons all meet the standard."""
+    level = {"entry": INTRO, "ud": "advanced", "ms": "masters"}.get(level, level)
+    subject = load(subject_id)
+    prov = provenance(subject_id)[1].get("lessons", {})
+    top = {m["id"]: i for i, m in enumerate(subject["modules"], 1)}
+    state = {}
+    for path, mod, lvl in subject["_groups"]:
+        if lvl != level:
+            continue
+        for ls in mod["lessons"]:
+            md_path = os.path.join(CONTENT, subject_id, "lessons", *path, ls["id"] + ".md")
+            if os.path.exists(md_path):
+                ok = at_standard(prov.get("/".join([subject_id, *path, ls["id"]])))
+                state[top[path[0]]] = state.get(top[path[0]], True) and ok
+    print(",".join(str(n) for n in sorted(state) if state[n]))
+    return 0
+
+
 def cmd_paths():
     """Repo-relative paths of every lesson at the standard, with the provenance files (for `git add`)."""
     for sid in SUBJECTS:
@@ -438,6 +458,8 @@ def main():
         return cmd_status(flag("--doc"))
     if cmd == "done" and len(rest) == 2:
         return cmd_done(*rest)
+    if cmd == "ready" and len(rest) == 2:
+        return cmd_ready(*rest)
     if cmd == "paths" and not rest:
         return cmd_paths()
     sys.exit(__doc__)

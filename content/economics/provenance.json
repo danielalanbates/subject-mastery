@@ -8,6 +8,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3-flash-preview",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 950,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 106,
       "words": 1026
     },
@@ -19,6 +26,13 @@
       "review_issues": 8,
       "review_verdict": "revise",
       "revise": "groq:openai/gpt-oss-120b",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 949,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 222,
       "words": 1074
     },
@@ -30,6 +44,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "groq:openai/gpt-oss-120b",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 958,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 299,
       "words": 974
     },
@@ -43,6 +64,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 957,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 26,
       "words": 1089
     },
@@ -57,6 +85,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 930,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 525,
       "words": 824
     },
@@ -158,6 +193,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 949,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 66,
       "words": 920
     },
@@ -169,6 +211,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 942,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 110,
       "words": 968
     },
@@ -180,6 +229,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 957,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 87,
       "words": 772
     },
@@ -191,6 +247,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 937,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 51,
       "words": 794
     },
@@ -202,6 +265,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 881,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 86,
       "words": 785
     },
@@ -213,6 +283,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 944,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 5,
       "words": 785
     },
@@ -224,6 +301,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 933,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 6,
       "words": 845
     },
@@ -235,6 +319,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 930,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 6,
       "words": 823
     },
@@ -246,6 +337,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 902,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 10,
       "words": 855
     },
@@ -257,6 +355,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 891,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 6,
       "words": 779
     },

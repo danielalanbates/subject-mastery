@@ -10,6 +10,8 @@
     rewrite.py accept <subject> <groups> --writer "<model>" --verifier "<model, how>"
                                                  record the pass in provenance.json (lint must be clean)
     rewrite.py status [--doc]                    progress per subject; --doc refreshes docs/REWRITE_STATUS.md
+    rewrite.py done <subject> entry|ud|ms        exit 0 when every written lesson of that level is at the standard
+    rewrite.py paths                             files to commit: lessons at the standard and their provenance
 
 <groups> is a list of group numbers from `list`: "3", "1,2" or "4-6". No pip packages needed.
 """
@@ -356,6 +358,45 @@ def cmd_status(doc=False):
         print(f"\nwrote {os.path.relpath(path, REPO)}")
 
 
+def level_keys(subject_id, level):
+    """(key, markdown path) of every written lesson of one level of a subject."""
+    subject = load(subject_id)
+    out = []
+    for path, mod, lvl in subject["_groups"]:
+        if lvl != level:
+            continue
+        for ls in mod["lessons"]:
+            md_path = os.path.join(CONTENT, subject_id, "lessons", *path, ls["id"] + ".md")
+            if os.path.exists(md_path):
+                out.append(("/".join([subject_id, *path, ls["id"]]), md_path))
+    return out
+
+
+def cmd_done(subject_id, level):
+    """Exit 0 when every written lesson of the level meets the standard."""
+    level = {"entry": INTRO, "ud": "advanced", "ms": "masters"}.get(level, level)
+    prov = provenance(subject_id)[1].get("lessons", {})
+    keys = level_keys(subject_id, level)
+    left = [k for k, _p in keys if not at_standard(prov.get(k))]
+    print(f"{subject_id} {level}: {len(keys) - len(left)} of {len(keys)} at standard")
+    return 0 if keys and not left else 1
+
+
+def cmd_paths():
+    """Repo-relative paths of every lesson at the standard, with the provenance files (for `git add`)."""
+    for sid in SUBJECTS:
+        path, prov = provenance(sid)
+        lessons = prov.get("lessons", {})
+        hit = False
+        for level in (INTRO, "advanced", "masters"):
+            for key, md_path in level_keys(sid, level):
+                if at_standard(lessons.get(key)):
+                    print(os.path.relpath(md_path, REPO))
+                    hit = True
+        if hit:
+            print(os.path.relpath(path, REPO))
+
+
 def main():
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help"):
@@ -389,6 +430,10 @@ def main():
             return cmd_accept(rest[0], rest[1], writer, verifier)
     if cmd == "status":
         return cmd_status(flag("--doc"))
+    if cmd == "done" and len(rest) == 2:
+        return cmd_done(*rest)
+    if cmd == "paths" and not rest:
+        return cmd_paths()
     sys.exit(__doc__)
 
 

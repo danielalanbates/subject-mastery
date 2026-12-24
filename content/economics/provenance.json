@@ -68,6 +68,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 941,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 1,
       "words": 891
     },
@@ -79,6 +86,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 914,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 41,
       "words": 791
     },
@@ -90,6 +104,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 925,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 6,
       "words": 793
     },
@@ -101,6 +122,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 955,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 6,
       "words": 778
     },
@@ -112,6 +140,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude Fable 5.2, a second instance: independent full read, numbers reworked",
+        "words": 910,
+        "writer": "Claude Fable 5.2 (writer sub-agent)"
+      },
       "seconds": 10,
       "words": 815
     },

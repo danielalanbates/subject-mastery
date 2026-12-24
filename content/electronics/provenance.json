@@ -775,6 +775,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 915,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 44,
       "words": 831
     },
@@ -792,6 +799,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 942,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 89,
       "words": 854
     },
@@ -809,6 +823,13 @@
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 950,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 60,
       "words": 845
     },
@@ -826,6 +847,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 914,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 97,
       "words": 884
     },
@@ -845,6 +873,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 942,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 129,
       "words": 900
     },
@@ -862,6 +897,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 913,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1091
     },
     "electronics/m08-operational-amplifier-foundations/l02-negative-feedback-and-stability": {
@@ -878,6 +920,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 954,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1101
     },
     "electronics/m08-operational-amplifier-foundations/l03-inverting-and-non-inverting-amplifiers": {
@@ -894,6 +943,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1048
     },
     "electronics/m08-operational-amplifier-foundations/l04-voltage-followers-and-signal-buffering": {
@@ -910,6 +966,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1070
     },
     "electronics/m08-operational-amplifier-foundations/l05-summing-and-difference-amplifiers": {
@@ -926,6 +989,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-24",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 952,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1074
     },
     "electronics/m09-digital-electronics-and-logic-gates/l01-logic-levels-and-binary-representation": {

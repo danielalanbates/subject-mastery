@@ -101,11 +101,24 @@ only pages whose text changed) and publish as in docs/HANDOFF.md.
 - **Masters.** New masters are written under the audio root (docs/LOCAL_PATHS.md on the Mac). The recordings
   made before this pass belong to the earlier text.
 
-## Notes for whoever continues
+## How it has been run
 
-- Writer and verifier must be different readers. Until now both have been Claude Fable 5.2: a writer
-  sub-agent per batch, then an independent full read by the orchestrating session.
-- Free-tier models are not used for this pass. They wrote the text this pass replaces.
+- **Writer and verifier are different readers.** Each batch has one writer and, after it, one independent
+  verifier that reads every lesson in full, checks facts (looking up what it cannot confirm), reworks the
+  numbers, corrects the text and runs `accept`. Both have been Claude Fable 5.2 so far. The first 20 Economics
+  lessons were verified by the orchestrating session instead of a verifier agent.
+- **In parallel by subject, in order within a subject.** Several subjects are written at once. The batches of
+  one subject run one after another, so a later module can rely on an earlier one, and each writer appends its
+  openings and worked cases to a per-subject cases file in the build workspace so that the next writer does
+  not reuse them. Verifiers of one subject also run one at a time, because `accept` rewrites that subject's
+  `provenance.json`.
+- **Prompts.** The writer's brief is `tools/rewrite_brief.md`. The verifier's checklist is the six checks in
+  `LESSON_STANDARD.md` "How a lesson is accepted", in this order: facts, numbers, reasoning, scope and level,
+  the standard, the ear; then Bible quotations with `pipeline/check_quotes.py` for the subjects that quote.
+- **Records.** Each verifier appends what it found, lesson by lesson, to `verify-<subject>.jsonl` in the build
+  logs. `python3 -B tools/rewrite.py paths` lists exactly the files that are safe to commit while other
+  batches are still being written.
+- **Free-tier models are not used for this pass.** They wrote the text this pass replaces.
 - Outline gaps found on the way (a topic no lesson teaches, a lesson in the wrong order) are listed below
   rather than fixed, because published lesson ids are permanent and new lessons need narration.
 

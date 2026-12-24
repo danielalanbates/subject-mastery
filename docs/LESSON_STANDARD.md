@@ -90,8 +90,9 @@ A lesson that only names and defines things fails the second and third, however 
 1. The writer works from `tools/rewrite.py packet <subject> <groups>`, which gives the rules, the subject's
    guidance, the outline of the level and the current text.
 2. `tools/rewrite.py lint <subject> <groups>` reports no errors, and each warning has been considered.
-3. A second reader who did not write it reads every word against this standard, checks facts and reworks the
-   numbers, and corrects the text.
+3. A second reader who did not write it reads every word and corrects the text, checking in this order:
+   facts (looking up anything not known for certain), numbers (reworked with a program), reasoning, scope
+   and level, this standard, and the ear.
 4. `tools/rewrite.py accept` records writer, verifier, date and standard version under `rewrite` in the
    subject's `provenance.json`. The page is then narrated again, because a recording is tied to its exact text.
 

@@ -372,6 +372,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 925,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 170,
       "words": 752
     },
@@ -383,6 +390,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 57,
       "words": 1031
     },
@@ -394,6 +408,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 52,
       "words": 803
     },
@@ -405,6 +426,13 @@
       "review_issues": 8,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 868,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 66,
       "words": 1027
     },
@@ -416,6 +444,13 @@
       "review_issues": 8,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 875,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 51,
       "words": 754
     },
@@ -427,6 +462,13 @@
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 925,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 51,
       "words": 756
     },
@@ -438,6 +480,13 @@
       "review_issues": 10,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 98,
       "words": 932
     },
@@ -449,6 +498,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 47,
       "words": 852
     },
@@ -460,6 +516,13 @@
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 929,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 37,
       "words": 956
     },
@@ -471,6 +534,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 905,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 32,
       "words": 710
     },

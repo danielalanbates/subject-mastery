@@ -7,6 +7,12 @@ The main pass (docs/REWRITE_STATUS.md) works through the entry level in catalog 
 Economics. To finish sooner without two writers touching the same files, a second session takes whole subjects
 from the far end of the catalog, on its own branch, with the same standard, tools and records.
 
+## Update, 2026-12-25
+
+The main pass on `content/world-class-rewrite` has stopped. Daniel asked for the whole pass to continue in one
+place, so it now runs on `content/lesson-standard`, which contains both branches. The progress table and the
+method are in [`REWRITE_STATUS.md`](REWRITE_STATUS.md). This file is kept as the record of the Electronics batch.
+
 ## Subjects taken
 
 | Subject | Level | Groups | Branch | State |

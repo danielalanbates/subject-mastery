@@ -11,11 +11,11 @@ for errors. Lesson ids, titles and the outline do not change.
 ## Progress
 
 <!-- progress:start -->
-5 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
+80 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
 
 | Subject | Entry level | Upper division | Master's | Recorded by Hadley from the new text |
 |---|---:|---:|---:|---:|
-| Economics | 5/61 | 0/30 | - | 0/5 |
+| Economics | 20/61 | 0/30 | - | 0/20 |
 | Biology | 0/61 | 0/30 | - | 0/0 |
 | World History | 0/63 | 0/30 | - | 0/0 |
 | Biblical Studies & Theology | 0/65 | 0/30 | - | 0/0 |
@@ -58,8 +58,8 @@ for errors. Lesson ids, titles and the outline do not change.
 | Christian Apologetics | 0/60 | - | - | 0/0 |
 | World Religions | 0/55 | - | - | 0/0 |
 | Engineering Basics | 0/60 | - | - | 0/0 |
-| Electronics | 0/60 | - | - | 0/0 |
-| **All** | **5/2703** | **0/855** | **-** | **0/5** |
+| Electronics | 60/60 | - | - | 0/60 |
+| **All** | **80/2703** | **0/855** | **-** | **0/80** |
 <!-- progress:end -->
 
 Refresh the table with `python3 -B tools/rewrite.py status --doc`. The record of truth is the `rewrite` entry
@@ -103,25 +103,29 @@ only pages whose text changed) and publish as in docs/HANDOFF.md.
 
 ## How it has been run
 
-- **Writer and verifier are different readers.** Each batch has one writer and, after it, one independent
-  verifier that reads every lesson in full, checks facts (looking up what it cannot confirm), reworks the
-  numbers, corrects the text and runs `accept`. Both have been Claude Fable 5.2 so far. The first 20 Economics
-  lessons were verified by the orchestrating session instead of a verifier agent.
-- **In parallel by subject, in order within a subject.** Several subjects are written at once. The batches of
-  one subject run one after another, so a later module can rely on an earlier one, and each writer appends its
-  openings and worked cases to a per-subject cases file in the build workspace so that the next writer does
-  not reuse them. Verifiers of one subject also run one at a time, because `accept` rewrites that subject's
-  `provenance.json`.
-- **Prompts.** The writer's brief is `tools/rewrite_brief.md`. The verifier's checklist is the six checks in
-  `LESSON_STANDARD.md` "How a lesson is accepted", in this order: facts, numbers, reasoning, scope and level,
-  the standard, the ear; then Bible quotations with `pipeline/check_quotes.py` for the subjects that quote.
-- **Records.** Each verifier appends what it found, lesson by lesson, to `verify-<subject>.jsonl` in the build
-  logs. `python3 -B tools/rewrite.py paths` lists exactly the files that are safe to commit while other
-  batches are still being written.
+- **Branch.** The pass began on `content/world-class-rewrite` (the standard, the tools and Economics modules
+  1 to 4, 2026-12-24). Electronics entry level was done alongside it on `content/rewrite-electronics` (PR 29).
+  From 2026-12-25 one session carries the whole pass on `content/lesson-standard`, which contains both and
+  targets `main`. Daniel merges; nothing is released from this branch.
+- **Writer and verifier are different readers.** Each batch has one writer agent working from
+  `tools/rewrite_brief.md`, and after it one separate verifier that reads every lesson in full, checks facts,
+  reworks every figure in Python, corrects the text and runs `accept`. The writer and verifier strings in
+  `provenance.json` describe the role and method, not a model name.
+- **One batch at a time, in catalog order.** A batch is two modules of one subject. Each writer appends its
+  openings, worked cases and analogies to `cases-<subject>.md` in the shared build folder
+  (`/mnt/project-files/subject-mastery-build/` in the cloud workspace) so the next writer does not reuse them.
+  The writer prompt used for every batch is `writer_prompt.md` in the same folder.
+- **Verifier checklist.** The six checks in `LESSON_STANDARD.md` "How a lesson is accepted", in this order:
+  facts, numbers, reasoning, scope and level, the standard, the ear; then Bible quotations with
+  `pipeline/check_quotes.py` for the subjects that quote.
+- **After each batch:** `lint`, `accept`, `pipeline/build.py --check`, `status --doc` to refresh the table
+  above, one commit, push.
 - **Free-tier models are not used for this pass.** They wrote the text this pass replaces.
 - Outline gaps found on the way (a topic no lesson teaches, a lesson in the wrong order) are listed below
   rather than fixed, because published lesson ids are permanent and new lessons need narration.
 
 ## Outline gaps noticed
 
-None recorded yet.
+- Electronics: m01 l05 mentions resistance before m02 defines it.
+- Electronics: the current-law and single-loop lessons in m03 overlap ground m02 already covers.
+- Master's lessons are outlined in every subject but not yet written, so they are outside this pass until drafted.

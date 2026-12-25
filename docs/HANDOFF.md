@@ -21,7 +21,7 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narrati
 Daniel asked for every lesson to be brought up to world-class teaching quality. Each page is being rewritten
 to [`LESSON_STANDARD.md`](LESSON_STANDARD.md), read in full by a second reader, and recorded again by Hadley.
 Method, order, commands and the live progress table are in [`REWRITE_STATUS.md`](REWRITE_STATUS.md); the
-branch is `content/world-class-rewrite`. Until it finishes, this pass comes before everything under "Do next":
+branch is `content/lesson-standard` (it contains `content/world-class-rewrite` and targets `main`). Until it finishes, this pass comes before everything under "Do next":
 narrating or publishing text that is about to be rewritten wastes the recording.
 
 | What changes while the pass runs | Detail |

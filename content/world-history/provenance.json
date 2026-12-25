@@ -8,6 +8,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 917,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 31,
       "words": 929
     },
@@ -21,6 +28,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "groq:openai/gpt-oss-120b",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 929,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 73,
       "words": 797
     },
@@ -34,6 +48,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "groq:openai/gpt-oss-120b",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 912,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 62,
       "words": 797
     },
@@ -45,6 +66,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 22,
       "words": 957
     },
@@ -56,6 +84,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 917,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 33,
       "words": 826
     },
@@ -67,6 +102,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 932,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 26,
       "words": 847
     },
@@ -78,6 +120,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 898,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 71,
       "words": 763
     },
@@ -89,6 +138,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 923,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 156,
       "words": 897
     },
@@ -100,6 +156,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.6-flash",
+      "rewrite": {
+        "date": "2026-12-25",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts checked, all figures reworked in Python)",
+        "words": 918,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 162,
       "words": 804
     },

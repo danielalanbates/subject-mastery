@@ -2,7 +2,7 @@
 
 High frequency amplifier design principles balance gain noise stability power together. Device S parameters bias networks matching circuits interact systemically. Students should master stability analysis before gain optimization. Stability first prevents oscillation surprise failures here.
 
-Students should begin with unilateral figure of merit approximations foundationally. cascadability isolations direction signal assuming one way approximately. Students should compute unilateral error bounds gain wise sample. Computation grounds bilateral design necessity here.
+Students should begin with unilateral figure of merit approximations foundationally. Cascadability and isolation are approximated by assuming one-way signal flow. Students should compute unilateral error bounds gain wise sample. Computation grounds bilateral design necessity here.
 
 Students should also study simultaneous conjugate matching source load carefully. Maximum available gain from source load terminations optimal. Students should design matching networks sample transistor wise. Design teaches gain maximization craft here.
 

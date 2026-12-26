@@ -36,7 +36,9 @@ Students should also perform process pieces with trajectory awareness. Embodied 
 
 Students should also write process narratives descriptive prose wise. Words capture temporal experience graphs miss.
 
-Students should also rehearsal-time process pieces attentively. Durational stamina shapes interpretation decisions.
+Students should also rehearsal-time process pieces attentively. Durational stamina shapes interpretation decisions greatly.
+
+Students should also archive process graphs with recordings linked. Multimodal evidence strengthens formal claims.
 
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.

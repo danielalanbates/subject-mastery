@@ -44,6 +44,8 @@ Students should also share graded derivations in seminar rotation. Spoken review
 
 Students should also file graded derivations with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Finite element formulation continua discretizing elements nodal unknowns shape functions displacements interpolating values nodal.
 - Bar elements one dimensional linear shape functions axial stiffness matrices elementwise manually assembling systems.

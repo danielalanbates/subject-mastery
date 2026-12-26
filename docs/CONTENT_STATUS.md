@@ -96,7 +96,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Logic | Upper Division | 30/30 | planned |
 | Logic | Master's Level | 30/30 | planned |
 | Artificial Intelligence | Upper Division | 30/30 | available |
-| Artificial Intelligence | Master's Level | 0/30 | planned |
+| Artificial Intelligence | Master's Level | 30/30 | planned |
 | Geology | Upper Division | 30/30 | planned |
 | Geology | Master's Level | 0/30 | planned |
 | Environmental Science | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1830/2640 | |
+| **All** | | 1860/2640 | |
 
 Per module:
 

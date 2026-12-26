@@ -20,6 +20,11 @@ Bengel canons manuscript classes age quality decisions genealogies students appl
 Intrinsic probability vocabulary counts authors corpora students query concordances hapax distributions. Markan vocab Jesus sayings word frequencies intrinsic likelihoods. Students should quantify authorial word profiles variants settle. Transcriptional intrinsic advanced level is corpus intrinsic evidence. Words fingerprint authors. Scribes import vocabularies.
 
 
+Shorter reading canon John eight woman pericope students transcriptional cases expansions interpolations harmonizations. Pericope adulterae floating passages manuscripts placements Luke John locations traditions. Students should apply canons external intrinsic floatings. Probabilities advanced level is famous floating passage judgments. Stones drop. Placements wander manuscripts.
+
+Intrinsic style Pauline variant Ephesians five church submission readings vocab syntax authors. Students should compare author corpora variant phrases styles theologies arguments. Transcriptional intrinsic advanced level is Pauline author profiles. Paul writes styles. Scribes assimilate parallels.
+
+
 ## Key ideas
 - External evidence witnesses age geography genealogies families distributions counts majority biases qualify.
 - Transcriptional probabilities scribal directions errors harmonizations smoothings expansions readings derive likely.

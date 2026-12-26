@@ -20,6 +20,11 @@ Nestle editions twentieth century pocket Greek texts Aland families methods impr
 UBS Greek New Testament translators editions Committee decisions text translations base. United Bible Societies Greek texts translators committees textual decisions international. Students should compare Nestle Aland UBS readings apparatuses. Printed text advanced level is translators critical editions relationships. Committees choose. Translators follow mostly.
 
 
+Griesbach Lachmann genealogical editions nineteenth century stemmatic reconstructions texts methods. Karl Lachmann classical genealogical recension New Testament Lachmann texts. Students should trace genealogical editions theories influences. Printed text advanced level is stemmatics editions histories. Families reconstruct archetypes. Methods standardize.
+
+Digital editions ECM INTF Münster institute transcriptions online virtual manuscript rooms. Students should use INTF manuscript database images transcriptions CBGM tools. Printed text advanced level is digital critical editions infrastructures. Münster transcribes. Centers collaborate globally.
+
+
 ## Key ideas
 - Erasmus Novum Instrumentum Greek Latin editions Basel minuscules Revelation back translations print foundations lay.
 - Stephanus Beza Elzevir printed texts verse divisions Textus Receptus standards centuries disseminate.

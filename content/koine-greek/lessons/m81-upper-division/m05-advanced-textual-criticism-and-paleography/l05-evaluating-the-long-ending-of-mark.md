@@ -20,6 +20,11 @@ Eusebius Jerome testimony copies end at Mark eight statements students locate qu
 Canonical ecclesiastical reception longer ending churches lectionaries liturgies Easter readings centuries. Longer ending liturgical proclamation Mark resurrection lessons Easter vigils. Students should trace reception canonical statuses editions brackets. Evaluating ending advanced level is reception canonical textual criticism. Churches read long. Critics bracket verses.
 
 
+Markan style vocabulary studies verses nine twenty word lists hapax compounds students compile. Words occurring first time passage Markan usual vocabulary percentages scholars compute. Students should table vocabulary evidence arguments. Long ending advanced level is stylometric Markan evidence. Words shift. Seams quantify.
+
+Resurrection appearances theology longer ending parallels Matthew Luke John narratives summaries harmonistic compositions. Longer ending appearances conflates Gospel resurrection traditions scribal completions supplements. Students should compare passages parallels harmonizations. Evaluating ending advanced level is harmonistic supplement theology. Appearances harmonize. Signs catalog.
+
+
 ## Key ideas
 - Mark long ending verses nine twenty resurrection appearances signs ascension conclusions manuscripts divide traditions.
 - Shorter ending Freer ending alternative supplements scribal completions plurality endings witnesses attest.

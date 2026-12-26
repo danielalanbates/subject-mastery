@@ -20,6 +20,11 @@ Sinaiticus binding leaves codex travels Tischendorf Leipzig Sinai monastery purc
 Colophon scribes names dates places manuscripts students paleographers use subscriptions scribes colophons dating hands. Colophons copyists monasteries patrons completion dates places. Students should read colophons dating codices evidence. Codices advanced level is scribal colophon evidence. Scribes sign. Dates anchor hands.
 
 
+Paleography dating hands students practice letter forms scripts centuries regions scribal schools. Uncial majuscule hands fourth sixth centuries, minuscule cursive ninth onward book hands documentary hands distinctions. Students should date manuscript images letter forms ligatures abbreviations. Major codices advanced level is paleographic dating skills. Hands evolve scripts. Dates triangulate.
+
+Minuscule families groups readings students map family one Lake manuscripts Caesarea readings. Family one Markan minuscules Lake collations groups readings clusters. Students should learn group labels apparatuses ECM families. Codices advanced level is minuscule family genealogies. Groups share readings. Ancestors cluster.
+
+
 ## Key ideas
 - Uncial great codices Vaticanus Sinaiticus Alexandrinus Ephraemi fourth fifth century parchment Bibles major witnesses.
 - Minuscule cursive codices ninth onward thousands Byzantine medieval books numbering families groups.

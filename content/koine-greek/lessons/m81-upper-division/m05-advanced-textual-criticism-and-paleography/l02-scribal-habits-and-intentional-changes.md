@@ -20,6 +20,11 @@ Scribal habits profiles famous codices students study Sinaiticus correctors thou
 Intentional changes liturgical adaptations lectionary incipits headings lessons texts altered beginnings. Pericope headings beginnings arguments passages readings adapted worship. Students should identify liturgical alterations manuscripts contexts uses. Scribal changes advanced level is liturgical textual adaptations. Headings intervene. Lessons begin abruptly.
 
 
+Singular readings manuscripts scribes unique errors students catalog apparatuses singular variants percentages. Sinaiticus Vaticanus correctors singular readings ink corrections errors profiles quantitative. Students should use scribal habits databases studies. Intentional changes advanced level is quantitative scribal profiles. Singulars fingerprint copyists. Corrections reveal comparisons.
+
+Homoioteleuton examples John passages omissions students classify lengths eye skips. Similar line endings phrases triggers omissions scribes scribes leaps lines. Students should annotate omissions triggers manuscripts parallels. Habits advanced level is error trigger analysis. Endings resemble. Eyes leap.
+
+
 ## Key ideas
 - Unintentional scribal errors homoioteleuton dittography haplography itacisms transpositions mechanical origins explain variants.
 - Intentional harmonizations doctrinal corrections stylistic smoothings liturgical adaptations copyists deliberately alter texts.

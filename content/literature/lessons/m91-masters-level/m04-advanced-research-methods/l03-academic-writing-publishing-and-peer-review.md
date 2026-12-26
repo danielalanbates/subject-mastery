@@ -26,7 +26,7 @@ Students should also negotiate rights retention for open access. Author manuscri
 
 Students should also plan book proposals around series fit. University presses publish by list strategy. Chapter samples and audience statements matter. Proposal craft shapes contracts very significantly.
 
-Students should also keep author guidelines open during drafting. Late reformatting wastes days needlessly.
+Students should also keep author guidelines open during drafting. Late reformatting wastes days entirely needlessly.
 
 ## Key ideas
 - Journal selection scope fit audience prestige turnaround formatting guidelines cover letters.

@@ -17,7 +17,7 @@ Students should also study room-temperature crystallography preserving physiolog
 Students should also examine in-cell crystallography emerging through intracellular crystal formation in insect cells. Viral polyhedrin systems crystallize proteins inside living cells achieving native crowding contexts. Diffraction from intracellular microcrystals now yields structures at serial facilities. Delivery and disorder challenges limit generality currently. Students should track in-cell methods as frontier extensions of classical crystallography.
 
 Students should also validate ligand poses against omit maps before claiming binding modes in drug discovery exercises. Omit-map calculations remove ligand atoms from phasing preventing model bias toward assumed poses. Difference density peaks guide placement of water molecules and alternate conformations credibly. Students should report ligand occupancy and B factors alongside poses routinely. Pose errors propagate directly into structure-activity relationship errors downstream.
- Downstream structure-activity errors follow directly from pose errors uncorrected by omit-map validation. indeed.
+ Downstream structure-activity errors follow directly from pose errors uncorrected by omit-map validation. indeed. Omit-map validation prevents downstream structure-activity errors from uncorrected pose errors.
 
 ## Key ideas
 - Crystallography reconstructs electron density from lattice diffraction after solving phases lost in intensity-only measurements.

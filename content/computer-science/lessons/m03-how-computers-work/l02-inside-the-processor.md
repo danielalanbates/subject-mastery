@@ -1,22 +1,46 @@
 # Inside the Processor
 
-Imagine you are standing in a high-speed kitchen where a single chef is tasked with preparing hundreds of complex meals every second. To keep up with the demand, the chef has a tiny, ultra-fast workspace. This workspace is the central processing unit, the brain of your computer. In our previous lesson, we explored how individual logic gates—the tiny switches that handle binary signals—form the foundation of computation. Now, we move inside the processor to see how those gates are organized into a powerful engine that executes the programs we use every day.
+In May 2004 Intel cancelled two processors it had been developing as successors to its Pentium 4 line and said its future chips would carry two processing cores instead. For about thirty years, faster computers had largely meant faster clocks, and Intel's clock rates had climbed past three gigahertz. The cancelled designs were meant to go higher still, and heat was widely reported as the reason they stopped. What is a processor's clock, why couldn't it keep speeding up, and why are several cores the answer?
 
-The central processing unit is composed of three primary components working in harmony. First, we have the arithmetic logic unit. Think of the arithmetic logic unit as the calculator of the processor. It performs all the mathematical calculations, such as addition or subtraction, and handles the logic operations, like determining if one number is greater than another. If you are watching a video or editing a document, the arithmetic logic unit is constantly crunching the binary values that represent the pixels on your screen or the letters in your text.
+Start with the parts. The central processing unit, or CPU, is the part of a computer that carries out a program's instructions. A processing core has three main parts.
 
-Next, we have the control unit. If the arithmetic logic unit is the calculator, the control unit is the manager. It does not perform the calculations itself. Instead, it directs the flow of data. It tells the arithmetic logic unit what to do, signals the main memory when to provide information, and ensures that every instruction from your software is carried out in the correct order. It reads the instructions from your programs, interprets what they mean, and sends electrical pulses to the other parts of the processor to get the work done.
+The arithmetic logic unit does the calculating. It is built from adder circuits like those of the previous lesson, plus circuits for comparison and for logic operations. Given two numbers and a signal saying which operation to perform, it produces a result, and also a few single-bit flags, such as whether the result was zero or negative.
 
-To hold data while it is being processed, the central processing unit uses registers. These are incredibly small, high-speed storage locations located directly inside the processor itself. Because they are physically part of the chip, they are the fastest memory the computer has. When the control unit needs to add two numbers, it pulls them from the main memory, places them into these registers, and lets the arithmetic logic unit go to work. Registers are the scratchpad of the processor; they store the immediate results of an operation before those results are sent back out to the main memory.
+The registers are a small set of storage cells inside the processor, each holding one number, often sixty-four bits long. There are only a few dozen at most. The arithmetic logic unit takes its inputs from registers and writes its results back to them, because they are the only storage fast enough to keep up. One special register keeps track of which instruction comes next, and the next lesson follows it.
 
-All of this activity is synchronized by the clock. You might see a processor advertised with a speed measured in gigahertz. This number tells you how many billions of cycles the internal clock pulses every second. During each tick of the clock, the processor can complete a tiny part of an operation. A faster clock speed means more ticks occur per second, allowing the processor to handle more instructions in the same amount of time. However, there is a physical limit to how fast we can push these clocks before the heat generated becomes impossible to manage.
+The control unit directs everything else. It reads each instruction, works out what it requires, and sends signals that open the right paths: which registers feed the arithmetic logic unit, which operation it performs, where the result goes, and whether memory is read or written.
 
-Because of this heat limit, modern processors have shifted toward using multiple cores. Instead of trying to make one single chef work faster and faster until they burn out, engineers put multiple chefs in the same kitchen. A dual core processor has two independent processing units on a single chip, while a quad core has four. Each core can handle a separate task simultaneously. If you are listening to music, browsing the web, and running a background update, your computer can assign these different tasks to different cores. This parallel processing allows your computer to handle heavy workloads without needing a single core to run at an impossible, blistering speed.
+Coordinating all this is the clock, a signal that ticks at a steady rate. On each tick, results that have settled are captured in registers, and the next step begins. A clock rate of four gigahertz means four billion ticks a second, so each tick lasts a quarter of a billionth of a second, a quarter of a nanosecond. Within that time every signal involved in a step must pass through its gates and settle. The clock rate is therefore limited by the slowest path any step can take.
 
-By combining the calculating power of the arithmetic logic unit, the management of the control unit, the temporary storage of registers, and the synchronized rhythm of the clock, the processor transforms abstract software instructions into the digital reality you see on your screen. Understanding these internal parts gives us a clear view of how the machine manages to be so productive. Now that we know what is inside the processor, we can look at exactly how it retrieves and processes those individual instructions step by step.
+Why not simply tick faster? A chip uses energy every time a transistor switches, so heat rises with the clock rate. Worse, running faster reliably requires a higher voltage, and the energy of each switching event grows with the square of the voltage. Together these make heat climb much faster than speed. By the mid-2000s chips were producing about as much heat as their small area could shed, and clock rates have stayed within a few gigahertz since.
+
+The industry's answer was to spend the growing count of transistors differently: build several complete cores on one chip, each with its own arithmetic logic unit, registers and control unit, all running at a moderate clock. Two cores at a modest rate can do more work than one core pushed to its heat limit, but only if the work can be divided.
+
+Here is the worked case, which shows the catch. A job takes one hundred seconds on one core. Ninety percent of it can be split among cores; the other ten percent must run step by step, perhaps because each step needs the result of the one before.
+
+Step one: the part that cannot be split always takes ten seconds.
+
+Step two: on four cores, the splittable ninety seconds become twenty-two and a half. The total is thirty-two and a half seconds, a speed-up of a little more than three, not four.
+
+Step three: on sixteen cores, the splittable part takes about five and a half seconds, so the total is about fifteen and a half, a speed-up of about six point four.
+
+Step four: with unlimited cores the splittable part shrinks toward nothing, but the total can never drop below ten seconds. The speed-up can never pass ten.
+
+This limit is called Amdahl's law, after the computer architect Gene Amdahl, who argued it in 1967. The part of a job that cannot be divided ends up setting the pace.
+
+Your turn. If only half of a job can be split, what is the greatest speed-up any number of cores can give? Answer before going on.
+
+The answer is two. The undividable half takes half the original time however many cores share the rest, so the job can at best finish in half the time.
+
+The usual mistake is to compare processors by gigahertz alone. The clock rate says how often a core ticks, not how much it does per tick. Later designs finish more instructions per tick, partly by working on several at once, so a modern core at three gigahertz can easily outrun an older one with a higher clock rate. Speed depends on the clock rate, the work done per tick, the number of cores, and how well the program uses them.
+
+You can now name the parts of a processor and what each does, explain what a clock rate means and why it stopped rising, and estimate what extra cores can and cannot gain.
 
 ## Key ideas
 
-- The central processing unit consists of the arithmetic logic unit for math and logic, the control unit for orchestration, and registers for immediate data storage.
-- The system clock dictates the pace of the processor, with higher gigahertz ratings indicating more billions of cycles per second and thus higher potential performance.
-- Modern processors use multiple cores to perform several tasks in parallel, which helps overcome the heat and physical limitations of increasing the speed of a single core.
-- The processor relies on the constant, synchronized interaction of these components to execute the binary instructions that make software run.
+- A processor core has an arithmetic logic unit that calculates, registers that hold the numbers being worked on, and a control unit that directs each step.
+- The clock sets the pace, so four gigahertz means four billion ticks a second, each a quarter of a nanosecond long.
+- Clock rates stopped climbing in the mid-2000s because heat rises much faster than speed, so makers put several cores on one chip instead.
+- If ninety percent of a job can be split, four cores give a speed-up of only about three, and no number of cores can give more than ten.
+- Amdahl's law says that the part of a job that cannot be divided limits the gain from adding cores.
+- Clock rate alone does not measure speed, because the work done per tick differs between designs.

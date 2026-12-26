@@ -1,22 +1,40 @@
 # Identifying Formal Fallacies
 
-Imagine you are reading an editorial that claims if a city invests in better public transit, then traffic congestion will decrease. The author observes that traffic has indeed decreased over the last year, and they conclude that the city’s recent transit investment was a complete success. At first glance, this sounds like a reasonable deduction. But if you look closer, you will see a structural gap in the reasoning. The argument assumes that because the result occurred, the specific cause it mentioned must be the reason why. This is a classic example of a formal fallacy, a structural error that makes an argument invalid, regardless of whether the premises are true or false.
+More than two thousand years ago, in a short work called On Sophistical Refutations, Aristotle described a trap he said people fall into because they think a consequence can be turned around. In paraphrase: the ground is wet after rain, so people suppose that if the ground is wet, it has rained. But it does not follow. Module three warned against running modus ponens and modus tollens backward and promised to name the two backward moves. Why are they so tempting, and how can you prove, every time, that they fail?
 
-In earlier lessons, we used truth tables and counterexamples to test the validity of arguments. We learned that a valid argument is one where, if the premises are true, the conclusion must also be true. A formal fallacy occurs when the logical structure of an argument fails to guarantee this outcome. These are not merely mistakes in content or opinion; they are errors in the architecture of the argument itself. Even if all the information provided is factually accurate, the conclusion does not follow from the premises.
+A formal fallacy is an argument whose form is invalid: some possible situation makes every premise true and the conclusion false. The word formal matters. The flaw lies in the shape of the reasoning, so it does not depend on the topic, and every argument with that shape shares it. The two most common formal fallacies are the backward versions of the two rules about the conditional.
 
-The most common formal fallacy is known as affirming the consequent. Let us look at the structure of a conditional statement, which uses an "if... then" format. The "if" part is the antecedent, and the "then" part is the consequent. A valid rule of inference, which we call Modus Ponens, tells us that if we have the antecedent, we must have the consequent. However, affirming the consequent flips this on its head. It assumes that if we have the consequent, we must have had the antecedent.
+Affirming the consequent runs: if P then Q; Q; therefore P. It looks like modus ponens, but the second premise affirms the consequent, not the antecedent. Denying the antecedent runs: if P then Q; not P; therefore not Q. It looks like modus tollens, but the second premise denies the antecedent, not the consequent.
 
-Think back to our transit example. The argument structure was: "If the city invests in transit, then traffic decreases. Traffic decreased. Therefore, the city invested in transit." This is invalid because traffic could have decreased for many other reasons, such as a rise in fuel prices or a major employer moving out of the city. The conclusion does not follow because the consequent does not uniquely point back to that one specific antecedent. The "if... then" statement only tells us what happens if the investment occurs; it does not tell us what happens if the traffic decreases.
+Both fail in the same row of the truth table: P false and Q true. Check affirming the consequent there. "If P then Q" has a false antecedent, so it is true. Q is true. The conclusion, P, is false. True premises, false conclusion. Now denying the antecedent in the same row. "If P then Q" is true again. "Not P" is true. The conclusion, "not Q," is false. Aristotle's wet ground is exactly that row: no rain, wet ground anyway, perhaps from a burst pipe.
 
-Another frequent error is denying the antecedent. This fallacy follows the pattern: "If the antecedent is true, then the consequent is true. The antecedent is not true. Therefore, the consequent is not true." Consider an argument that says, "If it rains, the sidewalk gets wet. It is not raining. Therefore, the sidewalk is not wet." This is a formal fallacy because the sidewalk could easily be wet for other reasons, like a broken sprinkler or a street cleaner. Denying the antecedent falsely assumes that the antecedent is the only possible cause for the consequent, ignoring all other possibilities.
+Here is a made-up campaign argument, taken apart in steps.
 
-These fallacies are deceptive because they often look like valid rules of inference. They mimic the shape of sound logic while lacking the necessary connection between premises and conclusion. When you identify these patterns, you stop focusing on whether you agree with the conclusion and start looking at the bridge between the claims. If the bridge is broken, the argument cannot support its own weight.
+Step one: state it. An advertisement says: if a candidate takes money from the oil industry, that candidate votes against the carbon tax. Governor Hale voted against the carbon tax. So Governor Hale took oil money. Hale is invented for this example.
 
-Recognizing these structural flaws is a powerful tool for a critical thinker. It allows you to dismantle an argument without needing to know every factual detail about the subject matter. You are evaluating the engine, not the paint job. Once you can spot these formal errors, you are ready to move beyond simple propositional statements and begin exploring the internal structure of claims themselves. In our next lesson, we will shift our focus to predicate logic, where we will learn how to break down individual statements into their components, including subjects, properties, and the scope of our claims.
+Step two: find the form. Let P stand for "Hale took oil money" and Q for "Hale voted against the tax." The premises are "if P then Q" and Q, and the conclusion is P. That is affirming the consequent.
+
+Step three: build the counterexample from the failing row. P false, Q true: Hale took no oil money and voted against the tax anyway, say from a belief that the tax would fall hardest on rural drivers. In that scenario both premises are true and the conclusion is false. The form is invalid.
+
+Step four: ask what the speaker needed. The argument would be valid if the first premise ran the other way: if a candidate votes against the carbon tax, that candidate took oil money. Then the argument is modus ponens. But that premise is a different and much bolder claim, and it is probably false. The fallacy hides a premise the speaker could not defend.
+
+Step five: try the other fallacy. A rival replies: if a city builds protected bike lanes, cycling injuries fall; our city has built none; so injuries will not fall. That is denying the antecedent, and the same row refutes it. Injuries can fall for other reasons, such as lower speed limits.
+
+Why are these moves so tempting? Because people often hear "if" as "if and only if." The listener quietly supplies the reverse direction. Aristotle's diagnosis was the same: the mistake is thinking the consequence converts.
+
+Not every formal fallacy involves a conditional. Module two met a look-alike of a Stoic form: not both P and Q; not P; therefore Q. Module three met a broken chain: if P then Q, if R then Q, therefore if P then R. Each fails in some row, and each is a formal fallacy.
+
+The usual mistake is to miss the fallacy when "only if" does the work. "P only if Q" means "if P then Q," as module two established, so "only if" marks the consequent. "The bridge is safe only if it passed inspection. It passed inspection. So it is safe." That argument affirms the consequent: rewritten, its first premise is "if the bridge is safe, it passed inspection." Passing inspection is required for safety; it does not guarantee it. Always rewrite "only if" as "if, then" before judging. The opposite error is to think a fallacy proves its conclusion false. An invalid argument can have a true conclusion. Hale might have taken oil money after all. The fallacy shows only that these premises do not establish it.
+
+Your turn. Name the form of this argument and give a counterexample. The zoning plan is legal only if the council approved it. The plan is not legal. So the council did not approve it. Answer before going on.
+
+First rewrite the "only if": if the plan is legal, then the council approved it. The second premise denies the antecedent, and the conclusion denies the consequent, so this is denying the antecedent. The counterexample is the failing row: the council approved the plan, but the plan is illegal anyway, perhaps because it breaks a state law the council cannot override. Both premises hold there, and the conclusion fails.
+
+You can now recognize affirming the consequent and denying the antecedent, and refute either with the single row where the antecedent is false and the consequent true. You can rewrite "only if" before judging a form, and explain why a fallacy leaves its conclusion unproved rather than false.
 
 ## Key ideas
-
-- A formal fallacy is a structural error in an argument that renders it invalid, meaning the conclusion does not logically follow from the premises.
-- Affirming the consequent is a formal fallacy that incorrectly assumes that because the result of a conditional statement is true, the cause must also be true.
-- Denying the antecedent is a formal fallacy that incorrectly assumes that if the cause is absent, the result must also be absent, ignoring other possible causes.
-- Identifying formal fallacies allows you to evaluate the logical strength of an argument independently of the factual truth of its individual claims.
+- A formal fallacy is an argument with an invalid form, so its flaw lies in its shape rather than its topic.
+- Affirming the consequent runs if P then Q; Q; therefore P, and denying the antecedent runs if P then Q; not P; therefore not Q.
+- Both fallacies fail in the row where P is false and Q is true, which makes every premise true and the conclusion false.
+- P only if Q means if P then Q, so an argument from P only if Q, and Q, to P affirms the consequent, and one from P only if Q, and not P, to not Q denies the antecedent.
+- A formal fallacy shows that the premises do not establish the conclusion, not that the conclusion is false.

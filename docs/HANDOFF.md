@@ -1,4 +1,4 @@
-# Successor handoff: Subject Mastery, 2026-12-22
+# Successor handoff: Subject Mastery, 2026-12-24
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
@@ -16,9 +16,25 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narrati
 | Higher levels queued for `v0.16.0`+ | **9 additional Upper-Division subjects (`270` lessons) are already independently verified and committed on `main` (`docs/EXPERT_REVIEW.md`)** and ready for Hadley narration (`--modules 13`): `logic`, `us-history`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, and `medicine-basics`. **1 more (`nutrition`) has its primary review journal written** (`review-nutrition-ud.jsonl`, 58 edits) awaiting independent verification; **7 more are 30/30 drafted** (`biblical-studies`, `church-history`, `geography`, `linguistics`, `public-health`, `sociology`, plus `accounting` now 30/30 drafted and self-reviewed 2026-12-25 (muse:muse-ember-1.1; independent skeptical verification still required before narration)). |
 | Build & tooling | `pipeline/build.py --live-data <website/public/subjectmastery/data>` enforces `minSubjectCoverage` per course level so adding Hadley-only upper-division paths preserves entry-level Trevor/Harper/Easton/John narrations. `pipeline/tts.py` honors `SM_MIN_FREE_GB`. `tools/deploy_audio.sh` honors `SM_AUDIO_PROJECT` and `SM_AUDIO_ORIGINS`. |
 
+## In progress: the lesson-standard pass (started 2026-12-24)
+
+Daniel asked for every lesson to be brought up to world-class teaching quality. Each page is being rewritten
+to [`LESSON_STANDARD.md`](LESSON_STANDARD.md), read in full by a second reader, and recorded again by Hadley.
+Method, order, commands and the live progress table are in [`REWRITE_STATUS.md`](REWRITE_STATUS.md); the
+branch is `content/lesson-standard` (it contains `content/world-class-rewrite` and targets `main`). Until it finishes, this pass comes before everything under "Do next":
+narrating or publishing text that is about to be rewritten wastes the recording.
+
+| What changes while the pass runs | Detail |
+|---|---|
+| Recordings | A rewritten page keeps only recordings made from its new text. Hadley is recorded first; Trevor, Harper and Easton can follow per subject; John is not recorded again. |
+| Audio hosting | New recordings go to a third Pages project, `subjectmastery-audio-3`, which the website's audio function asks first (website branch `subjectmastery/audio-current-origin`). The earlier recordings stay at the same paths on the two older projects. Bump `AUDIO_EPOCH` in that function whenever recordings are replaced at existing paths. |
+| Masters | `$SM_AUDIO_ROOT/hadley/` holds only recordings of the new text. The masters of the earlier text are the 2026-12-17 archives in Drive. |
+| The Mac writer's mirror | `$SM_BUILD/work-content` is older than the repo. Do not `sync push` from it. |
+
 ## Do next, in order
 
-1. **Upper-Division Wave 2 (`v0.16.0`):**
+0. **Continue the lesson-standard pass** (`python3 -B tools/rewrite.py status`), then publish each finished level.
+1. **Upper-Division Wave 2 (`v0.16.0`)** (rewrite these to the standard first):
    1. Narrate the 9 already-verified Upper-Division subjects (`logic`, `us-history`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, `medicine-basics` — 270 lessons, ~3 hours) with Hadley (`--modules 13`).
    2. Flip ONLY those 9 `m81-upper-division` nodes to `available`, build with `--live-data`, upload to `subjectmastery-audio-2`, test Cloudflare preview, deploy via `danielalanbates/website` PR, and tag `v0.16.0`.
 2. **Finish Upper-Division & Master's drafting + independent verification:**

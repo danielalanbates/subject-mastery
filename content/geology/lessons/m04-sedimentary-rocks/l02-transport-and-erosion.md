@@ -1,20 +1,45 @@
 # Transport and Erosion
 
-Imagine you are standing at the base of a jagged mountain peak. You look down and see a chaotic pile of sharp, angular rock fragments scattered across the slope. In our last lesson, we discussed how these fragments were born through weathering, the process that breaks solid bedrock into smaller, loose pieces called sediment. But those rocks are not destined to stay on that mountainside forever. Gravity, water, wind, and ice are waiting to pick them up and carry them on a long journey toward the sea. This movement of sediment from its place of origin to a new location is what geologists call transport, and the process of loosening and lifting those particles is known as erosion.
+Every year the wind lifts roughly a hundred eighty million tons of dust off the Sahara and carries it west over the Atlantic. In 2015 a team led by Hongbin Yu of Nasa used seven years of measurements from CALIPSO, a satellite that probes the air with a laser, to follow that dust. They estimated that about twenty-eight million tons of it settles on the Amazon basin each year, bringing phosphorus that the rain forest's leached soils lack. Yet the boulders at the foot of a Saharan cliff may not move in a thousand years. What decides how far a grain travels?
 
-Water is the most prolific transporter of sediment on our planet. Think of a rushing mountain stream after a heavy rain. It is often cloudy or brown, a color caused by millions of tiny suspended particles of silt and clay. These particles are being carried in the flow of the water, while larger pebbles and cobbles bounce along the riverbed. As the water moves, it acts like a conveyor belt, grinding smaller rocks against larger ones, effectively rounding off their sharp edges as they tumble downstream. The faster the water flows, the larger the pieces it can carry. When the current slows down, the water loses its energy, and it must drop its heavy cargo. This is how we get the gravel bars and sandy riverbanks that define our landscapes.
+Erosion is the lifting of weathered material from where it lies. Transport is its carrying, and deposition is its dropping. The carriers are water, wind and ice, and each treats grains differently.
 
-Wind is another powerful agent of transport, though it is much more selective than water. Because air is far less dense than liquid water, it can only lift and carry the smallest particles, such as fine sand, silt, and dust. You might have seen this in action on a windy day at the beach, where sand stings your ankles as it skips across the surface. In arid environments, wind can pick up fine dust and carry it hundreds of miles, far away from the desert where it originated. While wind cannot move the massive boulders that a river might shift, it is a master at sorting sediment by size, often leaving behind only the heavy, coarse rocks while whisking the fine materials away to form massive dunes or vast blankets of windblown silt.
+A moving fluid carries its load in three ways. The dissolved load is the ions from chemical weathering, invisible in the water. The suspended load is fine grains held up by swirling eddies, the brown in a flooding river. The bed load is coarser grains that roll, slide or hop along the bottom. Whether a grain rides high or stays low depends on a contest. Gravity pulls it down at its settling speed, and turbulence tosses it back up. A grain that settles slowly is kept aloft by weak eddies. A grain that settles fast needs violent ones.
 
-Ice, specifically in the form of massive glaciers, is perhaps the most impressive transporter of all. Unlike water or wind, which sort sediment by size, a glacier is an indiscriminate mover. Think of a glacier as a slow-moving, frozen river of ice. As it creeps down a valley, it freezes onto everything in its path, from tiny pebbles to house-sized boulders. It acts like a giant bulldozer, scraping the landscape clean. Because ice is solid, it does not lose its ability to carry heavy loads when it slows down. It carries a chaotic mix of jagged, unsorted material trapped within its frozen mass. When the glacier finally melts, it dumps this entire jumbled mixture in a heap, creating unique landforms that tell us exactly where the ice once traveled.
+Settling speed depends very strongly on size. For grains finer than about a tenth of a millimeter, the speed in still water grows with the square of the diameter, a result the Irish physicist George Gabriel Stokes worked out in 1851. The reason is that a grain's weight grows with its volume, the cube of its size, while the drag that holds it back grows only with its size. The Physics course treats drag in detail.
 
-Gravity also plays an essential role, often acting as the silent partner in these transport systems. On steep slopes, gravity alone can pull sediment downward in events like landslides or rockfalls. This process, known as mass wasting, is driven primarily by gravity, though it frequently involves water as a lubricant or a component, such as in mudflows or debris flows. Mass wasting is the primary way that raw, freshly weathered rock is delivered from the high peaks down into the reach of rivers and glaciers. Once the sediment is delivered to the base of the slope, the other agents take over to continue the long transit toward lower elevations.
+Here is the worked case: a river three meters deep, flowing at one meter per second. It carries fine sand a tenth of a millimeter across, and clay about four thousandths of a millimeter across, the usual upper limit for clay.
 
-Every piece of sediment you see—every grain of sand on a beach or pebble in a stream—is a traveler with a story to tell. By looking at the size, shape, and sorting of these particles, geologists can reconstruct the history of their journey. A well-rounded, smooth stone suggests a long trip in a powerful river, while a jagged, poorly sorted pile of debris points toward a glacier or a sudden landslide. These particles are constantly moving, being refined and reshaped as they migrate across the surface of the Earth. Eventually, these sediments reach their final destination, usually in a quiet basin or a deep ocean floor, where they will stop moving and begin the slow, transformative process of turning back into solid stone. Once that sediment comes to rest, it begins the crucial transition from loose, shifting grains into the layers of the rock record.
+Step one, the sand. In still water a quartz grain of that size settles at about nine millimeters per second.
+
+Step two, the sand's trip. Falling three meters takes about three hundred thirty seconds, five and a half minutes. In that time the river carries it about a third of a kilometer.
+
+Step three, the clay. Its diameter is twenty-five times smaller, so it settles twenty-five squared, or six hundred twenty-five, times more slowly: about one and a quarter meters per day.
+
+Step four, the clay's trip. Falling three meters takes about two and a half days, and in that time the river carries it about two hundred kilometers. Real rivers are turbulent, so both grains are lifted again and again, and the clay usually reaches a lake or the sea.
+
+Step five, the result. A river sorts its load by size. Gravel stays in the channel, sand builds bars, silt spreads over floodplains in floods, and clay settles only where water is nearly still, in lakes, lagoons and the deep ocean. A deposit whose grains are all one size is called well sorted, and it records a carrier that dropped grains one size at a time.
+
+Travel also rounds grains. Pebbles knocking together lose their corners within a few tens of kilometers of river travel, while sand grains, cushioned by water, round far more slowly.
+
+Wind is the pickiest carrier. Air is about eight hundred times less dense than water, so it can lift only sand and dust. Sand hops within a meter or so of the ground and piles into dunes. Dust rises high and crosses oceans, as the Saharan dust does. Gravel stays behind, so wind deposits are the best sorted of all.
+
+Ice is the least picky. A glacier is solid, so it carries whatever falls on it or freezes into it, from clay to boulders the size of houses, and slowing down does not make it drop anything. When it melts, it leaves a jumbled, unsorted mixture of angular fragments called till. The lesson on glaciers returns to the landscapes ice leaves.
+
+Gravity alone moves material too. Rockfalls, landslides and soil creep, together called mass wasting, deliver debris from slopes to rivers and glaciers.
+
+Here is the usual mistake: assuming that the finest grains are always the easiest to erode. In 1935 the Swedish geographer Filip Hjulström, studying rivers, showed that fine sand is the easiest material to lift from a riverbed. Clay, packed into a smooth, sticky surface, needs a faster current than sand to tear it loose. Once lifted, though, clay stays suspended in currents far too weak to have picked it up. That is why muddy water stays muddy.
+
+Now a check. A grain of silt is a hundredth of a millimeter across, ten times smaller than the fine sand in the worked case. In the same river, how much more slowly does it settle, and roughly how far does it travel while falling three meters? Answer before going on.
+
+Ten times smaller means a hundred times slower, because settling speed goes with the square of size. Instead of five and a half minutes, the fall takes about nine hours, and the river carries the silt about thirty kilometers.
+
+You can now name the three kinds of load, explain why settling speed rises with the square of grain size, and read sorting and rounding as a record of whether water, wind or ice did the carrying.
 
 ## Key ideas
-- Erosion is the process of loosening and lifting sediment, while transport is the physical movement of that material by natural agents.
-- Water is the most effective agent of transport and sorts sediment by size, carrying finer particles further than larger ones.
-- Wind is limited to moving fine particles like sand and silt but is highly efficient at sorting and depositing them over large distances.
-- Glaciers act as massive, indiscriminate transporters that carry a chaotic mix of all sediment sizes, which are deposited together when the ice melts.
-- Gravity initiates the transport process on steep slopes through mass wasting, which often utilizes water as a lubricant to move weathered material toward rivers and glaciers.
+
+- Erosion lifts weathered material, transport carries it as dissolved, suspended or bed load, and deposition drops it.
+- For fine grains, settling speed in still water grows with the square of grain diameter, so clay twenty-five times smaller than fine sand settles about six hundred twenty-five times more slowly.
+- Rivers sort grains by size, leaving gravel in channels, sand in bars and clay only in still water such as lakes and the deep sea.
+- Wind carries only sand and dust and leaves the best-sorted deposits, while glaciers carry every size and leave unsorted, angular till.
+- Fine sand is the easiest material to lift from a riverbed, because packed clay resists erosion even though it stays suspended once lifted.

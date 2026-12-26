@@ -1,34 +1,41 @@
 # The Layered Planet
 
-If you could slice the Earth in half like a peach, what would you see? At first glance, you might notice a thin outer skin, a thick fleshy layer beneath it, and a hard pit at the center. Geologists built a similar model over little more than a century to describe our world. But if you put that same peach under extreme heat and pressure, its parts would begin to stretch, flow, or crack in entirely new ways. That distinction—between what a layer is made of and how it behaves—is the key to understanding Earth as a dynamic planet.
+In the spring of 2023 the drill ship JOIDES Resolution bored into an undersea mountain called the Atlantis Massif, beside the Mid-Atlantic Ridge. Its drill went down one thousand two hundred sixty-eight meters and brought up the longest core of mantle rock ever recovered: heavy, dark green rock, much of it altered by seawater. Geologists celebrated reaching the mantle. Yet in another sense the drill never left the plate it started on. Both statements are true, because Earth has two sets of layers, and they answer different questions.
 
-To master modern geology, we must look at Earth through two complementary lenses. The first lens measures chemical composition, asking what ingredients make up each region. The second lens measures rheological behavior—the physical way materials bend, flow, or break when subjected to heat and stress.
+The first set sorts Earth by what it is made of. These are the chemical layers: crust, mantle and core. They formed while the young Earth was hot enough for iron to sink and lighter rock to rise, a sorting the Astronomy course describes for the rocky planets in general.
 
-Let us start with chemical composition. When Earth formed about four and a half billion years ago, it was a molten body. Gravity pulled heavier elements toward the center, while lighter materials floated toward the surface. This planetary differentiation created three distinct chemical shells: the crust, the mantle, and the core.
+The crust is the thin outer skin, less than one percent of Earth's volume. It comes in two kinds. Oceanic crust is about seven kilometers thick and made of basalt and gabbro, dark rocks rich in iron and magnesium. Continental crust averages about thirty-five to forty kilometers, reaching about seventy under the highest mountains, and is made largely of paler rocks richer in silicon, aluminum, sodium and potassium, like the speckled granite of a building's front steps. The mantle below holds about eighty-four percent of Earth's volume. Its typical rock is peridotite, heavy and olive green, built mostly from the mineral olivine. The boundary between crust and mantle is called the Moho. Below about two thousand nine hundred kilometers lies the core, mostly iron with some nickel, about sixteen percent of the volume and nearly a third of the mass.
 
-The crust is Earth's outermost shell, making up less than one percent of the planet's total volume. Geologists divide it into two main types. Oceanic crust is relatively thin, typically seven kilometers deep. It is built mostly of basalt and gabbro, dark, heavy rocks rich in iron and magnesium. Basalt is fine-grained, while gabbro is its coarse-grained twin and makes up most of the thickness. Continental crust is much thicker, averaging around thirty-five to forty kilometers. It is composed largely of granite, a speckled, light-colored, coarse-grained rock rich in silica and aluminum.
+The second set sorts Earth by how it behaves: rigid or weak, solid or liquid. These are the mechanical layers. The outermost is the lithosphere, a cold, stiff shell that breaks rather than flows. Beneath it is the asthenosphere, rock that is still solid but hot enough to be soft, so that over thousands of years it flows like very thick putty. Deeper in the mantle the rock grows stiffer again. In the core, the outer part is liquid metal and the inner part is solid metal.
 
-Beneath the crust lies the mantle, which extends down about twenty-nine hundred kilometers and accounts for roughly eighty-four percent of Earth's volume. The mantle consists of peridotite, a heavy, dark greenish silicate rock packed with coarse grains of iron and magnesium minerals.
+Why do these two schemes disagree? Because strength depends mostly on temperature, not on chemistry. Rock weakens sharply as it nears its melting point, and temperature rises with depth. So the base of the lithosphere sits roughly where the mantle reaches about one thousand three hundred degrees Celsius, wherever that happens to be. That depth has nothing to do with where crust gives way to mantle. The lithosphere is therefore the crust plus the cold top of the mantle, welded into one rigid slab. The Atlantis Massif drill hole reached mantle chemistry while staying inside that slab.
 
-At the center sits the core, a dense sphere with a radius of about thirty-five hundred kilometers. Unlike the rocky outer layers, the core consists almost entirely of metal, primarily iron mixed with nickel and small amounts of lighter elements.
+Here is a worked case: two columns of rock, one under an old ocean and one under an old continent.
 
-While chemistry tells us what Earth is made of, rheology explains how the planet works. Temperature increases with depth, which softens rock. However, pressure also increases with depth, which compresses atoms and opposes melting. The continuous struggle between heat and pressure creates five distinct mechanical layers, separated by boundaries where physical behavior or composition changes sharply.
+Step one, the ocean. Under seafloor about a hundred million years old, the crust is about seven kilometers thick and the lithosphere about one hundred kilometers.
 
-The outermost mechanical layer is the lithosphere, named from the Greek word for stone. The lithosphere is cool, rigid, and brittle. Crucially, the lithosphere is not just the crust; it includes both the crust and the cold, stiff top portion of the upper mantle. The boundary between the crust and mantle itself is known as the Mohorovičić discontinuity, or Moho.
+Step two, subtract. One hundred minus seven leaves about ninety-three kilometers of mantle inside the plate. Crust is only about seven percent of the plate's thickness.
 
-Lithospheric thickness varies dramatically across the globe. Under young ocean crust at mid-ocean ridges, the lithosphere is extremely thin, sometimes only a few kilometers deep. As ocean basins age and cool, the lithosphere thickens to around one hundred kilometers. Beneath the continents, it is far thicker, extending down one hundred fifty to two hundred fifty kilometers beneath ancient continental cores.
+Step three, the continent. Under the ancient core of a continent such as the Canadian Shield, the crust is about forty kilometers thick and the lithosphere roughly two hundred kilometers, though estimates vary.
 
-Directly below the lithosphere sits the asthenosphere, from the Greek word for weak. In this region, high temperatures allow solid rock to deform plastically. The asthenosphere has the same peridotite composition as the upper mantle, but its mechanical behavior is entirely different. It acts like a hot, squishy plastic or viscous tar, flowing slowly over millions of years. This weak layer allows the rigid tectonic plates of the lithosphere above to move across the globe.
+Step four, subtract again. Two hundred minus forty leaves about one hundred sixty kilometers of mantle. Even here, crust is only about a fifth of the plate.
 
-Below the asthenosphere lies the transition zone, marked by structural mineral phase changes near four hundred ten and six hundred sixty kilometers deep. Beneath that lies the mesosphere, or lower mantle. Here, crushing pressure dominates over intense heat, locking the rock back into a solid state all the way down to the core-mantle boundary.
+Step five, the result. In both columns most of the plate is mantle rock. A chemical boundary, the Moho, lies inside a mechanical layer, the lithosphere.
 
-Finally, the metallic core divides into two mechanical layers. The outer core is so intensely hot that its iron and nickel are completely molten, churning in vast liquid convection currents. At the very center sits the inner core. There, immense pressure overcomes the scorching heat, squeezing the metallic elements back into a solid sphere.
+Here is the usual mistake: thinking that tectonic plates are pieces of crust sliding over the mantle. They are slabs of lithosphere, mostly mantle by thickness, gliding over the weaker asthenosphere. The crust rides on top as a passenger. When a plate sinks back into Earth, as later lessons on plate boundaries describe, it carries its crust and its stiff mantle down together.
 
-By combining chemical composition with rheological behavior, we gain a complete framework for understanding Earth's interior. In our next lesson, we will explore how scientists use seismic waves from earthquakes to probe these hidden depths directly.
+A second error follows from the first. The asthenosphere is sometimes pictured as a sea of molten rock. It is solid. Earthquake waves that cannot cross liquid pass through it, and the lesson on the solid mantle explains how solid rock can still flow.
+
+Now a check. Right at a mid-ocean ridge, the crust is about six kilometers thick, and the lithosphere is only about eight. How much mantle is in the plate there, and what does that tell you about the rock just below the crust? Answer before going on.
+
+About two kilometers. At the ridge the lithosphere is little more than the crust itself, so hot, weak mantle lies almost directly beneath the seafloor. That is no accident: ridges are where new plate is made from rising hot mantle, and the plate thickens as it cools and moves away. The lessons on magma and on seafloor spreading build on this.
+
+You can now name Earth's layers in two ways, say which question each scheme answers, and explain why a plate is not the same thing as the crust. Every depth in this lesson was found without digging, from the way earthquake waves travel, which is the subject of the next lesson.
 
 ## Key ideas
-- Earth can be categorized by chemical composition, which identifies its material ingredients, or by rheological behavior, which describes how its layers deform under heat and pressure.
-- Chemically, Earth consists of three main shells: a thin silicate crust, a dense silicate mantle composed of peridotite, and a heavy metallic core of iron and nickel.
-- Mechanically, Earth is divided into five layers based on physical state: the rigid lithosphere, the plastic asthenosphere, the solid mesosphere, the liquid outer core, and the solid inner core.
-- The lithosphere includes both the crust and uppermost mantle, varying in thickness from a few kilometers beneath mid-ocean ridges to over two hundred kilometers beneath old continental cores.
-- Earth's interior layers are bounded by sharp shifts in composition or rheology, such as the Moho between the crust and mantle and key transition zones within the mantle.
+
+- Earth has chemical layers, sorted by composition into crust, mantle and core, and mechanical layers, sorted by strength and state into lithosphere, asthenosphere, deeper mantle, liquid outer core and solid inner core.
+- Oceanic crust is about seven kilometers of basalt and gabbro, continental crust about thirty-five to forty kilometers of paler rock, and the mantle is mostly peridotite rich in olivine.
+- Rock strength depends mainly on how close rock is to melting, so the base of the lithosphere follows temperature, near one thousand three hundred degrees Celsius, rather than composition.
+- The lithosphere is the crust plus the cold top of the mantle, so a plate under an old ocean is about a hundred kilometers thick and mostly mantle.
+- The asthenosphere is solid but soft rock that flows slowly, not a layer of molten magma.

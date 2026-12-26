@@ -1,20 +1,42 @@
 # Modus Ponens and Modus Tollens
 
-Imagine you are watching a weather report. The meteorologist says, if the temperature drops below thirty-two degrees Fahrenheit, then the water in the birdbath will freeze. You step outside, check the thermometer, and see that it is indeed twenty-eight degrees. Without needing to walk over to the birdbath, you know with absolute certainty that it is frozen. This is not a lucky guess. You have just performed a fundamental logical move called Modus Ponens. In our previous lesson, we used truth tables to test the validity of argument forms by checking every possible combination of true and false. Now, we are moving into Natural Deduction, where we construct formal, step-by-step proofs to show how a conclusion follows necessarily from a set of premises.
+In 1895 the journal Mind published a short dialogue by Lewis Carroll called “What the Tortoise Said to Achilles,” about a stubborn reasoner. The Tortoise accepts two premises from geometry, and accepts that if they are true the conclusion must be true, yet still declines to accept the conclusion. Achilles writes the conditional down as a further premise. The Tortoise accepts that too, and demands one more conditional saying that if all of those are true, the conclusion follows. The list of premises grows without end, and the conclusion never arrives. Carroll's puzzle has a precise answer, and it is the starting point of this module: a rule of inference is not another premise.
 
-Modus Ponens is Latin for the way that affirms. It is the most intuitive rule in all of logic. It follows a simple pattern. First, you have a conditional statement, which we express as an if-then sentence. We call the part after the if the antecedent, and the part after the then the consequent. Second, you have a premise that affirms the antecedent is true. If you have both of these pieces, you are logically entitled to conclude that the consequent is true. In our birdbath example, the conditional is if it is below thirty-two degrees, then the water freezes. The affirmation is that it is below thirty-two degrees. By Modus Ponens, we conclude the water is frozen. It is a direct, reliable bridge from premises to a conclusion.
+A premise is a claim put forward as true. A rule of inference is a license to write down a new line once certain lines are already written. The Tortoise kept turning the license into a claim, and a claim, however many times it is added, never moves anything. At some point a reasoner must simply apply the rule. This module builds proofs from such rules. A proof, also called a derivation, is a numbered sequence of lines. Each line is either a premise or follows from earlier lines by a rule, and beside each line we say which rule and which earlier lines it uses. The style of proof is called natural deduction, because its rules mirror ordinary careful reasoning.
 
-However, logic also provides a way to work backward through a conditional statement. This is called Modus Tollens, or the way that denies. Suppose we keep our conditional statement: if it is below thirty-two degrees, then the water freezes. This time, you walk outside and see that the water in the birdbath is not frozen. You immediately know that it cannot be below thirty-two degrees. If it were, the water would have to be frozen. Since it is not, the condition of freezing was never met. Modus Tollens works by taking the consequent and denying it. If the consequent is false, then the antecedent must also be false.
+The first two rules govern the conditional. Recall the names of its parts: the antecedent follows “if,” the consequent follows “then.”
 
-Let us look at a more formal example. Consider a policy argument. If the city council passes the new zoning law, then property taxes will increase. This is our conditional premise. Now, imagine a second premise: the city council has passed the new zoning law. Using Modus Ponens, we can derive the conclusion that property taxes will increase. The logic is ironclad. If the first two statements are true, the conclusion cannot possibly be false. This is the power of Natural Deduction. We are not just checking if an argument is valid; we are building the argument from the ground up, step by logical step.
+Modus ponens, Latin for the mode that affirms: from “if P then Q” and P, write Q. Having the conditional and its antecedent, you may write its consequent.
 
-Now, let us apply Modus Tollens to that same policy example. We still have our conditional: if the city council passes the new zoning law, then property taxes will increase. Suppose we receive news from the finance department that property taxes will not increase. By applying Modus Tollens, we can conclude that the city council did not pass the new zoning law. If they had passed it, taxes would have gone up. Since they did not go up, the law was not passed. It is important to remember that Modus Tollens requires denying the consequent, not the antecedent. If you were to say the council did not pass the law, you could not conclude anything about the taxes. Perhaps they would increase for another reason.
+Modus tollens, Latin for the mode that denies: from “if P then Q” and “not Q,” write “not P.” Having the conditional and the denial of its consequent, you may write the denial of its antecedent.
 
-As you begin to build these proofs, think of Modus Ponens and Modus Tollens as your primary tools for navigating conditional statements. They allow you to move forward to affirm a consequent or backward to deny an antecedent with perfect clarity. These rules are the building blocks for more complex logical structures. While we have focused on simple if-then statements today, real-world arguments often involve multiple options or hypothetical scenarios that require more sophisticated handling. In our next lesson, we will expand our toolkit by examining how to link these conditional statements together and how to handle arguments that present us with multiple possibilities.
+Why may we trust them? Because each is a valid form, as the truth tables of module two can show. For modus ponens, the only row where both “if P then Q” and P are true is the row where P and Q are both true, and there Q is true. For modus tollens, the only row where both “if P then Q” and “not Q” are true is the row where P and Q are both false, and there “not P” is true. A rule earns its place in a proof by being valid, so that true lines can only ever lead to true lines.
+
+Here is a proof using both, built on a real case. In 1868 the House of Representatives impeached President Andrew Johnson, and the Senate held a trial. Let C stand for “Johnson was convicted by the Senate,” R for “Johnson was removed from office,” and S for “Johnson served out the full term.”
+
+Line one, a premise: if C then R. The Constitution provides that a president convicted on impeachment shall be removed from office.
+
+Line two, a premise: if S then not R. Anyone who served out the full term was not removed from office.
+
+Line three, a premise: S. Johnson remained president until the term ended in March 1869.
+
+Line four: not R. This follows by modus ponens from lines two and three, because line three is the antecedent of line two.
+
+Line five: not C. This follows by modus tollens from lines one and four, because line four denies the consequent of line one.
+
+The conclusion matches the record. In May 1868 the votes to convict fell one short of the two-thirds majority the Constitution requires. The proof did not need that fact; it reached the result from the three premises alone, and every line can be checked against its rule.
+
+The usual mistake is to run either rule backward. From “if C then R” and R, it does not follow that C. From “if C then R” and “not C,” it does not follow that “not R.” Both moves are tempting, and both are invalid, because a conditional is false only when its antecedent is true and its consequent false. Knowing that the consequent is true, or that the antecedent is false, leaves the other part open. A milder case makes it plain. If a senator is expelled, the senator leaves the Senate. A senator left the Senate. Was the senator expelled? Not necessarily; senators also resign, retire and lose elections. Module four names these two errors and studies them. For now, remember the direction: modus ponens affirms the antecedent, modus tollens denies the consequent.
+
+Your turn. From these premises, derive the conclusion that the year 2026 is not divisible by four hundred. Line one: if 2026 is divisible by four hundred, then it is divisible by one hundred. Line two: if 2026 is divisible by one hundred, then it is divisible by four. Line three: 2026 is not divisible by four. Which rule gives each new line? Answer before going on.
+
+Line four: 2026 is not divisible by one hundred, by modus tollens from lines two and three. Line five: 2026 is not divisible by four hundred, by modus tollens from lines one and four. The second step works only because line four, which was a conclusion a moment ago, now serves as an earlier line. That chaining is how all longer proofs grow.
+
+You can now state modus ponens and modus tollens, justify each by its truth table, write a numbered proof that cites a rule and lines for every step, and refuse the two backward moves that look like them.
 
 ## Key ideas
-
-- Modus Ponens is a valid inference rule that allows you to conclude the consequent of a conditional statement once you have affirmed the antecedent.
-- Modus Tollens is a valid inference rule that allows you to conclude the negation of the antecedent once you have negated the consequent of a conditional statement.
-- These rules are essential components of Natural Deduction, providing a formal way to derive conclusions step by step without the need for full truth tables.
-- Applying these rules correctly requires identifying the antecedent and the consequent of a conditional statement and ensuring you are affirming or denying them in the correct order.
+- A rule of inference licenses writing a new line from earlier lines, and Carroll's tortoise shows that turning the rule into one more premise never produces the conclusion.
+- A proof is a numbered sequence of lines, each a premise or a line that follows from earlier lines by a named rule.
+- Modus ponens: from if P then Q, and P, write Q.
+- Modus tollens: from if P then Q, and not Q, write not P.
+- Inferring the antecedent from the consequent, or the denial of the consequent from the denial of the antecedent, is invalid.

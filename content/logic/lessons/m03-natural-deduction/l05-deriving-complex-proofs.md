@@ -1,22 +1,42 @@
 # Deriving Complex Proofs
 
-Imagine you are trying to navigate a dense, unfamiliar forest. You have a map, but the path isn't a straight line. Instead, you have to move from landmark to landmark, using your compass to ensure each turn keeps you heading in the right direction. Constructing a complex logical proof is much like that hike. You start with a set of premises, and your goal is to reach a specific conclusion. You cannot simply jump to the end. You must navigate through a series of logical steps, applying specific rules of inference one after another, until the path to the conclusion is clear.
+In 1910, Alfred North Whitehead and Bertrand Russell published the first volume of Principia Mathematica, an attempt to derive mathematics from logic by explicit rules. Several hundred pages in, beside a proposition numbered fifty-four point four three, they remarked, in paraphrase, that once addition had been defined, it would follow that one plus one is two. The full derivation was completed only in the second volume, in 1912. The remark is often quoted as a joke about the book's length, but it carries a real lesson. Every one of those steps was small and checkable. The hard part of a long proof is not any single step; it is knowing which step to take. How do you find a path from premises to a conclusion when many rules apply at every line?
 
-In our previous session, we explored how to use subproofs and temporary assumptions to handle tricky logical structures. Now, we are shifting our focus to the bigger picture. We are going to look at how to combine those individual rules—like Modus Ponens, Modus Tollens, and the various syllogisms we have mastered—into a sustained, multi-step derivation. The challenge in a complex proof is not just knowing the rules, but knowing the order in which to apply them. It is about strategic planning.
+The answer is to work from both ends. Working forward means asking what the premises readily give: a conjunction can be simplified, a conditional whose antecedent you have can be fired by modus ponens. Working backward means starting from the goal and asking what rule could produce it, and what that rule would need. The needs become smaller goals, and you repeat the question until the backward chain meets the forward one. The main connective of the goal tells you where to begin. A goal joined by “and” comes from conjunction, so you need each part separately. A goal of the form “if, then” usually comes from conditional proof, so you assume its antecedent. A goal that appears inside a premise must be freed from that premise by the rule that matches the premise's main connective.
 
-When you look at a complex argument, start by identifying your target. Look at the conclusion and ask yourself what statement needs to be true just before that final step. If your conclusion is a simple statement like "P," you might look for a rule that produces "P" as a result, such as Modus Ponens. That tells you that you need to find a premise that looks like "if Q then P" and a separate premise that is simply "Q." If you do not have "Q" yet, your new sub-goal is to derive it from the other available premises. You are essentially working backward from the conclusion to see what building blocks you need to assemble.
+Here is a proof planned that way, with a made-up shipment. Let P stand for “the shipment left on Monday,” Q for “the shipment was held at customs,” and R for “the shipment arrives by Friday.”
 
-Let us try a concrete example. Suppose we have three premises. The first is: if the company increases production, then profits will rise. The second is: if the market demand remains stable, then the company will increase production. The third premise is simply: the market demand remains stable. Our goal is to prove that profits will rise. We have a clear path here. First, we can apply Modus Ponens to the second and third premises. Since we know the market demand is stable, we can conclude that the company will increase production. Now that we have that new statement, we can use it as a premise for our next step. We combine it with our first premise—the one about production and profits—and apply Modus Ponens again. This leads us directly to our conclusion: profits will rise.
+Line one, a premise: P or Q.
 
-This process of chaining rules together is the heart of formal logic. Sometimes, you might find yourself stuck. You have several rules at your disposal, but none seem to fit perfectly. This is where you should look for ways to simplify your premises. You might use a rule like Disjunctive Syllogism to eliminate one half of an "or" statement, or use Conjunction to combine two separate facts into one. Every time you derive a new line, you are opening up new possibilities for your next move. Do not be afraid to experiment with the rules you have already proven to be valid.
+Line two, a premise: not Q.
 
-Keep in mind that there is rarely only one way to solve a complex proof. Two different people might take different paths to reach the same conclusion, and both could be perfectly logical and correct. The key is that every single step must be justified by a rule. If you find yourself making a jump that isn't supported by a rule, you have strayed from the path. Always check your work by asking if the inference from one line to the next is absolutely necessary. If the truth of the prior lines guarantees the truth of the new line, you are on the right track.
+Line three, a premise: if P, then Q or R. The main connective is the conditional; “Q or R” is its consequent, taken whole.
 
-As you gain experience, these patterns will become second nature. You will begin to see the underlying structure of arguments in everyday speech, recognizing how people link their claims together. You will start to notice when an argument is missing a necessary link, or when a conclusion is supported by a long chain of reasoning. Mastering these derivations is the ultimate exercise in structural thinking. Once you feel comfortable building these proofs, you will be ready to tackle more advanced methods that allow us to test the validity of entire arguments even more efficiently. We will soon move beyond simple derivations to learn how to check the validity of complex arguments by assuming the opposite of what we want to prove.
+The goal is “P and R.”
+
+Step one: read the goal. Its main connective is “and,” so the last line will come by conjunction, and we need P and R each on a line of its own. Two smaller goals.
+
+Step two: find P. P appears in line one as one option of a disjunction, and line two denies the other option. So line four is P, by disjunctive syllogism from lines one and two.
+
+Step three: find R. R appears only inside line three, as part of the consequent. To free a consequent, we need modus ponens, which needs the antecedent, P, and we have it now. So line five is “Q or R,” by modus ponens from lines three and four. That is a disjunction with Q denied by line two, so line six is R, by disjunctive syllogism from lines five and two.
+
+Step four: assemble. Line seven is “P and R,” by conjunction from lines four and six. In words: the shipment left on Monday and arrives by Friday.
+
+Step five: look back at the plan. Line two was used twice, which is allowed; a line may be cited as often as it helps. Line four did double work, giving one half of the goal and letting modus ponens use line three. Finding a line that serves two purposes is often the key to a proof.
+
+The usual mistake is to misread what a premise says, especially its main connective. A student who sees “not Q” on line two and Q inside line three may try modus tollens and write “not P.” That is invalid. Modus tollens needs the denial of the whole consequent, and the consequent of line three is “Q or R,” not Q. Denying Q does not deny “Q or R.” In fact the proof showed that P is true. Before applying any rule, say the premise aloud with its grouping: “if P, then Q or R” is a conditional whose consequent is a disjunction. Rules act on whole lines and whole parts, never on fragments.
+
+There is rarely only one correct proof. Someone else might reach the same goal by a different order of steps. What matters is that each line cites a rule and earlier lines, and that every assumption is discharged by the end. A good proof is one a reader can check line by line without having to trust the writer.
+
+Your turn. From a single premise, “if the bill passes, then taxes rise and services expand,” prove “if the bill passes, then services expand.” Use the backward question: the goal is a conditional, so what should you assume? Answer before going on.
+
+Line one is the premise. Line two: the bill passes, a temporary assumption. Line three: taxes rise and services expand, by modus ponens from lines one and two. Line four: services expand, by simplification from line three. Line five: if the bill passes, then services expand, by conditional proof from lines two to four. The goal's main connective chose the method, the method chose the assumption, and each later line followed from what the line before it needed.
+
+You can now plan a multi-step proof by working backward from the goal's main connective and forward from the premises, assemble it with every rule from this module, and catch a rule applied to a fragment of a line. Module four extends the same planning to conditional and indirect proof for harder goals.
 
 ## Key ideas
-
-- Deriving complex proofs requires working backward from the conclusion to identify the intermediate statements needed to reach it.
-- Each step in a multi-step proof must be a direct application of a valid rule of inference, creating a logical chain from the premises to the conclusion.
-- Strategic planning is essential, as you must often derive new statements that serve as building blocks for later steps in the proof.
-- There can be multiple valid paths to the same conclusion, provided every transition between lines is justified by a formal rule.
+- A long proof is planned by working backward from the goal, asking which rule could produce it and what that rule needs, and forward from what the premises readily give.
+- The main connective of the goal suggests the last step: conjunction for an and statement, conditional proof for an if then statement.
+- To free a statement buried in a premise, use the rule that matches that premise's main connective, such as modus ponens for a conditional.
+- From P or Q, not Q, and if P then Q or R, the line P and R follows in seven lines using disjunctive syllogism twice, modus ponens and conjunction.
+- Modus tollens requires the denial of the whole consequent, so not Q does not license not P from if P then Q or R.

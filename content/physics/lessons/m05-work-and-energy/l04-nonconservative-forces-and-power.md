@@ -1,23 +1,43 @@
 # Nonconservative Forces and Power
 
-Imagine you slide a heavy wooden crate across a rough floor and let it come to a stop. In our last lesson, we saw how mechanical energy stays conserved inside an isolated system when only conservative forces like gravity are at play. Yet that crate does not slide forever, and its kinetic energy vanishes entirely. Where does that energy go? It does not simply vanish from the universe. Instead, friction works behind the scenes to transform organized mechanical motion into random thermal motion at the microscopic level of wood fibers and floorboards.
+In the early 1780s James Watt had a sales problem. His customers ran mills and mines with horses, and they wanted to know how many horses one of his steam engines would replace. Watt settled on a figure for one horse: thirty-three thousand foot-pounds of work per minute, enough to raise thirty-three thousand pounds by one foot in a minute. The horsepower is still used for engines today, and the metric unit of the same quantity, the watt, carries his name. Why did Watt rate engines by work per minute, rather than by work alone? And when a machine's energy seems to vanish, where does it go?
 
-Forces whose work depends on the path taken are known as nonconservative forces, and they can drain mechanical energy from a system. Friction and air resistance are classic examples. When a nonconservative force acts on an object, the total mechanical energy of that object is no longer constant. Instead, the final mechanical energy minus the initial mechanical energy equals the work done by the nonconservative forces. That lost mechanical energy does not disappear; it transforms into an increase in the internal thermal energy of the objects in contact, which connects directly to the first law of thermodynamics.
+Take the second question first. The previous lesson showed that mechanical energy stays constant when only conservative forces do work. Friction and drag are not conservative. Their work depends on the path, and it is negative, because they always act against the motion. So when they act, mechanical energy falls, and the rule becomes this: the change in mechanical energy equals the work done by the nonconservative forces.
 
-To see how this works in practice, suppose you push a ten kilogram box across a horizontal floor over a distance of five meters. The kinetic friction force opposing your push is a constant twenty newtons. How much mechanical energy is converted into heat by friction? The work done by friction equals the friction force multiplied by the distance, which gives twenty newtons times five meters, resulting in one hundred joules. Because friction acts in the direction opposite to the motion, it does negative work, meaning the system loses one hundred joules of mechanical energy to thermal energy.
+The energy that leaves is not destroyed. Rubbing surfaces and churned air grow slightly warmer. Their internal energy, the jiggling of their atoms and molecules, rises by exactly the amount that mechanical energy fell. In the 1840s James Joule showed this directly: falling weights turned paddles in a container of water, and the water warmed by an amount fixed by the work the weights did. Counting every form, energy is conserved, a principle the lessons on thermodynamics take further.
 
-Now, consider a different question about that same movement. How fast did you get the job done? Physics uses the term power to describe the rate at which work is performed or energy is transferred. Power is a scalar quantity, meaning it has a magnitude but no direction, and its sign indicates whether energy is being added to a system or removed from it. Power is measured in watts, where one watt equals one joule of energy transferred per second.
+Here is a worked case with made-up figures. A twenty-five-kilogram child starts from rest at the top of a playground slide two and a half meters high, slides five meters along it, and reaches the bottom at four meters per second.
 
-We can express power in two main ways depending on how the energy transfer unfolds over time. Average power describes the total work done divided by the total time interval required for that work. Instantaneous power describes the limit of that average power as the time interval shrinks toward zero, which is also equal to the force multiplied by the velocity of the object at that exact moment. If you pushed that box across the five meter floor in two seconds, what was your average power output? First, you performed one hundred joules of work to overcome friction. Dividing that work by the time of two seconds yields fifty joules per second, or fifty watts.
+Step one: the mechanical energy at the top, measuring height from the bottom, is all potential: twenty-five times nine point eight times two and a half, about six hundred twelve joules.
 
-Let us walk through another quick example to cement the idea of power. Suppose an electric motor hoists a five hundred kilogram elevator straight upward at a steady speed through a height of ten meters in five seconds. First, we find the weight of the elevator by multiplying its mass of five hundred kilograms by the acceleration due to gravity of nine point eight meters per second squared, giving four thousand nine hundred newtons. The work required to lift it is that force multiplied by the height of ten meters, totaling forty-nine thousand joules.
+Step two: the mechanical energy at the bottom is all kinetic: one half of twenty-five times four squared, which is two hundred joules.
 
-To find the power of the motor, we divide that total work of forty-nine thousand joules by the time of five seconds. Doing the arithmetic gives nine thousand eight hundred watts, or nine point eight kilowatts. As a quick sense check, nine thousand eight hundred watts is roughly equivalent to thirteen horsepower, a reasonable output for a small commercial elevator lifting a heavy load. We could reach the exact same power result by multiplying the upward force of four thousand nine hundred newtons by the steady upward velocity of two meters per second, illustrating how force and velocity combine directly to determine power.
+Step three: friction did the difference, about negative four hundred twelve joules of work. Without friction the child would have arrived at seven meters per second, so friction took two thirds of the energy.
 
-Real systems constantly juggle conservative gravity and nonconservative friction. Recognizing how nonconservative forces bleed energy away as heat, and how power tracks the speed of energy transfer, allows engineers to design efficient machinery and helps us understand why perpetual motion machines are impossible. As we turn our focus next toward the realm of biology, we will see how living organisms harness these exact principles of energy transfer to survive and move.
+Step four: those four hundred twelve joules went into warming the slide and the child's clothes, which is why a slide can feel warm to the touch after a busy afternoon.
+
+Step five: the average friction force follows from the work. Four hundred twelve joules over five meters is about eighty-two newtons.
+
+Now Watt's question. Power is the rate at which work is done, or energy is transferred: the work divided by the time it takes. Its unit, the watt, is one joule per second. Two machines that lift the same load the same height do the same work, but the one that does it in half the time has twice the power. That is what a mill owner cares about: how much work gets done in a day.
+
+Watt's horsepower comes to about seven hundred forty-six watts. A neat way to feel that size: one horsepower can lift about seventy-six kilograms by one meter every second, because seventy-six kilograms weighs about seven hundred forty-five newtons.
+
+Power has a second form that is often more useful. In a short time, a force does work equal to the force times the distance moved along it. Divide both by the time, and the distance over the time becomes the speed. So power is the force times the speed along the force. A vehicle at a steady twenty-five meters per second against four hundred newtons of air drag must deliver four hundred times twenty-five, ten thousand watts, just to hold its speed. And because drag grows roughly with the square of speed, as the lesson on friction and drag found, the power needed grows with the cube. Double the speed and the power to overcome drag rises about eight times.
+
+Here is the usual mistake: confusing power with energy. Power is a rate; energy is an amount. A two-thousand-watt kettle does not contain two thousand watts. It converts two thousand joules every second while it is on. Household bills add to the confusion by selling energy in kilowatt-hours: a kilowatt for an hour, which is one thousand joules per second for three thousand six hundred seconds, three point six million joules. A kilowatt-hour is an amount of energy, and a kilowatt is a rate.
+
+Now a check. The same child climbs back up the slide's two-and-a-half-meter ladder in five seconds. What average power does the climb take against gravity alone? Answer before going on.
+
+The work against gravity is the six hundred twelve joules from step one. Divided by five seconds, that is about one hundred twenty watts, around a sixth of one horsepower.
+
+Watt's choice now makes sense. Any engine, given enough time, can do any amount of work. What sets one engine apart is how fast it can do it.
+
+You can now track mechanical energy lost to friction, say where it went, and compute power both as work over time and as force times speed.
 
 ## Key ideas
-- Nonconservative forces, such as friction and air resistance, remove mechanical energy from a system and convert it into internal thermal energy, linking mechanical loss to the first law of thermodynamics.
-- The change in a system's total mechanical energy equals the work done by all nonconservative forces acting upon it.
-- Power is a scalar quantity that measures the rate of energy transfer, with its sign indicating whether energy is added to or removed from a system.
-- Power can be calculated as average power over a time interval or as instantaneous power by multiplying force by velocity.
+
+- When friction or drag acts, the change in mechanical energy equals the work done by those nonconservative forces, which is negative.
+- Mechanical energy lost to friction becomes internal energy that warms the surfaces, so total energy is still conserved, as Joule's paddle experiments showed.
+- A twenty-five-kilogram child sliding from two and a half meters and arriving at four meters per second has lost about four hundred twelve joules to friction.
+- Power is work divided by time, measured in watts, and one horsepower is about seven hundred forty-six watts.
+- Power also equals force times speed, so overcoming drag that grows with the square of speed takes power that grows with its cube.

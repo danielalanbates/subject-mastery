@@ -18,7 +18,7 @@ Students should then draft a VNA measurement specification for device characteri
 
 Students should also consider noise parameters and source matching noise wise. Minimum noise figure source impedances optimum determining. Students should interpret noise circles sample transistor data wise. Interpretation connects S parameters to receiver design here.
 
-Students should also study stability analysis Rollett criteria S parameters. Students should study stability analysis with S parameters carefully. Careful criteria application prevents amplifier oscillation surprises here.
+Students should also study stability analysis using Rollett criteria with S parameters carefully. Careful criteria application prevents amplifier oscillation surprises here.
 
 Students should then write a scattering parameters evaluation essay. The essay must weigh wave normalization rigor against fixture practicality costs honestly. Students conclude with a defended measurement protocol. Protocols complete S parameter training usefully here.
 

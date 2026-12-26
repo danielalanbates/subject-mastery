@@ -27,6 +27,9 @@ Students should write beauty argument essays objective subjective transcendental
 Students should prepare beauty seminar presentations cases nature art music mathematics harmonies evidences. Presentations wasted beauties standards transcendental arguments audiences. Argument beauty advanced level is beauty presentation seminars practice. Cases delight audiences. Arguments persuade aesthetically.
  Aesthetically persuade audiences seminar presentations beauty cases students deliver.
 
+Students should conclude beauty seminars art worship nature appreciations God evidences reverently. Reverent appreciations beauties students cultivate theologically. Argument beauty advanced level is reverent aesthetic conclusions writing. Beauties worshipfully received. Standards gratefully acknowledged.
+
+
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.
 - Wasted beauty unobserved flowers wilderness stars mind independent aesthetic values useless evidences argue.

@@ -27,6 +27,9 @@ Students should evaluate narrative truth claims fictions histories testimonies t
 Students should practice storytelling apologetics seminars testimonies grand narratives conversions transformations. Storytelling exercises lives plots God workings narratives. Narrative apologetics advanced level is storytelling practice seminars. Stories told personally. Hearers refigure identities.
  Personally told stories hearers identities refigure narratives seminars practice.
 
+Students should conclude narrative seminars testimonies grand story preaching identities transformed hope. Hopeful story conclusions students tell plots God redeeming. Narrative apologetics advanced level is hopeful narrative conclusions writing. Stories redeem identities. Plots resolve grace eschatologically.
+
+
 ## Key ideas
 - MacIntyre narrative unity lives quests goods traditions practices virtues intelligible action stories unify.
 - Ricoeur mimesis emplotment discordant concordance narrative identities selves temporality refigure configure.

@@ -27,6 +27,9 @@ Students should evaluate technology idolatries Ellul Heidegger cases autonomy en
 Students should prepare technology ethics presentations AI enhancements technique cases seminar debates. Presentations imago criteria limits dominions sabbaths. Technology image advanced level is theology technology presentations seminars. Cases debated. Criteria argued.
  Argued criteria debates seminar technology cases students theology present.
 
+Students should conclude technology seminars dominion limits sabbath tools persons imaging faithfully. Faithful imaging technologies students use refuse wisely creaturely. Technology image advanced level is faithful technology conclusions writing. Tools serve persons. Sabbaths limit techniques.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

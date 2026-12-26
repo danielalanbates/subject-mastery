@@ -1,1432 +1,1700 @@
 {
-  "lessons": {
-    "literature/m01-foundations-of-literary-analysis/l01-defining-literature-and-literary-merit": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 850
-    },
-    "literature/m01-foundations-of-literary-analysis/l02-mechanics-of-genre": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 855
-    },
-    "literature/m01-foundations-of-literary-analysis/l03-voice-and-narrative-perspective": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 13,
-      "words": 732
-    },
-    "literature/m01-foundations-of-literary-analysis/l04-art-of-close-reading": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 774
-    },
-    "literature/m01-foundations-of-literary-analysis/l05-form-and-structure-in-text": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 12,
-      "words": 799
-    },
-    "literature/m02-epic-tradition/l01-oral-tradition-and-mnemonic-verse": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 52,
-      "words": 859
-    },
-    "literature/m02-epic-tradition/l02-heroic-code-in-homer": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 121,
-      "words": 769
-    },
-    "literature/m02-epic-tradition/l03-divine-intervention-and-human-agency": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 62,
-      "words": 887
-    },
-    "literature/m02-epic-tradition/l04-journey-and-homecoming-in-odyssey": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 41,
-      "words": 817
-    },
-    "literature/m02-epic-tradition/l05-epic-similes-and-formal-epithets": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 57,
-      "words": 819
-    },
-    "literature/m03-greek-drama-and-performance/l01-origins-of-the-athenian-theater": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 39,
-      "words": 845
-    },
-    "literature/m03-greek-drama-and-performance/l02-sophocles-and-the-tragic-flaw": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 84,
-      "words": 913
-    },
-    "literature/m03-greek-drama-and-performance/l03-dramatic-irony-and-the-chorus": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 56,
-      "words": 808
-    },
-    "literature/m03-greek-drama-and-performance/l04-aristophanes-and-old-comedy": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 41,
-      "words": 850
-    },
-    "literature/m03-greek-drama-and-performance/l05-aristotles-poetics-and-catharsis": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 83,
-      "words": 842
-    },
-    "literature/m04-classical-and-medieval-masterworks/l01-virgil-and-the-roman-epic": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 111,
-      "words": 837
-    },
-    "literature/m04-classical-and-medieval-masterworks/l02-allegory-in-the-middle-ages": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 130,
-      "words": 835
-    },
-    "literature/m04-classical-and-medieval-masterworks/l03-dantes-inferno-and-symbolic-retribution": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 224,
-      "words": 789
-    },
-    "literature/m04-classical-and-medieval-masterworks/l04-purgatory-and-paradise-in-outline": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 125,
-      "words": 811
-    },
-    "literature/m04-classical-and-medieval-masterworks/l05-vernacular-literature-and-national-identity": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 91,
-      "words": 951
-    },
-    "literature/m05-renaissance-drama-and-shakespeare/l01-elizabethan-and-jacobean-stage": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 1,
-      "review_verdict": "pass",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 9,
-      "words": 735
-    },
-    "literature/m05-renaissance-drama-and-shakespeare/l02-shakespeares-verse-and-prose": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 9,
-      "words": 777
-    },
-    "literature/m05-renaissance-drama-and-shakespeare/l03-character-interiority-in-hamlet": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 793
-    },
-    "literature/m05-renaissance-drama-and-shakespeare/l04-tragic-structure-and-fatal-flaws": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 826
-    },
-    "literature/m05-renaissance-drama-and-shakespeare/l05-power-and-politics-in-history": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 9,
-      "words": 736
-    },
-    "literature/m06-rise-of-the-novel/l01-cervantes-and-the-first-novel": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 12,
-      "words": 817
-    },
-    "literature/m06-rise-of-the-novel/l02-picaresque-narrative-and-social-satire": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 11,
-      "words": 824
-    },
-    "literature/m06-rise-of-the-novel/l03-defoe-and-the-birth-of-realism": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 83,
-      "words": 923
-    },
-    "literature/m06-rise-of-the-novel/l04-epistolary-novels-and-private-lives": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 112,
-      "words": 878
-    },
-    "literature/m06-rise-of-the-novel/l05-rise-of-the-middle-class": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 133,
-      "words": 731
-    },
-    "literature/m07-romanticism-and-the-self/l01-romantic-revolt-against-reason": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 92,
-      "words": 897
-    },
-    "literature/m07-romanticism-and-the-self/l02-wordsworth-and-the-language-of-nature": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 82,
-      "words": 819
-    },
-    "literature/m07-romanticism-and-the-self/l03-keats-and-negative-capability": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 112,
-      "words": 883
-    },
-    "literature/m07-romanticism-and-the-self/l04-mary-shelley-and-the-gothic-sublime": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 88,
-      "words": 781
-    },
-    "literature/m07-romanticism-and-the-self/l05-lyric-i-and-subjectivity": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 87,
-      "words": 874
-    },
-    "literature/m08-nineteenth-century-social-novel/l01-jane-austen-and-irony": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 54,
-      "words": 829
-    },
-    "literature/m08-nineteenth-century-social-novel/l02-dickens-and-urban-industrialism": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 37,
-      "words": 814
-    },
-    "literature/m08-nineteenth-century-social-novel/l03-tolstoy-and-the-panoramic-novel": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 64,
-      "words": 887
-    },
-    "literature/m08-nineteenth-century-social-novel/l04-realism-and-naturalism-in-fiction": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 67,
-      "words": 834
-    },
-    "literature/m08-nineteenth-century-social-novel/l05-serial-publication-and-victorian-readers": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 218,
-      "words": 828
-    },
-    "literature/m09-modernism-and-the-fragmented-mind/l01-break-with-victorian-tradition": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 806
-    },
-    "literature/m09-modernism-and-the-fragmented-mind/l02-woolf-and-stream-of-consciousness": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 187,
-      "words": 769
-    },
-    "literature/m09-modernism-and-the-fragmented-mind/l03-james-joyce-and-mythic-parallel": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 9,
-      "words": 741
-    },
-    "literature/m09-modernism-and-the-fragmented-mind/l04-epiphanies-and-momentary-truths": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 731
-    },
-    "literature/m09-modernism-and-the-fragmented-mind/l05-fragmentation-and-allusion-in-poetry": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 817
-    },
-    "literature/m10-twentieth-century-world-literature/l01-postcolonial-voices-and-resistance": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 10,
-      "words": 706
-    },
-    "literature/m10-twentieth-century-world-literature/l02-magic-realism-in-latin-america": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 731
-    },
-    "literature/m10-twentieth-century-world-literature/l03-achebe-and-the-african-novel": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 784
-    },
-    "literature/m10-twentieth-century-world-literature/l04-diaspora-and-hybrid-identities": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 746
-    },
-    "literature/m10-twentieth-century-world-literature/l05-global-modernity-and-local-tradition": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 729
-    },
-    "literature/m11-poetry-across-the-ages/l01-evolution-of-the-sonnet": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 706
-    },
-    "literature/m11-poetry-across-the-ages/l02-meter-and-rhythmic-patterns": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 757
-    },
-    "literature/m11-poetry-across-the-ages/l03-imagery-and-metaphor-in-verse": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 20,
-      "words": 794
-    },
-    "literature/m11-poetry-across-the-ages/l04-rise-of-free-verse": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 825
-    },
-    "literature/m11-poetry-across-the-ages/l05-sound-and-sense-in-poetry": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 778
-    },
-    "literature/m12-capstone-in-literary-theory/l01-how-literary-works-mean": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 7,
-      "words": 765
-    },
-    "literature/m12-capstone-in-literary-theory/l02-comparative-literature-methodologies": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 10,
-      "words": 731
-    },
-    "literature/m12-capstone-in-literary-theory/l03-role-of-the-canon": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash",
-        "gemini:gemini-3.5-flash-lite",
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 19,
-      "words": 875
-    },
-    "literature/m12-capstone-in-literary-theory/l04-intertextuality-and-influence": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 756
-    },
-    "literature/m12-capstone-in-literary-theory/l05-synthesizing-literary-analysis": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 779
-    },
-    "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l01-deconstruction-and-the-linguistic-turn": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 858
-    },
-    "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l02-psychoanalytic-criticism-beyond-freud": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 837
-    },
-    "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l03-marxist-criticism-and-ideological-form": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 823
-    },
-    "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l04-new-historicism-and-cultural-poetics": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 887
-    },
-    "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l05-queer-theory-and-heteronormative-subversion": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 887
-    },
-    "literature/m81-upper-division/m02-old-and-middle-english-literature/l01-germanic-alliterative-meter-in-beowulf": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 914
-    },
-    "literature/m81-upper-division/m02-old-and-middle-english-literature/l02-elegiac-voice-in-old-english": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 898
-    },
-    "literature/m81-upper-division/m02-old-and-middle-english-literature/l03-chaucer-and-middle-english-poetics": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 810
-    },
-    "literature/m81-upper-division/m02-old-and-middle-english-literature/l04-gawain-poet-and-chivalric-romance": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 852
-    },
-    "literature/m81-upper-division/m02-old-and-middle-english-literature/l05-medieval-mysticism-and-female-selfhood": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 857
-    },
-    "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l01-neoclassical-closed-heroic-couplet": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 857
-    },
-    "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l02-mock-epic-and-eighteenth-century-parody": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 832
-    },
-    "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l03-swiftian-satire-and-the-unreliable-persona": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 815
-    },
-    "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l04-rise-of-the-periodical-essay": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 876
-    },
-    "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l05-samuel-johnson-and-shakespearean-commentary": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 868
-    },
-    "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l01-transcendentalist-poetics-and-philosophy": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 866
-    },
-    "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l02-american-romance-and-moral-ambiguity": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 853
-    },
-    "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l03-slave-narratives-and-rhetorical-sovereignty": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 876
-    },
-    "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l04-whitman-and-the-democratic-free-verse": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 904
-    },
-    "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l05-dickinson-and-the-syntax-of-ellipsis": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 827
-    },
-    "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l01-metafiction-and-self-conscious-narration": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 813
-    },
-    "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l02-historiographic-metafiction-and-reimagined": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 822
-    },
-    "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l03-postmodern-paranoia-and-information-systems": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 804
-    },
-    "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l04-borges-and-the-ontological-labyrinth": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 840
-    },
-    "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l05-pastiche-and-the-postmodern-simulacrum": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 851
-    },
-    "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l01-descriptive-bibliography-and-the-hand-press": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 830
-    },
-    "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l02-copy-text-theory-and-editorial-intention": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 882
-    },
-    "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l03-social-text-criticism-and-material-culture": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 809
-    },
-    "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l04-genetic-criticism-and-the-avant-texte": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 809
-    },
-    "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l05-digital-scholarly-editions-and-variorum": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 863
-    }
+ "lessons": {
+  "literature/m01-foundations-of-literary-analysis/l01-defining-literature-and-literary-merit": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 850
   },
-  "outline": {
-    "date": "2026-12-10",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3-flash-preview",
-    "raw": "outline-raw-literature-20261210-074846.json"
+  "literature/m01-foundations-of-literary-analysis/l02-mechanics-of-genre": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 855
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.8-flash"
+  "literature/m01-foundations-of-literary-analysis/l03-voice-and-narrative-perspective": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 13,
+   "words": 732
   },
-  "outline_masters": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+  "literature/m01-foundations-of-literary-analysis/l04-art-of-close-reading": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 774
+  },
+  "literature/m01-foundations-of-literary-analysis/l05-form-and-structure-in-text": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 12,
+   "words": 799
+  },
+  "literature/m02-epic-tradition/l01-oral-tradition-and-mnemonic-verse": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 52,
+   "words": 859
+  },
+  "literature/m02-epic-tradition/l02-heroic-code-in-homer": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 121,
+   "words": 769
+  },
+  "literature/m02-epic-tradition/l03-divine-intervention-and-human-agency": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 62,
+   "words": 887
+  },
+  "literature/m02-epic-tradition/l04-journey-and-homecoming-in-odyssey": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 41,
+   "words": 817
+  },
+  "literature/m02-epic-tradition/l05-epic-similes-and-formal-epithets": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 57,
+   "words": 819
+  },
+  "literature/m03-greek-drama-and-performance/l01-origins-of-the-athenian-theater": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 39,
+   "words": 845
+  },
+  "literature/m03-greek-drama-and-performance/l02-sophocles-and-the-tragic-flaw": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 84,
+   "words": 913
+  },
+  "literature/m03-greek-drama-and-performance/l03-dramatic-irony-and-the-chorus": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 56,
+   "words": 808
+  },
+  "literature/m03-greek-drama-and-performance/l04-aristophanes-and-old-comedy": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 41,
+   "words": 850
+  },
+  "literature/m03-greek-drama-and-performance/l05-aristotles-poetics-and-catharsis": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 83,
+   "words": 842
+  },
+  "literature/m04-classical-and-medieval-masterworks/l01-virgil-and-the-roman-epic": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 111,
+   "words": 837
+  },
+  "literature/m04-classical-and-medieval-masterworks/l02-allegory-in-the-middle-ages": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 130,
+   "words": 835
+  },
+  "literature/m04-classical-and-medieval-masterworks/l03-dantes-inferno-and-symbolic-retribution": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 224,
+   "words": 789
+  },
+  "literature/m04-classical-and-medieval-masterworks/l04-purgatory-and-paradise-in-outline": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 125,
+   "words": 811
+  },
+  "literature/m04-classical-and-medieval-masterworks/l05-vernacular-literature-and-national-identity": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 91,
+   "words": 951
+  },
+  "literature/m05-renaissance-drama-and-shakespeare/l01-elizabethan-and-jacobean-stage": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 1,
+   "review_verdict": "pass",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 9,
+   "words": 735
+  },
+  "literature/m05-renaissance-drama-and-shakespeare/l02-shakespeares-verse-and-prose": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 9,
+   "words": 777
+  },
+  "literature/m05-renaissance-drama-and-shakespeare/l03-character-interiority-in-hamlet": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 793
+  },
+  "literature/m05-renaissance-drama-and-shakespeare/l04-tragic-structure-and-fatal-flaws": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 826
+  },
+  "literature/m05-renaissance-drama-and-shakespeare/l05-power-and-politics-in-history": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 9,
+   "words": 736
+  },
+  "literature/m06-rise-of-the-novel/l01-cervantes-and-the-first-novel": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 12,
+   "words": 817
+  },
+  "literature/m06-rise-of-the-novel/l02-picaresque-narrative-and-social-satire": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 11,
+   "words": 824
+  },
+  "literature/m06-rise-of-the-novel/l03-defoe-and-the-birth-of-realism": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 83,
+   "words": 923
+  },
+  "literature/m06-rise-of-the-novel/l04-epistolary-novels-and-private-lives": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 112,
+   "words": 878
+  },
+  "literature/m06-rise-of-the-novel/l05-rise-of-the-middle-class": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 133,
+   "words": 731
+  },
+  "literature/m07-romanticism-and-the-self/l01-romantic-revolt-against-reason": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 92,
+   "words": 897
+  },
+  "literature/m07-romanticism-and-the-self/l02-wordsworth-and-the-language-of-nature": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 82,
+   "words": 819
+  },
+  "literature/m07-romanticism-and-the-self/l03-keats-and-negative-capability": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 112,
+   "words": 883
+  },
+  "literature/m07-romanticism-and-the-self/l04-mary-shelley-and-the-gothic-sublime": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 88,
+   "words": 781
+  },
+  "literature/m07-romanticism-and-the-self/l05-lyric-i-and-subjectivity": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 87,
+   "words": 874
+  },
+  "literature/m08-nineteenth-century-social-novel/l01-jane-austen-and-irony": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 54,
+   "words": 829
+  },
+  "literature/m08-nineteenth-century-social-novel/l02-dickens-and-urban-industrialism": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 37,
+   "words": 814
+  },
+  "literature/m08-nineteenth-century-social-novel/l03-tolstoy-and-the-panoramic-novel": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 64,
+   "words": 887
+  },
+  "literature/m08-nineteenth-century-social-novel/l04-realism-and-naturalism-in-fiction": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 67,
+   "words": 834
+  },
+  "literature/m08-nineteenth-century-social-novel/l05-serial-publication-and-victorian-readers": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 218,
+   "words": 828
+  },
+  "literature/m09-modernism-and-the-fragmented-mind/l01-break-with-victorian-tradition": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 806
+  },
+  "literature/m09-modernism-and-the-fragmented-mind/l02-woolf-and-stream-of-consciousness": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 187,
+   "words": 769
+  },
+  "literature/m09-modernism-and-the-fragmented-mind/l03-james-joyce-and-mythic-parallel": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 9,
+   "words": 741
+  },
+  "literature/m09-modernism-and-the-fragmented-mind/l04-epiphanies-and-momentary-truths": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 731
+  },
+  "literature/m09-modernism-and-the-fragmented-mind/l05-fragmentation-and-allusion-in-poetry": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 817
+  },
+  "literature/m10-twentieth-century-world-literature/l01-postcolonial-voices-and-resistance": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 10,
+   "words": 706
+  },
+  "literature/m10-twentieth-century-world-literature/l02-magic-realism-in-latin-america": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 731
+  },
+  "literature/m10-twentieth-century-world-literature/l03-achebe-and-the-african-novel": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 784
+  },
+  "literature/m10-twentieth-century-world-literature/l04-diaspora-and-hybrid-identities": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 746
+  },
+  "literature/m10-twentieth-century-world-literature/l05-global-modernity-and-local-tradition": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 729
+  },
+  "literature/m11-poetry-across-the-ages/l01-evolution-of-the-sonnet": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 706
+  },
+  "literature/m11-poetry-across-the-ages/l02-meter-and-rhythmic-patterns": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 757
+  },
+  "literature/m11-poetry-across-the-ages/l03-imagery-and-metaphor-in-verse": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 20,
+   "words": 794
+  },
+  "literature/m11-poetry-across-the-ages/l04-rise-of-free-verse": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 825
+  },
+  "literature/m11-poetry-across-the-ages/l05-sound-and-sense-in-poetry": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 778
+  },
+  "literature/m12-capstone-in-literary-theory/l01-how-literary-works-mean": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 7,
+   "words": 765
+  },
+  "literature/m12-capstone-in-literary-theory/l02-comparative-literature-methodologies": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 10,
+   "words": 731
+  },
+  "literature/m12-capstone-in-literary-theory/l03-role-of-the-canon": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash",
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 19,
+   "words": 875
+  },
+  "literature/m12-capstone-in-literary-theory/l04-intertextuality-and-influence": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 756
+  },
+  "literature/m12-capstone-in-literary-theory/l05-synthesizing-literary-analysis": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 779
+  },
+  "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l01-deconstruction-and-the-linguistic-turn": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 858
+  },
+  "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l02-psychoanalytic-criticism-beyond-freud": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 837
+  },
+  "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l03-marxist-criticism-and-ideological-form": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 823
+  },
+  "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l04-new-historicism-and-cultural-poetics": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 887
+  },
+  "literature/m81-upper-division/m01-advanced-critical-and-cultural-theory/l05-queer-theory-and-heteronormative-subversion": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 887
+  },
+  "literature/m81-upper-division/m02-old-and-middle-english-literature/l01-germanic-alliterative-meter-in-beowulf": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 914
+  },
+  "literature/m81-upper-division/m02-old-and-middle-english-literature/l02-elegiac-voice-in-old-english": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 898
+  },
+  "literature/m81-upper-division/m02-old-and-middle-english-literature/l03-chaucer-and-middle-english-poetics": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 810
+  },
+  "literature/m81-upper-division/m02-old-and-middle-english-literature/l04-gawain-poet-and-chivalric-romance": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 852
+  },
+  "literature/m81-upper-division/m02-old-and-middle-english-literature/l05-medieval-mysticism-and-female-selfhood": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 857
+  },
+  "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l01-neoclassical-closed-heroic-couplet": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 857
+  },
+  "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l02-mock-epic-and-eighteenth-century-parody": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 832
+  },
+  "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l03-swiftian-satire-and-the-unreliable-persona": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 6,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 6 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 815
+  },
+  "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l04-rise-of-the-periodical-essay": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 876
+  },
+  "literature/m81-upper-division/m03-enlightenment-poetics-and-augustan-satire/l05-samuel-johnson-and-shakespearean-commentary": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 868
+  },
+  "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l01-transcendentalist-poetics-and-philosophy": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 866
+  },
+  "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l02-american-romance-and-moral-ambiguity": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 853
+  },
+  "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l03-slave-narratives-and-rhetorical-sovereignty": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 876
+  },
+  "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l04-whitman-and-the-democratic-free-verse": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 904
+  },
+  "literature/m81-upper-division/m04-nineteenth-century-american-renaissance/l05-dickinson-and-the-syntax-of-ellipsis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 7,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 7 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 827
+  },
+  "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l01-metafiction-and-self-conscious-narration": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 813
+  },
+  "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l02-historiographic-metafiction-and-reimagined": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 7,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 7 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 822
+  },
+  "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l03-postmodern-paranoia-and-information-systems": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 13,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 13 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 804
+  },
+  "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l04-borges-and-the-ontological-labyrinth": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 840
+  },
+  "literature/m81-upper-division/m05-postmodernism-and-metafictional-poetics/l05-pastiche-and-the-postmodern-simulacrum": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 8,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 8 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 851
+  },
+  "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l01-descriptive-bibliography-and-the-hand-press": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 830
+  },
+  "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l02-copy-text-theory-and-editorial-intention": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 7,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 7 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 882
+  },
+  "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l03-social-text-criticism-and-material-culture": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 7,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 7 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 809
+  },
+  "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l04-genetic-criticism-and-the-avant-texte": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 809
+  },
+  "literature/m81-upper-division/m06-textual-bibliography-and-editorial-method/l05-digital-scholarly-editions-and-variorum": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 6,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 6 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 863
   }
+ },
+ "outline": {
+  "date": "2026-12-10",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3-flash-preview",
+  "raw": "outline-raw-literature-20261210-074846.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.8-flash"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+ }
 }

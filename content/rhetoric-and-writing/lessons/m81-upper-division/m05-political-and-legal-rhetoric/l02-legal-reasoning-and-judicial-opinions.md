@@ -15,6 +15,9 @@ Statutory interpretation debates illustrate reasoning mode conflicts students sh
 Rhetorical style opinions persuasion publics students also analyze. Plain language movements judgments citizens read complaint clarity courts legitimacy access. Literary judges stylists opinions anthologized rhetorical craft precedential authority enhances prose memorable formulations. Media summaries holdings distortions public legal understanding misunderstandings corrigible accurate reporting. Students writing judicial opinion analyses should quote holdings reasoning precisely separate journalism simplifications. Legal reasoning judicial opinions advanced level is precedent persuasion public legitimacy systems. Students mapping warrants authorities genres read law decisions rhetoric audiences layered. Holdings bind. Reasoning persuades futures.
 
 
+Students writing objective legal memoranda versus persuasive briefs should distinguish genres functions. Objective memos neutral prediction analysis clients courts internal decision makers need unvarnished risk assessments, advocacy briefs partisan framing judges persuade standards allow. Confusing genres ethical professional failures practitioners warn novices. Advanced legal writers code switch genres deliberately audiences purposes. Legal reasoning judicial opinions advanced level integrates objective advocacy rhetorical competence legal systems require practitioners both modes fluently.
+
+
 ## Key ideas
 - Legal reasoning applies precedent statutes constitutions analogies policies authorities hierarchy.
 - Holdings binding dicta persuasive distinctions precedential weight jurisdictions govern future cases.

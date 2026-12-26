@@ -15,6 +15,9 @@ Comparative policy rhetorics across political systems students should contrast. 
 Evidence movements in policy fields deserve critical attention students. Evidence based policy movements randomized trials cost benefit standards hierarchies knowledge what counts proof decisions justify. Advocacy think tanks partisan experts bridging research politics credibility markets. Students should audit evidence claims methods funding interests policy entrepreneurs promote. Policy learning feedback failures programs evaluations rhetorics successes failures narratives budgets follow. Public policy rhetoric advanced level is institutionalized problem solution persuasion evidence values power systems. Students mapping lifecycles venues coalitions criteria analyze governance arguments complete. Problems frame agendas. Coalitions carry frames. Institutions decide survival.
 
 
+Students presenting policy analyses should include venue maps coalition positions decision rules timelines appendices readers verify framing claims evidence. Policy rhetoric scholarship rewards process tracing interviews documents sequence reconstruction methods over single speech commentary alone. Professional policy advocates learn framing testing audiences messages venues fit before campaigns launch expensive persuasion. Advanced study integrates political science rhetorical criticism methods analysts practitioners share vocabularies problems solutions power. Framing choices made consciously improve democratic deliberation quality citizens deserve analysts supply tools.
+
+
 ## Key ideas
 - Public policy problems constructed definitions causal stories venues windows agenda processes.
 - Kingdon streams coupling problems solutions politics opens policy windows agendas set.

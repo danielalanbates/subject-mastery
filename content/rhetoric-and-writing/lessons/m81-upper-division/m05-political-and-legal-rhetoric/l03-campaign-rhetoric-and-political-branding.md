@@ -15,6 +15,9 @@ Digital campaigning transformed branding logistics students should analyze curre
 Comparative electoral systems brand strategies vary students note. Party centered parliamentary systems leaders brands parties fused manifestos coalitions, candidate centered presidential personal brands primaries insurgencies. Proportional multiparty niche brands segments fragmented systems, majoritarian two party broad tent brands median voters target. Authoritarian elections acclamatory rituals opposition managed performances persuasion coercion blends. Students should contextualize campaign analyses electoral rules media systems countries. Branding strategies institutions shape. Campaign rhetoric political branding advanced level is comparative electoral persuasion systems. Students mapping brands segments institutions analyze votes choices machinery.
 
 
+Students analyzing campaign finance rhetoric should follow money messages jointly. Donor appeals policy audiences simultaneously loyalty signaling, super PAC independent expenditures attack frames candidates disclaim deniability structures. Disclosure loopholes dark money channels democratic accountability debates reforms propose. Campaign rhetoric political branding advanced level is financed persuasion systems voters media regulators evaluate jointly. Money amplifies messages. Branding organizes amplification.
+
+
 ## Key ideas
 - Campaign rhetoric builds candidate brands narratives logos slogans issue ownership voter heuristics use.
 - Message discipline consistency channels repetitions brand recognition attacks opponents frames define.

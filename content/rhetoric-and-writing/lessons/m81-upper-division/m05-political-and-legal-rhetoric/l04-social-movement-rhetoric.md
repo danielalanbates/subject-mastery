@@ -15,6 +15,9 @@ Movement memory rhetorics after peaks students should study legacies. Anniversar
 Success measurement movements contested students evaluate carefully. Policy victories attributed movements structural conditions elites allies conjunctures scholars debate causal claims. Cultural shifts language norms representations movements influence agendas media vocabularies survey trends track. Agenda setting alone successes participants define values lives changed subjective outcomes matter. Students should report movement claims outcomes evidence multi criteria rather than victories defeats binary press releases. Social movement rhetoric advanced level is collective persuasion evaluated systems frames tactics responses memories. Diagnose frame. Inventory tactics. Trace responses legacies.
 
 
+Students documenting movements should archive rhetorical materials responsibly primary sources future scholars need. Movement ephemera speeches posters posts participants memories disappear without preservation efforts archivists activists undertake. Oral histories interviews leaders rank file participants counter narratives correct leader centric histories movements tell themselves. Social movement rhetoric advanced level is living history production students participate ethically. Document movements while making them.
+
+
 ## Key ideas
 - Social movement frames diagnose problems prognose solutions motivate participation collective identities.
 - Injustice moral shocks emotions recruit supporters audiences movements manage rhetorically.

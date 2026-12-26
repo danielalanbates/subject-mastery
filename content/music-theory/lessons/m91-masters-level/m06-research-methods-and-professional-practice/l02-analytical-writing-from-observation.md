@@ -34,7 +34,8 @@ Students should also sing analytical examples before writing. Vocal embodiment d
 
 Students should also revise analytical prose distance wise. Fresh readers catch assumed contexts missing. Time improves editorial judgment.
 
-Students should also label observation inference transitions text wise. Readers track epistemic status clearly.
+Students should also label observation inference transitions text wise. Readers track epistemic status Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.

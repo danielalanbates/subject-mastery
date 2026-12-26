@@ -24,6 +24,9 @@ Johannine chronology passovers students count four Passovers Jesus ministry year
 Students should exegete John one fourteen Word flesh dwelt glory tabernacled theological prologue author designs. Prologue hymns logos creations incarnation witnesses Baptist testimonies. Johannine question advanced level is prologue theology authorship. Logos eternally. Flesh incarnates glory visibly.
 
 
+Students should compare temple cleansing placements Johannine Synoptic chronological theologies literary designs scenes. Cleansing early late ministry locations explanations harmonizers. Johannine question advanced level is cleansing placement debates. Temples cleansed twice maybe. Authors rearrange theologically scholars propose.
+
+
 ## Key ideas
 - Johannine question Fourth Gospel authorship beloved disciple eyewitness apostle elder identities traditions debate.
 - Synoptic differences temple cleansing chronology passovers discourses signs sayings Fourth Gospel presents.

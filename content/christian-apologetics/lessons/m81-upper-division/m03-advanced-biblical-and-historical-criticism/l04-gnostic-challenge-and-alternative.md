@@ -24,6 +24,9 @@ Sophia fall narratives students trace aeon passions errors matter creations savi
 Students should compare Gospel Thomas sayings Synoptics overlaps secrets kingdom sayings documents align. Thomas parallels kingdom mustard seeds foxes homeless saying traditions. Gnostic challenge advanced level is Thomas Synoptic parallels dating. Sayings overlap. Secrets add interpretations Gnostic.
 
 
+Students should summarize Marcion biography Pontus teacher synod expulsions communities scriptures fortunes Marcionite churches centuries persist. Marcionite missionaries churches letters fathers attestations. Gnostic challenge advanced level is Marcionite movement histories. Marcion teaches dualism. Churches persist centuries.
+
+
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.
 - Valentinian aeons Sophia pleroma salvation classes spiritual psychics hylics material escapes systems.

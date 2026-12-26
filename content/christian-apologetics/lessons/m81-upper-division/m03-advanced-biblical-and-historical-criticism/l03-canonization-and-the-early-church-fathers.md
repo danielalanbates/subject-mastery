@@ -24,6 +24,9 @@ Muratorian fragment readings students translate canon lists apostolic churches b
 Students should chart Eusebius canon categories books acknowledged disputed rejected term projects lists compare. Categories homologoumena antilegomena spurious heretical writings Eusebius classifications. Canonization advanced level is categorized canon testimonies. Categories sort books. Fathers recognize degrees acceptance.
 
 
+Students should trace deuterocanonical books Tobit Judith Maccabees Greek collections canon disputes traditions. Alexandrian Septuagint inclusions Jerome Hebrew boundaries Trent closures. Canonization advanced level is deuterocanon histories disputes. Greek books circulate. Canons diverge traditions.
+
+
 ## Key ideas
 - Canonization Muratorian Athanasius lists fathers testimonies Scripture collections churches recognize books history.
 - Old Testament tripartite Torah Prophets Writings Josephus twenty four Septuagint deuterocanonical disputes.

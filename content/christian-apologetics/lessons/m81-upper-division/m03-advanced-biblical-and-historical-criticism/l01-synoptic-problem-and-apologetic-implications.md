@@ -26,6 +26,9 @@ Matthew Luke special materials students survey M L traditions sources independen
 Students should chart synopsis columns agreements term projects assignments Parallel columns evidence sources models argue visibly. Charts Mark Matthew Luke pericopes orders statistics compile. Synoptic problem advanced level is visible source arguments. Columns align. Models test phenomena.
 
 
+Students should assess multiple attestation counts source dependencies Q Mark independent strata Gospel sayings deeds. Attestation models source hypotheses historical Jesus criteria applications depend. Synoptic problem advanced level is attestation source audits. Counts qualify. Sources condition criteria.
+
+
 ## Key ideas
 - Synoptic problem Matthew Mark Luke agreements triple double single traditions source relationships pose.
 - Two source Farrer Griesbach hypotheses order agreements editorial fatigue phenomena test sources models.

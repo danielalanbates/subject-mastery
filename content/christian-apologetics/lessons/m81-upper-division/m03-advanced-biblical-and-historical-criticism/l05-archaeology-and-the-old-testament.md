@@ -24,6 +24,9 @@ Samaria ostraca Israel administration students read receipts wine oil palace del
 Students should date Tel Dan Stele palaeography Aramaic king claims House David scholarly debates. Stele fragments author Hazael kingships David dynasty readings. Archaeology Old Testament advanced level is Tel Dan inscription debates. Fragments name kings. Dynasties read disputed letters.
 
 
+Students should survey highland settlement patterns Iron Age villages Israel emergence archaeologies interpretations. Highland surveys farmsteads collared jars four room houses population growth. Archaeology Old Testament advanced level is Israel emergence settlement debates. Villages multiply highlands. Peoples emerge materially.
+
+
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.
 - Tel Dan Stele House David Ketef Hinnom blessings Mesha Moab inscriptional corroborations supply.

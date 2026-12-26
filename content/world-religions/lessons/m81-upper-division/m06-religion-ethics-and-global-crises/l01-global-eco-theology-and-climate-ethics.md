@@ -13,6 +13,9 @@ For practice exegete dominion stewardship texts White thesis arguments climate j
 Students should evaluate Lynn White's 1967 thesis against counterexamples from Orthodox, Franciscan, and non-Christian traditions. White argued that Genesis dominion language, mediated through Western Christianity and technology, desacralized nature. Defenders reply that stewardship readings and Eastern liturgical cosmologies complicate any simple causal story. A careful seminar essay separates White's historical claim from his moral urgency. Students should also ask whether blame or reform better serves contemporary climate ethics.
 
 
+Students should exegete Genesis dominion and stewardship texts word by word before drawing climate conclusions. The verb radah and the noun-based garden mandate of shamar invite careful comparison. Whatever those texts meant originally, later traditions read them through exploitative or preservational lenses. Students should show how translation choices, such as subdue versus serve, tilt environmental ethics. Careful philology therefore belongs inside climate theology, not outside it.
+
+
 ## Key ideas
 - Lynn White 1967 thesis Christian orthodoxies dominion Genesis roots ecological crisis science technology histories.
 - Dominion radah subdue earth Genesis interpretations exploitation stewardship servant models creation ethics distinguish.

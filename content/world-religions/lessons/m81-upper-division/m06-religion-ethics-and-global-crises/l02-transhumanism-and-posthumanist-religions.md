@@ -13,6 +13,9 @@ For practice evaluate enhancement proposals religious anthropologies dignities l
 Students should compare Bostrom's liberal enhancement vision with Haraway's relational multispecies vision in seminar presentations. Bostrom emphasizes individual freedom to redesign human capacities, including longevity and cognition. Haraway emphasizes kinship among humans, animals, and machines rather than escape from embodiment. Both disturb traditional boundaries, but for opposite reasons. Students should state which anthropology each vision presupposes before judging either one.
 
 
+Students should examine Habermas's ethics of the species in relation to liberal eugenics. Habermas fears that prenatal design lets later persons resent unchosen traits imposed by designers. He argues that shared human nature underwrites equal moral status and democratic self-understanding. Defenders reply that therapy-enhancement lines are unstable and parental freedom matters. Students should present both sides before invoking playing-God rhetoric.
+
+
 ## Key ideas
 - Bostrom transhumanist enhancements morphological freedoms longevity cognition uploads singularites principles wellbeing posthuman futures propose.
 - Kurzweil singularites intelligence explosions predictions enhancements technologies transcendences death technological futures forecast.

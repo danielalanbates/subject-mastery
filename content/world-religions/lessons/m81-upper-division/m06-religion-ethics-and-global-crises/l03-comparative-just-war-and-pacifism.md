@@ -13,6 +13,9 @@ For practice apply just war criteria historical cases in bello discriminations p
 Students should apply just-war criteria to one historical case in a structured seminar paper. They should identify the competent authority, the stated cause, the intention, and the last-resort efforts actually made. They should also judge in bello conduct separately, since a just cause does not excuse indiscriminate bombing. Finally, they should present the strongest pacifist objection to their own conclusion. This discipline prevents just-war language from becoming a rubber stamp for state violence.
 
 
+Students should compare Gandhi's satyagraha with King's Christian nonviolence in a seminar presentation. Gandhi grounded resistance in ahimsa and truth-force experiments conducted against empire. King grounded marches and boycotts in agape, personal dignity, and constitutional appeals. Both accepted suffering rather than inflicting it, yet their theologies of means differed. Contrasting them teaches students that nonviolence has internal varieties worth specifying.
+
+
 ## Key ideas
 - Augustine Aquinas jus ad bellum authority cause intention last resort proportionality success criteria just war tradition.
 - Jus in bello discrimination noncombatant immunity double effect proportionality necessity prisoner mercies perfidy prohibitions govern.

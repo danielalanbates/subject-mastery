@@ -13,6 +13,9 @@ For practice analyze pond duty cases Pogge institutional harms Rawls peoples tol
 Students should evaluate Singer's pond analogy against Pogge's institutional analysis in a comparative essay. Singer asks what affluent individuals must give up to prevent distant deaths. Pogge asks how trade rules, resource privileges, and borrowing privileges foreseeably reproduce poverty. A persuasive essay distinguishes personal duties of rescue from collective duties to reform harmful institutions. Students should then assess aid effectiveness data before prescribing any particular donation strategy.
 
 
+Students should study Rawls's Law of Peoples against cosmopolitan alternatives in structured debate. Rawls tolerates decent non-liberal peoples and limits assistance to burdened societies. Cosmopolitans object that peoples are artificial units and persons matter ultimately. Pogge adds that affluent states cannot claim innocence while enforcing a harmful global order. Students should judge which unit of justice best fits trade, climate, and migration duties in practice.
+
+
 ## Key ideas
 - Singer pond drowning children affluence duties preventable bad comparable sacrifices Famine Affluence Morality arguments.
 - Effective altruism aid effectiveness charities organizations lives saved costs affluent obligations Singerians maximize.

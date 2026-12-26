@@ -13,6 +13,9 @@ For practice exegete article eighteen UDHR cases freedoms limitations relativist
 Students should analyze one freedom-of-religion case through the forum internum and forum externum distinction. Internal belief itself receives absolute protection and cannot legitimately be coerced. External manifestation, such as dress, worship, or proselytism, may be limited to protect the rights of others or public order. Students should state the legitimate aim, necessity, and proportionality of any limitation they defend. This framework keeps rights analysis precise in culturally contested cases.
 
 
+Students should trace the UDHR drafting record before repeating claims that rights are merely Western exports. Delegates such as Peng-chun Chang brought Confucian vocabulary into committee debates. Charles Malik pressed religious freedom protections from a Lebanese Christian perspective. John Humphrey and Rene Cassin shaped influential drafts through comparative legal work. The archive shows overlapping agreement produced across cultures, not a single tradition dictating terms. This history strengthens universal claims without denying particular foundations.
+
+
 ## Key ideas
 - UDHR 1948 declarations drafting Roosevelt Malik Chang Cassin committees universal rights foundations histories.
 - Article eighteen freedom thought conscience religion manifest teaching practice worship observance limitations rights protect.

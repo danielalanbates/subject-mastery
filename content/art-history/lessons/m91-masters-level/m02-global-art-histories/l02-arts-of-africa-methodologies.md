@@ -24,7 +24,7 @@ Students should also examine arts of Ancient Americas next lesson following them
 
 Students should also address restitution claims for Benin objects. Museums holding looted works face return demands. Provenance research supports justice. Scholarship and activism converge here.
 
-Students should also study contemporary African artists directly. Living makers confound ethnographic past tense framing. Contemporary art histories remain African responsibilities. Present tense scholarship matters.
+Students should also study contemporary African artists directly. Living makers confound ethnographic past tense framing. Contemporary art histories remain African responsibilities. Present tense scholarship matters greatly.
 
 ## Key ideas
 - Benin bronzes Edo brass plaques castings court histories Ife heads lost wax alloys.

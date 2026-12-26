@@ -24,7 +24,7 @@ Students should also examine global biennials exhibition histories final lesson 
 
 Students should also study ink contemporary practices beyond tradition labels. Experimental ink artists challenge heritage framing. Medium innovation continues vibrantly. Categories should follow practice.
 
-Students should also address museum representation of Asian art. Departments and displays remain uneven globally. Curatorial hiring shapes visibility. Institution reform continues.
+Students should also address museum representation of Asian art. Departments and displays remain uneven globally. Curatorial hiring shapes visibility. Institution reform continues steadily.
 
 ## Key ideas
 - Meiji Nihonga Yokoyama Taikan ink revivals Gutai postwar avant gardes happenings Japan.

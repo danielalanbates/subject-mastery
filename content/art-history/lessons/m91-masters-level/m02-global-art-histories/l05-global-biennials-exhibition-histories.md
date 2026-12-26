@@ -26,6 +26,10 @@ Students should also study remote and hybrid biennial experiments. Pandemic peri
 
 Students should also document host city communities affected. Biennials reshape neighborhoods and rents materially. Local publics deserve critical attention. Exhibition histories include urban histories.
 
+Students should also compare successive biennial themes critically. Curatorial fashions cycle visibly across editions. Theme genealogies reveal intellectual weather.
+
+Historians should also interview pavilion commissioners and artists. Oral histories capture decision making absent from catalogs.
+
 ## Key ideas
 - Venice national pavilions Golden Lions Documenta Kassel Sao Paulo biennial histories.
 - Curatorial thematics artistic directors selections nation branding soft power diplomacy.

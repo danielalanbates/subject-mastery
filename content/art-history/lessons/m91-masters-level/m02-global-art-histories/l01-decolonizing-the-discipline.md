@@ -26,6 +26,10 @@ Students should also restructure survey courses beyond Europe outward. Center pe
 
 Students should also address digital restitution and access. High resolution surrogates do not replace objects. Digital returns complement physical debates. Access justice matters materially.
 
+Students should also audit syllabi for geographic representation. Reading lists reveal centering habits clearly. Curriculum audits support reform arguments.
+
+Reformers should also publish restitution progress transparently. Annual reports build public trust measurably. Opacity sustains suspicion rightly.
+
 ## Key ideas
 - Canon Eurocentrism survey textbooks genius primitivism provincializing Europe timelines.
 - Museum provenance colonial acquisition audits restitution Benin bronzes Parthenon claims.

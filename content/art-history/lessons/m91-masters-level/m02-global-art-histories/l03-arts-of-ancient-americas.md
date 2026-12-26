@@ -24,7 +24,7 @@ Students should also examine modern contemporary Asian art next lesson following
 
 Students should also visit sites with descendant guides. Community interpretations enrich archaeology professionally. Tourism ethics shape fieldwork conduct. Reciprocity is method.
 
-Students should also address repatriation law and museum holdings. NAGPRA governs United States contexts specifically. Claims continue reshaping collections. Law and scholarship intertwine.
+Students should also address repatriation law and museum holdings. NAGPRA governs United States contexts specifically. Claims continue reshaping collections. Law and scholarship intertwine closely.
 
 ## Key ideas
 - Maya glyphs stelae dynasties syllabic decipherment Palenque Copan inscriptions temples.

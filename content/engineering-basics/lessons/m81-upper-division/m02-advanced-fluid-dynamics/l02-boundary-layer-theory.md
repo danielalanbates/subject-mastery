@@ -20,7 +20,7 @@ Students should conclude by comparing laminar and turbulent profiles at the same
 
 
 Students should read Prandtl's announced results in historical summaries before solving Blasius numerically. Prandtl's 1904 insight separated thin viscous wall layers from outer inviscid flow. That separation resolved the paradox of no-slip walls in supposedly frictionless Euler flow. Students should appreciate how an asymptotic idea reorganized a century of aerodynamics. History here is not decoration; it explains why boundary-layer thinking works. Examination questions often probe that conceptual point directly.
-
+ Examination questions often probe exactly why boundary-layer thinking works as well as it does.
 
 ## Key ideas
 - Prandtl boundary layers thin viscous regions walls outer inviscid Euler flows asymptotic matchings 1904 concepts.

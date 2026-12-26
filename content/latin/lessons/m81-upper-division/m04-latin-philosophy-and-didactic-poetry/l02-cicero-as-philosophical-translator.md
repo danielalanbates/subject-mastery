@@ -20,6 +20,11 @@ Cicero De Re Publica fragments Somnium political philosophy translation Roman co
 Cicero philosophical works lost incomplete transmissions students survey. Hortensius protreptic urging philosophy Augustine converted readings lost text effects. Students should appreciate fragmentary Cicero corpus reception histories. Translator advanced level is fragmentary philosophical heritage. Losses shape traditions. Survivals guide.
  Fragmentary survivals Macrobius dream transmissions political vocabulary students trace carefully contexts.
 
+Cicero letters philosophical interests Atticus correspondence works compositions publications contexts students documentary sources use. Translation projects retreat forced exile civil wars Political turmoil philosophical writings occasions dates works. Students should situate philosophical translations Roman crisis republican deaths contexts compositions. Translator advanced level is crisis literatures philosophy. Republic falls. Dialogues argue.
+
+Cicero Latin style philosophical periods students parse sentences terminology doctrines combined challenges. Long periodic sentences speakers arguments nested clauses translations technical terms mastery reading demands. Students should diagram Cicero philosophical periods speaker doctrines hierarchies. Translator advanced level is periodic philosophical prose mastery. Sentences argue schools. Terms define doctrines.
+
+
 ## Key ideas
 - Cicero translates Greek schools doctrines dialogues treatises Roman adaptations exempla contexts.
 - Philosophical terminology coinages calques loans periphrases Latin vocabulary creation necessities invent.

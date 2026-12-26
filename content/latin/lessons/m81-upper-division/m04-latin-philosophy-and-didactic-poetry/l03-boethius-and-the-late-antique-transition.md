@@ -20,6 +20,11 @@ Boethius fate providence argument book four students should formalize carefully.
 Boethius musical treatise quadrivium harmonic ratios students glimpse transmission. De institutione musica Greek harmonic sciences Latin medieval music theory foundations. Astronomy arithmetic geometry curricular plans unrealized death Latin sciences transmissions partial. Transition advanced level is quadrivium preservation fragments. Musica teaches ratios. Sciences await translators.
  Providence fate formalizations reward diagramming arguments chains causes God's eternal present knowledge.
 
+Boethius theological tracts students survey briefly doctrinal contexts. De Trinitate person nature definitions unity plurality theology philosophical categories applied doctrines. Contra Eutychen Christology natures union errors heresies councils contexts. Students should appreciate logical tools theology applications late antique. Transition advanced level is logic theology integrations. Categories distinguish natures persons.
+
+Consolation manuscripts medieval glosses students examine reception apparatuses. Commentaries Remigius schools questions Boethian authorities text traditions. Students should trace Consolation classroom uses medieval curricula moral philosophy theologies. Transition advanced level is school text canonization. Glosses accumulate. Authorities form.
+
+
 ## Key ideas
 - Boethius senator fall Theodoric execution Consolation Philosophy Neoplatonic Christian prison dialogue wrote.
 - Lady Philosophy fortune wheel false goods providence fate evil eternity arguments prisoner therapies diagnose.

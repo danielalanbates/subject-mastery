@@ -20,6 +20,11 @@ Body soul dualisms arguments ancient students compare materialist alternatives. 
 Consolatory functions immortality arguments students acknowledge persuasive purposes philosophies. Grief deaths loved ones hopes reunions assurances doctrines communities rituals support. Students should evaluate arguments logical merits pastoral functions distinctly without conflating. Advanced level analysis separates proof comfort claims. Hopes console. Arguments test.
  Juxtaposing mortal materialist therapies same conclusions clarifies arguments premises actually carry weight.
 
+Cicero De Senectute old age death arguments consolations students compare Tusculans. Cato elder speeches life completeness death natural timing plucking fruit metaphors. Students should read senectus death arguments rhetoric old age philosophy contexts. Arguments immortality advanced level is life stage consolations doctrines. Old age argues. Death completes.
+
+Plato Phaedo reading Latin traditions Calcidius translation Timaeus partial surviving medieval Plato authorities. Students should trace Phaedo arguments Latin indirect doxographies Cicero mediations primarily. Arguments immortality advanced level is indirect transmission Plato Latin worlds. Dialogues mediated. Arguments survive translations.
+
+
 ## Key ideas
 - Platonic immortality arguments cyclical recollection affinity final cause Phaedo Cicero traditions transmit.
 - Somnium Scipionis soul self motion divinity cosmic rewards statesmen celestial perspectives dream.

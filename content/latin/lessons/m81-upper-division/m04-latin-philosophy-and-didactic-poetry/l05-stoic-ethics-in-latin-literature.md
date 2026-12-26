@@ -20,6 +20,11 @@ Stoic physics theology ethics unity students should grasp system indivisibility.
 Modern Stoicism popular revivals students assess critically sources. Self help Stoic quotations exercises decontextualized Roman texts ancient doctrines distortions. Students should distinguish ancient systems contemporary appropriations evidence. Ethics Latin literature advanced level is historical doctrines modern receptions judgements. Ancients systematize. Moderns excerpt. Scholars distinguish.
  System unity reminders prevent students treating letter excerpts floating self help maxims alone.
 
+De Ira anger Seneca students analyze passion therapy politics. Anger judgments insults externals injuries false beliefs monarch anger dangers Nero contexts therapeutic rhetoric. Students should map anger causes cures exercises passages. Ethics Latin literature advanced level is passions therapies imperial contexts. Anger judged. Monarchs warned.
+
+Epictetus Greek discourses Arrian records Latin Stoic traditions students compare Seneca. Slave philosopher dichotomy control freedom exercises Greek texts Latin readers translations mediations. Students should situate Latin Stoic literatures Greek originals transmissions. Ethics Latin literature advanced level is bilingual Stoic traditions. Greek teaches. Latin reads.
+
+
 ## Key ideas
 - Stoic ethics virtue only good externals preferred indifferents dichotomy control judgments assents.
 - Fate providence logos determinism responsibility analogies cosmopolis oikeiosis duties systems articulate.

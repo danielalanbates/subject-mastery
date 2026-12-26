@@ -18,7 +18,10 @@ Lucretius reception texts students trace manuscripts medieval survivals Renaissa
 Book six plague Athens closing poem students should read medical narrative dread purposes. Thucydides plague account Lucretius poetic version physicians failures inevitability deaths equal atoms circumstances. Final book terror confronts readers cures fears previous books dispelled living. Students should interpret poem ending dark materialist honesty no consolation myths. Lucretius therapy confronts mortality directly.
 
 Didactic poetry traditions after Lucretius Vergil Georgics Manilius Astronomica didactic hexameters inherit. Students comparisons didactic voices teachers poems students readers relationships. Lucretius Epicurean physics advanced level is didactic poem therapy argument verse systems. Teachers verse. Students cured fears.
- Plague closing honesty tests readers therapy before poet doctors caveats myths.
+ Plague closing honesty tests whether readers therapy survived without mythic caveats.
+
+Students should read Lucretius books thematic progression physics theologies souls worlds cultures plague cumulative therapy argument poem architecture builds. Book one atoms void gods proem, two motions swerves worlds, three souls death, four perception desire love dreams, five cosmology cultures arts, six weather plague phenomena explanations. Didactic sequence liberates fears systematically gods death nature wonders. Lucretius advanced study maps poem argument architecture books.
+
 
 ## Key ideas
 - Epicurean atomism atoms void motion swerve compounds worlds infinite physics doctrines system.

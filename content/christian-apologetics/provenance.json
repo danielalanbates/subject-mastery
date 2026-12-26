@@ -1,1691 +1,2021 @@
 {
- "lessons": {
-  "christian-apologetics/m01-what-apologetics-is/l01-defending-and-explaining-christian-belief": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 150,
-   "words": 849
-  },
-  "christian-apologetics/m01-what-apologetics-is/l02-relationship-between-faith-and-reason": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 80,
-   "words": 760
-  },
-  "christian-apologetics/m01-what-apologetics-is/l03-classical-evidential-and-presuppositional": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 75,
-   "words": 969
-  },
-  "christian-apologetics/m01-what-apologetics-is/l04-role-and-limits-of-argumentation": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 102,
-   "words": 686
-  },
-  "christian-apologetics/m01-what-apologetics-is/l05-intellectual-humility-in-apologetic-practice": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 63,
-   "words": 724
-  },
-  "christian-apologetics/m02-arguments-for-gods-existence/l01-kalam-cosmological-argument": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 729
-  },
-  "christian-apologetics/m02-arguments-for-gods-existence/l02-leibnizian-contingency-and-ultimate": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 739
-  },
-  "christian-apologetics/m02-arguments-for-gods-existence/l03-fine-tuning-and-teleological-arguments": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 806
-  },
-  "christian-apologetics/m02-arguments-for-gods-existence/l04-biological-design-and-evolutionary": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite",
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 15,
-   "words": 853
-  },
-  "christian-apologetics/m02-arguments-for-gods-existence/l05-philosophical-objections-to-natural-theology": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 832
-  },
-  "christian-apologetics/m03-moral-argument-and-evil/l01-objective-morality-and-divine-foundations": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 59,
-   "words": 949
-  },
-  "christian-apologetics/m03-moral-argument-and-evil/l02-logical-problem-of-evil": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence",
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 48,
-   "words": 879
-  },
-  "christian-apologetics/m03-moral-argument-and-evil/l03-free-will-defense": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 91,
-   "words": 879
-  },
-  "christian-apologetics/m03-moral-argument-and-evil/l04-evidential-problem-of-evil": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "coherence",
-     "contract"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 95,
-   "words": 743
-  },
-  "christian-apologetics/m03-moral-argument-and-evil/l05-skepticism-and-greater-good-theodicies": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 49,
-   "words": 882
-  },
-  "christian-apologetics/m04-reliability-of-the-new-testament/l01-manuscript-evidence-and-textual-criticism": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 28,
-   "words": 813
-  },
-  "christian-apologetics/m04-reliability-of-the-new-testament/l02-dating-the-new-testament-texts": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "numeric",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 5
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 934
-  },
-  "christian-apologetics/m04-reliability-of-the-new-testament/l03-historical-criteria-for-authenticity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence",
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 33,
-   "words": 881
-  },
-  "christian-apologetics/m04-reliability-of-the-new-testament/l04-literary-genre-of-the-gospels": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "numeric"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 22,
-   "words": 856
-  },
-  "christian-apologetics/m04-reliability-of-the-new-testament/l05-scholarly-consensus-and-contemporary-debates": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 29,
-   "words": 765
-  },
-  "christian-apologetics/m05-resurrection-of-jesus/l01-minimal-facts-approach": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 742
-  },
-  "christian-apologetics/m05-resurrection-of-jesus/l02-empty-tomb-and-post-mortem-appearances": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 11,
-   "words": 787
-  },
-  "christian-apologetics/m05-resurrection-of-jesus/l03-naturalistic-explanations-and-critiques": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 770
-  },
-  "christian-apologetics/m05-resurrection-of-jesus/l04-origin-of-early-christian-belief": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "numeric"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 845
-  },
-  "christian-apologetics/m05-resurrection-of-jesus/l05-philosophical-presuppositions-in-historical": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 810
-  },
-  "christian-apologetics/m06-miracles-and-natural-law/l01-defining-miracles-in-philosophical-thought": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 826
-  },
-  "christian-apologetics/m06-miracles-and-natural-law/l02-david-humes-argument-against-miracles": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 857
-  },
-  "christian-apologetics/m06-miracles-and-natural-law/l03-epistemological-responses-to-hume": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence",
-     "numeric",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 860
-  },
-  "christian-apologetics/m06-miracles-and-natural-law/l04-probability-theory-and-rare-events": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 863
-  },
-  "christian-apologetics/m06-miracles-and-natural-law/l05-contemporary-debates-on-miraculous-reports": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 917
-  },
-  "christian-apologetics/m07-science-and-faith/l01-history-of-the-conflict-thesis": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 51,
-   "words": 848
-  },
-  "christian-apologetics/m07-science-and-faith/l02-models-of-interaction-between-disciplines": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 30,
-   "words": 784
-  },
-  "christian-apologetics/m07-science-and-faith/l03-divine-action-and-laws-of-nature": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 82,
-   "words": 905
-  },
-  "christian-apologetics/m07-science-and-faith/l04-creation-models-and-scientific-theories": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 100,
-   "words": 855
-  },
-  "christian-apologetics/m07-science-and-faith/l05-limits-of-scientific-explanation": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 49,
-   "words": 871
-  },
-  "christian-apologetics/m08-religious-experience-and-pluralism/l01-epistemology-of-religious-experience": {
-   "date": "2026-12-11",
-   "draft": "groq:openai/gpt-oss-120b",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [
-    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 239,
-   "words": 942
-  },
-  "christian-apologetics/m08-religious-experience-and-pluralism/l02-reformed-epistemology-and-basic-beliefs": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "agy:claude-sonnet-5-5-low",
-   "review_issues": 22,
-   "review_verdict": "revise",
-   "revise": "agy:claude-sonnet-5-5-low",
-   "seconds": 36,
-   "words": 862
-  },
-  "christian-apologetics/m08-religious-experience-and-pluralism/l03-evaluating-competing-truth-claims": {
-   "date": "2026-12-11",
-   "draft": "agy:claude-sonnet-5-5-low",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 47,
-   "words": 781
-  },
-  "christian-apologetics/m08-religious-experience-and-pluralism/l04-religious-pluralism-and-exclusivism": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 965
-  },
-  "christian-apologetics/m08-religious-experience-and-pluralism/l05-problem-of-divine-hiddenness": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 893
-  },
-  "christian-apologetics/m09-christian-ethics-and-public-life/l01-foundations-of-christian-moral-philosophy": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 919
-  },
-  "christian-apologetics/m09-christian-ethics-and-public-life/l02-human-dignity-and-the-image-of-god": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 892
-  },
-  "christian-apologetics/m09-christian-ethics-and-public-life/l03-natural-law-in-public-discourse": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 889
-  },
-  "christian-apologetics/m09-christian-ethics-and-public-life/l04-christian-engagement-in-pluralistic": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 871
-  },
-  "christian-apologetics/m09-christian-ethics-and-public-life/l05-secular-critiques-of-religious-morality": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 852
-  },
-  "christian-apologetics/m10-responding-to-objections/l01-critiques-from-new-atheism": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 862
-  },
-  "christian-apologetics/m10-responding-to-objections/l02-scientism-and-the-limits-of-empiricism": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 901
-  },
-  "christian-apologetics/m10-responding-to-objections/l03-psychological-and-evolutionary-reductionism": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 912
-  },
-  "christian-apologetics/m10-responding-to-objections/l04-meaningfulness-of-secular-worldviews": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 934
-  },
-  "christian-apologetics/m10-responding-to-objections/l05-postmodern-critiques-of-metanarratives": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 895
-  },
-  "christian-apologetics/m11-apologetics-in-history/l01-augustine-and-early-church-defense": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 923
-  },
-  "christian-apologetics/m11-apologetics-in-history/l02-thomas-aquinas-and-medieval-synthesis": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 981
-  },
-  "christian-apologetics/m11-apologetics-in-history/l03-blaise-pascal-and-existential-apologetics": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 944
-  },
-  "christian-apologetics/m11-apologetics-in-history/l04-c-s-lewis-and-twentieth-century-defense": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 984
-  },
-  "christian-apologetics/m11-apologetics-in-history/l05-historical-shifts-in-method-and-scope": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 927
-  },
-  "christian-apologetics/m12-argument-evaluation-and-charity/l01-assessing-validity-soundness-and-cumulative": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 911
-  },
-  "christian-apologetics/m12-argument-evaluation-and-charity/l02-identifying-fallacies-in-theological-debates": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 967
-  },
-  "christian-apologetics/m12-argument-evaluation-and-charity/l03-principle-of-charity-in-disagreement": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 933
-  },
-  "christian-apologetics/m12-argument-evaluation-and-charity/l04-constructive-dialogue-across-worldview": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 932
-  },
-  "christian-apologetics/m12-argument-evaluation-and-charity/l05-integrating-intellectual-rigor-with-personal": {
-   "date": "2026-12-18",
-   "draft": "claude-opus-5-5 (cloud sub-agent)",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "not needed (verifier fixes applied as expert_review edits)",
-   "words": 956
-  },
-  "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l01-bayesian-probability-in-cumulative-cases": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 662
-  },
-  "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l02-internalism-and-externalism-in-faith": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l03-sensus-divinitatis-and-natural-knowledge": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 662
-  },
-  "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l04-phenomenological-approaches-to-the-divine": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 656
-  },
-  "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l05-testimony-as-a-source-of-knowledge": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 658
-  },
-  "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l01-substance-dualism-and-the-human-person": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 673
-  },
-  "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l02-hard-problem-of-consciousness": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 685
-  },
-  "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l03-argument-from-reason": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 674
-  },
-  "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l04-physicalism-and-the-problem-of-agency": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 676
-  },
-  "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l05-hylomorphism-and-the-integrated-self": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 660
-  },
-  "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l01-synoptic-problem-and-apologetic-implications": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 665
-  },
-  "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l02-johannine-question-and-historical": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 662
-  },
-  "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l03-canonization-and-the-early-church-fathers": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 661
-  },
-  "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l04-gnostic-challenge-and-alternative": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l05-archaeology-and-the-old-testament": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 662
-  },
-  "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l01-problem-of-animal-suffering": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l02-divine-sovereignty-and-human-freedom": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l03-doctrine-of-hell-and-justice": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l04-horrendous-evils-and-divine-presence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l05-problem-of-divine-silence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l01-islamic-philosophy-and-the-trinity": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 673
-  },
-  "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l02-buddhist-metaphysics-and-the-soul": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 668
-  },
-  "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l03-secular-humanism-and-human-dignity": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l04-pantheism-and-the-problem-of-distinction": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 671
-  },
-  "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l05-post-secularism-and-the-return-of-religion": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l01-argument-from-beauty": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 668
-  },
-  "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l02-narrative-apologetics-and-the-power-of-story": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 676
-  },
-  "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l03-technology-and-the-image-of-god": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 682
-  },
-  "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l04-ethics-of-persuasion-and-rhetoric": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 662
-  },
-  "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l05-cultural-liturgies-and-secular-desires": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
+  "lessons": {
+    "christian-apologetics/m01-what-apologetics-is/l01-defending-and-explaining-christian-belief": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 150,
+      "words": 849
+    },
+    "christian-apologetics/m01-what-apologetics-is/l02-relationship-between-faith-and-reason": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 760
+    },
+    "christian-apologetics/m01-what-apologetics-is/l03-classical-evidential-and-presuppositional": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 75,
+      "words": 969
+    },
+    "christian-apologetics/m01-what-apologetics-is/l04-role-and-limits-of-argumentation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 102,
+      "words": 686
+    },
+    "christian-apologetics/m01-what-apologetics-is/l05-intellectual-humility-in-apologetic-practice": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 724
+    },
+    "christian-apologetics/m02-arguments-for-gods-existence/l01-kalam-cosmological-argument": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 729
+    },
+    "christian-apologetics/m02-arguments-for-gods-existence/l02-leibnizian-contingency-and-ultimate": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 739
+    },
+    "christian-apologetics/m02-arguments-for-gods-existence/l03-fine-tuning-and-teleological-arguments": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 806
+    },
+    "christian-apologetics/m02-arguments-for-gods-existence/l04-biological-design-and-evolutionary": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 853
+    },
+    "christian-apologetics/m02-arguments-for-gods-existence/l05-philosophical-objections-to-natural-theology": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 832
+    },
+    "christian-apologetics/m03-moral-argument-and-evil/l01-objective-morality-and-divine-foundations": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 59,
+      "words": 949
+    },
+    "christian-apologetics/m03-moral-argument-and-evil/l02-logical-problem-of-evil": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 48,
+      "words": 879
+    },
+    "christian-apologetics/m03-moral-argument-and-evil/l03-free-will-defense": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 91,
+      "words": 879
+    },
+    "christian-apologetics/m03-moral-argument-and-evil/l04-evidential-problem-of-evil": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "coherence",
+          "contract"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 95,
+      "words": 743
+    },
+    "christian-apologetics/m03-moral-argument-and-evil/l05-skepticism-and-greater-good-theodicies": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 49,
+      "words": 882
+    },
+    "christian-apologetics/m04-reliability-of-the-new-testament/l01-manuscript-evidence-and-textual-criticism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 28,
+      "words": 813
+    },
+    "christian-apologetics/m04-reliability-of-the-new-testament/l02-dating-the-new-testament-texts": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 934
+    },
+    "christian-apologetics/m04-reliability-of-the-new-testament/l03-historical-criteria-for-authenticity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 33,
+      "words": 881
+    },
+    "christian-apologetics/m04-reliability-of-the-new-testament/l04-literary-genre-of-the-gospels": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 856
+    },
+    "christian-apologetics/m04-reliability-of-the-new-testament/l05-scholarly-consensus-and-contemporary-debates": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 29,
+      "words": 765
+    },
+    "christian-apologetics/m05-resurrection-of-jesus/l01-minimal-facts-approach": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 742
+    },
+    "christian-apologetics/m05-resurrection-of-jesus/l02-empty-tomb-and-post-mortem-appearances": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 787
+    },
+    "christian-apologetics/m05-resurrection-of-jesus/l03-naturalistic-explanations-and-critiques": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 770
+    },
+    "christian-apologetics/m05-resurrection-of-jesus/l04-origin-of-early-christian-belief": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "numeric"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 845
+    },
+    "christian-apologetics/m05-resurrection-of-jesus/l05-philosophical-presuppositions-in-historical": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 810
+    },
+    "christian-apologetics/m06-miracles-and-natural-law/l01-defining-miracles-in-philosophical-thought": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 826
+    },
+    "christian-apologetics/m06-miracles-and-natural-law/l02-david-humes-argument-against-miracles": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 857
+    },
+    "christian-apologetics/m06-miracles-and-natural-law/l03-epistemological-responses-to-hume": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "numeric",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 860
+    },
+    "christian-apologetics/m06-miracles-and-natural-law/l04-probability-theory-and-rare-events": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 863
+    },
+    "christian-apologetics/m06-miracles-and-natural-law/l05-contemporary-debates-on-miraculous-reports": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 917
+    },
+    "christian-apologetics/m07-science-and-faith/l01-history-of-the-conflict-thesis": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 848
+    },
+    "christian-apologetics/m07-science-and-faith/l02-models-of-interaction-between-disciplines": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 30,
+      "words": 784
+    },
+    "christian-apologetics/m07-science-and-faith/l03-divine-action-and-laws-of-nature": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 82,
+      "words": 905
+    },
+    "christian-apologetics/m07-science-and-faith/l04-creation-models-and-scientific-theories": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 100,
+      "words": 855
+    },
+    "christian-apologetics/m07-science-and-faith/l05-limits-of-scientific-explanation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 49,
+      "words": 871
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l01-epistemology-of-religious-experience": {
+      "date": "2026-12-11",
+      "draft": "groq:openai/gpt-oss-120b",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 239,
+      "words": 942
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l02-reformed-epistemology-and-basic-beliefs": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "agy:claude-sonnet-5-5-low",
+      "review_issues": 22,
+      "review_verdict": "revise",
+      "revise": "agy:claude-sonnet-5-5-low",
+      "seconds": 36,
+      "words": 862
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l03-evaluating-competing-truth-claims": {
+      "date": "2026-12-11",
+      "draft": "agy:claude-sonnet-5-5-low",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 47,
+      "words": 781
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l04-religious-pluralism-and-exclusivism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 965
+    },
+    "christian-apologetics/m08-religious-experience-and-pluralism/l05-problem-of-divine-hiddenness": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 893
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l01-foundations-of-christian-moral-philosophy": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 919
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l02-human-dignity-and-the-image-of-god": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 892
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l03-natural-law-in-public-discourse": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 889
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l04-christian-engagement-in-pluralistic": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 871
+    },
+    "christian-apologetics/m09-christian-ethics-and-public-life/l05-secular-critiques-of-religious-morality": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 852
+    },
+    "christian-apologetics/m10-responding-to-objections/l01-critiques-from-new-atheism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 862
+    },
+    "christian-apologetics/m10-responding-to-objections/l02-scientism-and-the-limits-of-empiricism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 901
+    },
+    "christian-apologetics/m10-responding-to-objections/l03-psychological-and-evolutionary-reductionism": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 912
+    },
+    "christian-apologetics/m10-responding-to-objections/l04-meaningfulness-of-secular-worldviews": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 934
+    },
+    "christian-apologetics/m10-responding-to-objections/l05-postmodern-critiques-of-metanarratives": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 895
+    },
+    "christian-apologetics/m11-apologetics-in-history/l01-augustine-and-early-church-defense": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 923
+    },
+    "christian-apologetics/m11-apologetics-in-history/l02-thomas-aquinas-and-medieval-synthesis": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 981
+    },
+    "christian-apologetics/m11-apologetics-in-history/l03-blaise-pascal-and-existential-apologetics": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 944
+    },
+    "christian-apologetics/m11-apologetics-in-history/l04-c-s-lewis-and-twentieth-century-defense": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 984
+    },
+    "christian-apologetics/m11-apologetics-in-history/l05-historical-shifts-in-method-and-scope": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 927
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l01-assessing-validity-soundness-and-cumulative": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 911
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l02-identifying-fallacies-in-theological-debates": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 967
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l03-principle-of-charity-in-disagreement": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 933
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l04-constructive-dialogue-across-worldview": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 932
+    },
+    "christian-apologetics/m12-argument-evaluation-and-charity/l05-integrating-intellectual-rigor-with-personal": {
+      "date": "2026-12-18",
+      "draft": "claude-opus-5-5 (cloud sub-agent)",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "independent cloud verifier (Claude Opus 5.5), 2026-12-18",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "words": 956
+    },
+    "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l01-bayesian-probability-in-cumulative-cases": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l02-internalism-and-externalism-in-faith": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l03-sensus-divinitatis-and-natural-knowledge": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l04-phenomenological-approaches-to-the-divine": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 656
+    },
+    "christian-apologetics/m81-upper-division/m01-advanced-epistemology-of-religious-belief/l05-testimony-as-a-source-of-knowledge": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 658
+    },
+    "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l01-substance-dualism-and-the-human-person": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l02-hard-problem-of-consciousness": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 685
+    },
+    "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l03-argument-from-reason": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l04-physicalism-and-the-problem-of-agency": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "christian-apologetics/m81-upper-division/m02-philosophy-of-mind-and-the-soul/l05-hylomorphism-and-the-integrated-self": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l01-synoptic-problem-and-apologetic-implications": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l02-johannine-question-and-historical": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l03-canonization-and-the-early-church-fathers": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l04-gnostic-challenge-and-alternative": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "christian-apologetics/m81-upper-division/m03-advanced-biblical-and-historical-criticism/l05-archaeology-and-the-old-testament": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l01-problem-of-animal-suffering": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l02-divine-sovereignty-and-human-freedom": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l03-doctrine-of-hell-and-justice": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l04-horrendous-evils-and-divine-presence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "christian-apologetics/m81-upper-division/m04-complex-problems-in-theodicy/l05-problem-of-divine-silence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l01-islamic-philosophy-and-the-trinity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l02-buddhist-metaphysics-and-the-soul": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l03-secular-humanism-and-human-dignity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l04-pantheism-and-the-problem-of-distinction": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "christian-apologetics/m81-upper-division/m05-engaging-global-and-secular-worldviews/l05-post-secularism-and-the-return-of-religion": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l01-argument-from-beauty": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l02-narrative-apologetics-and-the-power-of-story": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l03-technology-and-the-image-of-god": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l04-ethics-of-persuasion-and-rhetoric": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m81-upper-division/m06-aesthetics-and-cultural-apologetics/l05-cultural-liturgies-and-secular-desires": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l01-divine-aseity-and-necessary-being": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l02-doctrine-of-divine-simplicity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l03-divine-omniscience-and-human-freedom": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l04-omnipotence-and-paradox-resolution": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l05-divine-eternity-and-temporal-relations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l01-rabbinic-judaism-and-messianic-prophecy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l02-islamic-christology-and-textual-corruption": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l03-vedanta-hinduism-and-monistic-pantheism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l04-theravada-buddhism-and-anatta": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l05-mormonism-and-historic-christian-orthodoxy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l01-van-til-and-transcendental": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l02-edinburgh-school-of-evidentialism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l03-dialectical-apologetics-and-francis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l04-radical-orthodoxy-and-secular-critique": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l05-comparative-synthesis-of-apologetic-systems": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l01-criterion-of-dissimilarity-debated": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    },
+    "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l02-memory-theory-in-oral-tradition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l03-second-temple-messianic-expectations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l04-pauline-epistles-and-pre-pauline-creeds": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l05-apocalypticism-and-the-historical-jesus": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l01-borde-guth-vilenkin-theorem-implications": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l02-information-theory-and-biological-origin": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l03-theistic-evolution-and-biologos-perspectives": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l04-old-earth-creationism-and-day-age-theory": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l05-quantum-mechanics-and-divine-action": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l01-gender-identity-and-embodied-creation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l02-transhumanism-and-the-posthuman-future": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l03-systemic-injustice-and-public-theology": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l04-rise-of-the-nones-and-secularization": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l05-pluralism-and-the-particularity-of-christ": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.6-flash",
+    "raw": "outline-raw-christian-apologetics-20261210-075240.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3.6-flash",
-  "raw": "outline-raw-christian-apologetics-20261210-075240.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- }
 }

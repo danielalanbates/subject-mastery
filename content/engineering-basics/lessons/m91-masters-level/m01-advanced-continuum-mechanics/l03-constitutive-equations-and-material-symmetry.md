@@ -38,6 +38,8 @@ Students should also archive presented reductions with dated revisions. Versione
 
 Students should also grade constants counting in peer reductions. Graded counting prevents parameter proliferation in material models.
 
+Students should also archive graded reductions with dated revisions. Versioned grades show improving counting honesty.
+
 ## Key ideas
 - Constitutive equations stress deformation history relations material symmetry invariance requirements constants reduction independence.
 - Elasticity tensor major minor symmetries stiffness components reducing isotropic cubic transversely isotropic classes counting.

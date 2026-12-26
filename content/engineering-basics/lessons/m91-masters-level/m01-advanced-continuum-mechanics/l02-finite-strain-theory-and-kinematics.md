@@ -38,6 +38,8 @@ Students should also archive presented derivations with dated revisions. Version
 
 Students should also grade measure selection in peer derivations. Graded selection prevents infinitesimal misuse at large strains.
 
+Students should also archive graded derivations with dated revisions. Versioned grades show improving measure honesty.
+
 ## Key ideas
 - Finite strain kinematics deformation gradient reference current configurations mapping large deformations exact description.
 - Polar decomposition rotation stretch left right tensors factorization unique physical interpretation sample motions.

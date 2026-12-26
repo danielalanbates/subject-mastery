@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade criterion fit in peer briefings. Graded fit prevents default von Mises abuse in forming codes.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving criterion honesty.
+
 ## Key ideas
 - Plasticity theory permanent deformation yield stress exceeded elastic plastic response demarcation criteria yield surface geometry.
 - Tresca maximum shear hexagonal principal stress space loci plane stress plotting geometry revealing visual.

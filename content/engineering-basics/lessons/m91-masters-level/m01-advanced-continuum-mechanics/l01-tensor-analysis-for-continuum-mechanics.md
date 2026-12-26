@@ -38,6 +38,8 @@ Students should also archive presented derivations with dated revisions. Version
 
 Students should also grade index balance in peer derivations. Graded balance prevents summation errors in mechanics papers.
 
+Students should also archive graded derivations with dated revisions. Versioned grades show improving notation honesty.
+
 ## Key ideas
 - Tensor analysis continuum mechanics coordinate free language stress strain flux rotation transformation predictable language.
 - Dyadic outer products second order tensors stress dyads rotated bases components computing transformation laws verification.

@@ -20,6 +20,8 @@ Students should also study cue trading through multiple cues compensatory relati
 
 Students should also examine acoustic analysis segmental suprasegmental features next lesson following themes following sequence following laboratory phonology following. Students should assess naturalness endpoints step sizes randomization tasks. Prototypes exemplars distributions memories categories. Graduate psycholinguists should master perception theories experiments. Boundaries thus speech categories listeners perceive students map.
 
+Students should also counterbalance talker voices across trials. Voice changes can shift boundaries independently of cue manipulations. Balanced designs separate cue effects from familiarity with particular speakers.
+
 ## Key ideas
 - Identification discrimination curves categorical perception boundaries peaks synthetic continua ABX pairs phoneme labeling.
 - VOT formant transitions fricative spectral cues weightings reliability trading relations languages dialects perception.

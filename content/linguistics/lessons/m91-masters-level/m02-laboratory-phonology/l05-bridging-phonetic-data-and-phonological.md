@@ -20,6 +20,10 @@ Students should also study interfaces through Pierrehumbert distributions freque
 
 Students should also examine experimental syntax next module following themes following sequence following experimental syntax following. Students should assess gradience category alternations intermediate spaces. Representations grammars measurements generalizations. Graduate phonologists theorists should master bridges evidence. Theory thus sounds structures laboratories students connect.
 
+Students should also compare categorical alternations across speech rates. Rate changes reveal whether processes remain stable grammars or gradient implementation effects. Parallel acoustic and articulatory records strengthen those comparisons.
+
+Teams should also archive raw signals with derived measures. Future theories may need details that current annotations omit. Preserving waveforms and trajectories protects long term reuse.
+
 ## Key ideas
 - Abstract underlying surface representations features constraints alternations phonemic allophonic complementary gradient categorical distinctions.
 - Browman Goldstein Laboratory Phonology empirical grounding Pierrehumbert exemplars Bybee frequency entrenchment usage theories.

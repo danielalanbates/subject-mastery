@@ -40,6 +40,8 @@ Students should also grade cryogenic overhead accounting in peer briefings. Grad
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving accounting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Superconducting electronics coherence phase quantum resistance zero exploiting temperatures critical below junctions Josephson pairs Cooper tunneling supercurrents carrying drop voltage without relations Josephson mastering before design circuit superconducting students first folklore cryogenic preventing relations.
 - Josephson relations current voltage phase difference sine supercurrent frequency voltage constant Josephson linking wise voltage sample frequencies oscillation Josephson deriving standards voltage grounding metrology derivation.

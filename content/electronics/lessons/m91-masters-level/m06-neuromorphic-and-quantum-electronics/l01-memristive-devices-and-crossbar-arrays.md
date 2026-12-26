@@ -40,6 +40,8 @@ Students should also grade variation evidence completeness in peer briefings. Gr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Memristive devices resistance state storing histories charge by modulated arrays crossbar products vector matrix computing memory in analog wise physics device mastering before design accelerator neural students first hype computing analog preventing.
 - Memristor characteristics voltage current pinched hysteresis loops relationships flux charge signature behavior memristive defining signatures memristive identifying wise data sample claims device grounding critically identification.

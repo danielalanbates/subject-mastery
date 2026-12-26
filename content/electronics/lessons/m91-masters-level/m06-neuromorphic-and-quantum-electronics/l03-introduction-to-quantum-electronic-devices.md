@@ -40,6 +40,8 @@ Students should also grade coherence evidence quality in peer briefings. Graded 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving quality honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Introduction quantum electronic devices platforms qubit superconducting semiconductor fabricated covering devices quantum charge illustrating boxes pair Cooper transistors electron single systems level two mastering before studies fabrication device students first confusion hype quantum preventing qubits.
 - Two level systems quantum superposition states bases qubit defining sphere Bloch using states qubit representing carefully geometry sphere Bloch using states qubit representing geometry careful intuition control quantum grounding.

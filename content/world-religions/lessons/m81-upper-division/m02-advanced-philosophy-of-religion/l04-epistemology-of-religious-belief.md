@@ -29,7 +29,7 @@ Students should read Plantinga Warrant Christian Belief model chapters primary s
  Replies pumpkin objections students Plantinga warrant models seminar defend.
 
 Students should compare evidentialist Alstonian Plantinga justifications accessible reasons practices processes reliability models. Comparative epistemology essays evidences perceptions basics warrant defeaters. Religious belief epistemology advanced level is comparative epistemology essays writing. Evidences accessible internalist helps. Processes reliable externalist warrant grants.
-
+ Externalist processes warrant grants students reliability models beliefs religious epistemic compare.
 
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.

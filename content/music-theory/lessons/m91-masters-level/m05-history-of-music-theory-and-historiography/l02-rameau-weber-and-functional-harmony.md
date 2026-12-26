@@ -28,6 +28,8 @@ Students should also realize thoroughbass in ensemble settings. Continuo parts t
 
 Students should also study Rameau reception in America. Transmission altered functional pedagogy significantly. Influence maps explain curricular lineages.
 
+Students should also teach functions via jazz progressions comparatively. Popular harmony inherits classical lineages visibly. Pedagogy bridges repertories usefully.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

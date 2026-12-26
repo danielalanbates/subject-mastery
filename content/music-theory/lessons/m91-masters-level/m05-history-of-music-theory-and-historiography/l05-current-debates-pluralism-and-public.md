@@ -28,6 +28,8 @@ Students should also publish syllabi openly for peer review. Transparent curricu
 
 Students should also mentor undergraduate public writers. Training expands scholarly publics generationally. Teaching outreach multiplies impact.
 
+Students should also collaborate community music organizations directly. Partnerships ground public scholarship ethically. Engagement needs reciprocity structures.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

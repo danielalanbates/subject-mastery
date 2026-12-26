@@ -28,6 +28,8 @@ Students should also compare Piston editions example by example. Canon shifts ap
 
 Students should also interview retired theory teachers oral historically. Pedagogical memory preserves undocumented practices. Oral history complements archives.
 
+Students should also data mine textbook indexes historically quantified. Word frequencies track theoretical priorities shifting. Bibliometrics reveal canon change.
+
 ## Key ideas
 - Piston Harmony textbooks counterpoint orchestration curricula editions revisions American pedagogy.
 - Forte set theory pitch classes prime forms Babbitt serialism Princeton universities.

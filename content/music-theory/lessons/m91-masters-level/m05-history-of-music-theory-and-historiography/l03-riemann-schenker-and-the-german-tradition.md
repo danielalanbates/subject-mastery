@@ -28,6 +28,8 @@ Students should also translate key German terms carefully. Ursatz and Funktion r
 
 Students should also audit German theory translations critically. English renderings filter concepts selectively. Translation history shapes reception.
 
+Students should also visit German institute archives when possible. Institutional papers illuminate disciplinary foundings. Travel deepens historiography.
+
 ## Key ideas
 - Riemann functions dualism parallels mediants Harmonielehre German pedagogical systems.
 - Schenker Ursatz Urlinie organic wholes backgrounds Kurth energetic lines romantic.

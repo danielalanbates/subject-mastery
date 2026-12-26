@@ -28,6 +28,8 @@ Students should also tune monochords to ratios aurally. Embodied intervals teach
 
 Students should also sing Guidonian hexachords in liturgical contexts. Chant laboratories recover medieval hearing practically. Embodiment validates historical theory.
 
+Students should also compare Greek genera with Indian shruti systems. Cross cultural tuning expands foundational scope. Comparison decenter Hellenic exclusivity.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

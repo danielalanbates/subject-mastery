@@ -31,6 +31,9 @@ Students should conclude dignity seminars secular theistic common worth grounds 
 Students should also read Amsterdam Declaration humanist values texts primary seminars dignity commitments. Declaration texts reasons rights responsibilities planet students quote accurately. Secular humanism dignity advanced level is Amsterdam primary documents. Rights declared humanly. Duties planet responsibility.
  Primary declarations quoted students humanist commitments seminar discussions ground.
 
+Students should summarize dignity foundations essays capacities Kant species imago grounds marginal cases. Essays equal worth persons secular theistic foundations evaluations. Secular humanism advanced level is comparative dignity essays. Grounds weighed. Cases judged.
+
+
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.
 - Naturalistic dignity capacities autonomy vulnerabilities capabilities marginal cases equal worth persons grounds.

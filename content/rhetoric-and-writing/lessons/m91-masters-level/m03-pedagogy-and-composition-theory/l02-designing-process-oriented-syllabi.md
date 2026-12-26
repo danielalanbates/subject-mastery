@@ -26,6 +26,8 @@ Students should also differentiate process support advanced beginners wise. Novi
 
 Students should also pilot syllabi workloads with colleagues feedback. Peer review syllabi before semester starts. Colleagues catch pacing blindspots.
 
+Students should also schedule conferences before deadlines major wise. Early meetings prevent end term bottlenecks. Timing manages instructor labor.
+
 ## Key ideas
 - Process syllabi backward outcomes sequences staged assignments calendars milestones.
 - Invention prewriting drafting conferences peer instructor feedback revision cycles.

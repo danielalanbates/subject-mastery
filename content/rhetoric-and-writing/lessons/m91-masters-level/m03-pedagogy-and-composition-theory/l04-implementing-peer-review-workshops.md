@@ -26,6 +26,8 @@ Students should also use written response sheets before discussion. Silent readi
 
 Students should also rotate workshop roles every session new. Rotation prevents status hierarchies ossifying groups. Varied responsibilities build empathy reviewers.
 
+Students should also debrief authors after workshops uptake wise. Writers report decisions taken reasons. Reflection closes peer learning loops.
+
 ## Key ideas
 - Peer workshops groups protocols roles facilitators timekeepers summarizers authors.
 - Bruffee collaborative knowledge Elbow teacherless writing nonjudgmental feedback models.

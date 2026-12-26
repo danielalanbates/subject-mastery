@@ -26,6 +26,8 @@ Students should also involve external readers portfolio evaluations. Community a
 
 Students should also archive norming papers anonymized examples. Calibration sets support future rater training. Archives improve consistency programs.
 
+Students should also double score borderline portfolios blind wise. Second readers check judgment consistency. Moderation improves fairness outcomes.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

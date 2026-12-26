@@ -26,6 +26,8 @@ Students should also address digital composition turns present. Multimodal liter
 
 Students should also interview retired composition teachers historically. Institutional memory preserves paradigm transitions vividly. Oral histories supplement published scholarship.
 
+Students should also trace WAC program foundings campus wise. Institutional histories reveal composition authority negotiations. Archives document disciplinary expansion.
+
 ## Key ideas
 - Berlin current traditional rhetoric paradigms epistemologies expression histories scholarship.
 - Murray process expressivism invention prewriting drafting revising movements pedagogy.

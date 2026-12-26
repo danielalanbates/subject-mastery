@@ -26,6 +26,8 @@ Students should also study audio comments technology responses. Voice feedback c
 
 Students should also audit own comments students patterns annually. Response habits ossify unnoticed teaching wise. Audits improve feedback intentionality.
 
+Students should also confer students conferences brief structured wise. Short focused dialogues target revision priorities. Efficiency preserves relationships learning.
+
 ## Key ideas
 - Marginal comments conferences praise correction directive modes student writing feedback.
 - Sommers Nancy revision commentaries Straub effectiveness typologies audit studies.

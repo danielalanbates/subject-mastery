@@ -40,6 +40,8 @@ Students should also grade endpoint treatment quality in peer derivations. Grade
 
 Students should also archive graded derivations with dated revisions. Versioned grades show improving endpoint honesty.
 
+Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Hamilton principle action stationary true motions making intervals time over analytical dynamics energy functionals equations deriving.
 - Action integral kinetic minus potential time integrated particle equations stationarity fixed endpoints deriving concretely power variational showing.

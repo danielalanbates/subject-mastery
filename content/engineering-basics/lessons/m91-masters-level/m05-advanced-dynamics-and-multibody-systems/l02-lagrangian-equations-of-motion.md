@@ -40,6 +40,8 @@ Students should also grade coordinate singularity awareness in peer derivations.
 
 Students should also archive graded derivations with dated revisions. Versioned grades show improving singularity honesty.
 
+Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Lagrangian equations generalized coordinates dynamics kinetic potential energies through mass matrices force vectors systematically emerging functions energy.
 - Derivation Euler Lagrange L defining kinetic minus potential pendulum equations deriving angular Cartesian coordinates both advantages comparison showing coordinates.

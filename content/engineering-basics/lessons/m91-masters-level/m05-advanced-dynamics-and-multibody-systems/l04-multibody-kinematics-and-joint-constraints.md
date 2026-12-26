@@ -40,6 +40,8 @@ Students should also grade mobility counting in peer models. Graded counting pre
 
 Students should also archive graded models with dated revisions. Versioned grades show improving mobility honesty.
 
+Students should also share graded models in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Multibody kinematics rigid bodies interconnected joints mechanical constraint equations joint types freedoms relative eliminating modeling mechanism errors prevention constraints first.
 - Position orientation rigid body parameterization translation rotation matrices pose systems describing completely chains kinematic open loop through computing poses.

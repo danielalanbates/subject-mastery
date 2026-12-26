@@ -40,6 +40,8 @@ Students should also grade invariant identification in peer briefings. Graded id
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving invariant honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Hamiltonian mechanics phase space canonical coordinates reformulating dynamics symplectic structure preserving flows exactly equations generating.
 - Legendre transform momenta conjugate coordinates independent variables swapping roles pendulum Lagrangian Hamiltonian transforming explicitly structure canonical showing.

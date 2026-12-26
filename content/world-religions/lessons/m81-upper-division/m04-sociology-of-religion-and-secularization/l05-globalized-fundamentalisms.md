@@ -26,7 +26,7 @@ Students should conclude fundamentalisms seminars reactive families media retrie
 
 
 Students should read Marty Appleby Fundamentalism Project volumes families traits primary comparative seminars movements. Primary Fundamentalism Project texts five families ideologies institutions leaders students compare cases. Globalized fundamentalisms advanced level is Marty Appleby primary project study. Families share traits selective retrieved enemies elect outsiders absolutely authorities scriptural literalisms.
-
+ Literalisms scriptural authorities absolutely movements students families fundamentalist traits compare project.
 
 ## Key ideas
 - Marty Appleby Fundamentalism Project five families reactive ideologies selective traditions enemies elects comparative worldwide traits.

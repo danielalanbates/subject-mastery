@@ -13,6 +13,9 @@ For practice derive truss beam element stiffnesses assemble globals impose bound
 Students should assemble a two-member truss stiffness system by hand before opening any software. They compute each member stiffness in local coordinates, transform it with direction cosines, and add contributions at shared nodes. Imposing support conditions then partitions the equations into free and prescribed parts. Solving the reduced system gives free nodal displacements, and back-substitution gives reactions. This manual assembly demystifies finite element programs, which repeat exactly these steps at scale. Students should verify equilibrium of the recovered reactions as a final check.
 
 
+Students should derive the beam element stiffness coefficients from cubic shape functions in a guided exercise. They impose unit end displacements one at a time and compute the forces required. Those columns of the stiffness matrix show familiar carry-over factors for prismatic members. Fixed-end forces from transverse loads are then added as equivalent nodal load vectors. Students should check symmetry of the assembled matrix as an arithmetic safeguard. Any asymmetry signals a transformation or assembly error worth finding immediately.
+
+
 ## Key ideas
 - Element stiffness local coordinates truss axial beam bending matrices members relate nodal forces displacements.
 - Global assembly connectivity transformation matrices direction cosines rotations coordinates members elements combine systematically.

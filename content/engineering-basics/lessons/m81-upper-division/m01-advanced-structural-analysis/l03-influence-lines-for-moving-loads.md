@@ -13,6 +13,9 @@ For practice construct influence lines reactions moments shears truss members pl
 Students should draw the influence line for midspan moment in a simply supported beam using Muller Breslau reasoning. Releasing the moment at midspan and imposing a small rotation produces two straight segments. Those segments give the moment ordinate for a unit load at any position. Students then place a uniform load only where ordinates are positive if they seek maximum positive moment. They should contrast that with placing the load where ordinates are negative for maximum negative moment. Envelope thinking prevents the common error of covering the whole span automatically.
 
 
+Students should compute maximum shear at a section by placing axle groups according to influence-line ordinates. The largest ordinates near the section govern, so axles cluster there for maximum effect. Uniform loads cover only positive or only negative ordinate regions depending on the desired extreme. Absolute maximum moment in a beam often occurs under an axle near midspan, not exactly at midspan. Students should verify that subtlety with a two-axle example. Envelope diagrams then wrap all section maxima into a design curve.
+
+
 ## Key ideas
 - Influence ordinates unit load positions reactions moments shears deflections response functions moving loads define.
 - Muller Breslau release constraints dummy displacements deflected shapes influence ordinates reciprocal principle derive.

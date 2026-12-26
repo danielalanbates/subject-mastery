@@ -13,6 +13,9 @@ For practice compute Euler criticals effective lengths slenderness regimes imper
 Students should compute Euler critical loads for the same column with pinned, fixed, and cantilever ends. The effective-length factors of one, one-half, and two change critical loads by factors of sixteen between extremes. Students should then compute slenderness ratios and check whether critical stresses stay below the proportional limit. If Euler stresses exceed yield, they must switch to code formulas for short and intermediate columns. This sequence teaches students that buckling formulas are regime-specific, not universal.
 
 
+Students should examine a failed slender column case history in seminar discussion. Often the investigation finds inadequate lateral bracing rather than undersized cross-sections. Effective length depends on bracing points actually provided, not on the designer's hopes. Students should sketch how one missing brace doubles effective length and quarters critical load. That arithmetic explains why erection-stage buckling collapses recur in practice. Inspection of bracing therefore belongs in every stability review.
+
+
 ## Key ideas
 - Euler critical loads pinned sine modes differential equations inertia lengths end conditions effective factors derive.
 - Effective length factors pinned fixed free restraints equivalent buckling lengths column end conditions approximate.

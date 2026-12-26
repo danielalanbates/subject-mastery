@@ -13,6 +13,9 @@ For practice compute truss beam frame deflections unit load virtual works real s
 Students should compute a cantilever beam tip deflection by virtual work in a worked seminar example. They apply a unit load at the tip and draw the virtual moment diagram. They then integrate the product of real and virtual moments divided by flexural rigidity along the span. The result matches the familiar cubic deflection formula, which confirms the method. Students should then repeat the calculation for a simply supported beam under uniform load using moment-area graphs. Comparing the two cases shows how unit-load placement controls which deflections are easy to find.
 
 
+Students should state explicitly which deformation modes they neglect in each virtual-work calculation. Beam problems usually neglect axial and shear strain energy because bending dominates. Truss problems need only axial energy, which simplifies summations greatly. Frame problems may need axial terms for columns under large gravity loads. Examiners expect students to justify omissions rather than silently assuming them. A short assumptions paragraph therefore belongs in every virtual-work solution.
+
+
 ## Key ideas
 - Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.
 - Truss deflections unit load methods real member forces virtual forces axial stiffness summations compute.

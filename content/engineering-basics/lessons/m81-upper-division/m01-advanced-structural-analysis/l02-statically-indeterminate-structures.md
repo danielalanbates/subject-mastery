@@ -13,6 +13,9 @@ For practice classify redundancies formulate force slope deflection compatibilit
 Students should solve a propped cantilever by the force method in a structured exercise. They release the prop reaction as the redundant and impose zero deflection at the prop. Compatibility then gives the redundant directly from the cantilever tip deflection under the applied load. This small case teaches the logic of redundants better than a large frame. Students should then set up slope-deflection equations for the same beam and verify the same reactions. Seeing both methods agree builds confidence in compatibility reasoning.
 
 
+Students should classify structures before analyzing them by counting equilibrium equations, reactions, and internal releases. A frame with internal hinges loses redundancies equal to the usable releases. Mechanisms result when constraints are insufficient, regardless of member strengths. Counting exercises teach students to distinguish unstable geometry from indeterminate strength. They should also note that indeterminate structures redistribute loads after yielding, which determinate structures cannot do. That post-yield redistribution is a major practical advantage of redundancy.
+
+
 ## Key ideas
 - Indeterminate reactions exceed equilibrium redundants compatibility deformations stiffnesses unknowns additional equations require.
 - External internal redundancies degrees reactions members joints hinges counting classifications determine before methods select.

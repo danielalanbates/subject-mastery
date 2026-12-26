@@ -30,6 +30,10 @@ Students should also keep a Vedanta terms log for this module. Entries should de
 
 Students should then re-read one translated passage from Shankara in seminar. Slow reading exposes argumentative texture summaries miss. Discussion follows the passage joints. Primary voices correct textbook stereotypes.
 
+Students should also log Vedanta terms with insider definitions. Logged terms prevent translation drift in comparative work.
+
+Students should also study modern Advaita teachers and their audiences. Reception packaging changes doctrine encounter quality noticeably.
+
 ## Key ideas
 - Advaita Vedanta atman brahman nonduality maya ignorance liberation knowledge Shankara claims.
 - Ramanuja qualified nondualism distinction self world unity schools contrast internal diversity.

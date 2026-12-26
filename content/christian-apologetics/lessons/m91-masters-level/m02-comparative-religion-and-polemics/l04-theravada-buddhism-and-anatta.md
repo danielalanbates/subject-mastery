@@ -30,6 +30,10 @@ Students should also keep an aggregates log for this module. Entries should defi
 
 Students should then re-read one translated discourse passage in seminar. Slow reading exposes analysis textures summaries miss. Discussion follows passage joints closely. Primary texts correct stereotypes efficiently.
 
+Students should also log aggregate analyses with textual examples. Logged analyses prevent vague emptiness generalizations here.
+
+Students should also study Theravada commentaries on nibbana carefully. Commentarial precision guards against nihilist misreadings.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

@@ -30,6 +30,10 @@ Students should also keep a prophecy texts log for this module. Entries should r
 
 Students should then re-read the Isaiah passage in Hebrew and translation. Slow textual reading exposes features both traditions exploit. Discussion follows the Hebrew joints. Primary text discipline governs dialogue.
 
+Students should also study messianic proof texts in medieval Jewish polemic. Maimonides criteria reshaped later Jewish expectations durably.
+
+Students should also log comparative readings with charity grades. Graded logs prevent polemical flattening of both traditions.
+
 ## Key ideas
 - Rabbinic Judaism messianic prophecy Isaiah Daniel covenant history readings comparative study.
 - Second Temple expectation diversity Davidic priestly heavenly deliverance Dead Sea apocalypses mapping.

@@ -30,6 +30,10 @@ Students should also keep a doctrine chart log for this module. Entries should r
 
 Students should then re-read one insider doctrinal statement in seminar. Slow reading exposes self understanding summaries distort. Discussion tests chart accuracy. Primary statements correct inherited stereotypes.
 
+Students should also log doctrine formulations with insider wording first. Formulation-first logs sustain fair critique discipline here.
+
+Students should also study ecumenical assessment differences among churches. Differing criteria explain differing verdicts instructively.
+
 ## Key ideas
 - Mormonism Godhead three beings unity purpose Nicene essence contrast precise formulation.
 - Continuing revelation additional scripture Book Mormon canon claims insider sources summary.

@@ -30,6 +30,10 @@ Students should also keep a Quranic Jesus log for this module. Entries should re
 
 Students should then re-read one Quran passage and one Gospel passage in seminar. Slow parallel reading exposes framing differences directly. Discussion follows textual joints closely. Primary texts prevent caricature formation.
 
+Students should also log Quranic Jesus passages with Christian contrasts. Logged contrasts sustain accurate dialogue summaries here.
+
+Students should also study early Muslim-Christian debate translations. Medieval debate literature shows inherited argument patterns clearly.
+
 ## Key ideas
 - Islamic Christology Jesus prophet Messiah divinity denial crucifixion denial Quranic affirmations inventory.
 - Tahrif corruption doctrine meaning manuscript distinction developments charges early later formulations separation.

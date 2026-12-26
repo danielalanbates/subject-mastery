@@ -46,6 +46,8 @@ Students should also rehearse vision summaries aloud in sequence. Spoken sequenc
 
 Students should also file symbol glossaries with confidence ratings. Filed glossaries prevent speculative decoding habits.
 
+Students should also present symbol dossiers in seminar rotation. Spoken defense sharpens decoding claims quickly.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

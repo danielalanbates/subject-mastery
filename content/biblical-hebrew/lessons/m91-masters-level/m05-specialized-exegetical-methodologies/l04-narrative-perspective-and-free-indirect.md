@@ -46,6 +46,8 @@ Students should also rehearse knowledge charts aloud scene by scene. Spoken char
 
 Students should also file knowledge charts with scene citations. Filed charts support later narrative theology work.
 
+Students should also present knowledge charts in seminar rotation. Spoken defense sharpens focalization claims quickly.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

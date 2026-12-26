@@ -46,6 +46,8 @@ Students should also rehearse field maps aloud term by term. Spoken maps fix con
 
 Students should also file field maps with attestation counts. Filed maps let peers audit membership claims.
 
+Students should also present field maps in seminar rotation. Spoken defense sharpens membership claims quickly.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

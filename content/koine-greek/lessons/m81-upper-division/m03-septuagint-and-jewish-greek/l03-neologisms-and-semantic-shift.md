@@ -23,7 +23,7 @@ Eucharistia semantic pathways thanksgiving benefits gratitude sacramental meals 
 Basileia kingdom semantic range students map rule realm reign kingship domains contexts. Kingdom God phrases abstract reign concrete territories persons entries debates. Students should classify basileia occurrences domains parallel passages. Neologisms semantic shift advanced level is kingdom semantics exegesis. Reigns abstract. Realms concrete.
 
 Agape love vocabulary students compare phileo eros agape lexemes Christian usages. Agape common Greek prevalence love charity specialization debates. Students should trace agape occurrences Septuagint classics papyri Christian texts. Semantic shift advanced level is love vocabularies histories. Commons specialize. Charity theologizes love.
- Domain maps occurrences turn semantic shift assertions into checkable lexical arguments examinations reward.
+ Domain maps occurrences turn semantic shift assertions into checkable lexical arguments examinations reward. Occurrence maps across corpora let students date semantic specializations rather than merely assert them.
 
 ## Key ideas
 - Neologisms transliterations Hebrew loanwords Greek coinages Septuagint Christian vocabularies enter.

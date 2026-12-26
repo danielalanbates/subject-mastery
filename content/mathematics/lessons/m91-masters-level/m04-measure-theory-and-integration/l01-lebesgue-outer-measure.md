@@ -17,7 +17,7 @@ Students should also study Hausdorff measure generalizations dimensions sets fra
 Students should also examine outer measures through metric outer measure regularity conditions induced metric spaces Borel sets measurable automatically become. Students should prove metric outer measures Borel sets measurable splitting distance-separated pairs arguments. Carathéodory constructions measures metric spaces Hausdorff measures build thereby. Metric measure geometry fields grow outer measure foundations applied spaces. Gromov-Hausdorff concepts measure structures spaces compare later research. Outer measure abstraction unifies constructions disparate superficially.
 
 Students should also study sigma finiteness partitioned countable finite measure pieces measurability constructions simplifying regularity arguments during foundations exercises. Sigma finite decompositions spaces countable unions finite measure sets exhaustions provide. Students should reduce general measure proofs sigma finite cases WLOG arguments validly. Standard space reductions measure theory proofs streamline assumptions sigma finiteness often harmless. Hypothesis management measure theorems students learn track carefully applications.
-
+ Carefully track assumptions finiteness sigma theorems measure students learn applications management hypothesis.
 
 ## Key ideas
 - Outer measure infima coverings monotonicity countable subadditivity holds arbitrary sets universally.

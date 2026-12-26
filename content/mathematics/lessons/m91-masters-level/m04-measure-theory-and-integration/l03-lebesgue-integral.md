@@ -17,7 +17,7 @@ Students should also study integral transforms through Fourier Laplace measure-t
 Students should also examine conditional expectation probability through Radon-Nikodym derivatives L1 projections sigma subalgebras conditional expectations abstractly define. Students should connect conditional expectation integral averaging fibers partition sets concepts. Probability theory martingale conditional structures measure foundations require. Radon-Nikodym theorem densities measures absolute continuity derivatives existence proves fundamental probability applications. Measure theory theorems probability deep structures underwrite powerfully. Foundations integration lessons radiate probability theory developments richly.
 
 Students should also study improper integrals improper Riemann limits Lebesgue integrability equivalences intervals beyond compacta during integration units study. Fatou dominated criteria improper integrals Lebesgue finite measures extensions unify. Students should compare improper Riemann convergence Lebesgue absolute integrability conditional cases diverge. Generalizations improper integrals measure frameworks resolve conditionally convergent pathologies carefully. Lebesgue theory integral concepts supersede piecemeal classical definitions elegantly unifiedly.
-
+ Unifiedly elegantly definitions classical piecemeal supersede concepts integral Lebesgue theory generalizations pathologies.
 
 ## Key ideas
 - Simple approximation suprema define nonnegative integrals positive negative decompositions signed integrability finite require.

@@ -13,6 +13,9 @@ For practice formalize logical evidential evil arguments free will soul making s
 Students should formalize Plantinga FWD modal arguments three premises worlds feasible  conclusions seminars diagrams. Modal formalizations transworld depravity actualizations libertarian theodicies distinguish defenses theodicies. Evil theodicy advanced level is Plantinga modal formalization practice. Defenses consistent God evil shows possibility. Theodicies explain actual permission reasons.
 
 
+Adams horrendous evils students examine defeats integrations identities God presence cruciform participations theodicies. Marilyn Adams Horrendous Evils Life Meanings God intimacy defeats person relative goods. Students should compare Adams Hick Plantinga Rowe arguments frameworks. Evil theodicy advanced level is Adams horrendous defeats theodicy. Balances global insufficient persons. Integrations defeat evils meaningfully eschatologically.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

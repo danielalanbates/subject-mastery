@@ -13,6 +13,9 @@ For practice compare Kierkegaard Sartre Camus Marcel faiths freedoms absurd inwa
 Students should read Kierkegaard Concluding Unscientific Postscript subjective truth inwardness primary passages seminars leap. Primary Kierkegaard texts existence thinkers objective uncertainties passionate appropriations. Existentialism faith advanced level is Kierkegaard primary inwardness study. Truths subjectivity existentially appropriated. Objectives uncertainty inward passion believed religiously.
 
 
+Sartre Sartre bad faith students analyze waiter roles self deceptions freedoms facts transcendences projects. Pour soi pour autrui consciousness projects others gazes. Students should diagnose bad faith cases existential freedoms responsibilities. Existentialism faith advanced level is Sartrean bad faith analyses. Selves flee freedoms roles. Projects authentic responsibilities ownership require.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

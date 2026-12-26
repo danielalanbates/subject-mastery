@@ -13,6 +13,9 @@ For practice compare Hick Real inclusivist exclusivist salvations truth claims i
 Students should diagram Hick noumena phenomena responses salvations seminars Real manifestations personal impersonal forms. Diagrams pluralistic hypothesis incarnations avatars nirvana Brahman responses. Pluralism diversity advanced level is Hick diagramming hypotheses practice. Real noumenally one. Phenomena responsively many salvific traditions.
 
 
+Religious diversity demographic arguments students survey world religions adherents plurality beliefs incompatible salvations epistemic peer disagreements. Diversity evidences pluralism exclusivisms peer disagreement epistemologies philosophers. Students should weigh disagreement arguments exclusivist inclusivist responses. Pluralism diversity advanced level is disagreement rationality religious beliefs epistemologies. Peers disagree salvations. Rationalities persist diverse traditions.
+
+
 ## Key ideas
 - Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
 - Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.

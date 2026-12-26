@@ -17,7 +17,7 @@ Students should also study aptamer therapeutics folding oligonucleotides into ta
 Students should also examine CRISPR guide RNA therapeutics delivering editors through LNPs transiently during in vivo editing study. mRNA-encoded Cas9 expression limits nuclease persistence reducing off-target exposures temporally. Guide chemical modifications improve stability and editing efficiencies in primary cells. Students should quantify editing outcomes by deep sequencing allelic distributions precisely. Transient editor delivery balances efficacy against genomic safety considerations.
 
 Students should also assess oligonucleotide toxicities through hybridization-dependent and chemistry-dependent mechanisms during safety evaluation study. Thrombocytopenia and complement activation liabilities emerge from phosphorothioate class effects sequence-independently. Students should screen candidate sequences for innate immune stimulation motifs preclinically. Safety pharmacology distinguishes on-target exaggeration from chemistry class toxicities. Therapeutic windows depend on both sequence and chemistry selections jointly.
- Sequence and chemistry selections jointly determine therapeutic windows for oligonucleotide candidates. indeed. indeed in practice.
+ Sequence and chemistry selections jointly determine therapeutic windows for oligonucleotide candidates. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Antisense gapmers, splice switchers, and siRNAs modulate RNA targets through cleavage, blocking, and RISC mechanisms distinctly.

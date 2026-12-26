@@ -22,6 +22,10 @@ Students should also study pathogens through tuberculosis plagues diseases genom
 
 Students should also examine zooarchaeology paleoethnobotany reconstructing subsistence next lesson following themes following sequence following bioarchaeology archaeological science following. Students should assess replicabilities findings libraries singleness. Labels populations contexts archaeologies components ancestries. Graduate archaeological geneticists should master ancient genomes. History thus heredities migrations pasts students reconstruct ethically.
 
+Students should also report coverage depths honestly. Low coverage genomes support broad ancestry only. Fine kinship claims need higher coverage.
+
+Editors should also require contamination estimates in publications. Modern DNA percentages belong in methods. Transparency lets readers weight conclusions.
+
 ## Key ideas
 - Postmortem damage deamination fragment length petrous teeth sampling extraction libraries authentication.
 - Shotgun sequencing targeted SNP capture mitochondrial Y chromosome nuclear genome haplogroups.

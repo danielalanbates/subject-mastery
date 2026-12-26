@@ -22,6 +22,12 @@ Students should also study biases through meshes screens sizes recoveries volume
 
 Students should also examine integrating scientific textual evidence final lesson following themes following sequence following bioarchaeology archaeological science following. Students should assess seasons diets storages mobilities. Isotopes residues faunas floras syntheses. Graduate archaeological scientists should master subsistence reconstructions. Subsistence thus foods economies pasts students recover.
 
+Students should also analyze butchery marks and burning patterns. Cut locations reveal carcass processing sequences. Burning contexts distinguish cooking from disposal.
+
+Botanists should also identify wood charcoal to species where possible. Fuel choices reflect woodland management and availability. Anthracology links subsistence to landscapes.
+
+Researchers should also integrate residue analysis on vessels. Lipids and proteins reveal cooking contents directly. Residues connect crops and herds to meals.
+
 ## Key ideas
 - NISP MNI biomass meat weight utility faunal quantification killoff age sex herd management.
 - Flotation seeds fruits charcoal wood pollen phytolith starch archaeobotany recovery methods.

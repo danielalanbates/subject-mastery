@@ -22,6 +22,12 @@ Students should also study Bayesians through priors likelihoods posteriors strat
 
 Students should also examine comparative early states global perspectives next module following themes following sequence following comparative early states global perspectives following. Students should assess replicabilities workflow opens data underlyings. Trusts interdisciplinaries syntheses narratives. Graduate archaeological synthesizers should master integration. Evidence thus laboratories archives pasts students combine critically.
 
+Students should also date short lived samples preferentially. Seeds and twigs avoid old wood effects. Sample selection shapes chronological accuracy.
+
+Analysts should also separate measurement error from model uncertainty. Laboratory precision does not remove calibration ambiguity. Both error sources belong in reports.
+
+Teams should also archive samples for reanalysis. Future methods will ask new questions of old material. Curation preserves interdisciplinary options.
+
 ## Key ideas
 - Tablets papyri inscriptions texts genres rhetoric propaganda corroboration textual criticism biases.
 - Radiocarbon calibration IntCal dendrochronology wiggle matching TL OSL dating methods chronologies.

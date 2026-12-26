@@ -22,6 +22,10 @@ Students should also study pathologies through periostitises osteomyelitides tub
 
 Students should also examine isotope analysis diet mobility environment next lesson following themes following sequence following bioarchaeology archaeological science following. Students should assess permissions legals wishes descendants protocols consent. Biases preservations demographies taphonomies populations claims. Graduate osteologists should master skeletal evidence ethics. Basics thus ancient bodies healths students read responsibly.
 
+Students should also record entheseal changes cautiously. Activity markers reflect age and body size strongly. Occupational inferences need population comparisons.
+
+Researchers should also preserve bones for future methods. Sampling today should leave material for tomorrow. Minimal destructive analysis is an ethical standard.
+
 ## Key ideas
 - Osteoblast osteoclast remodeling bone biology inventories skull pelvis long bones elements completeness.
 - MNI minimum individuals pairs counts fragmentations sides skeletal assemblage quantification methods.

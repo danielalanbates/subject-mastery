@@ -22,6 +22,10 @@ Students should also study isoscapes through predicted geographic values uncerta
 
 Students should also examine ancient DNA population history next lesson following themes following sequence following bioarchaeology archaeological science following. Students should assess ranges locals anchors samples. Errors models mixings diets reports. Graduate archaeological scientists should master isotopes. Analysis thus chemistry lives pasts students trace.
 
+Students should also model diet mixing with uncertainty. Single source diets simplify real meals. Bayesian mixing models report plausible ranges.
+
+Analysts should also sample modern reference foods locally. Market imports distort ancient baselines. Local wild and cultivated references anchor interpretations.
+
 ## Key ideas
 - Stable isotope ratios delta per mil mass spectrometry carbon nitrogen oxygen strontium sulfur.
 - Collagen carbon nitrogen trophic levels C three C four marine terrestrial protein diets.

@@ -48,7 +48,7 @@ Students should also file symbol glossaries with confidence ratings. Filed gloss
 
 Students should also present symbol dossiers in seminar rotation. Spoken defense sharpens decoding claims quickly.
 
-Students should also archive decoding analyses with dated revisions. Versioned analyses show evidence driven change clearly.
+Students should also archive decoding analyses with dated revisions. Versioned analyses show evidence driven change
 
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.

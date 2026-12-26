@@ -42,13 +42,13 @@ Students should also trace sympathy shifts across a whole novelistic narrative. 
 
 Students should also log focalizer shifts chapter by chapter. Shift logs expose narrative design across long stories.
 
-Students should also rehearse knowledge charts aloud scene by scene. Spoken charts expose perspective gaps clearly.
+Students should also rehearse knowledge charts aloud scene by scene. Spoken charts expose perspective gaps
 
 Students should also file knowledge charts with scene citations. Filed charts support later narrative theology work.
 
 Students should also present knowledge charts in seminar rotation. Spoken defense sharpens focalization claims quickly.
 
-Students should also archive perspective analyses with dated revisions. Versioned analyses show evidence driven change clearly.
+Students should also archive perspective analyses with dated revisions. Versioned analyses show evidence driven change
 
 Students should also grade each focalization claim by textual support. Graded claims prevent thin evidence from hardening.
 

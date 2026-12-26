@@ -36,7 +36,7 @@ Students should also rehearse narrative chaining aloud extemporaneously. Spoken 
 
 Students should also file frequency lists from reading samples. Filed lists set realistic vocabulary goals.
 
-Students should also study standard openings in legal collections. Normative openings formulate applicable cases clearly.
+Students should also study standard openings in legal collections. Normative openings formulate applicable cases
 
 Students should also log deviation examples found in extensive reading. Logged deviations build diachronic instincts gradually.
 

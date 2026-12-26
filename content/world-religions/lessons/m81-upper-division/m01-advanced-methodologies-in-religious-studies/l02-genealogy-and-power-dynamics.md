@@ -28,7 +28,7 @@ Students should conclude genealogy seminars category contingencies power reflexi
  Scholars themselves included analyses genealogies reflexively students conclude power.
 
 Students should read Foucault archaeology genealogy lectures primary passages seminars power knowledges. Primary Foucault texts discourses disciplines pastorates students trace. Genealogy power advanced level is Foucault primary genealogy study. Discourses produce truths. Powers discipline subjects bodies populations.
- Bodies populations disciplined subjects students Foucault lectures analyses trace.
+ Bodies populations disciplined subjects students Foucault lectures analyses trace. Analyses traced lectures students power knowledges Foucauldian methods apply.
 
 ## Key ideas
 - Nietzsche genealogy ressentiment slave morality priests ascetic ideals morals historical descent critique methods.

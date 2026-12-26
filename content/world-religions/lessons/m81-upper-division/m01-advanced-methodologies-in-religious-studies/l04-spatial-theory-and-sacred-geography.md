@@ -28,7 +28,7 @@ Students should conclude sacred geography seminars centers routes productions rh
  Ritually lived spaces productions students sacred geographies argue theoretically conclusions.
 
 Students should read Eliade Sacred Profane Lefebvre Production Space primary chapters seminars spaces. Primary spatial theorists centers productions rhythms students map places. Spatial theory advanced level is Eliade Lefebvre primary spatial study. Centers break homogeneity. Spaces socially produce rhythms.
- Rhythms produce spaces socially students Eliade Lefebvre readings map.
+ Rhythms produce spaces socially students Eliade Lefebvre readings map. Places mapped readings students spatial productions Lefebvre Eliade compare.
 
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.

@@ -21,7 +21,7 @@ Independence evidence strands students test overlapping sources Gospels testimon
 
 
 Students presenting Bayesian cases should state priors likelihoods sources sensitivities appendices arguments inspectable. Transparent toy models examiners credit conclusions proportioned assumptions actually support. Bayesian cumulative advanced level is transparent probabilistic apologetics. Assumptions stated. Posteriors graded.
-
+ Examiners credit transparent assumptions toy models students state appendices clearly.
 
 ## Key ideas
 - Bayes theorem priors likelihoods posteriors Bayes factors evidence confirmations update beliefs quantitatively.

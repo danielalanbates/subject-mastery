@@ -21,7 +21,7 @@ Phenomenology prayer descriptions students write first person epoché exercises 
 
 
 Students writing phenomenological descriptions should practice epoché exercises bracketing existence claims supervisors evaluate. Descriptive discipline essences intentional structures traditions comparisons produce. Phenomenological divine advanced level is bracketed descriptive scholarship. Judgments suspended. Descriptions structured consciousness.
-
+ Supervised epoché exercises build descriptive habits existence judgments ordinarily rush past unnoticed.
 
 ## Key ideas
 - Husserlian epoché brackets natural attitudes phenomena essences intentional consciousness structures describe.

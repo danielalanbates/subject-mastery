@@ -21,7 +21,7 @@ Anonymous testimonies scriptures students evaluate authorial identities testimon
 
 
 Students evaluating gospel testimonies should apply reductionist anti reductionist standards cases explicitly arguments. Witness chains defeaters credibility conditions testimonial warrants. Testimony advanced level is gospel testimonial epistemology applications. Standards applied. Defeaters weighed.
-
+ Explicit standards applications gospel cases show examiners testimonial models students actually use.
 
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.

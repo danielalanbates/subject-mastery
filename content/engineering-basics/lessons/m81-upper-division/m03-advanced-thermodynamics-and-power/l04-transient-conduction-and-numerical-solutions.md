@@ -17,7 +17,7 @@ Students should solve a slab quench problem by Heisler charts and then by one-te
 
 
 Students should validate their finite-difference code against a lumped-capacitance limit case. A very small Biot number specimen should follow the exponential lumped solution closely. Agreement in that limit verifies coding errors are absent in simpler physics. Students should then remove the lumped restriction and study internal gradients. Validation ladders like this are professional expectations. Examiners ask how students know their code is right.
- Examiners routinely ask how students know their conduction code is right. Analytic comparisons remain the cheapest insurance against silent coding errors in thermal simulations. Mesh refinement studies should accompany every numerical conduction result students report for grading. Mesh refinement studies belong beside every numerical conduction result reported for grading.
+ Examiners routinely ask how students know their conduction code is right. Analytic comparisons remain the cheapest insurance against silent coding errors in thermal simulations. Mesh refinement studies should accompany every numerical conduction result students report for grading. Mesh refinement studies belong beside every numerical conduction result reported for grading. indeed.
 
 ## Key ideas
 - Lumped capacitance Biot below zero point one uniform temperatures exponential decays time constants resistances.

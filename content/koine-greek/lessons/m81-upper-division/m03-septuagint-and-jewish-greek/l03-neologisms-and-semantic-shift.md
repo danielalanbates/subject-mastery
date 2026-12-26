@@ -15,7 +15,7 @@ Lexicon resources semantic domains Louw Nida BDAG students use entries usage cla
 Theological term studies students guard word meanings theologies systems. Words concepts distinctions Barr warnings theologies arguments lexemes contexts authors. Students should state theological conclusions arguments not word glossaries alone. Semantic shift advanced level is word concept method discipline. Concepts argued. Words evidence.
 
 
-Loanwords Christian vocabulary Jesus movement Greek neologisms Christianoi Acts labels outsiders. Students should trace Christianoi first usages la? Labels outsiders insiders lexical histories. Semantic shift advanced level is early Christian vocabulary origins. Labels imposed. Communities adopt names.
+Loanwords Christian vocabulary Jesus movement Greek neologisms Christianoi Acts labels outsiders. Students should trace Christianoi first usages. Labels imposed by outsiders became insider names; lexical histories differ. Semantic shift advanced level is early Christian vocabulary origins. Labels imposed. Communities adopt names.
 
 Eucharistia semantic pathways thanksgiving benefits gratitude sacramental meals senses narrowing developers. Students should map eucharist vocabulary Paul Corinthian meals later liturgies. Neologisms advanced level is sacramental semantic histories. Thanks become meals. Words specialize ritual uses.
 

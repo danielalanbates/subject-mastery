@@ -23,7 +23,7 @@ Psalms Greek Hebrew alignments students compare superscriptions headings numeral
 Chronologies genealogies Genesis numbers students collate totals ages begetting sums variants. Masoretic Greek Samaritan Pentateuch chronologies flood patriarch ages systems diverge. Students should tabulate Genesis five eleven numbers editions traditions. Text comparison advanced level is chronology textual criticism. Numbers systems diverge. Editions compute ages.
 
 Isaiah scroll Great Isaiah scroll Hebrew Greek alignments students example. Great Isaiah scroll readings Masoretic agreements variants Greek translations prophecy books. Students should collate Isaiah passages columns scrolls editions. Comparing advanced level is prophetic textual traditions witnesses. Scrolls long. Agreements frequent.
-
+ Chronology tables make divergent numbering systems impossible miss students collating columns carefully.
 
 ## Key ideas
 - Septuagint Masoretic comparisons Jeremiah Samuel Genesis divergences editions orders lengths variants catalog.

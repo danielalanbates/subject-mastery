@@ -25,7 +25,7 @@ Prayer Manasseh Greek liturgical additions students read penitential psalm Greek
 Baruch Greek letters Jeremiah traditions students survey Epistle Jeremiah idol satire Greek. Baruch writings penitential prayers historical frames Greek deuterocanon books. Students should map Baruch Jeremiah epistle Greek styles contents. Apocrypha Greek advanced level is prophetic deuterocanon literatures. Jeremiah letters. Idols mocked Greek wit.
 
 Susanna Daniel Greek courtroom tale elders lust innocence Daniel judge. Greek added story Daniel versions Septuagint Theodotion placements canon positions ends. Students should compare Susanna versions Greek styles placements. Greek Apocrypha advanced level is Greek Daniel additions textual traditions. Elders accuse. Susanna rescued Greek wisdom.
-
+ Placement histories additions show canons forming through copying choices communities made over centuries.
 
 ## Key ideas
 - Apocrypha deuterocanon Greek Tobit Judith Wisdom Sira Maccabees Esther Daniel books canon traditions dispute.

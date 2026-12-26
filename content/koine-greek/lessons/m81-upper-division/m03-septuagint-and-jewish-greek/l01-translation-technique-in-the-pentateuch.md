@@ -23,7 +23,7 @@ Genesis creation vocabulary students trace bara create verbs Greek poieo renderi
 Translator stereotyping equivalences Hebrew particles Greek renderings regularities students quantify books. Waw consecutive kai, hinneh idou behold presentatives, gam kai also equivalents frequency counts. Students should test stereotyping claims corpus counts passages. Pentateuch technique advanced level is quantitative translation analysis. Equivalences stereotyped. Hands habits show.
 
 Alexandrian Greek dialect features Septuagint students identify Koine developments contemporaneous papyri comparisons next module. Vocabulary phonology spellings itacisms manuscripts centuries later copies normalize. Students should date linguistic features manuscripts translations layers. Translation technique advanced level is diachronic Greek corpus analysis. Copies later. Translations earlier.
-
+ Equivalence counts by book turn translation technique claims into testable evidence students present.
 
 ## Key ideas
 - Septuagint Pentateuch Alexandria translators seventy elders legends Aristeas traditions translation origins narrate.

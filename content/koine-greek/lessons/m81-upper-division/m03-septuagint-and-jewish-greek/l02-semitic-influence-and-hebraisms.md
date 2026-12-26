@@ -23,7 +23,7 @@ Targumic Aramaic traditions biblical translations synagogue readings students su
 Idiom calques blessings curses formulas students catalogue Hebrew idioms Greek words. Face shining blessings, hand on thigh oaths, bowels mercies organs emotions Semitic idioms. Students should trace calque meanings Greek readers contexts. Hebraisms advanced level is idiom translation semantics. Organs feel mercies. Faces shine favor.
 
 Word order Semitic influences students measure verb initial narratives topicalizations Greek orders. Hebrew VSO tendencies Greek articles modifiers orders. Students should test word order interference papyri comparisons genre controls. Semitic influence advanced level is syntactic contact quantitative evidence. Orders shift. Grammars interfere.
-
+ Idiom catalogues with papyri controls keep interference claims honest undergraduate seminars rarely achieve.
 
 ## Key ideas
 - Hebraisms waw kai narratives construct genitives parataxis idioms Semitic interference mark.

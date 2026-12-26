@@ -23,7 +23,7 @@ Translation hypotaxis English students strategies clause reorderings preserve ar
 Sentence diagramming homework Romans chapters students complete weekly habits build. Longest Pauline sentences Ephesians one blessings periods theologies suspensions three verses sentence spans. Students should bracket Ephesians blessings clauses spiritual blessings heavens choices destinies praises. Hypotaxis advanced level is marathon period parsing endurance. Clauses stack heavens. Verbs arrive praises.
 
 Conditional clauses Pauline theology students formalize ei protasis apodosis indicative subjunctive realities possibilities. Romans six indicative conditionals moral imperatives sequences, Galatians hypotheticals law faith contrasts. Students should classify conditional sentences classes arguments letters. Complex hypotaxis advanced level is conditional logical architectures Paul. Conditions stipulate gospel logics. Apodoses conclude.
- Marathon period parsing practice builds stamina students need Romans Ephesians examinations. Students diagramming Ephesians blessings periods clause by clause acquire patience long Pauline sentences demand consistently.
+ Marathon period parsing practice builds stamina students need Romans Ephesians examinations. Students diagramming Ephesians blessings periods clause by clause acquire patience long Pauline sentences demand consistently. Patience with suspensions is the price theological conclusions at period ends actually pay.
 
 ## Key ideas
 - Pauline hypotaxis nested subordinate clauses periods Romans arguments theological suspensions build.

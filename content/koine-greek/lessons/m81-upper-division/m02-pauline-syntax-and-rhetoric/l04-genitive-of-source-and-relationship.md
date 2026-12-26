@@ -23,7 +23,7 @@ Temporal genitives durative points students parse night day season expressions. 
 Comparative genitives standards comparisons students parse greater less constructions. Genitive comparison nouns persons qualities standards exceeding. Students should distinguish comparative genitives ablative-like separations Greek cases. Genitive source relationship advanced level is comparative relation semantics. Standards surpass. Genitives compare.
 
 Price genitives values exchanges students identify worth costs purchases Paul metaphors. Bought with price genitive constructions slavery redemption economics. Students should read price genitives theological metaphors markets contexts. Advanced genitive level is economic relational semantics. Prices purchase. Genitives value.
- Comparative price temporal subtypes complete genitive semantic maps students should master fully. Semantic maps finished subtypes let students classify unseen genitive constructions examinations present confidently.
+ Comparative price temporal subtypes complete genitive semantic maps students should master fully. Semantic maps finished subtypes let students classify unseen genitive constructions examinations present confidently. Unseen constructions examinations test classification fluency built through systematic subtype drills weekly.
 
 ## Key ideas
 - Genitive source origins kinship spatial material temporal derivations head noun contexts determine.

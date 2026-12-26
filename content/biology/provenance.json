@@ -1,1291 +1,1621 @@
 {
-  "lessons": {
-    "biology/m01-chemistry-of-life/l01-scientific-study-of-life": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3-flash-preview",
-      "seconds": 37,
-      "words": 1040
-    },
-    "biology/m01-chemistry-of-life/l02-atoms-and-chemical-bonds": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3-flash-preview",
-      "seconds": 32,
-      "words": 1050
-    },
-    "biology/m01-chemistry-of-life/l03-water-and-carbon": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 20,
-      "words": 1073
-    },
-    "biology/m01-chemistry-of-life/l04-carbohydrates-and-lipids": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [
-        "groq:openai/gpt-oss-120b"
-      ],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "groq:openai/gpt-oss-120b",
-      "seconds": 63,
-      "words": 864
-    },
-    "biology/m01-chemistry-of-life/l05-proteins-and-nucleic-acids": {
-      "date": "2026-10-02",
-      "draft": "groq:openai/gpt-oss-120b",
-      "fixes": [
-        "groq:openai/gpt-oss-120b"
-      ],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 26,
-      "words": 809
-    },
-    "biology/m02-the-cell/l01-prokaryotic-and-eukaryotic-cells": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 755
-    },
-    "biology/m02-the-cell/l02-endomembrane-system-and-organelles": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 756
-    },
-    "biology/m02-the-cell/l03-cytoskeleton-and-cell-junctions": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 707
-    },
-    "biology/m02-the-cell/l04-cell-membrane-structure": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 75,
-      "words": 772
-    },
-    "biology/m02-the-cell/l05-membrane-transport": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 268,
-      "words": 851
-    },
-    "biology/m02-the-cell/l06-cell-communication": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 47,
-      "words": 806
-    },
-    "biology/m03-energy-and-metabolism/l01-energy-atp-and-enzymes": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 73,
-      "words": 981
-    },
-    "biology/m03-energy-and-metabolism/l02-glycolysis-and-citric-acid-cycle": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 235,
-      "words": 862
-    },
-    "biology/m03-energy-and-metabolism/l03-oxidative-phosphorylation": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 54,
-      "words": 867
-    },
-    "biology/m03-energy-and-metabolism/l04-fermentation": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 82,
-      "words": 794
-    },
-    "biology/m03-energy-and-metabolism/l05-light-reactions": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 40,
-      "words": 724
-    },
-    "biology/m03-energy-and-metabolism/l06-calvin-cycle": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 198,
-      "words": 742
-    },
-    "biology/m04-cell-division-and-heredity/l01-cell-cycle-and-mitosis": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 758
-    },
-    "biology/m04-cell-division-and-heredity/l02-cell-cycle-control-and-cancer": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 874
-    },
-    "biology/m04-cell-division-and-heredity/l03-meiosis": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 694
-    },
-    "biology/m04-cell-division-and-heredity/l04-mendelian-inheritance": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 724
-    },
-    "biology/m04-cell-division-and-heredity/l05-chromosomes-and-complex-inheritance": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 786
-    },
-    "biology/m05-molecular-genetics/l01-dna-structure-and-replication": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 58,
-      "words": 888
-    },
-    "biology/m05-molecular-genetics/l02-transcription-and-rna-processing": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 33,
-      "words": 850
-    },
-    "biology/m05-molecular-genetics/l03-translation": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 34,
-      "words": 918
-    },
-    "biology/m05-molecular-genetics/l04-gene-regulation": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 32,
-      "words": 919
-    },
-    "biology/m05-molecular-genetics/l05-biotechnology-and-genomics": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 45,
-      "words": 862
-    },
-    "biology/m06-evolution/l01-darwin-and-natural-selection": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 77,
-      "words": 822
-    },
-    "biology/m06-evolution/l02-evidence-for-evolution": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 31,
-      "words": 949
-    },
-    "biology/m06-evolution/l03-population-genetics": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 40,
-      "words": 774
-    },
-    "biology/m06-evolution/l04-speciation": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 81,
-      "words": 731
-    },
-    "biology/m06-evolution/l05-phylogenetics-and-the-tree-of-life": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 30,
-      "words": 944
-    },
-    "biology/m07-microbes-and-fungi/l01-viruses": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 52,
-      "words": 899
-    },
-    "biology/m07-microbes-and-fungi/l02-bacteria-and-archaea": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite",
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 72,
-      "words": 832
-    },
-    "biology/m07-microbes-and-fungi/l03-protists": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 52,
-      "words": 816
-    },
-    "biology/m07-microbes-and-fungi/l04-fungi": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 71,
-      "words": 899
-    },
-    "biology/m08-plant-and-animal-diversity/l01-seedless-plants": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 48,
-      "words": 887
-    },
-    "biology/m08-plant-and-animal-diversity/l02-seed-plants": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 54,
-      "words": 886
-    },
-    "biology/m08-plant-and-animal-diversity/l03-invertebrates": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 47,
-      "words": 886
-    },
-    "biology/m08-plant-and-animal-diversity/l04-vertebrates": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 220,
-      "words": 775
-    },
-    "biology/m09-how-plants-work/l01-plant-tissues-and-organs": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 57,
-      "words": 781
-    },
-    "biology/m09-how-plants-work/l02-transport-in-plants": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 28,
-      "words": 730
-    },
-    "biology/m09-how-plants-work/l03-plant-nutrition-and-soil": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 35,
-      "words": 875
-    },
-    "biology/m09-how-plants-work/l04-plant-hormones-and-responses": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 38,
-      "words": 886
-    },
-    "biology/m09-how-plants-work/l05-flowering-plant-reproduction": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 16,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 45,
-      "words": 783
-    },
-    "biology/m10-animal-body-and-control-systems/l01-homeostasis": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 47,
-      "words": 836
-    },
-    "biology/m10-animal-body-and-control-systems/l02-nutrition-and-digestion": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 290,
-      "words": 809
-    },
-    "biology/m10-animal-body-and-control-systems/l03-neurons-and-nervous-system": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 86,
-      "words": 839
-    },
-    "biology/m10-animal-body-and-control-systems/l04-sensory-systems": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 86,
-      "words": 732
-    },
-    "biology/m10-animal-body-and-control-systems/l05-endocrine-system": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 78,
-      "words": 977
-    },
-    "biology/m11-animal-organ-systems/l01-muscles-and-skeleton": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 26,
-      "words": 927
-    },
-    "biology/m11-animal-organ-systems/l02-respiratory-system": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 41,
-      "words": 838
-    },
-    "biology/m11-animal-organ-systems/l03-circulatory-system": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 45,
-      "words": 904
-    },
-    "biology/m11-animal-organ-systems/l04-osmoregulation-and-excretion": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 84,
-      "words": 803
-    },
-    "biology/m11-animal-organ-systems/l05-immune-system": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 59,
-      "words": 775
-    },
-    "biology/m11-animal-organ-systems/l06-reproduction-and-development": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 69,
-      "words": 824
-    },
-    "biology/m12-ecology-and-conservation/l01-climate-biomes-and-biosphere": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.6-flash",
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3-flash-preview",
-      "seconds": 103,
-      "words": 1009
-    },
-    "biology/m12-ecology-and-conservation/l02-population-ecology": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 54,
-      "words": 1057
-    },
-    "biology/m12-ecology-and-conservation/l03-community-ecology": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 141,
-      "words": 704
-    },
-    "biology/m12-ecology-and-conservation/l04-ecosystems-and-nutrient-cycles": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 124,
-      "words": 900
-    },
-    "biology/m12-ecology-and-conservation/l05-conservation-biology": {
-      "date": "2026-10-02",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 25,
-      "words": 731
-    },
-    "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l01-chromatin-remodeling-and-histone": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 102,
-      "words": 862
-    },
-    "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l02-mechanisms-of-complex-dna-repair-pathways": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 175,
-      "words": 963
-    },
-    "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l03-regulatory-functions-of-non-coding-rnas": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 4
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 42,
-      "words": 767
-    },
-    "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l04-epigenetic-inheritance-and-dna-methylation": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "tts"
-        ],
-        "date": "2026-12-21",
-        "edits": 4
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 12,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 13,
-      "words": 935
-    },
-    "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l05-targeted-genome-editing-using-crispr-systems": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "tts"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 11,
-      "words": 979
-    },
-    "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l01-receptor-tyrosine-kinase-signaling-cascades": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 62,
-      "words": 685
-    },
-    "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l02-second-messenger-dynamics-and-signal": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 108,
-      "words": 1003
-    },
-    "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l03-cell-cycle-checkpoints-and-dna-damage": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 100,
-      "words": 809
-    },
-    "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l04-molecular-mechanisms-of-oncogenes-and-tumor": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 65,
-      "words": 782
-    },
-    "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l05-tumorous-invasion-and-angiogenesis-pathways": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 58,
-      "words": 770
-    },
-    "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l01-morphogen-gradients-and-cell-fate": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-3.7-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 209,
-      "words": 920
-    },
-    "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l02-genetic-control-of-body-axis-formation": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 3
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 95,
-      "words": 847
-    },
-    "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l03-stem-cell-niche-and-pluripotency-networks": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 58,
-      "words": 809
-    },
-    "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l04-epithelial-to-mesenchymal-transition": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 70,
-      "words": 938
-    },
-    "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l05-evolutionary-developmental-biology-and-deep": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 646,
-      "words": 852
-    },
-    "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l01-biophysics-of-ion-channel-kinetics": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual",
-          "tts"
-        ],
-        "date": "2026-12-21",
-        "edits": 4
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 116,
-      "words": 898
-    },
-    "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l02-neurotransmitter-exocytosis-and-synaptic": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 77,
-      "words": 793
-    },
-    "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l03-molecular-mechanisms-of-long-term": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "contract"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 690,
-      "words": 860
-    },
-    "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l04-neural-circuit-architecture-and-lateral": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 68,
-      "words": 818
-    },
-    "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l05-protein-misfolding-and-neurodegenerative": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 94,
-      "words": 858
-    },
-    "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l01-pattern-recognition-receptors-and-innate": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 70,
-      "words": 812
-    },
-    "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l02-somatic-recombination-and-antigen-receptor": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 56,
-      "words": 933
-    },
-    "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l03-major-histocompatibility-complex-and-antigen": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 49,
-      "words": 855
-    },
-    "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l04-t-cell-activation-and-immune-checkpoints": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 85,
-      "words": 699
-    },
-    "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l05-breakdown-of-self-tolerance-and-autoimmunity": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 59,
-      "words": 778
-    },
-    "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l01-neutral-theory-and-molecular-clock-models": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 618,
-      "words": 948
-    },
-    "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l02-gene-duplication-and-novel-gene-evolution": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 11,
-      "words": 983
-    },
-    "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l03-transposable-element-dynamics-and-genome": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 72,
-      "words": 699
-    },
-    "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l04-phylogenomics-and-comparative-sequence": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 124,
-      "words": 903
-    },
-    "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l05-molecular-signatures-of-natural-selection": {
-      "date": "2026-12-16",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 717,
-      "words": 753
-    }
+ "lessons": {
+  "biology/lessons/m91-masters-level/m01-advanced-systems-biology-and-networks/l01-transcriptomics-and-high-throughput": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 733
   },
-  "outline": {
-    "date": "2026-10-02",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.5-flash",
-    "raw": "outline-raw-biology-20261002-105651.json"
+  "biology/lessons/m91-masters-level/m01-advanced-systems-biology-and-networks/l02-proteomics-and-mass-spectrometry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 698
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.6-flash"
+  "biology/lessons/m91-masters-level/m01-advanced-systems-biology-and-networks/l03-metabolomics-and-metabolic-flux-analysis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 686
   },
-  "outline_masters": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-2.5-flash"
+  "biology/lessons/m91-masters-level/m01-advanced-systems-biology-and-networks/l04-biological-network-topology-and-dynamics": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
+  },
+  "biology/lessons/m91-masters-level/m01-advanced-systems-biology-and-networks/l05-synthetic-biology-and-circuit-design": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 695
+  },
+  "biology/lessons/m91-masters-level/m02-advanced-structural-biology-and-biophysics/l01-x-ray-crystallography-and-molecular": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 677
+  },
+  "biology/lessons/m91-masters-level/m02-advanced-structural-biology-and-biophysics/l02-cryo-electron-microscopy-revolution": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 711
+  },
+  "biology/lessons/m91-masters-level/m02-advanced-structural-biology-and-biophysics/l03-nmr-spectroscopy-of-biomolecules": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 709
+  },
+  "biology/lessons/m91-masters-level/m02-advanced-structural-biology-and-biophysics/l04-protein-folding-and-stability": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 703
+  },
+  "biology/lessons/m91-masters-level/m02-advanced-structural-biology-and-biophysics/l05-biophysical-characterization-methods": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 680
+  },
+  "biology/lessons/m91-masters-level/m03-advanced-genetics-and-developmental-biology/l01-epigenetic-regulation-and-chromatin": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 689
+  },
+  "biology/lessons/m91-masters-level/m03-advanced-genetics-and-developmental-biology/l02-developmental-patterning-mechanisms": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "biology/lessons/m91-masters-level/m03-advanced-genetics-and-developmental-biology/l03-stem-cell-biology-and-pluripotency": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "biology/lessons/m91-masters-level/m03-advanced-genetics-and-developmental-biology/l04-crispr-and-genome-engineering": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 717
+  },
+  "biology/lessons/m91-masters-level/m03-advanced-genetics-and-developmental-biology/l05-quantitative-developmental-genetics": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "biology/lessons/m91-masters-level/m04-advanced-ecology-and-evolution/l01-community-ecology-and-interactions": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "biology/lessons/m91-masters-level/m04-advanced-ecology-and-evolution/l02-ecosystem-ecology-and-biogeochemistry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "biology/lessons/m91-masters-level/m04-advanced-ecology-and-evolution/l03-macroevolution-and-speciation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "biology/lessons/m91-masters-level/m04-advanced-ecology-and-evolution/l04-evolutionary-developmental-biology": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "biology/lessons/m91-masters-level/m04-advanced-ecology-and-evolution/l05-epidemiology-of-infectious-disease": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "biology/lessons/m91-masters-level/m05-neuroscience-and-cognition/l01-neural-coding-and-information-theory": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 690
+  },
+  "biology/lessons/m91-masters-level/m05-neuroscience-and-cognition/l02-synaptic-plasticity-and-learning": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "biology/lessons/m91-masters-level/m05-neuroscience-and-cognition/l03-neural-oscillations-and-synchrony": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "biology/lessons/m91-masters-level/m05-neuroscience-and-cognition/l04-connectomics-and-whole-brain-mapping": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "biology/lessons/m91-masters-level/m05-neuroscience-and-cognition/l05-computational-models-of-cognition": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 684
+  },
+  "biology/lessons/m91-masters-level/m06-advanced-plant-biology-and-ecology/l01-plant-hormone-signaling-networks": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
+  },
+  "biology/lessons/m91-masters-level/m06-advanced-plant-biology-and-ecology/l02-photosynthesis-and-carbon-fixation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 691
+  },
+  "biology/lessons/m91-masters-level/m06-advanced-plant-biology-and-ecology/l03-plant-immunity-and-pathogen-interactions": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "biology/lessons/m91-masters-level/m06-advanced-plant-biology-and-ecology/l04-forest-ecology-and-succession": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 680
+  },
+  "biology/lessons/m91-masters-level/m06-advanced-plant-biology-and-ecology/l05-wetland-ecology-and-restoration": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "biology/m01-chemistry-of-life/l01-scientific-study-of-life": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3-flash-preview",
+   "seconds": 37,
+   "words": 1040
+  },
+  "biology/m01-chemistry-of-life/l02-atoms-and-chemical-bonds": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3-flash-preview",
+   "seconds": 32,
+   "words": 1050
+  },
+  "biology/m01-chemistry-of-life/l03-water-and-carbon": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 20,
+   "words": 1073
+  },
+  "biology/m01-chemistry-of-life/l04-carbohydrates-and-lipids": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "groq:openai/gpt-oss-120b",
+   "seconds": 63,
+   "words": 864
+  },
+  "biology/m01-chemistry-of-life/l05-proteins-and-nucleic-acids": {
+   "date": "2026-10-02",
+   "draft": "groq:openai/gpt-oss-120b",
+   "fixes": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 26,
+   "words": 809
+  },
+  "biology/m02-the-cell/l01-prokaryotic-and-eukaryotic-cells": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 755
+  },
+  "biology/m02-the-cell/l02-endomembrane-system-and-organelles": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 756
+  },
+  "biology/m02-the-cell/l03-cytoskeleton-and-cell-junctions": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 707
+  },
+  "biology/m02-the-cell/l04-cell-membrane-structure": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 75,
+   "words": 772
+  },
+  "biology/m02-the-cell/l05-membrane-transport": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 268,
+   "words": 851
+  },
+  "biology/m02-the-cell/l06-cell-communication": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 47,
+   "words": 806
+  },
+  "biology/m03-energy-and-metabolism/l01-energy-atp-and-enzymes": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 73,
+   "words": 981
+  },
+  "biology/m03-energy-and-metabolism/l02-glycolysis-and-citric-acid-cycle": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 235,
+   "words": 862
+  },
+  "biology/m03-energy-and-metabolism/l03-oxidative-phosphorylation": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 54,
+   "words": 867
+  },
+  "biology/m03-energy-and-metabolism/l04-fermentation": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 82,
+   "words": 794
+  },
+  "biology/m03-energy-and-metabolism/l05-light-reactions": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 40,
+   "words": 724
+  },
+  "biology/m03-energy-and-metabolism/l06-calvin-cycle": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 198,
+   "words": 742
+  },
+  "biology/m04-cell-division-and-heredity/l01-cell-cycle-and-mitosis": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 758
+  },
+  "biology/m04-cell-division-and-heredity/l02-cell-cycle-control-and-cancer": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 874
+  },
+  "biology/m04-cell-division-and-heredity/l03-meiosis": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 694
+  },
+  "biology/m04-cell-division-and-heredity/l04-mendelian-inheritance": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 724
+  },
+  "biology/m04-cell-division-and-heredity/l05-chromosomes-and-complex-inheritance": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 786
+  },
+  "biology/m05-molecular-genetics/l01-dna-structure-and-replication": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 58,
+   "words": 888
+  },
+  "biology/m05-molecular-genetics/l02-transcription-and-rna-processing": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 33,
+   "words": 850
+  },
+  "biology/m05-molecular-genetics/l03-translation": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 34,
+   "words": 918
+  },
+  "biology/m05-molecular-genetics/l04-gene-regulation": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 32,
+   "words": 919
+  },
+  "biology/m05-molecular-genetics/l05-biotechnology-and-genomics": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 45,
+   "words": 862
+  },
+  "biology/m06-evolution/l01-darwin-and-natural-selection": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 77,
+   "words": 822
+  },
+  "biology/m06-evolution/l02-evidence-for-evolution": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 31,
+   "words": 949
+  },
+  "biology/m06-evolution/l03-population-genetics": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 40,
+   "words": 774
+  },
+  "biology/m06-evolution/l04-speciation": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 81,
+   "words": 731
+  },
+  "biology/m06-evolution/l05-phylogenetics-and-the-tree-of-life": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 30,
+   "words": 944
+  },
+  "biology/m07-microbes-and-fungi/l01-viruses": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 52,
+   "words": 899
+  },
+  "biology/m07-microbes-and-fungi/l02-bacteria-and-archaea": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 72,
+   "words": 832
+  },
+  "biology/m07-microbes-and-fungi/l03-protists": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 52,
+   "words": 816
+  },
+  "biology/m07-microbes-and-fungi/l04-fungi": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 71,
+   "words": 899
+  },
+  "biology/m08-plant-and-animal-diversity/l01-seedless-plants": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 48,
+   "words": 887
+  },
+  "biology/m08-plant-and-animal-diversity/l02-seed-plants": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 54,
+   "words": 886
+  },
+  "biology/m08-plant-and-animal-diversity/l03-invertebrates": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 47,
+   "words": 886
+  },
+  "biology/m08-plant-and-animal-diversity/l04-vertebrates": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 220,
+   "words": 775
+  },
+  "biology/m09-how-plants-work/l01-plant-tissues-and-organs": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 57,
+   "words": 781
+  },
+  "biology/m09-how-plants-work/l02-transport-in-plants": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 28,
+   "words": 730
+  },
+  "biology/m09-how-plants-work/l03-plant-nutrition-and-soil": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 35,
+   "words": 875
+  },
+  "biology/m09-how-plants-work/l04-plant-hormones-and-responses": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 38,
+   "words": 886
+  },
+  "biology/m09-how-plants-work/l05-flowering-plant-reproduction": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 16,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 45,
+   "words": 783
+  },
+  "biology/m10-animal-body-and-control-systems/l01-homeostasis": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 47,
+   "words": 836
+  },
+  "biology/m10-animal-body-and-control-systems/l02-nutrition-and-digestion": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 290,
+   "words": 809
+  },
+  "biology/m10-animal-body-and-control-systems/l03-neurons-and-nervous-system": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 86,
+   "words": 839
+  },
+  "biology/m10-animal-body-and-control-systems/l04-sensory-systems": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 86,
+   "words": 732
+  },
+  "biology/m10-animal-body-and-control-systems/l05-endocrine-system": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 78,
+   "words": 977
+  },
+  "biology/m11-animal-organ-systems/l01-muscles-and-skeleton": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 26,
+   "words": 927
+  },
+  "biology/m11-animal-organ-systems/l02-respiratory-system": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 41,
+   "words": 838
+  },
+  "biology/m11-animal-organ-systems/l03-circulatory-system": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 45,
+   "words": 904
+  },
+  "biology/m11-animal-organ-systems/l04-osmoregulation-and-excretion": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 84,
+   "words": 803
+  },
+  "biology/m11-animal-organ-systems/l05-immune-system": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 59,
+   "words": 775
+  },
+  "biology/m11-animal-organ-systems/l06-reproduction-and-development": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 69,
+   "words": 824
+  },
+  "biology/m12-ecology-and-conservation/l01-climate-biomes-and-biosphere": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.6-flash",
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3-flash-preview",
+   "seconds": 103,
+   "words": 1009
+  },
+  "biology/m12-ecology-and-conservation/l02-population-ecology": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 54,
+   "words": 1057
+  },
+  "biology/m12-ecology-and-conservation/l03-community-ecology": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 141,
+   "words": 704
+  },
+  "biology/m12-ecology-and-conservation/l04-ecosystems-and-nutrient-cycles": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 124,
+   "words": 900
+  },
+  "biology/m12-ecology-and-conservation/l05-conservation-biology": {
+   "date": "2026-10-02",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 25,
+   "words": 731
+  },
+  "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l01-chromatin-remodeling-and-histone": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 102,
+   "words": 862
+  },
+  "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l02-mechanisms-of-complex-dna-repair-pathways": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 175,
+   "words": 963
+  },
+  "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l03-regulatory-functions-of-non-coding-rnas": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 4
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 42,
+   "words": 767
+  },
+  "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l04-epigenetic-inheritance-and-dna-methylation": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "tts"
+    ],
+    "date": "2026-12-21",
+    "edits": 4
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 12,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 13,
+   "words": 935
+  },
+  "biology/m81-upper-division/m01-advanced-molecular-genetics-and-epigenetics/l05-targeted-genome-editing-using-crispr-systems": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "tts"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 11,
+   "words": 979
+  },
+  "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l01-receptor-tyrosine-kinase-signaling-cascades": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 62,
+   "words": 685
+  },
+  "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l02-second-messenger-dynamics-and-signal": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 108,
+   "words": 1003
+  },
+  "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l03-cell-cycle-checkpoints-and-dna-damage": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 100,
+   "words": 809
+  },
+  "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l04-molecular-mechanisms-of-oncogenes-and-tumor": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 65,
+   "words": 782
+  },
+  "biology/m81-upper-division/m02-cellular-signal-transduction-and-cancer/l05-tumorous-invasion-and-angiogenesis-pathways": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 58,
+   "words": 770
+  },
+  "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l01-morphogen-gradients-and-cell-fate": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-3.7-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 209,
+   "words": 920
+  },
+  "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l02-genetic-control-of-body-axis-formation": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 3
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 95,
+   "words": 847
+  },
+  "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l03-stem-cell-niche-and-pluripotency-networks": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 58,
+   "words": 809
+  },
+  "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l04-epithelial-to-mesenchymal-transition": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 70,
+   "words": 938
+  },
+  "biology/m81-upper-division/m03-developmental-biology-and-morphogenesis/l05-evolutionary-developmental-biology-and-deep": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 646,
+   "words": 852
+  },
+  "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l01-biophysics-of-ion-channel-kinetics": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual",
+     "tts"
+    ],
+    "date": "2026-12-21",
+    "edits": 4
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 116,
+   "words": 898
+  },
+  "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l02-neurotransmitter-exocytosis-and-synaptic": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 77,
+   "words": 793
+  },
+  "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l03-molecular-mechanisms-of-long-term": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "contract"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 690,
+   "words": 860
+  },
+  "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l04-neural-circuit-architecture-and-lateral": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 68,
+   "words": 818
+  },
+  "biology/m81-upper-division/m04-advanced-neurophysiology-and-synaptic/l05-protein-misfolding-and-neurodegenerative": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 94,
+   "words": 858
+  },
+  "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l01-pattern-recognition-receptors-and-innate": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 70,
+   "words": 812
+  },
+  "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l02-somatic-recombination-and-antigen-receptor": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 56,
+   "words": 933
+  },
+  "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l03-major-histocompatibility-complex-and-antigen": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 49,
+   "words": 855
+  },
+  "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l04-t-cell-activation-and-immune-checkpoints": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 85,
+   "words": 699
+  },
+  "biology/m81-upper-division/m05-advanced-immunology-and-immunopathology/l05-breakdown-of-self-tolerance-and-autoimmunity": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 59,
+   "words": 778
+  },
+  "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l01-neutral-theory-and-molecular-clock-models": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 618,
+   "words": 948
+  },
+  "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l02-gene-duplication-and-novel-gene-evolution": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 11,
+   "words": 983
+  },
+  "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l03-transposable-element-dynamics-and-genome": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 72,
+   "words": 699
+  },
+  "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l04-phylogenomics-and-comparative-sequence": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 124,
+   "words": 903
+  },
+  "biology/m81-upper-division/m06-molecular-evolution-and-comparative-genomics/l05-molecular-signatures-of-natural-selection": {
+   "date": "2026-12-16",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 717,
+   "words": 753
   }
+ },
+ "outline": {
+  "date": "2026-10-02",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.5-flash",
+  "raw": "outline-raw-biology-20261002-105651.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.6-flash"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-2.5-flash"
+ }
 }

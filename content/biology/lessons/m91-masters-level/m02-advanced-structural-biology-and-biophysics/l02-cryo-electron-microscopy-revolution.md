@@ -1,0 +1,30 @@
+# Cryo Electron Microscopy Revolution
+
+Cryo-electron microscopy determines structures of individual particles frozen in vitreous ice without crystallization. Single-particle analysis averages thousands of noisy projection images computationally aligning orientations. Heterogeneity classification separates conformational states coexisting in frozen ensembles. Near-atomic resolutions achieved recently revolutionized membrane protein and large complex structures. Direct electron detectors improved signal recording dramatically enabling high-resolution reconstructions. Students should understand averaging logic replacing crystal periodicity with computational ensemble alignment.
+
+Image formation involves contrast transfer through defocus introducing oscillations corrected during processing. Motion correction aligns movie frames negating beam-induced drift during exposures. Dose weighting preserves high-resolution information decaying earliest under radiation damage. Classification algorithms sort particles by orientation and conformation through maximum likelihood. Refinement iterates alignment parameters against three-dimensional reconstructions converging models. Students should inspect orientation distributions for preferred orientation biases harming maps anisotropically.
+
+Tomography extends cryo-microscopy to cellular volumes imaging structures in situ. Focused ion beam milling thins cells for electron-transparent lamellae preserving native contexts. Subtomogram averaging extracts repeating complexes from crowded cellular environments. Correlative light and electron microscopy guides lamella targeting to fluorescent structures. Resolution in cells trails purified specimens due to thickness and noise constraints. Students should match purified single-particle versus in-cell questions to method capabilities.
+
+Membrane proteins benefited disproportionately as detergent and nanodisc preparations enabled structures unattainable crystallographically. GPCR structures revealed activation mechanisms guiding drug development extensively. Ion channels and transporters resolved conformational cycles through classification of states. Symmetry averaging improved reconstructions for oligomeric assemblies legitimately. Asymmetric reconstruction demands classification power overcoming averaging assumptions. Students should question symmetry impositions against raw particle evidence carefully.
+
+Model building into density maps at high resolution places side chains confidently. At intermediate resolutions backbone tracing relies on chemical knowledge and predicted models. AlphaFold predictions now initialize building into moderate-resolution maps productively. Map validation through Fourier shell correlation quantifies resolution honestly. Students should report local resolution variation across flexible regions routinely. Global resolution numbers conceal heterogeneous map quality misleadingly.
+
+For practice, students should process a public single-particle dataset through motion correction and classification steps. They should examine orientation coverage and map resolution by Fourier shell correlation. They should then inspect local resolution variations across the reconstruction. Discussion should address preferred orientation remedies through tilt collection strategies. That exercise reproduces modern cryo-EM workflow end-to-end.
+
+Students should also study time-resolved cryo-microscopy trapping intermediates through rapid mixing and freezing during advanced reading. Millisecond mixing devices capture transient states along reaction trajectories. Classification of rare intermediates demands large particle counts computationally. Students should evaluate temporal resolution claims against mixing dead times carefully. Kinetics and structure integration increasingly defines frontier cryo-EM applications.
+
+Students should also examine emerging detector and phase plate technologies improving contrast for small proteins during methods study. Volta phase plates boost low-frequency contrast aiding small particle alignment. Electron counting detectors improve signal-to-noise for radiation-sensitive specimens. Small protein structures below traditional size limits now yield to optimized workflows. Students should track size thresholds as moving methodological frontiers.
+
+Students should also confront radiation damage limits in cryo-EM reconstructions during imaging physics study. Electron exposure destroys high-resolution features earliest through radiolysis of specimens. Dose-symmetric acquisition schemes preserve early frames weighted appropriately for resolution. Students should understand dose budgeting as fundamental resolution constraint. Detector improvements cannot repeal radiation chemistry limits on information extraction.
+ Information extraction limits follow fundamentally from radiation chemistry budgets in electron imaging. Radiation chemistry budgets fundamentally constrain information extraction in electron imaging dose planning.
+
+Students should also consider particle picking biases in automated extraction during computational exercises. Template matching and neural network pickers miss rare conformations systematically. Manual curation of two-dimensional classes reveals missed populations worth recovering. Students should audit picked particle distributions against micrograph contents visually. Picking bias shapes final reconstructions more than refinement settings do.
+
+
+## Key ideas
+- Single-particle cryo-EM averages thousands of frozen particle images computationally without requiring crystal periodicity.
+- Motion correction, dose weighting, classification, and iterative refinement convert noisy projections into density maps.
+- Tomography and subtomogram averaging image complexes inside cells with resolution limited by thickness and crowding.
+- Membrane proteins and conformational heterogeneity benefited disproportionately through classification of states and nanodisc preparations.
+- Local resolution reporting, orientation coverage checks, and model validation discipline interpretation beyond global resolution numbers.

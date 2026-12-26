@@ -1,0 +1,30 @@
+# Biophysical Characterization Methods
+
+Biophysical characterization quantifies molecular interactions, conformations, and assemblies through orthogonal measurement techniques. Surface plasmon resonance measures binding kinetics through refractive index changes at sensor surfaces. Isothermal titration calorimetry determines enthalpies and stoichiometries from binding heat signals directly. Fluorescence methods report distances, environments, and dynamics through excited-state photophysics. Circular dichroism estimates secondary structure content from differential absorption spectra. Students should select methods by observable required rather than instrument availability alone.
+
+Binding kinetics through SPR resolve association and dissociation rates plus equilibrium affinities. Mass transport limitations distort fast kinetics requiring careful experimental design controls. Biolayer interferometry offers parallel throughput with simpler preparation tradeoffs. Grating-coupled interferometry improves sensitivity for small analytes binding targets. Students should validate sensorgram fits against mass transport and rebinding artifacts routinely. Kinetic constants from single methods warrant orthogonal confirmation before mechanistic claims.
+
+Calorimetry uniquely decomposes binding free energies into enthalpic and entropic components directly. Heat signals report protonation-linked effects requiring buffer dependence studies interpretation. Titration design balances c-value windows for affinity determination precision. Differential scanning calorimetry measures thermal stability transitions and unfolding thermodynamics. Students should interpret entropy-enthalpy compensation cautiously against solvent contributions. Thermodynamic signatures guide optimization strategies in drug discovery meaningfully.
+
+Fluorescence resonance energy transfer reports nanometer distances and conformational changes dynamically. Single-molecule FRET reveals heterogeneous states and transitions hidden in ensemble averages. Fluorescence anisotropy measures rotational mobility and binding through depolarization changes. Lifetime measurements distinguish environmental quenching from concentration effects robustly. Students should control photobleaching and labeling perturbation artifacts in fluorescence studies. Labeling site selection governs perturbation risks experimentally.
+
+Hydrodynamic methods determine size, shape, and oligomeric states in solution. Analytical ultracentrifugation sedimentation velocity resolves distributions and molar masses rigorously. Dynamic light scattering screens aggregation and polydispersity rapidly though imprecisely. Size exclusion chromatography coupled multi-angle light scattering yields absolute molar masses. Students should cross-validate oligomeric assignments across hydrodynamic methods. Crystal packing interfaces frequently mislead solution stoichiometry inferences alone.
+
+For practice, students should characterize a protein interaction by SPR and calorimetry in parallel proposals. They should predict expected signals under alternative stoichiometries and affinities. They should then design controls distinguishing specific binding from surface artifacts. Discussion should address immobilization effects on measured kinetics honestly. That exercise teaches orthogonal biophysical logic concretely.
+
+Students should also study hydrogen-deuterium exchange mass spectrometry mapping solvent accessibility dynamics during advanced reading. Exchange rates report backbone protection revealing binding interfaces and allosteric changes. Peptide-level resolution localizes conformational responses to ligand binding. Students should validate exchange protection patterns against mutagenesis functionally. HDX integrates structural dynamics with binding thermodynamics productively.
+
+Students should also examine microscale thermophoresis and nano differential scanning fluorimetry in modern screening laboratories during methods surveys. Thermophoretic mobility reports binding in solution without immobilization artifacts. Thermal shift assays screen ligand stabilization effects high-throughput formats. Students should match screening throughput against mechanistic depth needs appropriately. Rapid screening tiers feed confirmatory biophysical pipelines efficiently.
+
+Students should also integrate biophysical data into binding mechanism models during integrative analysis exercises. Kinetic, thermodynamic, and structural observables jointly constrain mechanistic proposals. Global fitting across methods exposes inconsistencies single-method studies conceal. Students should report method discrepancies explicitly rather than selecting favorable results. Orthogonal convergence builds mechanistic confidence more than precision within one technique.
+ Mechanistic confidence grows from orthogonal convergence more than single-technique precision alone. Precision within single techniques builds less mechanistic confidence than orthogonal convergence across methods.
+
+Students should also apply biophysical screening cascades in drug discovery pipelines during translational exercises. Primary binding screens feed kinetic and thermodynamic confirmation tiers sequentially. Structure-activity relationships emerge from integrated biophysical profiles rather than affinity alone. Students should prioritize compounds by residence time and thermodynamic signatures jointly. Screening cascade design determines lead quality systematically.
+
+
+## Key ideas
+- Binding kinetics, thermodynamics, spectroscopy, and hydrodynamics measure interactions through orthogonal physical observables.
+- SPR and interferometry resolve association rates with mass transport controls required for credible kinetic constants.
+- Calorimetry decomposes free energies into enthalpy and entropy guiding optimization beyond affinity alone.
+- FRET, anisotropy, and lifetime methods report distances and dynamics from single molecules to ensembles.
+- Hydrodynamic and exchange methods determine solution states and conformational dynamics validating structural inferences.

@@ -1,0 +1,31 @@
+# Transcriptomics and High Throughput Sequencing
+
+Transcriptomics measures genome-wide RNA expression through high-throughput sequencing technologies. RNA sequencing counts transcripts directly, overcoming microarray probe limitations and detection ranges. Library preparation converts RNA to complementary DNA through reverse transcription with fragmentation and adapter ligation. Strand-specific protocols preserve orientation information distinguishing overlapping transcripts. Unique molecular identifiers correct PCR duplication biases in counts. Students should trace protocols from tissue sampling through count matrices before interpreting expression differences.
+
+Computational pipelines align reads, quantify transcripts, and test differential expression statistically. Alignment-free quantification uses pseudoalignment against transcript references for speed at scale. Normalization corrects sequencing depth and composition biases through size factors and variance stabilization. Negative binomial models estimate dispersion capturing biological variability beyond Poisson sampling. False discovery control governs thousands of simultaneous gene tests responsibly. Students should inspect quality control metrics including mapping rates and duplication levels before differential analysis.
+
+Single-cell RNA sequencing resolves expression heterogeneity hidden in bulk averages. Droplet microfluidics capture thousands of cells individually with barcoded beads. Cell type clustering identifies populations from high-dimensional expression profiles. Trajectory inference orders cells along developmental continua from snapshot data. Dropout and ambient RNA contamination complicate single-cell quantification substantially. Students should validate clusters with marker genes and spatial or protein evidence where possible.
+
+Spatial transcriptomics preserves tissue architecture lost in dissociated preparations. Visium-style capture spots map expression at tens of micrometers resolution across sections. Imaging-based methods localize individual transcripts within cells at subcellular precision. Spatial domains reveal tumor microenvironments and cortical layer organization previously invisible. Integration with histology images anchors molecular maps anatomically. Students should match spatial resolution claims to biological questions when choosing platforms.
+
+Applications span development lineage tracing, cancer subtype discovery, and immune response profiling. Atlas projects cataloguing human cell types depend on standardized transcriptomic pipelines. Perturbation screens couple CRISPR perturbations with single-cell readouts measuring consequences genome-wide. Drug response profiling uses expression signatures predicting sensitivity patterns. Students should distinguish exploratory atlas building from hypothesis-testing differential studies methodologically. Study design determines appropriate controls and replication strategies.
+
+For practice, students should process a public bulk RNA-seq dataset through alignment-free quantification and differential testing. They should examine normalization effects on fold change estimates across conditions. They should then interpret top genes against known pathway annotations critically. Discussion should address batch effects and confounders in sample metadata. That exercise teaches end-to-end transcriptomic analysis responsibly.
+
+Students should also study long-read sequencing for isoform resolution beyond short-read assemblies during advanced reading. Full-length transcript sequencing distinguishes splice isoforms sharing most exons. Fusion transcript detection improves with reads spanning junctions completely. Error correction algorithms combine long-read structure with short-read accuracy hybrid approaches. Students should match read length choices to isoform-level questions specifically. Short reads suffice for gene-level quantification in many differential studies.
+
+Students should also study batch effect correction methods in multi-cohort transcriptomic meta-analyses during advanced reading. ComBat-style adjustments remove technical variation while preserving biological signals when designs permit. Confounded batches with biology cannot be corrected statistically without assumptions. Randomized sample processing prevents batch-biology confounding prospectively. Students should randomize extraction and sequencing order across conditions routinely.
+
+
+Students should also practice deconvolution estimating cell-type proportions from bulk expression during computational exercises. Marker-based and reference-based methods recover composition changes confounding bulk differential results. Composition shifts alone generate apparent expression changes without regulation. Students should test composition hypotheses before claiming transcriptional regulation. Single-cell references improve deconvolution accuracy for complex tissues.
+ Composition-aware analysis prevents misattributing proportion shifts to regulation in bulk studies. indeed. indeed in practice.
+
+Students should also integrate transcriptomic data with chromatin accessibility profiles during multi-omic study design. Joint ATAC and RNA assays link regulatory elements to expressed genes in single cells. Peak-to-gene links remain correlative without perturbation validation. Students should prioritize links supported by motif and contact evidence jointly. Multi-omic integration multiplies hypotheses requiring careful prioritization discipline.
+
+
+## Key ideas
+- RNA sequencing quantifies transcripts directly through library preparation, barcoding, and count-based statistical modeling beyond microarray limits.
+- Alignment, normalization, dispersion estimation, and false discovery control govern credible differential expression inference genome-wide.
+- Single-cell methods resolve population heterogeneity through droplet capture, clustering, and trajectory inference with dropout caveats.
+- Spatial transcriptomics preserves tissue architecture at spot or single-molecule resolution integrated with histological context.
+- Atlas, perturbation, and drug profiling applications require design-matched controls distinguishing exploration from hypothesis testing.

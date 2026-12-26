@@ -17,7 +17,7 @@ Students should implement anti-windup protection in a simulated level-control lo
 
 
 Students should conclude by writing tuning recommendations for three plant loops with different dead times and noise levels. Temperature loops tolerate slow integral action, while flow loops need fast response with derivative filtering. Level loops often prefer proportional-only control because integrating processes wind up easily. Students should justify each recommendation from process dynamics, not habit. Industrial tuning judgment follows from process identification, not from rule memorization alone.
- Process identification, not rule memorization alone, should drive every industrial tuning recommendation students make. Memorizing tuning rules without process identification produces fragile loops in operating plants. Fragile loops result when rules are memorized without identifying process dynamics first. indeed. indeed in plants.
+ Process identification, not rule memorization alone, should drive every industrial tuning recommendation students make. Memorizing tuning rules without process identification produces fragile loops in operating plants. Fragile loops result when rules are memorized without identifying process dynamics first. indeed. indeed in plants. indeed in practice.
 
 ## Key ideas
 - Proportional gains bands offsets steady errors disturbances loop gains stabilities only controllers limit.

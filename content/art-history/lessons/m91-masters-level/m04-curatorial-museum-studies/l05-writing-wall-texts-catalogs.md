@@ -28,6 +28,8 @@ Students should also invite visitor responses interactively. Comment stations an
 
 Students should also proof labels at final mounting scale. Errors visible at viewing distance matter greatly.
 
+Students should also align label lengths by gallery zone. Dense rooms exhaust visitors faster.
+
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.
 - Concise evocative label prose reading levels sight distances visitor comprehension timings.

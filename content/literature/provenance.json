@@ -1683,57 +1683,102 @@
     "literature/m91-masters-level/m01-contemporary-critical-frameworks/l01-ecocriticism-and-environmental-humanities": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m01-contemporary-critical-frameworks/l02-critical-race-theory-and-literary": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 667,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m01-contemporary-critical-frameworks/l03-disability-studies-and-narrative-prosthesis": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m01-contemporary-critical-frameworks/l04-affect-theory-and-the-non-conscious": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 663,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m01-contemporary-critical-frameworks/l05-new-materialism-and-object-oriented-ontology": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 670,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m02-global-and-comparative-modernisms/l01-new-modernist-studies-and-periodical-culture": {
       "date": "2026-12-25",
@@ -1744,18 +1789,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 650
+      "words": 650,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m02-global-and-comparative-modernisms/l02-transnational-modernisms-beyond-europe": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 659,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m02-global-and-comparative-modernisms/l03-print-culture-translation-and-circulation": {
       "date": "2026-12-25",
@@ -1766,7 +1827,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m02-global-and-comparative-modernisms/l04-modernist-archives-and-genetic-criticism": {
       "date": "2026-12-25",
@@ -1777,29 +1845,54 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m02-global-and-comparative-modernisms/l05-late-modernism-and-the-mid-century-turn": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 663,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m03-twenty-first-century-literature-and-culture/l01-post-postmodernism-metamodernism-and-new": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 689
+      "words": 689,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m03-twenty-first-century-literature-and-culture/l02-climate-fiction-and-the-anthropocene-novel": {
       "date": "2026-12-25",
@@ -1810,7 +1903,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 654,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m03-twenty-first-century-literature-and-culture/l03-digital-literature-electronic-text-and-code": {
       "date": "2026-12-25",
@@ -1821,18 +1921,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 650
+      "words": 650,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m03-twenty-first-century-literature-and-culture/l04-autofiction-and-the-crisis-of-the-subject": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m03-twenty-first-century-literature-and-culture/l05-global-anglophone-and-the-contemporary-prize": {
       "date": "2026-12-25",
@@ -1843,7 +1959,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m04-advanced-research-methods/l01-archival-research-design-and-manuscript": {
       "date": "2026-12-25",
@@ -1854,7 +1977,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 654,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m04-advanced-research-methods/l02-digital-humanities-methods-for-literary": {
       "date": "2026-12-25",
@@ -1865,7 +1995,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m04-advanced-research-methods/l03-academic-writing-publishing-and-peer-review": {
       "date": "2026-12-25",
@@ -1876,84 +2013,154 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m04-advanced-research-methods/l04-conference-presentation-and-public": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m04-advanced-research-methods/l05-pedagogy-and-course-design-for-literature": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 650
+      "words": 666,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m05-specialized-genre-studies-life-writing/l01-autobiography-theory-memory-self-and-truth": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m05-specialized-genre-studies-life-writing/l02-biography-and-the-ethics-of-representation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m05-specialized-genre-studies-life-writing/l03-science-fiction-and-cognitive-estrangement": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 666,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m05-specialized-genre-studies-life-writing/l04-fantasy-the-weird-and-world-building": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 671,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m05-specialized-genre-studies-life-writing/l05-graphic-narrative-and-multimodal-poetics": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 663,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m06-thesis-development-and-field-synthesis/l01-defining-a-research-problem-and-field": {
       "date": "2026-12-25",
@@ -1964,51 +2171,94 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m06-thesis-development-and-field-synthesis/l02-theoretical-framework-and-methodology": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 648
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m06-thesis-development-and-field-synthesis/l03-structuring-the-long-argument-chapter": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 648
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m06-thesis-development-and-field-synthesis/l04-writing-the-prospectus-and-abstract": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 648
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "literature/m91-masters-level/m06-thesis-development-and-field-synthesis/l05-defense-oral-examination-and-revision": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

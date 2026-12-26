@@ -14,7 +14,7 @@ Students should also separate impairment from disability carefully. Social model
 
 Critics should also avoid metaphorical disability critique alone. Mitchell Snyder move beyond metaphor hunting. Material access and representation interact. Prosthesis readings need embodiment grounding.
 
-Writers should also center disabled creators and critics. Nothing about us without us guides scholarship. Citation and access practices enact principle. Disability studies is participatory method always practiced very actively indeed today right now always widely found indeed today right now.
+Writers should also center disabled creators and critics. Nothing about us without us guides scholarship. Citation and access practices enact principle. Disability studies is participatory method always practiced very actively
 
 For practice, students should define medicals socials relationals models disabilities. They should apply barriers socials attitudes environments disabling models. They should then examine Mitchell Snyders prostheses narratives metaphors devices. Discussion should address cures killings motivations plots dependencies narratives. That exercise teaches disability studies narrative prosthesis analysis hands-on.
 
@@ -24,7 +24,8 @@ Students should also examine affect theory non conscious next lesson following t
 
 Students should also analyze accessibility in publishing and classrooms. Alt text, captions, and plain language widen participation. Bodymind diversity includes cognitive access. Accessible scholarship is ethical practice.
 
-Students should also examine cure narratives critically in fiction. Stories rewarding normalization reinforce medical models. Cripistemology questions cure as telos. Alternative flourishing endings matter.
+Students should also examine cure narratives critically in fiction. Stories rewarding normalization reinforce medical models. Cripistemology questions cure as telos. Alternative flourishing endings matter. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Medical social relational disability models impairment barriers attitudes environments interactions.

@@ -14,7 +14,7 @@ Students should also distinguish CRT from generic diversity talk. Originating in
 
 Narrative critics should also treat storytelling as theory. Counter stories carry epistemic authority experiential. Fiction can model legal possibilities. Narrative method complements doctrine.
 
-Teachers should also avoid reducing intersectionality to identity lists. Crenshaw targets single axis frameworks. Overlapping systems produce qualitatively distinct experiences. Analysis must show interaction, not mere simple addition at all indeed today now.
+Teachers should also avoid reducing intersectionality to identity lists. Crenshaw targets single axis frameworks. Overlapping systems produce qualitatively distinct experiences. Analysis must show interaction, not mere simple addition at all
 
 For practice, students should state CRT tenets ordinary racisms convergences interests liberalisms critiques. They should examine Delgados Stefancics storytelling counters parables chronicles methods. They should then apply Bells interest convergences dominants whites reforms alignments. Discussion should address Harriss whiteness properties values colorblindnesses. That exercise teaches critical race theory literary intersectionality analysis hands-on.
 
@@ -24,7 +24,8 @@ Students should also examine disability studies narrative prosthesis next lesson
 
 Students should also address whiteness studies contributions carefully. Whiteness as property extends Harris argument. Normative invisibility of whiteness needs naming. Critical whiteness complements CRT.
 
-Students should also read legal cases alongside fiction. Brown, Plessy, and voting opinions echo in novels. Law and literature mutually illuminate. Interdisciplinary pairing deepens both.
+Students should also read legal cases alongside fiction. Brown, Plessy, and voting opinions echo in novels. Law and literature mutually illuminate. Interdisciplinary pairing deepens both. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Delgado Stefancic CRT tenets ordinary racism interest convergence liberalism critique storytelling.

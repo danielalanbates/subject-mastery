@@ -24,7 +24,7 @@ Students should also study Kirbys digimodernisms participations memes platforms 
 
 Students should also examine climate fiction Anthropocene novel next lesson following themes following sequence following twenty first century literature culture following. Students should assess brandings wellness performances marketings authenticities. Classics postmodern pairings genealogies turns clarifications. Graduate twenty first scholars should master postpostmodern debates. Sincerity thus earnesty irony oscillations students analyze.
 
-Students should also consider metamodern politics of reconstruction. After irony, rebuilding shared references matters. earnest fictions attempt common worlds. Hope is formal choice here.
+Students should also consider metamodern politics of reconstruction. After irony, rebuilding shared references matters. Earnest fictions attempt common worlds. Hope is formal choice here.
 
 Students should also study social media sincerity economies. Confessional posts monetize vulnerability. Autofiction intersects platform confession. Literature and feeds now compete.
 

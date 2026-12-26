@@ -26,6 +26,8 @@ Students should also connect neo-Riemannian hearing pedagogy. Students trained T
 
 Students should also sing Tristan derived cells before graphing. Chromatic cells need vocal embodiment first. Hearing transforms abstract paths into gestures.
 
+Students should also audiate mediant cycles before labeling. Internal hearing precedes diagrammatic analysis. Mental singing guides graph construction.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

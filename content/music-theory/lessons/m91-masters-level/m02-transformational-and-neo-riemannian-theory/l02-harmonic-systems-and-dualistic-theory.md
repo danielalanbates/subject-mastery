@@ -26,6 +26,8 @@ Students should also study Indian and other tuning dualisms. Harmonic symmetry c
 
 Students should also read Hauptmann primary texts in translation. Philosophical language reveals nineteenth century assumptions clearly. History prevents anachronistic dualist claims.
 
+Students should also test dualist symmetry claims by singing. Undertone melodies feel speculative to most ears. Embodiment checks metaphysical systems.
+
 ## Key ideas
 - Dualistic symmetry overtone undertone series major minor mirror constructions Hauptmann.
 - Riemann T D P functions tonics dominants parallels mediants variants networks.

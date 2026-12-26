@@ -28,6 +28,8 @@ Students should also connect Tonnetz to software visualizations interactively. C
 
 Students should also chart hexatonic tours for favorite passages. Mapping personal repertory builds navigational fluency. Practice turns lattice knowledge into hearing.
 
+Students should also compare rival PLR paths between same chords. Multiple routes reveal voice leading priorities distinctly. Choice justification is analysis proper.
+
 ## Key ideas
 - Tonnetz triangular lattices thirds fifths pitch space triad positions neighborhoods.
 - P parallel L leadingtone R relative operations hexatonic cycles tours compounds.

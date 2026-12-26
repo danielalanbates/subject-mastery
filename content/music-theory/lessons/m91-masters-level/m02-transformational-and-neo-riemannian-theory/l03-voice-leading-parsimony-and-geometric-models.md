@@ -26,6 +26,8 @@ Students should also study jazz voice leading geometrically. Chord scale motions
 
 Students should also compute voice leading distances manually first. Hand calculation teaches metric intuitions embodiedly. Software can accelerate later exercises.
 
+Students should also visualize orbifold folds with physical models. Tangible quotients clarify abstract embeddings. Geometry becomes manipulable learning.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

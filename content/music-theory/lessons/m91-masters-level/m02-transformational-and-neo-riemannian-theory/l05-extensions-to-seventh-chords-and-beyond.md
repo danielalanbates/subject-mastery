@@ -26,6 +26,8 @@ Students should also study electronic music chord spaces. Synthesizer harmony us
 
 Students should also improvise seventh chord tours at keyboard. Free exploration tests operation definitions experientially. Playing generates theoretical questions.
 
+Students should also notate quartal voicings in jazz standards. Repertory practice grounds tetrachord theory. Standards provide extension laboratories.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

@@ -42,6 +42,8 @@ Students should also test inclusio claims by exact phrase matching. Exact repeti
 
 Students should also plot colon lengths graphically for one oracle. Visual spikes and dips reveal climactic design immediately.
 
+Students should also compare oracle symmetry with psalm symmetry. Shared balance habits unite liturgical and prophetic poetry.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

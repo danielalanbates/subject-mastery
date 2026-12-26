@@ -42,6 +42,8 @@ Students should also trace quotation frames around embedded prayers. Prayer fram
 
 Students should also collect frames with cosmic or heavenly audiences. Grand addressees elevate quoted speech stakes prophetically.
 
+Students should also examine whispered speech frames in conspiracy narratives. Volume framing betrays secrecy and fear narratively.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

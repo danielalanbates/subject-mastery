@@ -42,6 +42,8 @@ Students should also examine heading formulas in wisdom discourses. Headed colle
 
 Students should also contrast episode boundaries in narrative with list boundaries in law. Narrative scenes and legal cases segment differently.
 
+Students should also study genealogy lists as structural separators. Lists often hinge narrative blocks to one another.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

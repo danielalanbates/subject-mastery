@@ -42,6 +42,8 @@ Students should also drill pronoun antecedent resolution timed exercises. Speed 
 
 Students should also revisit ambiguous references after reading whole stories. Whole story knowledge often resolves local tracking puzzles.
 
+Students should also diagram speaker changes in rapid dialogue exchanges. Turn diagrams prevent misattributed quotations in notes.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

@@ -32,6 +32,10 @@ Students should also chart pronoun clusters in dialogue chapters. Clusters peak 
 
 Students should also compare tracking in poetry with prose norms. Poetic parallelism licenses looser reference chains.
 
+Students should also follow tracking through embedded narratives within narratives. Layered stories multiply reference demands on readers.
+
+Students should also chart zero anaphora stretches in battle accounts. Long silent stretches test continuity assumptions rigorously.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

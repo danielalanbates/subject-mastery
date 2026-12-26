@@ -32,6 +32,10 @@ Students should also test chiasm proposals with word distribution counts. Counte
 
 Students should also compare symmetry in lament psalms with oracle symmetry. Shared balance conventions cross genres instructively.
 
+Students should also map refrain placement across a whole prophetic book. Refrain distribution reveals editorial architecture clearly.
+
+Students should also read a symmetrical oracle aloud at performance pace. Breath patterns confirm colon balance aurally.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

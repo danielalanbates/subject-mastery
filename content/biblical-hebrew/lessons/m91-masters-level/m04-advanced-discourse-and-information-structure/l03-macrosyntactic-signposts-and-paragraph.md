@@ -32,6 +32,10 @@ Students should also graph paragraph cues across a whole book outline. Cue densi
 
 Students should also test boundaries with inclusio evidence independently. Convergent brackets confirm signpost judgments reliably.
 
+Students should also examine vocative openings in prophetic addresses. Address shifts frequently open new oracle units.
+
+Students should also study summary clauses that close legal sections. Summaries bracket case collections macro structurally.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

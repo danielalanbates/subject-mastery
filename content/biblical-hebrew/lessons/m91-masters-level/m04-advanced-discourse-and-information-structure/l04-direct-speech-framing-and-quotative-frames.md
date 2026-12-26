@@ -32,6 +32,10 @@ Students should also trace frame variation in repeated dialogues. Variation expo
 
 Students should also mark speech interruptions inside quotations. Interruptions dramatize conflict through framing breaks.
 
+Students should also analyze oath frames introducing sworn speech. Oaths intensify quoted commitments beyond ordinary saying.
+
+Students should also trace whisper and shout manner frames. Volume verbs color quoted emotion for hearers.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

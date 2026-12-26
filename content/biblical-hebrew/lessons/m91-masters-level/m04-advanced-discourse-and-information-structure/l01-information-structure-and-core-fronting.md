@@ -32,6 +32,10 @@ Students should also mark given information that Hebrew repeats with pronouns. R
 
 Students should also test their fronting analysis on a legal passage. Legal fronting frequently marks contrastive conditions and exceptions.
 
+Students should also study delayed subjects after verbs in poetic lines. Delay creates suspense that prose word order avoids.
+
+Students should also annotate one fronted clause per page in reading journals. Journal accumulation builds pattern recognition over weeks.
+
 ## Key ideas
 - Information structure given new focal Biblical Hebrew word order discourse signals fronting.
 - Wayyiqtol default narrative pattern deviations explanation clause initial elements marking method.

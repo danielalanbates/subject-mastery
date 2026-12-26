@@ -26,6 +26,8 @@ Students should also safeguard linguistic plurality in model training. Dominant 
 
 Students should also prevent compute concentration from becoming permanent hierarchy. Access to training infrastructure determines research futures. Public compute programs counteract concentration. Infrastructure policy is justice policy.
 
+Students should also fund Southern research institutions directly. Fly in expertise without local capacity fades quickly. Endogenous research ecosystems sustain justice.
+
 ## Key ideas
 - EU AI Act Brussels effect US UK Asian regimes multistakeholder UNESCO OECD governance.
 - Digital divide compute chips data centers access infrastructure distribution inequalities justice.

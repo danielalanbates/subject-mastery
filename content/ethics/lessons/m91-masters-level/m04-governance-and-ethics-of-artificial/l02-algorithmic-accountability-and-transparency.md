@@ -26,6 +26,8 @@ Students should also address trade secrets versus public accountability. Firms c
 
 Students should also log decision provenance comprehensively. Inputs, model versions, and overrides reconstruct cases. Appeal processes depend on records. Logging is accountability infrastructure.
 
+Students should also test explanations with affected users. Developer friendly explanations may confuse applicants. Usability testing belongs in XAI validation.
+
 ## Key ideas
 - Matthias responsibility gap many hands designer deployer user organization accountability assignment.
 - XAI SHAP LIME local global explanations counterfactuals fidelity comprehensibility actionability.

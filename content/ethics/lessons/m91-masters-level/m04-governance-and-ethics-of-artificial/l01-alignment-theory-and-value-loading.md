@@ -26,6 +26,8 @@ Students should also compare alignment with control and assurance approaches. Co
 
 Students should also address plural values in open societies. No single specification captures contested goods. Democratic processes must authorize deployments. Technical alignment cannot settle political legitimacy.
 
+Students should also evaluate alignment claims with held out tests. Training demonstrations prove little about deployment. Independent evaluations measure generalization honestly.
+
 ## Key ideas
 - Outer inner mesa alignment specification gaming reward hacking Goodhart effects problems.
 - Omohundro instrumental convergence power seeking self preservation resource acquisition drives.

@@ -46,6 +46,8 @@ Students should also archive dating analyses with dated revisions. Versioned ana
 
 Students should also grade every range claim by anchor firmness. Graded claims prevent soft anchors from carrying hard dates.
 
+Students should also keep error logs of overconfident date ranges. Reviewed errors sharpen probability calibration durably.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

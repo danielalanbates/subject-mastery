@@ -46,6 +46,8 @@ Students should also archive intervention analyses with dated revisions. Version
 
 Students should also grade every motive claim by parallel support. Graded claims prevent harmonization guesses from hardening.
 
+Students should also keep error logs of misjudged interventions. Reviewed errors sharpen motive judgment durably.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

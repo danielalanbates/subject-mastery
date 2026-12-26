@@ -46,6 +46,8 @@ Students should also archive prose analyses with dated revisions. Versioned anal
 
 Students should also grade every deviation claim by baseline distance. Graded claims prevent trivial variants from overreading.
 
+Students should also keep error logs of misread verb forms. Reviewed errors sharpen paradigm control durably.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

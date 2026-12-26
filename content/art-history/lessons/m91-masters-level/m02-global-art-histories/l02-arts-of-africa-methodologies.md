@@ -28,6 +28,8 @@ Students should also study contemporary African artists directly. Living makers 
 
 Students should also handle bronzes photography with provenance context. Images without histories mislead viewers. Context captions improve scholarship greatly.
 
+Students should also study textile traditions regionally. Cloth histories carry trade and status meanings.
+
 ## Key ideas
 - Benin bronzes Edo brass plaques castings court histories Ife heads lost wax alloys.
 - Yoruba Gelede masquerade personas festivals Kongo minkisi power figures medicines.

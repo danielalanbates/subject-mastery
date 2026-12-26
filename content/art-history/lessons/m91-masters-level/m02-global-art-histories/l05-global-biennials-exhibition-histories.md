@@ -32,6 +32,8 @@ Historians should also interview pavilion commissioners and artists. Oral histor
 
 Students should also map pavilion locations spatially. Geography encodes diplomatic hierarchies very visibly.
 
+Students should also track artist travel between editions. Mobility networks shape biennial sociologies.
+
 ## Key ideas
 - Venice national pavilions Golden Lions Documenta Kassel Sao Paulo biennial histories.
 - Curatorial thematics artistic directors selections nation branding soft power diplomacy.

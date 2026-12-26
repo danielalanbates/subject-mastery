@@ -30,6 +30,12 @@ Students should also keep a justice texts log for this module. Entries should re
 
 Students should then re-read Amos passage in seminar aloud. Slow reading exposes prophetic heat summaries cool. Discussion debates application heat responsibly. Primary fire corrects secondary coolness here.
 
+Students should also log justice texts from assigned readings. Logged texts become seminar exegesis material.
+
+Students should also present injustice briefings in seminar rotation. Spoken confidence ranking sharpens empirical claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Systemic injustice institutions patterned harms prejudice beyond housing policing wealth health explanation models.
 - Amos Isaiah Micah court corruption exploitation prophetic indictment close exegesis textual grounding.

@@ -30,6 +30,12 @@ Students should also keep an enhancement proposals log for this module. Entries 
 
 Students should then re-read one transhumanist manifesto passage in seminar. Slow reading exposes promises summaries hype. Discussion debates promises soberly. Primary futures correct secondary fears here.
 
+Students should also log enhancement proposals from assigned readings. Logged proposals become seminar criteria material.
+
+Students should also present enhancement briefings in seminar rotation. Spoken risk ranking sharpens theological judgment.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving risk judgment.
+
 ## Key ideas
 - Transhumanism enhancement posthuman futures Kurzweil Bostrom intelligence amplification life extension advocates summary.
 - Creaturehood finitude gift theology limits human enhancement creation doctrine derivation responses articulation.

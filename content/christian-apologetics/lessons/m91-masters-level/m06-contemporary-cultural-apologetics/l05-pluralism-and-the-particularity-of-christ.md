@@ -30,6 +30,12 @@ Students should also keep a pluralism models log for this module. Entries should
 
 Students should then re-read Hick passage in seminar. Slow reading exposes argumentative moves summaries flatten. Discussion debates moves directly. Primary pluralism deserves primary engagement here.
 
+Students should also log pluralism models from assigned readings. Logged models become seminar taxonomy material.
+
+Students should also present pluralism briefings in seminar rotation. Spoken fit ranking sharpens scriptural judgment.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
+
 ## Key ideas
 - Pluralism Hick ineffable Real personal nonpersonal images absolutely proposals fairly summarized before evaluation.
 - Exclusivism John Acts particularity claims incarnate crucified risen doctrinal grounding defenses assessment.

@@ -30,6 +30,12 @@ Students should also keep a positions log for this module. Entries should record
 
 Students should then re-read Genesis one and two in seminar. Slow reading recovers creation theology contemporary debate presupposes. Discussion debates presuppositions exposed. Primary texts ground pastoral conclusions here.
 
+Students should also log position summaries from assigned readings. Logged summaries become seminar fairness material.
+
+Students should also present pastoral cases in seminar rotation. Spoken care planning sharpens priority judgment.
+
+Students should also archive presented cases with dated revisions. Versioned cases show evolving pastoral judgment.
+
 ## Key ideas
 - Gender identity embodied creation Genesis male female image bearers vocation anthropology exegesis first.
 - Positions affirming complementarian pastoral middle approaches advocates summaries fidelity rule application.

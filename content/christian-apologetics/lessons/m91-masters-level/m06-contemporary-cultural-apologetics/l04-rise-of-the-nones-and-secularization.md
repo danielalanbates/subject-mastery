@@ -30,6 +30,12 @@ Students should also keep a secularization data log for this module. Entries sho
 
 Students should then re-read one secularization theory passage in seminar. Slow reading exposes assumptions data later tested. Discussion debates assumptions with hindsight. Hindsight must remain humble here.
 
+Students should also log data sources from assigned readings. Logged sources become seminar interpretation material.
+
+Students should also present nones briefings in seminar rotation. Spoken priority ranking sharpens ministry judgment.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving demographic judgment.
+
 ## Key ideas
 - Rise nones unaffiliation surveys Pew generational cohort replacement mechanisms demographic accuracy.
 - Secularization Berger pluralism taken granted faith undermining theory revisions evidence accumulated humility.

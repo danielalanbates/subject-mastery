@@ -34,6 +34,8 @@ Students should also collect audience value hierarchies empirically. Interviews 
 
 Students should also test argument schemes against speeches historical. Corpus exemplars validate technique taxonomies. Evidence grounds Perelman pedagogy.
 
+Students should also archive dissociation examples annotated collections. Taxonomy teaching needs vivid exemplars.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

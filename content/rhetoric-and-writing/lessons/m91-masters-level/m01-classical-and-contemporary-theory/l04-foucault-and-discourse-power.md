@@ -32,6 +32,8 @@ Students should also map confessional technologies contemporary writing. Therapy
 
 Students should also archive discourse statements corpus wise. Text collections support regime pattern detection. Archives enable Foucauldian methods scale.
 
+Students should also trace genealogies present institutions backward. History of present clarifies current regimes.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

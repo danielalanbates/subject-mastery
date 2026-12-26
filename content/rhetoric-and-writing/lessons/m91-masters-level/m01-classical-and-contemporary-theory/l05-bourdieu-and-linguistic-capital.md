@@ -32,6 +32,8 @@ Students should also study professional jargon as capital fields. Occupational c
 
 Students should also mentor first generation students linguistic navigation. Capital transfer through mentoring matters materially. Guidance redistributes tacit knowledge.
 
+Students should also revisit Bernsteins codes critiques contemporary. Deficit interpretations require careful correction.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

@@ -34,6 +34,8 @@ Students should also audit university public forums access wise. Barriers physic
 
 Students should also chart platform moderation policies discursive wise. Governance rules function as speech regimes. Analysis connects Habermas Foucault productively.
 
+Students should also teach deliberation facilitation skills explicitly. Moderation quality determines discourse outcomes.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

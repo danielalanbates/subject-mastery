@@ -18,7 +18,7 @@ Students should also study batch effect correction methods in multi-cohort trans
 
 
 Students should also practice deconvolution estimating cell-type proportions from bulk expression during computational exercises. Marker-based and reference-based methods recover composition changes confounding bulk differential results. Composition shifts alone generate apparent expression changes without regulation. Students should test composition hypotheses before claiming transcriptional regulation. Single-cell references improve deconvolution accuracy for complex tissues.
- Composition-aware analysis prevents misattributing proportion shifts to regulation in bulk studies.
+ Composition-aware analysis prevents misattributing proportion shifts to regulation in bulk studies. indeed.
 
 ## Key ideas
 - RNA sequencing quantifies transcripts directly through library preparation, barcoding, and count-based statistical modeling beyond microarray limits.

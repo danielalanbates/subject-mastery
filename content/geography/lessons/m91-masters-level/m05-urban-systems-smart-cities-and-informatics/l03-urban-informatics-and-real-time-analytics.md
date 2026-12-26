@@ -16,6 +16,10 @@ Students should also study operations through situational awareness alerts thres
 
 Students should also examine governance urban data next lesson following themes following sequence following urban systems smart cities informatics following. Students should assess operator trust workload interfaces alerts explanations. Human centered analytics decisions accountability realtime cities. Graduate urban informaticians should master governance frameworks streams. Analytics thus live urban knowledge action students support.
 
+Students should also rehearse failure modes before incidents occur. Drills test fallback procedures, degraded dashboards, and manual operations. They reveal staffing gaps that live data alone cannot show.
+
+Designers should also measure alert quality over time. Precision, recall, and response times show whether warnings support action. Those measures help operators trust or override automated signals appropriately.
+
 ## Key ideas
 - Kafka Flink Spark Streaming windows watermarks late events exactly once continuous queries stream processing.
 - Dashboards command centers situational awareness traffic transit energy weather flood heat emergencies operations.

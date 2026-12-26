@@ -16,6 +16,8 @@ Students should also study housing access through affordability tenure security 
 
 Students should also examine international environmental regimes treaties next module following themes following sequence following global environmental governance political ecology following. Students should evaluate outcomes disaggregated race gender disability income age language neighborhood indicators. Green spaces transit libraries care digital inclusion infrastructures. Graduate urban futurists should use inclusive governance frameworks. Designing thus just city futures students imagine realize.
 
+Students should also budget compensation and accessibility from the start. Interpretation, transit support, childcare, and accessible venues determine who participates. Inclusive budgets turn stated values into real opportunities.
+
 ## Key ideas
 - Equity diversity inclusion accessibility affordability safety health participation recognition redistribution inclusive city principles barriers.
 - Sanders co design generative toolkits make tell enact recruitment marginalized power sharing compensation prototypes.

@@ -16,6 +16,8 @@ Students should also study algorithmic accountability through explainability aud
 
 Students should also examine inclusive urban futures next lesson following themes following sequence following urban systems smart cities informatics following. Students should assess open data portals transparency participation reuse innovation values. Benefit sharing revenues services infrastructure community contributions data. Graduate governance scholars should master public value frameworks. Urban thus data rights stewardship cities students democratize.
 
+Students should also publish annual data stewardship reports. Reports summarize access requests, incidents, corrections, and benefit sharing. Public review builds trust and reveals governance gaps.
+
 ## Key ideas
 - Governance policies standards quality security privacy retention sharing stewardship chief data officers catalogues lineage consent.
 - ODI data trusts independent stewards beneficiaries data commons Ostrom principles boundaries monitoring nested enterprises.

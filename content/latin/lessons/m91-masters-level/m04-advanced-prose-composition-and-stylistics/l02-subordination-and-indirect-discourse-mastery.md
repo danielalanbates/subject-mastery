@@ -24,6 +24,8 @@ Students should also study consecutive clauses ut ne variations subjunctive. Pur
 
 Students should also connect indirect discourse historiographical speeches. Historians report deliberations obliqua constructions. Indirect forms distance historian voices speakers. Grammar signals mediation.
 
+Students should also convert Cicero speeches indirect discourse drills. Reporting classical orations trains hypotaxis mastery. Conversion exercises deepen syntactic fluency.
+
 ## Key ideas
 - Hypotaxis subordination clause dependencies complex sentence architectures nesting depths.
 - Accusativus cum infinitivo indirect statements oratio obliqua reported discourse conversion.

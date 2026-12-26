@@ -24,6 +24,8 @@ Students should also study archaisms revivals lexical choices stylistic. Old wor
 
 Students should also connect lexical precision translation ethics. Translators must discriminate English near synonyms carefully. Source nuances deserve target equivalents precise. Word choice is interpretation.
 
+Students should also build personal synonym notebooks discrimination wise. Lexical collections grow reading Latin authors attentive. Notebooks support precision compositions.
+
 ## Key ideas
 - Verba propria proper words lexical precision distinctions nuances registers synonyms.
 - Thesaurus Linguae Latinae TLL entries usages attestations dictionary historical lexicography.

@@ -24,6 +24,8 @@ Students should also imitate Cicero Philippics periods rhetorical aggression. Pe
 
 Students should also study loose sentences against periodic norms. Parataxis breathlessness contrasts Ciceronian control. Styles choose architectures ideologically. Sentence forms enact temperaments.
 
+Students should also compose periodic sentences topics modern daily. Application transfers classical architectures contemporary prose. Practice builds stylistic muscles Latin.
+
 ## Key ideas
 - Periodic sentence periods cola commata members suspensions resolutions architectures.
 - Cicero balanced symmetries cadential endings Philippics invective periodic weaponry.

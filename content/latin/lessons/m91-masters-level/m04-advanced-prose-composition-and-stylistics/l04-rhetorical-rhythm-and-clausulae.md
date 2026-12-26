@@ -24,6 +24,8 @@ Students should also study medieval cursus ecclesiastical letter endings. Chance
 
 Students should also connect clausulae modern prose cadence awareness. English periodic endings echo Latin trainings. Writers educated clausulae hear sentences rhetorically. Classical rhythm informs style contemporary.
 
+Students should also compose clausulae endings exercises timed practice. Cadence drills internalize cursus patterns rhythmic. Repetition builds auditory expectations prose.
+
 ## Key ideas
 - Clausulae rhythmic period endings cadences cretic trochee patterns Cicero prose.
 - Cursus planus tardus velox medieval Latin rhythmic prose chancery standards.

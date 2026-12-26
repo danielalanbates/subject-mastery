@@ -24,6 +24,8 @@ Students should also address scientific terminology Latin coinages. Medicine bio
 
 Students should also study Finnish and other living Latin pedagogies. Finland radio news Latin bulletins demonstrate viability. Spoken communities sustain language creatively. Revival evidence counters death narratives.
 
+Students should also coin terms technology concepts modern daily. Neologism workshops test transparency intelligibility. Creation sustains living Latin lexicon.
+
 ## Key ideas
 - Neologisms coinages circumlocutions periphrases modern concepts Latin translation strategies.
 - Vatican Lexicon Recentis Latinitatis recent words lists vocabularies authorities coinages.

@@ -17,7 +17,7 @@ Students should also study hydrogen-deuterium exchange mass spectrometry mapping
 Students should also examine microscale thermophoresis and nano differential scanning fluorimetry in modern screening laboratories during methods surveys. Thermophoretic mobility reports binding in solution without immobilization artifacts. Thermal shift assays screen ligand stabilization effects high-throughput formats. Students should match screening throughput against mechanistic depth needs appropriately. Rapid screening tiers feed confirmatory biophysical pipelines efficiently.
 
 Students should also integrate biophysical data into binding mechanism models during integrative analysis exercises. Kinetic, thermodynamic, and structural observables jointly constrain mechanistic proposals. Global fitting across methods exposes inconsistencies single-method studies conceal. Students should report method discrepancies explicitly rather than selecting favorable results. Orthogonal convergence builds mechanistic confidence more than precision within one technique.
- Mechanistic confidence grows from orthogonal convergence more than single-technique precision alone.
+ Mechanistic confidence grows from orthogonal convergence more than single-technique precision alone. Precision within single techniques builds less mechanistic confidence than orthogonal convergence across methods.
 
 ## Key ideas
 - Binding kinetics, thermodynamics, spectroscopy, and hydrodynamics measure interactions through orthogonal physical observables.

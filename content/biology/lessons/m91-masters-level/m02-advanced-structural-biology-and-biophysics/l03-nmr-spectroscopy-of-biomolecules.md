@@ -17,7 +17,7 @@ Students should also study in-cell NMR observing proteins inside living bacteria
 Students should also examine NMR crystallography and solid-state methods for fibrils and membrane assemblies during materials study. Magic angle spinning averages anisotropic interactions resolving disordered solids. Fibril structures from solid-state NMR reveal amyloid polymorph folds atomically. Students should compare solid-state restraint types against solution methods for aggregation questions. Polymorphism awareness governs amyloid targeting strategies therapeutically.
 
 Students should also apply NMR to intrinsically disordered protein ensembles during advanced dynamics study. Chemical shift averaging and paramagnetic effects characterize fleeting contacts in disordered states. Single-molecule FRET complements NMR ensembles through distance distributions independently. Students should integrate methods describing heterogeneous conformational landscapes jointly. Disorder quantification requires ensemble formalisms beyond single-structure reporting.
- Ensemble formalisms describe disordered states more honestly than singular conformation reporting conventions.
+ Ensemble formalisms describe disordered states more honestly than singular conformation reporting conventions. Singular conformation reporting conventions describe disordered ensemble states less honestly than distribution formalisms.
 
 ## Key ideas
 - Chemical shifts, couplings, NOE distances, and relaxation rates encode structure and dynamics of biomolecules in solution.

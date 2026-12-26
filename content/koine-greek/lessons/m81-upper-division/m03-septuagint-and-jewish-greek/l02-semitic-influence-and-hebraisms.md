@@ -1,0 +1,28 @@
+# Semitic Influence and Hebraisms
+
+Semitic influence Hebraisms Jewish Greek syntax vocabularies Hebrew Aramaic interference bilingual translators scribes communities Greek writings. Hebraisms waw consecutive kai chains construct genitives parataxis word orders idioms literal idioms blessings curses statements. Students must distinguish genuine Semitic interference translation Greek from common Koine developments papyri parallels comparisons cautions. Jewish Greek advanced level is contact linguistics biblical translation varieties. Greek carries Hebrew structures texts readers navigate.
+
+Hebraism categories students catalogue examples. Narrative kai egeneto constructions Hebrew wayh interpretations Greek narratives beginnings, infinitive absolute constructions Hebrew emphatic infinitive cognate accusative Greek renderings. Constructus genitive chains Hebrew possessive strings Greek genitive stacks heaped modifiers. Paronomasia sound plays Hebrew names etymologies Greek transliterations explanations. Students should tag Hebraisms types passages frequency books translators hands. Semitic influence advanced level is interference typology translation Greek.
+
+Koine parallels cautions students apply evidence standards Deissmann papyri arguments. Many alleged Hebraisms common Koine syntax secular papyri documents parallels show Greek developments independent Semitic interference. Translation Greek literalism creates concentrations distinct free compositions Jewish authors Greek fluency degrees. Students should test Hebraism claims papyri comparisons genres translation literalness. Jewish Greek advanced level is contact evidence disciplined claims. Parallels explain. Literalism concentrates.
+
+Septuagint New Testament Hebraisms students compare corpora. New Testament authors Greek compositions quotations Septuagint phrases Semitic backgrounds bilingual speakers communities. Revelation Hebraizing Greek syntax errors Semitisms scholarly debates author Greek competence. Students should analyze Hebraisms author by author texts translations quotations influences. Semitic influence Hebraisms advanced level is bilingual interference translation composition distinctions. Greek speaks. Hebrew structures linger.
+
+For practice catalogue Hebraisms passage types papyri parallels translation literalness arguments. Semitic Influence and Hebraisms at advanced level is Semitic interference Greek typology evidence standards. Students distinguishing contact Koine developments argue Jewish Greek precisely. Kai chains narrate. Genitives stack. Parallels discipline claims.
+
+Aramaic influence Jewish Greek documents Daniel Ezra portions Targums translations students survey. Aramaic cognate interference Hebrew source languages bilingual communities Palestine Egypt diasporas. Students should distinguish Hebrew Aramaic interference features texts. Semitic influence advanced level is bilingual contact varieties ancient Near East. Aramaic speaks. Greek translates.
+
+Scribal training bilingual translators students historicize education schools Alexandria Jerusalem scribal guilds. Translation exercises interlinear glosses school texts papyri evidence. Students should examine bilingual papyri glossaries vocabularies practices. Hebraisms advanced level is scribal bilingualism material evidence. Glossaries teach words. Scribes translate communities scriptures.
+
+
+Revelation Greek errors debates students examine Semitic interference authorial competence positions. Solecisms Septuagint quotations apocalyptic visions bilingual John Patmos contexts. Students should classify Revelation Hebraisms types quotations grammars. Semitic influence advanced level is apocalyptic bilingual Greek. John sees visions. Hebrew structures syntax.
+
+Targumic Aramaic traditions biblical translations synagogue readings students survey. Targum Onkelos Jonathan paraphrases Aramaic scriptures interpretations expansions. Students should compare targumic renderings Septuagint freedoms literalisms. Hebraisms advanced level is Aramaic translation traditions comparative. Targums paraphrase. Greeks literalize.
+
+
+## Key ideas
+- Hebraisms waw kai narratives construct genitives parataxis idioms Semitic interference mark.
+- Infinitive absolute cognate constructions word order idioms literal renderings types categorize.
+- Koine papyri parallels many Hebraisms common Greek developments evidence standards test.
+- Translation literalness concentrates interference free compositions bilingual fluency degrees vary.
+- New Testament Septuagint quotation influences author Greek competences corpora comparisons distinguish.

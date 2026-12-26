@@ -23,7 +23,7 @@ Intrinsic probability vocabulary counts authors corpora students query concordan
 Shorter reading canon John eight woman pericope students transcriptional cases expansions interpolations harmonizations. Pericope adulterae floating passages manuscripts placements Luke John locations traditions. Students should apply canons external intrinsic floatings. Probabilities advanced level is famous floating passage judgments. Stones drop. Placements wander manuscripts.
 
 Intrinsic style Pauline variant Ephesians five church submission readings vocab syntax authors. Students should compare author corpora variant phrases styles theologies arguments. Transcriptional intrinsic advanced level is Pauline author profiles. Paul writes styles. Scribes assimilate parallels.
-
+ Floating passage cases test every canon students weigh cumulative arguments together.
 
 ## Key ideas
 - External evidence witnesses age geography genealogies families distributions counts majority biases qualify.

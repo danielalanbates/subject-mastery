@@ -23,7 +23,7 @@ Colophon scribes names dates places manuscripts students paleographers use subsc
 Paleography dating hands students practice letter forms scripts centuries regions scribal schools. Uncial majuscule hands fourth sixth centuries, minuscule cursive ninth onward book hands documentary hands distinctions. Students should date manuscript images letter forms ligatures abbreviations. Major codices advanced level is paleographic dating skills. Hands evolve scripts. Dates triangulate.
 
 Minuscule families groups readings students map family one Lake manuscripts Caesarea readings. Family one Markan minuscules Lake collations groups readings clusters. Students should learn group labels apparatuses ECM families. Codices advanced level is minuscule family genealogies. Groups share readings. Ancestors cluster.
-
+ Paleographic dating exercises images train students eyes scripts centuries regions reliably.
 
 ## Key ideas
 - Uncial great codices Vaticanus Sinaiticus Alexandrinus Ephraemi fourth fifth century parchment Bibles major witnesses.

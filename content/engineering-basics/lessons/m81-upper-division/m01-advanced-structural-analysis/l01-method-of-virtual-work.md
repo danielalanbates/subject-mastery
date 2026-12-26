@@ -1,0 +1,21 @@
+# Method of Virtual Work
+
+Method virtual work structural displacements trusses beams frames unit loads external virtual work internal strain energy conjugacies. Virtual work principle imaginary compatible displacements equilibrium external virtual works equal internal virtual forces strains deformations systems. Students must learn virtual work methods rigid body virtual displacements deformable virtual force strain energies. Virtual work advanced level is energy principles structural deflections statically indeterminate reactions analyses. Displacements computed virtually. Strains integrate forces.
+
+Virtual work truss displacements students compute. Truss member forces real loads, virtual forces unit load joints directions desired displacements, summations force length axial stiffnesses deflections. Students should calculate truss joint vertical horizontal displacements unit load methods applications. Advanced structural level is virtual work truss deflections computations. Unit loads virtual forces generate. Real forces multiply deformations summations.
+
+Beam deflection virtual work students integrate moment diagrams real virtual unit load positions moments curvatures strain energies. Bending deformations dominate beams axial shear contributions usually neglected engineering approximations. Students should integrate moment curvature products flexibilities spans loads. Method virtual work advanced level is beam deflection unit load integrations. Moments curve beams. Virtual moments weight deformations.
+
+Virtual forces frames students extend rotations joints translations members rigidities slope deflections connections. Frame virtual work unit couples moments rotations unit loads joint displacements generalized forces coordinates. Students should relate nodal displacements rotations equilibrium stiffness matrices next lessons. Advanced structural analysis level is generalized virtual work frames. Couples rotate joints. Forces translate nodes displacement responses generalized coordinates.
+
+For practice compute truss beam frame deflections unit load virtual works real strain integrations deformations. Method of Virtual Work at advanced level is unit load energy conjugacy displacement computations structures. Students selecting unit loads directions calculate deflections responsibly neglecting shear axial contributions justifiably sometimes. Virtual systems imagine equilibrium. Real systems deform strain energies integrations.
+
+Students should compute a cantilever beam tip deflection by virtual work in a worked seminar example. They apply a unit load at the tip and draw the virtual moment diagram. They then integrate the product of real and virtual moments divided by flexural rigidity along the span. The result matches the familiar cubic deflection formula, which confirms the method. Students should then repeat the calculation for a simply supported beam under uniform load using moment-area graphs. Comparing the two cases shows how unit-load placement controls which deflections are easy to find.
+
+
+## Key ideas
+- Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.
+- Truss deflections unit load methods real member forces virtual forces axial stiffness summations compute.
+- Beam deflections real virtual moment diagrams curvatures integrations bending dominates axial shear neglect usually.
+- Frame rotations unit couples joint moments generalized coordinates nodal displacements virtual works extend.
+- Castigliano strain energy derivatives partial displacements loads reactions energy theorems related methods alternative.

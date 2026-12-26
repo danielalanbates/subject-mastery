@@ -1,0 +1,21 @@
+# Influence Lines for Moving Loads
+
+Influence lines moving loads ordinates response functions reactions moments shears deflections unit loads positions structures traverses crossings. Influence ordinates linear between panel points trusses, curved beams moment shear functions reciprocal theorems Muller Breslau deflected shapes releases. Students must learn influence line constructions Müller Breslau qualitative quantitative load placements maxima. Influence lines advanced level is moving load response functions placements maxima envelopes. Units traverse structures. Ordinates multiply loads responses anywhere.
+
+Muller Breslau principle students apply. Release corresponding constraint dummy displacement unit imposed deflected shape influence line ordinates reactions moments shears according response measured. Students should derive influence lines redundant structures determinates qualitatively supports rotations translations. Advanced structural level is Müller Breslau reciprocal constructions. Releases deflect shapes. Ordinates scale responses unit displacements.
+
+Quantitative placements students compute. Influence ordinates panel points loads axle spacings truck trains uniform spans maxima reactions moments shear sections envelopes. Students should place concentrated uniform loads ordinate areas segments critical maximum responses absolute. Moving loads influence advanced level is load placement maxima computations envelopes. Axle groups cluster peaks. Uniforms cover positives ordinates areas.
+
+Truss influence lines students construct panel point ordinates diagonals verticals counters top chord members forces unit panel traverses. Truss members influence breaks panel joints floor systems stringers deck loads transfers panels joints. Students should draw truss member influence ordinates floor beam panel point loads applications. Advanced structural level is truss panel influence constructions. Joints segment ordinates linearly. Floor systems distribute wheel loads panels.
+
+For practice construct influence lines reactions moments shears truss members place loads maxima envelopes responses. Influence Lines for Moving Loads at advanced level is Müller Breslau ordinates placements envelopes moving load analyses. Students releasing constraints dummy displacements derive ordinates structures responsibly. Units traverse spans. Loads place peaks ordinates areas responses maximize structures.
+
+Students should draw the influence line for midspan moment in a simply supported beam using Muller Breslau reasoning. Releasing the moment at midspan and imposing a small rotation produces two straight segments. Those segments give the moment ordinate for a unit load at any position. Students then place a uniform load only where ordinates are positive if they seek maximum positive moment. They should contrast that with placing the load where ordinates are negative for maximum negative moment. Envelope thinking prevents the common error of covering the whole span automatically.
+
+
+## Key ideas
+- Influence ordinates unit load positions reactions moments shears deflections response functions moving loads define.
+- Muller Breslau release constraints dummy displacements deflected shapes influence ordinates reciprocal principle derive.
+- Panel point ordinates trusses floor systems linearly segments loads wheel transfers joints influence breaks.
+- Load placements axle groups uniform areas positive ordinates maxima absolute envelopes critical responses determine.
+- Shear influence sign changes maxima sections placements loads left right ordinates govern critical sections.

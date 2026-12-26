@@ -1,0 +1,21 @@
+# Statically Indeterminate Structures
+
+Statically indeterminate structures reactions exceed equilibrium equations redundancies excess unknowns compatibility deformations stiffnesses distributions. Determinate reactions equilibrium alone solve, indeterminate redundants compatibility slope deflections force methods stiffness assemblies require. Students must learn indeterminate classifications external internal redundancies degrees indeterminate structures. Statically indeterminate advanced level is compatibility deformation redundancies structures analyses. Equilibrium insufficient reactions unknowns. Compatibilities close equations systems redundantly.
+
+Force method students apply primary determinate structures releases redundants compatibility zero gaps redundants flexibilities loads. Flexible redundants groups unknowns compatibility equations rotations translations beams trusses frames. Students should formulate force method releases redundants canonical equations. Advanced structural level is force flexibility method redundants analyses. Releases simplify primarily. Compatibilities solve redundants forces equations.
+
+Slope deflection method students use rotations moments joints beams members prismatic stiffness carries ends moments equilibrium nodes. Slope deflection equations end moments rotations chord rotations member stiffnesses fixed end moments loads. Students should assemble joint equilibrium equations for the unknown rotations. Statically indeterminate structures advanced level is slope deflection rotations analyses. Joints rotate equilibrating moments member stiffnesses.
+
+Degrees indeterminacy students count reactions members joints releases internal hinges frames trusses arches formulas. External internal redundancies classifications stable structures mechanisms counts geometry constraints. Students should classify structures determinacies before analyses methods choices. Advanced structural level is indeterminacy counting stability classifications. Counts expose redundancies. Mechanisms unstable geometry deficient constraints movable.
+
+For practice classify redundancies formulate force slope deflection compatibilities reactions moments indeterminate structures. Statically Indeterminate Structures at advanced level is redundants compatibilities deformations stiffness methods reactions distributions. Students counting redundancies selecting methods solve structures responsibly. Equilibrium alone insufficient indeterminate unknowns. Deformations compatibility redundants determine forces distributions.
+
+Students should solve a propped cantilever by the force method in a structured exercise. They release the prop reaction as the redundant and impose zero deflection at the prop. Compatibility then gives the redundant directly from the cantilever tip deflection under the applied load. This small case teaches the logic of redundants better than a large frame. Students should then set up slope-deflection equations for the same beam and verify the same reactions. Seeing both methods agree builds confidence in compatibility reasoning.
+
+
+## Key ideas
+- Indeterminate reactions exceed equilibrium redundants compatibility deformations stiffnesses unknowns additional equations require.
+- External internal redundancies degrees reactions members joints hinges counting classifications determine before methods select.
+- Force method primary releases redundants compatibility gaps flexibilities zero canonical equations formulate unknowns solve.
+- Slope deflection rotations prismatic members end moments fixed loads joint equilibrium assemble rotations stiffnesses.
+- Matrix stiffness assemblies generalized displacements next lesson methods coordinate systems computer analyses generalize.

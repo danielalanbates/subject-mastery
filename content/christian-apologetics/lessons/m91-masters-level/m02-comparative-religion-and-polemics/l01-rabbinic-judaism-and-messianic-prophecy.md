@@ -38,6 +38,8 @@ Students should also present comparative readings in seminar rotation. Spoken st
 
 Students should also archive presented readings with dated revisions. Versioned readings show evolving fairness habits.
 
+Students should also grade charity quality in peer presentations. Graded charity prevents fairness from becoming vagueness.
+
 ## Key ideas
 - Rabbinic Judaism messianic prophecy Isaiah Daniel covenant history readings comparative study.
 - Second Temple expectation diversity Davidic priestly heavenly deliverance Dead Sea apocalypses mapping.

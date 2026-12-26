@@ -38,6 +38,8 @@ Students should also present doctrine summaries in seminar rotation. Spoken accu
 
 Students should also archive presented summaries with dated revisions. Versioned summaries show evolving fairness habits.
 
+Students should also grade fairness quality in peer presentations. Graded fairness prevents courtesy from becoming vagueness.
+
 ## Key ideas
 - Mormonism Godhead three beings unity purpose Nicene essence contrast precise formulation.
 - Continuing revelation additional scripture Book Mormon canon claims insider sources summary.

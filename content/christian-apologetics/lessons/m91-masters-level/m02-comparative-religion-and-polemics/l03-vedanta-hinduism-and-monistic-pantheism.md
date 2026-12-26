@@ -38,6 +38,8 @@ Students should also present Vedanta summaries in seminar rotation. Spoken accur
 
 Students should also archive presented summaries with dated revisions. Versioned summaries show evolving accuracy habits.
 
+Students should also grade accuracy quality in peer presentations. Graded accuracy prevents sympathy from becoming vagueness.
+
 ## Key ideas
 - Advaita Vedanta atman brahman nonduality maya ignorance liberation knowledge Shankara claims.
 - Ramanuja qualified nondualism distinction self world unity schools contrast internal diversity.

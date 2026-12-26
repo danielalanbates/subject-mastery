@@ -38,6 +38,8 @@ Students should also present Christology charts in seminar rotation. Spoken char
 
 Students should also archive presented charts with dated revisions. Versioned charts show evolving accuracy habits.
 
+Students should also grade accuracy quality in peer presentations. Graded accuracy prevents courtesy from becoming vagueness.
+
 ## Key ideas
 - Islamic Christology Jesus prophet Messiah divinity denial crucifixion denial Quranic affirmations inventory.
 - Tahrif corruption doctrine meaning manuscript distinction developments charges early later formulations separation.

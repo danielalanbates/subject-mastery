@@ -38,6 +38,8 @@ Students should also present Theravada summaries in seminar rotation. Spoken acc
 
 Students should also archive presented summaries with dated revisions. Versioned summaries show evolving accuracy habits.
 
+Students should also grade accuracy quality in peer presentations. Graded accuracy prevents sympathy from becoming vagueness.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

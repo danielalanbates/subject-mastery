@@ -30,6 +30,12 @@ Students should also keep a monism types log for this module. Entries should rec
 
 Students should then re-read one Shankara passage in translation seminar. Slow reading exposes levels argument summaries flatten. Discussion debates level coherence directly. Primary nondualism corrects secondary labels here.
 
+Students should also log monism types from assigned readings. Logged types become seminar classification material.
+
+Students should also present monism typologies in seminar rotation. Spoken placement defense sharpens label claims.
+
+Students should also archive presented typologies with dated revisions. Versioned typologies show evolving classification judgment.
+
 ## Key ideas
 - Monistic metaphysics one substance principle nondualism duality denial self world mind matter types distinction.
 - Advaita brahman alone real world appearance ignorance levels truth Shankara careful summary illusion caricature prevention.

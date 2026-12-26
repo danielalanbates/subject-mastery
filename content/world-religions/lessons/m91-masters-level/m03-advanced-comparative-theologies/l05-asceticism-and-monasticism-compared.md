@@ -30,6 +30,12 @@ Students should also keep an ascetic practices log for this module. Entries shou
 
 Students should then re-read Benedict Rule chapter in seminar. Slow reading exposes communal wisdom summaries romanticize. Discussion debates rule pragmatics directly. Primary monasticism corrects austerity caricatures here.
 
+Students should also log ascetic practices from assigned readings. Logged practices become seminar matrix material.
+
+Students should also present asceticism briefings in seminar rotation. Spoken motive defense sharpens comparison claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving motive judgment.
+
 ## Key ideas
 - Asceticism monasticism renunciation institutionalized communal rules offices motives practices functions social comparison.
 - Benedict Rule prayer labor obedience rhythms communal primary reading romantic monasticism prevention summary.

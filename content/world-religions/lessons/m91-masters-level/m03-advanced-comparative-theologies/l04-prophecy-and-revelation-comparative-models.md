@@ -30,6 +30,12 @@ Students should also keep a revelation models log for this module. Entries shoul
 
 Students should then re-read one prophecy text in seminar. Slow reading exposes revelatory claims summaries flatten. Discussion debates claim structures directly. Primary prophecy corrects comparative abstractions here.
 
+Students should also log revelation models from assigned readings. Logged models become seminar matrix material.
+
+Students should also present revelation briefings in seminar rotation. Spoken criteria defense sharpens finality claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving verification judgment.
+
 ## Key ideas
 - Prophecy revelation models source mediation finality biblical Quranic shruti rival channels divine speech comparison.
 - Biblical typology predictive forthtelling apocalyptic functions coexist classification sample texts dominant function marking.

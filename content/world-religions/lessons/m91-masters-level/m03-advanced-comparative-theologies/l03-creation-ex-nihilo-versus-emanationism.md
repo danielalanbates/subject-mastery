@@ -30,6 +30,12 @@ Students should also keep a creation models log for this module. Entries should 
 
 Students should then re-read Genesis passage in seminar aloud. Slow reading exposes creation theology concordism flattens. Discussion debates authorial intent directly. Primary cosmology corrects model enthusiasm here.
 
+Students should also log creation models from assigned readings. Logged models become seminar matrix material.
+
+Students should also present creation briefings in seminar rotation. Spoken freedom defense sharpens cosmology claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving cosmology judgment.
+
 ## Key ideas
 - Creation ex nihilo freely will nothing makes God emanationism necessarily overflow deriving world contrast.
 - Genesis word being existence substrate absent ancient Near Eastern parallels fair weighing proof prevention.

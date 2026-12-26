@@ -30,6 +30,12 @@ Students should also keep a soteriology terms log for this module. Entries shoul
 
 Students should then re-read one soteriology primary text per tradition in rotation. Slow reading exposes native categories translations flatten. Discussion debates category fidelity directly. Primary soteriologies correct textbook matrices here.
 
+Students should also log soteriology structures from assigned readings. Logged structures become seminar matrix material.
+
+Students should also present soteriology matrices in seminar rotation. Spoken cell defense sharpens fairness claims.
+
+Students should also archive presented matrices with dated revisions. Versioned matrices show evolving fairness judgment.
+
 ## Key ideas
 - Comparative soteriology salvation liberation enlightenment grammars diagnosis remedy agent goal structures mapping.
 - Christian atonement justification sanctification sin death deliverance models biblical warrants summary testing.

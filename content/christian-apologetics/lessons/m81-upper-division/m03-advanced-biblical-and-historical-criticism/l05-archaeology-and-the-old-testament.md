@@ -28,7 +28,7 @@ Students should survey highland settlement patterns Iron Age villages Israel eme
  Settlement surveys highlands ground Israel emergence arguments material population data rather than texts alone.
 
 Students should evaluate absence arguments Jericho Ai settlements methods texts archaeologists debates. Absence evidence limits sampling erosion settlements histories interpretations. Archaeology Old Testament advanced level is absence argument criticism. Absences ambiguous. Methods limit conclusions.
-
+ Method limits absence arguments teach students archaeological conclusions proportioned sampling realities.
 
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.

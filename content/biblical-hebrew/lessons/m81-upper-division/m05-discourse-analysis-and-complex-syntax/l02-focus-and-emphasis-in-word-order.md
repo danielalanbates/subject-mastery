@@ -28,6 +28,9 @@ Given new chains students trace referents articles Articles nouns given statuses
 Paraphrase tests frontings students perform moving constituents emphasis meanings shifts evidence. Fronted constituents paraphrase defaults emphases losses reveal functions. Focus emphasis advanced level is paraphrase test method. Moves reveal foci. Defaults background topics.
  Paraphrase evidence fronting claims separates discourse analysis impressionistic emphasis hunting exercises.
 
+Clause position inventories students compile narrative law prophecy genres orders defaults frontings distributions. Corpus word order studies students quantitative profiles genres. Focus emphasis advanced level is corpus information structure. Defaults statistical. Frontings marked departures.
+
+
 ## Key ideas
 - Default verb subject object narrative orders nominal subject predicate clauses canonical sequences form.
 - Fronted objects adverbials clause initial emphases contrasts topics frames constituent movements mark.

@@ -28,6 +28,9 @@ Nested quotations speeches students track speakers within speakers direct indire
 Speech framing dreams visions students analyze reported revelations direct indirect voices. Dream reports interpretations nested speeches Genesis Daniel Aramaic parallels. Students should bracket dream speech frames speakers. Speech syntax advanced level is revelatory nested discourse. Dreams quote speakers. Interpreters report meanings.
  Nested speech diagrams Joseph dreams reveal speakers quoting speakers layers students must track.
 
+Quotative frames translations students audit English quotation marks speech introductions additions. Modern punctuation direct speech conventions ancient lemor frames differ. Students should bracket ancient frames translations imposed punctuation. Speech syntax advanced level is translation speech punctuation criticism. Quotes modernize frames. Voices shift silently.
+
+
 ## Key ideas
 - Direct speech lemor quotative frames quoted words pronoun deictic shifts speakers voices present.
 - Indirect speech ki content clauses reporters paraphrases persons deictic centers shift mediated.

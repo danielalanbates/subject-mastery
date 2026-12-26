@@ -28,6 +28,9 @@ Imperfect continuative actions students identify ongoing processes habitual impe
 Modal particles na please cohorts students parse volitive politeness emphases prayers commands. Na particle precatives cohortatives requests softenings. Students should translate volitive particles nuances speakers. Modal imperfect advanced level is volitive particle pragmatics. Please softens. Cohortatives urge.
  Particle nuances volitives separate polite requests commands translations flattening English words lose.
 
+Volitive forms prayers psalms students collect jussives precatives cohortatives speech acts. Prayer imperfects petitions wishes commands divine addresses. Students should map volitive distributions Psalms. Modal imperfect advanced level is prayer volitive grammar. Jussives assign. Precatives petition God.
+
+
 ## Key ideas
 - Imperfect yiqtol futures obligations permissions possibilities generic habits modal continuum contexts span.
 - Prophetic future predictions law obligations imperfect stipulations speakers certainties duties distinguish.

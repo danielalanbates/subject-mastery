@@ -28,6 +28,9 @@ General temporal ki when clauses students distinguish conditional temporal overl
 Apodosis forms conditional sentences students classify imperfect perfect participle nominal sanctions outcomes. Apodosis syntaxes laws threats promises varied consequent clauses. Students should tabulate apodosis forms Deuteronomy Jeremiah. Conditional hypothetical advanced level is apodosis form inventories. Imperfects sanction. Nominals decree outcomes.
  Apodosis inventories laws prophecies show conditional consequences forms vary systematically texts.
 
+Conditional sentences translations students compare English if when since renderings Hebrew particles contexts ambiguities. Im ki waw conditional translations choices arguments. Students should defend particle renderings clauses. Clauses hypothetical advanced level is conditional translation method. Ifs stipulate. Whens temporalize.
+
+
 ## Key ideas
 - Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.
 - Imperfect perfect protasis apodosis combinations obligations sanctions promises outcomes syntaxes govern.

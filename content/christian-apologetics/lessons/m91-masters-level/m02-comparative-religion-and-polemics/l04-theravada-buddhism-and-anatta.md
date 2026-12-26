@@ -42,6 +42,8 @@ Students should also grade accuracy quality in peer presentations. Graded accura
 
 Students should also archive graded presentations with dated revisions. Versioned grades show improving dialogue habits.
 
+Students should also share graded presentations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

@@ -28,6 +28,8 @@ Students should also define success metrics for transitions. Checkpoints without
 
 Students should also compare reform velocities across polities. Some systems learn and adapt faster. Institutional learning rates are feasibility variables.
 
+Students should also stress test transitions against backlash scenarios. Reforms provoke counter mobilization predictably. Resilience planning belongs in theory.
+
 ## Key ideas
 - Rawls ideal theory full compliance non ideal partial compliance transitional justice assumptions.
 - Cohen ought implies can logical technological motivational economic feasibility distinctions.

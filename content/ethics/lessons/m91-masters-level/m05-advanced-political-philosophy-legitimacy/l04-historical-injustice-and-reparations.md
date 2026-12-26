@@ -28,6 +28,8 @@ Students should also address apology sincerity and material follow through. Word
 
 Students should also quantify legacy mechanisms longitudinally. Cohort studies trace slavery through generations. Mechanism evidence strengthens reparative claims.
 
+Students should also compare apology practices across nations. State apologies vary from symbolic to material. Comparative cases reveal sincerity markers.
+
 ## Key ideas
 - Nozick entitlement rectification Boxill slavery debts Waldron supersession historical injustice claims.
 - Continuing legacies slavery Jim Crow redlining colonial wealth health education incarceration mechanisms.

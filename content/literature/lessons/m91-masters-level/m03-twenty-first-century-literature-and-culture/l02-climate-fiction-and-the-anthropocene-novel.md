@@ -26,6 +26,8 @@ Students should also address solarpunk hopeful climate imaginaries. Utopian worl
 
 Students should also interrogate carbon footprint of publishing itself. Print runs and shipping carry emissions. Material ecocriticism meets book history. Climate reading implicates readers directly.
 
+Students should also map narrative time scales explicitly. Scene, lifetime, and geologic scales collide productively. Scale shifts are cli fi signature moves.
+
 ## Key ideas
 - Ghosh Great Derangement uncanny realism probability extreme weather climate fiction.
 - Nixon slow violence environmentalism poor sacrifice zones unequal exposure attrition.

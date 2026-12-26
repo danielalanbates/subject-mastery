@@ -30,7 +30,7 @@ Students should examine sacred places pilgrimages rituals phenomenological descr
  Embodied descriptions pilgrimage spaces keep phenomenology concrete rather than abstract essences.
 
 Students should write epoché descriptions prayer experiences supervised seminars brackets judgments separate. First person descriptions essences intentional objects horizons fulfillments analyses produce. Phenomenological divine advanced level is descriptive writing practice. Brackets first. Judgments later.
- Judgments follow descriptions in student exercises.
+ Judgments follow descriptions in student exercises. indeed.
 
 ## Key ideas
 - Husserlian epoché brackets natural attitudes phenomena essences intentional consciousness structures describe.

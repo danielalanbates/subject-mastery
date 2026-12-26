@@ -40,6 +40,8 @@ Students should also grade priority reasoning in peer briefings. Graded reasonin
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving priority honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Rise nones unaffiliation surveys Pew generational cohort replacement mechanisms demographic accuracy.
 - Secularization Berger pluralism taken granted faith undermining theory revisions evidence accumulated humility.

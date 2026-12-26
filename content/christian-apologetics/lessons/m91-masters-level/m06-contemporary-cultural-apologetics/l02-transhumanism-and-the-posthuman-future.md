@@ -40,6 +40,8 @@ Students should also grade risk ranking reasoning in peer briefings. Graded reas
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving risk honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Transhumanism enhancement posthuman futures Kurzweil Bostrom intelligence amplification life extension advocates summary.
 - Creaturehood finitude gift theology limits human enhancement creation doctrine derivation responses articulation.

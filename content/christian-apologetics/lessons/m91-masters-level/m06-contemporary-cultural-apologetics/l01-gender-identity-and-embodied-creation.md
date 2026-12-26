@@ -40,6 +40,8 @@ Students should also grade pastoral priority reasoning in peer cases. Graded rea
 
 Students should also archive graded cases with dated revisions. Versioned grades show improving pastoral honesty.
 
+Students should also share graded cases in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Gender identity embodied creation Genesis male female image bearers vocation anthropology exegesis first.
 - Positions affirming complementarian pastoral middle approaches advocates summaries fidelity rule application.

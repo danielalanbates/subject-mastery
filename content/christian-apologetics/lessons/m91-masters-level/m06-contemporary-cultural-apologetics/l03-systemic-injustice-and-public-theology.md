@@ -40,6 +40,8 @@ Students should also grade confidence reasoning in peer briefings. Graded reason
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving confidence honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Systemic injustice institutions patterned harms prejudice beyond housing policing wealth health explanation models.
 - Amos Isaiah Micah court corruption exploitation prophetic indictment close exegesis textual grounding.

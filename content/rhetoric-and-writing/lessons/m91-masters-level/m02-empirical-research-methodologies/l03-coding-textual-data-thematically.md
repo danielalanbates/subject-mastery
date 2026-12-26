@@ -24,6 +24,8 @@ Students should also use software NVivo ATLAS ti organizationally. Tools manage 
 
 Students should also preserve raw excerpts beside codes always. Context loss threatens thematic validity. Linked quotes anchor abstractions. Traceability is coding ethics.
 
+Students should also revisit codes after theme drafting stages. Recoding checks drift analytic wise. Consistency audits improve trustworthiness.
+
 ## Key ideas
 - Coding units segments labels codes meanings excerpts textual data systematic generation.
 - Braun Clarke thematic analysis phases familiarization generation searching reviewing defining.

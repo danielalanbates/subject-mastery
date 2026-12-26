@@ -24,6 +24,8 @@ Students should also coordinate survey timing semester cycles strategically. End
 
 Students should also report response rates transparently always. Low participation limits inference confidence honestly. Readers deserve denominators exact. Transparency is survey integrity.
 
+Students should also thank survey respondents follow up reports. Closing loops respect participant contributions. Feedback sustains future participation.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

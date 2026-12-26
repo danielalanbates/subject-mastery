@@ -24,6 +24,8 @@ Students should also address anonymity in small cases ethically. Thin disguises 
 
 Students should also return findings participants before publication. Member reflections improve accuracy respectfully. Collaboration enhances validity claims. Sharing is ethical dissemination.
 
+Students should also maintain fieldnote logs daily entries. Contemporaneous records outlast memory distortions. Journals anchor case credibility.
+
 ## Key ideas
 - Bounded case systems Stake intrinsic instrumental Yin multiple Merriam particularistic.
 - Interviews voices perspectives observations settings artifacts practices interactions behaviors.

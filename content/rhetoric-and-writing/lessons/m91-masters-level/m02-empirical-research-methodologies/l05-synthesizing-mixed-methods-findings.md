@@ -24,6 +24,8 @@ Students should also involve participants interpreting divergences qualitatively
 
 Students should also archive strand separate results before merging. Audit trails show integration steps transparently. Readers can retrace synthesis decisions. Provenance strengthens mixed claims.
 
+Students should also display strand results separately before merging. Readers trace integration logic transparently. Separation clarifies synthesis steps.
+
 ## Key ideas
 - Convergent parallel explanatory sequential mixed designs Creswell integration points.
 - Joint displays tables visual mappings meta inferences convergence divergence analysis.

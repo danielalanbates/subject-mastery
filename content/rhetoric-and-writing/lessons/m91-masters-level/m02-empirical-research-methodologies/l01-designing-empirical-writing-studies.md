@@ -24,6 +24,8 @@ Students should also address ecological validity classroom settings. Laboratory 
 
 Students should also plan data management and archiving early. Consent forms recordings transcripts need secure storage. Retention policies protect participants. Stewardship is design ethics.
 
+Students should also consult statisticians during design phases. Methodological collaboration prevents analytic dead ends. Expertise early saves resources.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

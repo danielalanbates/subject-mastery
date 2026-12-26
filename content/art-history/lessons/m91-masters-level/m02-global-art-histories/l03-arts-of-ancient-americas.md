@@ -30,6 +30,8 @@ Students should also learn site recording standards professionally. Field docume
 
 Students should also compare calendar systems across cultures. Timekeeping shaped ritual and agriculture together very deeply indeed.
 
+Students should also teach glyph readings to descendant audiences. Knowledge sharing honors source communities.
+
 ## Key ideas
 - Maya glyphs stelae dynasties syllabic decipherment Palenque Copan inscriptions temples.
 - Aztec Mexica codices Mendoza tribute calendars tonalpohualli year counts Tenochtitlan.

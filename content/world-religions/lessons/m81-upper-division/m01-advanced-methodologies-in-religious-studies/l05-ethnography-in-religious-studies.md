@@ -21,6 +21,9 @@ Digital ethnography students examine online rituals communities virtual fieldwor
 Students should write reflexivity statements positions identities accesses languages writings limitations fields. Reflexive statements ethnographers positions powers representations seminars honesty require. Ethnography advanced level is reflexive positionality writing practice. Selves situated fields. Partial truths acknowledged.
 
 
+Students should present thick description vignettes rituals gestures speeches objects contexts webs meanings. Vignettes ethnographic writing meanings layered public symbols. Ethnography advanced level is thick vignette presentations writing. Descriptions layered meanings. Contexts symbols supplied.
+
+
 ## Key ideas
 - Participant observation fieldwork long presence languages routines rapport trust rituals calendars learn immersively researchers.
 - Fieldnotes dated observations interviews reflexivity journals methods records fieldwork preserve systematically.

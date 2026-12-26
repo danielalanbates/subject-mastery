@@ -21,6 +21,9 @@ Resistance genealogies students study counter conducts refusals disobediences co
 Students should write genealogy essays religion category colonial censuses pastoral powers resistances histories. Genealogy essays origins contingencies classifications subjects archives. Genealogy power advanced level is genealogical essay writing discipline. Categories historicized. Powers traced practices institutions.
 
 
+Students should present colonial category genealogies censuses codes maps identities hardened projects seminars. Presentations classifications administrations resistances archives documents. Genealogy power advanced level is colonial genealogy presentations. Categories mapped. Contingencies shown records.
+
+
 ## Key ideas
 - Nietzsche genealogy ressentiment slave morality priests ascetic ideals morals historical descent critique methods.
 - Foucault archaeology genealogy discourses knowledge power biopolitics pastoral discipline bodies populations strategies.

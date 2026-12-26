@@ -21,6 +21,9 @@ Thresholds liminal spaces students examine doorways gates bridges borders pilgri
 Students should write sacred city atlases quarters processions calendars shrines maps projects term. Atlases sacred topographies routes rhythms festivals students compile maps. Spatial theory advanced level is sacred atlas cartographies projects. Maps argue spatialities. Quarters process calendrically.
 
 
+Students should present Lefebvre triad analyses shrines cities productions perceived conceived lived spaces. Analyses rhythms practices representations symbols bodies spaces. Spatial theory advanced level is Lefebvre applied presentations fieldsites. Triads mapped places. Rhythms lived sacredly.
+
+
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.
 - Lefebvre conceived perceived lived spatial triads productions rhythms everyday symbols spaces produce.

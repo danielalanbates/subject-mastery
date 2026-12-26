@@ -21,6 +21,9 @@ Merleau Ponty embodied phenomenology students glimpse perception body consciousn
 Students should compare epoché empathic methods Geertz thick descriptions ethnographies methods triangulations. Method comparisons phenomenology ethnography CSR genealogies strengths limits projects. Phenomenology lived experience advanced level is methodological triangulation religious studies. Methods complement. Descriptions ground interpretations fieldsites.
 
 
+Students should present epoché description exercises peers evaluate brackets intentional structures horizons fulfillments. Presentations phenomenological writing fulfillments frustrations objects communities recognize. Phenomenology lived experience advanced level is peer evaluated epoché writing. Descriptions judged essences. Brackets maintained conscientiously.
+
+
 ## Key ideas
 - Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.
 - Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.

@@ -30,6 +30,9 @@ Students should formalize providence models essays meticulous Molinist open case
 Students should present Molinist middle knowledge defenses seminars counterfactuals feasible worlds grounding replies. Molinist presentations grounding objections possible world selections. Divine sovereignty advanced level is Molinist providence presentations. Counterfactuals defended. Selections explained.
  Explained selections Molinist presentations show sovereignty choices philosophers debate.
 
+Students should conclude providence freedom seminars models compatibilities mystery reverence texts. Providential mystery students confess models limits. Divine sovereignty advanced level is reverent providence conclusions. Sovereignties affirmed. Freedoms responsible somehow mysterious.
+
+
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
 - Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.

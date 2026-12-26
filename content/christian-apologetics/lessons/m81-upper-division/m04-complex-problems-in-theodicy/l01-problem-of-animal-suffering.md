@@ -30,6 +30,9 @@ Students should write animal theodicy evaluations essays wilderness compensation
 Students should present wilderness theodicy defenses seminars laws processes creature goods freedoms creation integrities. Process defenses Rowe cases predation parasitism goods. Problem animal suffering advanced level is wilderness defense presentations. Laws defended. Goods articulated.
  Articulated goods wilderness defenses examiners evaluate process theodicies fairly.
 
+Students should conclude animal suffering seminars pastoral creature care theodicies humility wilderness goods limits acknowledged. Creaturely humility theodicy limits students profess. Problem animal suffering advanced level is humble creature theodicy conclusions. Goods unknown possibly. Compensations hoped beasts.
+
+
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.
 - Noseeum inferences gratuitous evils apparent no greater goods animal human sufferings probabilities formulate.

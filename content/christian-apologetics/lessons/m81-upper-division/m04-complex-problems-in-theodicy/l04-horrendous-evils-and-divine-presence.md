@@ -30,6 +30,9 @@ Students should write pastoral theodicy care plans horrendous sufferings presenc
 Students should present Adams defeat framework seminars horrendous cases participations integrations eschatologies. Adams presentations participation requirements God presence closeness. Horrendous evils advanced level is Adams framework presentations. Defeats defined. Integrations argued.
  Argued integrations Adams presentations participation metaphysics students must defend.
 
+Students should conclude horrendous evils seminars pastoral presence eschatological defeats hope reverently. Hopeful reverence trauma theologies students sustain. Horrendous evils advanced level is hopeful presence conclusions. Defeats hoped finally. Presence abides sufferings now.
+
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

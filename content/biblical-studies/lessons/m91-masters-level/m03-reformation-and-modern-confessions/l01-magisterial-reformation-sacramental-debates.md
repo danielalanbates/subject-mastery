@@ -17,7 +17,7 @@ Students should also study sacramental disputes in colonial missions through tra
 Students should also examine non-magisterial sacramental experiments through Lord's Supper practices in gathered communities without state establishment during radical tradition study. Schleitheim Confession 1527 memorialist acceleration pushed beyond Zwingli positions congregationally. Students should analyze discipline practices linking supper participation church order ecclesially. Sacramental radicalism inseparable from congregational polity experiments historically. Magisterial-radical distinctions illuminate authority's sacramental entailments instructively.
 
 Students should also analyze eucharistic adoration practices and elevation customs in Lutheran territories during ritual history study. Corpus Christi processions persisted in some Lutheran locales despite doctrinal repudiations sacrificial. Students should examine ritual survivals demonstrating reformations' uneven lived implementations locally. Material worship practices often lagged confessional theologies generationally. Ritual archives correct text-only Reformation histories valuably.
-
+ Valuably text-only Reformation histories are corrected by ritual archives of survivals.
 
 ## Key ideas
 - Eucharistic presence debates at Marburg structured confessional identities through signification and ubiquity doctrines durably.

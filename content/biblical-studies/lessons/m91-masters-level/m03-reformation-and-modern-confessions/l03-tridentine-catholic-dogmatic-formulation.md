@@ -17,7 +17,7 @@ Students should also study Tridentine catechism implementations through parish i
 Students should also examine Trent in global missions through Jesuit accommodation controversies Chinese rites predicates during comparative Catholic study. Roman congregations adjudicated indigenous ritual participations missionary strategies contestedly involving. Students should trace how Tridentine uniformity logics collided inculturation experiments overseas. Global Catholicism tested European conciliar settlements' portability universally. Missionary archives expand Trent historiography beyond Europe appropriately.
 
 Students should also examine Tridentine canon law codifications through Benedictine and Jesuit legal schools implementing conciliar norms during institutional history study. Canonists systematized decrees into operative legal frameworks governance required predictably. Students should trace legal commentaries mediating conciliar texts to parish practice bridgingly. Dogma lived through juridical infrastructures mediating abstractions concretely. Implementations studies reveal Trent's governing capacities operationally.
-
+ Operationally Trent's governing capacities are revealed by implementation studies of canon law.
 
 ## Key ideas
 - Trent canons defined Catholic boundaries through precision anathemas targeting differentiated Protestant positions reformationally.

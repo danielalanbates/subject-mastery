@@ -19,6 +19,9 @@ Students should also examine battery recycling recovering lithium, cobalt, and n
 Students should also diagnose degradation through differential voltage analysis extracting aging modes during battery testing exercises. Loss of lithium inventory versus active material distinguishes failure mechanisms diagnostically. Students should correlate capacity fade signatures with post-mortem microscopy evidence. Mode identification guides mitigation strategies targeting dominant degradation pathways. Nondestructive diagnostics enable fleet-level battery health estimation valuably.
 
 
+Students should also model thermal runaway propagation through cell-to-pack heat transfer during safety engineering study. Nail penetration triggering internal shorts initiates cascading exothermic reactions requiring venting design. Students should evaluate propagation barriers by module-level abuse testing standards. Early warning through gas sensing detects venting preceding thermal events. Safety engineering integrates materials chemistry with pack architecture protections.
+
+
 ## Key ideas
 - Intercalation, alloying, and conversion electrodes store charge through distinct crystal transformation mechanisms.
 - Garnet, sulfide, and polymer solid electrolytes conduct ions with interfacial stability governing full-cell viability.

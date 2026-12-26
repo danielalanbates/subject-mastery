@@ -19,6 +19,9 @@ Students should also examine mechanochemical and electrochemical MOF syntheses r
 Students should also design MOF membranes separating gas mixtures through molecular sieving during separations exercises. Continuous polycrystalline films demand defect-free intergrowth challenging synthetically. Mixed-matrix membranes embed MOF fillers in polymers compromising selectivity-permeability tradeoffs. Students should measure mixed-gas separation factors rather than ideal single-gas ratios alone. Grain boundary defects dominate membrane leakage pathways practically.
 
 
+Students should also exploit MOF pores for atmospheric water harvesting through hydrophilic framework designs during climate technology study. Water uptake steps at low humidity enable arid-region water production potentially. Cycling stability through adsorption-desorption loops determines practical viability. Students should evaluate water harvesting by liters per kilogram per cycle metrics. Solar-driven desorption integrates harvesting with purification considerations.
+
+
 ## Key ideas
 - Reticular design assembles metal nodes and organic linkers into predictable topologies with isoreticular pore tuning.
 - Modulated synthesis and defect engineering control crystallinity, vacancies, and catalytic accessibility in real frameworks.

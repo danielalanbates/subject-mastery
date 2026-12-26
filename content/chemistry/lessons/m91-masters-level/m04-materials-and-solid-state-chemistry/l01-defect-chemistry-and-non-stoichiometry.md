@@ -19,6 +19,9 @@ Students should also examine radiation defects created by displacement cascades 
 Students should also probe defect concentrations through spectroscopic signatures during characterization exercises. Electron paramagnetic resonance identifies paramagnetic defects counting unpaired centers sensitively. Positron annihilation measures vacancy concentrations through lifetime components distinctively. Students should cross-validate defect models against multiple spectroscopies concordantly. Single-technique defect assignments routinely mislead without corroboration.
 
 
+Students should also examine oxygen nonstoichiometry in ferrites governing magnetic and catalytic properties during functional oxide study. Oxygen vacancy ordering creates superstructures modifying electronic exchange interactions. Students should relate δ values to magnetization changes quantitatively. Redox cycling exploits vacancy formation energies catalytically for oxidation reactions. Nonstoichiometry functions as compositional degree of freedom in oxides.
+
+
 ## Key ideas
 - Schottky and Frenkel disorder create vacancies and interstitials whose concentrations obey mass action equilibria.
 - Kröger-Vink notation and Brouwer diagrams map dominant defect regimes across temperature and pressure conditions.

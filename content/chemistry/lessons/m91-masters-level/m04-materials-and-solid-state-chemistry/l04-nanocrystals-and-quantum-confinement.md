@@ -19,6 +19,9 @@ Students should also examine nanocrystal heterostructures type-II band alignment
 Students should also assemble quantum dot solids through layer-by-layer deposition during device fabrication exercises. Cracking during ligand exchange compromises film continuity and device yields measurably. Students should optimize ink formulations balancing viscosity against packing density. Photodetectors from quantum dot films exploit infrared sensitivity beyond silicon cutoffs. Colloidal solids bridge molecular synthesis and device engineering domains.
 
 
+Students should also engineer quantum dot lasers achieving stimulated emission through optical pumping schemes during photonics study. Population inversion thresholds depend on biexciton Auger lifetimes limiting gain duration. Charged excitons complicate gain through trion absorption pathways competitive. Students should measure modal gain directly rather than inferring from luminance. Lasing demonstrations require coherence evidence beyond spectral narrowing alone.
+
+
 ## Key ideas
 - Quantum confinement discretizes levels widening gaps size-dependently with surface traps competing radiatively.
 - Hot-injection colloidal synthesis with ligand facet control produces shape-diverse nanocrystals size-tunably.

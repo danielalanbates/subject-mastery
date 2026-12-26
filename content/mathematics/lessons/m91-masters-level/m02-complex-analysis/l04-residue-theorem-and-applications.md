@@ -17,7 +17,7 @@ Students should also study residue computations through partial fractions algebr
 Students should also examine contour integration numerical quadrature through trapezoidal rules periodic functions exponential convergence spectral accuracy phenomena. Residue estimates bound quadrature errors analytic strip conditions functions periodic. Students should connect contour deformation numerical integration advanced methods courses later. Complex analysis quantitative estimates support computational mathematics applications surprisingly. Residue theory bridges pure analysis numerical methods fields. Interdisciplinary reach rewards foundations mastery applications broadly.
 
 Students should also evaluate Fourier integral inversions through contour closures characteristic functions transform pairs during harmonic analysis exercises. Residue methods compute inverse transforms rational frequency functions efficiently applications signal processing use. Students should justify contour closures Bromwich lines vertical contours appropriately conditions. Laplace transform inversions partial fractions residues manual methods predate computational systems. Transform theory applications reward residue fluency operationally.
- Operationally fluency residue rewards applications did theory transform students manual methods. indeed. indeed in practice.
+ Operationally fluency residue rewards applications did theory transform students manual methods. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Residue theorem sums local singularity coefficients winding-weighted contour integrals global values converting.

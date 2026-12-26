@@ -17,7 +17,7 @@ Students should also study Morera theorem converse analyticity integral vanishin
 Students should also examine Cauchy estimates through derivative bounds disk radii decay theorems during growth analysis study. Estimates power Liouville proofs Taylor coefficients bounds derive directly. Students should apply estimates bounding derivatives growth entire functions classified. Quantitative Cauchy bounds support approximation theory numerical complex methods later. Estimates exemplify integral representation quantitative power applications derive. Foundations pay quantitative dividends throughout subject progression.
 
 Students should also apply contour deformation justifying Fresnel integral evaluations oscillatory functions during improper integral exercises. Contour rotations sectors Gaussian integrals evaluate cleverly path choices standard techniques demonstrate. Students should estimate arc contributions sector boundaries rigorously verifying vanishings. Improper integral ingenuities showcase contour methods computational versatility persuasively. Fresnel Gamma function evaluations classical applications textbooks feature prominently.
- Prominently feature textbooks evaluations function Gamma classical applications Fresnel integrals oscillatory. indeed in contours. indeed in practice.
+ Prominently feature textbooks evaluations function Gamma classical applications Fresnel integrals oscillatory. indeed in contours. indeed in practice. indeed there.
 
 ## Key ideas
 - Contour integrals analytic functions closed contractible paths vanish Cauchy theorem powerfully homologously.

@@ -17,7 +17,7 @@ Students should also study complex exponential and logarithm branches through cu
 Students should also examine analytic functions through power series radii convergence disks domains analyticity determined singularities. Taylor coefficients Cauchy estimates bounds derivatives disks students will prove later lessons. Students should relate singularity distances convergence radii theorems pattern recognition. Power series representations local coordinates analytic continuation globalizations preview. Complex analysis locally series globally topology themes unify subject. Series viewpoint complements derivative viewpoint characterization analytic functions equivalently.
 
 Students should also study conjugation reflections geometry through complex arithmetic visualizing operations plane transformations during foundations exercises. Conjugation reflection real axis geometry linear algebra complex vector spaces over reals dimensions two establish. Students should connect algebraic field structure geometric transformation interpretations fluently. Dual algebraic-geometric viewpoints enrich complex numbers understanding students bring. Foundations lectures benefit visual algebraic integrations combinedly delivered.
- Combinedly delivered integrations visual algebraic viewpoints enrich understanding numbers complex students. indeed. indeed in practice.
+ Combinedly delivered integrations visual algebraic viewpoints enrich understanding numbers complex students. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Complex arithmetic closure through fundamental theorem algebra extends reals adjoining imaginary unit existence.

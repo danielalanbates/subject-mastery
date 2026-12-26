@@ -19,6 +19,9 @@ Students should also examine community stability through diversity-stability deb
 Students should also examine interaction rewiring under climate change shifting species phenologies asymmetrically during global change ecology study. Mismatched emergence timing disrupts pollination and predation synchronies measurably. Range-shifting species form novel interactions without coevolutionary histories. Students should forecast community reassembly from trait matching frameworks. Novel communities challenge equilibrium assumptions historical ecology presumes.
 
 
+Students should also use eDNA metabarcoding surveying communities non-invasively during biodiversity inventory exercises. Water samples recover species presence across trophic assemblages efficiently. Primer biases and reference gaps limit taxonomic resolution for rare taxa. Students should calibrate metabarcoding detections against conventional survey methods. Molecular inventories complement trapping and observation programs powerfully.
+
+
 ## Key ideas
 - Interaction networks link competition, predation, mutualism, and facilitation shaping community structure and energy flow.
 - Coexistence mechanisms partition niches, store recruitment, and favor rare species through enemy-mediated advantages.

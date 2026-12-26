@@ -19,6 +19,9 @@ Students should also examine ecosystem modeling from big-leaf approximations to 
 Students should also quantify ecosystem carbon losses through erosion and lateral transfers during watershed carbon accounting exercises. Eroded soil carbon burial offsets atmospheric releases partially in fluvial systems. Aquatic processing mineralizes terrestrial carbon during downstream transit significantly. Students should close landscape budgets including lateral pathways explicitly. Vertical fluxes alone misrepresent net ecosystem carbon balances.
 
 
+Students should also apply eddy covariance flux towers estimating ecosystem exchanges during synthesis exercises. Half-hourly turbulence measurements integrate carbon and water fluxes over heterogeneous footprints. Flux partitioning algorithms separate photosynthesis from respiration model-dependently. Students should propagate partitioning uncertainty into annual budget estimates. Tower networks now constrain continental carbon balances globally.
+
+
 ## Key ideas
 - Ecosystem budgets balance primary production, decomposition, and nutrient stocks through stoichiometric constraints on growth.
 - Factorial experiments diagnose nitrogen, phosphorus, and colimitation regimes determining fertilization responses productively.

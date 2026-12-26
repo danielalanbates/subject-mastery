@@ -19,6 +19,9 @@ Students should also examine endemic equilibrium dynamics where pathogens persis
 Students should also model antimicrobial resistance transmission through healthcare and community reservoirs during One Health exercises. Resistance gene flow between human and animal populations complicates attribution. Antibiotic stewardship interventions reduce selection pressures measurably in hospital trials. Students should integrate genomic resistance tracking with consumption data. Resistance epidemiology spans ecological scales beyond patient-level treatment.
 
 
+Students should also evaluate wastewater surveillance detecting pathogen circulation independent of clinical testing during public health exercises. Sewage concentrations track community prevalence with lead times before case reports. Variant detection in wastewater reveals cryptic lineages missed clinically. Students should calibrate wastewater signals against incidence baselines locally. Population-level monitoring complements individual diagnostics powerfully.
+
+
 ## Key ideas
 - Compartmental models quantify transmission through reproduction numbers, generation intervals, and contact heterogeneity structures.
 - Phylodynamics reconstructs transmission histories and time-varying reproduction numbers from pathogen genomic sequences.

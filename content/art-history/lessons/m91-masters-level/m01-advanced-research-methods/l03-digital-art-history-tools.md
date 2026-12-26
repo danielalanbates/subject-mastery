@@ -28,6 +28,8 @@ Students should also negotiate image rights carefully for reuse. Museum licenses
 
 Students should also test tools on small corpora first. Pilots reveal data cleaning burdens early. Feasibility evidence guides scaling decisions well.
 
+Students should also document OCR error rates by collection. Digitization quality varies across archives.
+
 ## Key ideas
 - IIIF canvases manifests viewers interoperable image APIs open access aggregation annotations.
 - GIS provenance maps itineraries artist correspondence patronage networks object movements.

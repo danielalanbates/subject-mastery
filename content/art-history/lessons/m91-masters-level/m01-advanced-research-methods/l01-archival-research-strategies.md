@@ -30,6 +30,8 @@ Students should also scan collection policies before requesting. Restrictions on
 
 Researchers should also keep citation logs contemporaneously. Box and folder references fade from memory. Logs support writing years later very well.
 
+Students should also photograph call slips and box labels. Location evidence prevents retrieval confusion later.
+
 ## Key ideas
 - Finding aids inventories primary sources repositories national museum library estate archives.
 - Research questions objects artists periods regions designs permissions reproductions citations.

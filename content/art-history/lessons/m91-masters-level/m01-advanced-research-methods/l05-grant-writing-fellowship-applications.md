@@ -32,7 +32,7 @@ Applicants should also request letters early with packets. Recommenders need dra
 
 Students should also draft budgets before narratives fully. Numbers discipline scope ambitions realistically. Early costing prevents fantasy proposals.
 
-Students should also rehearse panel questions about feasibility. Reviewers probe budgets and timelines skeptically.
+Students should also rehearse panel questions about feasibility. Reviewers probe budgets and timelines very skeptically.
 
 ## Key ideas
 - NEH NSF ACLS Guggenheim Mellon funders missions priorities guidelines deadlines eligibilities.

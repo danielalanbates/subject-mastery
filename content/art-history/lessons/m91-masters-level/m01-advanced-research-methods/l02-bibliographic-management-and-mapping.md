@@ -32,6 +32,8 @@ Mappers should also date literature maps explicitly because fields shift over ti
 
 Students should also export libraries before software changes. Formats lock data unexpectedly often. Portability preserves research investments well.
 
+Students should also prune obsolete tags periodically. Tag systems decay without curation.
+
 ## Key ideas
 - Zotero Mendeley reference managers collections tags metadata deduplication notes attachments.
 - Citation styles bibliographies generation accuracy consistency title page verification.

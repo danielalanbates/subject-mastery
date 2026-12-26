@@ -22,6 +22,10 @@ Students should also study mandalas through Wolters spheres personals overlaps c
 
 Students should also examine pre Roman Europe Hallstatt La Tene Etruscans next lesson following themes following sequence following comparative early states global perspectives following. Students should assess farmers inlands canals rituals local ancestors spirits persistences. Biases metropolitan histories dynastic Chinese corrections. Graduate comparative state historians should master early Southeast Asia. Asia thus maritime mandalas networks students study.
 
+Students should also excavate inland reservoirs and moats. Dvaravati waterworks show state capacity monumentally. Hydrology integrates port and interior histories.
+
+Researchers should also publish inscriptions with translations openly. Sanskrit and Mon texts anchor political claims. Accessible editions invite comparative use.
+
 ## Key ideas
 - Funan Mekong Delta Oc Eo canals ports Roman medallions beads Sanskrit inscriptions kingdoms.
 - Dvaravati Mon central Thailand Nakhon Pathom U Thong reservoirs Buddhism ceramics imports.

@@ -22,6 +22,10 @@ Students should also study formations through charismas courts distributions. St
 
 Students should also examine early Southeast Asia Funan Dvaravati maritime networks next lesson following themes following sequence following comparative early states global perspectives following. Students should assess camps mobiles signatures sites ephemeral surveys adjustments. Climate grasslands horses metals routes trades. Graduate Eurasian comparativists should master steppe empires. Empires thus nomad states Eurasia students understand.
 
+Students should also compare steppe and agrarian state finances. Tribute and trade funded courts without taxation farms. Revenue models explain imperial durability differences.
+
+Historians should also read Chinese and Persian accounts symmetrically. Steppe voices survive mainly in inscriptions. Balance archives against archaeology carefully.
+
 ## Key ideas
 - Modu Xiongnu confederation Han wars heqin tribute silk horse divisions Xianbei successors.
 - Turkic Khaganates Bumin Istemi Orkhon inscriptions Kul Tigin Bilge Khagan Tonyukuk runic.

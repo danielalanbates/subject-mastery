@@ -22,6 +22,10 @@ Students should also study formations through cataracts Niles deserts resources 
 
 Students should also examine steppe empires Xiongnu Turks next lesson following themes following sequence following comparative early states global perspectives following. Students should assess dams threatenings looting developments protections. Scholars communities centerings interpretations Africans. Graduate comparative historians should master African states. Formation thus African kingdoms states students recognize.
 
+Students should also study terraces and dams in Aksumite highlands. Waterworks sustained dense farming populations. Infrastructure evidence complements port histories.
+
+Researchers should also support Sudanese and Ethiopian excavation leadership. Local missions should direct priorities and training. Capacity building outlasts single projects.
+
 ## Key ideas
 - Kerma Napata Meroe Kushite kingdoms Nubia Nile Piankhy Taharqa Meroitic iron pyramids.
 - Aksum Adulis Red Sea gold ivory incense Ezana coins Ge ez Christianization stelae.

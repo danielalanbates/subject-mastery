@@ -22,6 +22,12 @@ Students should also study organizations through militaries taxations administra
 
 Students should also examine closing ancient civilizations masters level following themes following sequence following comparative early states global perspectives following. Students should assess asymmetrics evidences weighings regions. Polities transformations failures cases negatives. Graduate comparative scholars should master synthesis. Synthesis thus variables trajectories early states students explain comparatively.
 
+Students should also compare trajectories within regions longitudinally. Nubia, steppe, and Southeast Asian paths each span millennia. Single snapshots flatten long transformations.
+
+Comparativists should also report when variables fail. Honest null results improve theory. Synthesis should showcase disconfirming cases prominently.
+
+Teams should also archive case matrices and coding decisions. Replication requires transparent classifications. Open comparative datasets invite correction.
+
 ## Key ideas
 - Mill agreement difference concomitant variation controlled comparison case selection confoundings.
 - Carneiro circumscription warfare population pressure valley environments hydraulic Wittfogel debates.

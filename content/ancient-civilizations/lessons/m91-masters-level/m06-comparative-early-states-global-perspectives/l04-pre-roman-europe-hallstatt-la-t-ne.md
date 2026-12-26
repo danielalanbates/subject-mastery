@@ -22,6 +22,10 @@ Students should also study Etruria twelve league cities Veii Tarquinia Cerveteri
 
 Students should also examine comparative synthesis variables trajectories final lesson following themes following sequence following comparative early states global perspectives following. Students should assess ethnicities labels debates languages materials styles equations. Ramparts fetishisms interiors oppidas excavations areas open. Graduate European archaeologists should master pre Roman worlds. Europe thus chiefdoms cities interactions students investigate.
 
+Students should also study salt and metal production sites. Hallstatt mining wealth funded princely burials. Industry evidence grounds prestige exchange models.
+
+Researchers should also map oppidum territories and dependencies. Satellite settlements supplied food and labor. Territorial systems explain urban concentration.
+
 ## Key ideas
 - Hallstatt Urnfield successors Hochdorf Glauberg Heuneburg princely burials fortified seats prestige.
 - La Tene Bibracte Alesia oppida brooches swords torcs art coins workshops sanctuaries markets.

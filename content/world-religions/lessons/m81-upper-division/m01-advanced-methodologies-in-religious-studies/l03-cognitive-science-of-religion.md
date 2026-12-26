@@ -24,6 +24,9 @@ Students should design MCI recall experiments seminar gods ghosts beings counter
 Students should present ritual form analyses sacrifices initiations matrices agents patients modes seminars. Ritual analyses complexity frequencies pageantry intuitive doctrinal modes. Cognitive science religion advanced level is ritual form presentation matrices. Structures mapped rituals. Modes predicted frequencies costs.
 
 
+Students should conclude CSR seminars byproduct explanations truth distinctions reduction limits nonreductive integrations. Nonreductive CSR interpretations minds religions philosophies theologies dialogues. Cognitive science religion advanced level is nonreductive methodological conclusions. Origins cognitively explained. Truths philosophically assessed separately.
+
+
 ## Key ideas
 - HADD hyperactive agency detection Barrett Guthrie ambiguous agents minds infer anthropomorphic projections.
 - Promiscuous teleology Kelemen purposes children intuit clouds rocks functions design promiscuously explanation.

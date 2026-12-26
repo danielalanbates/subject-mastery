@@ -24,6 +24,9 @@ Students should write reflexivity statements positions identities accesses langu
 Students should present thick description vignettes rituals gestures speeches objects contexts webs meanings. Vignettes ethnographic writing meanings layered public symbols. Ethnography advanced level is thick vignette presentations writing. Descriptions layered meanings. Contexts symbols supplied.
 
 
+Students should conclude ethnography seminars fieldwork ethics representations partial truths collaborations communities. Ethical fieldwork conclusions ethnographies insiders recognize scholars answerable communities. Ethnography advanced level is ethical representational conclusions writing. Fields respectfully entered. Texts collaboratively accountable outputs become.
+
+
 ## Key ideas
 - Participant observation fieldwork long presence languages routines rapport trust rituals calendars learn immersively researchers.
 - Fieldnotes dated observations interviews reflexivity journals methods records fieldwork preserve systematically.

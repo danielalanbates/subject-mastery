@@ -24,6 +24,9 @@ Students should write genealogy essays religion category colonial censuses pasto
 Students should present colonial category genealogies censuses codes maps identities hardened projects seminars. Presentations classifications administrations resistances archives documents. Genealogy power advanced level is colonial genealogy presentations. Categories mapped. Contingencies shown records.
 
 
+Students should conclude genealogy seminars category contingencies power reflexivities religious studies selves. Reflexive genealogies scholars categories institutions students apply own disciplines. Genealogy power advanced level is reflexive methodological conclusions. Categories contingent. Powers reflexive analyses include scholars themselves.
+
+
 ## Key ideas
 - Nietzsche genealogy ressentiment slave morality priests ascetic ideals morals historical descent critique methods.
 - Foucault archaeology genealogy discourses knowledge power biopolitics pastoral discipline bodies populations strategies.

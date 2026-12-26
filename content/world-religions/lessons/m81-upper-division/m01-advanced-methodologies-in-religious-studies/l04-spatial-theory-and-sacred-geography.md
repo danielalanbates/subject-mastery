@@ -24,6 +24,9 @@ Students should write sacred city atlases quarters processions calendars shrines
 Students should present Lefebvre triad analyses shrines cities productions perceived conceived lived spaces. Analyses rhythms practices representations symbols bodies spaces. Spatial theory advanced level is Lefebvre applied presentations fieldsites. Triads mapped places. Rhythms lived sacredly.
 
 
+Students should conclude sacred geography seminars centers routes productions rhythms places students argue theoretically. Theoretical place arguments geographies religions spaces powers. Spatial theory advanced level is theoretical sacred geography conclusions. Centers oriented cosmically. Productions lived ritually spaces.
+
+
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.
 - Lefebvre conceived perceived lived spatial triads productions rhythms everyday symbols spaces produce.

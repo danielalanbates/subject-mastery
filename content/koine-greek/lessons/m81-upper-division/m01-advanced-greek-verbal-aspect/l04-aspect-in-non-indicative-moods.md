@@ -15,6 +15,11 @@ Participle sequences temporal relations students should not make stem temporal t
 Infinitive aspect indirect discourse reports events speakers viewpoints authorities. Accusative infinitives subject acting reporting verbs indirect statements aspectual event presentations. Students should parse infinitive stems reporting frames assertions. Aspect non indicative advanced level is reported viewpoint grammar. Verbs report. Infinitives present events reported.
 
 
+Articular infinitives nouns actions students parse genitive causal dative means constructions. Tou with infinitive purpose articular infinitives subjects objects roles sentences. Students should map infinitive syntax functions Koine prose authors. Non indicative aspect advanced level is infinitive nominal syntax integrated. Infinitives nominalize events. Articles noun them.
+
+Imperative aspect in prayer petitions Lord Prayer verbs students examine closely. Daily bread give aorist imperative forgive debts leave aorist imperatives familiar liturgical texts. Students should not force ongoing single act distributions contexts lexemes prove. Aspect non indicative advanced level is liturgical imperative exegesis. Prayers request aspects. Contexts interpret.
+
+
 ## Key ideas
 - Participles stems imperfective perfective stative viewpoint functions adverbial adjectival substantival classify.
 - Imperatives present aorist stem aspect ongoing single act command distributions mark.

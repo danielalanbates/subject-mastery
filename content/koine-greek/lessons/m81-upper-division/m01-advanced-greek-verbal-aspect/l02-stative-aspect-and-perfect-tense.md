@@ -15,6 +15,11 @@ Perfect middle passive participles resultant states descriptions students parse 
 Pluperfect forms narrative anterior states students recognize rare Koine occurrences. Past perfect states before past reference points narratives flashbacks results prior events. Students should identify pluperfects narrative sequences temporal anteriorities. Perfect aspect advanced level includes pluperfect temporal state combinations. Past states precede past scenes.
 
 
+Perfect tense preaching claims students should scrutinize popular sermons grammars present. Assurance passages perfect verbs doctrines eternal security arguments aspectual inferences sometimes overstate result durations lexical contexts. Scholars critique perfect tense theology fallacies textbooks advanced study correct. Students should evaluate perfect claims case by case lexeme by lexeme discourse contexts theologies traditions. Stative aspect advanced level is anti sensational grammar discipline. States assert. Durations argue.
+
+Second perfect intransitive semantics students distinguish active perfect morphology transitive results. Verbs stand remain know lexical states perfect forms resultant conditions subjects rather than actions completed objects. Students should learn perfectactive lexeme classes exceptions grammars list. Perfect tense advanced level is lexical morphology interactions. Stems stative. Roots differ.
+
+
 ## Key ideas
 - Perfect stems stative aspect resultant states past actions present aftermaths view.
 - Perfect indicative state present pluperfect past states non indicative state viewpoints clauses serve.

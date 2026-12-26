@@ -15,6 +15,11 @@ Narrative temporal order anachronies flashbacks anticipations students map Greek
 Epistolary temporal deixis now writing contexts greetings prayers future visits. Present stems writing moments aorist statements completed sending futures visit plans. Students should parse epistle time frames deictic centers authors readers. Aspectual choice advanced level is communicative temporal pragmatics. Letters locate speakers. Readers reconstruct times.
 
 
+Futures Greek verbs prospective aspect students debate stem classifications. Future indicative predictive modality expectation stems third aspect analyses traditional tense labels. Students should represent scholars future stem theories modal perfective imperfective proposals. Temporal reference advanced level is future stem contested grammar. Futures predict. Aspects debate.
+
+Temporal adverbials semantic domains students study lexicons temporal words now then. Greek temporal vocabulary deictic systems speaker centers passages locate. Students should gloss temporal adverbs discourse functions not dictionary glosses alone. Aspectual choice advanced level is temporal lexicon discourse pragmatics. Nows anchor speakers. Thens sequence stories.
+
+
 ## Key ideas
 - Temporal reference augments adverbs sequences discourse deixis time locations indicate.
 - Aspectual stem choices viewpoint selections authors independent absolute time constraints make.

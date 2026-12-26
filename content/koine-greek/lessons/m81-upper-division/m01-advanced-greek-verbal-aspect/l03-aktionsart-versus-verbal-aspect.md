@@ -15,6 +15,11 @@ Greek lexical aspect dictionaries resources students consult verb classes entrie
 Translation choices aktionsart aspect interactions English students renderings test. Imperfective achievements English progressive approaching endpoints, perfective activities English simple past wholes summaries. Students should back translate English choices Greek stems assess preservation viewpoint lexical contours. Aktionsart aspect advanced level is translation grammar consciousness. English progressives view. Aorist wholes summarize.
 
 
+Compositional aspect aktionsart interactions formal semantics students glimpse predicate structures. Adverbials completives duratives telicity shifts verbs phrases modify situation types. Students comparing Greek English predicate structures see lexical grammatical compositional layers. Aktionsart aspect advanced level is predicate semantics grammar interface. Phrases compose contours. Stems view phrases.
+
+Exegetical manuals aspect fallacies catalogues students study Carson warnings. Punctiliar aorist conversions momentary salvation claims generations sermons propagate aspect labels ignored lexemes. Students should collect fallacy examples commentaries evaluate corrections scholarship offers. Distinction advanced level is methodological hygiene Greek exegesis. Concepts separate. Fallacies avoided.
+
+
 ## Key ideas
 - Aktionsart lexical situation contours states activities accomplishments achievements verbs denote inherently.
 - Verbal aspect stem viewpoints imperfective perfective stative grammatical morphologies encode authors select.

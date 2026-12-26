@@ -30,6 +30,8 @@ Students should also schedule conferences before deadlines major wise. Early mee
 
 Students should also embed reflection checkpoints drafts throughout. Metacognitive pauses improve process awareness. Milestones make thinking visible.
 
+Students should also assess syllabi student feedback end term. Learners report process burdens outcomes honestly. Evidence revises future designs.
+
 ## Key ideas
 - Process syllabi backward outcomes sequences staged assignments calendars milestones.
 - Invention prewriting drafting conferences peer instructor feedback revision cycles.

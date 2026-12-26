@@ -30,6 +30,8 @@ Students should also debrief authors after workshops uptake wise. Writers report
 
 Students should also record workshop protocols handouts permanent. Templates support new instructors onboarding. Documents preserve effective practices.
 
+Students should also invite external facilitators workshops periodically. Fresh eyes disrupt group habits ossified. Visitors renew peer cultures.
+
 ## Key ideas
 - Peer workshops groups protocols roles facilitators timekeepers summarizers authors.
 - Bruffee collaborative knowledge Elbow teacherless writing nonjudgmental feedback models.

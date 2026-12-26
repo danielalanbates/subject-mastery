@@ -30,6 +30,8 @@ Students should also double score borderline portfolios blind wise. Second reade
 
 Students should also publish portfolio prompts students transparently. Task transparency improves reflection quality. Clear prompts guide selection rationales.
 
+Students should also calibrate rubrics examples annotated student wise. Anchor papers illustrate standards concretely. Examples reduce rater variance.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

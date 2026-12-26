@@ -30,6 +30,8 @@ Students should also trace WAC program foundings campus wise. Institutional hist
 
 Students should also study digital writing programs foundings. Online composition reshapes pedagogy access. Media histories continue field evolution.
 
+Students should also compare paradigm labels Berlin Connors critically. Taxonomies simplify messy histories usefully. Historians should note simplifications debts.
+
 ## Key ideas
 - Berlin current traditional rhetoric paradigms epistemologies expression histories scholarship.
 - Murray process expressivism invention prewriting drafting revising movements pedagogy.

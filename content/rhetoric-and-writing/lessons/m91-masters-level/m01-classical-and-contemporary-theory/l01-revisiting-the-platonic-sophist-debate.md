@@ -30,6 +30,8 @@ Students should also stage Gorgias readings aloud seminar wise. Vocal performanc
 
 Students should also reconstruct Sophist fragments from testimonia. Hostile sources require triangulation methodological care. Reconstruction is scholarly advocacy too.
 
+Students should also teach sophist debate through modern ads. Persuasion training continuities surprise students productively. Ancient parallels activate theory.
+
 ## Key ideas
 - Plato Gorgias flattery cookery rhetoric justice soul care appearances critiques.
 - Protagoras man measure relativism sophistic technē fees virtue teaching fragments.

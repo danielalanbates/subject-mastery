@@ -30,6 +30,8 @@ Students should also interview deliberative forum participants reflectively. Liv
 
 Students should also design counterpublic case studies comparative wise. Parallel publics differ by inclusion structures. Comparison tests Fraser refinements.
 
+Students should also audit university public forums access wise. Barriers physical linguistic material exclude participants. Inclusion audits reform deliberation.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

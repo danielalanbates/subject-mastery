@@ -30,6 +30,8 @@ Students should also code statements eligibility rules archives wise. Speaker pe
 
 Students should also map confessional technologies contemporary writing. Therapy and social media avowals shape subjects. Foucault analytics remain diagnostic.
 
+Students should also archive discourse statements corpus wise. Text collections support regime pattern detection. Archives enable Foucauldian methods scale.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

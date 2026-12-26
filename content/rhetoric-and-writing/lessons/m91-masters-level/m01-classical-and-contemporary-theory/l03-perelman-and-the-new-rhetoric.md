@@ -30,6 +30,8 @@ Students should also diagram audience premises before unit debates. Mapping valu
 
 Students should also write Perelman style arguments short form. Practicing schemes builds analytical fluency. Production teaches reception.
 
+Students should also collect audience value hierarchies empirically. Interviews reveal premises arguers assume wrongly. Data corrects imagined audiences.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

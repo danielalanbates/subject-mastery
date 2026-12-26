@@ -30,6 +30,8 @@ Students should also survey students linguistic repertoires assets first. Invent
 
 Students should also study professional jargon as capital fields. Occupational codes gatekeep belonging powerfully. Linguistic socialization deserves analysis.
 
+Students should also mentor first generation students linguistic navigation. Capital transfer through mentoring matters materially. Guidance redistributes tacit knowledge.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

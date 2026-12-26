@@ -36,6 +36,8 @@ Students should also publish encoding guidelines for contributors. Shared conven
 
 Students should also archive raw encodings alongside cleaned versions. Provenance chains support error tracing later.
 
+Students should also document known corpus gaps explicitly. Absences limit generalization claims honestly.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

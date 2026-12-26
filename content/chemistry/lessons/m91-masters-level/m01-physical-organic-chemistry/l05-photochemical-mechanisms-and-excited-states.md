@@ -19,6 +19,9 @@ Students should also examine two-photon and upconversion photochemistry enabling
 Students should also analyze photochemical quantum yields through actinometry calibrating photon fluxes during experimental design exercises. Ferrioxalate actinometers benchmark incident intensities across wavelengths reliably. Students should correct for incomplete absorption and product inner filtering meticulously. Quantum yield errors propagate into mechanism comparisons misleadingly. Actinometric rigor distinguishes credible photochemistry from anecdotal irradiation reports.
  Anecdotal irradiation reports are distinguished from credible photochemistry by actinometric rigor.
 
+Students should also measure triplet lifetimes through transient absorption spectroscopy during mechanistic photochemistry exercises. Laser flash photolysis resolves excited-state kinetics microseconds to nanoseconds timescales. Stern-Volmer quenching constants from lifetime measurements agree intensity-based determinations validating models. Students should report lifetimes under reaction conditions matching preparative setups. Concentration and oxygen quenching alter lifetimes between spectroscopy and synthesis importantly.
+
+
 ## Key ideas
 - Electronic excitation creates reactive states with altered bond orders, redox potentials, and orbital symmetry rules.
 - Homolytic cleavage, hydrogen abstraction, and cycloadditions proceed through radical pairs and excited-state surfaces characteristically.

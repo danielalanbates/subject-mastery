@@ -19,6 +19,9 @@ Students should also examine supercritical fluids and gas-expanded liquids as tu
 Students should also apply solvent parameter regressions to selectivity models during reaction optimization exercises. Multiparameter linear solvation relationships predict rate variations across solvent libraries. Students should validate predictions on held-out solvents before mechanistic claims. Outlier solvents flag specific solvation interactions continuum descriptors miss. Predictive solvent modeling accelerates green solvent substitution programs.
  Held-out solvent validation precedes mechanistic claims from predictive solvation models credibly.
 
+Students should also design solvent screening experiments during reaction optimization campaigns in process chemistry. Parallel solvent arrays map polarity-selectivity landscapes efficiently at small scale. Students should include water and bio-derived solvents early in screens for sustainability. Solvent effects discovered at discovery scale constrain manufacturing choices downstream. Early solvent diversity prevents late-stage process redesigns.
+
+
 ## Key ideas
 - Solvation energy differences between reactants and transition states govern solvent rate and selectivity effects predictably.
 - Empirical polarity scales and linear solvation relationships quantify hydrogen bonding and polarizability contributions regressions.

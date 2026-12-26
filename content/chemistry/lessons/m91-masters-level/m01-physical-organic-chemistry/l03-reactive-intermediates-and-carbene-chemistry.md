@@ -19,6 +19,9 @@ Students should also examine carbene transfer to heteroatoms forming ylides for 
 Students should also generate carbenes photochemically from diazirines for matrix isolation spectroscopy during physical study exercises. Cryogenic matrices trap carbenes permitting infrared characterization directly. Zero-field splitting parameters from EPR distinguish triplet ground states definitively. Students should correlate matrix spectra with computational predictions for assignments. Direct observation anchors inferred intermediate structures evidentially.
  Direct observation anchors inferred intermediate structures evidentially through matrix spectroscopy.
 
+Students should also trap carbenes with stereochemical probes distinguishing singlet concerted pathways from triplet stepwise mechanisms during mechanistic exercises. Cyclopropanation stereoretention with cis-alkenes diagnoses singlet addition patterns characteristically. Triplet sensitizers access triplet carbenes scrambling alkene geometry predictably. Students should include both alkene geometries in probe designs for completeness. Stereochemical diagnostics remain definitive carbene spin assignment tools.
+
+
 ## Key ideas
 - Carbene spin states determine concerted singlet insertion versus stepwise triplet diradical reactivity patterns.
 - Generation methods from diazo decomposition to metal carbenoids tune reactivity and enantioselectivity controllably.

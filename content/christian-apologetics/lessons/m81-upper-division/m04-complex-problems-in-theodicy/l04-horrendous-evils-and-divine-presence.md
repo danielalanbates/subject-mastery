@@ -24,6 +24,9 @@ Cruciform presence theologies students exegete Jesus suffering abandonment cross
 Students should distinguish defeats balancings global goods person relative integrations Adams Hicks cases. Case analyses horrendous evils soul making defeats comparisons. Horrendous evils advanced level is comparative theodicy frameworks. Goods balance impersonally. Defeats integrate persons participatorily.
 
 
+Students should write pastoral theodicy care plans horrendous sufferings presence defeats eschatologies appropriately. Pastoral responses trauma survivors God closeness meanings integrations. Horrendous evils advanced level is pastoral Adams applications. Care meets horrors. Defeats hoped eschatologically.
+
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

@@ -24,6 +24,9 @@ Universalist Origen Gregory histories students trace apokatastasis restorations 
 Students should evaluate proportionality intuitions finite crimes eternal punishments dignity desert frameworks moral philosophy. Proportionality retributivism biblical justice theologies hells moral arguments. Doctrine hell advanced level is punishment proportionality philosophy. Finites deserve proportionately critics insist. Infinites dignity offenders traditionally reply.
 
 
+Students should write proportionality evaluations essays traditional annihilation universalist justice models cases weighed. Essays finite sins eternal sanctions restorative ends biblical texts. Doctrine hell advanced level is comparative hell essays. Justices weighed. Texts exegeted.
+
+
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.
 - Annihilationism conditional immortality perish destruction souls second death finite proportionalities punish ends.

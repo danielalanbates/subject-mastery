@@ -24,6 +24,9 @@ Students should formalize Rowe evidential hiddenness premises noseeum inferences
 Students should assess soul making hiddenness distances epistemic humility seekers freedoms goods arguments replies. Hick soul making distances God epistemic gaps seekers developments. Problem divine silence advanced level is Hick distances soul making theodicies. Distances develop selves. Seekers grow faiths possibly.
 
 
+Students should write seeker pastoral responses hiddenness absences relationships evidences graciously. Pastoral apologetics seekers silences prayers experiences. Problem divine silence advanced level is pastoral hiddenness responses. Seekers honored. Absences acknowledged honestly.
+
+
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
 - Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.

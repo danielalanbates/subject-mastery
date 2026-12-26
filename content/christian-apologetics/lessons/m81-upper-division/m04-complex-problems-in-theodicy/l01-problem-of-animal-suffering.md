@@ -24,6 +24,9 @@ Murray animal afterlife arguments students study compensations deserved rewards 
 Students should analyze wild animal suffering cases predation parasitism starvation theodicy replies wilderness goods. Case studies fawns wasps deer starvations arguments. Problem animal suffering advanced level is wilderness case theodicies. Cases suffer horrendously often. Goods process laws enable.
 
 
+Students should write animal theodicy evaluations essays wilderness compensation soul making models cases weighed. Essays Rowe arguments replies creature eschatologies cumulative. Problem animal suffering advanced level is comparative animal theodicy essays. Models weighed. Cases judged.
+
+
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.
 - Noseeum inferences gratuitous evils apparent no greater goods animal human sufferings probabilities formulate.

@@ -24,6 +24,9 @@ Molinist grounding objections students examine counterfactual truth makers God m
 Students should compare libertarian compatibilist responsibility judgments providence deterministic libertarian cases seminars. Cases Joseph brothers sold God meant Genesis fifty compatibilist libertarian readings. Sovereignty freedom advanced level is scriptural providence cases. Brothers sell Joseph. God intends good compatibly.
 
 
+Students should formalize providence models essays meticulous Molinist open cases texts arguments weighed. Comparative providence essays Genesis Joseph Romans nine hardening compatibilities. Divine sovereignty advanced level is comparative providence essays frameworks. Models formalized. Texts judged.
+
+
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
 - Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.

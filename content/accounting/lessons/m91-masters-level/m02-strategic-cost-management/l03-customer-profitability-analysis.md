@@ -22,6 +22,8 @@ Students should also study actions through repricings services minimums frequenc
 
 Students should also examine capacity cost management next lesson following themes following sequence following strategic cost management following. Students should separate strategic current margins references data innovations. Updated drivers channels ordering supports patterns. Graduate accountants should master customer profitability. Profitability thus customer economics service demands students manage.
 
+Students should also track profitability trends after repricing. Short term churn may be offset by healthier margins. Lagged reviews separate transition pain from durable gains.
+
 ## Key ideas
 - Net revenues discounts rebates returns direct logistics ABC ordering shipping invoicing support returns costs serve.
 - Whales curve cumulative profits rankings whales sharks minnows plankton customer segments concentrations strategies.

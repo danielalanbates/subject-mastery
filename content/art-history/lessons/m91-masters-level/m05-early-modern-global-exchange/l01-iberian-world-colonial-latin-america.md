@@ -32,6 +32,8 @@ Students should also survey silver refining technologies comparatively. Metallur
 
 Students should also teach colonial urban history with site visits. Walking grids reveals hierarchy embodied in streets. Field learning anchors archival readings.
 
+Students should also archive field photographs with captions dated. Visual documentation preserves changing sites.
+
 ## Key ideas
 - Viceroyalties New Spain Peru Lima Mexico administrations missions reductions frontiers.
 - Cuzco School baroque churches angelic arquebusiers syncretic Virgins saints iconographies.

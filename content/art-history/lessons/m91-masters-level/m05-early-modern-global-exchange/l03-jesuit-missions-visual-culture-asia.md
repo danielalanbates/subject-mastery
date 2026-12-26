@@ -32,6 +32,8 @@ Students should also compare Jesuit residences architecturally across Asia. Comp
 
 Students should also catalog mission maps with translations facing. Bilingual editions serve historians and communities. Access multiplies research uses.
 
+Students should also preserve mission correspondence copies redundantly. Letters disappear through institutional neglect routinely.
+
 ## Key ideas
 - Ricci Matteo Confucian accommodation literati maps Kunyu Wanguo clocks instruments gifts.
 - Nanban screens Kirishitan Japan Goa Malacca Macao hubs Indian Christian architectures.

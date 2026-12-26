@@ -32,6 +32,8 @@ Students should also analyze Orientalist framing devices photographically. Cropp
 
 Students should also trace harem imagery into advertising presently. Commercial reuse perpetuates fantasy structures unconsciously. Critique must follow images into markets.
 
+Students should also review museum shop merchandise critically. Souvenirs recycle fantasies commercially daily.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

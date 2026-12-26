@@ -130,7 +130,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Literature | Upper Division | 30/30 | planned |
 | Literature | Master's Level | 30/30 | planned |
 | Art History | Upper Division | 30/30 | planned |
-| Art History | Master's Level | 0/30 | planned |
+| Art History | Master's Level | 30/30 | planned |
 | Music Theory | Upper Division | 30/30 | planned |
 | Music Theory | Master's Level | 0/30 | planned |
 | Rhetoric & Writing | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2340/2640 | |
+| **All** | | 2370/2640 | |
 
 Per module:
 

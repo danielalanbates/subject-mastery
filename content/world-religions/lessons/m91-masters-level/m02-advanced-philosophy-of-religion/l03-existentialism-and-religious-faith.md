@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade appropriation fidelity in peer briefings. Graded fidelity prevents slogan existentialism in sermons here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving fidelity honesty.
+
 ## Key ideas
 - Existentialism freedom responsibility meaning absurdity Kierkegaard Jaspers Sartre traditions diverse shaping.
 - Kierkegaard absurd leap subjective truth pseudonym positions accurate summary attribution confusion prevention.

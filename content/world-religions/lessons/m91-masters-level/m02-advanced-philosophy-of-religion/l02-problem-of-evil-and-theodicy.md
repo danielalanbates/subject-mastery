@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade pastoral adequacy in peer briefings. Graded adequacy prevents logical triumph without care here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving pastoral honesty.
+
 ## Key ideas
 - Problem evil logical evidential versions good powerful God suffering permission tension formulation precise.
 - Mackie trilemma willing able alternatives Plantinga free will defense reply formalization dilemma.

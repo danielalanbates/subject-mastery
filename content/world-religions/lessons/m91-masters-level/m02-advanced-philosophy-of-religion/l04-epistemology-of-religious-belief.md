@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade warrant clarity in peer briefings. Graded clarity prevents confidence without justification here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving warrant honesty.
+
 ## Key ideas
 - Epistemology religious belief justification rational faith claims evidentialism Reformed epistemology Clifford ethics.
 - Clifford insufficient evidence wrong universally principle assessment ordinary practices plausibility empirical testing.

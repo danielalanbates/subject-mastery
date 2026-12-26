@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade matrix fairness in peer briefings. Graded fairness prevents straw model pluralism here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving matrix honesty.
+
 ## Key ideas
 - Religious diversity sincere contradictions ultimate matters pluralism exclusivism inclusivism rival accounts models.
 - Hick Real ineffable exceeds conceptions personal nonpersonal culturally conditioned hypothesis summary restatement.

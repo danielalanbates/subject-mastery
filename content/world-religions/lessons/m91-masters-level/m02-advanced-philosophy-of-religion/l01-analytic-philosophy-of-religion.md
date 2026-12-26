@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade premise honesty in peer briefings. Graded honesty prevents hidden assumption theology here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving analytic honesty.
+
 ## Key ideas
 - Analytic philosophy religion linguistic analysis logic argument evaluation Swinburne Plantinga Craig positions.
 - Swinburne probabilistic Bayesian confirmation evidence accumulation priors diagramming commitments stated honestly.

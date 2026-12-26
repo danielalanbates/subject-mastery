@@ -16,7 +16,7 @@ Students should also study digital storytelling through text images audio video 
 
 Students should also examine mixed methods designs next lesson following themes following sequence following advanced mixed methods qualitative GIS following. Students should assess representation ethics consent voices editing ownership publication stories. Place memories identities belongings displacement routes landscapes emotional geographies. Graduate spatial storytellers should master narrative ethics methods. Storytelling thus places meanings identities students narrate maps.
 
-Students should also pilot story maps with intended audiences. Pilots reveal confusing sequences, inaccessible media, and places that need clearer context. Revisions strengthen comprehension without flattening narrators' voices.
+Students should also pilot story maps with intended audiences. Pilots reveal confusing sequences, inaccessible media, and places that need clearer context. Revisions strengthen comprehension without flattening narrators' voices or local place meanings.
 
 ## Key ideas
 - Labov Riessman Ricoeur narrative structures evaluation emplotment dialogic performative thematic structural identity analyses.

@@ -11,7 +11,7 @@ for errors. Lesson ids, titles and the outline do not change.
 ## Progress
 
 <!-- progress:start -->
-876 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
+892 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
 
 | Subject | Entry level | Upper division | Master's | Recorded by Hadley from the new text |
 |---|---:|---:|---:|---:|
@@ -27,7 +27,7 @@ for errors. Lesson ids, titles and the outline do not change.
 | Artificial Intelligence | 60/60 | 0/30 | - | 0/60 |
 | Physics | 58/58 | 0/30 | - | 0/58 |
 | Chemistry | 63/63 | 0/30 | - | 0/63 |
-| Astronomy | 44/60 | 0/30 | - | 0/44 |
+| Astronomy | 60/60 | 0/30 | - | 0/60 |
 | Geology | 0/60 | 0/30 | - | 0/0 |
 | Environmental Science | 0/60 | 0/30 | - | 0/0 |
 | Anatomy & Physiology | 0/60 | 0/30 | - | 0/0 |
@@ -59,7 +59,7 @@ for errors. Lesson ids, titles and the outline do not change.
 | World Religions | 0/55 | - | - | 0/0 |
 | Engineering Basics | 0/60 | - | - | 0/0 |
 | Electronics | 60/60 | - | - | 0/60 |
-| **All** | **876/2703** | **0/855** | **-** | **0/876** |
+| **All** | **892/2703** | **0/855** | **-** | **0/892** |
 <!-- progress:end -->
 
 Refresh the table with `python3 -B tools/rewrite.py status --doc`. The record of truth is the `rewrite` entry

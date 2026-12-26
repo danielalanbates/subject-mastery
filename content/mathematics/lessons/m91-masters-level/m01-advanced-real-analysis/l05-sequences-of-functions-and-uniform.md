@@ -19,6 +19,9 @@ Students should also examine double sequences and iterated limits through functi
 Students should also study convergence of measures through weak convergence probability theory precursors during applied analysis study. Pointwise convergence densities integrals masses escaping phenomena illustrate. Students should connect uniform concepts probability limits theorems students will meet. Analysis-probability interfaces reward foundations mastery applications broadly. Curriculum spirals revisit uniformity probability contexts enrichedly later.
  Enrichedly later probability contexts revisit uniformity curriculum spirals applications broadly rewarding.
 
+Students should also study Fourier series convergence through Dirichlet kernel estimates pointwise uniform cases distinguished during harmonic analysis introduction study. Smooth periodic functions Fourier series converge uniformly coefficient decay rates ensure. Discontinuous functions Gibbs overshoots persistent uniform failure peaks demonstrate. Students should eventually connect uniform convergence harmonic analysis applications signal processing. Fourier foundations reward uniform convergence mastery contexts richly.
+
+
 ## Key ideas
 - Uniform convergence simultaneous closeness all points preserves continuity integration against pointwise-only failures.
 - M-test Dirichlet Abel criteria dominate series terms ensuring uniform convergence sufficient conditions checkable.

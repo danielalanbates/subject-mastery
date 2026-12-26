@@ -19,6 +19,9 @@ Students should also examine convergence in metric spaces through abstract dista
 Students should also apply limit definitions justifying calculus derivative definitions through difference quotients sequences during differential calculus preparation study. Derivatives emerge limits difference quotient sequences increments shrink. Students should connect sequence limit rigor calculus rules students previously applied formally. Foundations lessons retroactively justify computational practices productively. Analysis sequentially understood strengthens calculus instruction comprehension significantly.
  Significantly calculus instruction comprehension is strengthened by sequentially understood analysis foundations retroactively.
 
+Students should also study convergence tests for series through comparison ratio root criteria during infinite series unit exercises. Tests classify convergence speeds absolute conditional cases distinguished carefully. Students should select tests series structures terms present recognize patterns. Test fluency supports improper integrals Fourier series applications later. Series convergence taxonomy mastery analysis competence core constitutes.
+
+
 ## Key ideas
 - Epsilon limit definitions quantify eventual arbitrary closeness permanence beyond thresholds rigorously formalized.
 - Monotone and Cauchy criteria characterize convergence through completeness and internal comparisons respectively.

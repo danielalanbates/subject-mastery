@@ -19,6 +19,9 @@ Students should also examine approximate continuity and Lusin theorem precursors
 Students should also study uniform continuity through modulus functions quantifying local oscillation decay rates during quantitative analysis exercises. Modulus existence characterizes uniform continuity compact domains theorem states. Students should estimate moduli functions examples Lipschitz Hölder classes compare. Quantitative continuity scales bridge qualitative definitions applications interpolation. Modulus literacy supports numerical analysis error analyses later courses require.
  Require later courses numerical analysis error analyses quantitative continuity scales bridging applications.
 
+Students should also apply uniform continuity justifying Riemann integrability continuous functions compact intervals during integration foundations study. Uniform partitions oscillations small mesh sums converge integrability proofs use. Students should connect continuity strength integration existence theorems students meet measure lessons. Lebesgue criterion anticipations continuity almost everywhere Riemann integrability characterize. Integration foundations build continuity quantifications lessons provide valuably.
+
+
 ## Key ideas
 - Pointwise epsilon delta continuity localizes closeness preservation inputs outputs domain points individually.
 - Uniform continuity globalizes delta independence position domain-wide strengthened equivalence compact intervals.

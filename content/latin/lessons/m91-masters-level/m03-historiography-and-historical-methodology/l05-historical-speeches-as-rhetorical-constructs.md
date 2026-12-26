@@ -24,6 +24,8 @@ Students should also study Pericles funeral oration Thucydidean idealization. At
 
 Students should also connect speeches modern documentary reconstructions. Verbatim ideals haunt journalism histories. Invented quotations mislead audiences presently. Ancient lessons warn modern readers.
 
+Students should also stage paired speeches classroom debate format. Students enact historians inventions orations rhetorical. Embodiment reveals dramaturgy speech functions.
+
 ## Key ideas
 - Thucydides methodological speeches sentiments occasions speakers announced principles.
 - Sallust Catiline senate deliberations Livy exempla speeches pedagogical models invented.

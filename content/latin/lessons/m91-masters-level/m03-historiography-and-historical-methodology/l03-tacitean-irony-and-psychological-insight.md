@@ -24,6 +24,8 @@ Students should also study Tacitus Germania ethnographic constructions. Northern
 
 Students should also connect Tacitean irony modern political satire. Compressed judgments shape journalism rhetoric enduringly. Brevity with bite persists public discourse. Tacitus ancestors editorial voices.
 
+Students should also annotate Tacitean sententiae collections thematic wise. Maxims gathered reveal moral psychology patterns. Anthologies aid commentary writing.
+
 ## Key ideas
 - Tacitus Annals Tiberius Histories civil wars four emperors brevitas sententiae.
 - Irony insinuation psychological insight character dramatization senatorial courts hypocrisy.

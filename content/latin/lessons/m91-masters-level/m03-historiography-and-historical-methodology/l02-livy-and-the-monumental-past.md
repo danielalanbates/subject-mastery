@@ -24,6 +24,8 @@ Students should also study Livy surviving books losses gaps. Decades lost shape 
 
 Students should also connect Livy to Machiavelli Discourses reception. Renaissance readers mined exempla republican lessons. Livy shaped political thought centuries. Reception is political history.
 
+Students should also trace Livy exempla later school textbooks European. Moral models shaped curricula centuries education classical. Reception extends ancient intentions.
+
 ## Key ideas
 - Livy Ab Urbe Condita foundation legends Romulus kings republic decades books.
 - Exempla virtutes Lucretia Horatii Brutus deeds moral pedagogical models readers.

@@ -24,6 +24,8 @@ Students should also study Sallust letters to Caesar reform proposals. Political
 
 Students should also connect Sallust decline narratives modern declinism debates. Republic falls invite contemporary parallels anxieties. Moral crisis frameworks recur historiography. Contexts shape readings Sallust.
 
+Students should also compare Sallust speeches Cicero Catilinarians directly. Rival accounts same conspiracy illuminate biases. Juxtaposition teaches source triangulation historians.
+
 ## Key ideas
 - Sallust Catiline Jugurtha histories brevitas archaism sententiae moral decline.
 - Virtus avaritia luxuria metus hostilis fear decline republic moral crisis causality.

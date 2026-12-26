@@ -24,6 +24,8 @@ Students should also study omens deathbed scenes biographical conventions. Porte
 
 Students should also address sexual anecdotes evidentiary caution. Scandal tales attract transmission selectively. Moral titillation distorts biographical records. Skepticism governs sensational sources.
 
+Students should also evaluate gossip chains transmission Suetonius sources. Rumor genealogies expose court interest biases. Source criticism precedes biographical use.
+
 ## Key ideas
 - Suetonius Twelve Caesars rubrics species characterizations virtues vices categories.
 - Anecdotes gossip rumors imperial chamber secretaries sources reliability evaluations.

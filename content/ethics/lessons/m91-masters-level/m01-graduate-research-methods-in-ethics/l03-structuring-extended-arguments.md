@@ -30,7 +30,7 @@ Students should also allocate pages by burden weight. Major claims need major de
 
 Editors should also check that conclusions match chapter claims. Drift between promise and delivery confuses readers. Alignment audits belong in revision.
 
-Students should also test structure by outline only readings. Bare outlines should convince skeptical readers. Gaps become visible without prose camouflage very quickly.
+Students should also test structure by outline only readings. Bare outlines should convince skeptical readers. Gaps become visible without prose camouflage very quickly indeed.
 
 ## Key ideas
 - Central thesis subclaims proof burdens roadmap chapter section architectures dependencies.

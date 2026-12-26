@@ -34,6 +34,8 @@ Students should also update syllabi with recent critiques annually. Theory curri
 
 Students should also invite cognitive scientists into theory seminars. Hearing research challenges introspective claims productively.
 
+Students should also write position papers on universality claims. Argumentation clarifies theoretical commitments.
+
 ## Key ideas
 - Feminist critiques McClary tonal teleology gender codings organicism canon exclusions.
 - Schenker German nationalism ideology history tools founder politics ethical inheritance.

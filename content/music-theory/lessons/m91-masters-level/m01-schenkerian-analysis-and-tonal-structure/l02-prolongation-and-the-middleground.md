@@ -34,6 +34,8 @@ Students should also compare middlegrounds across editions. Editorial variants a
 
 Students should also test spans by singing basses alone. Harmonic skeletons become audible quickly.
 
+Students should also preserve earlier graph versions dated. Analytic evolution documents learning trajectories.
+
 ## Key ideas
 - Neighbor notes upper lower complete incomplete passing tones stepwise filling.
 - Arpeggiations unfoldings chord spans prolongation tonal stabilization middleground.

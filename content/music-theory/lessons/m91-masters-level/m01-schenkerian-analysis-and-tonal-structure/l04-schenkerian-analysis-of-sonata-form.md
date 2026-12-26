@@ -32,6 +32,8 @@ Students should also mark medial caesuras performatively in rehearsal. Pauses an
 
 Students should also diagram development cores with models labeled. Sequences become graspable through pattern naming.
 
+Students should also rehearse recapitulation returns at keyboard. Tonal arrival should be felt bodily.
+
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.
 - Development cores sequences liquidations dominant standing preparations recap resolutions.

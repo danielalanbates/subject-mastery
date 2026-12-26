@@ -32,6 +32,10 @@ Students should also examine sealed book imagery in vision closings. Sealing mot
 
 Students should also trace withholding formulas in apocalyptic speech. Shut up sayings heighten mystery toward end times.
 
+Students should also catalogue resurrection language in late texts. Rising imagery emerges historically in apocalyptic hope.
+
+Students should also study courtroom imagery in heavenly scenes. Thrones and books frame final judgment visions.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

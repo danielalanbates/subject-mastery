@@ -32,6 +32,10 @@ Students should also examine rhetorical questions in wisdom dialogues. Questions
 
 Students should also trace first person sage voice in Qohelet. Autobiographical framing authenticates observation claims there.
 
+Students should also examine antithesis pairs in proverb couplets. Paired opposites sharpen moral contrasts memorably.
+
+Students should also study beatitude forms in wisdom sayings. Happy is formulas pronounce flourishing verdicts.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

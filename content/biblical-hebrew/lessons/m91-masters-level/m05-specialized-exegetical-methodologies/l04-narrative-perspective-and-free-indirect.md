@@ -32,6 +32,10 @@ Students should also examine scene transitions between focalizers. Transitions t
 
 Students should also compare biblical withholding with modern suspense craft. Delayed disclosure techniques span millennia recognizably.
 
+Students should also track ironic perspective gaps in Joseph narratives. Readers know more than characters at engineered moments.
+
+Students should also analyze dream reports as perspective instruments. Dreams grant characters knowledge readers share selectively.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

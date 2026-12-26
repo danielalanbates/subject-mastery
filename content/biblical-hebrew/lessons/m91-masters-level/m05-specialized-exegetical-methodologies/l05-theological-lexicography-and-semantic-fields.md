@@ -32,6 +32,10 @@ Students should also catalogue title fields for God. King, judge, shepherd, and 
 
 Students should also examine oath vocabulary as covenant field core. Swearing terms anchor treaty semantics regionally.
 
+Students should also map purity and impurity field oppositions. Clean and unclean systems organize holiness lexically.
+
+Students should also study sonship language within covenant fields. Father son metaphors carry derivation semantics theologically.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

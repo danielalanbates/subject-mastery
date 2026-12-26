@@ -32,6 +32,10 @@ Students should also examine witness requirements inside legal syntax. Evidentia
 
 Students should also compare dowry and bridewealth clauses across legal corpora. Economic casuistry reveals household law grammar.
 
+Students should also study restitution formulas in theft laws. Multiple repayment multipliers encode deterrence arithmetically.
+
+Students should also parse asylum provisions clause by clause. Refuge syntax balances vengeance against sanctuary procedurally.
+
 ## Key ideas
 - Legal casuistic syntax ki protasis apodosis rulings conditional case architecture biblical law.
 - Weqatal apodosis versus wayyiqtol narrative function verb form distinction careful parsing.

@@ -24,6 +24,8 @@ Students should also address superset pitch collections geometrically. Larger so
 
 Students should also study electronic music chord spaces. Synthesizer harmony uses extended transformations. New media continue transformational thought. Theory evolves with instruments.
 
+Students should also improvise seventh chord tours at keyboard. Free exploration tests operation definitions experientially. Playing generates theoretical questions.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

@@ -24,6 +24,8 @@ Students should also study film music chromatic transformations. Underscore harm
 
 Students should also connect neo-Riemannian hearing pedagogy. Students trained Tonnetz navigate chromaticism fluently. Ear training should include transformations. Pedagogy follows theory development.
 
+Students should also sing Tristan derived cells before graphing. Chromatic cells need vocal embodiment first. Hearing transforms abstract paths into gestures.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

@@ -24,6 +24,8 @@ Students should also compare geometric and Tonnetz explanations. Spaces answer c
 
 Students should also study jazz voice leading geometrically. Chord scale motions create parsimonious paths. Popular repertories test classical models. Geometry travels stylistically.
 
+Students should also compute voice leading distances manually first. Hand calculation teaches metric intuitions embodiedly. Software can accelerate later exercises.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

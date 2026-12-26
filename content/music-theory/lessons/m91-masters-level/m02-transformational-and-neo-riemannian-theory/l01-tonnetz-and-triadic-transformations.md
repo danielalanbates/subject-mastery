@@ -26,6 +26,8 @@ Students should also model augmented triads on Tonnetz. Symmetrical sonorities o
 
 Students should also connect Tonnetz to software visualizations interactively. Clickable lattices support experimentation learning quickly. Digital tools extend paper navigation. Play encourages theoretical fluency.
 
+Students should also chart hexatonic tours for favorite passages. Mapping personal repertory builds navigational fluency. Practice turns lattice knowledge into hearing.
+
 ## Key ideas
 - Tonnetz triangular lattices thirds fifths pitch space triad positions neighborhoods.
 - P parallel L leadingtone R relative operations hexatonic cycles tours compounds.

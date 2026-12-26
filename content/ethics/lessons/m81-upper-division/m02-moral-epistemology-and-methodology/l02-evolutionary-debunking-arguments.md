@@ -13,7 +13,7 @@ The deepest issue is general, whether genealogical explanation defeats justifica
 For practice, evolutionary debunking functions best as a humility corrector rather than a solvent. Moral confidence should fall where consensus plausibly tracks fitness, dominance, or coalition interest, and rise where beliefs survive reflection, criticism, and cooperation gains that selection alone cannot explain. Students who learn to ask, for each conviction, what selected for it and what else would justify it regardless, have internalized the argument usable content. The metaphysical verdict remains contested between Street dilemma, third factor replies, and Cornell naturalist tracking stories. The methodological residue is permanent. Genealogy is now one of the questions every moral belief must answer, and realism that cannot answer it has not yet earned the confidence it asserts.
 
 ## Key ideas
-- Street Darwinian dilemma forces robust realists to choose coincidence between fitness and moral truth or abandon independence.
+- Street's Darwinian dilemma forces robust realists to choose coincidence between fitness and moral truth or abandon independence.
 - Successful debunking requires an off track explanation plus implausibility of truth tracking formation.
 - Third factor and parity replies propose correlations or companions that protect justification without direct tracking.
 - Debunking targets realist metaphysics more than everyday moral practice, which expressivists and fiction theorists retain.

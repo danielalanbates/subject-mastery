@@ -28,6 +28,9 @@ Students should practice rhetorical analyses sermons advertisements speeches eth
 Students should conclude rhetoric seminars integrity preaching persuasion freedoms audiences honored truthfully. Truthful persuasion students practice evangelistically honestly. Ethics persuasion advanced level is integrity rhetoric conclusions writing. Speakers sincere. Hearers free rational responses.
 
 
+Students should read Aristotle Rhetoric ethos pathos logos books primary seminars rhetorical arts. Primary Aristotle rhetorical texts enthymemes appeals students analyze speeches. Ethics persuasion advanced level is Aristotle primary rhetoric study. Proofs rhetorical enthymemes. Characters emotions arguments persuade.
+
+
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.
 - Manipulation bypass rational agencies covert deceptions vulnerabilities exploits freedoms persuasion boundaries cross.

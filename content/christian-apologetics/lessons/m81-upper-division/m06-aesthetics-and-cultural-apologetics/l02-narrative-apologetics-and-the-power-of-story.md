@@ -30,6 +30,9 @@ Students should practice storytelling apologetics seminars testimonies grand nar
 Students should conclude narrative seminars testimonies grand story preaching identities transformed hope. Hopeful story conclusions students tell plots God redeeming. Narrative apologetics advanced level is hopeful narrative conclusions writing. Stories redeem identities. Plots resolve grace eschatologically.
 
 
+Students should read MacIntyre narrative unity After Virtue chapters primary seminars traditions quests. Primary MacIntyre texts narrative ethics traditions students engage closely. Narrative apologetics advanced level is MacIntyre primary narrative study. Unities quest goods. Traditions embody arguments.
+
+
 ## Key ideas
 - MacIntyre narrative unity lives quests goods traditions practices virtues intelligible action stories unify.
 - Ricoeur mimesis emplotment discordant concordance narrative identities selves temporality refigure configure.

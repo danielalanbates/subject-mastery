@@ -30,6 +30,9 @@ Students should prepare technology ethics presentations AI enhancements techniqu
 Students should conclude technology seminars dominion limits sabbath tools persons imaging faithfully. Faithful imaging technologies students use refuse wisely creaturely. Technology image advanced level is faithful technology conclusions writing. Tools serve persons. Sabbaths limit techniques.
 
 
+Students should read Ellul technological system Heidegger enframing primary essays seminars technology critiques. Primary technique texts autonomous systems revealing frameworks students study. Technology image advanced level is Ellul Heidegger primary critique study. Systems enframe beings. Risks idolatries technique presents.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

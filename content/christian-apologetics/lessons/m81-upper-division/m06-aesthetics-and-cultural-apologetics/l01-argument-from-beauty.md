@@ -30,6 +30,9 @@ Students should prepare beauty seminar presentations cases nature art music math
 Students should conclude beauty seminars art worship nature appreciations God evidences reverently. Reverent appreciations beauties students cultivate theologically. Argument beauty advanced level is reverent aesthetic conclusions writing. Beauties worshipfully received. Standards gratefully acknowledged.
 
 
+Students should read Aquinas beauty definitions pulchrum integritas consonantia claritas primary texts seminars. Thomistic aesthetics primary readings beauty properties theologies. Argument beauty advanced level is Aquinas primary aesthetics study. Pulchrum pleases apprehended. Forms radiate claritas.
+
+
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.
 - Wasted beauty unobserved flowers wilderness stars mind independent aesthetic values useless evidences argue.

@@ -24,7 +24,7 @@ Students should also examine academic writing publishing peer review next lesson
 
 Students should also consider algorithmic bias in NLP tools. Tokenizers and models encode language hierarchies. Historical texts challenge modern tools. Method adaptation is research work.
 
-Students should also design visualizations for argument, not decoration. Charts should reveal patterns honestly. Axis choices and omissions mislead easily. Visual rhetoric belongs in methods training properly.
+Students should also design visualizations for argument, not decoration. Charts should reveal patterns honestly. Axis choices and omissions mislead easily. Visual rhetoric belongs in methods training very properly.
 
 ## Key ideas
 - Moretti distant reading graphs maps trees corpus world literature scaled analysis.

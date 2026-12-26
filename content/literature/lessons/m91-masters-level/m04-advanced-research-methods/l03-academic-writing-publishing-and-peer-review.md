@@ -24,7 +24,7 @@ Students should also examine conference presentation public scholarship next les
 
 Students should also negotiate rights retention for open access. Author manuscripts can be deposited legally often. Funder mandates require compliance planning. Copyright literacy belongs to authorship.
 
-Students should also plan book proposals around series fit. University presses publish by list strategy. Chapter samples and audience statements matter. Proposal craft shapes contracts significantly.
+Students should also plan book proposals around series fit. University presses publish by list strategy. Chapter samples and audience statements matter. Proposal craft shapes contracts very significantly.
 
 ## Key ideas
 - Journal selection scope fit audience prestige turnaround formatting guidelines cover letters.

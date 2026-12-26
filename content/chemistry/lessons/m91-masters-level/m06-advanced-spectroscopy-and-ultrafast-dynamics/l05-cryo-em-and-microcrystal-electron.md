@@ -16,8 +16,8 @@ Students should also study cryo-EM ensemble modeling through variational autoenc
 
 Students should also examine time-resolved cryo-EM trapping catalytic intermediates through rapid mixing devices during structural enzymology study. Spray-mixing and photocleavage triggering synchronize reactions for plunge freezing temporally. Students should match mixing dead times against reaction halftimes carefully. Intermediate populations increase with optimized trapping concentrations and temperatures. Structural kinetics integration reveals mechanisms static snapshots obscure.
 
-Students should also solve small-molecule structures by MicroED accelerating pharmaceutical polymorph screening during solid-state exercises. Nanocrystal slurries from crystallization screens yield structures without growing X-ray-sized crystals. Students should triage polymorphs by MicroED before scale-up crystallizations investently. Rapid structure turnaround transforms crystal form selection workflows industrially. MicroED complements powder methods for disordered and minority phases.
- Industrially crystal form selection workflows are transformed by rapid MicroED structure turnaround. indeed. indeed in practice. indeed.
+Students should also solve small-molecule structures by MicroED accelerating pharmaceutical polymorph screening during solid-state exercises. Nanocrystal slurries from crystallization screens yield structures without growing X-ray-sized crystals. Students should triage polymorphs by MicroED before scale-up crystallizations investently. Rapid structure turnaround transforms crystal form selection workflows industrially. MicroED complements powder methods for disordered and minority phases. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Detector revolutions enabled single-particle classification separating conformational heterogeneity beyond crystallographic averaging limits.

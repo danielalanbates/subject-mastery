@@ -16,6 +16,9 @@ Students should compute a regenerative Rankine cycle with one open feedwater hea
 Students should compare a combined-cycle gas turbine plant with separate gas and steam plants of equal capacity. The combined plant recovers exhaust heat into steam instead of venting it. Students should compute the combined efficiency from gas-turbine output plus steam-turbine output over total fuel input. They should also discuss startup flexibility, since steam drums warm slowly. Grid operators value that flexibility differently from nameplate efficiency. A complete answer weighs both.
 
 
+Students should examine why turbine inlet temperature, not pressure ratio alone, limits Brayton efficiency in practice. Higher firing temperatures raise cycle efficiency but demand blade cooling and exotic alloys. Thermal barrier coatings and internal serpentine passages protect blades at enormous gas temperatures. Students should identify the metallurgical bottleneck in any proposed gas-turbine improvement. Thermodynamics proposes; materials dispose. That aphorism organizes much advanced power-cycle study.
+
+
 ## Key ideas
 - Rankine steam ideal regenerative reheat superheat cycles pump turbine boiler condenser efficiencies compute.
 - Supercritical ultrasupercritical pressures temperatures creep corrosion materials steam plant metallurgies limits impose.

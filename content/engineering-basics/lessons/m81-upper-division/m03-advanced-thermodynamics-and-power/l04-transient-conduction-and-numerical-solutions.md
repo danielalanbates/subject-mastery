@@ -16,6 +16,9 @@ Students should implement an explicit finite-difference rod model and test its s
 Students should solve a slab quench problem by Heisler charts and then by one-term series approximation. They read center temperature from dimensionless charts at the required Fourier number. Comparing chart and series values teaches when one-term truncation suffices. Students should state the Fourier threshold they used and why. Early-time transients need more series terms or numerical methods. Knowing each method's time window prevents confident misuse.
 
 
+Students should validate their finite-difference code against a lumped-capacitance limit case. A very small Biot number specimen should follow the exponential lumped solution closely. Agreement in that limit verifies coding errors are absent in simpler physics. Students should then remove the lumped restriction and study internal gradients. Validation ladders like this are professional expectations. Examiners ask how students know their code is right.
+
+
 ## Key ideas
 - Lumped capacitance Biot below zero point one uniform temperatures exponential decays time constants resistances.
 - Heat equation separation variables eigenfunctions slabs cylinders spheres eigenvalues transcendental roots series solutions.

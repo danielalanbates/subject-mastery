@@ -16,6 +16,9 @@ Students should solve a vapor-compression heat pump case at winter design condit
 Students should compare refrigerants on capacity, COP, safety, and environmental regulation in a selection table. Ammonia offers excellent thermodynamics but toxicity demands machinery-room discipline. Carbon dioxide works at high pressures and suits supermarket booster systems. Hydrofluorocarbons face phase-down rules because of global-warming potential. Students should match refrigerant choice to application rather than declaring a universal winner. Regulatory literacy is part of refrigeration engineering now.
 
 
+Students should analyze absorption refrigeration driven by waste heat in an industrial case study. A lithium bromide-water system uses heat instead of compressor electricity to make chilled water. Its COP is lower than vapor compression, yet waste heat may be nearly free. Students should compare total energy cost rather than COP alone. They should also note crystallization risks and vacuum maintenance demands. Absorption thus wins in niches where heat is stranded.
+
+
 ## Key ideas
 - Vapor compression compressor condenser throttle evaporator refrigerant cycles state points enthalpies pressures temperatures analyses.
 - Carnot refrigeration COP temperature ratios reversible bounds heat pump COPs unity exceed works minima.

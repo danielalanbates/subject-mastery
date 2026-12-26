@@ -16,6 +16,9 @@ Students should sketch a pool-boiling curve and mark each regime with its physic
 Students should estimate condensation heat transfer on a horizontal tube bank using Nusselt film theory. Film thickness grows down the tube as condensate accumulates, so lower tubes in a bank see inundation. Students should apply inundation corrections in their estimates. They should also allow for non-condensable gases blanketing tubes in operating condensers. Venting and air-removal design often matters as much as tube metallurgy. Field reports confirm that neglect here costs megawatts.
 
 
+Students should compute a cavitation margin for a centrifugal pump operating at suction lift. They subtract vapor pressure and suction-line losses from available atmospheric head. The result must exceed the required net positive suction head with margin. Students should explain why raising discharge pressure does not cure suction cavitation. They should also recognize cavitation noise and vibration symptoms in plant reports. Prevention by redesign beats tolerance by replacement wear parts.
+
+
 ## Key ideas
 - Pool boiling Nukiyama curves nucleate transition film regimes superheat fluxes natural convective mechanisms.
 - Critical heat flux burnout dryout crises nucleate peaks minimum film Leidenfrost boiling safety margins.

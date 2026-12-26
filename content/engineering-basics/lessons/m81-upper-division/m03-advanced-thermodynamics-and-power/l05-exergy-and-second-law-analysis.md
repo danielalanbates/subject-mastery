@@ -16,6 +16,9 @@ Students should audit a simple steam plant component by component using exergy b
 Students should distinguish energy efficiency from exergy rational efficiency in a short essay. A furnace can show high first-law efficiency while destroying most fuel exergy through combustion irreversibility. Heat pumps look miraculous in first-law COP terms yet still destroy exergy across finite temperature lifts. Rational efficiency, defined by product exergy over fuel exergy, exposes those differences. Students should compute both efficiencies for one system. The contrast is the central lesson of second-law analysis.
 
 
+Students should apply pinch thinking to waste-heat recovery in a process plant exercise. Hot streams above the pinch should heat cold streams below it before utilities enter. Exergy destruction falls when heat cascades down temperature gracefully. Students should sketch composite curves and locate the pinch temperature. Even approximate pinch targeting reveals recovery opportunities worth millions. Energy analyses that ignore temperature levels miss this entirely.
+
+
 ## Key ideas
 - Exergy maximum useful works dead states environments equilibrium departures physical chemical potentials streams carry.
 - Gouy Stodola lost works entropy generations environment temperatures exergy destructions equal irreversibilities components.

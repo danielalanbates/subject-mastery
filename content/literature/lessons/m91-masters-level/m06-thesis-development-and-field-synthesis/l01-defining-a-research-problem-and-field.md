@@ -26,6 +26,10 @@ Students should also revisit problem definitions after pilot reading. Early maps
 
 Students should also recruit readers outside the subfield. Outsiders test problem clarity brutally. Jargon free statements persuade committees. Clarity is fieldwork too.
 
+Students should also map neighboring fields method transfers. Adjacent literatures offer tools and cautions. Boundary crossing enriches problems deliberately.
+
+Mappers should also record dead ends encountered honestly. Failed scopings teach field terrain. Logs prevent repeated wanderings.
+
 ## Key ideas
 - Problem statements puzzles tensions stakes audiences formulations scopes periods regions.
 - Field maps subfields debates schools canons centers peripheries interlocutors venues.

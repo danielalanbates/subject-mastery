@@ -26,6 +26,10 @@ Students should also include keywords and controlled vocabulary. Indexing terms 
 
 Students should also practice one sentence thesis formulations repeatedly. Compression drills expose vagueness mercilessly. Committees remember clear claims. Brevity is argumentative strength.
 
+Students should also cut prospectuses ruthlessly in revision. Length signals insecurity often. Concise proposals respect committee time.
+
+Writers should also circulate abstracts for timed reading tests. Twenty second comprehension is the benchmark. Clarity survives speed or fails.
+
 ## Key ideas
 - Prospectus questions literatures chapters methods timelines budgets documents components.
 - Descriptive informative structured abstracts purposes methods findings conclusions types.

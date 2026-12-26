@@ -26,6 +26,10 @@ Students should also conclude chapters with explicit burden summaries. Readers n
 
 Students should also workshop chapter orders with mock readings. Readers following sequences reveal confusion. Order affects persuasion profoundly. Architecture is rhetoric.
 
+Students should also test chapter titles for claim clarity. Vague titles hide weak architectures. Assertive titles guide readers honestly.
+
+Architects should also draft conclusions after each chapter. Provisional summaries reveal missing links. Writing endings clarifies beginnings.
+
 ## Key ideas
 - Chapter functions burdens sequences dependencies standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

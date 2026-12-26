@@ -26,6 +26,10 @@ Students should also pilot methods on small samples first. Trial archives and te
 
 Students should also state ethics approvals and consent needs. Human subjects work requires governance. Archival restrictions need permissions. Method chapters should include compliance plans.
 
+Students should also align vocabulary across chapters consistently. Framework terms should not drift meaning. Concept glossaries stabilize long arguments.
+
+Methodologists should also report failed pilots transparently. Dead ends justify final designs. Honesty strengthens committee trust.
+
 ## Key ideas
 - Theoretical frameworks concepts assumptions lenses alignment questions evidences selection.
 - Positivism interpretivism critical realism pragmatism paradigms ontologies epistemologies axiologies.

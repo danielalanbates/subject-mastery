@@ -26,6 +26,10 @@ Students should also prepare visual summaries for defenses. Slides structure con
 
 Students should also plan post defense revision schedules immediately. Momentum after vivas decays quickly. Correction deadlines need calendar blocking. Completion favors prompt follow through.
 
+Students should also bring printed correction copies to meetings. Examiners appreciate offline access during discussion. Preparation materials signal seriousness clearly.
+
+Candidates should also thank committees warmly at close. Collegial endings matter professionally. Gratitude is part of examination conduct.
+
 ## Key ideas
 - Mock vivas rehearsals anticipated questions clarifications methodological challenges preparations.
 - Concise graceful answers concessions firm defenses bluffing avoidance honesty ownership.

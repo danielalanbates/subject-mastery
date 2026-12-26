@@ -19,6 +19,9 @@ Students should state explicitly which deformation modes they neglect in each vi
 Students should relate virtual work to Castigliano's theorem in a short comparison paragraph. Virtual work accommodates rigid supports and mechanisms through carefully chosen unit loads. Castigliano differentiates strain energy with respect to loads already present in the structure. Both methods exploit energy conjugacy, but their failure modes differ. Virtual work fails when the unit-load system is not in equilibrium. Castigliano fails when loads needed for differentiation are absent and must be introduced artificially. Knowing both prevents method-selection errors on examinations.
 
 
+Students should conclude by solving one truss deflection problem two ways and reconciling the answers. The joint-by-joint method and the virtual-work method should agree within rounding. Any disagreement signals a member-force error in one method. Students should write the reconciliation explicitly rather than discarding one result. Examiners reward that habit because practicing engineers cross-check energy methods routinely.
+
+
 ## Key ideas
 - Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.
 - Truss deflections unit load methods real member forces virtual forces axial stiffness summations compute.

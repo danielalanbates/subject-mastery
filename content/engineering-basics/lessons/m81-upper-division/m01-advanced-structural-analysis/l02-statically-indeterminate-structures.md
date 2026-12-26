@@ -19,6 +19,9 @@ Students should classify structures before analyzing them by counting equilibriu
 Students should present slope-deflection solutions for a portal frame in seminar format. They should state prismatic assumptions, carry-over factors, and sidesway constraints explicitly. Joint equilibrium equations then supply the unknowns, and member end moments follow. A drawn bending moment diagram should accompany the numbers. Peer review should check whether fixed-end moments use correct signs and span lengths. This presentation format mirrors consulting practice, where calculations must persuade reviewers.
 
 
+Students should conclude by comparing force-method and stiffness-method workflows for the same frame. The force method keeps unknowns few but demands compatibility bookkeeping. The stiffness method systematizes unknowns for computer solution. Both rest on compatibility of deformations with equilibrium. Students who can translate between flexibility and stiffness thinking understand indeterminate analysis deeply. Seminar discussion should return to that translation repeatedly.
+
+
 ## Key ideas
 - Indeterminate reactions exceed equilibrium redundants compatibility deformations stiffnesses unknowns additional equations require.
 - External internal redundancies degrees reactions members joints hinges counting classifications determine before methods select.

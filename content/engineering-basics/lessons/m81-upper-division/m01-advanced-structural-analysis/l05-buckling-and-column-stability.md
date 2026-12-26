@@ -19,6 +19,9 @@ Students should examine a failed slender column case history in seminar discussi
 Students should apply a modern steel column curve to a worked design example in class. They compute the largest slenderness ratio, then the corresponding critical stress from the governing specification. Axial capacity follows from critical stress times area, before eccentricity and interaction checks. Timber and concrete columns use related but distinct empirical formulas. Students should compare how each material's code handles creep, moisture, or reinforcement. The comparison shows that Euler theory survives inside codes as a limiting regime.
 
 
+Students should conclude by writing a stability review checklist for a braced frame design. The checklist should cover effective lengths, bracing points, slenderness limits, and imperfection allowances. It should require a second engineer to verify bracing connections actually exist. Hyatt Regency and Quebec Bridge lessons belong in the checklist's preamble. Such checklists convert theory into inspection practice.
+
+
 ## Key ideas
 - Euler critical loads pinned sine modes differential equations inertia lengths end conditions effective factors derive.
 - Effective length factors pinned fixed free restraints equivalent buckling lengths column end conditions approximate.

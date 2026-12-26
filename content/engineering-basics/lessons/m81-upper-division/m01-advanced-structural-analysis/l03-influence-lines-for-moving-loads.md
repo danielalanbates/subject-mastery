@@ -19,6 +19,9 @@ Students should compute maximum shear at a section by placing axle groups accord
 Students should construct truss influence lines by the static method in a panel-by-panel exercise. They place a unit load at successive panel points and compute the target member force each time. Straight-line interpolation between panel points then gives the influence line under floor-system loading. Students should identify which diagonals change sign as the unit load crosses panels. That sign pattern explains why some truss members need design for both tension and compression. Influence-line literacy therefore directly informs member sizing.
 
 
+Students should conclude by building an envelope diagram for a bridge girder from several influence lines. The envelope wraps maximum positive and negative moments at every section. Designers then size flanges and stiffeners section by section from that envelope. Students should note where uniform lane loads govern differently from truck axles. Envelope construction is the practical payoff of influence-line theory.
+
+
 ## Key ideas
 - Influence ordinates unit load positions reactions moments shears deflections response functions moving loads define.
 - Muller Breslau release constraints dummy displacements deflected shapes influence ordinates reciprocal principle derive.

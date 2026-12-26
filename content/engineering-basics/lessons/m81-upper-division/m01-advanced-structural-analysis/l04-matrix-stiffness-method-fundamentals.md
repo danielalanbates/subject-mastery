@@ -19,6 +19,9 @@ Students should derive the beam element stiffness coefficients from cubic shape 
 Students should discuss conditioning and units in stiffness assemblies before trusting computer output. Mixing inches and feet or kips and pounds silently corrupts global matrices. Rotational and translational degrees of freedom also carry different units, so matrix entries vary wildly in magnitude. Good solvers use scaling and sparse factorization to handle these systems. Students should always run an equilibrium check on recovered reactions. Software trust without checks is how unit errors reach drawings.
 
 
+Students should conclude by auditing a software truss model for connectivity errors. They should list every element's end nodes and verify that supports match the intended restraints. A singular stiffness matrix usually reveals a mechanism or a missing element. Students should also check that member end releases, if any, are modeled deliberately. This audit routine catches most modeling mistakes before results are trusted.
+
+
 ## Key ideas
 - Element stiffness local coordinates truss axial beam bending matrices members relate nodal forces displacements.
 - Global assembly connectivity transformation matrices direction cosines rotations coordinates members elements combine systematically.

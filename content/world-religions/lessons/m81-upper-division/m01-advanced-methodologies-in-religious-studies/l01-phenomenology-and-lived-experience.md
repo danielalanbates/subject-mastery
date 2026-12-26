@@ -28,7 +28,7 @@ Students should conclude phenomenology seminars lived religion bodies practices 
  Disciplined descriptions interpretations follow experiences students phenomenology seminars produce.
 
 Students should read Husserl Cartesian Meditations intentionality noesis noema primary passages seminars. Primary Husserl texts phenomenological reductions consciousness analyses students engage. Phenomenology lived advanced level is Husserl primary reductions study. Meditations reduce prejudices. Intentionalities correlate acts objects.
- Acts objects correlated intentionalities students Husserl meditations reductions practice. Reductions practiced meditations students intentional analyses seminars perform. Supervised epoché exercises help students describe prayer experiences without rushing existence judgments. Judgment suspensions practiced exercises students descriptions phenomenology seminars improve. indeed.
+ Acts objects correlated intentionalities students Husserl meditations reductions practice. Reductions practiced meditations students intentional analyses seminars perform. Supervised epoché exercises help students describe prayer experiences without rushing existence judgments. Judgment suspensions practiced exercises students descriptions phenomenology seminars improve. indeed. seminars there.
 
 ## Key ideas
 - Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.

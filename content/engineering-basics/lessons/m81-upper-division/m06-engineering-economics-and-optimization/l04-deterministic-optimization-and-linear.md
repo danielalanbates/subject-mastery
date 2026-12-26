@@ -13,6 +13,9 @@ For practice formulate LPs graphical simplex solutions duality interpretations s
 Students should formulate a production LP for a two-product factory and solve it graphically in class. Decision variables are weekly production quantities within labor and material constraints. The objective maximizes contribution margin subject to capacity inequalities. Students should identify the corner optimum and compute shadow prices for labor and material. Those prices then guide overtime and purchasing decisions. The exercise shows LP as economics, not merely algebra.
 
 
+Students should solve a transportation LP with a northwest-corner start and stepping-stone improvements. They allocate shipments from plants to warehouses respecting supplies and demands. Unused routes then receive evaluation indices for improvement potential. Students should verify optimality by checking all nonbasic routes. This classical problem appears in logistics and energy planning today. Tableaus remain instructive even though solvers now do the arithmetic.
+
+
 ## Key ideas
 - LP variables objectives linear constraints feasible polytopes vertices optima corners linear functions attain.
 - Standard forms slacks surplus artificials big M phases simplex tableaus initial basics feasible construct.

@@ -13,6 +13,9 @@ For practice evaluate alternatives NPV annual worth incremental IRR benefit cost
 Students should rank three mutually exclusive machine alternatives by present worth, annual worth, and incremental IRR. They will find that rankings can disagree when lives and scales differ. The exercise teaches why present worth at a common horizon governs wealth decisions. Students should state repeatability assumptions explicitly whenever lives differ. Examiners reward that transparency because hidden assumptions invalidate comparisons silently. Annual worth rankings under repeatability should match present-worth rankings at the same horizon.
 
 
+Students should construct an incremental cash-flow diagram for two mutually exclusive alternatives. They order alternatives by first cost and test each increment at the minimum attractive rate. Increments failing the hurdle are eliminated regardless of standalone IRRs. This procedure prevents the classic error of choosing the highest IRR among unequal scales. Students should document each elimination step in the report. Incremental discipline is the professional answer to ranking conflicts.
+
+
 ## Key ideas
 - Net present worth discounted cash flows minimum attractive rates wealth creation criterion project value measures.
 - Internal rate return zero present worth roots multiple modified reinvestment assumptions ranking conflicts scales.

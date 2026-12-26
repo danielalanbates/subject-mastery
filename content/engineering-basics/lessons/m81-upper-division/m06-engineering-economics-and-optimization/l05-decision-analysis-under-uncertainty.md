@@ -13,6 +13,9 @@ For practice construct decision trees EMV utility criteria Bayes revisions EVPI 
 Students should build a decision tree for a wildcat drilling prospect in a seminar exercise. Chance nodes represent geological states with assessed probabilities. Payoff branches include dry-hole costs and production revenues discounted to present values. Folding back the tree gives expected monetary value for drill versus farm out. Students should then compute the value of perfect seismic information. That value caps what the firm should spend on further surveys.
 
 
+Students should elicit a risk-aversion utility function from a decision maker in a role-play exercise. They offer paired gambles over money outcomes and locate certainty equivalents. Fitting an exponential utility through those equivalents yields a risk-tolerance parameter. Students should then recompute a project choice under expected utility rather than expected money. Risk-averse firms rationally reject some positive-EMV gambles. That rejection is consistent, not cowardly, under utility theory.
+
+
 ## Key ideas
 - Decision trees alternatives chance nodes branches foldbacks expected values policies optimal sequential decisions compute.
 - EMV maximax maximin Laplace Hurwicz regret criteria states probabilities ignorance risk postures compare matrices.

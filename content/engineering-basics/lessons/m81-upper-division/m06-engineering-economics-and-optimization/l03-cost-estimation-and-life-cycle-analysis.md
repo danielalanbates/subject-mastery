@@ -13,6 +13,9 @@ For practice classify estimates parametric scaling learning curves life cycle pr
 Students should estimate a small process plant cost by the six-tenths rule from a known reference plant. They scale capacity, adjust for location and time indices, and add contingency appropriate to definition maturity. Students should report the estimate as a range with stated exclusions. A point estimate without exclusions invites contractual disaster. This exercise teaches why professional estimates always carry basis documents. Basis documents outlive the numbers they support.
 
 
+Students should compute life-cycle present worth for two HVAC systems with different first costs and energy use. The cheaper unit typically loses once discounted energy and maintenance streams are included. Students should escalate energy prices and test sensitivity to discount rate and operating hours. A tornado diagram should show which assumptions dominate the decision. Life-cycle analysis earns its reputation in exactly such reversals. Purchase price is a down payment on ownership cost.
+
+
 ## Key ideas
 - Estimate classes order magnitude to definitive accuracy ranges definition maturities contingencies bases report ranges.
 - Parametric models capacity cost ratios analogous projects scaling exponents databases regressions adjustments estimates use.

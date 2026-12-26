@@ -13,6 +13,9 @@ For practice compute equivalence factors annuities gradients rates conversions l
 Students should amortize a home mortgage loan by hand for the first few payments in a seminar exercise. They split each payment into interest on the outstanding balance and principal reduction. The declining interest share illustrates equivalence factors in lived form. Students should then verify the remaining balance formula against a spreadsheet amortization schedule. That verification catches timing-convention errors before they reach project evaluations. Loan mathematics is the same mathematics as capital recovery.
 
 
+Students should distinguish nominal rates, effective rates, and inflation-adjusted real rates in loan and project contexts. A nominal annual rate compounded monthly yields a higher effective annual rate. The real rate then removes purchasing-power erosion from inflation. Students should convert a quoted mortgage rate to effective and real terms in an exercise. Confusing nominal with effective rates understates borrowing costs systematically. Lenders quote nominal rates partly because the confusion is profitable.
+
+
 ## Key ideas
 - Single payment compound present worth factors geometric limits interest periods future sums equivalence derive.
 - Uniform series annuities ordinary due deferred perpetuities payments timings factors values presentations compute.

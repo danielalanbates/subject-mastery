@@ -34,6 +34,8 @@ Students should also preregister tapping experiments design wise. Hypotheses bef
 
 Students should also collaborate with neuroscientists on beat studies. Imaging partnerships expand evidence types. Rhythm science is interdisciplinary now.
 
+Students should also publish tapping datasets open access fully. Shared corpora accelerate model testing.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

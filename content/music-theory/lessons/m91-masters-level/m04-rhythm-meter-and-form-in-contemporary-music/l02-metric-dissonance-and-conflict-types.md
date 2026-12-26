@@ -34,6 +34,8 @@ Students should also test dissonance labels by conducting layers. Gestural clari
 
 Students should also analyze Stravinsky metric conflicts historically. Rite passages exemplify displacement vividly. Modernist repertory tests Krebs categories.
 
+Students should also publish layer diagrams with recordings linked. Evidence transparency strengthens claims.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

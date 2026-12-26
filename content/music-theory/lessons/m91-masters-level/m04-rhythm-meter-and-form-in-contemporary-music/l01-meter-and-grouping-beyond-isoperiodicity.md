@@ -34,6 +34,8 @@ Students should also teach additive meter through folk dance participation. Embo
 
 Students should also compare Western and Balkan conducting patterns. Gesture vocabularies encode different meter assumptions. Embodiment reveals theory culturally.
 
+Students should also archive conducting videos pattern annotated. Gesture analysis supports meter teaching.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

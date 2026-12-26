@@ -34,6 +34,8 @@ Students should also record spectral performances multispectral wise. Audio imag
 
 Students should also notate Grisey temporal stretches proportionally. Durations derive spectra mathematically. Notation encodes acoustic process.
 
+Students should also phase with recordings attentively studied. Model performances calibrate timing intuitions.
+
 ## Key ideas
 - Grisey spectral harmonics partial spectra temporal stretching durations attacks decays.
 - Reich Piano Phase phasing patterns gradual shifts alignments unison rephasing.

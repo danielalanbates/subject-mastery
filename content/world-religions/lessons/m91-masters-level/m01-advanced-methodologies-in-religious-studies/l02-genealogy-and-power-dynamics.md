@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade unmasking discipline in peer briefings. Graded discipline prevents conspiracy style genealogy here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving unmasking honesty.
+
 ## Key ideas
 - Genealogy power dynamics Foucault knowledge production institutions discipline resistance contingency unmasking method.
 - Religion category modern Western Asad private belief colonial administration tracing categories political work.

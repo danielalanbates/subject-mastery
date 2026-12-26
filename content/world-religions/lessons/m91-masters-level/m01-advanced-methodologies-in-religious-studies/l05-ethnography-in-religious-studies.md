@@ -38,6 +38,8 @@ Students should also archive presented designs with dated revisions. Versioned d
 
 Students should also grade protocol completeness in peer designs. Graded completeness prevents impressionistic fieldwork planning here.
 
+Students should also archive graded designs with dated revisions. Versioned grades show improving protocol honesty.
+
 ## Key ideas
 - Ethnography participant observation prolonged immersion insider access analytical distance balance presence instrument risk.
 - Geertz thick description Evans Pritchard classics method summary findings only reading prevention precedence.

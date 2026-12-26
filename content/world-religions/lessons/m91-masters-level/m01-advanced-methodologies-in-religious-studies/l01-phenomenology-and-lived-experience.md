@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade restraint quality in peer briefings. Graded restraint prevents reductionism in descriptive papers.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving restraint honesty.
+
 ## Key ideas
 - Phenomenology epoché bracketing lived experience sacred description before explanation method discipline.
 - Husserl intentional experience suspension external belief reality study purely practice exercise skill.

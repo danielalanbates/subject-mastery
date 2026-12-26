@@ -12,7 +12,7 @@ Counterparty risk CVA adjustments collateral agreements margin calls CSA credit 
 
 Students should also distinguish protection from insurance legally. CDS contracts follow ISDA definitions, not insurance law. Credit events include restructuring and failure to pay. Auction settlement determines recoveries.
 
-Risk managers should also monitor wrong way exposures continuously. Protection sellers correlated with reference entities fail jointly. Sovereign bank loops amplify losses. Collateral thresholds should tighten accordingly.
+Risk managers should also monitor wrong way exposures continuously. Protection sellers correlated with reference entities fail jointly. Sovereign bank loops amplify losses. Collateral thresholds should tighten
 
 Traders should also hedge basis between CDS and bonds. Cash bond spreads diverge during stress. Funding and liquidity drive basis trades. Hedge reports should separate credit and liquidity factors.
 
@@ -20,7 +20,8 @@ For practice, students should value CDS protection premium legs hazard survival 
 
 Students should also study exposures through potential futures wrong ways sovereign correlations thresholds. Students should evaluate auctions settlements restructurings failures determinations. Basis trades bonds fundings liquidities stresses. Graduate credit risk quants should use hazard CVA frameworks CDS. Risk lessons students should practice spread calibrations exposure profiles.
 
-Students should also examine behavioral corporate finance next module following themes following sequence following behavioral corporate finance following. Students should assess insurance distinctions definitions events. Joint failures loops sovereign banks. Graduate derivatives specialists should master credit protection. CDS thus defaults protections counterparties students transfer.
+Students should also examine behavioral corporate finance next module following themes following sequence following behavioral corporate finance following. Students should assess insurance distinctions definitions events. Joint failures loops sovereign banks. Graduate derivatives specialists should master credit protection. CDS thus defaults protections counterparties students transfer. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Protection premiums default losses reference entities CDS legs spreads upfronts accrueds valuations.

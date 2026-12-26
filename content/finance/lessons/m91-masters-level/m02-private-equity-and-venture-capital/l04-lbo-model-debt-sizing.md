@@ -22,6 +22,8 @@ Students should also study sensitivities through entries exits multiples rates g
 
 Students should also examine private equity exit strategies next lesson following themes following sequence following private equity venture capital following. Students should benchmark comparables markets flex provisions syndications. Cash EBITDA adjustments capacities. Graduate leveraged financiers should master debt sizing. Model thus sustainable leverage returns students calibrate.
 
+Students should also reconcile model interest with commitment schedules. Fees, floors, and spreads affect cash service. Small mismatches compound across debt tranches.
+
 ## Key ideas
 - EBITDA multiples leverage ratios interest coverage DSCR principal debt capacity sizing tranches.
 - Three statement projections income balances cash flows articulations interest revolver circular debt schedules.

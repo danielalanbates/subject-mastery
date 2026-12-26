@@ -22,6 +22,10 @@ Students should also study returns through IRR MOIC DPI TVPI realized unrealized
 
 Students should also examine quantitative asset management next module following themes following sequence following quantitative asset management following. Students should assess continuations fees controls valuations trusts. Buyer universes premiums synergies. Graduate exit specialists should master realizations. Strategies thus sponsor investments harvested students time sell.
 
+Students should also prepare management for buyer diligence early. Forecasts, pipelines, and customer concentration questions recur. Consistent answers build confidence and price.
+
+Sponsors should also coordinate tax structuring before signing. Hold periods, jurisdictions, and entity forms affect proceeds. Early planning preserves value that late fixes cannot.
+
 ## Key ideas
 - Trade sales strategic synergies IPOs listings secondaries sponsor sales continuation GP led exit routes.
 - Dual track processes auctions carve outs spin offs timing windows fund lives hold periods.

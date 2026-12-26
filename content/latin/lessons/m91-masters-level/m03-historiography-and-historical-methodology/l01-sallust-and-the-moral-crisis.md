@@ -28,6 +28,8 @@ Students should also compare Sallust speeches Cicero Catilinarians directly. Riv
 
 Students should also study Sallust Africa digression Jugurtha geography. Ethnographic pauses interrupt narrative moral arguments.
 
+Students should also trace metus hostilis removal after Carthage destruction. External fear cohesion internal Rome changes.
+
 ## Key ideas
 - Sallust Catiline Jugurtha histories brevitas archaism sententiae moral decline.
 - Virtus avaritia luxuria metus hostilis fear decline republic moral crisis causality.

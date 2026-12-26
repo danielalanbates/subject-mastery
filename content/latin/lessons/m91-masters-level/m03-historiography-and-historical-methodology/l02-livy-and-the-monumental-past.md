@@ -28,6 +28,8 @@ Students should also trace Livy exempla later school textbooks European. Moral m
 
 Students should also map Livy books decades losses periochae summaries. Epitomes preserve outlines missing narrative books.
 
+Students should also read Horatius Cocles exemplum Livy heroism. Bridge defense dramatizes pietas courage civic.
+
 ## Key ideas
 - Livy Ab Urbe Condita foundation legends Romulus kings republic decades books.
 - Exempla virtutes Lucretia Horatii Brutus deeds moral pedagogical models readers.

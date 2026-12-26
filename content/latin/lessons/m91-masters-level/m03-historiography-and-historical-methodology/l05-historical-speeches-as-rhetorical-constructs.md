@@ -28,6 +28,8 @@ Students should also stage paired speeches classroom debate format. Students ena
 
 Students should also compare Thucydides Melian dialogue speakers. Spartan Athenian antitheses stage power arguments starkly.
 
+Students should also examine Pericles funeral oration ideology Athens. Self praise constructs civic myth Thucydidean.
+
 ## Key ideas
 - Thucydides methodological speeches sentiments occasions speakers announced principles.
 - Sallust Catiline senate deliberations Livy exempla speeches pedagogical models invented.

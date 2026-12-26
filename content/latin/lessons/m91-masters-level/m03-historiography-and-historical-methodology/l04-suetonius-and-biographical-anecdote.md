@@ -28,6 +28,8 @@ Students should also evaluate gossip chains transmission Suetonius sources. Rumo
 
 Students should also catalog omens portents Caesars lives deaths. Supernatural signs frame biographical moral judgments.
 
+Students should also assess Domitian rubrics tyranny characterizations. Final Caesar exemplifies rubric cruelty patterns.
+
 ## Key ideas
 - Suetonius Twelve Caesars rubrics species characterizations virtues vices categories.
 - Anecdotes gossip rumors imperial chamber secretaries sources reliability evaluations.

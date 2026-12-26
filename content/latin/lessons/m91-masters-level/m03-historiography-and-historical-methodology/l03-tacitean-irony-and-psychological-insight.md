@@ -28,6 +28,8 @@ Students should also annotate Tacitean sententiae collections thematic wise. Max
 
 Students should also construe Agricola syntax literally before paraphrase. Clause omissions Tacitean irony encode grammatically.
 
+Students should also track Sejanus rise fall Annals narrative. Favorite court psychology illustrates power corruption.
+
 ## Key ideas
 - Tacitus Annals Tiberius Histories civil wars four emperors brevitas sententiae.
 - Irony insinuation psychological insight character dramatization senatorial courts hypocrisy.

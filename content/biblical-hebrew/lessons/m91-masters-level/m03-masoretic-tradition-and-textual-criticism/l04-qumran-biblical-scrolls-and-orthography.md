@@ -36,6 +36,8 @@ Students should also collate spelling variants by scribal hand within one scroll
 
 Students should also study paleo-Hebrew scrolls among the Qumran finds. Archaic script copies teach reverence formats for sacred texts.
 
+Students should also profile the orthography of the Community Rule scroll. Sectarian rule texts display school spelling at its most systematic.
+
 ## Key ideas
 - Qumran scrolls millennium older codices orthography plene defective spelling pronunciation evidence.
 - Great Isaiah scroll closeness Masoretic text orthographic minor variants collation classification conservative.

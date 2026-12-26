@@ -38,6 +38,8 @@ Students should also draft a minority report for every passage they edit. Minori
 
 Students should also compare their eclectic choices with a published edition's. Divergences become the most instructive seminar material available.
 
+Students should also study how printed apparatuses abbreviate witness evidence. Abbreviation literacy is required before any apparatus can be used well.
+
 ## Key ideas
 - Eclectic method variant by variant witnesses Masoretic Qumran versions disciplined judgment case.
 - Transcriptional probability scribal harmonization omission smoothing harder reading explains direction corruption.

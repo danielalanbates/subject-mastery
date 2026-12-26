@@ -36,6 +36,8 @@ Students should also note where Masoretic pointing preserves archaic pronunciati
 
 Students should also keep a personal pointing error log through the term. Reviewed errors convert passive recognition into active command.
 
+Students should also chant one psalm fully by accent hierarchy alone. Sung parsing fixes hierarchy in memory better than silent study.
+
 ## Key ideas
 - Tiberian Masoretes vowel points accents ninth tenth centuries reading tradition written interpretation.
 - Seven vowel system reduced vowels stress syllable closure patterns pointing rules automaticity.

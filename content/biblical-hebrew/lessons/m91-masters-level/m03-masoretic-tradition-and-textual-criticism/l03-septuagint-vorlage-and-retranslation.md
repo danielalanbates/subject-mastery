@@ -36,6 +36,8 @@ Students should also test retroversions against Qumran Hebrew where available. D
 
 Students should also track one disputed reading through Greek manuscripts and daughter versions. Layered transmission histories prevent simplistic appeals to the Septuagint.
 
+Students should also keep a retroversion confidence scale in their notes. Graded confidence prevents weak cases from masquerading as firm evidence.
+
 ## Key ideas
 - Septuagint Vorlage Greek translation Hebrew parent differing Masoretic consonants retranslation recovery.
 - Retroversion principles misunderstandings definite consonants free renderings concealment calibration cases clear.

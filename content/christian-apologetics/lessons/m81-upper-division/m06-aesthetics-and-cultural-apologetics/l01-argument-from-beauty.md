@@ -34,7 +34,7 @@ Students should read Aquinas beauty definitions pulchrum integritas consonantia 
  Forms radiate claritas pulchrum readings students Thomistic beauties understand.
 
 Students should compare Aquinas Kant beauty objectivity subjectivity standards judgments philosophies. Comparative aesthetics essays harmonies pleasures taste universalities. Argument beauty advanced level is comparative aesthetics essays. Objectivities claimed Aquinas. Subjectivities Kantian judgments universal.
-
+ indeed.
 
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.

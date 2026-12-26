@@ -32,7 +32,7 @@ Students should read Aristotle Rhetoric ethos pathos logos books primary seminar
  Appeals analyzed speeches students Aristotle rhetorical proofs apply seminars.
 
 Students should compare Aristotle Plato sophistry rhetoric truths manipulations pedagogies dialogues. Plato Gorgias Phaedrus rhetoric philosophies Aristotle arts. Ethics persuasion advanced level is comparative rhetoric essays ancient. Sophists corrupt rhetoric Plato charges. Aristotle disciplines art proofs.
-
+ Proofs disciplined art students Aristotle rhetoric essays evaluate historically.
 
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.

@@ -32,7 +32,7 @@ Students should read Smith Desiring Kingdom cultural liturgies chapters primary 
  Practically inhabit visions students Smith mall liturgies analyze desires.
 
 Students should compare Smith liturgical anthropology secular rivals practices loves kingdoms formations. Comparative liturgy essays malls churches screens ultimates. Secular desires advanced level is comparative liturgy essays. Practices form rivals. Loves aim kingdoms.
-
+ Rival formations practices students loves kingdoms aim comparative essays trace.
 
 ## Key ideas
 - Smith cultural liturgies homo liturgicus practices loves kingdoms malls stadiums screens rival formations anthropology.

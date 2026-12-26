@@ -26,7 +26,7 @@ Pesharim commentaries students analyze Habakkuk pesher Teacher Wicked Priest his
  Sectarian dualisms war hymns pesharim contexts scrolls students classify provenances carefully.
 
 Damascus Document sectarian rules students read covenant penal codes purity sabbath community laws. Damascus Document admonition laws fragments Zadokite traditions. Students should compare Community Rule Damascus codes sectarian laws. Scrolls Hebrew advanced level is sectarian legal documents. Covenants bind sectaries. Laws govern purity.
-
+ Sectarian codes compared canonical laws show community identities laws themselves encode.
 
 ## Key ideas
 - Qumran cave scrolls jars fragments biblical books sectarian rules hymns parchment witnesses preserve.

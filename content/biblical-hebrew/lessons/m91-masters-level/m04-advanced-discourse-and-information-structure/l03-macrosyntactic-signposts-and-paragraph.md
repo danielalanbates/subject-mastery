@@ -40,6 +40,8 @@ Students should also study paragraphing in Judges episode transitions. Rescuers 
 
 Students should also examine heading formulas in wisdom discourses. Headed collections segment instruction units clearly.
 
+Students should also contrast episode boundaries in narrative with list boundaries in law. Narrative scenes and legal cases segment differently.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

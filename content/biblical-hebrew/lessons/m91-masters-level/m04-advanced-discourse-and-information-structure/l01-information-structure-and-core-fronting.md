@@ -38,6 +38,8 @@ Students should also annotate one fronted clause per page in reading journals. J
 
 Students should also study right dislocation afterthoughts in spoken style passages. Afterthoughts repair tracking when speakers anticipate confusion.
 
+Students should also keep a fronting diary during extensive reading. Dated entries convert impressions into testable frequency claims.
+
 ## Key ideas
 - Information structure given new focal Biblical Hebrew word order discourse signals fronting.
 - Wayyiqtol default narrative pattern deviations explanation clause initial elements marking method.

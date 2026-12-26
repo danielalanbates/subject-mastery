@@ -40,6 +40,8 @@ Students should also examine participant tracking in courtroom narratives. Litig
 
 Students should also drill pronoun antecedent resolution timed exercises. Speed drills consolidate tracking instincts for examinations.
 
+Students should also revisit ambiguous references after reading whole stories. Whole story knowledge often resolves local tracking puzzles.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

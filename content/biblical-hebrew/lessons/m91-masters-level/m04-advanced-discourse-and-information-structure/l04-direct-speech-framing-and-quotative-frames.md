@@ -40,6 +40,8 @@ Students should also analyze sarcastic speech frames in prophetic taunts. Taunt 
 
 Students should also trace quotation frames around embedded prayers. Prayer frames segment petition units within narratives.
 
+Students should also collect frames with cosmic or heavenly audiences. Grand addressees elevate quoted speech stakes prophetically.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

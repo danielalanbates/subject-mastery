@@ -40,6 +40,8 @@ Students should also diagram blessing and curse lists for balance. Covenant sanc
 
 Students should also test inclusio claims by exact phrase matching. Exact repetition earns bracket arguments; loose resemblance does not.
 
+Students should also plot colon lengths graphically for one oracle. Visual spikes and dips reveal climactic design immediately.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

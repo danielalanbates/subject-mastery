@@ -24,6 +24,8 @@ Students should also address Rites Controversy consequences deeply. Ancestor ven
 
 Students should also study Korean and Vietnamese missions comparatively. Northeast and Southeast circuits differed structurally. Regional methods varied by context. Global Jesuit history is plural.
 
+Students should also study Jesuit print shops in Asia comparatively. Typography and images circulated doctrines efficiently across ports. Mission presses were communication infrastructures fundamentally.
+
 ## Key ideas
 - Ricci Matteo Confucian accommodation literati maps Kunyu Wanguo clocks instruments gifts.
 - Nanban screens Kirishitan Japan Goa Malacca Macao hubs Indian Christian architectures.

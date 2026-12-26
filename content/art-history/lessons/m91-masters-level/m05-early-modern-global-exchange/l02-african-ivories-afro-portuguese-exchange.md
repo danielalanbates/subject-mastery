@@ -24,6 +24,8 @@ Students should also study Kongo royal arts and diplomacy. Manuscripts and regal
 
 Students should also address museum holdings from slave trade forts. Provenance research must include coercive contexts. Returns debates extend Atlantic. Justice frames display.
 
+Students should also trace ivory carvers guilds and apprenticeships. Workshop organization shaped stylistic transmission across generations. Maker biographies restore human agency to coastal objects.
+
 ## Key ideas
 - Sapi saltcellars Sierra Leone ivories Portuguese ships horses motifs coastal commissions.
 - Benin ivory plaques queen mothers Edo brass lost wax court castings.

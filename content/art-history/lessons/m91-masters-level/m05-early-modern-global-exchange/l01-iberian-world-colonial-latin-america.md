@@ -24,6 +24,8 @@ Students should also study Jesuit universities and printing. Colonial cities pro
 
 Students should also address slavery in mining and plantations. African labor powered silver and sugar economies. Colonial art histories must include enslavement. Materials rested on violence.
 
+Students should also compare viceregal capitals architecturally. Urban plans encoded imperial hierarchies visibly across continents. Grid cities expressed sovereignty spatially in stone and plaza.
+
 ## Key ideas
 - Viceroyalties New Spain Peru Lima Mexico administrations missions reductions frontiers.
 - Cuzco School baroque churches angelic arquebusiers syncretic Virgins saints iconographies.

@@ -24,6 +24,8 @@ Students should also study photography studios in Cairo. Local portraitists serv
 
 Students should also address museum labels for Orientalist paintings. Wall texts should contextualize fantasies responsibly. Rehanging debates continue institutionally. Critical framing educates publics.
 
+Students should also examine Orientalist paintings provenance histories. Dealer records reveal market construction of fantasy tastes. Reception histories expose collecting ideologies clearly.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

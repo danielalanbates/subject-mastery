@@ -1,0 +1,28 @@
+# Compensating Wage Differentials
+
+Compensating wage differentials theory predicts wages adjust to job attributes so total compensation equalizes across jobs for comparable workers. Rosen's hedonic wage model formalizes equilibrium wage functions over job characteristics including risk, hours, and amenities. Workers sort into jobs according to tastes for attributes, generating sorting patterns beyond average premiums. Dangerous jobs pay more when workers must be induced to accept mortality risks. Pleasant jobs accept wage discounts when applicants queue for desirable attributes. Students should estimate hedonic wage functions while addressing sorting and omitted attributes carefully.
+
+Fatality risk premiums dominate empirical attention through value of statistical life calculations. Wage-risk regressions estimate premiums per unit fatality probability multiplying by workforce scale into life values. Industry and occupation risk measures from administrative records improve precision over survey reports. Selection into risky jobs by risk-tolerant workers biases premiums downward if unaddressed. Unionized and regulated sectors complicate premium identification through administered wages. Students should report life value estimates with sensitivity to risk measurement choices.
+
+Nonfatal risks, illness exposures, and ergonomic hazards add health dimensions beyond mortality. Shift premiums compensate schedule disamenities including nights and weekends. Job security, autonomy, and supervisory intensity command measurable differentials in matched employer-employee data. Monopsony power suppresses compensating adjustment when workers lack outside options. Search frictions generate wage dispersion for observationally similar workers in identical jobs. Students should distinguish hedonic equilibrium predictions from frictional wage realities empirically.
+
+Amenity measurement advanced through job advertisement text and worker satisfaction surveys. Text analysis of vacancies quantifies flexibility, remote options, and benefit attributes at scale. Revealed preference studies estimate willingness to pay for schedule flexibility in experimental job choice designs. Gender differences in amenity valuation partly explain occupational sorting patterns. Students should connect stated valuations with market premium evidence cautiously. Experimental and market evidence together triangulate attribute values better than either alone.
+
+Minimum wages and mandated benefits truncate compensating adjustment at regulatory floors. Benefit mandates shift compensation composition toward insurance and leave provisions. Incidence analysis traces who ultimately bears mandated cost burdens between wages and employment. Safety regulation reduces required risk premiums by lowering underlying hazards directly. Students should model regulation as shifting hedonic functions rather than simple wage additions. Policy evaluation improves when attributes enter welfare calculations explicitly.
+
+For practice, students should estimate hedonic wage regressions including fatality risk and shift indicators. They should compare ordinary least squares premiums with fixed effects estimates controlling worker heterogeneity. They should then convert fatality premiums into implied life values with confidence intervals. Discussion should address sorting bias and risk measurement error directions. That exercise reproduces classic compensating differentials research critically.
+
+Students should also study compensating differentials for remote work arrangements emerging after recent technology shifts. Commuting cost savings and schedule flexibility command measurable wage discounts in vacancy data. Employer monitoring technologies alter autonomy amenities in remote supervision. Hybrid arrangements split attribute bundles unevenly across occupations. Students should track how attribute definitions evolve with technology in hedonic models. Static attribute lists age quickly in rapidly changing labor markets.
+
+Students should also study equalizing differences in total compensation including employer benefit costs during compensation analysis. Health insurance and retirement contributions form large compensation shares varying by job. Benefit valuation differences distort cash wage comparisons across sectors systematically. Students should construct total compensation measures before estimating attribute premiums. Mandated benefit incidence reappears here through compensation composition choices.
+ Mandate incidence reappears through compensation composition in benefit cost analysis.
+
+Students should also analyze compensating differentials through stated-preference choice experiments during survey design exercises. Job choice conjoint experiments estimate willingness to pay for flexibility, security, and mission attributes cleanly. Hypothetical bias threatens stated valuations when stakes are absent. Incentive-compatible designs linking choices to real applications improve credibility. Combining experimental valuations with market premiums triangulates attribute prices.
+
+
+## Key ideas
+- Hedonic wage theory equalizes total compensation across job attributes through sorting by worker tastes and firm offers.
+- Fatality risk premiums convert into value of statistical life estimates sensitive to risk measurement and selection corrections.
+- Shift work, security, autonomy, and other amenities command differentials measurable in matched employer-employee data.
+- Search frictions and monopsony suppress compensating adjustment, generating dispersion beyond hedonic equilibrium predictions.
+- Regulation, mandated benefits, and remote work reshape attribute bundles that hedonic wage functions must continually remeasure.

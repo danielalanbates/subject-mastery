@@ -1,0 +1,28 @@
+# Discrimination in Labor Markets
+
+Discrimination in labor markets manifests when equally productive workers receive systematically different wages, hiring rates, or promotions by group membership. Becker's taste-based model attributes discrimination to employer prejudice costing discriminators profit. Statistical discrimination arises when employers use group averages under imperfect productivity information rationally. Occupational crowding models channel groups into restricted job sets depressing wages there. Monopsony and search frictions sustain discriminatory gaps that competition alone would erode. Students should specify which mechanism their evidence can distinguish before claiming discrimination type.
+
+Audit and correspondence studies provide direct evidence through randomized applications varying group signals. Bertrand and Mullainathan documented callback gaps by race-signaling names in field experiments. In-person audit studies measure hiring, wage offers, and treatment at application stages. Resume randomization isolates employer responses from productivity differences by construction. Ethical and external validity debates accompany deception-based field methods. Students should report audit results as discrimination at tested margins rather than economy-wide totals.
+
+Wage decompositions separate explained composition differences from unexplained residuals conventionally labeled discrimination. Oaxaca-Blinder decompositions allocate gaps between endowment differences and coefficient differences. Quantile decompositions trace gaps across wage distributions revealing glass ceilings or sticky floors. Unexplained residuals absorb omitted productivity variables, so decomposition labels require caution. Employer-employee matched data with firm fixed effects isolate within-firm pay gaps more credibly. Students should discuss omitted variable threats explicitly in decomposition exercises.
+
+Statistical discrimination dynamics generate self-fulfilling equilibria when beliefs affect investment incentives. Lower expected returns to schooling for discriminated groups reduce human capital investment rationally. Resulting productivity gaps then confirm initial employer beliefs. Multiple equilibria literature shows identical fundamentals sustaining unequal outcomes. Policy interventions breaking belief-investment loops include information provision and role model exposure. Students should model feedback dynamics rather than static gaps alone.
+
+Legal frameworks prohibit disparate treatment and disparate impact through civil rights statutes. Enforcement agencies and litigation shape employer compliance incentives measurably. Affirmative action policies target representation with contested efficiency and fairness consequences. Pay transparency laws reduce unexplained gaps in several natural experiments. Contracting set-asides and diversity reporting create institutional compliance channels. Students should evaluate legal instruments by measured outcome changes rather than intentions alone.
+
+For practice, students should design a correspondence audit varying one group signal on fictitious applications. They should pre-specify sample sizes, occupations, and callback definitions before fielding. They should then power the study for plausible effect sizes and address ethics review requirements. Discussion should cover detection risks and firm burden justifications. Designing the study teaches identification logic audit studies exploit.
+
+Students should also study algorithmic discrimination in automated hiring and screening systems during advanced reading. Training data encode historical biases that algorithms may amplify at scale. Adverse impact testing requirements expand legal exposure for automated decision tools. Explainability demands conflict with proprietary model opacity in enforcement contexts. Students should audit algorithmic tools by outcome parity across groups routinely. New discrimination margins emerge with each automation wave.
+
+Students should also examine customer and coworker discrimination channels beyond employer tastes during advanced study. Customer prejudice sustains occupational segregation even when employers internalize no personal distaste. Coworker preferences affect team assignment and promotion dynamics measurably. Market structure mediates which discrimination sources survive competitive pressure. Students should identify the discriminating agent in every market outcome study.
+ Market outcome studies should identify the discriminating agent explicitly before assigning mechanisms.
+
+Students should also study promotion and assignment discrimination inside firms during personnel economics exercises. Performance ratings and manager discretion create gaps beyond initial hiring barriers. Blind evaluation procedures in auditions and grading changed outcomes measurably in documented cases. Students should audit internal labor market transitions by group routinely. Career progression gaps compound initial hiring differences substantially over lifetimes.
+
+
+## Key ideas
+- Taste-based, statistical, crowding, and monopsony mechanisms sustain labor market discrimination through distinct equilibrium logics.
+- Correspondence audits randomize group signals identifying employer discrimination at application margins by construction.
+- Wage decompositions allocate gaps between composition and coefficients, with matched employer data isolating within-firm differences.
+- Statistical discrimination beliefs feed investment incentives creating self-confirming multiple equilibria across groups.
+- Legal prohibitions, transparency mandates, and algorithmic audits reshape discrimination margins requiring continuous empirical monitoring.

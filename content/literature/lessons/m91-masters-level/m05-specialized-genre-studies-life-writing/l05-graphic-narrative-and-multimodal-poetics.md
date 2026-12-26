@@ -30,6 +30,8 @@ Artists should also vary panel sizes purposefully. Uniform grids flatten rhythm 
 
 Students should also review color palettes across chapters. Recurring hues carry thematic tracking. Palette discipline supports long narratives.
 
+Students should also test black and white thumbnails for clarity. Value structure should survive without color.
+
 ## Key ideas
 - Eisner sequential art panels tiers gutters McCloud closure Understanding Comics inference.
 - Groensteen arthrology spatio topical systems panel networks relations classifications.

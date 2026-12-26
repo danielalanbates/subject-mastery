@@ -30,6 +30,8 @@ Critics should also distinguish estrangement from mere novelty. Strange settings
 
 Students should also read early SF magazines quantitatively. Publication patterns reveal genre cycles clearly. Bibliographic data grounds literary histories.
 
+Students should also examine covers as SF arguments. Cover art promised futures commercially. Visual rhetoric framed reading expectations.
+
 ## Key ideas
 - Suvin cognitive estrangement novum validation cognition science fiction poetics definition.
 - Pulp magazines fan letters fanzines media franchising genre history editors markets.

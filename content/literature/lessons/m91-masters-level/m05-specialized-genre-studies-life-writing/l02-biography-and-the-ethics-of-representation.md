@@ -28,6 +28,8 @@ Students should also include subjects self representations critically. Diaries a
 
 Students should also interview surviving associates carefully. Oral evidence supplements archives valuably. Consent protocols govern interviews.
 
+Students should also preserve interview recordings with transcripts. Future biographers will need those traces.
+
 ## Key ideas
 - Hermione Lee biographical freedoms subjects selves archives interviews letters diaries evidence.
 - Biography memoir autobiography ghostwriting distinctions public private proportionality disclosure.

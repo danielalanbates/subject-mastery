@@ -40,6 +40,8 @@ Students should also study late court vocabulary in Esther. Palace terminology d
 
 Students should also log analytic constructions by book. Book logs reveal uneven late development across the corpus.
 
+Students should also present late profiles in seminar rotation. Spoken defense sharpens dating judgment quickly.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

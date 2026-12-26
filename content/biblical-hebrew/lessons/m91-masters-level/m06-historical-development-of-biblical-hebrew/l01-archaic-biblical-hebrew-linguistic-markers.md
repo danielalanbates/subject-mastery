@@ -40,6 +40,8 @@ Students should also study archaic divine warrior imagery linguistically. Old ep
 
 Students should also log uncertainty grades beside every marker claimed. Graded logs keep dating arguments honest publicly.
 
+Students should also present marker dossiers in seminar rotation. Spoken grading sharpens diagnostic judgment quickly.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

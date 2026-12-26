@@ -40,6 +40,8 @@ Students should also study absolute dating imports from archaeology. Imported an
 
 Students should also log feature counts with denominators stated. Stated denominators make frequency claims replicable.
 
+Students should also present dating ranges in seminar rotation. Spoken probability defense sharpens methodological judgment quickly.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

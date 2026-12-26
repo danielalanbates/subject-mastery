@@ -40,6 +40,8 @@ Students should also study scribal section dividers in scrolls. Vacats and spaci
 
 Students should also log correction hands distinct from main scribes. Second hands reveal review stages in copying.
 
+Students should also present intervention dossiers in seminar rotation. Spoken motive defense sharpens editorial judgment quickly.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

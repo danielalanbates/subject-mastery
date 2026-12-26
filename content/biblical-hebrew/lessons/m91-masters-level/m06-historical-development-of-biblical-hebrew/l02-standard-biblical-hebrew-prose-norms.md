@@ -40,6 +40,8 @@ Students should also study standard openings in legal collections. Normative ope
 
 Students should also log deviation examples found in extensive reading. Logged deviations build diachronic instincts gradually.
 
+Students should also present deviation catalogues in seminar rotation. Spoken classification sharpens diachronic judgment quickly.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

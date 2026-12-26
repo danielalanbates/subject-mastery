@@ -24,6 +24,8 @@ Students should also maintain program notes and public writing samples. Communit
 
 Students should also seek mentorship across career stages continuously. Advisors beyond graduate school guide choices. Networks sustain transitions professionally. Mentorship is infrastructure.
 
+Students should also rehearse conference papers timed strictly. Timing discipline respects audiences sessions. Practice prevents rushed endings.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

@@ -24,6 +24,8 @@ Students should also address inclusive pedagogy and accessibility. Notation soft
 
 Students should also mentor teaching assistants into theory pedagogy. Graduate teaching is professional formation. Feedback and observation improve instruction. Mentorship sustains programs.
 
+Students should also observe experienced theory teachers periodically. Peer observation accelerates pedagogical growth. Visiting classes expands repertoire teaching.
+
 ## Key ideas
 - Curriculum sequencing scaffolding spiraling outcomes learning maps gaps prevention.
 - Backward design Wiggins Grant desired results evidences performances understandings.

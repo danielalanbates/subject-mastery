@@ -24,6 +24,8 @@ Students should also publish corpora open access with licenses clear. Reuse acce
 
 Students should also address copyright in encoded scores. Modern editions restrict redistribution legally. Public domain corpora avoid barriers. Rights planning belongs projects.
 
+Students should also version corpora releases with changelogs. Users need know encoding changes affecting analyses. Releases support reproducibility scholars.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

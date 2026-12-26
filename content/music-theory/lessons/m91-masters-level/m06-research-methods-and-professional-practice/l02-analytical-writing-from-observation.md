@@ -24,6 +24,8 @@ Students should also read drafts aloud for musical rhythm. Sentences mirror phra
 
 Students should also maintain analytical journals dated entries. Listening diaries accumulate observations usefully. Future projects mine past notes. Journals become manuscripts seeds.
 
+Students should also draft abstracts before full manuscripts. Compression clarifies arguments early stages. Abstracts become proposals seeds.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

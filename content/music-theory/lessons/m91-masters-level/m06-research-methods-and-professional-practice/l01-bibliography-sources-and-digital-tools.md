@@ -24,6 +24,8 @@ Students should also learn archival finding aids decoding. Request slips and box
 
 Students should also negotiate interlibrary loan timelines early. Rare scores travel slowly through systems. Planning prevents semester crises. Logistics belongs scholarship.
 
+Students should also save database alerts for new publications. Current awareness prevents literature gaps forming. Alerts are bibliographic maintenance.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

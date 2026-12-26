@@ -30,6 +30,12 @@ Students should also keep a variational derivations log for this module. Entries
 
 Students should then re-read Hamilton principle exposition passage in seminar. Slow reading exposes stationarity reasoning summaries flatten. Discussion debates endpoint assumptions directly. Primary variational texts correct equation memorization here.
 
+Students should also log variational derivations from assigned readings. Logged derivations become seminar audit material.
+
+Students should also present Hamilton briefings in seminar rotation. Spoken derivation defense sharpens endpoint claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving derivation judgment.
+
 ## Key ideas
 - Hamilton principle action stationary true motions making intervals time over analytical dynamics energy functionals equations deriving.
 - Action integral kinetic minus potential time integrated particle equations stationarity fixed endpoints deriving concretely power variational showing.

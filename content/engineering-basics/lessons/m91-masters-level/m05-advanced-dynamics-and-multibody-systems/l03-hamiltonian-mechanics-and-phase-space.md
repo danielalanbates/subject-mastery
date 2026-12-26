@@ -30,6 +30,12 @@ Students should also keep a Hamiltonian derivations log for this module. Entries
 
 Students should then re-read Hamilton original exposition passage in seminar. Slow reading exposes canonical reasoning summaries flatten. Discussion debates notation modernity directly. Primary Hamiltonian texts correct equation habits here.
 
+Students should also log Hamiltonian derivations from assigned readings. Logged derivations become seminar bracket material.
+
+Students should also present phase portrait briefings in seminar rotation. Spoken stability defense sharpens claims confidence.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving stability judgment.
+
 ## Key ideas
 - Hamiltonian mechanics phase space canonical coordinates reformulating dynamics symplectic structure preserving flows exactly equations generating.
 - Legendre transform momenta conjugate coordinates independent variables swapping roles pendulum Lagrangian Hamiltonian transforming explicitly structure canonical showing.

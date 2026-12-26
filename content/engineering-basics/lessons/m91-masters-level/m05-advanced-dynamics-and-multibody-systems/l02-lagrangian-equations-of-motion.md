@@ -30,6 +30,12 @@ Students should also keep a Lagrangian derivations log for this module. Entries 
 
 Students should then re-read Lagrange original exposition passage in seminar. Slow reading exposes analytical mechanics reasoning summaries flatten. Discussion debates notation adequacy directly. Primary analytical dynamics corrects formula habits here.
 
+Students should also log Lagrangian derivations from assigned readings. Logged derivations become seminar audit material.
+
+Students should also present Lagrangian briefings in seminar rotation. Spoken coordinate defense sharpens singularity claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving coordinate judgment.
+
 ## Key ideas
 - Lagrangian equations generalized coordinates dynamics kinetic potential energies through mass matrices force vectors systematically emerging functions energy.
 - Derivation Euler Lagrange L defining kinetic minus potential pendulum equations deriving angular Cartesian coordinates both advantages comparison showing coordinates.

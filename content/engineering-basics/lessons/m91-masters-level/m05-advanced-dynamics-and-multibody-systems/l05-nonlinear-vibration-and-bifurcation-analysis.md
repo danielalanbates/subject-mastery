@@ -30,6 +30,12 @@ Students should also keep a bifurcation cases log for this module. Entries shoul
 
 Students should then re-read Nayfeh passage in seminar. Slow reading exposes nonlinear reasoning summaries flatten. Discussion debates perturbation orders directly. Primary nonlinear vibration texts correct linear habits here.
 
+Students should also log bifurcation cases from assigned readings. Logged cases become seminar branch material.
+
+Students should also present bifurcation briefings in seminar rotation. Spoken stability defense sharpens operating limit claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving branch judgment.
+
 ## Key ideas
 - Nonlinear vibration amplitude dependent stiffness damping oscillations bifurcation equilibria parameters varying vanishing emerging tracking analysis.
 - Duffing oscillator cubic stiffness hardening softening frequencies amplitude dependent backbone curves plotting signs both relationships amplitude frequency revealing.

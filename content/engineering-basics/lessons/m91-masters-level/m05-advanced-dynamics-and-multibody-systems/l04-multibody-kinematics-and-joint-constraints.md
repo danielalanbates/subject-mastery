@@ -30,6 +30,12 @@ Students should also keep a multibody models log for this module. Entries should
 
 Students should then re-read Shabana passage in seminar. Slow reading exposes multibody reasoning summaries flatten. Discussion debates formulation choices directly. Primary multibody texts correct diagram habits here.
 
+Students should also log multibody models from assigned readings. Logged models become seminar mobility material.
+
+Students should also present kinematics briefings in seminar rotation. Spoken chain defense sharpens constraint claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving constraint judgment.
+
 ## Key ideas
 - Multibody kinematics rigid bodies interconnected joints mechanical constraint equations joint types freedoms relative eliminating modeling mechanism errors prevention constraints first.
 - Position orientation rigid body parameterization translation rotation matrices pose systems describing completely chains kinematic open loop through computing poses.

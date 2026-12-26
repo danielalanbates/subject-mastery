@@ -24,6 +24,8 @@ Students should also study deponent passive morphology Latin peculiarities. Midd
 
 Students should also connect supine stems infinitives Latin participles. Perfect passive participles derive supine stems directly. Principal parts predict derived forms productively. Systems reward memorization.
 
+Students should also drill principal parts generation paradigms systematic. Stem mastery accelerates Latin reading fluency.
+
 ## Key ideas
 - Latin conjugations thematic athematic stems Indo European verb classes evolutions.
 - Principal parts perfect supine participial stems systems paradigm architecture generation.

@@ -24,6 +24,8 @@ Students should also study Etruscan neighboring non Italic influences. Italic di
 
 Students should also connect Italic precursors modern Romance dialectology. Italian regional varieties descend Latin diversely. Ancient dialect geography informs modern patterns. Continuity and divergence both operate.
 
+Students should also transliterate Oscan alphabets direction wise exercises. Script inventories unlock Samnite inscription readings.
+
 ## Key ideas
 - Oscan Umbrian Faliscan Italic dialects Latin sister languages ancient Italy inscriptions.
 - Tabulae Iguvinae bronze ritual tablets Umbrian liturgical texts epigraphic precursors.

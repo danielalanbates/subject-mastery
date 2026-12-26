@@ -24,6 +24,8 @@ Students should also study laryngeal coloring vowel outcomes. Adjacent laryngeal
 
 Students should also connect ablaut accentual placements Indo European. Full zero grades correlate accent positions historically. Prosody conditioned vowel reductions morphologically. Systems interlock explanations.
 
+Students should also derive ablaut paradigms English Germanic cognates. Strong verbs illustrate gradation familiarly speakers.
+
 ## Key ideas
 - Ablaut grades e zero o vowel alternations root perfective patterns Indo European.
 - Latin perfects reduplications capio cepi tango tetigi root variations paradigms.

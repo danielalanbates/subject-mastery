@@ -24,6 +24,8 @@ Students should also study vocative survivals Latin address forms. Vocative case
 
 Students should also connect case syncretism typology linguistic universals. Languages merge cases patterned hierarchies often. Latin reductions fit typological tendencies. Comparison strengthens explanations.
 
+Students should also chart eight cases functions semantic tables. Role maps clarify syncretic merger patterns Latin.
+
 ## Key ideas
 - Indo European eight cases nominative accusative genitive dative ablative locative instrumental vocative.
 - Latin six cases reductions syncretic mergers dative genitive plural ablative instrumental locative.

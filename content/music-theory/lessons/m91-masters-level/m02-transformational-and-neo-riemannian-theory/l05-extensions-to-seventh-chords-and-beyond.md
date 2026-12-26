@@ -32,6 +32,8 @@ Students should also derive quartal operations from fourth stacks. Stack logic g
 
 Students should also catalog dominant seventh resolutions transformationally. Tension releases map network directions clearly.
 
+Students should also compare quartal and tertian hearings. Stack ambiguity changes analytical priorities.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

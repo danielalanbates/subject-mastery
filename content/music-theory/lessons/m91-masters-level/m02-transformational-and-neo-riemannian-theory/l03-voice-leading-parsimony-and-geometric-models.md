@@ -32,6 +32,8 @@ Students should also embed popular song chords geometrically. Current repertory 
 
 Students should also model jazz ii V I geometrically. Functional paths have measurable parsimony costs.
 
+Students should also sing orbifold paths before naming. Embodied routes precede topological vocabulary.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

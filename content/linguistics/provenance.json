@@ -1,1454 +1,1664 @@
 {
-  "lessons": {
-    "linguistics/m01-what-language-is/l01-design-features-of-language": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 121,
-      "words": 899
-    },
-    "linguistics/m01-what-language-is/l02-language-versus-speech": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 51,
-      "words": 822
-    },
-    "linguistics/m01-what-language-is/l03-descriptive-perspective": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 50,
-      "words": 884
-    },
-    "linguistics/m01-what-language-is/l04-universal-grammar-foundations": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 7,
-        "date": "2026-12-15",
-        "proposed": 7,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 12,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 25,
-      "words": 924
-    },
-    "linguistics/m02-phonetics/l01-anatomy-of-speech": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 110,
-      "words": 898
-    },
-    "linguistics/m02-phonetics/l02-articulating-consonants": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 7,
-        "date": "2026-12-15",
-        "proposed": 7,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 92,
-      "words": 955
-    },
-    "linguistics/m02-phonetics/l03-vowel-quality-and-space": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 91,
-      "words": 888
-    },
-    "linguistics/m02-phonetics/l04-international-phonetic-alphabet-outline": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 87,
-      "words": 924
-    },
-    "linguistics/m02-phonetics/l05-suprasegmentals-and-stress": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 46,
-      "words": 880
-    },
-    "linguistics/m03-phonology/l01-phonemes-and-allophones": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 107,
-      "words": 829
-    },
-    "linguistics/m03-phonology/l02-minimal-pairs-and-contrast": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 108,
-      "words": 857
-    },
-    "linguistics/m03-phonology/l03-phonological-rules": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 58,
-      "words": 858
-    },
-    "linguistics/m03-phonology/l04-syllables-and-phonotactics": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 83,
-      "words": 832
-    },
-    "linguistics/m03-phonology/l05-tone-and-intonation": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 55,
-      "words": 835
-    },
-    "linguistics/m04-morphology/l01-morphemes-and-word-parts": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 11,
-      "words": 787
-    },
-    "linguistics/m04-morphology/l02-inflectional-morphology": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 856
-    },
-    "linguistics/m04-morphology/l03-derivational-morphology": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 10,
-      "words": 803
-    },
-    "linguistics/m04-morphology/l04-morphological-processes": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 12,
-      "words": 881
-    },
-    "linguistics/m04-morphology/l05-morphological-typology": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 842
-    },
-    "linguistics/m05-syntax-i/l01-lexical-categories": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 99,
-      "words": 903
-    },
-    "linguistics/m05-syntax-i/l02-phrase-structure-rules": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 89,
-      "words": 803
-    },
-    "linguistics/m05-syntax-i/l03-constituency-tests": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 70,
-      "words": 889
-    },
-    "linguistics/m05-syntax-i/l04-visualizing-tree-diagrams": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 98,
-      "words": 838
-    },
-    "linguistics/m05-syntax-i/l05-structural-ambiguity": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-15",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 50,
-      "words": 785
-    },
-    "linguistics/m06-syntax-ii/l01-movement-and-transformations": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 153,
-      "words": 865
-    },
-    "linguistics/m06-syntax-ii/l02-agreement-and-features": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 12,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 755,
-      "words": 889
-    },
-    "linguistics/m06-syntax-ii/l03-case-and-theta-roles": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 61,
-      "words": 825
-    },
-    "linguistics/m06-syntax-ii/l04-cross-linguistic-variation": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 12,
-      "words": 852
-    },
-    "linguistics/m06-syntax-ii/l05-binding-and-anaphora": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 154,
-      "words": 1034
-    },
-    "linguistics/m07-semantics/l01-lexical-semantics": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 73,
-      "words": 769
-    },
-    "linguistics/m07-semantics/l02-principle-of-compositionality": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 88,
-      "words": 708
-    },
-    "linguistics/m07-semantics/l03-sense-and-reference": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 129,
-      "words": 939
-    },
-    "linguistics/m07-semantics/l04-truth-conditions": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 74,
-      "words": 864
-    },
-    "linguistics/m07-semantics/l05-entailment-and-presupposition": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 58,
-      "words": 799
-    },
-    "linguistics/m08-pragmatics/l01-context-and-deixis": {
-      "date": "2026-12-11",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "seconds": 88,
-      "words": 791
-    },
-    "linguistics/m08-pragmatics/l02-gricean-maxims": {
-      "date": "2026-12-11",
-      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 1,
-      "review_verdict": "pass",
-      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "seconds": 63,
-      "words": 741
-    },
-    "linguistics/m08-pragmatics/l03-implicature-and-inference": {
-      "date": "2026-12-11",
-      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 62,
-      "words": 814
-    },
-    "linguistics/m08-pragmatics/l04-speech-act-theory": {
-      "date": "2026-12-11",
-      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 68,
-      "words": 880
-    },
-    "linguistics/m08-pragmatics/l05-politeness-and-face": {
-      "date": "2026-12-11",
-      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-      ],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 53,
-      "words": 724
-    },
-    "linguistics/m09-language-acquisition/l01-first-year": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 12,
-      "words": 884
-    },
-    "linguistics/m09-language-acquisition/l02-stages-of-development": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 11,
-      "words": 885
-    },
-    "linguistics/m09-language-acquisition/l03-critical-period": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-15",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 9,
-      "words": 957
-    },
-    "linguistics/m09-language-acquisition/l04-nativist-perspectives": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 95,
-      "words": 930
-    },
-    "linguistics/m09-language-acquisition/l05-usage-based-perspectives": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 118,
-      "words": 846
-    },
-    "linguistics/m10-language-variation/l01-dialects-and-accents": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 185,
-      "words": 836
-    },
-    "linguistics/m10-language-variation/l02-sociolects-and-class": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 15,
-      "words": 856
-    },
-    "linguistics/m10-language-variation/l03-standardization-and-ideology": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 4,
-      "words": 866
-    },
-    "linguistics/m10-language-variation/l04-gender-and-interaction": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-15",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 846
-    },
-    "linguistics/m10-language-variation/l05-register-and-style": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 862
-    },
-    "linguistics/m11-language-change/l01-mechanisms-of-sound-change": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 11,
-      "words": 950
-    },
-    "linguistics/m11-language-change/l02-grammaticalization": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 10,
-      "words": 863
-    },
-    "linguistics/m11-language-change/l03-comparative-method": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 835
-    },
-    "linguistics/m11-language-change/l04-language-families": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-15",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 11,
-      "words": 812
-    },
-    "linguistics/m11-language-change/l05-contact-and-creolization": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 846
-    },
-    "linguistics/m12-capstone/l01-linguistic-fieldwork": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 852
-    },
-    "linguistics/m12-capstone/l02-language-endangerment": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-15",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 10,
-      "words": 904
-    },
-    "linguistics/m12-capstone/l03-revitalization-strategies": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-15",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 841
-    },
-    "linguistics/m12-capstone/l04-value-of-diversity": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-15",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 845
-    },
-    "linguistics/m12-capstone/l05-future-of-linguistics": {
-      "date": "2026-12-15",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-15",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 870
-    },
-    "linguistics/m81-upper-division/m01-advanced-phonological-theory/l01-distinctive-feature-theory": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 39,
-      "words": 773
-    },
-    "linguistics/m81-upper-division/m01-advanced-phonological-theory/l02-autosegmental-representation-of-tone": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 85,
-      "words": 893
-    },
-    "linguistics/m81-upper-division/m01-advanced-phonological-theory/l03-optimality-theory-constraints": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 40,
-      "words": 790
-    },
-    "linguistics/m81-upper-division/m01-advanced-phonological-theory/l04-prosodic-hierarchy-and-metrical-structure": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 30,
-      "words": 932
-    },
-    "linguistics/m81-upper-division/m01-advanced-phonological-theory/l05-phonological-opacity-and-interaction": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 31,
-      "words": 902
-    },
-    "linguistics/m81-upper-division/m02-formal-syntactic-theory/l01-minimalist-program-goals": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 33,
-      "words": 959
-    },
-    "linguistics/m81-upper-division/m02-formal-syntactic-theory/l02-merge-and-phase-theory": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 31,
-      "words": 850
-    },
-    "linguistics/m81-upper-division/m02-formal-syntactic-theory/l03-islands-and-locality-constraints": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 15,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 15,
-      "words": 781
-    },
-    "linguistics/m81-upper-division/m02-formal-syntactic-theory/l04-non-transformational-alternatives": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 13,
-      "words": 760
-    },
-    "linguistics/m81-upper-division/m02-formal-syntactic-theory/l05-argument-structure-and-alternations": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 20,
-      "words": 711
-    },
-    "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l01-predicate-logic-for-meaning": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 42,
-      "words": 803
-    },
-    "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l02-quantifier-scope-ambiguity": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 22,
-      "words": 837
-    },
-    "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l03-tense-aspect-and-modality": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 29,
-      "words": 971
-    },
-    "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l04-possible-worlds-semantics": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 24,
-      "words": 781
-    },
-    "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l05-information-structure-and-discourse": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 29,
-      "words": 818
-    },
-    "linguistics/m81-upper-division/m04-language-typology-and-universals/l01-implicational-universals-and-sampling": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 40,
-      "words": 791
-    },
-    "linguistics/m81-upper-division/m04-language-typology-and-universals/l02-alignment-systems-and-ergativity": {
-      "date": "2026-12-21",
-      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 728
-    },
-    "linguistics/m81-upper-division/m04-language-typology-and-universals/l03-word-order-and-head-direction": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 10,
-      "words": 745
-    },
-    "linguistics/m81-upper-division/m04-language-typology-and-universals/l04-evidentiality-and-grammatical-categories": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 29,
-      "words": 735
-    },
-    "linguistics/m81-upper-division/m04-language-typology-and-universals/l05-functional-explanations-of-universals": {
-      "date": "2026-12-21",
-      "draft": "groq:openai/gpt-oss-120b",
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 745
-    },
-    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l01-variationist-methods-and-variables": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 16,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 18,
-      "words": 809
-    },
-    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l02-language-change-in-progress": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-3.7-flash",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.6-flash",
-      "seconds": 1430,
-      "words": 793
-    },
-    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l03-code-switching-and-bilingualism": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3.6-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.6-flash",
-      "seconds": 107,
-      "words": 909
-    },
-    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l04-language-policy-and-planning": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3-flash-preview",
-      "seconds": 51,
-      "words": 1016
-    },
-    "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l05-linguistic-anthropology-and-identity": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 22,
-      "words": 1062
-    },
-    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l01-psycholinguistic-experimental-methods": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 33,
-      "words": 1072
-    },
-    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l02-sentence-processing-and-garden-paths": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 15,
-      "words": 1017
-    },
-    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l03-neurolinguistics-and-aphasia": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 27,
-      "words": 1050
-    },
-    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l04-corpus-methods-and-computation": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 14,
-      "words": 1023
-    },
-    "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l05-sign-languages-as-natural-languages": {
-      "date": "2026-12-22",
-      "draft": "gemini:gemini-3-flash-preview",
-      "fixes": [
-        "gemini:gemini-3-flash-preview"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 42,
-      "words": 917
-    }
+ "lessons": {
+  "linguistics/m01-what-language-is/l01-design-features-of-language": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 121,
+   "words": 899
   },
-  "outline": {
-    "date": "2026-12-10",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3-flash-preview",
-    "raw": "outline-raw-linguistics-20261210-074627.json"
+  "linguistics/m01-what-language-is/l02-language-versus-speech": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 51,
+   "words": 822
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "agy:claude-sonnet-5-5-low"
+  "linguistics/m01-what-language-is/l03-descriptive-perspective": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 50,
+   "words": 884
   },
-  "outline_masters": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+  "linguistics/m01-what-language-is/l04-universal-grammar-foundations": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 7,
+    "date": "2026-12-15",
+    "proposed": 7,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 12,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 25,
+   "words": 924
+  },
+  "linguistics/m02-phonetics/l01-anatomy-of-speech": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 110,
+   "words": 898
+  },
+  "linguistics/m02-phonetics/l02-articulating-consonants": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 7,
+    "date": "2026-12-15",
+    "proposed": 7,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 92,
+   "words": 955
+  },
+  "linguistics/m02-phonetics/l03-vowel-quality-and-space": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 91,
+   "words": 888
+  },
+  "linguistics/m02-phonetics/l04-international-phonetic-alphabet-outline": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 87,
+   "words": 924
+  },
+  "linguistics/m02-phonetics/l05-suprasegmentals-and-stress": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 46,
+   "words": 880
+  },
+  "linguistics/m03-phonology/l01-phonemes-and-allophones": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 107,
+   "words": 829
+  },
+  "linguistics/m03-phonology/l02-minimal-pairs-and-contrast": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 108,
+   "words": 857
+  },
+  "linguistics/m03-phonology/l03-phonological-rules": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 58,
+   "words": 858
+  },
+  "linguistics/m03-phonology/l04-syllables-and-phonotactics": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 83,
+   "words": 832
+  },
+  "linguistics/m03-phonology/l05-tone-and-intonation": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 55,
+   "words": 835
+  },
+  "linguistics/m04-morphology/l01-morphemes-and-word-parts": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 11,
+   "words": 787
+  },
+  "linguistics/m04-morphology/l02-inflectional-morphology": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 856
+  },
+  "linguistics/m04-morphology/l03-derivational-morphology": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 10,
+   "words": 803
+  },
+  "linguistics/m04-morphology/l04-morphological-processes": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 12,
+   "words": 881
+  },
+  "linguistics/m04-morphology/l05-morphological-typology": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 842
+  },
+  "linguistics/m05-syntax-i/l01-lexical-categories": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 99,
+   "words": 903
+  },
+  "linguistics/m05-syntax-i/l02-phrase-structure-rules": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 89,
+   "words": 803
+  },
+  "linguistics/m05-syntax-i/l03-constituency-tests": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 70,
+   "words": 889
+  },
+  "linguistics/m05-syntax-i/l04-visualizing-tree-diagrams": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 98,
+   "words": 838
+  },
+  "linguistics/m05-syntax-i/l05-structural-ambiguity": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-15",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 50,
+   "words": 785
+  },
+  "linguistics/m06-syntax-ii/l01-movement-and-transformations": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 153,
+   "words": 865
+  },
+  "linguistics/m06-syntax-ii/l02-agreement-and-features": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 12,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 755,
+   "words": 889
+  },
+  "linguistics/m06-syntax-ii/l03-case-and-theta-roles": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 61,
+   "words": 825
+  },
+  "linguistics/m06-syntax-ii/l04-cross-linguistic-variation": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-15",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 12,
+   "words": 852
+  },
+  "linguistics/m06-syntax-ii/l05-binding-and-anaphora": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 154,
+   "words": 1034
+  },
+  "linguistics/m07-semantics/l01-lexical-semantics": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 73,
+   "words": 769
+  },
+  "linguistics/m07-semantics/l02-principle-of-compositionality": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 88,
+   "words": 708
+  },
+  "linguistics/m07-semantics/l03-sense-and-reference": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-15",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 129,
+   "words": 939
+  },
+  "linguistics/m07-semantics/l04-truth-conditions": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 74,
+   "words": 864
+  },
+  "linguistics/m07-semantics/l05-entailment-and-presupposition": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 58,
+   "words": 799
+  },
+  "linguistics/m08-pragmatics/l01-context-and-deixis": {
+   "date": "2026-12-11",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 88,
+   "words": 791
+  },
+  "linguistics/m08-pragmatics/l02-gricean-maxims": {
+   "date": "2026-12-11",
+   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 1,
+   "review_verdict": "pass",
+   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 63,
+   "words": 741
+  },
+  "linguistics/m08-pragmatics/l03-implicature-and-inference": {
+   "date": "2026-12-11",
+   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 62,
+   "words": 814
+  },
+  "linguistics/m08-pragmatics/l04-speech-act-theory": {
+   "date": "2026-12-11",
+   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 68,
+   "words": 880
+  },
+  "linguistics/m08-pragmatics/l05-politeness-and-face": {
+   "date": "2026-12-11",
+   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-15",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+   ],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 53,
+   "words": 724
+  },
+  "linguistics/m09-language-acquisition/l01-first-year": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 12,
+   "words": 884
+  },
+  "linguistics/m09-language-acquisition/l02-stages-of-development": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-15",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 11,
+   "words": 885
+  },
+  "linguistics/m09-language-acquisition/l03-critical-period": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-15",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 9,
+   "words": 957
+  },
+  "linguistics/m09-language-acquisition/l04-nativist-perspectives": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 95,
+   "words": 930
+  },
+  "linguistics/m09-language-acquisition/l05-usage-based-perspectives": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 118,
+   "words": 846
+  },
+  "linguistics/m10-language-variation/l01-dialects-and-accents": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 185,
+   "words": 836
+  },
+  "linguistics/m10-language-variation/l02-sociolects-and-class": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 15,
+   "words": 856
+  },
+  "linguistics/m10-language-variation/l03-standardization-and-ideology": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 4,
+   "words": 866
+  },
+  "linguistics/m10-language-variation/l04-gender-and-interaction": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-15",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 846
+  },
+  "linguistics/m10-language-variation/l05-register-and-style": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 862
+  },
+  "linguistics/m11-language-change/l01-mechanisms-of-sound-change": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 11,
+   "words": 950
+  },
+  "linguistics/m11-language-change/l02-grammaticalization": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 10,
+   "words": 863
+  },
+  "linguistics/m11-language-change/l03-comparative-method": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 835
+  },
+  "linguistics/m11-language-change/l04-language-families": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-15",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 11,
+   "words": 812
+  },
+  "linguistics/m11-language-change/l05-contact-and-creolization": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 846
+  },
+  "linguistics/m12-capstone/l01-linguistic-fieldwork": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 852
+  },
+  "linguistics/m12-capstone/l02-language-endangerment": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-15",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 10,
+   "words": 904
+  },
+  "linguistics/m12-capstone/l03-revitalization-strategies": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-15",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 841
+  },
+  "linguistics/m12-capstone/l04-value-of-diversity": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-15",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 845
+  },
+  "linguistics/m12-capstone/l05-future-of-linguistics": {
+   "date": "2026-12-15",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-15",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 870
+  },
+  "linguistics/m81-upper-division/m01-advanced-phonological-theory/l01-distinctive-feature-theory": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 39,
+   "words": 773
+  },
+  "linguistics/m81-upper-division/m01-advanced-phonological-theory/l02-autosegmental-representation-of-tone": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 85,
+   "words": 893
+  },
+  "linguistics/m81-upper-division/m01-advanced-phonological-theory/l03-optimality-theory-constraints": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 40,
+   "words": 790
+  },
+  "linguistics/m81-upper-division/m01-advanced-phonological-theory/l04-prosodic-hierarchy-and-metrical-structure": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 30,
+   "words": 932
+  },
+  "linguistics/m81-upper-division/m01-advanced-phonological-theory/l05-phonological-opacity-and-interaction": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 31,
+   "words": 902
+  },
+  "linguistics/m81-upper-division/m02-formal-syntactic-theory/l01-minimalist-program-goals": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 33,
+   "words": 959
+  },
+  "linguistics/m81-upper-division/m02-formal-syntactic-theory/l02-merge-and-phase-theory": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 31,
+   "words": 850
+  },
+  "linguistics/m81-upper-division/m02-formal-syntactic-theory/l03-islands-and-locality-constraints": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 15,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 15,
+   "words": 781
+  },
+  "linguistics/m81-upper-division/m02-formal-syntactic-theory/l04-non-transformational-alternatives": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 13,
+   "words": 760
+  },
+  "linguistics/m81-upper-division/m02-formal-syntactic-theory/l05-argument-structure-and-alternations": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 20,
+   "words": 711
+  },
+  "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l01-predicate-logic-for-meaning": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 42,
+   "words": 803
+  },
+  "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l02-quantifier-scope-ambiguity": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 22,
+   "words": 837
+  },
+  "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l03-tense-aspect-and-modality": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 29,
+   "words": 971
+  },
+  "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l04-possible-worlds-semantics": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 24,
+   "words": 781
+  },
+  "linguistics/m81-upper-division/m03-formal-semantics-and-pragmatics/l05-information-structure-and-discourse": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 29,
+   "words": 818
+  },
+  "linguistics/m81-upper-division/m04-language-typology-and-universals/l01-implicational-universals-and-sampling": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 40,
+   "words": 791
+  },
+  "linguistics/m81-upper-division/m04-language-typology-and-universals/l02-alignment-systems-and-ergativity": {
+   "date": "2026-12-21",
+   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 728
+  },
+  "linguistics/m81-upper-division/m04-language-typology-and-universals/l03-word-order-and-head-direction": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 10,
+   "words": 745
+  },
+  "linguistics/m81-upper-division/m04-language-typology-and-universals/l04-evidentiality-and-grammatical-categories": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 29,
+   "words": 735
+  },
+  "linguistics/m81-upper-division/m04-language-typology-and-universals/l05-functional-explanations-of-universals": {
+   "date": "2026-12-21",
+   "draft": "groq:openai/gpt-oss-120b",
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 745
+  },
+  "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l01-variationist-methods-and-variables": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 16,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 18,
+   "words": 809
+  },
+  "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l02-language-change-in-progress": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-3.7-flash",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.6-flash",
+   "seconds": 1430,
+   "words": 793
+  },
+  "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l03-code-switching-and-bilingualism": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3.6-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.6-flash",
+   "seconds": 107,
+   "words": 909
+  },
+  "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l04-language-policy-and-planning": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3-flash-preview",
+   "seconds": 51,
+   "words": 1016
+  },
+  "linguistics/m81-upper-division/m05-sociolinguistics-and-language-contact/l05-linguistic-anthropology-and-identity": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 22,
+   "words": 1062
+  },
+  "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l01-psycholinguistic-experimental-methods": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 33,
+   "words": 1072
+  },
+  "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l02-sentence-processing-and-garden-paths": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 15,
+   "words": 1017
+  },
+  "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l03-neurolinguistics-and-aphasia": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 27,
+   "words": 1050
+  },
+  "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l04-corpus-methods-and-computation": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 14,
+   "words": 1023
+  },
+  "linguistics/m81-upper-division/m06-cognitive-and-experimental-linguistics/l05-sign-languages-as-natural-languages": {
+   "date": "2026-12-22",
+   "draft": "gemini:gemini-3-flash-preview",
+   "fixes": [
+    "gemini:gemini-3-flash-preview"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 42,
+   "words": 917
   }
+ },
+ "outline": {
+  "date": "2026-12-10",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3-flash-preview",
+  "raw": "outline-raw-linguistics-20261210-074627.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "agy:claude-sonnet-5-5-low"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+ }
 }

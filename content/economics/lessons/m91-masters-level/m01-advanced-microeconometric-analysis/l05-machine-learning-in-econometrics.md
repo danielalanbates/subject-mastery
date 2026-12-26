@@ -15,8 +15,8 @@ For practice, students should implement double machine learning for a treatment 
 Students should also learn conformal prediction methods for quantifying uncertainty in algorithmic forecasts. Conformal intervals wrap predictive models with distribution-free coverage guarantees under exchangeability. Such intervals complement point forecasts in policy simulations where uncertainty communication matters. Calibration diagnostics then check whether nominal intervals achieve stated coverage empirically. Prediction intervals of this kind bridge machine learning practice and statistical inference traditions productively.
 
 
-Students should also practice hyperparameter tuning protocols that prevent validation leakage in laboratory exercises. Nested cross-validation separates model selection from honest performance assessment. Data leakage through preprocessing on full samples inflates validation scores misleadingly. Pipelines bundling imputation, scaling, and estimation inside folds prevent such optimism. Reported performance without leakage discipline deserves skepticism from examiners.
- Students should document tuning protocols fully so that reported performance can be replicated and audited by other researchers. carefully and completely.
+Students should also practice hyperparameter tuning protocols that prevent validation leakage in laboratory exercises. Nested cross-validation separates model selection from honest performance assessment. Data leakage through preprocessing on full samples inflates validation scores misleadingly. Pipelines bundling imputation, scaling, and estimation inside folds prevent such optimism. Reported performance without leakage discipline deserves skepticism from examiners. Students should document tuning protocols fully so reported performance can be replicated and audited by other researchers, carefully and completely.
+
 
 ## Key ideas
 - Machine learning excels at flexible prediction through regularized regression, forests, boosting, and networks disciplined by cross-validation.

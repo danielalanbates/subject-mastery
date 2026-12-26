@@ -17,8 +17,8 @@ Students should also study cross-currency basis deviations revealing balance she
 Students should also examine parity conditions in emerging markets with capital controls and segmented investor clienteles during advanced reading. Onshore-offshore rate divergences measure segmentation intensity directly in such settings. Managed exchange regimes distort parity tests through intervention endogeneity systematically. Students should identify regime features before interpreting parity rejections there. Segmentation-adjusted parity frameworks explain deviations better than behavioral stories alone.
 
 
-Students should also practice decomposing carry trade returns into crash and normal-period components during portfolio exercises. Skewness measures reveal crash asymmetry invisible in mean-variance statistics. Funding liquidity shocks trigger carry unwinds correlating across currency pairs. Risk management for carry positions requires tail hedging budgets explicitly. Calm-period Sharpe ratios overstate carry attractiveness dangerously for leveraged implementations.
- indeed. indeed in practice. indeed in markets. indeed in practice there. indeed there. indeed.
+Students should also practice decomposing carry trade returns into crash and normal-period components during portfolio exercises. Skewness measures reveal crash asymmetry invisible in mean-variance statistics. Funding liquidity shocks trigger carry unwinds correlating across currency pairs. Risk management for carry positions requires tail hedging budgets explicitly. Calm-period Sharpe ratios overstate carry attractiveness dangerously for leveraged implementations. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Uncovered parity equates expected appreciation with interest differentials under risk neutrality, distinct from covered arbitrage parity.

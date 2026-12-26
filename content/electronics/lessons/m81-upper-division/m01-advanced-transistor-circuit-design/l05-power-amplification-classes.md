@@ -1,0 +1,21 @@
+# Power Amplification Classes
+
+Power amplification classes A AB B C D efficiencies conduction angles bias currents crossover distortions heat sinkings loudspeakers radios transmitters. Amplifier classes students analyze bias points quiescent currents conduction halves cycles efficiencies theoretical maximums harmonic distortions crossovers. Students must learn class definitions efficiencies thermal designs switching D class pulse width. Power amplification advanced level is bias conduction efficiency classes load powers. Biases quiescent currents set. Conductions portions cycles each device conducts stages half full waves.
+
+Class A B AB students compare conduction angles efficiencies crossovers push pull emitters followers complementary outputs bias spreads heatsinks thermal runaways. Class A conducts fully cycles efficiencies twenty five percent theoretical inductive loads fifty transformer coupled crossovers none. Students should design AB push pull biases quiescent small crossovers minimal idle dissipations. Advanced transistor level is linear power classes biases efficiencies. Class B conducts halves efficiencies seventy eight theoretical crossovers dead zones distortions bias AB fills.
+
+Class C D students evaluate narrow conduction tuned loads radio transmitters, switching pulse width modulations output filters efficiencies ninety percents distortions switching noises. Class D converters pulse trains lowpass filters inductors capacitors efficiency thermal managements electromagnetic interferences. Students should compare switching linear amplifier applications audio SMPS next module power supplies. Power amplification classes advanced level is switching tuned classes efficiencies. Tuned C only RF carriers resonance loads selective harmonics. Switches D full fully on off losses minimal filters reconstruction analog outputs.
+
+Thermal designs students compute dissipations junctions heatsinks thermal resistances ambient temperatures safe operating areas second breakdowns, thermal resistances. Students should size heatsinks power transistors quiescent idle worst case signals faults short circuits protections. Advanced transistor circuit level is power device thermal protections designs. Junctions heat silicon limitations dissipations temperatures rises resistances heatsinks ambient. Safeties derate curves second breakdowns current voltages safe areas boundaries devices protect.
+
+For practice calculate class efficiencies bias conduction distortions heatsink thermal resistances protections power outputs loads. Power Amplification Classes at advanced level is quiescent biases conduction angles crossovers switching dissipations heats. Students distinguishing linear switching classes design amplifiers loudspeakers motors radios supplies power delivered loads efficiencies wasted heats managements thermal resistances junctions ambient temperatures heatsinks fins airflow forced natural convection.
+
+Students should measure efficiency versus output power for a commercial class-AB audio amplifier in a bench test. They compute delivered load power and supply power from rail voltage and current. The efficiency curve rises from near zero at idle to roughly sixty percent at rated output. Students should also observe crossover distortion on an oscilloscope at low output levels. Bias adjustment trades idle dissipation against that visible crossover notch. Thermal imaging of the heatsink completes the lesson.
+
+
+## Key ideas
+- Class A full conduction quiescent bias efficiencies theoretical quarter half transformer crossovers none distortions heats idle.
+- Class B half conduction push pull theoretical seventy eight percent crossover dead zones AB bias fills.
+- Class AB quiescent small conduction overlap crossovers minimized idle dissipations complementary outputs bias spreads.
+- Class C narrow tuned RF loads conduction transmitters selective harmonics resonance circuits applications narrowband.
+- Class D switching PWM filters ninety percent efficiencies switching losses EMI thermal managements advantages.

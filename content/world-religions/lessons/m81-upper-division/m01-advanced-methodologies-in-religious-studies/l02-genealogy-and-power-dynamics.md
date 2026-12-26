@@ -18,6 +18,9 @@ Pastoral power Foucault students examine shepherd flocks obedience salvation ind
 Resistance genealogies students study counter conducts refusals disobediences countermemories subjugated knowledges insurgent histories knowledges local. Foucault resistances powers reversals bodies pleasures wills knowledges subjects refuse. Students should map resistance practices religious communities dissent traditions. Power dynamics advanced level is resistance counter conduct genealogies. Powers provoke resistances. Knowledges subjugate insurgently emerge.
 
 
+Students should write genealogy essays religion category colonial censuses pastoral powers resistances histories. Genealogy essays origins contingencies classifications subjects archives. Genealogy power advanced level is genealogical essay writing discipline. Categories historicized. Powers traced practices institutions.
+
+
 ## Key ideas
 - Nietzsche genealogy ressentiment slave morality priests ascetic ideals morals historical descent critique methods.
 - Foucault archaeology genealogy discourses knowledge power biopolitics pastoral discipline bodies populations strategies.

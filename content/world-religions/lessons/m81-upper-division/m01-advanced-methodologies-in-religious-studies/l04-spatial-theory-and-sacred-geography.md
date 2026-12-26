@@ -18,6 +18,9 @@ Sacred cities students map Jerusalem Mecca Rome Varanasi Lhasa topographies axes
 Thresholds liminal spaces students examine doorways gates bridges borders pilgrim hostels shrine entrances passages margins. Liminal topographies Turner thresholds betwixt between structures anti structures journeys. Students should catalog threshold spaces rituals transitions pilgrim routes. Sacred geography advanced level is liminal spatiality passages. Thresholds betwixt pilgrims. Margins transform entrants ritually.
 
 
+Students should write sacred city atlases quarters processions calendars shrines maps projects term. Atlases sacred topographies routes rhythms festivals students compile maps. Spatial theory advanced level is sacred atlas cartographies projects. Maps argue spatialities. Quarters process calendrically.
+
+
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.
 - Lefebvre conceived perceived lived spatial triads productions rhythms everyday symbols spaces produce.

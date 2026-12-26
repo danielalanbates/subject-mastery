@@ -18,6 +18,9 @@ Multi sited ethnography students practice following people objects metaphors plo
 Digital ethnography students examine online rituals communities virtual fieldwork screens practices representations ethics. Digital fields livestreamed prayers forums pilgrimages virtual temples ethnographies internet religions. Students should adapt participant methods online presences consents anonymities. Religious studies ethnography advanced level is digital fieldwork methods. Screens mediate presence. Communities gather virtually ritual.
 
 
+Students should write reflexivity statements positions identities accesses languages writings limitations fields. Reflexive statements ethnographers positions powers representations seminars honesty require. Ethnography advanced level is reflexive positionality writing practice. Selves situated fields. Partial truths acknowledged.
+
+
 ## Key ideas
 - Participant observation fieldwork long presence languages routines rapport trust rituals calendars learn immersively researchers.
 - Fieldnotes dated observations interviews reflexivity journals methods records fieldwork preserve systematically.

@@ -18,6 +18,9 @@ Van der Leeuw phenomenology students study empathy understanding religion essenc
 Merleau Ponty embodied phenomenology students glimpse perception body consciousness lived experiences chiasm flesh reversibility. Embodied phenomenologies religions bodies perceptions worlds intertwining subjects objects. Students should connect embodiment phenomenology ethnography sensory religion next module topics. Lived experience advanced level is embodied perception religious practices grounds. Bodies perceive sacredly. Flesh intertwines perceivers perceived worlds.
 
 
+Students should compare epoché empathic methods Geertz thick descriptions ethnographies methods triangulations. Method comparisons phenomenology ethnography CSR genealogies strengths limits projects. Phenomenology lived experience advanced level is methodological triangulation religious studies. Methods complement. Descriptions ground interpretations fieldsites.
+
+
 ## Key ideas
 - Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.
 - Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.

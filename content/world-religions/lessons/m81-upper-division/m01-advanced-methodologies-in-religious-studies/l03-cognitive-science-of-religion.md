@@ -18,6 +18,9 @@ Anthropomorphism Guthrie students examine faces in clouds agency projections per
 Dual systems intuitions students survey Kahneman fast slow thinking religious beliefs system one intuitions system two reflections. Intuitive god beliefs atheism override reflective corrections studies beliefs dual processes. Students should examine experimental philosophy religion dual system evidences. CSR advanced level is dual process religious cognition. Intuitions fast believe gods. Reflections slow correct sometimes.
 
 
+Students should design MCI recall experiments seminar gods ghosts beings counterintuitive features memories transmissions. Recall studies concepts stories beings violations ontologies students test. Cognitive science religion advanced level is experimental concept memorability projects. Counterintuitives recalled optimally. Transmissions select cognitively.
+
+
 ## Key ideas
 - HADD hyperactive agency detection Barrett Guthrie ambiguous agents minds infer anthropomorphic projections.
 - Promiscuous teleology Kelemen purposes children intuit clouds rocks functions design promiscuously explanation.

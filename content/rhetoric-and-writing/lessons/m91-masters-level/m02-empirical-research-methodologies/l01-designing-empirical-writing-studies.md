@@ -28,6 +28,8 @@ Students should also consult statisticians during design phases. Methodological 
 
 Students should also pilot research questions with colleagues. External critique exposes vague constructs early. Pretesting improves design clarity.
 
+Students should also document recruitment exclusions transparently. Sampling decisions shape generalizability bounds. Readers need populations defined precisely.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

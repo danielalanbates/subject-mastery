@@ -28,6 +28,8 @@ Students should also revisit codes after theme drafting stages. Recoding checks 
 
 Students should also define theme criteria explicitly writing wise. Themes need central organizing concepts clear. Criteria prevent arbitrary grouping.
 
+Students should also preserve codebook versions dated changes. Evolution trails support dependability audits. Documentation shows analytic rigor.
+
 ## Key ideas
 - Coding units segments labels codes meanings excerpts textual data systematic generation.
 - Braun Clarke thematic analysis phases familiarization generation searching reviewing defining.

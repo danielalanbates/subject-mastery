@@ -28,6 +28,8 @@ Students should also thank survey respondents follow up reports. Closing loops r
 
 Students should also segment survey invitations tutor trainees wise. Separate tracks reflect distinct experiences accurately. Tailoring improves relevance responses.
 
+Students should also analyze open ended survey comments thematically. Free text enriches numeric patterns helpfully. Mixed insights emerge surveys.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

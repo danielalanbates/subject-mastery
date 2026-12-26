@@ -28,6 +28,8 @@ Students should also display strand results separately before merging. Readers t
 
 Students should also weight strands by sample quality evidence. Unequal strands should not merge equally blindly. Weighting reflects inferential strength.
 
+Students should also hold integration workshops team wise. Joint sensemaking surfaces strand contradictions productively. Collaboration improves meta inferences.
+
 ## Key ideas
 - Convergent parallel explanatory sequential mixed designs Creswell integration points.
 - Joint displays tables visual mappings meta inferences convergence divergence analysis.

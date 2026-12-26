@@ -30,6 +30,8 @@ Students should also trace Hythlodaeus narration reliability signals textual. Ir
 
 Students should also connect Utopia dystopian descendants modern literatures. Ideal commonwealths invert nightmares genre centuries later.
 
+Students should also read More epigrams Latin wit short forms. Miniatures reveal humanist circle versatility literarily.
+
 ## Key ideas
 - More Utopia island commonwealth property abolition institutions designs Hythlodaeus Raphael.
 - Lucian Menippean satire dialogues dead classical traditions formal antecedents Morean.

@@ -28,6 +28,8 @@ Students should also document contemporary fabrication technologies. CNC milling
 
 Students should also record tool marks photographically detailed. Surface evidence supports workshop attributions strongly.
 
+Students should also weigh casts and cores analytically. Internal structures reveal casting methods.
+
 ## Key ideas
 - Lost wax bronze casting cire perdue moulds cores foundries chasing patinas finishing.
 - Marble Carrara quarrying pointing bozzetto drilling polishing wood polychromy gilding joinery.

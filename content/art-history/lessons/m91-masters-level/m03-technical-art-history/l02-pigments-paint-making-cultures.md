@@ -28,6 +28,8 @@ Students should also preserve historic pigment samples responsibly. Reference co
 
 Students should also grind pigments historically with supervision. Embodied recipes teach tacit workshop knowledge well.
 
+Students should also map pigment trade prices by decade. Economic data explains substitution decisions.
+
 ## Key ideas
 - Ultramarine lapis lazuli Afghanistan routes prices gold substitution adulteration trades.
 - Ochres earth pigments iron oxides lead white stack process vermilion mercury recipes.

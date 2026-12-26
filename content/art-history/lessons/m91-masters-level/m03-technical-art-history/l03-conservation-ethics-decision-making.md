@@ -28,6 +28,8 @@ Students should also train publics in handling and environment basics. Museum vi
 
 Students should also mock cleanings on test panels first. Trials reveal solvent effects very safely.
 
+Students should also photograph treatments stages sequentially. Documentation protects future conservators.
+
 ## Key ideas
 - Brandi restoration theory reversibility recognizability minimal intervention original material respect.
 - AIC codes standards documentation treatment proposals professional examinations ethics.

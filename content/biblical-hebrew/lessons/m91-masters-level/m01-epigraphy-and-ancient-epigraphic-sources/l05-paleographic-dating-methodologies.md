@@ -32,6 +32,8 @@ Students should also record uncertainty ranges in writing for every assigned ins
 
 Students should also compare a carved inscription with a cursive docket from the same reign. Hand type differences prevent false dating from single letter shapes.
 
+Students should also keep a personal error log of misdated specimens encountered. Reviewed errors sharpen trait weighting more than correct guesses do.
+
 ## Key ideas
 - Paleographic dating letterform seriation anchors trait clusters Hebrew script development.
 - Diagnostic letters aleph he mem taw inventories securely dated inscription calibration sequence.

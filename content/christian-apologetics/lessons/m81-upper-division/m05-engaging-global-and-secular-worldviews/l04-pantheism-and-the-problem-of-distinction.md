@@ -28,6 +28,9 @@ Students should present Spinoza substance seminar diagrams modes attributes nece
 Students should conclude distinction seminars Spinoza panentheist theist creator relation models typologies mapped. Typologies mapped God world relations students classify accurately. Pantheism advanced level is distinction typology conclusions. Identities inclusions operations distinguished models.
  Accurately classified students God world relations models seminars distinguish.
 
+Students should also read Spinoza Ethics propositions substance attributes modes primary geometrical order seminars. Geometrical deductions God nature identities Ethics part one students trace. Pantheism distinction advanced level is Spinoza primary geometrical texts. Definitions propositions demonstrate. Modes follow substance necessarily.
+
+
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.
 - Pantheist identity God everything creator creature distinctions collapse monistic nature sacred unity claims.

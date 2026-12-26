@@ -28,6 +28,9 @@ Students should present dignity foundations debates seminars secular theistic gr
 Students should conclude dignity seminars secular theistic common worth grounds disagreements alliances. Alliances dignity protections grounds disputes scholarly combinations continue. Secular humanism advanced level is dignity alliance conclusions. Persons protected jointly. Foundations debated ongoingly.
  Joint protections persons alliances dignity debates ongoing foundations scholarly.
 
+Students should also read Amsterdam Declaration humanist values texts primary seminars dignity commitments. Declaration texts reasons rights responsibilities planet students quote accurately. Secular humanism dignity advanced level is Amsterdam primary documents. Rights declared humanly. Duties planet responsibility.
+
+
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.
 - Naturalistic dignity capacities autonomy vulnerabilities capabilities marginal cases equal worth persons grounds.

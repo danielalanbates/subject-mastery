@@ -30,6 +30,9 @@ Students should present tawhid objections Trinity Christians steelmanned respons
 Students should conclude interfaith Trinity seminars unity affirmations person distinctions charitable accurate summaries partners recognize. Charitable summaries Muslims Christians recognize positions fairly. Islamic philosophy advanced level is charitable interfaith conclusion writing. Both affirm unity God. Persons distinctions debated respectfully.
  Fair summaries partners recognize build interfaith trust seminars actually need.
 
+Students should also read Qur'an Maryam Isa passages primary translations seminars interfaith dialogues ground. Primary Qur'anic texts Isa portrayals students engage directly respectfully. Islamic philosophy Trinity advanced level is Qur'anic primary texts study. Maryam honored chapters. Isa portrayed prophetically.
+
+
 ## Key ideas
 - Tawhid Islamic absolute unity God shirk association sins Trinity persons number gods objections.
 - Qur'anic Jesus Isa prophet Messiah spirit word virgin birth crucifixion denials mainstream interpretations teach.

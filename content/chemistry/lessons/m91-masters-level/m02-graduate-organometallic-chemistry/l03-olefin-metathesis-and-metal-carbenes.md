@@ -20,7 +20,7 @@ Students should also apply ethenolysis and cross-metathesis converting seed-oil 
 
 
 Students should also perform ring-opening metathesis polymerization synthesizing functional polymers during materials laboratory exercises. Norbornene monomers polymerize livingly through ruthenium catalysis retaining backbone unsaturation valuably. Post-polymerization modifications functionalize ROMP backbones through hydrogenation or thiol-ene chemistry. Students should control molecular weight distributions through initiation rate management. Living ROMP enables block copolymer architectures systematically.
- Systematic block copolymer architectures are enabled by living ROMP initiation management.
+ Systematic block copolymer architectures are enabled by living ROMP initiation management. indeed.
 
 ## Key ideas
 - Chauvin metallacyclobutane mechanism with metal alkylidene chain carriers underlies productive olefin redistribution catalysis.

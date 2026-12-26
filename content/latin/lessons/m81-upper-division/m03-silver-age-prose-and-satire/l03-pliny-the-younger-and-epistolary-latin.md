@@ -18,7 +18,7 @@ Pliny uncle Elder Natural History encyclopedia younger letters Vesuvius source t
 Pliny letters style periodic sentences students parse Ciceronian norms Silver clarities. Letters openings addressee occasions closings subscriptions formulaic elements epistolary conventions students inventory. Students should compare Pliny Cicero correspondence collections publication revisions self editing centuries apart. Epistolary Latin advanced level is curated correspondence conventions posterity constructions. Cicero improvises. Pliny curates.
 
 Pliny Christians letter administrative legal students analyze historically. Interrogations punishments obstinacy test sacrifices emperor image procedures Trajan rescript policy uncertainties. Students should read correspondence legal religious persecution evidence interpretations persecution histories scholars debate. Epistolary Latin advanced level is governance documents religious history sources. Letters query. Rescripts answer. Empires govern religion.
- Comparative correspondence study shows publication intentions shaping even apparently spontaneous private notes. Addressee networks mapped across nine books reveal Pliny social capital accumulating visibly through curated correspondence over a senatorial career.
+ Comparative correspondence study shows publication intentions shaping even apparently spontaneous private notes. Addressee networks mapped across nine books reveal Pliny social capital accumulating visibly through curated correspondence over a senatorial career. Network maps accompanying letter readings make patronage obligations visible students otherwise miss.
 
 ## Key ideas
 - Pliny curated letter books senatorial self presentation literary publication persona architectures arrange.

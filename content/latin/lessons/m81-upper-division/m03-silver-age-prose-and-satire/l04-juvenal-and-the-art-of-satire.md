@@ -18,7 +18,7 @@ Satire women book six misogyny debates students engage critically. Juvenal women
 Juvenal hexameter satire sound students read aloud indignation rhythms. Catalogues rush accumulations vices breathless lines exclamations apostrophes syntactical anger performances. Students should hear Juvenal rage music recitations seminars. Art satire advanced level is performed indignation hexameter voices. Read furiously. Laugh uneasily.
 
 Comparative satirists Horace Persius Juvenal students map modes. Horace laughing correction sermones conversations, Persius stoic compressed obscurity, Juvenal indignant expansive rage trajectories Roman satire history. Students should classify satires tones targets audiences traditions systems. Art satire advanced level is voice mode tradition analysis. Laugh teaches. Bitterness obscures. Rage catalogues.
- Read aloud performances in seminars make indignation cadences unmistakable to attentive listeners. Topical notes aligning satires with Domitianic and Trajanic dates help students separate historical targets from timeless vice types Juvenal catalogues.
+ Read aloud performances in seminars make indignation cadences unmistakable to attentive listeners. Topical notes aligning satires with Domitianic and Trajanic dates help students separate historical targets from timeless vice types Juvenal catalogues. Dating evidence helps students weigh retrospective safety claims satirist targets require.
 
 ## Key ideas
 - Juvenal satire indignation hexameters vice catalogues corruption Rome moral decline attacks.

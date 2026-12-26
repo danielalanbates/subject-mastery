@@ -1,1764 +1,2094 @@
 {
- "lessons": {
-  "biblical-hebrew/m01-consonants-and-transliteration/l01-aleph-bet-structure-and-sound-system": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 52,
-   "words": 768
-  },
-  "biblical-hebrew/m01-consonants-and-transliteration/l02-guttural-consonants": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 7
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 88,
-   "words": 873
-  },
-  "biblical-hebrew/m01-consonants-and-transliteration/l03-begad-kepat-letters-and-dagesh-lene": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 95,
-   "words": 791
-  },
-  "biblical-hebrew/m01-consonants-and-transliteration/l04-final-form-consonants-and-similar-letters": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 70,
-   "words": 750
-  },
-  "biblical-hebrew/m01-consonants-and-transliteration/l05-standardized-transliteration-conventions": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 13,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 105,
-   "words": 803
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l01-masoretic-pointing-system": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 770
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l02-long-and-short-vowel-classes": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 732
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l03-matres-lectionis-consonantal-vowels": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 733
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l04-open-and-closed-syllables": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 9,
-   "words": 783
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l05-vocal-and-silent-shewa": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 829
-  },
-  "biblical-hebrew/m02-vowels-pointing-and-syllabification/l06-word-stress-and-accentuation-patterns": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 716
-  },
-  "biblical-hebrew/m03-nouns-gender-number-and-articles/l01-masculine-and-feminine-noun-patterns": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 6
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 21,
-   "words": 876
-  },
-  "biblical-hebrew/m03-nouns-gender-number-and-articles/l02-singular-plural-and-dual-forms": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 126,
-   "words": 836
-  },
-  "biblical-hebrew/m03-nouns-gender-number-and-articles/l03-definite-article-and-dagesh-forte": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 5
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 75,
-   "words": 899
-  },
-  "biblical-hebrew/m03-nouns-gender-number-and-articles/l04-irregular-and-segholate-noun-formations": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 124,
-   "words": 796
-  },
-  "biblical-hebrew/m03-nouns-gender-number-and-articles/l05-conjunction-waw-prefixed-to-nouns": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 10,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 149,
-   "words": 846
-  },
-  "biblical-hebrew/m04-adjectives-and-noun-phrases/l01-attributive-adjectives-and-definiteness": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 85,
-   "words": 901
-  },
-  "biblical-hebrew/m04-adjectives-and-noun-phrases/l02-predicate-adjectives-and-implied-verbs": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 42,
-   "words": 823
-  },
-  "biblical-hebrew/m04-adjectives-and-noun-phrases/l03-substantive-adjectives-as-nouns": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 9,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 81,
-   "words": 862
-  },
-  "biblical-hebrew/m04-adjectives-and-noun-phrases/l04-demonstrative-pronouns-and-adjectives": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.7-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.6-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 57,
-   "words": 908
-  },
-  "biblical-hebrew/m04-adjectives-and-noun-phrases/l05-comparative-and-superlative-formations": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 56,
-   "words": 837
-  },
-  "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l01-triliteral-roots-and-verbal-stems": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 32,
-   "words": 925
-  },
-  "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l02-qal-perfect-conjugation": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 3,
-   "words": 883
-  },
-  "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l03-qal-imperfect-conjugation": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 5
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 85,
-   "words": 855
-  },
-  "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l04-imperative-and-volitional-forms": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 114,
-   "words": 893
-  },
-  "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l05-infinitive-absolute-and-construct": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 192,
-   "words": 721
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l01-passive-niphal-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 34,
-   "words": 795
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l02-intensive-active-piel-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 6
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 10,
-   "words": 836
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l03-intensive-passive-pual-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence",
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 15
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 59,
-   "words": 756
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l04-causative-active-hiphil-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 17,
-   "words": 802
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l05-causative-passive-hophal-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 8,
-   "words": 676
-  },
-  "biblical-hebrew/m06-derived-verbal-stems-overview/l06-reflexive-hitpael-stem": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 16,
-   "words": 711
-  },
-  "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l01-independent-personal-pronouns": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 82,
-   "words": 779
-  },
-  "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l02-pronominal-suffixes-on-singular-nouns": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 92,
-   "words": 773
-  },
-  "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l03-pronominal-suffixes-on-plural-nouns": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 71,
-   "words": 726
-  },
-  "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l04-direct-object-suffixes-on-verbs": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 145,
-   "words": 788
-  },
-  "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l05-pronominal-suffixes-on-prepositions": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 103,
-   "words": 876
-  },
-  "biblical-hebrew/m08-prepositions-and-the-construct-chain/l01-inseparable-and-independent-prepositions": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 89,
-   "words": 888
-  },
-  "biblical-hebrew/m08-prepositions-and-the-construct-chain/l02-absolute-and-construct-states": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 112,
-   "words": 788
-  },
-  "biblical-hebrew/m08-prepositions-and-the-construct-chain/l03-vowel-reduction-in-construct-chains": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 52,
-   "words": 769
-  },
-  "biblical-hebrew/m08-prepositions-and-the-construct-chain/l04-definiteness-rules-in-construct-relationship": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "clarity",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 5
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 83,
-   "words": 727
-  },
-  "biblical-hebrew/m08-prepositions-and-the-construct-chain/l05-complex-multi-noun-construct-chains": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "groq:openai/gpt-oss-120b",
-   "seconds": 8,
-   "words": 898
-  },
-  "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l01-mechanics-of-waw-consecutive-imperfect": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 63,
-   "words": 833
-  },
-  "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l02-mechanics-of-waw-consecutive-perfect": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 810,
-   "words": 877
-  },
-  "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l03-past-narrative-progression-in-historical": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 937
-  },
-  "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l04-disjunctive-waw-and-non-sequential-action": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 58,
-   "words": 843
-  },
-  "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l05-distinguishing-conjunctions-from-sequential": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 31,
-   "words": 881
-  },
-  "biblical-hebrew/m10-clause-types-and-word-order/l01-standard-verb-subject-object-word-order": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 29,
-   "words": 828
-  },
-  "biblical-hebrew/m10-clause-types-and-word-order/l02-nominal-and-verbless-clauses": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 43,
-   "words": 935
-  },
-  "biblical-hebrew/m10-clause-types-and-word-order/l03-fronting-and-topicalization-for-emphasis": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 91,
-   "words": 749
-  },
-  "biblical-hebrew/m10-clause-types-and-word-order/l04-relative-clauses-and-particle-markers": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 3
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 67,
-   "words": 789
-  },
-  "biblical-hebrew/m10-clause-types-and-word-order/l05-negation-particles-and-conditional": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 34,
-   "words": 818
-  },
-  "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l01-genesis-one-verses-one-to-two-syntax": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 73,
-   "words": 897
-  },
-  "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l02-creation-refrains-and-command-verbs": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 46,
-   "words": 856
-  },
-  "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l03-naming-and-separation-clause-formations": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 30,
-   "words": 880
-  },
-  "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l04-sequential-narrative-verbs-in-creation-days": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 41,
-   "words": 871
-  },
-  "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l05-comparing-literal-and-literary-translations": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 65,
-   "words": 889
-  },
-  "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l01-navigating-root-based-hebrew-lexicons": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "factual",
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 4
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 36,
-   "words": 886
-  },
-  "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l02-parsing-weak-root-variations-responsibly": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 25,
-   "words": 854
-  },
-  "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l03-utilizing-grammatical-paradigms": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 37,
-   "words": 928
-  },
-  "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l04-evaluating-scholarly-interpretations": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 25,
-   "words": 923
-  },
-  "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l05-developing-an-ongoing-reading-method": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 33,
-   "words": 973
-  },
-  "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l01-lamed-he-and-lamed-aleph-roots": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 660
-  },
-  "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l02-hollow-verbs-and-middle-weak-roots": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 660
-  },
-  "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l03-guttural-roots-and-compensatory-lengthening": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 656
-  },
-  "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l04-stative-verbs-and-intransitive-meanings": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 660
-  },
-  "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l05-rare-stems-and-intensive-variations": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l01-synonymous-and-antithetic-parallelism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 663
-  },
-  "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l02-synthetic-and-climactic-parallelism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 653
-  },
-  "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l03-acrostics-and-formal-constraints": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 679
-  },
-  "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l04-metaphor-and-anthropomorphism-in-poetry": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 661
-  },
-  "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l05-ellipsis-and-gapping-in-verse": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 655
-  },
-  "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l01-history-of-the-masoretic-text": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l02-understanding-kethiv-and-qere": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l03-dead-sea-scrolls-and-hebrew": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 661
-  },
-  "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l04-septuagint-as-a-translation-witness": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l05-accents-and-cantillation-marks": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l01-hebrew-and-the-northwest-semitic-family": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 668
-  },
-  "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l02-archaic-biblical-hebrew-features": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 665
-  },
-  "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l03-late-biblical-hebrew-and-aramaic-influence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 675
-  },
-  "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l04-foreign-loanwords-in-the-hebrew-corpus": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l05-evolution-of-the-hebrew-script": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l01-macrosyntactic-signs-and-narrative-transitions": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l02-focus-and-emphasis-in-word-order": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 660
-  },
-  "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l03-conditional-and-hypothetical-clauses": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 661
-  },
-  "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l04-modal-uses-of-the-imperfect": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l05-syntax-of-direct-and-indirect-speech": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 670
-  },
-  "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l01-legal-prose-and-covenantal-language": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 657
-  },
-  "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l02-prophetic-oracles-and-divine-speech": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 664
-  },
-  "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l03-wisdom-literature-and-proverbial-syntax": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 659
-  },
-  "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l04-apocalyptic-hebrew-in-daniel-and-zechariah": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 670
-  },
-  "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l05-integrating-grammar-into-theological": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 661
+  "lessons": {
+    "biblical-hebrew/m01-consonants-and-transliteration/l01-aleph-bet-structure-and-sound-system": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 52,
+      "words": 768
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l02-guttural-consonants": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 7
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 88,
+      "words": 873
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l03-begad-kepat-letters-and-dagesh-lene": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 95,
+      "words": 791
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l04-final-form-consonants-and-similar-letters": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 70,
+      "words": 750
+    },
+    "biblical-hebrew/m01-consonants-and-transliteration/l05-standardized-transliteration-conventions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 13,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 803
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l01-masoretic-pointing-system": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 770
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l02-long-and-short-vowel-classes": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 732
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l03-matres-lectionis-consonantal-vowels": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 733
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l04-open-and-closed-syllables": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 9,
+      "words": 783
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l05-vocal-and-silent-shewa": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 829
+    },
+    "biblical-hebrew/m02-vowels-pointing-and-syllabification/l06-word-stress-and-accentuation-patterns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 716
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l01-masculine-and-feminine-noun-patterns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 6
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 21,
+      "words": 876
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l02-singular-plural-and-dual-forms": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 126,
+      "words": 836
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l03-definite-article-and-dagesh-forte": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 75,
+      "words": 899
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l04-irregular-and-segholate-noun-formations": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 124,
+      "words": 796
+    },
+    "biblical-hebrew/m03-nouns-gender-number-and-articles/l05-conjunction-waw-prefixed-to-nouns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 149,
+      "words": 846
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l01-attributive-adjectives-and-definiteness": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 901
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l02-predicate-adjectives-and-implied-verbs": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 42,
+      "words": 823
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l03-substantive-adjectives-as-nouns": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 81,
+      "words": 862
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l04-demonstrative-pronouns-and-adjectives": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.7-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 908
+    },
+    "biblical-hebrew/m04-adjectives-and-noun-phrases/l05-comparative-and-superlative-formations": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 56,
+      "words": 837
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l01-triliteral-roots-and-verbal-stems": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 32,
+      "words": 925
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l02-qal-perfect-conjugation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 3,
+      "words": 883
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l03-qal-imperfect-conjugation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 85,
+      "words": 855
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l04-imperative-and-volitional-forms": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 114,
+      "words": 893
+    },
+    "biblical-hebrew/m05-qal-stem-perfect-and-imperfect/l05-infinitive-absolute-and-construct": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 192,
+      "words": 721
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l01-passive-niphal-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 34,
+      "words": 795
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l02-intensive-active-piel-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 6
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 10,
+      "words": 836
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l03-intensive-passive-pual-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence",
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 15
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 59,
+      "words": 756
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l04-causative-active-hiphil-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 17,
+      "words": 802
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l05-causative-passive-hophal-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 8,
+      "words": 676
+    },
+    "biblical-hebrew/m06-derived-verbal-stems-overview/l06-reflexive-hitpael-stem": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 711
+    },
+    "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l01-independent-personal-pronouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 82,
+      "words": 779
+    },
+    "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l02-pronominal-suffixes-on-singular-nouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 92,
+      "words": 773
+    },
+    "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l03-pronominal-suffixes-on-plural-nouns": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 71,
+      "words": 726
+    },
+    "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l04-direct-object-suffixes-on-verbs": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 145,
+      "words": 788
+    },
+    "biblical-hebrew/m07-pronouns-and-pronominal-suffixes/l05-pronominal-suffixes-on-prepositions": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 103,
+      "words": 876
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l01-inseparable-and-independent-prepositions": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 89,
+      "words": 888
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l02-absolute-and-construct-states": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 112,
+      "words": 788
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l03-vowel-reduction-in-construct-chains": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 52,
+      "words": 769
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l04-definiteness-rules-in-construct-relationship": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "clarity",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 5
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "seconds": 83,
+      "words": 727
+    },
+    "biblical-hebrew/m08-prepositions-and-the-construct-chain/l05-complex-multi-noun-construct-chains": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 8,
+      "words": 898
+    },
+    "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l01-mechanics-of-waw-consecutive-imperfect": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 63,
+      "words": 833
+    },
+    "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l02-mechanics-of-waw-consecutive-perfect": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 810,
+      "words": 877
+    },
+    "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l03-past-narrative-progression-in-historical": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 937
+    },
+    "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l04-disjunctive-waw-and-non-sequential-action": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 58,
+      "words": 843
+    },
+    "biblical-hebrew/m09-waw-consecutive-and-narrative-time/l05-distinguishing-conjunctions-from-sequential": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 31,
+      "words": 881
+    },
+    "biblical-hebrew/m10-clause-types-and-word-order/l01-standard-verb-subject-object-word-order": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 29,
+      "words": 828
+    },
+    "biblical-hebrew/m10-clause-types-and-word-order/l02-nominal-and-verbless-clauses": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 43,
+      "words": 935
+    },
+    "biblical-hebrew/m10-clause-types-and-word-order/l03-fronting-and-topicalization-for-emphasis": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 91,
+      "words": 749
+    },
+    "biblical-hebrew/m10-clause-types-and-word-order/l04-relative-clauses-and-particle-markers": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 3
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 789
+    },
+    "biblical-hebrew/m10-clause-types-and-word-order/l05-negation-particles-and-conditional": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 34,
+      "words": 818
+    },
+    "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l01-genesis-one-verses-one-to-two-syntax": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 73,
+      "words": 897
+    },
+    "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l02-creation-refrains-and-command-verbs": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 46,
+      "words": 856
+    },
+    "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l03-naming-and-separation-clause-formations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 30,
+      "words": 880
+    },
+    "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l04-sequential-narrative-verbs-in-creation-days": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 41,
+      "words": 871
+    },
+    "biblical-hebrew/m11-reading-genesis-one-in-transliteration/l05-comparing-literal-and-literary-translations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 65,
+      "words": 889
+    },
+    "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l01-navigating-root-based-hebrew-lexicons": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "factual",
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 4
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 36,
+      "words": 886
+    },
+    "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l02-parsing-weak-root-variations-responsibly": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 25,
+      "words": 854
+    },
+    "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l03-utilizing-grammatical-paradigms": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 37,
+      "words": 928
+    },
+    "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l04-evaluating-scholarly-interpretations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 25,
+      "words": 923
+    },
+    "biblical-hebrew/m12-grammar-lexicons-and-reference-tools/l05-developing-an-ongoing-reading-method": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 33,
+      "words": 973
+    },
+    "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l01-lamed-he-and-lamed-aleph-roots": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l02-hollow-verbs-and-middle-weak-roots": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l03-guttural-roots-and-compensatory-lengthening": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 656
+    },
+    "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l04-stative-verbs-and-intransitive-meanings": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "biblical-hebrew/m81-upper-division/m01-advanced-verbal-syntax-and-weak-roots/l05-rare-stems-and-intensive-variations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l01-synonymous-and-antithetic-parallelism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 663
+    },
+    "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l02-synthetic-and-climactic-parallelism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 653
+    },
+    "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l03-acrostics-and-formal-constraints": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 679
+    },
+    "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l04-metaphor-and-anthropomorphism-in-poetry": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m81-upper-division/m02-hebrew-poetic-structure-and-style/l05-ellipsis-and-gapping-in-verse": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655
+    },
+    "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l01-history-of-the-masoretic-text": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l02-understanding-kethiv-and-qere": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l03-dead-sea-scrolls-and-hebrew": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l04-septuagint-as-a-translation-witness": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "biblical-hebrew/m81-upper-division/m03-textual-criticism-and-the-masorah/l05-accents-and-cantillation-marks": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l01-hebrew-and-the-northwest-semitic-family": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l02-archaic-biblical-hebrew-features": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l03-late-biblical-hebrew-and-aramaic-influence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l04-foreign-loanwords-in-the-hebrew-corpus": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "biblical-hebrew/m81-upper-division/m04-comparative-semitics-and-historical-hebrew/l05-evolution-of-the-hebrew-script": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l01-macrosyntactic-signs-and-narrative-transitions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l02-focus-and-emphasis-in-word-order": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 660
+    },
+    "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l03-conditional-and-hypothetical-clauses": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l04-modal-uses-of-the-imperfect": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "biblical-hebrew/m81-upper-division/m05-discourse-analysis-and-complex-syntax/l05-syntax-of-direct-and-indirect-speech": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l01-legal-prose-and-covenantal-language": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 657
+    },
+    "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l02-prophetic-oracles-and-divine-speech": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l03-wisdom-literature-and-proverbial-syntax": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l04-apocalyptic-hebrew-in-daniel-and-zechariah": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "biblical-hebrew/m81-upper-division/m06-genre-specific-exegesis-and-interpretation/l05-integrating-grammar-into-theological": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m91-masters-level/m01-epigraphy-and-ancient-epigraphic-sources/l01-deciphering-the-gezer-calendar": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 697
+    },
+    "biblical-hebrew/m91-masters-level/m01-epigraphy-and-ancient-epigraphic-sources/l02-siloam-tunnel-inscription": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "biblical-hebrew/m91-masters-level/m01-epigraphy-and-ancient-epigraphic-sources/l03-epigraphic-samaria-and-lachish-ostraca": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "biblical-hebrew/m91-masters-level/m01-epigraphy-and-ancient-epigraphic-sources/l04-mesha-stele-and-moabite-parallels": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "biblical-hebrew/m91-masters-level/m01-epigraphy-and-ancient-epigraphic-sources/l05-paleographic-dating-methodologies": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "biblical-hebrew/m91-masters-level/m02-advanced-semitic-comparative-linguistics/l01-reconstructing-the-proto-semitic-phonology": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "biblical-hebrew/m91-masters-level/m02-advanced-semitic-comparative-linguistics/l02-ugaritic-parallels-to-hebrew-poetry": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    },
+    "biblical-hebrew/m91-masters-level/m02-advanced-semitic-comparative-linguistics/l03-akkadian-cognates-and-lexical-roots": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 663
+    },
+    "biblical-hebrew/m91-masters-level/m02-advanced-semitic-comparative-linguistics/l04-phoenician-and-punic-inscriptional-grammar": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m91-masters-level/m02-advanced-semitic-comparative-linguistics/l05-comparative-verbal-stem-morphologies": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "biblical-hebrew/m91-masters-level/m03-masoretic-tradition-and-textual-criticism/l01-tiberian-vocalization-and-accentuation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    },
+    "biblical-hebrew/m91-masters-level/m03-masoretic-tradition-and-textual-criticism/l02-comparing-aleppo-and-leningrad-codices": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "biblical-hebrew/m91-masters-level/m03-masoretic-tradition-and-textual-criticism/l03-septuagint-vorlage-and-retranslation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 664
+    },
+    "biblical-hebrew/m91-masters-level/m03-masoretic-tradition-and-textual-criticism/l04-qumran-biblical-scrolls-and-orthography": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "biblical-hebrew/m91-masters-level/m03-masoretic-tradition-and-textual-criticism/l05-eclectic-method-in-hebrew-textual-criticism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "biblical-hebrew/m91-masters-level/m04-advanced-discourse-and-information-structure/l01-information-structure-and-core-fronting": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "biblical-hebrew/m91-masters-level/m04-advanced-discourse-and-information-structure/l02-participant-tracking-in-narrative-discourse": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "biblical-hebrew/m91-masters-level/m04-advanced-discourse-and-information-structure/l03-macrosyntactic-signposts-and-paragraph": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "biblical-hebrew/m91-masters-level/m04-advanced-discourse-and-information-structure/l04-direct-speech-framing-and-quotative-frames": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "biblical-hebrew/m91-masters-level/m04-advanced-discourse-and-information-structure/l05-rhetorical-symmetry-in-prophetic-oracles": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665
+    },
+    "biblical-hebrew/m91-masters-level/m05-specialized-exegetical-methodologies/l01-exegetical-syntax-of-legal-codes": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "biblical-hebrew/m91-masters-level/m05-specialized-exegetical-methodologies/l02-linguistic-features-of-wisdom-literature": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "biblical-hebrew/m91-masters-level/m05-specialized-exegetical-methodologies/l03-apocalyptic-imagery-and-late-grammar": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 657
+    },
+    "biblical-hebrew/m91-masters-level/m05-specialized-exegetical-methodologies/l04-narrative-perspective-and-free-indirect": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 663
+    },
+    "biblical-hebrew/m91-masters-level/m05-specialized-exegetical-methodologies/l05-theological-lexicography-and-semantic-fields": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 662
+    },
+    "biblical-hebrew/m91-masters-level/m06-historical-development-of-biblical-hebrew/l01-archaic-biblical-hebrew-linguistic-markers": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "biblical-hebrew/m91-masters-level/m06-historical-development-of-biblical-hebrew/l02-standard-biblical-hebrew-prose-norms": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "biblical-hebrew/m91-masters-level/m06-historical-development-of-biblical-hebrew/l03-late-biblical-hebrew-and-persian-period": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "biblical-hebrew/m91-masters-level/m06-historical-development-of-biblical-hebrew/l04-scribal-changes-and-second-temple": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "biblical-hebrew/m91-masters-level/m06-historical-development-of-biblical-hebrew/l05-diachronic-methodologies-in-biblical-dating": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.6-flash",
+    "raw": "outline-raw-biblical-hebrew-20261210-075200.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3.6-flash",
-  "raw": "outline-raw-biblical-hebrew-20261210-075200.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- }
 }

@@ -25,7 +25,7 @@ Students should date Tel Dan Stele palaeography Aramaic king claims House David 
 
 
 Students should survey highland settlement patterns Iron Age villages Israel emergence archaeologies interpretations. Highland surveys farmsteads collared jars four room houses population growth. Archaeology Old Testament advanced level is Israel emergence settlement debates. Villages multiply highlands. Peoples emerge materially.
-
+ Settlement surveys highlands ground Israel emergence arguments material population data rather than texts alone.
 
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.

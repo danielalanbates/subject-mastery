@@ -27,7 +27,7 @@ Students should chart synopsis columns agreements term projects assignments Para
 
 
 Students should assess multiple attestation counts source dependencies Q Mark independent strata Gospel sayings deeds. Attestation models source hypotheses historical Jesus criteria applications depend. Synoptic problem advanced level is attestation source audits. Counts qualify. Sources condition criteria.
-
+ Source audits criteria applications let students qualify historical Jesus claims honestly.
 
 ## Key ideas
 - Synoptic problem Matthew Mark Luke agreements triple double single traditions source relationships pose.

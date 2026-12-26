@@ -25,7 +25,7 @@ Students should compare Gospel Thomas sayings Synoptics overlaps secrets kingdom
 
 
 Students should summarize Marcion biography Pontus teacher synod expulsions communities scriptures fortunes Marcionite churches centuries persist. Marcionite missionaries churches letters fathers attestations. Gnostic challenge advanced level is Marcionite movement histories. Marcion teaches dualism. Churches persist centuries.
-
+ Movement histories Marcionite churches show alternative Christianities institutional persistence centuries included.
 
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.

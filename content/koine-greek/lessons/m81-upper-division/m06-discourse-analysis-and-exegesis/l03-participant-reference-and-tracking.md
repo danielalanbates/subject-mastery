@@ -23,7 +23,7 @@ Divine referent tracking theos christos pronouns articles students map God Chris
 Switch reference conjunctions participles absolute constructions students track participant switches clauses. Genitive absolutes participant changes subordinate circumstances new subjects. Students should mark switches absolute participles passages. Tracking advanced level is switch reference grammar Greek. Absolutes switch subjects. Main clauses resume topics.
 
 Kinship role nouns participants sons fathers brothers slaves masters tracking students map relationships narratives epistles households codes. Relational nouns referents identities audiences infer. Students should chart kinship participant references passages. Participant reference advanced level is relational noun tracking. Roles identify persons. Families populate texts.
-
+ Chain maps referent expressions make participant continuity visible students silent reading miss.
 
 ## Key ideas
 - Participant tracking full noun phrases pronouns zeros referent accessibility expressions code.

@@ -23,7 +23,7 @@ Paragraph headings summaries students write outlines units functions labels. Hea
 Discourse outlines epistles students construct thesis units transitions particles markers arguments headings. Romans outline chapters movements conjunctions inferential oun therefore theologies turns. Students should test outline headings particle evidence. Syntactical outline advanced level is epistle discourse argument maps. Ouns conclude units. Gar grounds reasons.
 
 Narrative outlines Synoptic pericopes students boundaries participants settings crises summaries headings. Gospel episodes units traditional pericopes modern editions paragraphs compare. Students should outline Mark passages boundaries markers episodes. Outline advanced level is narrative unit evidence. Headings segment stories. Participants anchor units.
-
+ Heading revisions after clause work keep outlines honest arguments structures actually present.
 
 ## Key ideas
 - Syntactical outlines clauses hierarchies indentations brackets diagrams texts arguments structures map.

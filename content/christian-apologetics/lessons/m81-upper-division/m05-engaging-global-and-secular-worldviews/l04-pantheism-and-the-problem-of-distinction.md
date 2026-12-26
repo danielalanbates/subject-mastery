@@ -23,7 +23,7 @@ Students should compare pantheist panentheist theist creator distinctions God wo
 
 
 Students should present Spinoza substance seminar diagrams modes attributes necessitarian consequences. Spinoza presentations Ethics definitions God nature identities. Pantheism distinction advanced level is Spinoza presentation seminars. Monisms argued. Distinctions modalized attributes.
-
+ Spinoza presentations seminars monism consequences students diagram accurately.
 
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.

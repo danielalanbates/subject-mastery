@@ -23,7 +23,7 @@ Students should compare anatta Christian soul doctrines streams persons resurrec
 
 
 Students should practice anatta aggregate analyses meditation instructions persons clingings loosenings. Meditation aggregates contemplations self views loosenings. Buddhist metaphysics soul advanced level is contemplative anatta practice. Aggregates observed impermanence. Clingings cease suffering ends.
-
+ Contemplative practices aggregates students experience impermanence descriptions philosophers analyze.
 
 ## Key ideas
 - Anatta no self doctrine aggregates skandhas impermanence suffering marks existence Buddhist metaphysics deny.

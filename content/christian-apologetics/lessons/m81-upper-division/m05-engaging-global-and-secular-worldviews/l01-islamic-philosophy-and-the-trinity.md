@@ -25,7 +25,7 @@ Students should compare tawhid Trinity unity arguments Muslim Christian theologi
 
 
 Students should present tawhid objections Trinity Christians steelmanned responses seminars dialogues interfaith. Interfaith presentations persons natures accusations respectfully modeled. Islamic philosophy Trinity advanced level is interfaith Trinity dialogues practice. Objections heard fairly. Replies distinguish carefully.
-
+ Interfaith dialogues practiced seminars students respect objections Muslim partners actually raise.
 
 ## Key ideas
 - Tawhid Islamic absolute unity God shirk association sins Trinity persons number gods objections.

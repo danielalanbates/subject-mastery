@@ -23,7 +23,7 @@ Students should evaluate Habermas translation provisos cases religious speech pu
 
 
 Students should present secularization datasets seminars regional religions declines returns Berger Habermas frameworks. Data presentations Europe America global south religious change narratives. Post secularism advanced level is secularization data presentations. Regions differ. Narratives revise.
-
+ Regional datasets seminars Berger Habermas narratives students evaluate sociologically.
 
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.

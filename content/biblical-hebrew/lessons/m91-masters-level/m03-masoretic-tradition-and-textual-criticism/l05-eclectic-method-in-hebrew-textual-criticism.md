@@ -24,6 +24,12 @@ Students should then write a variant dossier for one difficult verse, presenting
 
 Students should finally present the ethics of textual decision making for sacred texts. Editors serve communities that reverence these writings. Transparency about uncertainty respects both scholarship and faith. Eclecticism ends in stewardship, not mastery.
 
+Students should also learn eye-skip mechanics in copied columns. Homoioarcton and homoioteleuton errors explain whole classes of omissions.
+
+Students should also practice writing apparatus entries in standard critical format. Format discipline forces completeness in witness citation.
+
+Students should also review a published critical edition's preface for stated principles. Stated principles reveal how editors balanced eclecticism against a base text.
+
 ## Key ideas
 - Eclectic method variant by variant witnesses Masoretic Qumran versions disciplined judgment case.
 - Transcriptional probability scribal harmonization omission smoothing harder reading explains direction corruption.

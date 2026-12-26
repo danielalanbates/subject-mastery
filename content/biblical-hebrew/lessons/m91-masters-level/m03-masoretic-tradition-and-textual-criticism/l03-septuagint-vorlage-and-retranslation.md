@@ -24,6 +24,12 @@ Students should also consider the Septuagint's own manuscript history and daught
 
 Students should finally present a retranslation case arguing for a non-Masoretic Hebrew reading. The case must survive rival explanations from translation technique. Students conclude by ranking the reading's probability. Probability language replaces certainty appropriately.
 
+Students should also study daughter versions such as Old Latin for prehexaplaric readings. Early daughter witnesses sometimes preserve Greek readings Origen displaced.
+
+Students should also profile one translator's handling of Hebrew participles. Participle rendering habits fingerprint translation technique quickly.
+
+Students should also argue both sides of a disputed retroversion in writing. Adversarial drafting exposes assumptions that single advocacy hides.
+
 ## Key ideas
 - Septuagint Vorlage Greek translation Hebrew parent differing Masoretic consonants retranslation recovery.
 - Retroversion principles misunderstandings definite consonants free renderings concealment calibration cases clear.

@@ -24,6 +24,12 @@ Students should also study fragment joining and reconstruction methods. Physical
 
 Students should finally present a plurality map for one book across Qumran, Masoretic, and Greek witnesses. The map should classify textual families and isolated readings. Students conclude by stating what plurality means for editing. Ancient diversity is the headline finding.
 
+Students should also study leather preparation and ruling in scroll production. Material preparation standards reflect scribal school discipline.
+
+Students should also compare Qumran orthography with inscriptional spelling from the same centuries. Scroll and stone habits together reconstruct contemporary writing norms.
+
+Students should also date one scroll by script and then check the radiocarbon range. Discussing agreement or tension teaches integrated dating judgment.
+
 ## Key ideas
 - Qumran scrolls millennium older codices orthography plene defective spelling pronunciation evidence.
 - Great Isaiah scroll closeness Masoretic text orthographic minor variants collation classification conservative.

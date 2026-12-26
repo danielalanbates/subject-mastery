@@ -24,6 +24,12 @@ Students should also study the Ben Asher and Ben Naphtali controversies recorded
 
 Students should finally defend an eclectic edition choice for a disputed verse before the seminar. The defense must cite codices, versions, and linguistic probability together. Students conclude by ranking the witnesses for that verse only. Local judgment beats global loyalty.
 
+Students should also examine colophons naming scribes and places of production. Colophons anchor manuscript history in named human labor.
+
+Students should also trace how print editions inherited Leningrad readings for centuries. Print dominance shaped what most readers received as the Hebrew text.
+
+Students should also inspect Aleppo facsimile pages for marginal Masoretic notes. Notes reveal the scholarly apparatus traveling with the biblical text.
+
 ## Key ideas
 - Aleppo Codex Aaron ben Asher exemplar authority lost portions reconstruction flagging requirements.
 - Leningrad Codex Samuel ben Yaakov complete text Biblia Hebraica standard practical witness.

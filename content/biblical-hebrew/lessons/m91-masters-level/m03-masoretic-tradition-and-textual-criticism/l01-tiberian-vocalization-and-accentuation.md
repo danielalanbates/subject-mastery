@@ -24,6 +24,12 @@ Students should also examine vocalization of foreign and rare words. Proper name
 
 Students should finally present a repointed passage with a defense before the seminar. The defense must weigh consonants, morphology, and parallels together. Students conclude by stating what Tiberian authority can and cannot settle. Balanced reverence is the goal.
 
+Students should also study how vowel points interact with weak consonants such as aleph and he. Weak consonant behavior explains many irregular pointings in verbs.
+
+Students should also transcribe one pointed verse from memory after study. Writing pointing from memory exposes gaps that recognition reading conceals.
+
+Students should also compare Tiberian accents with modern punctuation in a printed Bible. Modern editors often follow accent phrasing silently when they punctuate.
+
 ## Key ideas
 - Tiberian Masoretes vowel points accents ninth tenth centuries reading tradition written interpretation.
 - Seven vowel system reduced vowels stress syllable closure patterns pointing rules automaticity.

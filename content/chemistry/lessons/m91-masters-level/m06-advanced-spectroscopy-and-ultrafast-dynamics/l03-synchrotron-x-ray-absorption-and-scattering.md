@@ -17,7 +17,7 @@ Students should also study high-pressure synchrotron diffraction compressing mat
 Students should also examine Bragg coherent diffraction imaging reconstructing strain fields within single crystals during nanomechanics study. Phase retrieval algorithms invert diffraction patterns into three-dimensional displacement maps. Students should validate reconstructions against simulated strain distributions independently. Coherent imaging bridges microscopy and diffraction length scales frontierly. Operando strain mapping during battery cycling reveals mechanical degradation pathways.
 
 Students should also exploit anomalous scattering phasing crystallographic structures through wavelength tuning during macromolecular crystallography exercises. Bijvoet differences near absorption edges break Friedel symmetry enabling phase determination. Students should collect multi-wavelength datasets optimizing anomalous signal strengths. Selenomethionine labeling provides intrinsic anomalous scatterers for protein phasing routinely. Anomalous methods democratized experimental phasing for novel folds substantially.
-
+ Substantially democratized experimental phasing was enabled by anomalous dispersion methods for novel folds.
 
 ## Key ideas
 - XANES reports oxidation and coordination from edge features while EXAFS oscillations encode radial structure around absorbers.

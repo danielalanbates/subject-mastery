@@ -26,7 +26,7 @@ Silluq etnachta verse halves students diagram mid verse major pauses second halv
  Spacing groupings accents give visual syntax students silent reading often overlook entirely.
 
 Accent mistakes chanting students hear errors melodies syntax misunderstandings communities correct. Cantillation errors verse meanings pauses wrong groups words. Students should diagnose chant errors syntax accents. Marks advanced level is oral accent competence. Chants reveal parsing. Errors expose misunderstandings.
- Oral chant training accents fixes parses silent reading students habitually miss ambiguities. Ambiguities resolved accents chanting communities demonstrate parsing choices aloud publicly. Public chanting makes accent parsing decisions audible to whole congregations every week.
+ Oral chant training accents fixes parses silent reading students habitually miss ambiguities. Ambiguities resolved accents chanting communities demonstrate parsing choices aloud publicly. Public chanting makes accent parsing decisions audible to whole congregations every week. Teachers correct chant errors precisely because accents encode syntax newcomers cannot yet hear.
 
 ## Key ideas
 - Disjunctive accents etnachta tifcha segolta pauses verse clause hierarchies govern domains.

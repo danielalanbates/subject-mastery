@@ -1,0 +1,26 @@
+# The Hard Problem of Consciousness
+
+Hard problem consciousness Chalmers easy problems functions mechanisms neural correlates subjective experiences qualia redness pain tastes feels like. Easy problems discrimination integration attention reportability access consciousness functions science explains mechanisms. Hard problem why physical processes experiences subjective feels arise physical facts logical gaps explanatory gap Levine. Students must learn philosophy consciousness qualia functionalism physicalism panpsychism dualist responses. Consciousness advanced level is phenomenal experience metaphysics sciences gaps. Functions explain access. Feelings resist reduction.
+
+Qualia phenomenal character students define experiences. Redness looks like, pain hurts like, music sounds like subjective characters intrinsic qualities philosophers properties arguments. Students should use Nagel bat consciousness Thomas Nagel subjective character organisms perspectives arguments. Hard problem advanced level is phenomenal character metaphysics. Bats echolocate experiences unknown humans imaginatively.
+
+Explanatory gap arguments students formalize. Physical facts neural functional completeness subjective facts absence entailments logically gaps conceivability zombies metaphysical necessities debates. Students should compare Kripke identity contingencies Chalmers two dimensional semantics phenomenal concepts strategies. Consciousness advanced level is gap argument modal evaluation. Physical truths complete. Phenomenal truths excessive feel gaps.
+
+Physicalist responses students represent steelmanned. Phenomenal concept strategy cognitive neuroscience progress dissolution hard easy problems illusionism Frankish Dennett heterophenomenology. Students should test responses qualia realities illusionist eliminations experiences seemings. Hard problem consciousness advanced level is physicalism phenomenology explanatory debates. Illusions seem experiences. Feelings debate realities.
+
+For practice formalize explanatory gap Nagel qualia responses physicalist strategies evaluations. The Hard Problem of Consciousness at advanced level is subjective experience physical facts explanatory gaps metaphysics. Students distinguishing function feeling argue consciousness responsibly. Mechanisms access globally. Qualia feel privately.
+
+Neural correlates consciousness students survey scientific research programs global workspace integrated information theories. IIT phi consciousness quantities Tononi theories neuroscience candidates hard problem gaps remain. Students should distinguish correlates explanations phenomenal feels. Hard problem advanced level is neuroscience consciousness theories evaluations. Correlates found. Feelings unexplained reductions.
+
+Mary color room Jackson knowledge argument students formalize qualia new knowledge physicalism challenges. Mary knows physical facts release room learns color experiences phenomenal knowledge abilities acquaintance responses. Students should compare knowledge argument replies functional abilities. Consciousness advanced level is Jackson argument philosophy responses. Rooms teach colors? Experiences add knowledge.
+
+
+Panpsychism consciousness fundamentals students examine Strawson Goff ubiquity mental qualities matter metaphysics. Panpsychist properties proto phenomenal microexperiences combination problems subjects summing. Students should test panpsychist solutions hard problem combination objections. Consciousness advanced level is panpsychist metaphysics evaluations. Particles feel proto. Subjects combine mysteriously.
+
+
+## Key ideas
+- Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
+- Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.
+- Nagel bat subjective character organisms perspectives phenomenal qualities intrinsic experiences define.
+- Explanatory gap Levine physical completeness phenomenal entailments absent conceivability zombies argue.
+- Physicalist phenomenal concepts illusionism neuroscience dissolution responses hard problem challenge.

@@ -20,6 +20,11 @@ Quotative frames narrative transitions students mark speech introductions episod
 Indirect questions ki students parse reported inquiries content clauses questions embedded. Indirect interrogatives he asked who clauses reports. Students should distinguish direct questions indirect reported questions syntaxes. Direct indirect speech advanced level is embedded question grammar. Direct asks. Indirect reports asking.
 
 
+Embedded speech reports prophets students parse divine words mediated prophet reporters frames. Prophet speech frames God says prophet reports audiences. Students should bracket messenger mediations oracles. Speech syntax advanced level is prophetic mediation grammar. God speaks. Prophets report words.
+
+Nested quotations speeches students track speakers within speakers direct indirect shifts. Quotations inside quotations narratives dreams interpretations frames. Students should diagram nested speech Genesis Joseph dreams. Direct indirect advanced level is nested discourse voices. Speakers quote speakers. Frames nest deictic centers.
+
+
 ## Key ideas
 - Direct speech lemor quotative frames quoted words pronoun deictic shifts speakers voices present.
 - Indirect speech ki content clauses reporters paraphrases persons deictic centers shift mediated.

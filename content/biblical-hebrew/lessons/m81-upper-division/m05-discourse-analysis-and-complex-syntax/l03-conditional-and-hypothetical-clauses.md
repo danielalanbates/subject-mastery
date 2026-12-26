@@ -20,6 +20,11 @@ Conditional perfect imperfect combinations students chart protasis apodosis tens
 Wishes lu Lu wishes students translate hypothetical particles optative clauses impossibles. Lu clauses wishes situations speakers longings regrets. Students should render lu wishes bracketed impossibility English. Conditional advanced level is optative hypothetical particles. Lu longs. English wishes.
 
 
+Conditional omissions protases students recognize ellipsed if clauses apodoses contexts. If clauses implied apodosis fragments laws proverbs. Students should restore conditional protases contexts. Hypothetical advanced level is conditional ellipsis syntax. Ifs implied. Apodoses stand alone.
+
+General temporal ki when clauses students distinguish conditional temporal overlaps cases times. Ki when if clauses temporal conditionals laws narratives. Students should translate ki contexts temporal conditional readings. Conditional clauses advanced level is ki temporal conditional semantics. Whens condition cases. Temporalities stipulate.
+
+
 ## Key ideas
 - Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.
 - Imperfect perfect protasis apodosis combinations obligations sanctions promises outcomes syntaxes govern.

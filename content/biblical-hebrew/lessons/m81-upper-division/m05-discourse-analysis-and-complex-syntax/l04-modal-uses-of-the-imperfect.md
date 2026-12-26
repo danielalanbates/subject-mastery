@@ -20,6 +20,11 @@ Cohortative let us forms students parse first person volitives exhortations grou
 Precative imperfects prayers students identify please requests divine addresses. Precative imperfects petitions psalms prayers speakers humility. Students should distinguish precatives imperatives requests. Modal uses advanced level is prayer imperfect modality. Saints petition imperfectly. Gods addressed precatively.
 
 
+Imperfect permissions students parse may can allowed actions laws narratives grants. Modal permissives imperfects subjects authorized acts. Students should distinguish permission prediction obligation imperfects contexts clauses. Modal uses advanced level is permissive imperfect modality. May permits. Must obliges laws.
+
+Imperfect continuative actions students identify ongoing processes habitual imperfects narratives customs. Continuative imperfects ongoing simultaneous actions backgrounds. Students should map continuative imperfects narrative scenes. Imperfect modal advanced level is continuative habitual aspect distributions. Processes continue. Backgrounds imperfect simultaneous.
+
+
 ## Key ideas
 - Imperfect yiqtol futures obligations permissions possibilities generic habits modal continuum contexts span.
 - Prophetic future predictions law obligations imperfect stipulations speakers certainties duties distinguish.

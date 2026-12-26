@@ -20,6 +20,11 @@ Subject frontings pronouns contrasts students distinguish emphatic pronoun subje
 Verb frontings narrative emphases students examine verb initial surprises commands. Verb initial imperatives orders events emphases. Students should map verb positions peaks commands. Word order advanced level is verbal prominence syntax. Verbs command frontally. Events peak initially.
 
 
+Focal particles rak only ak exclusively students parse exclusive foci constituents scopes. Only particles constituents highlight exclusions translations. Students should identify exclusive foci passages laws narratives. Focus emphasis advanced level is exclusive particle syntax. Onlys restrict foci. Exclusives deny alternatives.
+
+Given new chains students trace referents articles Articles nouns given statuses discourse accessible entities. Students should compute accessibility chains pericopes participants. Word order advanced level is givenness chains syntax. Articles recall given. Indefinites introduce new.
+
+
 ## Key ideas
 - Default verb subject object narrative orders nominal subject predicate clauses canonical sequences form.
 - Fronted objects adverbials clause initial emphases contrasts topics frames constituent movements mark.

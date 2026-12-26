@@ -20,6 +20,11 @@ Participant shifts boundaries students mark name introductions pronoun switches 
 Temporal phrases transitions students catalogue then after days evening morning narrative clocks. Time adverbials scene shifts episodes chronologies. Students should map temporal boundaries pericopes days. Narrative transitions advanced level is temporal macrosyntax. Days open scenes. Evenings close episodes.
 
 
+Flashback disjunctive clauses students identify pluperfect anterior backgrounds episodes. Disjunctive perfect clauses prior events backgrounds mainlines. Students should mark anteriority clauses narrative sequences. Macrosyntactic advanced level is background anteriority grammar. Flashbacks disjoin. Mainlines resume.
+
+Summary transitions students mark phrases episodes closings openings next scenes. And it came to pass conclusions summaries. Students should outline Genesis cycle transitions summaries. Narrative transitions advanced level is summary boundary grammar. Summaries close episodes. Consecutives open new.
+
+
 ## Key ideas
 - Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.
 - Disjunctive waw pronoun subject openings backgrounds circumstances simultaneous settings clauses interrupt.

@@ -16,7 +16,7 @@ Success measurement movements contested students evaluate carefully. Policy vict
 
 
 Students documenting movements should archive rhetorical materials responsibly primary sources future scholars need. Movement ephemera speeches posters posts participants memories disappear without preservation efforts archivists activists undertake. Oral histories interviews leaders rank file participants counter narratives correct leader centric histories movements tell themselves. Social movement rhetoric advanced level is living history production students participate ethically. Document movements while making them.
- Archives built during mobilizations preserve voices institutional histories otherwise lose permanently over time in every generation.
+ Archives built during mobilizations preserve voices institutional histories otherwise lose permanently over time in every generation. Archivists working alongside organizers preserve materials mobilizations themselves generate daily.
 
 ## Key ideas
 - Social movement frames diagnose problems prognose solutions motivate participation collective identities.

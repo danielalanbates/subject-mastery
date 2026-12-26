@@ -24,7 +24,7 @@ Students should also examine steppe empires Xiongnu Turks next lesson following 
 
 Students should also study terraces and dams in Aksumite highlands. Waterworks sustained dense farming populations. Infrastructure evidence complements port histories.
 
-Researchers should also support Sudanese and Ethiopian excavation leadership. Local missions should direct priorities and training. Capacity building outlasts single projects easily.
+Researchers should also support Sudanese and Ethiopian excavation leadership. Local missions should direct priorities and training. Capacity building outlasts single projects very easily.
 
 ## Key ideas
 - Kerma Napata Meroe Kushite kingdoms Nubia Nile Piankhy Taharqa Meroitic iron pyramids.

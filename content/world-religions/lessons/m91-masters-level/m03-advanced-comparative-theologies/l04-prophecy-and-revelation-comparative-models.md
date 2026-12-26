@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Prophecy revelation models source mediation finality biblical Quranic shruti rival channels divine speech comparison.
 - Biblical typology predictive forthtelling apocalyptic functions coexist classification sample texts dominant function marking.

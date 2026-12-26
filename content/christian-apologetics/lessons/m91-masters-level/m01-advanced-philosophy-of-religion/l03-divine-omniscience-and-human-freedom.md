@@ -36,6 +36,8 @@ Students should also test middle knowledge against libertarian intuitions. Moral
 
 Students should also log foreknowledge models encountered in reading. Logged models become seminar comparison capital.
 
+Students should also present logged models in seminar rotation. Spoken comparison sharpens model scoring quickly.
+
 ## Key ideas
 - Foreknowledge problem modal precision consequence consequent necessity distinction formulation demands.
 - Boethian timeless eternity spectator model solution relocation critique timeless gaze present times.

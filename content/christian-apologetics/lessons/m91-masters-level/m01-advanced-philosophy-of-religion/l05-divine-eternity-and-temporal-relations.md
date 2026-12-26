@@ -36,6 +36,8 @@ Students should also test eternity language against grief and mourning. Consolat
 
 Students should also log eternity models encountered in reading. Logged models become seminar scoring capital.
 
+Students should also present logged models in seminar rotation. Spoken comparison sharpens model scoring quickly.
+
 ## Key ideas
 - Eternity timeless everlasting models Boethius whole simultaneous possession unending life definition.
 - Augustine created time priority without earlier paradox preposition careful creation temporal language.

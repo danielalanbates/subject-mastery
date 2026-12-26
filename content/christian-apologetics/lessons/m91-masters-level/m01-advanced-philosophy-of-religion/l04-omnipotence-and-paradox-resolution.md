@@ -36,6 +36,8 @@ Students should also test definitions against creation ex nihilo claims. Absolut
 
 Students should also log paradox formulations encountered in reading. Logged paradoxes become seminar tournament material.
 
+Students should also present logged paradoxes in seminar rotation. Spoken tournament sharpens resolution scoring quickly.
+
 ## Key ideas
 - Omnipotence paradox stone too heavy lift formalization horns coherent tasks definition power.
 - Aquinas impossible objects contradictions non-things power over nothing limitation no argument.

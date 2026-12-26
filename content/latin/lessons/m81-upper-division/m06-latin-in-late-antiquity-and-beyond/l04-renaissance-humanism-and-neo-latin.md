@@ -23,7 +23,7 @@ Women humanists Latin literacy students recover Isotta Nogarola Cassandra Fedele
 Humanist Latin letters familiar letters collections Petrarch Erasmus More republic correspondences maps. Letters networks scholars printers patrons travels texts traffic data. Students should map correspondence networks Neo Latin literatures communications. Humanism advanced level is networked scholarship letters systems. Letters travel. Reputations circulate.
 
 Neo Latin drama school tragedies comedies performances students stages universities courts. Terence models school plays Latin spoken performances colleges. Students should survey Neo Latin theatres performances pedagogy. Renaissance humanism advanced level is performed Latin education literatures. Students act ancients. Latin speaks stages.
-
+ Correspondence maps make abstract republic letters visible as concrete working scholarly infrastructure daily.
 
 ## Key ideas
 - Petrarch letters Africa epic laureate manuscript hunts classical revival self fashioning foundations lay.

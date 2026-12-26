@@ -23,7 +23,7 @@ Secular Latin songs Carmina Burana students sample clerical tavern love spring p
 Sequence masters Adam of St Victor sequences Victorine Paris liturgical poems scholastic hymnody. Rhythms rhymes doctrines liturgical feasts sequences perfected arts. Students should scan Adam sequences Christmas Easter theological poems. Hymnody medieval Latin is Victorine poetic theology heights. Adam sequences. Doctrines sing.
 
 Troping practices notation manuscripts students inspect tropers books Kyrie tropes chant embellishments. Students should read troped Kyries Gloria chant texts interpolations layers. Hymnody rhythm advanced level is liturgical embellishment creativity systems. Tropes gloss chants. Singers compose insertions.
-
+ Chant notation reading skills let students hear melodies texts editors print speech only.
 
 ## Key ideas
 - Ambrose iambic dimeter hymns congregational offices doctrines calendars Latin chant texts foundations lay.

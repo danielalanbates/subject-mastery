@@ -16,7 +16,7 @@ Temporal ecologies rhythms cycles systems students map calendars. Academic semes
 
 
 Comparative ecology studies settings students contrast cases systems vary. University writing programs workplace departments community organizations schools hospitals each ecologies actors technologies genres constraints unique configurations. Comparative maps principles transfer contexts local configurations recommendations adapt. Students ecological researchers should resist universal best practice claims maps contexts specifics support. Mapping rhetorical ecologies advanced level is comparative systems fieldwork. Cases contrast. Principles localize. Interventions fit habitats.
-
+ Comparative case reports let readers judge which ecological lessons transfer new settings responsibly.
 
 ## Key ideas
 - Rhetorical ecologies systems texts actors places technologies times mutually constitute writing activity.

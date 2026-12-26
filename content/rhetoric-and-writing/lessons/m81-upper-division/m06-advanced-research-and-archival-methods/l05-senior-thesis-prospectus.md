@@ -16,7 +16,7 @@ Post approval prospectus functions project management contract students revisit 
 
 
 Budget timelines prospectus sections students often underdevelop compared literature reviews. Library interlibrary costs archive travel participant incentives transcription equipment software access fees timelines sum project resources realistic totals. Committees funders institutional grants small awards applications budgets prospectus evidence financial planning competencies careers require. Students should consult grants offices library specialists service units costs hidden project plans. Prospectus credibility feasibility numbers working budgets demonstrate. Plans funded are plans finishable.
-
+ Consultations early prevent budget surprises derailing approved projects midyear badly.
 
 ## Key ideas
 - Thesis prospectus proposes question literature methods timeline significance committees evaluate feasibility promise.

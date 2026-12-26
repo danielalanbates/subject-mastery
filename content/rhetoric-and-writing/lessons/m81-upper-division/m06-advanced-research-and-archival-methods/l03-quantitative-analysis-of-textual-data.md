@@ -16,7 +16,7 @@ Human annotation judgments beneath computational labels deserve scrutiny student
 
 
 Software reproducibility textual pipelines students should document environments versions packages random seeds workflows. Notebooks scripts repositories computational findings reviewers rerun verify claims numbers papers present. Data privacy copyright texts corpora sharing constraints access controlled enclaves alternatives openness mandates balance. Students quantitative careers data stewardship standards employers journals increasingly gatekeep publication. Quantitative analysis textual data advanced level is reproducible measurement science texts. Pipelines documented. Claims rerunnable. Limits stated.
-
+ Students documenting environments carefully rerun analyses years later trust findings remain verifiable.
 
 ## Key ideas
 - Corpus quantitative analysis frequencies keywords concordances dispersion patterns language use quantify.

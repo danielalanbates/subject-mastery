@@ -30,6 +30,8 @@ Students should also construe Agricola syntax literally before paraphrase. Claus
 
 Students should also track Sejanus rise fall Annals narrative. Favorite court psychology illustrates power corruption.
 
+Students should also gloss Germania peoples Roman mirror constructions. Northern virtues indict Roman decadence implicitly.
+
 ## Key ideas
 - Tacitus Annals Tiberius Histories civil wars four emperors brevitas sententiae.
 - Irony insinuation psychological insight character dramatization senatorial courts hypocrisy.

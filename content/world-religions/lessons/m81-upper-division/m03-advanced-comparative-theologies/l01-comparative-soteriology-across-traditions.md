@@ -1,0 +1,21 @@
+# Comparative Soteriology Across Traditions
+
+Comparative soteriology across traditions salvation liberation moksha nirvana atonement enlightenment recoveries healings liberations humans sufferings. Soteriological diagnoses problems sins ignorance cravings bondages alienations remedies graces paths awakenings. Students must learn comparative soteriologies Christian atonement Hindu moksha Buddhist nirvana liberation Islamic falah models. Comparative soteriology advanced level is salvific diagnoses remedies traditions comparisons. Sins diagnosed variously. Liberations remedy diversely.
+
+Christian soteriologies students summarize atonement Christus Victor Anselm satisfaction Abelard moral influence Eastern theosis deifications. Atonement models penal substitutions ransom recapitulation government moral influences deification participation. Students should compare atonement theories scriptures traditions effects. Advanced comparative theologies level is Christian salvation models diversity. Victories won Christ. Deifications participations transform humans theosis East emphasizes.
+
+Hindu moksha students examine release samsara liberation atman Brahman identities karma duties devotion paths bhakti jnana karma raja. Moksha diagnoses ignorance bondage remedies knowledge devotion actions meditations selves realize Brahman. Students should compare moksha nirvana Christian salvation diagnoses ends. Comparative soteriology advanced level is Hindu liberation paths summations. Ignorances bind samsarically. Knowledges liberate identities Brahman realizations.
+
+Buddhist nirvana students analyze cessation craving ignorance suffering awakening extinguishment blowing out fires three poisons greed hatred delusion. Nirvana diagnoses dukkha tanhacraving anicca remedies eightfold paths enlightenments buddhas. Students should distinguish nirvana moksha salvation ends selves emptiness. Advanced comparative theologies level is Buddhist soteriological cessation summations. Cravings cease awakeningly. Selves empty liberate persons conventionally streams.
+
+For practice compare soteriological diagnoses remedies ends Christian Hindu Buddhist Islamic salvation models evaluations. Comparative Soteriology Across Traditions at advanced level is problems paths ends liberations saviors graces comparisons. Students distinguishing diagnoses remedies argue salvations comparatively accurately. Sins alienate Christians diagnose. Ignorances cravings Hindus Buddhists diagnose causes suffering bondages.
+
+Islamic falah students examine success worlds hereafter deeds judgments mercy intercessions prophetic salvations hopes. Falah diagnoses misguidance remedies guidance prophets scriptures deeds mercies. Students should compare falah Christian salvation Hindu liberation Buddhist nirvana ends evidences. Comparative soteriology advanced level is Islamic salvation hopes summations. Deeds weighed judgment mercies intercede prophets hopes.
+
+
+## Key ideas
+- Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
+- Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.
+- Buddhist nirvana craving cessation dukkha eightfold awakening three poisons fires extinguishment liberation ends.
+- Islamic falah successes this world next judgment deeds mercy prophets salvific Islamic hopes frame.
+- Diagnoses sins ignorance craving alienation remedies graces paths awakenings salvific traditions compare ends.

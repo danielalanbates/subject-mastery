@@ -1,0 +1,21 @@
+# Monistic Metaphysics and Non Dualism
+
+Monistic metaphysics non dualism Advaita Vedanta Brahman atman identity maya appearances Shankara nondual realities distinctions illusions. Monisms Spinoza substance modes Parmenides Eleatic unity Taoist unity yin yang complementarities. Students must learn monistic metaphysics Advaita nondualism Spinoza Tao dangers distinctions dissolutions. Monistic metaphysics advanced level is unity realities appearances identity metaphysics systems. Brahman alone real Shankara argues. Maya appearances superimpose ignorance.
+
+Advaita Vedanta students study Shankara Brahman nirguna saguna attributes without with knowledge liberations atman identity Scriptures sruti authorities. Advaita diagnoses ignorance superimpositions avidya adhyasa world appearances names forms Brahman sole reality sat chit ananda. Students should exegete Shankara commentaries Brahma Sutras Upanishads liberating knowledges. Non dualism advanced level is Advaita knowledge liberation metaphysics. Atmans Brahman identities realize. Mayas appearances dissolve knowledge awakening.
+
+Spinoza monism students compare substance attributes modes one infinite substance Deus sive Natura necessitarian determinisms. Spinoza effects unfold substance necessarily minds bodies parallel attributes expressions. Students should contrast Spinoza necessitarian monism Advaita maya unreality appearances. Monistic metaphysics advanced level is Spinozist substance monism necessitarian systems. Substances self caused singularly. Modes follow necessarily attributes expressions finitely.
+
+Taoist nondual unity students examine wu wei non action yin yang reversals Tao ineffable nameless mother spontaneity naturalness. Tao Te Ching sage rulers non interventions uncarved block pu simplicity. Students should compare Taoist complementarities Advaita identities Spinoza modes unity metaphysics. Non dualism advanced level is Taoist dyadic unity spontaneities philosophies. Opposites complement reversals. Sages align Tao effortlessly wu wei.
+
+For practice compare Advaita Spinoza Tao unity appearances identities complementarities distinctions problems. Monistic Metaphysics and Non Dualism at advanced level is Brahman substance Tao realities modes manifestations systems. Students distinguishing monisms theisms pantheisms argue unity metaphysics precisely. Brahman real alone Advaita claims. Substances God nature Spinoza identifies.
+
+Kashmir Shaivism nondualism students glimpse Shiva consciousness recognition pratyabhijna manifestation abhasa freedoms. Pratyabhijna recognition Shiva selves identities manifestations freedoms consciousness lights. Students should compare Shaivite recognition Advaita identities Spinoza modes monisms. Monistic metaphysics advanced level is Shaivite recognition nondualism summations. Selves recognize Shiva identities. Manifestations appear consciousness freely.
+
+
+## Key ideas
+- Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
+- Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.
+- Spinoza one substance attributes thought extension modes minds bodies parallel necessitarian expressions follow.
+- Taoist wu wei yin yang reversals pu uncarved simplicity ineffable Tao sages align spontaneously.
+- Parmenides Eleatic unity being monisms origins distinctions appearances problems philosophical traditions raise.

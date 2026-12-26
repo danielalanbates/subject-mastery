@@ -1,0 +1,21 @@
+# Prophecy and Revelation Comparative Models
+
+Prophecy revelation comparative models prophets vocations oracles ecstasies dreams visions scriptures inspired revelations Qur'an Vedas sruti heard seers. Prophetic mediations Moses distinctions Deuteronomy tests prophets Jeremiah Hananiah conflicts true false voices. Students must learn comparative prophecy revelation models biblical Qur'anic Hindu Buddhist enlightenment awakenings. Prophecy revelation advanced level is inspired mediations authenticity tests traditions comparisons. Prophets speak God. Seers hear eternal Vedas.
+
+Biblical prophecy models students examine office ecstatic schools guilds sons prophets court prophets Deuteronomy tests dreams visions words events signs fulfillments. Prophets mediators covenant heralds lawsuits indictments musicians ecstasies Hannah Samuel Saul bands. Students should assess prediction functions covenant prosecutions literatures prophets. Revelation comparative advanced level is Hebrew prophet mediations covenants. Words covenant lawsuits speak. Signs tests prophets Deuteronomy criteria provide.
+
+Qur'anic revelation models students study wahy inspirations angelic Gabriel Muhammad recorder revelations scribes memorizers huffaz cadenced prose inimitability ijaz challenges. Qur'an recited revealed parts Meccan Medinan surahs abrogations verses commands. Students should compare Muhammad prophet recipient scribe communities. Scribal memorizations. Prophecy revelation advanced level is Qur'anic wahy models. Gabriels deliver words. Memorized communities preserve recitations orally textually.
+
+Hindu sruti smriti revelations students survey heard Vedas eternal authorless seers rishis shruti heard traditions smriti remembered epics laws. Vedas apaurusheya unauthored eternal sounds seers discover mantra cognitions hear. Students should compare biblical personal revelations Hindu authorless eternal heard scriptures. Comparative models advanced level is sruti eternal revelation models. Rishis hear Vedas eternally. Smritis remember traditions humanly authored.
+
+For practice compare prophetic vocations tests Qur'anic wahy sruti authorless Buddhist awakenings revelation models. Prophecy and Revelation Comparative Models at advanced level is mediations inspirations scriptures authenticity criteria traditions. Students distinguishing personal authorless revelations argue prophecy comparatively precisely. Prophets covenant speak personally relationally. Vedas heard authorlessly eternally soundly.
+
+Buddhist revelation awakenings students examine Buddha enlightenment discoveries Four Truths teachings scriptures tripitaka councils preservations. Buddhas awaken truths teach paths disciples councils recite sermons scriptures compiled. Students should compare awakened teacher revelations biblical prophetic Qur'anic wahy sruti models. Revelation comparative advanced level is Buddhist awakening revelation summations. Buddhas discover truths meditatively. Disciple councils preserve teachings memorized.
+
+
+## Key ideas
+- Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
+- Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.
+- Hindu sruti heard authorless Vedas rishis seers eternal sounds smriti remembered traditions human authored distinguish.
+- Buddhist awakenings enlightenments Buddha discoveries paths truths teachings teachers revelations personal awakenings contrast models.
+- False prophecy tests Deuteronomy Jeremiah Hananiah predictive covenantal criteria prophets assess communities truth claims.

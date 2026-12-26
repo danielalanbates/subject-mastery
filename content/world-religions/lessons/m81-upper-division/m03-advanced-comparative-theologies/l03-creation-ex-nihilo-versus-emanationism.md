@@ -1,0 +1,21 @@
+# Creation Ex Nihilo Versus Emanationism
+
+Creation ex nihilo versus emanationism God creates nothing eternal matter forms worlds Greek demiurges Plotinus emanations flows One Nous Soul cosmos. Ex nihilo doctrines Genesis theologies Athanasius creatio ex nihilo second century anti Gnostic creator distinctions creatures contingencies. Students must learn creation models ex nihilo emanation demiurgic formations eternal matters theologies. Creation emanation advanced level is cosmogony origins theologies comparisons. Worlds begin ex nihilo Christians confess. Forms flow eternally emanationists propose.
+
+Ex nihilo doctrine students trace second century theologies Theophilus Irenaeus matter creation God omnipotence anti eternalisms. Plato Timaeus demiurge preexisting receptacle disordered matters dualisms Gnostic evil creators. Students should compare ex nihilo Platonic demiurgic cosmogonies creation goodness. Creation ex nihilo advanced level is patristic cosmogony anti Gnostic arguments. Matter created good. Demiurges order preexistence disorderly Plato proposes.
+
+Emanation Plotinus students study One overflow Nous Intellect Soul hypostases processions reversions contemplations matter privation evils. Neoplatonic emanations eternally process One goodness contemplative generations forms matter last reflections. Students should diagram Plotinus hypostasis processions returns souls ascensions. Versus emanationism advanced level is Neoplatonic procession metaphysics. Ones overflow necessarily eternally. Souls return contemplatively ascending One.
+
+Islamic Hindu emanations students survey Sufi wahdat al wujud Ibn Arabi being manifestations theophanies, Hindu manifestation lila play purposes Brahman worlds. Emanation cosmologies eternities creations divine self disclosures realities manifestations. Students should compare emanationist theistic ex nihilo creator creature distinctions contingencies. Creation ex nihilo advanced level is comparative cosmogony emanations systems. Beings manifest God theophanically Sufis describe. Plays manifest Brahman Hindus portray cosmically.
+
+For practice diagram ex nihilo demiurgic Plotinian emanation cosmogonies creator distinctions contingencies goodness evaluations. Creation Ex Nihilo Versus Emanationism at advanced level is beginnings creations processions manifestations theologies origins. Students distinguishing creations emanations argue cosmogonies comparatively metaphysically. Nothing precedes worlds ex nihilo theistically. Ones overflow emanationist metaphysically eternally.
+
+Avicenna emanation necessary existences intelligences celestial souls philosophers emanations eternally worlds. Ibn Sina Necessary Existent simplicity emanations intellects spheres souls eternal creations. Students should compare Avicenna Plotinus Christian ex nihilo cosmogonies necessities contingencies. Versus emanationism advanced level is Avicennan emanation cosmologies summations. Necessaries emanate intelligences eternally. Contingents receive existences possibles.
+
+
+## Key ideas
+- Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
+- Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.
+- Plotinus One Nous Soul hypostases processions reversions contemplations matter privation evils emanate.
+- Ibn Arabi wahdat al wujud being manifestations theophanies Sufi emanation cosmologies self disclose.
+- Creator creature distinctions contingencies goodness necessary processions ex nihilo emanation models students compare.

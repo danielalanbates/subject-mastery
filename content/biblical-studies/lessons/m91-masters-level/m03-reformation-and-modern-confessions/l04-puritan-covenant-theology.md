@@ -17,7 +17,7 @@ Students should also study Puritan practical divinity through Baxter's Christian
 Students should also examine covenant theology in African and Asian Reformed churches through contextual appropriations conversion indigenizations during world Christianity study. Korean Presbyterian covenant emphasis fused revivalism with national identity missions. Students should analyze contextual theological developments receiving federal frameworks externally originating. Global Reformed traditions transform inherited architectures creatively local syntheses. Covenant theology's world Christianity travels reveal adaptability strengths.
 
 Students should also study covenant renewals through church-owned covenant documents New England congregations periodically reaffirmed liturgically during worship history study. Covenant renewals enacted communal identity reconstitution ritually after revival declensions perceived. Students should analyze renewal liturgies' scriptural collages covenant memory constructing. Ritualized covenants embodied federal theology congregationally performed regularities. Liturgical covenant practices ground systematic abstractions empirically.
- Empirically systematic abstractions are grounded by liturgical covenant practices performed regularly.
+ Empirically systematic abstractions are grounded by liturgical covenant practices performed regularly. indeed.
 
 ## Key ideas
 - Federal covenant schemes architected Reformed systematics integrating election, church, and ethics covenantally.

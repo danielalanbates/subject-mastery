@@ -17,7 +17,7 @@ Students should also study pietist hymnody through Gerhardt and Freylinghausen c
 Students should also examine Herrnhut Moravian diaspora settlements' economic organizations through communal household systems (choirs) externally missionary-supported during communal studies. Choir houses structured lifecourse stages gender-segregated communally disciplined. Students should evaluate Moravian communalism's evangelistic efficiencies and human costs documented. Pietist communal experiments test gathered-church ideals institutional scale. Moravian archives remain rich resources pietism scholarship continues mining.
 
 Students should also analyze pietist diary practices through spiritual journals recording regeneration progress daily self-examination disciplines during devotion history study. Diary technologies formed pietist subjectivities through written introspection methodically. Students should compare diary conventions across class and gender positions accessibly written. Ego-documents preserve interiority formations sermons alone cannot evidence sufficiently. Pietist self-writing archives enrich lived religion historiography substantially.
- Substantially lived religion historiography is enriched by pietist self-writing archives preserved.
+ Substantially lived religion historiography is enriched by pietist self-writing archives preserved. indeed.
 
 ## Key ideas
 - Pietist collegia and Halle institutions reformed established churches toward heartfelt regeneration and practical activism.

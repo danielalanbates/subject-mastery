@@ -17,7 +17,7 @@ Students should also study radical reformation women's prophetic roles through U
 Students should also examine radical ecclesiology's global diffusions through Mennonite World Conference and Pentecostal analogies contemporary gathered churches comparatively during world Christianity study. Voluntary membership theologies resonate Pentecostal independent churches growth patterns globally. Students should avoid direct genealogical claims where analogical comparison more accurate methodologically. Structural similarities illuminate gathered church dynamics across centuries convergently. Comparative ecclesiology benefits radical traditions inclusion mainstream narratives.
 
 Students should also study radical communities' hymnody and martyrologies through Martyrs Mirror preservation functions during memory studies. Van Braght's compendium curated Anabaptist suffering narratives identity-forming for descendants. Students should analyze martyr stories' pedagogy shaping nonresistance commitments intergenerationally. Memory texts constitute ecclesiological formation resources functionally. Radical traditions survive through narrative transmission mechanisms documentably.
- Documentably through narrative transmission mechanisms radical traditions survive functionally as scenarios.
+ Documentably through narrative transmission mechanisms radical traditions survive functionally as scenarios. indeed in memory.
 
 ## Key ideas
 - Gathered voluntary congregations replaced territorial parish establishments through covenant discipline and believer's baptism enactments.

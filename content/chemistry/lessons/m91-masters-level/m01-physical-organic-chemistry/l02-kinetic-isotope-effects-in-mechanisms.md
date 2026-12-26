@@ -1,0 +1,27 @@
+# Kinetic Isotope Effects in Mechanisms
+
+Kinetic isotope effects measure rate differences upon isotopic substitution revealing bond cleavage in rate-determining steps. Primary deuterium effects near seven arise principally from zero-point energy differences in C-H stretching modes. Secondary effects smaller magnitudes report hybridization changes and hyperconjugation shifts at reacting centers. Heavy atom isotope effects for carbon, nitrogen, and oxygen provide complementary mechanistic constraints. Tritium effects amplify deuterium signals for sensitive detection in mixed labeling experiments. Students should predict expected effect magnitudes semiclassically before interpreting measurements mechanistically.
+
+Temperature dependence distinguishes semiclassical from tunneling contributions to hydrogen transfer rates. Arrhenius prefactor ratios below semiclassical bounds signal tunneling involvement in proton transfers. Bell criteria flag tunneling through inflated isotope effects and anomalous activation parameters jointly. Enzymatic hydrogen transfers exhibit tunneling signatures debated through temperature studies extensively. Students should measure effects across temperatures rather than single-point comparisons alone. Single-temperature effects cannot separate tunneling from semiclassical origins reliably.
+
+Normal and inverse isotope effects report transition state vibrational tightening or loosening patterns. Inverse secondary effects indicate increased bonding constraints at the reacting carbon center. Equilibrium isotope effects on pre-equilibria multiply observed kinetic effects complicating interpretation. Commitment factors mask intrinsic effects when substrates saturate enzyme active sites. Northrop methods extract intrinsic effects from observed values through forward commitment analysis. Students should design experiments minimizing commitment masking where intrinsic effects are sought.
+
+Carbon-13 effects near one point zero three diagnose C-C bond cleavage timing in decarboxylations. Nitrogen-15 effects distinguish nucleophilic attack versus leaving group departure rate limitation. Oxygen-18 effects probe phosphoryl transfer mechanisms including associative versus dissociative characters. Multiple isotope effect combinations constrain transition state structures multidimensionally powerfully. Students should combine at least two isotopic probes for persuasive mechanistic arguments. Single-effect interpretations remain vulnerable to alternative explanations.
+
+Solvent isotope effects report proton inventory mechanisms in aqueous catalysis systems. Proton inventory curvature distinguishes single-proton from multiproton transition state contributions. Fractionation factors quantify site-specific isotope preferences in hydrogen-bonded networks. Students should fit proton inventories with stoichiometry models rather than eyeballing curvature. Solvent effects complement substrate labeling mechanistic evidence valuably.
+
+For practice, students should determine deuterium effects for a C-H cleavage reaction by parallel rate comparisons. They should measure temperature dependence extracting activation parameters for hydrogen and deuterium substrates. They should then assess tunneling criteria against semiclassical predictions quantitatively. Discussion should address commitment and secondary effect contributions to their values. That exercise teaches isotope effect interpretation rigorously.
+
+Students should also study kinetic isotope effects in enzyme catalysis distinguishing chemistry from conformational steps during enzymology study. Viscosity variation tests diffusional masking of intrinsic chemical isotope effects. Pre-steady-state burst kinetics isolate elementary steps isotope-sensitive or otherwise. Students should combine isotope effects with viscosity and pH profiles mechanistically. Enzymatic mechanism assignments require multi-probe convergence convincingly.
+
+Students should also examine isotope effects in C-H activation catalysis guiding mechanism proposals during organometallic study. Large primary effects support rate-limiting C-H cleavage in many metal systems. Absent effects implicate substrate binding or reductive elimination as turnover-limiting instead. Students should measure effects under catalytic turnover conditions specifically. Stoichiometric effects may misrepresent catalytic rate limitation importantly.
+
+Students should also measure solvent isotope effects in general acid-base catalysis during aqueous mechanism exercises. Fractionation analysis distinguishes proton transfer stoichiometry in transition states. Gross-Butler models fit proton inventories testing single versus multiple proton flights. Students should control pD meter corrections scrupulously in such measurements. Solvent isotope rigor requires activity corrections often neglected casually.
+
+
+## Key ideas
+- Primary isotope effects diagnose bond cleavage through zero-point energy differences between isotopologues.
+- Temperature dependence and prefactor analysis distinguish hydrogen tunneling from semiclassical transfer mechanisms.
+- Secondary and heavy-atom effects constrain hybridization, timing, and transition state structures complementarily.
+- Commitment masking and equilibrium contributions require intrinsic effect extraction through forward commitment analysis.
+- Enzyme and catalysis applications integrate isotope effects with viscosity, pH, and kinetic probes mechanistically.

@@ -1,0 +1,27 @@
+# Linear Free Energy Relationships
+
+Linear free energy relationships correlate reaction rates or equilibria with substituent constants quantifying electronic effects. Hammett equations relate logarithmic rate ratios to sigma constants derived from benzoic acid ionization benchmarks. Reaction constants rho measure sensitivity to substituent electronic perturbations for each reaction series. Electron-donating substituents accelerate reactions with negative rho through transition state stabilization. Meta and para sigma values separate resonance from inductive contributions using sigma-plus and sigma-minus scales. Students should fit Hammett plots identifying mechanistic breaks where rate-determining steps change.
+
+Bronsted relationships correlate catalysis rates with acid-base strengths through alpha and beta exponents. Exponents between zero and one indicate partial proton transfer in transition states fractionally. Curvature in Bronsted plots signals changing mechanisms or diffusion limits emerging across series. Eigen curvature models transition state movement along reaction coordinates coupling thermodynamics kinetics. Students should interpret curvature mechanistically rather than forcing linear fits through obvious breaks. Mechanistic continuity assumptions underlying linear correlations require explicit testing.
+
+Taflove and Yukawa-Tsuno enhancements incorporate resonance demand parameters refining Hammett treatments. Swain-Lupton dual-parameter models separate field and resonance contributions quantitatively. Superacid and strongly electron-demanding reactions require specialized sigma scales for cationic centers. Heterocyclic systems extend correlations through modified substituent constants calibrated independently. Students should select scales matching electronic demands of their reaction centers. Scale misuse generates spurious correlations obscuring mechanistic insight.
+
+Steric effects complement electronic parameters through Charton and Taft steric scales. Taft polar and steric separation originated in ester hydrolysis kinetics analysis. Es constants quantify substituent bulk impeding reactions through crowded transition states. Multiparameter regressions combining electronic and steric terms model complex series legitimately. Students should guard against overfitting with too many parameters for available data points. Cross-validated predictive performance validates multiparameter models credibly.
+
+Applications diagnose mechanisms including charge development, bond cleavage timing, and resonance participation. Negative rho values indicate positive charge build-up accelerating with donor substituents. Large absolute rho magnitudes signal extensive electronic reorganization in transition states. Solvent changes alter rho sensitivities revealing charge dispersal roles environmentally. Students should compare rho across solvents and temperatures for mechanistic triangulation. Temperature-dependent rho separates enthalpic from entropic substituent contributions.
+
+For practice, students should measure rates for a substituted reaction series under controlled conditions. They should construct Hammett plots testing linearity and identifying outliers mechanistically. They should then apply dual-parameter analysis separating field and resonance effects. Discussion should address substituent constant selection for their reaction center. That exercise teaches LFER interpretation rigorously.
+
+Students should also study Hammett correlations in catalysis informing ligand design for transition metal systems during organometallic reading. Electronic parameters for phosphine ligands correlate oxidative addition rates predictively. Steric buried volume descriptors complement electronic scales for ligand effects comprehensively. Students should integrate LFER thinking into catalyst optimization programs. Quantitative ligand maps accelerate catalyst discovery beyond intuition.
+
+Students should also examine machine learning extensions predicting rho values from molecular descriptors during computational study. Graph neural networks learn substituent effects across reaction classes data-drivenly. Interpretability of learned electronic representations remains under active investigation. Students should benchmark learned models against classical Hammett baselines honestly. Predictive gains without mechanistic insight still guide experimental prioritization usefully.
+
+Students should also apply LFER analysis to enzyme substrate series quantifying transition state electronic demands during biocatalysis study. Hammett correlations for para-substituted phenyl substrates reveal charge development in enzymatic steps. Deviations from linearity flag binding versus chemistry rate limitation changes. Students should combine LFER with isotope effects for mechanistic convergence. Multi-probe physical organic analysis strengthens enzymatic mechanism assignments.
+
+
+## Key ideas
+- Hammett constants quantify substituent electronic effects correlating rates through reaction sensitivity parameters rho.
+- Bronsted exponents measure fractional proton transfer with curvature signaling mechanism changes along reaction series.
+- Dual-parameter and resonance-enhanced scales separate field, resonance, and steric contributions multiparametrically.
+- Mechanistic breaks, solvent dependence, and temperature studies triangulate charge development in transition states.
+- Ligand electronic maps and learning models extend LFER logic into catalysis and computational prediction.

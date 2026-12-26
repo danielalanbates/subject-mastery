@@ -16,6 +16,8 @@ Students should also study transformative participatory designs through advocacy
 
 Students should also examine ethics reflexivity mixed methods geography next lesson following themes following sequence following advanced mixed methods qualitative GIS following. Students should assess legitimation sample integration weakness conversion inside outside interpretations. Paradigm pragmatism critical realism feminist standpoints mixed methods justifications. Graduate researchers should use legitimation frameworks designs. Research thus strand integrations inferences students philosophically ground.
 
+Students should also draw a one-page integration diagram. The diagram should show strand order, sample links, analysis points, and planned joint displays. Reviewers can then judge whether the design truly integrates strands.
+
 ## Key ideas
 - Creswell Plano Clark convergent explanatory exploratory sequential multiphase transformative mixed designs priorities timings.
 - QUAN QUAL notation arrows plus equal joint displays meta inferences concurrent sequential integration points.

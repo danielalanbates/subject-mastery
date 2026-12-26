@@ -16,6 +16,8 @@ Students should also study feminist ethics through relational obligations care r
 
 Students should also examine geospatial data science machine learning next module following themes following sequence following geospatial data science machine learning following. Students should assess researcher decisions sampling interpretations representations exclusions languages audits. Community agreements ownership sovereignty publications returns benefits protections. Graduate geographers should master ethics reflexivity accounts. Reflexivity thus self critical research power knowledge students practice.
 
+Students should also revisit positionality after fieldwork ends. Later reflection can reveal how access, language, and funding shaped the evidence. Those lessons should inform future partnerships and data stewardship.
+
 ## Key ideas
 - Pillow reflexivities recognition naming confession catharsis uncomfortable beyond journals positionality discomfort critiques.
 - Guillemin Gillam relational microethics procedural IRB ethics in practice everyday moments consent harms ownership.

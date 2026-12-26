@@ -16,6 +16,8 @@ Students should also study spatial qualitative coding through geographically cod
 
 Students should also examine participatory mapping counter mapping next lesson following themes following sequence following advanced mixed methods qualitative GIS following. Students should assess confidentiality obfuscation sensitive locations participants places representation ethics. Geonarrative visualizations linked transcripts images locations times themes analyses. Graduate researchers should master qualitative GIS ethics representations. Data GIS thus stories places maps students connect.
 
+Students should also test their linked displays with participants. Participant review can reveal misplaced features, missing places, and labels that do not match local usage. Corrections improve both spatial accuracy and interpretive trust.
+
 ## Key ideas
 - Dunn Elwood qualitative GIS narratives interviews observations multimedia linked relational databases spatial representations.
 - Kwan geonarratives trajectories activity spaces temporal diaries perceived geographies interactive multimedia maps.

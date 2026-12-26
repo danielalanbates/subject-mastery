@@ -1683,7 +1683,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 725
+      "words": 725,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m01-comparative-legal-systems/l02-religious-and-customary-legal-systems": {
       "date": "2026-12-25",
@@ -1694,7 +1701,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 733
+      "words": 733,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m01-comparative-legal-systems/l03-mixed-jurisdictions-and-legal-pluralism": {
       "date": "2026-12-25",
@@ -1705,7 +1719,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 749
+      "words": 749,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m01-comparative-legal-systems/l04-comparative-constitutional-structures": {
       "date": "2026-12-25",
@@ -1716,7 +1737,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 724
+      "words": 724,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m01-comparative-legal-systems/l05-legal-transplants-and-convergence": {
       "date": "2026-12-25",
@@ -1727,7 +1755,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 717
+      "words": 717,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m02-international-law-and-transnational/l01-sources-and-subjects-of-international-law": {
       "date": "2026-12-25",
@@ -1738,7 +1773,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 762
+      "words": 762,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m02-international-law-and-transnational/l02-state-responsibility-and-dispute-settlement": {
       "date": "2026-12-25",
@@ -1749,7 +1791,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 743
+      "words": 743,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m02-international-law-and-transnational/l03-international-courts-and-tribunals": {
       "date": "2026-12-25",
@@ -1760,7 +1809,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 767
+      "words": 767,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m02-international-law-and-transnational/l04-private-international-law-foundations": {
       "date": "2026-12-25",
@@ -1771,7 +1827,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 790
+      "words": 790,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m02-international-law-and-transnational/l05-transnational-commercial-arbitration": {
       "date": "2026-12-25",
@@ -1782,7 +1845,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 763
+      "words": 763,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m03-advanced-corporate-and-securities-law/l01-securities-offerings-and-registration": {
       "date": "2026-12-25",
@@ -1793,7 +1863,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 770
+      "words": 770,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m03-advanced-corporate-and-securities-law/l02-continuous-disclosure-and-insider-trading": {
       "date": "2026-12-25",
@@ -1804,7 +1881,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 805
+      "words": 805,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m03-advanced-corporate-and-securities-law/l03-corporate-governance-and-fiduciary-duties": {
       "date": "2026-12-25",
@@ -1815,7 +1899,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 718
+      "words": 718,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m03-advanced-corporate-and-securities-law/l04-mergers-acquisitions-and-takeover-defense": {
       "date": "2026-12-25",
@@ -1826,7 +1917,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 777
+      "words": 777,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m03-advanced-corporate-and-securities-law/l05-financial-regulation-and-systemic-risk": {
       "date": "2026-12-25",
@@ -1837,7 +1935,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 785
+      "words": 785,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m04-alternative-dispute-resolution/l01-negotiation-strategy-and-tactics": {
       "date": "2026-12-25",
@@ -1848,7 +1953,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 702
+      "words": 702,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m04-alternative-dispute-resolution/l02-mediation-process-and-representation": {
       "date": "2026-12-25",
@@ -1859,7 +1971,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
+      "words": 676,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m04-alternative-dispute-resolution/l03-arbitration-law-and-procedure": {
       "date": "2026-12-25",
@@ -1870,7 +1989,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 718
+      "words": 718,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m04-alternative-dispute-resolution/l04-dispute-system-design-and-policy": {
       "date": "2026-12-25",
@@ -1881,7 +2007,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 701
+      "words": 701,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m04-alternative-dispute-resolution/l05-international-arbitration-enforcement": {
       "date": "2026-12-25",
@@ -1892,7 +2025,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 801
+      "words": 801,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m05-law-technology-and-digital-rights/l01-data-protection-and-privacy-regimes": {
       "date": "2026-12-25",
@@ -1903,7 +2043,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 854
+      "words": 854,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m05-law-technology-and-digital-rights/l02-cybersecurity-law-and-incident-response": {
       "date": "2026-12-25",
@@ -1914,7 +2061,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 829
+      "words": 829,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m05-law-technology-and-digital-rights/l03-artificial-intelligence-liability": {
       "date": "2026-12-25",
@@ -1925,7 +2079,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 818
+      "words": 818,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m05-law-technology-and-digital-rights/l04-platform-regulation-and-digital-markets": {
       "date": "2026-12-25",
@@ -1936,7 +2097,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 845
+      "words": 845,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m05-law-technology-and-digital-rights/l05-emerging-technology-and-legal-frontiers": {
       "date": "2026-12-25",
@@ -1947,7 +2115,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 775
+      "words": 775,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m06-specialized-regulatory-practice/l01-health-care-law-and-policy": {
       "date": "2026-12-25",
@@ -1958,7 +2133,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 774
+      "words": 774,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m06-specialized-regulatory-practice/l02-bioethics-law-and-human-rights": {
       "date": "2026-12-25",
@@ -1969,7 +2151,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 738
+      "words": 738,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m06-specialized-regulatory-practice/l03-environmental-law-and-climate-policy": {
       "date": "2026-12-25",
@@ -1980,7 +2169,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 786
+      "words": 786,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m06-specialized-regulatory-practice/l04-energy-law-and-regulatory-transition": {
       "date": "2026-12-25",
@@ -1991,7 +2187,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 823
+      "words": 823,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "law-basics/m91-masters-level/m06-specialized-regulatory-practice/l05-financial-services-regulation-and-fintech": {
       "date": "2026-12-25",
@@ -2002,7 +2205,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 766
+      "words": 766,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

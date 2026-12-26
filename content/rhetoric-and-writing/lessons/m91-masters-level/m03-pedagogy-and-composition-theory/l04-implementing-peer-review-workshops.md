@@ -24,6 +24,8 @@ Students should also address dominance and silence in groups. Facilitation shoul
 
 Students should also use written response sheets before discussion. Silent reading prevents anchoring first speakers. Independent notes improve diversity feedback. Preparation deepens workshops.
 
+Students should also rotate workshop roles every session new. Rotation prevents status hierarchies ossifying groups. Varied responsibilities build empathy reviewers.
+
 ## Key ideas
 - Peer workshops groups protocols roles facilitators timekeepers summarizers authors.
 - Bruffee collaborative knowledge Elbow teacherless writing nonjudgmental feedback models.

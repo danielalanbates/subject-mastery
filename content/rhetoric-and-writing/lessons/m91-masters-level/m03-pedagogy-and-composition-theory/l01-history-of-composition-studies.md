@@ -24,6 +24,8 @@ Students should also study writing across curriculum movements. WAC shaped compo
 
 Students should also address digital composition turns present. Multimodal literacies continue paradigm evolution. New media reshapes writing instruction. Histories remain unfinished now.
 
+Students should also interview retired composition teachers historically. Institutional memory preserves paradigm transitions vividly. Oral histories supplement published scholarship.
+
 ## Key ideas
 - Berlin current traditional rhetoric paradigms epistemologies expression histories scholarship.
 - Murray process expressivism invention prewriting drafting revising movements pedagogy.

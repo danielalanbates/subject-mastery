@@ -24,6 +24,8 @@ Students should also address end comments summaries synthesizing. Closing remark
 
 Students should also study audio comments technology responses. Voice feedback conveys tone efficiently. Recorded conferences preserve dialogues revisits. Medium expands response options.
 
+Students should also audit own comments students patterns annually. Response habits ossify unnoticed teaching wise. Audits improve feedback intentionality.
+
 ## Key ideas
 - Marginal comments conferences praise correction directive modes student writing feedback.
 - Sommers Nancy revision commentaries Straub effectiveness typologies audit studies.

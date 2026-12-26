@@ -24,6 +24,8 @@ Students should also address electronic portfolios multimedia selections. Digita
 
 Students should also involve external readers portfolio evaluations. Community audiences validate student learning publicly. Authentic assessment widens contexts beyond grades. Portfolios serve beyond courses.
 
+Students should also archive norming papers anonymized examples. Calibration sets support future rater training. Archives improve consistency programs.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

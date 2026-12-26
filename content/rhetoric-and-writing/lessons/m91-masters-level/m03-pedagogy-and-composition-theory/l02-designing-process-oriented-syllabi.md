@@ -24,6 +24,8 @@ Students should also integrate portfolio reflection process wise. Students narra
 
 Students should also differentiate process support advanced beginners wise. Novices need invention structures more scaffolding. Experts need autonomy conferences targeted. Differentiation improves pacing equity.
 
+Students should also pilot syllabi workloads with colleagues feedback. Peer review syllabi before semester starts. Colleagues catch pacing blindspots.
+
 ## Key ideas
 - Process syllabi backward outcomes sequences staged assignments calendars milestones.
 - Invention prewriting drafting conferences peer instructor feedback revision cycles.

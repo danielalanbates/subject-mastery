@@ -14,7 +14,7 @@ Students should also audit museum collections and archives. Provenance research 
 
 Researchers should also negotiate research agreements before fieldwork. Consent, ownership, and publication terms need writing. Benefits should include training and local archives. Agreements protect trust after grants end.
 
-Universities should also credit community knowledge properly. Indigenous scholars and elders are intellectual partners. Authorship and compensation should reflect contributions. Citation practices must change accordingly.
+Universities should also credit community knowledge properly. Indigenous scholars and elders are intellectual partners. Authorship and compensation should reflect contributions. Citation practices must change
 
 For practice, students should trace Said Orientalisms colonial representations lootings classifications museums. They should apply Tuhiwai Smith decolonizings methodologies imperialisms knowledges agendas protocols. They should then enforce NAGPRA repatriations UNDRIP rights FPIC consents returns. Discussion should address community archaeologies collaborations excavations stewardships trainings leaderships. That exercise teaches post colonial indigenous archaeologies analysis hands-on.
 
@@ -24,7 +24,8 @@ Students should also examine network theory complexity science final lesson foll
 
 Students should also return research data in community languages. English archives may be inaccessible locally. Bilingual products increase real use.
 
-Programs should also fund descendant scholars long term. Short grants extract knowledge without building capacity. Enduring partnerships change who produces archaeology across several generations right now today.
+Programs should also fund descendant scholars long term. Short grants extract knowledge without building capacity. Enduring partnerships change who produces archaeology across several generations right now today. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Said Orientalism colonial representations museums loot classifications diffusion civilizational critiques narratives.

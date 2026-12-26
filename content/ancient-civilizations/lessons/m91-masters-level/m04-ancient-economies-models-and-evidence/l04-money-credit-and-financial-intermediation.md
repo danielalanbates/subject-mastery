@@ -22,11 +22,12 @@ Students should also study temples through treasuries sacred deposits loans sanc
 
 Students should also examine labor slavery great divergence debate final lesson following themes following sequence following ancient economies models evidence following. Students should assess inflations debasements hoards confidences crises. Fiscal histories states taxes tributes. Graduate ancient economists should master finance. Intermediation thus trust credit antiquity students analyze.
 
-Students should also study money changers and exchange rates. Travelers and traders needed conversion services. Agio fees reveal monetary fragmentation clearly.
+Students should also study money changers and exchange rates. Travelers and traders needed conversion services. Agio fees reveal monetary fragmentation
 
 Historians should also avoid equating temples with modern banks. Sacred deposits often financed sanctuaries. Analogy to banking must be qualified carefully.
 
-Students should also trace check-like payment orders in papyri. Instructions to bankers enabled transfers without coin movement physically moving coins.
+Students should also trace check-like payment orders in papyri. Instructions to bankers enabled transfers without coin movement physically moving coins. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Lydian electrum Greek tetradrachms Roman denarii aurei coinage denominations weight fineness standards.

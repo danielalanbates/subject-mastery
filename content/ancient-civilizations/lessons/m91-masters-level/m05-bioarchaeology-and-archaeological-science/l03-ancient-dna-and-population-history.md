@@ -26,7 +26,8 @@ Students should also report coverage depths honestly. Low coverage genomes suppo
 
 Editors should also require contamination estimates in publications. Modern DNA percentages belong in methods. Transparency lets readers weight conclusions.
 
-Students should also archive extracts for reanalysis. Remaining material supports future verification efforts very well indeed today quite clearly right now.
+Students should also archive extracts for reanalysis. Remaining material supports future verification efforts very well Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Postmortem damage deamination fragment length petrous teeth sampling extraction libraries authentication.

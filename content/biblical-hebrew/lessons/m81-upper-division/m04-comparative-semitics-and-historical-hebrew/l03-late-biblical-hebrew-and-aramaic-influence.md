@@ -25,6 +25,9 @@ Late syntax nominal sentences students measure frequencies Chronicles Ezra prose
 Aramaic loanwords Hebrew late books students catalogue offices edicts treasuries satraps? Persian officials Aramaic terms. Students should trace administrative Aramaisms post exilic books. Aramaic influence advanced level is imperial administrative vocabulary borrowings. Satraps govern Aramaically. Treasuries register empire.
 
 
+Persian period Yehud province students context late books governors Zerubbabel Nehemiah administrations. Yehud coins seals Aramaic Hebrew bilingual province documents. Students should correlate late Hebrew books provincial histories. Late Biblical Hebrew advanced level is Yehud province linguistics. Governors seal Yehud. Books late date.
+
+
 ## Key ideas
 - Late Biblical Hebrew Chronicles Ezra Nehemiah Esther Daniel Persian period post exilic syntaxes vocabularies.
 - Aramaic influence imperial lingua franca bilingual books Daniel Ezra passages dialect sections.

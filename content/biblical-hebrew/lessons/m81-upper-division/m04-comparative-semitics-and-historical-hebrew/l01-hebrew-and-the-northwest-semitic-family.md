@@ -25,6 +25,9 @@ Aramaic branch comparisons students place Hebrew family tree wider Semitic: Akka
 Inscriptional Hebrew dialects Israel Judah northern southern scripts languages students explore Samaria Yehud seals ostraca. Northern Israelite Hebrew features southern Judahite standards biblical texts standardizations. Students should map dialect geography inscriptions. Family advanced level is Hebrew dialect geography. Samaria north speaks variantly. Judah standardizes texts.
 
 
+Comparative dictionaries Semitic roots students use cognates across languages families lexemes histories. Root comparisons Akkadian Arabic Hebrew cognates sound correspondences laws. Students should build cognate sets roots. Northwest Semitic advanced level is comparative root method. Cognates correspond regularly. Laws validate families.
+
+
 ## Key ideas
 - Northwest Semitic Hebrew Phoenician Ugaritic Moabite Ammonite Canaanite family branches classify.
 - Ugaritic alphabetic cuneiform epics Baal Aqhat Kirta mythologies Hebrew poetry parallels supply.

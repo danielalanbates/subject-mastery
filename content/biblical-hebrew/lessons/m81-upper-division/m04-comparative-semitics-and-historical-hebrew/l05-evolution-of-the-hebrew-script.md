@@ -25,6 +25,9 @@ Letter finals developments students date final forms kaf mem nun pe tzadi Final 
 Aramaic cursive hands documents students compare Jewish Aramaic papyri Elephantine letters scripts colonies. Elephantine Jewish colony five century BCE Aramaic papyri letters hands. Students should date Aramaic cursive hands evolution square scripts. Evolution advanced level is Elephantine Aramaic paleography. Colonies write Aramaic. Hands evolve cursively.
 
 
+Paleo Hebrew scrolls fragments students date hands scripts Samaritan Torah comparisons pre exilic survivals. Paleo Hebrew manuscripts Qumran Pentateuch fragments archaic scripts post exilic hands. Students should classify script hands scrolls. Evolution advanced level is paleo scroll hands. Torah fragments archaically. Scribes conserve scripts.
+
+
 ## Key ideas
 - Proto Sinai pictographs acrophonic principles Semitic workers mine inscriptions alphabet births origins.
 - Phoenician twenty two consonant letters linear standardization alphabet Greek derivations spread.

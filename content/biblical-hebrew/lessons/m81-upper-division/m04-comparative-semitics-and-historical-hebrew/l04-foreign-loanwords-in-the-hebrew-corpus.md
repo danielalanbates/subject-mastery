@@ -25,6 +25,9 @@ Egyptian etymologies debated words students assess evidence phonologies contexts
 Cultural borrowings objects practices students trace vessels garments foods technologies names travel things. Material culture words archaeology artifacts contexts. Students should correlate loanwords artifact histories trade routes. Foreign loanwords advanced level is material culture philology. Objects travel. Words follow goods.
 
 
+False etymologies folk loanwords students guard homophones chance resemblances languages. Yam sea loan claims native derivations counterarguments evaluations. Students should demand donor attestations phonological correspondences semantic plausibilities. Corpus advanced level is etymology evidence standards. Resemblances deceive. correspondences convince.
+
+
 ## Key ideas
 - Egyptian loanwords papyrus linen chariots Nile trade military borrowings Hebrew vocabularies enter.
 - Akkadian diplomatic scribal loans Amarna letters boundary stones treaty terms Mesopotamian contacts supply.

@@ -25,6 +25,9 @@ Verb forms archaic poems students catalogue consecutive perfects yod prefixes en
 Divine epithets archaic poems students trace El Elyon Shaddai names titles Ugaritic parallels. Epithets gods councils mountains mother goddesses parallels. Students should compare divine names poems traditions. Archaic Hebrew advanced level is divine epithet histories. El older. YHWH later prominence.
 
 
+Dating poems linguistic features students combine archaeology traditions histories arguments convergences. Deborah song dating debates early monarchy tribal confederacy contexts. Students should weigh linguistic archaeological literary evidences cumulative. Archaic features advanced level is dating method triangulation. Features converge dates. Genres caution claims.
+
+
 ## Key ideas
 - Archaic Hebrew early poems blessings songs old endings suffix pronouns fossil morphology features.
 - Third feminine plural archaic endings yod suffixes older pronoun forms ancient poems retain.

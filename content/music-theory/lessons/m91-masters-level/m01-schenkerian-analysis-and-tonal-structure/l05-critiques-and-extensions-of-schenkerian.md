@@ -26,6 +26,8 @@ Students should also study computational Schenkerian implementations. Algorithms
 
 Students should also include non European tonal systems comparatively. Maqam and raga prolongations challenge models. Comparison expands tonal understanding. Plurality strengthens fundamentals.
 
+Students should also read Schenker writings primary critically. Founder texts complicate inherited slogans usefully.
+
 ## Key ideas
 - Feminist critiques McClary tonal teleology gender codings organicism canon exclusions.
 - Schenker German nationalism ideology history tools founder politics ethical inheritance.

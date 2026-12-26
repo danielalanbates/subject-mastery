@@ -26,6 +26,8 @@ Students should also link graph symbols to prose arguments. Diagrams alone persu
 
 Students should also archive graphs with editions and measures referenced. Citations allow verification by readers. Musical examples need precise locations. Scholarship requires traceability.
 
+Students should also test graphs on naive score readers. Legibility failures reveal convention gaps quickly.
+
 ## Key ideas
 - Stem directions upper lower voices beam groupings slurs ties prolongation spans.
 - Filled open noteheads durations values scale degrees harmonic figures labels annotations.

@@ -24,6 +24,8 @@ Students should also compare classical and romantic sonata spans. Expanded tonic
 
 Students should also document alternative sonata readings generously. Rival graphs illuminate interpretive stakes. Debate advances theory community. Pluralism is methodological strength.
 
+Students should also listen whole sonata movements uninterrupted. Global spans become audible through continuity. Sectional study resumes afterward informed.
+
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.
 - Development cores sequences liquidations dominant standing preparations recap resolutions.

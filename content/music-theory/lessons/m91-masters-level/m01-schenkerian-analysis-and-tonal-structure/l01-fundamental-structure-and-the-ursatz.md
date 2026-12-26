@@ -26,6 +26,8 @@ Students should also compare rival Ursatz derivations for same piece. Multiple b
 
 Students should also test bass standings scale degree stability. Interrupted motions alter fundamental expectations. Types multiply with exceptions. Theory accommodates deviations carefully.
 
+Students should also graph rival fundamentals side by side. Comparison exposes decision criteria explicitly.
+
 ## Key ideas
 - Ursatz fundamental structure Urlinie scale degree descent bass arpeggiation tonic dominant.
 - Background middleground foreground layers prolongation reduction stepwise voice leading.

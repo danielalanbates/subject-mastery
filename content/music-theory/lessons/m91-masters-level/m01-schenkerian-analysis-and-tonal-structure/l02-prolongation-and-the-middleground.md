@@ -26,6 +26,8 @@ Students should also compare neighbor versus passing functions contextually. Sam
 
 Students should also maintain middleground graphs at multiple levels. Single level reductions hide hierarchies. Stratified graphs show depth honestly. Levels are analytic commitments.
 
+Students should also sing middlegrounds before foreground work. Linear hearing precedes detail analysis pedagogically.
+
 ## Key ideas
 - Neighbor notes upper lower complete incomplete passing tones stepwise filling.
 - Arpeggiations unfoldings chord spans prolongation tonal stabilization middleground.

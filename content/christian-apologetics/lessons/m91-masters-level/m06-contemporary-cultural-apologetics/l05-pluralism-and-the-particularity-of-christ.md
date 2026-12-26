@@ -36,6 +36,8 @@ Students should also present pluralism briefings in seminar rotation. Spoken fit
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
 
+Students should also grade fit reasoning in peer briefings. Graded reasoning prevents labels without exegesis here.
+
 ## Key ideas
 - Pluralism Hick ineffable Real personal nonpersonal images absolutely proposals fairly summarized before evaluation.
 - Exclusivism John Acts particularity claims incarnate crucified risen doctrinal grounding defenses assessment.

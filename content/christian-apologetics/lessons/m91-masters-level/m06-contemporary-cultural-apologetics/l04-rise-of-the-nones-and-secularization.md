@@ -36,6 +36,8 @@ Students should also present nones briefings in seminar rotation. Spoken priorit
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving demographic judgment.
 
+Students should also grade priority reasoning in peer briefings. Graded reasoning prevents panic without data here.
+
 ## Key ideas
 - Rise nones unaffiliation surveys Pew generational cohort replacement mechanisms demographic accuracy.
 - Secularization Berger pluralism taken granted faith undermining theory revisions evidence accumulated humility.

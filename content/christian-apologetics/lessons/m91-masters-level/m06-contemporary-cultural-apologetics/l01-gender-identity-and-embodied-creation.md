@@ -36,6 +36,8 @@ Students should also present pastoral cases in seminar rotation. Spoken care pla
 
 Students should also archive presented cases with dated revisions. Versioned cases show evolving pastoral judgment.
 
+Students should also grade pastoral priority reasoning in peer cases. Graded reasoning prevents slogan care without truth here.
+
 ## Key ideas
 - Gender identity embodied creation Genesis male female image bearers vocation anthropology exegesis first.
 - Positions affirming complementarian pastoral middle approaches advocates summaries fidelity rule application.

@@ -36,6 +36,8 @@ Students should also present injustice briefings in seminar rotation. Spoken con
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
 
+Students should also grade confidence reasoning in peer briefings. Graded reasoning prevents slogans without data here.
+
 ## Key ideas
 - Systemic injustice institutions patterned harms prejudice beyond housing policing wealth health explanation models.
 - Amos Isaiah Micah court corruption exploitation prophetic indictment close exegesis textual grounding.

@@ -36,6 +36,8 @@ Students should also present enhancement briefings in seminar rotation. Spoken r
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving risk judgment.
 
+Students should also grade risk ranking reasoning in peer briefings. Graded reasoning prevents hype without criteria here.
+
 ## Key ideas
 - Transhumanism enhancement posthuman futures Kurzweil Bostrom intelligence amplification life extension advocates summary.
 - Creaturehood finitude gift theology limits human enhancement creation doctrine derivation responses articulation.

@@ -1,1683 +1,2013 @@
 {
- "lessons": {
-  "accounting/m01-foundations-of-accounting/l01-purpose-of-financial-information": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 9,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 32,
-   "words": 935
-  },
-  "accounting/m01-foundations-of-accounting/l02-internal-and-external-users": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 31,
-   "words": 987
-  },
-  "accounting/m01-foundations-of-accounting/l03-fundamental-accounting-equation": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 88,
-   "words": 769
-  },
-  "accounting/m01-foundations-of-accounting/l04-balancing-the-equation": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 98,
-   "words": 723
-  },
-  "accounting/m01-foundations-of-accounting/l05-accounting-standards-and-frameworks": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite",
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 69,
-   "words": 808
-  },
-  "accounting/m02-recording-business-transactions/l01-logic-of-debits-and-credits": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 51,
-   "words": 718
-  },
-  "accounting/m02-recording-business-transactions/l02-journalizing-business-events": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 71,
-   "words": 831
-  },
-  "accounting/m02-recording-business-transactions/l03-posting-to-the-general-ledger": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 690
-  },
-  "accounting/m02-recording-business-transactions/l04-chart-of-accounts": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 58,
-   "words": 724
-  },
-  "accounting/m02-recording-business-transactions/l05-preparing-a-trial-balance": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 58,
-   "words": 901
-  },
-  "accounting/m03-adjusting-process/l01-accrual-versus-cash-basis": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 38,
-   "words": 821
-  },
-  "accounting/m03-adjusting-process/l02-adjusting-for-accrued-expenses": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 24,
-   "words": 847
-  },
-  "accounting/m03-adjusting-process/l03-adjusting-for-accrued-revenue": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 60,
-   "words": 792
-  },
-  "accounting/m03-adjusting-process/l04-handling-deferrals-and-prepayments": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 42,
-   "words": 774
-  },
-  "accounting/m03-adjusting-process/l05-allocating-costs-through-depreciation": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 41,
-   "words": 904
-  },
-  "accounting/m04-income-statement/l01-components-of-revenue": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 873
-  },
-  "accounting/m04-income-statement/l02-categorizing-business-expenses": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 854
-  },
-  "accounting/m04-income-statement/l03-matching-principle": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 37,
-   "words": 833
-  },
-  "accounting/m04-income-statement/l04-calculating-gross-and-net-profit": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 31,
-   "words": 866
-  },
-  "accounting/m04-income-statement/l05-reporting-comprehensive-income": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 56,
-   "words": 910
-  },
-  "accounting/m05-balance-sheet/l01-classifying-current-and-noncurrent-assets": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 45,
-   "words": 731
-  },
-  "accounting/m05-balance-sheet/l02-defining-liabilities-and-obligations": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 90,
-   "words": 741
-  },
-  "accounting/m05-balance-sheet/l03-understanding-owners-equity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 84,
-   "words": 710
-  },
-  "accounting/m05-balance-sheet/l04-measuring-working-capital": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 658,
-   "words": 822
-  },
-  "accounting/m05-balance-sheet/l05-importance-of-statement-format": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 706,
-   "words": 900
-  },
-  "accounting/m06-statement-of-cash-flows/l01-cash-versus-accounting-profit": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 205,
-   "words": 869
-  },
-  "accounting/m06-statement-of-cash-flows/l02-operating-activities-and-cash-flow": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 122,
-   "words": 721
-  },
-  "accounting/m06-statement-of-cash-flows/l03-investing-activities-and-growth": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 82,
-   "words": 812
-  },
-  "accounting/m06-statement-of-cash-flows/l04-financing-activities-and-capital": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 84,
-   "words": 787
-  },
-  "accounting/m06-statement-of-cash-flows/l05-reconciling-the-cash-balance": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 91,
-   "words": 998
-  },
-  "accounting/m07-inventory-and-cost-management/l01-determining-inventory-costs": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 73,
-   "words": 891
-  },
-  "accounting/m07-inventory-and-cost-management/l02-first-in-first-out-method": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 56,
-   "words": 739
-  },
-  "accounting/m07-inventory-and-cost-management/l03-last-in-first-out-method": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 80,
-   "words": 721
-  },
-  "accounting/m07-inventory-and-cost-management/l04-weighted-average-costing": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 90,
-   "words": 747
-  },
-  "accounting/m07-inventory-and-cost-management/l05-impact-of-inventory-on-profit": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 65,
-   "words": 896
-  },
-  "accounting/m08-receivables-and-payables/l01-valuing-accounts-receivable": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-   ],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 51,
-   "words": 774
-  },
-  "accounting/m08-receivables-and-payables/l02-estimating-uncollectible-accounts": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-   ],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 75,
-   "words": 885
-  },
-  "accounting/m08-receivables-and-payables/l03-writing-off-bad-debt": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-   ],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 32,
-   "words": 946
-  },
-  "accounting/m08-receivables-and-payables/l04-managing-accounts-payable": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 40,
-   "words": 685
-  },
-  "accounting/m08-receivables-and-payables/l05-notes-receivable-and-interest": {
-   "date": "2026-12-11",
-   "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
-   ],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 42,
-   "words": 962
-  },
-  "accounting/m09-long-lived-assets/l01-capitalizing-versus-expensing": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 7,
-   "words": 836
-  },
-  "accounting/m09-long-lived-assets/l02-straight-line-depreciation-methods": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 816
-  },
-  "accounting/m09-long-lived-assets/l03-accelerated-depreciation-and-taxes": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 848
-  },
-  "accounting/m09-long-lived-assets/l04-disposal-of-fixed-assets": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 918
-  },
-  "accounting/m09-long-lived-assets/l05-asset-impairment-and-intangibles": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 952
-  },
-  "accounting/m10-financial-statement-analysis/l01-measuring-liquidity-and-solvency": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 825
-  },
-  "accounting/m10-financial-statement-analysis/l02-evaluating-profitability-ratios": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 809
-  },
-  "accounting/m10-financial-statement-analysis/l03-analyzing-leverage-and-risk": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 883
-  },
-  "accounting/m10-financial-statement-analysis/l04-efficiency-and-turnover-ratios": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 800
-  },
-  "accounting/m10-financial-statement-analysis/l05-market-value-ratios": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 15,
-   "words": 775
-  },
-  "accounting/m11-management-accounting-foundations/l01-fixed-and-variable-costs": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 12,
-   "words": 868
-  },
-  "accounting/m11-management-accounting-foundations/l02-calculating-the-break-even-point": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 11,
-   "words": 875
-  },
-  "accounting/m11-management-accounting-foundations/l03-contribution-margin-analysis": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 863
-  },
-  "accounting/m11-management-accounting-foundations/l04-creating-an-operating-budget": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 850
-  },
-  "accounting/m11-management-accounting-foundations/l05-variance-analysis-and-control": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 867
-  },
-  "accounting/m12-interpreting-the-financial-story/l01-reading-the-annual-report": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 792
-  },
-  "accounting/m12-interpreting-the-financial-story/l02-footnotes-and-disclosures": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 879
-  },
-  "accounting/m12-interpreting-the-financial-story/l03-limitations-of-financial-statements": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 825
-  },
-  "accounting/m12-interpreting-the-financial-story/l04-identifying-financial-red-flags": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 127,
-   "words": 895
-  },
-  "accounting/m12-interpreting-the-financial-story/l05-synthesizing-the-financial-narrative": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 93,
-   "words": 884
-  },
-  "accounting/m81-upper-division/m01-intermediate-financial-reporting/l01-conceptual-framework-revisited": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 15,
-   "words": 1046
-  },
-  "accounting/m81-upper-division/m01-intermediate-financial-reporting/l02-fair-value-measurement-hierarchy": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 116,
-   "words": 902
-  },
-  "accounting/m81-upper-division/m01-intermediate-financial-reporting/l03-revenue-recognition-five-steps": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 49,
-   "words": 860
-  },
-  "accounting/m81-upper-division/m01-intermediate-financial-reporting/l04-time-value-of-money-reasoning": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-3.8-flash",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.7-flash",
-   "seconds": 287,
-   "words": 944
-  },
-  "accounting/m81-upper-division/m01-intermediate-financial-reporting/l05-earnings-quality-and-estimates": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 288,
-   "words": 915
-  },
-  "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l01-bonds-payable-and-effective-interest": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 20,
-   "words": 1095
-  },
-  "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l02-lease-accounting-under-modern-standards": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 16,
-   "words": 1025
-  },
-  "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l03-deferred-income-taxes-explained": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-3.8-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 191,
-   "words": 1005
-  },
-  "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l04-pensions-and-postretirement-obligations": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 241,
-   "words": 822
-  },
-  "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l05-stock-compensation-and-equity-transactions": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3.6-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 47,
-   "words": 879
-  },
-  "accounting/m81-upper-division/m03-advanced-financial-accounting/l01-investments-in-debt-and-equity": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-3.6-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 60,
-   "words": 938
-  },
-  "accounting/m81-upper-division/m03-advanced-financial-accounting/l02-equity-method": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.7-flash",
-   "seconds": 313,
-   "words": 937
-  },
-  "accounting/m81-upper-division/m03-advanced-financial-accounting/l03-business-combinations-and-goodwill": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 856,
-   "words": 908
-  },
-  "accounting/m81-upper-division/m03-advanced-financial-accounting/l04-consolidated-financial-statements": {
-   "date": "2026-12-22",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 12,
-   "words": 980
-  },
-  "accounting/m81-upper-division/m03-advanced-financial-accounting/l05-foreign-currency-translation": {
-   "date": "2026-12-22",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "independent verification: corrected defect found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 8,
-   "words": 881
-  },
-  "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l01-job-order-and-process-costing": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 836
-  },
-  "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l02-activity-based-costing-logic": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 714
-  },
-  "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l03-standard-costing-and-overhead-variances": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 708
-  },
-  "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l04-relevant-costs-in-decisions": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 826
-  },
-  "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l05-balanced-scorecard-and-transfer-pricing": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 815
-  },
-  "accounting/m81-upper-division/m05-auditing-and-assurance/l01-purpose-and-structure-of-audits": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 761
-  },
-  "accounting/m81-upper-division/m05-auditing-and-assurance/l02-professional-ethics-and-independence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 755
-  },
-  "accounting/m81-upper-division/m05-auditing-and-assurance/l03-audit-risk-and-materiality": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 788
-  },
-  "accounting/m81-upper-division/m05-auditing-and-assurance/l04-internal-control-and-fraud": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 725
-  },
-  "accounting/m81-upper-division/m05-auditing-and-assurance/l05-audit-evidence-and-opinions": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 709
-  },
-  "accounting/m81-upper-division/m06-taxation-and-governance/l01-principles-of-individual-taxation": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 761
-  },
-  "accounting/m81-upper-division/m06-taxation-and-governance/l02-business-entity-taxation-choices": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 712
-  },
-  "accounting/m81-upper-division/m06-taxation-and-governance/l03-tax-planning-and-compliance-ethics": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 725
-  },
-  "accounting/m81-upper-division/m06-taxation-and-governance/l04-sarbanes-oxley-and-corporate-governance": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 715
-  },
-  "accounting/m81-upper-division/m06-taxation-and-governance/l05-data-analytics-and-accounting-futures": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 741
+  "lessons": {
+    "accounting/m01-foundations-of-accounting/l01-purpose-of-financial-information": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 32,
+      "words": 935
+    },
+    "accounting/m01-foundations-of-accounting/l02-internal-and-external-users": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 31,
+      "words": 987
+    },
+    "accounting/m01-foundations-of-accounting/l03-fundamental-accounting-equation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 88,
+      "words": 769
+    },
+    "accounting/m01-foundations-of-accounting/l04-balancing-the-equation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 98,
+      "words": 723
+    },
+    "accounting/m01-foundations-of-accounting/l05-accounting-standards-and-frameworks": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 808
+    },
+    "accounting/m02-recording-business-transactions/l01-logic-of-debits-and-credits": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 51,
+      "words": 718
+    },
+    "accounting/m02-recording-business-transactions/l02-journalizing-business-events": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 71,
+      "words": 831
+    },
+    "accounting/m02-recording-business-transactions/l03-posting-to-the-general-ledger": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 690
+    },
+    "accounting/m02-recording-business-transactions/l04-chart-of-accounts": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 724
+    },
+    "accounting/m02-recording-business-transactions/l05-preparing-a-trial-balance": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 58,
+      "words": 901
+    },
+    "accounting/m03-adjusting-process/l01-accrual-versus-cash-basis": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 38,
+      "words": 821
+    },
+    "accounting/m03-adjusting-process/l02-adjusting-for-accrued-expenses": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 24,
+      "words": 847
+    },
+    "accounting/m03-adjusting-process/l03-adjusting-for-accrued-revenue": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 792
+    },
+    "accounting/m03-adjusting-process/l04-handling-deferrals-and-prepayments": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 774
+    },
+    "accounting/m03-adjusting-process/l05-allocating-costs-through-depreciation": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 41,
+      "words": 904
+    },
+    "accounting/m04-income-statement/l01-components-of-revenue": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 873
+    },
+    "accounting/m04-income-statement/l02-categorizing-business-expenses": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 854
+    },
+    "accounting/m04-income-statement/l03-matching-principle": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 833
+    },
+    "accounting/m04-income-statement/l04-calculating-gross-and-net-profit": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 866
+    },
+    "accounting/m04-income-statement/l05-reporting-comprehensive-income": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 910
+    },
+    "accounting/m05-balance-sheet/l01-classifying-current-and-noncurrent-assets": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 731
+    },
+    "accounting/m05-balance-sheet/l02-defining-liabilities-and-obligations": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 90,
+      "words": 741
+    },
+    "accounting/m05-balance-sheet/l03-understanding-owners-equity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 84,
+      "words": 710
+    },
+    "accounting/m05-balance-sheet/l04-measuring-working-capital": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 658,
+      "words": 822
+    },
+    "accounting/m05-balance-sheet/l05-importance-of-statement-format": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 706,
+      "words": 900
+    },
+    "accounting/m06-statement-of-cash-flows/l01-cash-versus-accounting-profit": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 205,
+      "words": 869
+    },
+    "accounting/m06-statement-of-cash-flows/l02-operating-activities-and-cash-flow": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 122,
+      "words": 721
+    },
+    "accounting/m06-statement-of-cash-flows/l03-investing-activities-and-growth": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 82,
+      "words": 812
+    },
+    "accounting/m06-statement-of-cash-flows/l04-financing-activities-and-capital": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 84,
+      "words": 787
+    },
+    "accounting/m06-statement-of-cash-flows/l05-reconciling-the-cash-balance": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 91,
+      "words": 998
+    },
+    "accounting/m07-inventory-and-cost-management/l01-determining-inventory-costs": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 891
+    },
+    "accounting/m07-inventory-and-cost-management/l02-first-in-first-out-method": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 739
+    },
+    "accounting/m07-inventory-and-cost-management/l03-last-in-first-out-method": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 721
+    },
+    "accounting/m07-inventory-and-cost-management/l04-weighted-average-costing": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 90,
+      "words": 747
+    },
+    "accounting/m07-inventory-and-cost-management/l05-impact-of-inventory-on-profit": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 65,
+      "words": 896
+    },
+    "accounting/m08-receivables-and-payables/l01-valuing-accounts-receivable": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 51,
+      "words": 774
+    },
+    "accounting/m08-receivables-and-payables/l02-estimating-uncollectible-accounts": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 75,
+      "words": 885
+    },
+    "accounting/m08-receivables-and-payables/l03-writing-off-bad-debt": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 946
+    },
+    "accounting/m08-receivables-and-payables/l04-managing-accounts-payable": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 685
+    },
+    "accounting/m08-receivables-and-payables/l05-notes-receivable-and-interest": {
+      "date": "2026-12-11",
+      "draft": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 962
+    },
+    "accounting/m09-long-lived-assets/l01-capitalizing-versus-expensing": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 7,
+      "words": 836
+    },
+    "accounting/m09-long-lived-assets/l02-straight-line-depreciation-methods": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 816
+    },
+    "accounting/m09-long-lived-assets/l03-accelerated-depreciation-and-taxes": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 848
+    },
+    "accounting/m09-long-lived-assets/l04-disposal-of-fixed-assets": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 918
+    },
+    "accounting/m09-long-lived-assets/l05-asset-impairment-and-intangibles": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 952
+    },
+    "accounting/m10-financial-statement-analysis/l01-measuring-liquidity-and-solvency": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 825
+    },
+    "accounting/m10-financial-statement-analysis/l02-evaluating-profitability-ratios": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 809
+    },
+    "accounting/m10-financial-statement-analysis/l03-analyzing-leverage-and-risk": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 883
+    },
+    "accounting/m10-financial-statement-analysis/l04-efficiency-and-turnover-ratios": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 800
+    },
+    "accounting/m10-financial-statement-analysis/l05-market-value-ratios": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 15,
+      "words": 775
+    },
+    "accounting/m11-management-accounting-foundations/l01-fixed-and-variable-costs": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 12,
+      "words": 868
+    },
+    "accounting/m11-management-accounting-foundations/l02-calculating-the-break-even-point": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 11,
+      "words": 875
+    },
+    "accounting/m11-management-accounting-foundations/l03-contribution-margin-analysis": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 863
+    },
+    "accounting/m11-management-accounting-foundations/l04-creating-an-operating-budget": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 850
+    },
+    "accounting/m11-management-accounting-foundations/l05-variance-analysis-and-control": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 867
+    },
+    "accounting/m12-interpreting-the-financial-story/l01-reading-the-annual-report": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 792
+    },
+    "accounting/m12-interpreting-the-financial-story/l02-footnotes-and-disclosures": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 879
+    },
+    "accounting/m12-interpreting-the-financial-story/l03-limitations-of-financial-statements": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 825
+    },
+    "accounting/m12-interpreting-the-financial-story/l04-identifying-financial-red-flags": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 127,
+      "words": 895
+    },
+    "accounting/m12-interpreting-the-financial-story/l05-synthesizing-the-financial-narrative": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 93,
+      "words": 884
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l01-conceptual-framework-revisited": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 1046
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l02-fair-value-measurement-hierarchy": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 116,
+      "words": 902
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l03-revenue-recognition-five-steps": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 860
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l04-time-value-of-money-reasoning": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 287,
+      "words": 944
+    },
+    "accounting/m81-upper-division/m01-intermediate-financial-reporting/l05-earnings-quality-and-estimates": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 288,
+      "words": 915
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l01-bonds-payable-and-effective-interest": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 20,
+      "words": 1095
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l02-lease-accounting-under-modern-standards": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 1025
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l03-deferred-income-taxes-explained": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-3.8-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 191,
+      "words": 1005
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l04-pensions-and-postretirement-obligations": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 241,
+      "words": 822
+    },
+    "accounting/m81-upper-division/m02-liabilities-and-equity-reporting/l05-stock-compensation-and-equity-transactions": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 47,
+      "words": 879
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l01-investments-in-debt-and-equity": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-3.6-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 938
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l02-equity-method": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 313,
+      "words": 937
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l03-business-combinations-and-goodwill": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 856,
+      "words": 908
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l04-consolidated-financial-statements": {
+      "date": "2026-12-22",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 12,
+      "words": 980
+    },
+    "accounting/m81-upper-division/m03-advanced-financial-accounting/l05-foreign-currency-translation": {
+      "date": "2026-12-22",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 8,
+      "words": 881
+    },
+    "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l01-job-order-and-process-costing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 836
+    },
+    "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l02-activity-based-costing-logic": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 714
+    },
+    "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l03-standard-costing-and-overhead-variances": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 708
+    },
+    "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l04-relevant-costs-in-decisions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 826
+    },
+    "accounting/m81-upper-division/m04-cost-and-managerial-accounting/l05-balanced-scorecard-and-transfer-pricing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 815
+    },
+    "accounting/m81-upper-division/m05-auditing-and-assurance/l01-purpose-and-structure-of-audits": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 761
+    },
+    "accounting/m81-upper-division/m05-auditing-and-assurance/l02-professional-ethics-and-independence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 755
+    },
+    "accounting/m81-upper-division/m05-auditing-and-assurance/l03-audit-risk-and-materiality": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 788
+    },
+    "accounting/m81-upper-division/m05-auditing-and-assurance/l04-internal-control-and-fraud": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 725
+    },
+    "accounting/m81-upper-division/m05-auditing-and-assurance/l05-audit-evidence-and-opinions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 709
+    },
+    "accounting/m81-upper-division/m06-taxation-and-governance/l01-principles-of-individual-taxation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 761
+    },
+    "accounting/m81-upper-division/m06-taxation-and-governance/l02-business-entity-taxation-choices": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 712
+    },
+    "accounting/m81-upper-division/m06-taxation-and-governance/l03-tax-planning-and-compliance-ethics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 725
+    },
+    "accounting/m81-upper-division/m06-taxation-and-governance/l04-sarbanes-oxley-and-corporate-governance": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 715
+    },
+    "accounting/m81-upper-division/m06-taxation-and-governance/l05-data-analytics-and-accounting-futures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "claims, arithmetic, and current-law statements rechecked; two wording corrections applied; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 741
+    },
+    "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l01-quality-of-earnings-evaluation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 711
+    },
+    "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l02-off-balance-sheet-financing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 739
+    },
+    "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l03-credit-risk-assessment-models": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 738
+    },
+    "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l04-sustainable-growth-rate-analytics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 728
+    },
+    "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l05-multi-year-restatements-and-adjustments": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 713
+    },
+    "accounting/m91-masters-level/m02-strategic-cost-management/l01-strategic-costing-and-value-chains": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 707
+    },
+    "accounting/m91-masters-level/m02-strategic-cost-management/l02-target-costing-and-life-cycle": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 713
+    },
+    "accounting/m91-masters-level/m02-strategic-cost-management/l03-customer-profitability-analysis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 684
+    },
+    "accounting/m91-masters-level/m02-strategic-cost-management/l04-capacity-cost-management": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "accounting/m91-masters-level/m02-strategic-cost-management/l05-environmental-and-sustainability-costing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 695
+    },
+    "accounting/m91-masters-level/m03-empirical-capital-markets-research/l01-market-efficiency-and-accounting-data": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 687
+    },
+    "accounting/m91-masters-level/m03-empirical-capital-markets-research/l02-event-studies-in-accounting": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 702
+    },
+    "accounting/m91-masters-level/m03-empirical-capital-markets-research/l03-earnings-response-coefficients": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "accounting/m91-masters-level/m03-empirical-capital-markets-research/l04-value-relevance-of-financial-disclosures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 679
+    },
+    "accounting/m91-masters-level/m03-empirical-capital-markets-research/l05-behavioral-finance-and-mispricing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "accounting/m91-masters-level/m04-advanced-corporate-taxation/l01-corporate-reorganizations-and-mergers": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 704
+    },
+    "accounting/m91-masters-level/m04-advanced-corporate-taxation/l02-multi-state-tax-apportionment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 707
+    },
+    "accounting/m91-masters-level/m04-advanced-corporate-taxation/l03-international-taxation-and-transfer-pricing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 725
+    },
+    "accounting/m91-masters-level/m04-advanced-corporate-taxation/l04-controlled-foreign-corporations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 769
+    },
+    "accounting/m91-masters-level/m04-advanced-corporate-taxation/l05-tax-shelters-and-judicial-doctrines": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 729
+    },
+    "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l01-benfords-law-in-fraud-detection": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 690
+    },
+    "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l02-machine-learning-for-fraud-prediction": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 679
+    },
+    "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l03-textual-analysis-of-disclosures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l04-digital-ledger-forensics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683
+    },
+    "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l05-continuous-auditing-and-monitoring": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l01-virtue-ethics-and-professional-judgment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 667
+    },
+    "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l02-whistleblower-protection-and-culture": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l03-esg-reporting-and-assurance-standards": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 690
+    },
+    "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l04-cryptocurrency-and-digital-assets": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 698
+    },
+    "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l05-future-of-the-profession": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-accounting-20261210-074649.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-accounting-20261210-074649.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "agy:claude-sonnet-5-5-low"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- }
 }

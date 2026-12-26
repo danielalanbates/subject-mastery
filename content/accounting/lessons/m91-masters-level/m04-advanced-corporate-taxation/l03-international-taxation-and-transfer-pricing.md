@@ -1,0 +1,30 @@
+# International Taxation and Transfer Pricing
+
+International taxation transfer pricing allocate profits jurisdictions related parties treaties credits foreign earnings. Students should define international taxation residence source territorial worldwide systems. Graduate international tax should master foreign tax credits FTC limitations sourcing baskets. Pricing lessons should connect arm s length principle related party transactions comparable uncontrolled prices CUP methods. Taxation should be analyzed through OECD Transfer Pricing Guidelines BEPS Base Erosion Profit Shifting country by country reporting CbCR.
+
+Residence source taxation countries tax worldwide income residents foreign source income nonresidents. Students should apply territorial systems exemption foreign dividends participation exemptions. Students should claim foreign tax credits limitations baskets general passive shipping foreign branch categories. Graduate international tax planners should master residence source credits limitations. Pricing lessons should close systems before arm paragraphs treat OECD following arm following length following CUP following comparable following following contexts following themes following module following sequence following advanced following corporate following taxation following.
+
+Transfer pricing arm s length related entities transactions prices conditions independent comparables. Students should apply methods comparable uncontrolled price CUP resale price cost plus transactional net margin TNMM profit split methods. Students should select tested parties functional analyses DEMPE development enhancement maintenance protection exploitation intangibles. Graduate transfer pricing economists should master methods functional DEMPE analyses. Taxation lessons students should close methods before BEPS paragraphs treat BEPS following shifting following CbCR following country following reporting following following contexts following themes following module following sequence following controlled following foreign following corporations following next lesson themes following sequence following.
+
+BEPS project OECD G twenty fifteen actions address erosion shifting havens hybrids. Students should implement country by country reporting CbCR master local files documentation penalties. Students should evaluate Pillar Two global minimum fifteen percent top up taxes QDMTTs discussions previous lessons. Graduate BEPS specialists should master actions CbCR minimum taxes. Pricing lessons students should close BEPS before CFC paragraphs treat GILTI following Subpart F following controlled following foreign following corporations following following contexts following themes following module following sequence following shelters following judicial following doctrines following next lesson themes following sequence following.
+
+Treaties withholding taxes royalties dividends interest business profits permanent establishments PE. Students should analyze transfer pricing audits adjustments correlative relief mutual agreement procedures MAP competent authorities. Students should manage double taxation credits exemptions deductions treaty shopping limitation benefits LOB principal purpose tests PPT. Graduate treaty negotiators should master withholding MAP LOB PPT benefits. International taxation thus residences sources credits arm prices treaties profits jurisdictions students comply plan.
+
+Students should also prepare functional analyses before setting prices. Interviews and value chain maps reveal who performs key functions. Contracts alone cannot establish arm length pricing. Documentation should match actual conduct.
+
+Taxpayers should also maintain intercompany agreements contemporaneously. Signed agreements support pricing policies during audits. Retroactive paperwork undermines credibility. Annual updates keep terms aligned with operations.
+
+Managers should also model cash tax costs across jurisdictions. Transfer prices shift profits but also customs and withholding. Combined tax costs guide sustainable structures. Forecasts should include minimum tax interactions.
+
+For practice, students should classify residence source worldwide territorial exemptions participation foreign branches credits limitations baskets. They should price related transactions CUP resale cost plus TNMM profit splits comparables tested parties DEMPE intangibles. They should then document BEPS CbCR master local files penalties Pillar Two minimum top ups QDMTTs. Discussion should address treaties withholdings permanent establishments MAP correlative adjustments LOB PPT. That exercise teaches international taxation transfer pricing analysis hands-on.
+
+Students should also study audits through adjustments competent authorities mutual agreements double tax reliefs. Students should evaluate functions maps interviews contracts conducts documentations. Intercompany agreements contemporaneous updates operations alignments. Graduate international tax specialists should use arm treaty frameworks. Pricing lessons students should practice method selections functional analyses.
+
+Students should also examine controlled foreign corporations next lesson following themes following sequence following advanced corporate taxation following. Students should assess customs withholding cash tax combined costs. Minimum taxes structures sustainable forecasts. Graduate planners economists should master transfer pricing. Taxation thus global profits jurisdictions related parties students allocate.
+
+## Key ideas
+- Residence source worldwide territorial exemptions foreign tax credits limitations baskets international systems.
+- Arm length CUP resale cost plus TNMM profit split comparables tested parties DEMPE functions intangibles.
+- OECD BEPS CbCR master local files documentation Pillar Two fifteen percent QDMTT top ups.
+- Treaties withholdings permanent establishments MAP correlative reliefs LOB PPT double taxation benefits.
+- Functional analyses value chains contracts conduct intercompany agreements customs withholding combined cash taxes.

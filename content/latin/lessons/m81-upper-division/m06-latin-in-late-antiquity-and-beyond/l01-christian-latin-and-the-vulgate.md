@@ -23,7 +23,7 @@ Vulgate print Clementine revisions students trace Tridentine canon decrees editi
 Students comparing Vulgate passages across editions learn textual criticism Bible traditions variants. Clementine Sixtine differences Gospel harmonies textual apparatus students inspect. Christian Latin advanced level is biblical textual criticism Latin witnesses. Variants matter. Editions choose readings.
 
 Liturgical Latin prayer collects orations variable prayers collects masses hours formularies. Students should read collects prefaces prayers Latin liturgical styles brevity density. Vulgate advanced level is worship language Latin prayers systems. Collects gather intentions. Prefaces thank creatures.
- Edition comparisons reveal how print standardizations quietly settled readings medieval scribes left variable.
+ Edition comparisons reveal how print standardizations quietly settled readings medieval scribes left variable. Students collating Clementine variants against medieval witnesses appreciate editorial decisions shaping church readings centuries.
 
 ## Key ideas
 - Jerome Vulgate Hebrew Greek scriptures translations Old Latin revisions canonization processes culminate.

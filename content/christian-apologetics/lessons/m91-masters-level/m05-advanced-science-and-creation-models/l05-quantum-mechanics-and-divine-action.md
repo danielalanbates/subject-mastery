@@ -36,6 +36,8 @@ Students should also present action briefings in seminar rotation. Spoken assump
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
 
+Students should also grade assumption transparency in peer briefings. Graded transparency prevents gap smuggling in divine action models.
+
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
 - NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.

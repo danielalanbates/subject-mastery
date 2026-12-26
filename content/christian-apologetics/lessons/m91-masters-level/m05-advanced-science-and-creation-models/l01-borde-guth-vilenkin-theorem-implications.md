@@ -36,6 +36,8 @@ Students should also present scope briefings in seminar rotation. Spoken scope d
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving scope judgment.
 
+Students should also grade scope honesty in peer briefings. Graded honesty prevents theorem overreach in apologetic papers.
+
 ## Key ideas
 - Borde Guth Vilenkin theorem inflationary past incompleteness average expansion positive conditions scope.
 - Inflation basics exponential expansion horizon problems summary clarity formalism before theorem study.

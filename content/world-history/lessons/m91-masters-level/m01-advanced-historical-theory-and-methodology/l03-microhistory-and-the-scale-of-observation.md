@@ -17,7 +17,7 @@ Students should also study connected microhistory tracing individuals across imp
 Students should also examine microhistory of objects tracing things through commodity chains and biographies during material culture study. Appadurai's social life of things guides artifact-centered scalar experiments. Students should combine object provenance with actor intentions reconstructively. Things reveal circulation systems actors rarely describe discursively themselves. Material microhistories complement textual actor-centered approaches valuably.
 
 Students should also compare microhistorical findings against aggregate datasets testing scalability of mechanisms proposed during synthesis exercises. Village-level patronage patterns may invert at regional aggregation levels through composition effects. Students should model scale transitions explicitly rather than assuming linear extrapolation. Ecological fallacy warnings apply symmetrically upward and downward across scales. Scalar reflexivity distinguishes mature microhistory from anecdotal evocation.
-
+ Anecdotal evocation is distinguished from mature microhistory by scalar reflexivity in design.
 
 ## Key ideas
 - Microhistory reduces scale experimentally revealing mechanisms macro narratives and aggregate series obscure structurally.

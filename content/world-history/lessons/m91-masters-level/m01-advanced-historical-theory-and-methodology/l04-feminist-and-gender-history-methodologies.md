@@ -17,7 +17,7 @@ Students should also study feminist standpoint epistemology evaluating knowledge
 Students should also examine transnational feminist historiographies tracing suffrage, labor, and anti-violence movements across borders during connected history study. International organizations and congresses created transfer channels for strategies and frames. Students should follow activists and texts through multilingual archival trails transnationally. National containers obscure movement circulations older historiographies missed systematically. Connected gender history revises diffusionist center-periphery models.
 
 Students should also integrate disability history into gender analysis examining bodies regulated through medical and welfare institutions during intersectional study. Students should interrogate rehabilitation and institutionalization regimes shaping gendered dependency expectations. Bodily normativity standards encoded femininity and masculinity differentially by impairment status. Intersectional expansion prevents gender analysis defaulting to able-bodied subjects implicitly. Body history bridges feminist and disability historiographies productively.
-
+ Productively these approaches bridge disability and feminist historiographies through shared body analysis.
 
 ## Key ideas
 - Women's history recovery expanded into gender analysis interrogating relational power systems constructing sexual difference historically.

@@ -17,7 +17,7 @@ Students should also study memory ethnography observing commemorative rituals in
 Students should also examine forensic memory practices exhuming mass graves recovering evidence through osteology during human rights study. Forensic anthropology links material remains to testimony corroborating or contesting narratives authoritatively. Students should integrate forensic findings with archival and oral evidence chains carefully. Exhumations enact memory justice materially beyond symbolic commemoration. Scientific evidence standards govern courtroom admissibility of recovered remains.
 
 Students should also apply memory frameworks evaluating museum exhibitions as narrative arguments spatially arranged during public history study. Object sequencing and label rhetoric emplot national stories through visitor pathways curated. Students should audit exhibition silences against scholarly consensus and community consultations. Museums function as memory institutions competing with textbooks and media representations. Exhibition critique reveals commemorative politics materially embodied in galleries.
-
+ Materially embodied in galleries reveals exhibition critique commemorative politics in museums.
 
 ## Key ideas
 - Collective memory frameworks analyze socially situated reconstruction through sites, rituals, and generational transmission mechanisms.

@@ -17,7 +17,7 @@ Students should also study Foucault's History of Sexuality as methodological exe
 Students should also examine conceptual history (Begriffsgeschichte) tracking semantic change in political vocabulary during intellectual history study. Koselleck's strata of time modeled layered temporalities within concept meanings historically. Students should date semantic shifts through corpus evidence rather than etymological speculation. Concepts such as state, society, and revolution carry sedimented temporal layers. Conceptual archaeology complements narrative analysis productively.
 
 Students should also study Derridean deconstruction applications to colonial archives during postcolonial method seminars. Binary oppositions structuring civilizing discourse reveal hierarchies beneath ostensibly universal vocabularies. Students should trace signifier chains destabilizing essentialist identity claims in texts. Deconstructive reading complements genealogical critique productively when anchored in documents. Textual instability arguments require demonstration rather than assertion alone.
-
+ Textual instability arguments require demonstration in documents rather than assertion alone.
 
 ## Key ideas
 - The linguistic turn treats language as constitutive of historical meaning through tropes, genres, and discourse rules.

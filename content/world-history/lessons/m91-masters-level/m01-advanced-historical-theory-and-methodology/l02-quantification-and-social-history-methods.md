@@ -17,7 +17,7 @@ Students should also study record linkage algorithms matching individuals across
 Students should also examine uncertainty representation in historical datasets through interval estimates and provenance grades during data curation study. Terry counts as precise hide estimation layers beneath published figures often. Students should propagate uncertainty through derived indicators visibly in presentations. Point estimates without intervals miscommunicate evidential strength to audiences. Honest quantification displays ignorance quantitatively.
 
 Students should also apply GIS mapping to historical phenomena during spatial history exercises. Geocoding addresses, diffuse boundaries, and changing jurisdictions through time require careful handling. Students should document georeferencing decisions transparently for reproducibility assessments. Spatial patterns including segregation and diffusion become visible at analytical scales hand tables hide. Mapping choices themselves encode interpretive commitments requiring justification.
-
+ Justification is required for mapping choices encoding interpretive commitments in spatial history.
 
 ## Key ideas
 - Serial aggregation of archival traces reveals long-run patterns invisible to event-focused narrative histories alone.

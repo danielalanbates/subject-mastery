@@ -17,8 +17,8 @@ Students should also study quasi-experimental complements where randomization pr
 Students should also address attrition and survey measurement biases threatening trial validity during fieldwork planning. Differential attrition by treatment arm biases outcome comparisons without corrections. Lee bounds and inverse probability weighting address attrition sensitivity transparently. Administrative outcomes reduce survey cost and reactivity where records permit. Students should pre-specify attrition handling in analysis plans explicitly.
 
 
-Students should also study encouragement designs and partial compliance corrections during trial analysis exercises. Randomized nudges instrument for take-up when direct treatment assignment proves infeasible. Principal stratification characterizes complier populations receiving treatments. Students should report first-stage take-up rates alongside intent-to-treat estimates routinely. Compliance patterns reveal implementation barriers policy must address.
- indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there. indeed.
+Students should also study encouragement designs and partial compliance corrections during trial analysis exercises. Randomized nudges instrument for take-up when direct treatment assignment proves infeasible. Principal stratification characterizes complier populations receiving treatments. Students should report first-stage take-up rates alongside intent-to-treat estimates routinely. Compliance patterns reveal implementation barriers policy must address. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins. Worked examples from the module readings illustrate each checklist item with concrete evidence.
+
 
 ## Key ideas
 - Randomization balances confounders enabling causal estimation through intent-to-treat and complier-scaled treatment effects.

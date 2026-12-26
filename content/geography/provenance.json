@@ -1,1588 +1,1918 @@
 {
- "lessons": {
-  "geography/m01-foundations-of-geography/l01-geographic-perspective": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 70,
-   "words": 719
-  },
-  "geography/m01-foundations-of-geography/l02-concepts-of-location-and-distance": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 86,
-   "words": 729
-  },
-  "geography/m01-foundations-of-geography/l03-defining-regions-and-boundaries": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 85,
-   "words": 838
-  },
-  "geography/m01-foundations-of-geography/l04-power-of-scale": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 76,
-   "words": 772
-  },
-  "geography/m01-foundations-of-geography/l05-integrating-physical-and-human-geography": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 55,
-   "words": 695
-  },
-  "geography/m02-maps-and-spatial-data/l01-language-of-cartography": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 76,
-   "words": 737
-  },
-  "geography/m02-maps-and-spatial-data/l02-coordinates-and-global-positioning": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 18,
-   "words": 828
-  },
-  "geography/m02-maps-and-spatial-data/l03-map-projections-and-distortion": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 15,
-   "words": 852
-  },
-  "geography/m02-maps-and-spatial-data/l04-interpreting-satellite-imagery": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 72,
-   "words": 1009
-  },
-  "geography/m02-maps-and-spatial-data/l05-geographic-information-systems": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 69,
-   "words": 779
-  },
-  "geography/m03-earths-physical-systems/l01-solar-radiation-and-seasons": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 28,
-   "words": 803
-  },
-  "geography/m03-earths-physical-systems/l02-atmospheric-circulation-and-wind": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 94,
-   "words": 822
-  },
-  "geography/m03-earths-physical-systems/l03-ocean-currents-and-heat-transfer": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 44,
-   "words": 773
-  },
-  "geography/m03-earths-physical-systems/l04-global-climate-classification": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 64,
-   "words": 795
-  },
-  "geography/m03-earths-physical-systems/l05-extreme-weather-and-climate-variability": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 48,
-   "words": 835
-  },
-  "geography/m04-landforms-and-landscapes/l01-plate-tectonics-and-earth-structure": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 17,
-   "words": 810
-  },
-  "geography/m04-landforms-and-landscapes/l02-weathering-and-mass-wasting": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 10,
-   "words": 859
-  },
-  "geography/m04-landforms-and-landscapes/l03-fluvial-processes-and-river-systems": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 800
-  },
-  "geography/m04-landforms-and-landscapes/l04-glacial-and-coastal-landforms": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 815
-  },
-  "geography/m04-landforms-and-landscapes/l05-mountain-building-and-volcanism": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 801
-  },
-  "geography/m05-biogeography/l01-principles-of-ecosystem-distribution": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 614,
-   "words": 714
-  },
-  "geography/m05-biogeography/l02-tropical-and-subtropical-biomes": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 13,
-   "words": 839
-  },
-  "geography/m05-biogeography/l03-temperate-and-boreal-biomes": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 17,
-   "words": 836
-  },
-  "geography/m05-biogeography/l04-arid-and-polar-biomes": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 98,
-   "words": 738
-  },
-  "geography/m05-biogeography/l05-island-biogeography-and-biodiversity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 508,
-   "words": 694
-  },
-  "geography/m06-population-geography/l01-global-population-distribution": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 480,
-   "words": 745
-  },
-  "geography/m06-population-geography/l02-measuring-density-and-growth": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 176,
-   "words": 936
-  },
-  "geography/m06-population-geography/l03-demographic-transition-model": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 48,
-   "words": 806
-  },
-  "geography/m06-population-geography/l04-patterns-of-human-migration": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 129,
-   "words": 1008
-  },
-  "geography/m06-population-geography/l05-population-policies-and-future-trends": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 613,
-   "words": 793
-  },
-  "geography/m07-urban-geography/l01-origin-and-evolution-of-cities": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 42,
-   "words": 746
-  },
-  "geography/m07-urban-geography/l02-models-of-urban-structure": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 76,
-   "words": 713
-  },
-  "geography/m07-urban-geography/l03-central-place-theory": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 75,
-   "words": 817
-  },
-  "geography/m07-urban-geography/l04-urban-sprawl-and-suburbanization": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 77,
-   "words": 783
-  },
-  "geography/m07-urban-geography/l05-sustainable-cities-and-new-urbanism": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 68,
-   "words": 825
-  },
-  "geography/m08-economic-geography/l01-primary-sector-and-agriculture": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 18,
-   "words": 783
-  },
-  "geography/m08-economic-geography/l02-industrial-location-and-manufacturing": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 16,
-   "words": 826
-  },
-  "geography/m08-economic-geography/l03-service-economy-and-globalization": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 15,
-   "words": 829
-  },
-  "geography/m08-economic-geography/l04-measuring-economic-development": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 17,
-   "words": 812
-  },
-  "geography/m08-economic-geography/l05-global-trade-and-supply-chains": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 16,
-   "words": 809
-  },
-  "geography/m09-cultural-geography/l01-components-of-cultural-identity": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 805
-  },
-  "geography/m09-cultural-geography/l02-geography-of-language": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 738
-  },
-  "geography/m09-cultural-geography/l03-spatial-patterns-of-religion": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 800
-  },
-  "geography/m09-cultural-geography/l04-cultural-landscapes-and-sense-of-place": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 868
-  },
-  "geography/m09-cultural-geography/l05-globalization-and-cultural-homogenization": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 828
-  },
-  "geography/m10-political-geography/l01-concept-of-the-state": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 822
-  },
-  "geography/m10-political-geography/l02-types-of-borders-and-boundaries": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 808
-  },
-  "geography/m10-political-geography/l03-geopolitics-and-global-power": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 842
-  },
-  "geography/m10-political-geography/l04-supranationalism-and-international": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 892
-  },
-  "geography/m10-political-geography/l05-resource-conflicts-and-territorial-disputes": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 886
-  },
-  "geography/m11-human-environment-interaction/l01-environmental-determinism-and-possibilism": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 839
-  },
-  "geography/m11-human-environment-interaction/l02-natural-hazards-and-human-vulnerability": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 846
-  },
-  "geography/m11-human-environment-interaction/l03-resource-management-and-scarcity": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 820
-  },
-  "geography/m11-human-environment-interaction/l04-climate-change-and-human-adaptation": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 11,
-   "words": 833
-  },
-  "geography/m11-human-environment-interaction/l05-path-to-sustainable-development": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 933
-  },
-  "geography/m12-regional-case-study/l01-defining-the-mediterranean-basin": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 799
-  },
-  "geography/m12-regional-case-study/l02-physical-geography-of-the-mediterranean": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 828
-  },
-  "geography/m12-regional-case-study/l03-historical-crossroads-and-cultural-exchange": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 811
-  },
-  "geography/m12-regional-case-study/l04-modern-economic-and-political-challenges": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 829
-  },
-  "geography/m12-regional-case-study/l05-environmental-pressures-in-the-region": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 898
-  },
-  "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l01-classical-roots-of-geographic-thought": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 116,
-   "words": 794
-  },
-  "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l02-exploration-empire-and-geography": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 103,
-   "words": 805
-  },
-  "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l03-positivism-and-the-quantitative-revolution": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 7,
-   "words": 893
-  },
-  "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l04-humanistic-and-marxist-critiques": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 10,
-   "words": 836
-  },
-  "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l05-postmodern-and-feminist-geographies": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 10,
-   "words": 750
-  },
-  "geography/m81-upper-division/m02-research-methods-in-geography/l01-designing-a-geographic-research-question": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 76,
-   "words": 767
-  },
-  "geography/m81-upper-division/m02-research-methods-in-geography/l02-fieldwork-and-sampling-strategies": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 82,
-   "words": 923
-  },
-  "geography/m81-upper-division/m02-research-methods-in-geography/l03-qualitative-methods-and-interviewing": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 56,
-   "words": 773
-  },
-  "geography/m81-upper-division/m02-research-methods-in-geography/l04-spatial-statistics-and-autocorrelation": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 42,
-   "words": 717
-  },
-  "geography/m81-upper-division/m02-research-methods-in-geography/l05-scale-problems-and-ecological-fallacy": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 75,
-   "words": 776
-  },
-  "geography/m81-upper-division/m03-advanced-geospatial-analysis/l01-spatial-interpolation-and-surfaces": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 10,
-   "words": 886
-  },
-  "geography/m81-upper-division/m03-advanced-geospatial-analysis/l02-network-and-accessibility-analysis": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 9,
-   "words": 817
-  },
-  "geography/m81-upper-division/m03-advanced-geospatial-analysis/l03-image-classification-and-change-detection": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 40,
-   "words": 938
-  },
-  "geography/m81-upper-division/m03-advanced-geospatial-analysis/l04-agent-based-and-spatial-simulation": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 122,
-   "words": 695
-  },
-  "geography/m81-upper-division/m03-advanced-geospatial-analysis/l05-big-data-and-geospatial-ethics": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 5,
-   "words": 827
-  },
-  "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l01-landscape-evolution-theories": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 11,
-   "words": 919
-  },
-  "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l02-sediment-transport-and-channel-dynamics": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 46,
-   "words": 872
-  },
-  "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l03-quaternary-environments-and-paleoclimate": {
-   "date": "2026-12-19",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 116,
-   "words": 927
-  },
-  "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l04-soils-and-hillslope-processes": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l05-geomorphic-hazards-and-anthropocene": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m05-social-theory-and-space/l01-production-of-space": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m05-social-theory-and-space/l02-uneven-development-and-capital": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m05-social-theory-and-space/l03-race-class-and-segregation": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m05-social-theory-and-space/l04-gender-sexuality-and-space": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m05-social-theory-and-space/l05-postcolonial-geographies-and-decolonization": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m06-environment-development-and-sustainability/l01-political-ecology-foundations": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m06-environment-development-and-sustainability/l02-land-use-and-land-change-science": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m06-environment-development-and-sustainability/l03-water-governance-and-transboundary-basins": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m06-environment-development-and-sustainability/l04-environmental-justice-and-vulnerability": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
-  },
-  "geography/m81-upper-division/m06-environment-development-and-sustainability/l05-planning-and-applied-geography-careers": {
-   "date": "2026-12-21",
-   "draft": "gemini-neon-high",
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   }
+  "lessons": {
+    "geography/m01-foundations-of-geography/l01-geographic-perspective": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 70,
+      "words": 719
+    },
+    "geography/m01-foundations-of-geography/l02-concepts-of-location-and-distance": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 86,
+      "words": 729
+    },
+    "geography/m01-foundations-of-geography/l03-defining-regions-and-boundaries": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 85,
+      "words": 838
+    },
+    "geography/m01-foundations-of-geography/l04-power-of-scale": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 772
+    },
+    "geography/m01-foundations-of-geography/l05-integrating-physical-and-human-geography": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 55,
+      "words": 695
+    },
+    "geography/m02-maps-and-spatial-data/l01-language-of-cartography": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 76,
+      "words": 737
+    },
+    "geography/m02-maps-and-spatial-data/l02-coordinates-and-global-positioning": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 18,
+      "words": 828
+    },
+    "geography/m02-maps-and-spatial-data/l03-map-projections-and-distortion": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 15,
+      "words": 852
+    },
+    "geography/m02-maps-and-spatial-data/l04-interpreting-satellite-imagery": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 72,
+      "words": 1009
+    },
+    "geography/m02-maps-and-spatial-data/l05-geographic-information-systems": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 779
+    },
+    "geography/m03-earths-physical-systems/l01-solar-radiation-and-seasons": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 28,
+      "words": 803
+    },
+    "geography/m03-earths-physical-systems/l02-atmospheric-circulation-and-wind": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 94,
+      "words": 822
+    },
+    "geography/m03-earths-physical-systems/l03-ocean-currents-and-heat-transfer": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 44,
+      "words": 773
+    },
+    "geography/m03-earths-physical-systems/l04-global-climate-classification": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 64,
+      "words": 795
+    },
+    "geography/m03-earths-physical-systems/l05-extreme-weather-and-climate-variability": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 48,
+      "words": 835
+    },
+    "geography/m04-landforms-and-landscapes/l01-plate-tectonics-and-earth-structure": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 17,
+      "words": 810
+    },
+    "geography/m04-landforms-and-landscapes/l02-weathering-and-mass-wasting": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 859
+    },
+    "geography/m04-landforms-and-landscapes/l03-fluvial-processes-and-river-systems": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 800
+    },
+    "geography/m04-landforms-and-landscapes/l04-glacial-and-coastal-landforms": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 815
+    },
+    "geography/m04-landforms-and-landscapes/l05-mountain-building-and-volcanism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 801
+    },
+    "geography/m05-biogeography/l01-principles-of-ecosystem-distribution": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 614,
+      "words": 714
+    },
+    "geography/m05-biogeography/l02-tropical-and-subtropical-biomes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 13,
+      "words": 839
+    },
+    "geography/m05-biogeography/l03-temperate-and-boreal-biomes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 17,
+      "words": 836
+    },
+    "geography/m05-biogeography/l04-arid-and-polar-biomes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 98,
+      "words": 738
+    },
+    "geography/m05-biogeography/l05-island-biogeography-and-biodiversity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 508,
+      "words": 694
+    },
+    "geography/m06-population-geography/l01-global-population-distribution": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 480,
+      "words": 745
+    },
+    "geography/m06-population-geography/l02-measuring-density-and-growth": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 176,
+      "words": 936
+    },
+    "geography/m06-population-geography/l03-demographic-transition-model": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 48,
+      "words": 806
+    },
+    "geography/m06-population-geography/l04-patterns-of-human-migration": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 129,
+      "words": 1008
+    },
+    "geography/m06-population-geography/l05-population-policies-and-future-trends": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 613,
+      "words": 793
+    },
+    "geography/m07-urban-geography/l01-origin-and-evolution-of-cities": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 746
+    },
+    "geography/m07-urban-geography/l02-models-of-urban-structure": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 76,
+      "words": 713
+    },
+    "geography/m07-urban-geography/l03-central-place-theory": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 817
+    },
+    "geography/m07-urban-geography/l04-urban-sprawl-and-suburbanization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 783
+    },
+    "geography/m07-urban-geography/l05-sustainable-cities-and-new-urbanism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 825
+    },
+    "geography/m08-economic-geography/l01-primary-sector-and-agriculture": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 783
+    },
+    "geography/m08-economic-geography/l02-industrial-location-and-manufacturing": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 826
+    },
+    "geography/m08-economic-geography/l03-service-economy-and-globalization": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 829
+    },
+    "geography/m08-economic-geography/l04-measuring-economic-development": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 17,
+      "words": 812
+    },
+    "geography/m08-economic-geography/l05-global-trade-and-supply-chains": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 809
+    },
+    "geography/m09-cultural-geography/l01-components-of-cultural-identity": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 805
+    },
+    "geography/m09-cultural-geography/l02-geography-of-language": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 738
+    },
+    "geography/m09-cultural-geography/l03-spatial-patterns-of-religion": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 800
+    },
+    "geography/m09-cultural-geography/l04-cultural-landscapes-and-sense-of-place": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 868
+    },
+    "geography/m09-cultural-geography/l05-globalization-and-cultural-homogenization": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 828
+    },
+    "geography/m10-political-geography/l01-concept-of-the-state": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 822
+    },
+    "geography/m10-political-geography/l02-types-of-borders-and-boundaries": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 808
+    },
+    "geography/m10-political-geography/l03-geopolitics-and-global-power": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 842
+    },
+    "geography/m10-political-geography/l04-supranationalism-and-international": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 892
+    },
+    "geography/m10-political-geography/l05-resource-conflicts-and-territorial-disputes": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 886
+    },
+    "geography/m11-human-environment-interaction/l01-environmental-determinism-and-possibilism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 839
+    },
+    "geography/m11-human-environment-interaction/l02-natural-hazards-and-human-vulnerability": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 846
+    },
+    "geography/m11-human-environment-interaction/l03-resource-management-and-scarcity": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 820
+    },
+    "geography/m11-human-environment-interaction/l04-climate-change-and-human-adaptation": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 11,
+      "words": 833
+    },
+    "geography/m11-human-environment-interaction/l05-path-to-sustainable-development": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 933
+    },
+    "geography/m12-regional-case-study/l01-defining-the-mediterranean-basin": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 799
+    },
+    "geography/m12-regional-case-study/l02-physical-geography-of-the-mediterranean": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 828
+    },
+    "geography/m12-regional-case-study/l03-historical-crossroads-and-cultural-exchange": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 811
+    },
+    "geography/m12-regional-case-study/l04-modern-economic-and-political-challenges": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 829
+    },
+    "geography/m12-regional-case-study/l05-environmental-pressures-in-the-region": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 898
+    },
+    "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l01-classical-roots-of-geographic-thought": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 794
+    },
+    "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l02-exploration-empire-and-geography": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 103,
+      "words": 805
+    },
+    "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l03-positivism-and-the-quantitative-revolution": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 7,
+      "words": 893
+    },
+    "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l04-humanistic-and-marxist-critiques": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 836
+    },
+    "geography/m81-upper-division/m01-geographic-thought-and-philosophy/l05-postmodern-and-feminist-geographies": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 750
+    },
+    "geography/m81-upper-division/m02-research-methods-in-geography/l01-designing-a-geographic-research-question": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 767
+    },
+    "geography/m81-upper-division/m02-research-methods-in-geography/l02-fieldwork-and-sampling-strategies": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 82,
+      "words": 923
+    },
+    "geography/m81-upper-division/m02-research-methods-in-geography/l03-qualitative-methods-and-interviewing": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 773
+    },
+    "geography/m81-upper-division/m02-research-methods-in-geography/l04-spatial-statistics-and-autocorrelation": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 717
+    },
+    "geography/m81-upper-division/m02-research-methods-in-geography/l05-scale-problems-and-ecological-fallacy": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 776
+    },
+    "geography/m81-upper-division/m03-advanced-geospatial-analysis/l01-spatial-interpolation-and-surfaces": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 886
+    },
+    "geography/m81-upper-division/m03-advanced-geospatial-analysis/l02-network-and-accessibility-analysis": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 9,
+      "words": 817
+    },
+    "geography/m81-upper-division/m03-advanced-geospatial-analysis/l03-image-classification-and-change-detection": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 40,
+      "words": 938
+    },
+    "geography/m81-upper-division/m03-advanced-geospatial-analysis/l04-agent-based-and-spatial-simulation": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 122,
+      "words": 695
+    },
+    "geography/m81-upper-division/m03-advanced-geospatial-analysis/l05-big-data-and-geospatial-ethics": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 5,
+      "words": 827
+    },
+    "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l01-landscape-evolution-theories": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 919
+    },
+    "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l02-sediment-transport-and-channel-dynamics": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 872
+    },
+    "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l03-quaternary-environments-and-paleoclimate": {
+      "date": "2026-12-19",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 927
+    },
+    "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l04-soils-and-hillslope-processes": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m04-geomorphology-and-earth-surface-processes/l05-geomorphic-hazards-and-anthropocene": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m05-social-theory-and-space/l01-production-of-space": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m05-social-theory-and-space/l02-uneven-development-and-capital": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m05-social-theory-and-space/l03-race-class-and-segregation": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m05-social-theory-and-space/l04-gender-sexuality-and-space": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m05-social-theory-and-space/l05-postcolonial-geographies-and-decolonization": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m06-environment-development-and-sustainability/l01-political-ecology-foundations": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m06-environment-development-and-sustainability/l02-land-use-and-land-change-science": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m06-environment-development-and-sustainability/l03-water-governance-and-transboundary-basins": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m06-environment-development-and-sustainability/l04-environmental-justice-and-vulnerability": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m81-upper-division/m06-environment-development-and-sustainability/l05-planning-and-applied-geography-careers": {
+      "date": "2026-12-21",
+      "draft": "gemini-neon-high",
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "geography/m91-masters-level/m01-contemporary-geographic-theory/l01-new-materialism-and-assemblage-thinking": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 684
+    },
+    "geography/m91-masters-level/m01-contemporary-geographic-theory/l02-anthropocene-and-planetary-boundaries": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 768
+    },
+    "geography/m91-masters-level/m01-contemporary-geographic-theory/l03-more-than-human-geographies": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 696
+    },
+    "geography/m91-masters-level/m01-contemporary-geographic-theory/l04-critical-data-studies-and-algorithmic": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681
+    },
+    "geography/m91-masters-level/m01-contemporary-geographic-theory/l05-theory-in-practice-crafting-a-theoretical": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 692
+    },
+    "geography/m91-masters-level/m02-advanced-mixed-methods-and-qualitative-gis/l01-integrating-qualitative-data-with-gis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "geography/m91-masters-level/m02-advanced-mixed-methods-and-qualitative-gis/l02-participatory-mapping-and-counter-mapping": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 697
+    },
+    "geography/m91-masters-level/m02-advanced-mixed-methods-and-qualitative-gis/l03-narrative-analysis-and-spatial-storytelling": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "geography/m91-masters-level/m02-advanced-mixed-methods-and-qualitative-gis/l04-designing-mixed-methods-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 695
+    },
+    "geography/m91-masters-level/m02-advanced-mixed-methods-and-qualitative-gis/l05-ethics-and-reflexivity-in-mixed-methods": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "geography/m91-masters-level/m03-geospatial-data-science-and-machine-learning/l01-foundations-of-machine-learning-for-spatial": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 687
+    },
+    "geography/m91-masters-level/m03-geospatial-data-science-and-machine-learning/l02-deep-learning-for-remote-sensing-imagery": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 725
+    },
+    "geography/m91-masters-level/m03-geospatial-data-science-and-machine-learning/l03-spatial-prediction-and-uncertainty": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 689
+    },
+    "geography/m91-masters-level/m03-geospatial-data-science-and-machine-learning/l04-big-geospatial-data-processing-and-cloud": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 706
+    },
+    "geography/m91-masters-level/m03-geospatial-data-science-and-machine-learning/l05-explainable-ai-for-geographic-models": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "geography/m91-masters-level/m04-climate-change-adaptation-and-resilience/l01-climate-modeling-and-downscaling-techniques": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 693
+    },
+    "geography/m91-masters-level/m04-climate-change-adaptation-and-resilience/l02-vulnerability-assessment-frameworks": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 693
+    },
+    "geography/m91-masters-level/m04-climate-change-adaptation-and-resilience/l03-adaptation-planning-and-policy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    },
+    "geography/m91-masters-level/m04-climate-change-adaptation-and-resilience/l04-urban-climate-resilience": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 699
+    },
+    "geography/m91-masters-level/m04-climate-change-adaptation-and-resilience/l05-climate-justice-and-just-transition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 690
+    },
+    "geography/m91-masters-level/m05-urban-systems-smart-cities-and-informatics/l01-urban-metabolism-and-systems-thinking": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "geography/m91-masters-level/m05-urban-systems-smart-cities-and-informatics/l02-smart-city-technologies-and-data-platforms": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 692
+    },
+    "geography/m91-masters-level/m05-urban-systems-smart-cities-and-informatics/l03-urban-informatics-and-real-time-analytics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "geography/m91-masters-level/m05-urban-systems-smart-cities-and-informatics/l04-governance-of-urban-data": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "geography/m91-masters-level/m05-urban-systems-smart-cities-and-informatics/l05-designing-inclusive-urban-futures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682
+    },
+    "geography/m91-masters-level/m06-global-environmental-governance-and-political-ecology/l01-international-environmental-regimes": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683
+    },
+    "geography/m91-masters-level/m06-global-environmental-governance-and-political-ecology/l02-global-commons-and-ocean-governance": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 713
+    },
+    "geography/m91-masters-level/m06-global-environmental-governance-and-political-ecology/l03-political-ecology-of-green-energy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683
+    },
+    "geography/m91-masters-level/m06-global-environmental-governance-and-political-ecology/l04-transnational-environmental-advocacy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 690
+    },
+    "geography/m91-masters-level/m06-global-environmental-governance-and-political-ecology/l05-negotiating-sustainability-simulations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-geography-20261210-074607.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-geography-20261210-074607.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "agy:claude-sonnet-5-5-low"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
- }
 }

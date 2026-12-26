@@ -28,6 +28,8 @@ Students should also chant sequences Latin liturgical groups. Corporate singing 
 
 Students should also graph stress beats hymn stanzas visual wise. Accent patterns become visible groupings lines. Diagrams support chanting accuracy.
 
+Students should also sing Dies Irae mnemonic chanting lines. Sequence melodies anchor accentual memories hymns.
+
 ## Key ideas
 - Medieval accentual verse stress beats trochaic hymns sequences rhythmic offices.
 - Dies Irae sequence stanzas hymn patterns quantitative accentual transitions hybrids.

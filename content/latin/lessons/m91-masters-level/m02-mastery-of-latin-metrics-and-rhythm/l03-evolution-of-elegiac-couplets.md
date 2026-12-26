@@ -28,6 +28,8 @@ Students should also write elegiac couplets love themes classical wise. Distich 
 
 Students should also trace pentameter word counts patterns statistical. Brevity constraints shape pointe formulations elegiac. Counting reveals craft tendencies authors.
 
+Students should also audiate distich alternation singing lines. Long short patterns become embodied expectations.
+
 ## Key ideas
 - Elegiac couplet distich alternating hexameter pentameter lines pairs structures.
 - Callimachus Alexandrian refinements brevity Aetia fragments poetics elegiac origins.

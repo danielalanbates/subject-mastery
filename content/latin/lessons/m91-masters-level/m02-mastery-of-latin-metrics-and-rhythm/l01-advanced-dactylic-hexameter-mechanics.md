@@ -28,6 +28,8 @@ Students should also compose hexameter lines original Latin wise. Writing dactyl
 
 Students should also analyze Vergil enjambment effects lines across. Syntax overflows feet expressive enjambment creates. Reading aloud reveals tensions metrical syntactic.
 
+Students should also compare Homeric Vergilian hexameter habits. Formulaic repetition versus variation strategies differ.
+
 ## Key ideas
 - Hexameter six feet dactyl spondee substitutions fifth foot exceptions patterns rules.
 - Caesurae third fourth half line bridges breaks phrasing perception structures.

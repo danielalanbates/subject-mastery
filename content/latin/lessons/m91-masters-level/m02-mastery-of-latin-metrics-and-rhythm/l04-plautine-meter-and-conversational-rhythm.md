@@ -28,6 +28,8 @@ Students should also stage Plautus scenes student actors lively. Performance tim
 
 Students should also mark cantica boundaries scores performance wise. Song entrances punctuate dialogue scenes dramatically. Musical cues guide staging decisions.
 
+Students should also study Terence prologues metrical apologies. Playwrights defend innovations audiences directly.
+
 ## Key ideas
 - Plautine iambic senarii trochaic septenarii dramatic meters lines cantica songs.
 - Polymetric cantica musical interludes song passages theatrical variety numbers.

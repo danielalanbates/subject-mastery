@@ -15,7 +15,7 @@ For practice, students should construct efficient frontiers from index return da
 Students should also study risk budgeting and parity approaches allocating volatility contributions equally across assets. Risk parity portfolios diversify risk sources rather than capital weights, suiting leveraged implementations. Drawdown analysis complements volatility budgets with path-dependent loss measures. Stress-period correlations spike, undermining diversification estimates from calm samples. Students should report crisis-period portfolio performance alongside full-sample statistics routinely. Tail behavior, not average variance, determines survival in leveraged strategies.
 
 Students should also examine turnover and rebalancing policies that maintain target weights through time during implementation exercises. Continuous rebalancing maximizes diversification benefits at transaction cost expense. Threshold rebalancing trades drift against trading costs explicitly. Taxable accounts complicate rebalancing through realized gains management. Implementation choices move realized frontier performance measurably away from frictionless theory.
- Frictionless theory frontiers sit measurably inside constrained implementations once costs and taxes enter portfolio practice. indeed. indeed in practice.
+ Frictionless theory frontiers sit measurably inside constrained implementations once costs and taxes enter portfolio practice. indeed. indeed in practice. indeed in real portfolios.
 
 ## Key ideas
 - Efficient frontiers trace minimum variance for each expected return, with tangency portfolios maximizing Sharpe ratios.

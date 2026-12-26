@@ -15,7 +15,7 @@ For practice, students should estimate betas for a portfolio of stocks against t
 Students should also study the equity premium puzzle arising from CAPM calibration with smooth consumption. Mehra and Prescott showed observed premia imply implausibly high risk aversion under representative-agent assumptions. Habit formation, rare disasters, and long-run risk models each attempted resolutions. Heterogeneous agent models with limited participation offer alternative explanations. The puzzle remains instructive because it exposes calibration tensions between asset prices and consumption data. Students should present competing resolutions with their empirical costs stated honestly.
 
 Students should also study international CAPM variants with currency risk factors in advanced reading. Global market portfolios price assets across segmented and integrated capital markets differently. Exchange rate exposures earn premia when markets remain segmented by barriers. Purchasing power parity deviations identify currency factor relevance empirically. Students should state market integration assumptions explicitly in global pricing tests.
- Global pricing tests should state market integration assumptions explicitly before interpreting currency factor premia. indeed. indeed in tests.
+ Global pricing tests should state market integration assumptions explicitly before interpreting currency factor premia. indeed. indeed in tests. indeed in practice there.
 
 ## Key ideas
 - CAPM equilibrium prices assets by beta covariance with the market portfolio, paying only systematic risk premiums.

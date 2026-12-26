@@ -40,6 +40,8 @@ Students should also grade boundary term completeness in peer derivations. Grade
 
 Students should also archive graded derivations with dated revisions. Versioned grades show improving boundary honesty.
 
+Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Calculus variations functionals extremizing potential energy virtual work principles finite element underpinning formulations structural.
 - Euler Lagrange equations stationarity conditions first variation perturbed paths neighboring functional values comparison derivation.

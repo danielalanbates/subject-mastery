@@ -40,6 +40,8 @@ Students should also grade element selection reasoning in peer derivations. Grad
 
 Students should also archive graded derivations with dated revisions. Versioned grades show improving selection honesty.
 
+Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Finite element formulation continua discretizing elements nodal unknowns shape functions displacements interpolating values nodal.
 - Bar elements one dimensional linear shape functions axial stiffness matrices elementwise manually assembling systems.

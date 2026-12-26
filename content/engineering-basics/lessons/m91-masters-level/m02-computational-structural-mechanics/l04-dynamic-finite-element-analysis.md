@@ -40,6 +40,8 @@ Students should also grade timestep justification in peer briefings. Graded just
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving timestep honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Dynamic finite element time dependent response structures loads mass matrices damping models integrators time governing accuracy.
 - Consistent lumped mass matrices shape functions deriving energetically frequencies predictions comparing formulations effects modeling.

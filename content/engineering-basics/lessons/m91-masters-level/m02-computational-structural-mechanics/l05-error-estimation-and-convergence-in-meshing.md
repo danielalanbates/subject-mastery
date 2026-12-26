@@ -40,6 +40,8 @@ Students should also grade asymptotic claims in peer briefings. Graded claims pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving asymptotic honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Error estimation discretization mesh refinement convergence systematic studies quantities interest asymptotic tracking values.
 - Richardson extrapolation observed orders exact values estimating refinement sequences intervals uncertainty false precision prevention publication.

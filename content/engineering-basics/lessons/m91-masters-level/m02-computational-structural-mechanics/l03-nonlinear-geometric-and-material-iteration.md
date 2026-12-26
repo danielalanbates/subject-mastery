@@ -40,6 +40,8 @@ Students should also grade convergence honesty in peer briefings. Graded honesty
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving convergence honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Nonlinear finite element equilibrium iterative correction cycles geometric material nonlinearity iteration theory governing.
 - Newton Raphson tangent stiffness residuals corrections repeatedly matrices convergence behavior manual iteration revealing viscerally.

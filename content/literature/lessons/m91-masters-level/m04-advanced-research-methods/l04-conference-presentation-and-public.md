@@ -30,7 +30,7 @@ Students should also moderate panels with time discipline firmly. Kind interrupt
 
 Students should also collect business cards and contacts systematically. Conference networks decay without follow up.
 
-Students should also thank discussants publicly and very warmly indeed today right now.
+Students should also thank discussants publicly and very warmly indeed today right now always.
 
 ## Key ideas
 - Twenty minute papers panels posters workshops keynotes discussants audiences presentations.

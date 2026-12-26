@@ -16,6 +16,9 @@ Students should chart secularization datasets countries churches attendance beli
 Students should write secularization thesis evaluations essays classical modern predictions regions revisions. Essays differentiation privatization decline Berger recantations Davie exceptions. Secularization advanced level is thesis comparative evaluation essays writing. Predictions tested datasets. Regions distinguished theoretically sociologically.
 
 
+Students should prepare Berger canopy presentations plausibility structures sacred canopies desecularization recantations seminars. Presentations Berger 1967 1999 revisions world religiously furiously exceptions. Secularization advanced level is Berger presentation practice seminars. Canopies maintain plausibilities socially. Exceptions Europe elites secularly sociologists note.
+
+
 ## Key ideas
 - Comte stages theological metaphysical positive positivism progress narratives religion superseded sciences classical predictions.
 - Weber disenchantment rationalization iron cages formal rationalities religious meanings retreat modernity diagnoses.

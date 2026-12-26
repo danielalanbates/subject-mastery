@@ -16,6 +16,9 @@ Students should analyze Bellah American civil religion texts inaugural addresses
 Students should write invented traditions catalogues national days anthems flags martyrs rituals sacred homelands. Catalogues ceremonial repetitions continuity claims pasts nations rituals students document. Religion nationalism advanced level is invented traditions catalogues writing projects. Repetitions annualize nations. Claims continuity pasts factitiously invented largely.
 
 
+Students should prepare Anderson imagined communities presentations print capitalism pilgrimages nations seminars maps. Presentations limited sovereign comradeships creole functionaries newspapers novels bureaucracies. Religion nationalism advanced level is Anderson presentation practice. Communities imagined media print capitalism historically. Pilgrimages functionaries colonial nations fostered.
+
+
 ## Key ideas
 - Anderson imagined communities nations limited sovereign comradeships print capitalism artifacts formations explain.
 - Hobsbawm invented traditions rituals repetitions factitious continuities pasts nationalisms pageantries catalog.

@@ -16,6 +16,9 @@ Students should model Stark supply cases American churching two centuries disest
 Students should write strictness case evaluations Amish evangelical Orthodox high demand groups club goods solidarities. Case essays sacrifices screens free riders benefits strict churches vitality. Rational choice advanced level is strictness case evaluation essays writing. Costs signal commitments. Solidarities benefit members club goods exclusions.
 
 
+Students should prepare compensator formalizations Stark Bainbridge exchanges sacrifices commitments diagrams seminars religious organizations. Presentations unverifiable rewards aggregate commitments firms sects cults theories. Religious economies advanced level is compensator presentation practice. Exchanges promised beyond verification compensators. Sacrifices signal commitments aggregate organizations religiously.
+
+
 ## Key ideas
 - Stark Bainbridge compensators unverifiable rewards sacrifices commitments religious explanations rational exchanges theory.
 - Supply side Stark Finke American religion vitality pluralism competitions disestablishments markets claims.

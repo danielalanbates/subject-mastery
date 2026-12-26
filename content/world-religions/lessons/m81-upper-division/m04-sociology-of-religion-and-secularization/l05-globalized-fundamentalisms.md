@@ -16,6 +16,9 @@ Students should compare Marty Appleby families case summaries Christian Muslim H
 Students should write fundamentalist media network maps televangelists cassettes satellites internet diasporas fundings. Network maps movements tools modernities paradoxes anti modern ideologies media savvy. Globalized fundamentalisms advanced level is media network mapping projects. Tools modernize movements globally. Diasporas fund homelands militantly evangelistically.
 
 
+Students should prepare Marty fundamentalism trait presentations selective retrieval enemies elect literal authorities seminars cases. Presentations five families traits ideologies institutions leaders worldwide movements. Globalized fundamentalisms advanced level is Marty trait presentation practice. Retrievals selective traditions enemies elect dualistic outsiders. Authorities absolute scriptural literalisms movements claim militantly.
+
+
 ## Key ideas
 - Marty Appleby Fundamentalism Project five families reactive ideologies selective traditions enemies elects comparative worldwide traits.
 - Protestant fundamentalist origins inerrancy Scopes modernist controversies dispensational separatisms American evangelical histories.

@@ -16,6 +16,9 @@ Students should map holistic milieu networks clinics retreats festivals practiti
 Students should write seeker bricolage profiles Roof generations marketplaces spiritual journeys choices assemblies. Seeker profiles boomer generations institutions distrusts eclectic faiths practices consumers. Holistic milieus advanced level is seeker profile sociology writing. Bricolages assembled personally. Authorities experienced inwardly privileged seekers claim.
 
 
+Students should prepare Roof marketplace presentations seeker generations boomers bricolage institutions seminars data. Presentations Spiritual Marketplace Wade Clark Roof generations spiritual journeys identities. New Age holistic advanced level is Roof presentation practice. Seekers journey generations institutionally distrustful. Bricolages assemble spiritualities marketplace consumers.
+
+
 ## Key ideas
 - New Age monisms energies auras chakras channelings reincarnations crystals ascensions beliefs practices survey.
 - Ferguson Aquarian Conspiracy holistic paradigms counterculture 1970s movements networks intellectuals practitioners convene histories.

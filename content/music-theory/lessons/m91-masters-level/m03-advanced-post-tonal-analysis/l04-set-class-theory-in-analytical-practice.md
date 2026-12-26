@@ -34,6 +34,8 @@ Students should also publish set segmentations with audio examples. Sound eviden
 
 Students should also maintain prime form reference tables handy. Lookup fluency speeds segment analysis. Tools support hearing efficiently.
 
+Students should also debate segmentation boundaries seminar wise. Rival hearings sharpen analytical justification.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

@@ -34,6 +34,8 @@ Students should also preserve network drafts versioned dated. Analytic evolution
 
 Students should also teach isography through favorite scores. Personal repertory motivates graph construction. Engagement precedes abstraction pedagogically.
 
+Students should also sing network intervals between nodes. Vocal traversal internalizes relational distances.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

@@ -34,6 +34,8 @@ Students should also chart process pieces parametric timelines. Density and regi
 
 Students should also perform process pieces with trajectory awareness. Embodied timing realizes formal arcs. Playing completes analysis.
 
+Students should also write process narratives descriptive prose wise. Words capture temporal experience graphs miss.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

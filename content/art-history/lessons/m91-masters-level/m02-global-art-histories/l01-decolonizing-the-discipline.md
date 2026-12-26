@@ -30,7 +30,7 @@ Students should also audit syllabi for geographic representation. Reading lists 
 
 Reformers should also publish restitution progress transparently. Annual reports build public trust measurably. Opacity sustains suspicion rightly often.
 
-Students should also fund travel for source community scholars. Access justice requires material support fully funded.
+Students should also fund travel for source community scholars. Access justice requires material support fully funded today.
 
 ## Key ideas
 - Canon Eurocentrism survey textbooks genius primitivism provincializing Europe timelines.

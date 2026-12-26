@@ -34,6 +34,8 @@ Students should also map pavilion locations spatially. Geography encodes diploma
 
 Students should also track artist travel between editions. Mobility networks shape biennial sociologies strongly.
 
+Students should also preserve installation photographs systematically. Spatial memory otherwise disappears quickly.
+
 ## Key ideas
 - Venice national pavilions Golden Lions Documenta Kassel Sao Paulo biennial histories.
 - Curatorial thematics artistic directors selections nation branding soft power diplomacy.

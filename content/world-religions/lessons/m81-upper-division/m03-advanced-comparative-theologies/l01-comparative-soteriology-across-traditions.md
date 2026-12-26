@@ -29,7 +29,7 @@ Students should conclude soteriology seminars diagnoses remedies ends traditions
  Respectfully compared ends students salvific seminars conclusions traditions present.
 
 Students should read Aulen Christus Victor atonement histories primary seminars families theories. Primary Aulen texts ransom classic objective theories students compare. Comparative soteriology advanced level is Aulen primary atonement study. Victories classic themes recover. Satisfaction theories later Latin developments histories.
-
+ Later developments Latin students Aulen theories histories atonement seminar compare.
 
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.

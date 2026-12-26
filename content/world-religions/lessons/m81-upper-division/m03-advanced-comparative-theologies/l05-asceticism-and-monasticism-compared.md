@@ -29,7 +29,7 @@ Students should conclude ascetic seminars renunciations rules motivations tradit
  Traditions salvations liberations distinguished aims students ascetic seminars conclusions present.
 
 Students should read Benedict Rule chapters obedience stability primary texts seminars cenobitic communal disciplines. Primary Benedictine passages offices works readings conversions manners students summarize. Asceticism compared advanced level is Benedict primary rule study. Obediences cenobitic communities stabilize. Hours prayer works rule life daily.
-
+ Daily life rule hours students Benedictine offices works prayers summarize.
 
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.

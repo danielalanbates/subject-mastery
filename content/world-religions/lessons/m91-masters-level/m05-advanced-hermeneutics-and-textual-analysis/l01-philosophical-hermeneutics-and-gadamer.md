@@ -42,6 +42,8 @@ Students should also archive graded readings with dated revisions. Versioned gra
 
 Students should also share graded readings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded readings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

@@ -30,6 +30,8 @@ Students should also compare networks across transpositions systematically. Inva
 
 Students should also narrate network readings in prose accompanying. Graphs need verbal interpretation for readers. Text guides visual argumentation.
 
+Students should also preserve network drafts versioned dated. Analytic evolution reveals decision making. Archives aid teaching transparency.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

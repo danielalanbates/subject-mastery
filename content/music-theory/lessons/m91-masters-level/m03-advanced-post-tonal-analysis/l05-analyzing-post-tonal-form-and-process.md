@@ -30,6 +30,8 @@ Students should also graph gesture contours using software timelines. Visual tra
 
 Students should also interview composers about process intentions. Creator testimony enriches formal readings valuably. Collaboration clarifies analytical choices.
 
+Students should also chart process pieces parametric timelines. Density and register arcs become visible. Multidimensional form emerges graphically.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

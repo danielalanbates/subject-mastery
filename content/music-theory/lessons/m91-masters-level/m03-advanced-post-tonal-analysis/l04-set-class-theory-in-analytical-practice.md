@@ -30,6 +30,8 @@ Students should also compute interval vectors for jazz voicings. Popular chords 
 
 Students should also audition set segmentations at piano. Realization tests label plausibility experientially. Sound adjudicates computational proposals.
 
+Students should also publish set segmentations with audio examples. Sound evidence accompanies symbolic labels properly. Listeners can verify analyses.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

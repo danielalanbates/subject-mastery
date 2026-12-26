@@ -30,6 +30,8 @@ Students should also teach GIS with integer pitch exercises. Arithmetic play bui
 
 Students should also test GIS embeddings by singing intervals. Vocal realization checks algebraic abstractions. Hearing validates formal constructions.
 
+Students should also archive GIS constructions with workings shown. Derivations support replication by readers. Transparency strengthens formal claims.
+
 ## Key ideas
 - Lewin generalized interval systems interval functions embeddings generators cycles.
 - Pitch class modulo arithmetic integer spaces chromatic whole tone interval cycles.

@@ -30,6 +30,8 @@ Students should also construct matrices for favorite rows manually. Hand matrice
 
 Students should also segment serial pieces by texture audibly. Row counting alone produces false boundaries. Listening arbitrates segmentation disputes.
 
+Students should also memorize aggregate partitions by ear. Hexachord recognition becomes intuitive through listening. Saturation identities train attention.
+
 ## Key ideas
 - Twelve tone rows P I R RI forms matrices Babbitt Schoenberg Webern operations.
 - Hexachordal combinatoriality aggregates partitions invariants derived rows sources.

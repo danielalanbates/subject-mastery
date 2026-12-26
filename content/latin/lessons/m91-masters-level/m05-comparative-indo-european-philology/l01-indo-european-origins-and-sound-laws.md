@@ -28,6 +28,8 @@ Students should also align cognate sets tables correspondence wise. Systematic l
 
 Students should also test reconstructions daughters languages against. Independent branches validate proto hypotheses comparatively.
 
+Students should also study centum satem isoglosses maps linguistic. Palatalization boundaries divide branches geographically.
+
 ## Key ideas
 - Indo European proto language family branches centum satem dialect divisions.
 - Grimm consonant shift Verner voicing accent conditioned Germanic sound laws.

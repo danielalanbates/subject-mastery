@@ -28,6 +28,8 @@ Students should also transliterate Oscan alphabets direction wise exercises. Scr
 
 Students should also map Faliscan findspots Latin relatives neighboring. Geography proximity explains shared features dialectal.
 
+Students should also read Iguvine tablets ritual sequences translated. Bronze texts preserve Umbrian liturgical detail uniquely.
+
 ## Key ideas
 - Oscan Umbrian Faliscan Italic dialects Latin sister languages ancient Italy inscriptions.
 - Tabulae Iguvinae bronze ritual tablets Umbrian liturgical texts epigraphic precursors.

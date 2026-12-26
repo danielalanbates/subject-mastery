@@ -1,0 +1,28 @@
+# Constructing a Syntactical Outline
+
+Constructing syntactical outline Greek texts sentences clauses phrases hierarchies diagrams outlines arguments structures visible. Syntactical outlines decision trees clauses main subordinate participial infinitival relations indentations brackets headings texts arguments maps. Students must learn outlining methods pericopes epistles discourse units clauses sentences paragraphs sections hierarchical outlines. Syntactical outline advanced level is visual grammar argument architecture exegesis tools. Clauses nest. Outlines reveal.
+
+Outline methods students practice systematically. Indented clause outlines main verbs subordinations connectives phrases participle functions levels. Bracket diagrams sentences long Paul periods hierarchies connectives relative causal purpose clauses. Discourse outlines boundary markers paragraphs topics arguments flows headings summaries. Students should outline passages before commentaries translations arguments exegesis claims. Syntactical outline advanced level is structural analysis discipline. Indent hierarchies. Headings summarize units.
+
+Romans epistle outlines students construct arguments theologies structures. Thesis chapters movements righteousness wrath faith Abraham Adam Spirit ethics collections outlines headings. Students should outline Romans units arguments transitions particles conjunctions markers. Syntactical outline advanced level is epistle argument mapping. Theses open. Arguments develop subordinate units.
+
+Narrative outlines Gospel pericopes students build episodes scenes participants settings crises resolutions teachings. Boundary features settings introductions dialogue climaxes conclusions outline headings. Students should outline John Mark passages discourse units participants tracks. Syntactical outline advanced level is narrative structure mapping. Episodes segment. Participants track scenes.
+
+For practice construct syntactical outline passage clauses discourse units headings arguments. Constructing a Syntactical Outline at advanced level is clause hierarchy discourse unit visual exegesis methods. Students indenting bracketing heading texts read Greek arguments structures visible. Outlines reveal. Headings argue.
+
+Outline software tools students use Logos Accordance annotation layers clause diagrams digital outlines. Digital biblical tools syntax trees databases students visualize Greek structures. Students should combine hand outlines software checks hierarchies errors. Syntactical outline advanced level is digital manual exegesis methods. Software diagrams. Students judge hierarchies.
+
+Commentary outlines students compare scholars structures arguments divisions passages. Commentaries outlines headings divisions pericopes interpretations reveal assumptions. Students should critique outlines evidence boundaries clauses markers. Constructing outline advanced level is critical structural evaluation. Headings argue. Evidence tests divisions.
+
+
+Clause outlining drills sentences students practice weekly habits hierarchical parsing speed. Long Romans sentences bracket diagrams seminars boards translations follow. Students should outline one sentence per study session cumulatively. Syntactical outline advanced level is disciplined clause analysis habits. Brackets accumulate skills. Hierarchies clarify.
+
+Paragraph headings summaries students write outlines units functions labels. Headings argue units topics arguments episodes functions concisely. Students should revise headings after clause analyses accuracy. Outline advanced level is heading argument evaluation. Labels claim structures. Evidence supports headings.
+
+
+## Key ideas
+- Syntactical outlines clauses hierarchies indentations brackets diagrams texts arguments structures map.
+- Main subordinate participial infinitival relative causal clause relations levels outlines display.
+- Discourse outlines boundary markers paragraphs topics flows headings units summarize.
+- Romans epistle thesis movements arguments transitions outlines headings theologies map.
+- Narrative episode outlines settings participants crises resolutions Gospel structures segment.

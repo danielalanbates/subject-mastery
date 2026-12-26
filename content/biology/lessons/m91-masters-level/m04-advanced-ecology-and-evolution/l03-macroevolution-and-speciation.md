@@ -19,8 +19,8 @@ Students should also examine polyploid speciation generating instant reproductiv
 Students should also test tempo heterogeneity through diversification models allowing rate shifts across trees during phylogenetic comparative exercises. State-dependent speciation-extinction models link traits to diversification rates inferentially. Hidden state models guard against spurious trait associations from unmeasured heterogeneity. Students should validate diversification associations with simulation-based power analyses. Trait-dependent diversification claims require rigorous statistical skepticism.
 
 
-Students should also reconstruct ancestral ranges through biogeographic models during historical biogeography exercises. Dispersal-vicariance analyses infer area histories from phylogenies and geology jointly. Founder-event speciation explains island radiations requiring jump dispersal parameters. Students should compare model fits across dispersal scenarios explicitly. Geological plate histories constrain plausible range evolution pathways.
- Geological plate histories constrain plausible range evolution pathways in biogeographic inference.
+Students should also reconstruct ancestral ranges through biogeographic models during historical biogeography exercises. Dispersal-vicariance analyses infer area histories from phylogenies and geology jointly. Founder-event speciation explains island radiations requiring jump dispersal parameters. Students should compare model fits across dispersal scenarios explicitly. Geological plate histories constrain plausible range evolution pathways. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Speciation proceeds through geographic, ecological, and genetic barrier accumulation across divergence continua.

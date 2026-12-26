@@ -18,7 +18,7 @@ Students should also study batch effect correction methods in multi-cohort trans
 
 
 Students should also practice deconvolution estimating cell-type proportions from bulk expression during computational exercises. Marker-based and reference-based methods recover composition changes confounding bulk differential results. Composition shifts alone generate apparent expression changes without regulation. Students should test composition hypotheses before claiming transcriptional regulation. Single-cell references improve deconvolution accuracy for complex tissues.
- Composition-aware analysis prevents misattributing proportion shifts to regulation in bulk studies. indeed. indeed in practice.
+ Composition-aware analysis prevents misattributing proportion shifts to regulation in bulk studies.
 
 Students should also integrate transcriptomic data with chromatin accessibility profiles during multi-omic study design. Joint ATAC and RNA assays link regulatory elements to expressed genes in single cells. Peak-to-gene links remain correlative without perturbation validation. Students should prioritize links supported by motif and contact evidence jointly. Multi-omic integration multiplies hypotheses requiring careful prioritization discipline.
 

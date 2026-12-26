@@ -19,8 +19,8 @@ Students should also examine engineered hormone perception broadening ligand spe
 Students should also quantify hormone crosstalk through combinatorial treatment experiments during signaling network analysis exercises. Factorial hormone applications reveal synergies and antagonisms invisible single-hormone studies. Transcriptomic responses map network outputs under combined perturbations systematically. Students should model crosstalk nodes as therapeutic and breeding targets. Network-level intervention outperforms single-pathway manipulation in complex traits.
 
 
-Students should also map hormone transporters distributing signals through tissues during developmental transport study. PIN polarization dynamics orient auxin flow creating concentration patterns. ABCB transporters modulate auxin fluxes alongside PINOID kinase regulation. Students should image transporter localization under hormonal feedback perturbations. Transport architecture determines gradient robustness against fluctuations.
- Gradient robustness against fluctuations is determined by transport architecture in hormonal patterning systems.
+Students should also map hormone transporters distributing signals through tissues during developmental transport study. PIN polarization dynamics orient auxin flow creating concentration patterns. ABCB transporters modulate auxin fluxes alongside PINOID kinase regulation. Students should image transporter localization under hormonal feedback perturbations. Transport architecture determines gradient robustness against fluctuations. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Auxin, cytokinin, gibberellin, abscisic acid, and ethylene networks coordinate growth and stress through antagonistic crosstalk.

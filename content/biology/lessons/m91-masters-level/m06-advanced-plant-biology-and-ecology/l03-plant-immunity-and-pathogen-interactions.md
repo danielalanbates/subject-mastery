@@ -19,8 +19,8 @@ Students should also examine virus-plant interactions through silencing suppress
 Students should also engineer resistance through susceptibility gene editing removing pathogen exploit targets during breeding exercises. Mlo deletion exemplifies durable powdery mildew resistance through loss-of-susceptibility strategies. Edited susceptible targets can avoid recognition arms races slowing virulence evolution. Students should assess pleiotropic costs of susceptibility knockouts phenotypically. Durability through target removal complements recognition-based resistance deployment.
 
 
-Students should also study effector-triggered susceptibility where pathogen effectors exploit host proteins for infection during molecular pathology research. Hacked susceptibility hubs including translation factors serve diverse viruses convergently. Removing hacked targets without fitness costs requires precise isoform editing. Students should screen edited lines for viral resistance breadth experimentally. Susceptibility editing opens durable resistance avenues complementing R genes.
- indeed. indeed there. indeed there. indeed.
+Students should also study effector-triggered susceptibility where pathogen effectors exploit host proteins for infection during molecular pathology research. Hacked susceptibility hubs including translation factors serve diverse viruses convergently. Removing hacked targets without fitness costs requires precise isoform editing. Students should screen edited lines for viral resistance breadth experimentally. Susceptibility editing opens durable resistance avenues complementing R genes. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Pattern-triggered and effector-triggered immunity layers detect pathogens through surface receptors and intracellular resistance proteins.

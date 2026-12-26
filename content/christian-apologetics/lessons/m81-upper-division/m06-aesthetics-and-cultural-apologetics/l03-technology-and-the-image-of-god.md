@@ -18,6 +18,9 @@ Searle Chinese room AI students formalize syntax semantics understanding mind ar
 Students should write AI personhood evaluations arguments consciousness relations rights machines criteria. AI cases robots assistants persons duties statuses. Technology image advanced level is AI moral status evaluations essays. Machines act agentively. Persons image relationally perhaps.
 
 
+Students should outline enhancement ethics cases longevity cognition prosthesis species futures liberties limits. Enhancement scenarios tests imago creature boundaries theologies. Technology image advanced level is enhancement case ethics practice. Cases extend persons. Limits bound creatures.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

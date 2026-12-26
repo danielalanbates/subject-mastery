@@ -18,6 +18,9 @@ Evolutionary aesthetics students survey sexual selection savanna landscapes symm
 Students should collect wasted beauty cases arguments nature unobserved beauties flowers stars depths. Cases beauties no beholders pleasures uses God evidences. Argument beauty advanced level is wasted beauty case studies arguments. Flowers bloom wilderness. Stars shine unobservedly oceans depths.
 
 
+Students should analyze art beauty judgments museums churches nature photographs standards creations. Aesthetic cases paintings icons landscapes buildings beauties arguments. Argument beauty advanced level is applied aesthetic judgments cases. Arts please observers. Standards argue objectivity.
+
+
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.
 - Wasted beauty unobserved flowers wilderness stars mind independent aesthetic values useless evidences argue.

@@ -18,6 +18,9 @@ Metanarrative skepticism stories students confront Lyotard incredulity metanarra
 Students should write narrative identity analyses persons communities stories plots transformations. Life stories seminars plots turning points characters narrators. Narrative apologetics advanced level is autobiographical narrative analyses practice. Stories selves emplot. Turns transform identities narratively.
 
 
+Students should outline biblical grand narrative seminars creation covenant kingdom exile Jesus church consummation. Grand plot outlines canon readings metanarrative apologetics writing. Narrative apologetics advanced level is biblical plot outline practice. Covenants thread plots. Kingdom resolves Israel Jesus eschatologically.
+
+
 ## Key ideas
 - MacIntyre narrative unity lives quests goods traditions practices virtues intelligible action stories unify.
 - Ricoeur mimesis emplotment discordant concordance narrative identities selves temporality refigure configure.

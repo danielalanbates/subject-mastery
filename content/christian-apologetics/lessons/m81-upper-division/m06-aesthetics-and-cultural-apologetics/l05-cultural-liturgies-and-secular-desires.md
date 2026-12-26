@@ -16,6 +16,9 @@ Desiring the Kingdom Smith students examine love visions kingdoms rituals mall e
 Students should write cultural liturgy audits weeks practices times treasures loves objects sacrifices. Liturgy audits journals screens purchases sports hours desires. Secular desires advanced level is liturgical self audit practices. Times reveal loves. Treasures follow hearts biblically.
 
 
+Students should design counter liturgy practices sabbaths feasts worship sacraments screen fasts generosity habits. Counter liturgical designs communal disciplines church practices. Secular desires advanced level is counter liturgy design practice. Practices reorder loves. Rituals form hearts kingdomly.
+
+
 ## Key ideas
 - Smith cultural liturgies homo liturgicus practices loves kingdoms malls stadiums screens rival formations anthropology.
 - Secular liturgies consumer national therapeutic fame security comfort desires objects ultimate concerns aim.

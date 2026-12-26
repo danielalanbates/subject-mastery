@@ -16,6 +16,9 @@ Propaganda techniques students catalog guilt bandwagon repetition slogans enemie
 Students should write manipulation analyses speeches advertising preaching political cases techniques boundaries. Case analyses covertness vulnerabilities consent rational bypasses. Ethics persuasion advanced level is manipulation case evaluations essays. Techniques identified. Lines drawn ethically.
 
 
+Students should audit evangelistic appeals speeches sermons fears promises evidences pressures freedoms honestly. Evangelistic audits altar calls hell sermons invitations integrity. Persuasion ethics advanced level is evangelistic rhetoric audits practice. Appeals sincerely made. Pressures examined honestly.
+
+
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.
 - Manipulation bypass rational agencies covert deceptions vulnerabilities exploits freedoms persuasion boundaries cross.

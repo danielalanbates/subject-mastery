@@ -30,6 +30,8 @@ Students should also graph stress beats hymn stanzas visual wise. Accent pattern
 
 Students should also sing Dies Irae mnemonic chanting lines. Sequence melodies anchor accentual memories hymns.
 
+Students should also perform goliardic songs rhythmic convivial settings. Secular accentual verse mirrors liturgical forms parodically.
+
 ## Key ideas
 - Medieval accentual verse stress beats trochaic hymns sequences rhythmic offices.
 - Dies Irae sequence stanzas hymn patterns quantitative accentual transitions hybrids.

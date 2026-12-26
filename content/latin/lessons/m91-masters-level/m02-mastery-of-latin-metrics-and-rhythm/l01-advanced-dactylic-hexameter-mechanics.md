@@ -30,6 +30,8 @@ Students should also analyze Vergil enjambment effects lines across. Syntax over
 
 Students should also compare Homeric Vergilian hexameter habits. Formulaic repetition versus variation strategies differ.
 
+Students should also practice spondaic lines solemn contexts reciting. Slow feet weights convey gravity ritual scenes.
+
 ## Key ideas
 - Hexameter six feet dactyl spondee substitutions fifth foot exceptions patterns rules.
 - Caesurae third fourth half line bridges breaks phrasing perception structures.

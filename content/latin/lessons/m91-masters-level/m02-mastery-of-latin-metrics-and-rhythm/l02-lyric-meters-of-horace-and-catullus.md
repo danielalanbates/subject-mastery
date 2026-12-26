@@ -30,6 +30,8 @@ Students should also map Catullus libellus poem sequences orders. Polymetric var
 
 Students should also recite hendecasyllabics chanting eleven count. Syllable counting internalizes Catullan cadences.
 
+Students should also translate Sapphic fragments meter preserving attempts. Imitations negotiate Greek Roman legacies.
+
 ## Key ideas
 - Sapphic Alcaic stanzas Horace lyric systems Greek adaptations Odes Epodes.
 - Catullus hendecasyllabic eleven syllable polymeters Galliambic libellus collections.

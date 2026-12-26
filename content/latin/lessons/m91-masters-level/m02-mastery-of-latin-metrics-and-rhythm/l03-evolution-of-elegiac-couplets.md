@@ -30,6 +30,8 @@ Students should also trace pentameter word counts patterns statistical. Brevity 
 
 Students should also audiate distich alternation singing lines. Long short patterns become embodied expectations.
 
+Students should also inscribe epitaphs couplets stone examples reading. Lapidary elegy preserves metrical literacy publicly.
+
 ## Key ideas
 - Elegiac couplet distich alternating hexameter pentameter lines pairs structures.
 - Callimachus Alexandrian refinements brevity Aetia fragments poetics elegiac origins.

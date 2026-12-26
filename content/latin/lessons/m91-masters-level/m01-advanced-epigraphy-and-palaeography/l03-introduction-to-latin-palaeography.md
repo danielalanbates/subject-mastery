@@ -34,6 +34,8 @@ Students should also compare Beneventan scripts Benevento centers. Regional hand
 
 Students should also note Visigothic punctuation systems regional. Scribal punctuation fingerprints local scriptoria.
 
+Students should also localize hands provenance codices together. Origin arguments need convergent evidence multiple.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

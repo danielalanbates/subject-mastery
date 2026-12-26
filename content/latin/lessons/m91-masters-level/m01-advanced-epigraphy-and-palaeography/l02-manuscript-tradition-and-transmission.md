@@ -34,6 +34,8 @@ Students should also map stemmata trees visually families. Diagrams clarify gene
 
 Students should also identify contamination horizontal copying between branches. Mixed traditions complicate simple stemmata trees.
 
+Students should also archive collation files versioned dated. Variant inventories support revisit analyses later.
+
 ## Key ideas
 - Manuscript witnesses scribal copies families classifications codices archetypes stemmata.
 - Lachmann recensio examinatio emendatio eliminatio codices descripti editorial method.

@@ -20,7 +20,7 @@ Famous crux cases Latin texts students study editor debates examples. Catullus l
 Papyri fragments Latin literary texts Oxyrhynchus Herculaneum students glimpse recoveries. Ancient book rolls fragments readings independent medieval traditions witnesses. Students should value papyri stemmata branches ancient exemplars dates. Textual criticism advanced level is ancient medieval witness integrations. Papyri speak fragments. Codices complete mostly.
  Apparatus reading habits formed early save students years naive single edition dependence.
 
-Medieval manuscript scripts hands students identify Gothic Caroline scripts centuries text copies. Paleography dating hands scripts abbreviations students manuscripts lessons masters module preview. Students should distinguish scribal hands correctors glossators layers codices. Manuscript traditions advanced level is palaeographical witness analysis. Hands date copies. Layers gloss texts.
+Medieval manuscript scripts hands students identify Gothic Caroline scripts centuries text copies. Paleography, dating hands and scripts and abbreviations in student manuscripts, is a lesson the masters module previews. Students should distinguish scribal hands correctors glossators layers codices. Manuscript traditions advanced level is palaeographical witness analysis. Hands date copies. Layers gloss texts.
 
 Printed editions incunabula textual traditions students survey typography errors corrections stop press variants. Students should appreciate print fixes variants traditions early editions witnesses become. Textual criticism advanced level is print manuscript transmission intersections. Presses multiply errors. Corrections variant states.
 

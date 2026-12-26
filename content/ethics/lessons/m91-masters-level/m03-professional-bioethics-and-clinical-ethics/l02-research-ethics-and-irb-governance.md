@@ -24,7 +24,7 @@ Students should also examine public health ethics and policy next lesson followi
 
 Students should also address community engagement in research design. Affected communities should shape questions and benefits. Extractive research histories demand repair. Partnership models improve validity and justice.
 
-Students should also prepare for data sharing and secondary use consent. Broad consent models require governance structures. Participants deserve control over future uses. Privacy protections must evolve technologically with very great care always.
+Students should also prepare for data sharing and secondary use consent. Broad consent models require governance structures. Participants deserve control over future uses. Privacy protections must evolve technologically with very great care always now.
 
 ## Key ideas
 - Belmont respect persons beneficence justice Nuremberg Helsinki Common Rule categories reviews.

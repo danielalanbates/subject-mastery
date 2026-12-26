@@ -25,6 +25,6 @@ Students should read a short derivation of the Reynolds-averaged equations befor
 ## Key ideas
 - Continuity mass conservation momentum equations Newtonian viscous stresses strain rates pressure body forces balance elements.
 - Incompressible simplifications density constant divergences velocities vanish continuity momentum forms reduce.
-- Poiseuille channel pipe parabolic laminar profiles pressure linear grads entrance lengths fully developed solve.
+- Poiseuille channel and pipe parabolic laminar profiles: pressure linear gradients, entrance lengths, fully developed solutions.
 - Reynolds averaging fluctuations eddy viscosities closures spectra cascades dissipation turbulence stresses model statistically.
 - DNS LES RANS resolutions costs strategies turbulent flows compute hierarchies modeling choose engineers.

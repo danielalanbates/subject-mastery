@@ -2,7 +2,7 @@
 
 Influence lines moving loads ordinates response functions reactions moments shears deflections unit loads positions structures traverses crossings. Influence ordinates linear between panel points trusses, curved beams moment shear functions reciprocal theorems Muller Breslau deflected shapes releases. Students must learn influence line constructions Müller Breslau qualitative quantitative load placements maxima. Influence lines advanced level is moving load response functions placements maxima envelopes. Units traverse structures. Ordinates multiply loads responses anywhere.
 
-Muller Breslau principle students apply. Release corresponding constraint dummy displacement unit imposed deflected shape influence line ordinates reactions moments shears according response measured. Students should derive influence lines redundant structures determinates qualitatively supports rotations translations. Advanced structural level is Müller Breslau reciprocal constructions. Releases deflect shapes. Ordinates scale responses unit displacements.
+Müller–Breslau principle students apply. Release corresponding constraint dummy displacement unit imposed deflected shape influence line ordinates reactions moments shears according response measured. Students should derive influence lines redundant structures determinates qualitatively supports rotations translations. Advanced structural level is Müller Breslau reciprocal constructions. Releases deflect shapes. Ordinates scale responses unit displacements.
 
 Quantitative placements students compute. Influence ordinates panel points loads axle spacings truck trains uniform spans maxima reactions moments shear sections envelopes. Students should place concentrated uniform loads ordinate areas segments critical maximum responses absolute. Moving loads influence advanced level is load placement maxima computations envelopes. Axle groups cluster peaks. Uniforms cover positives ordinates areas.
 
@@ -24,7 +24,7 @@ Students should conclude by building an envelope diagram for a bridge girder fro
 
 ## Key ideas
 - Influence ordinates unit load positions reactions moments shears deflections response functions moving loads define.
-- Muller Breslau release constraints dummy displacements deflected shapes influence ordinates reciprocal principle derive.
+- Müller–Breslau: release constraints, impose dummy displacements; deflected shapes give influence ordinates by the reciprocal principle.
 - Panel point ordinates trusses floor systems linearly segments loads wheel transfers joints influence breaks.
 - Load placements axle groups uniform areas positive ordinates maxima absolute envelopes critical responses determine.
 - Shear influence sign changes maxima sections placements loads left right ordinates govern critical sections.

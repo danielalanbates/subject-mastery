@@ -26,6 +26,8 @@ Students should also use active learning in discussion sections. Think pair shar
 
 Students should also collect midcourse student feedback formatively. Early corrections improve current cohorts. End evaluations arrive too late. Feedback loops are course ethics.
 
+Students should also align office hours with assignment cycles. Help arrives when students need it most. Availability design is pedagogy design.
+
 ## Key ideas
 - Backward design Wiggins McTighe outcomes assessments units scaffolds alignment stages.
 - UDL multiple means representation action expression engagement inclusive accessible teaching.

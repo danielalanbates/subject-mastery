@@ -26,6 +26,8 @@ Students should also budget travel and reproduction costs realistically. Remote 
 
 Students should also handle fragile materials conservatively. Pencils, clean hands, and supports protect objects. Damage limits future scholarship. Conservation ethics guide handling.
 
+Students should also request letters and diaries around manuscripts. Context files explain gaps in drafts. Correspondence is manuscript ecosystem evidence.
+
 ## Key ideas
 - Finding aids inventories repositories primary sources requests permissions reproduction citation design.
 - Paleography scripts hands inks codicology watermarks quires gatherings ruling pricking descriptions.

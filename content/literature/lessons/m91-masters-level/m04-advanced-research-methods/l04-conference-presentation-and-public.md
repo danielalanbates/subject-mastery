@@ -26,6 +26,8 @@ Students should also prepare accessible slides and handouts. Screen readers and 
 
 Students should also network follow ups after conferences. Emails thanking hosts sustain connections. Collaborations start in corridors often. Professional memory is built socially.
 
+Students should also moderate panels with time discipline firmly. Kind interruption protects discussion quality. Facilitation is intellectual hospitality.
+
 ## Key ideas
 - Twenty minute papers panels posters workshops keynotes discussants audiences presentations.
 - Q and A handling timed rehearsal pacing professional courtesy delivery skills.

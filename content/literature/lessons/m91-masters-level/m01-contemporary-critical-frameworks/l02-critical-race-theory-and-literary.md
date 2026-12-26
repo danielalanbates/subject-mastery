@@ -14,7 +14,7 @@ Students should also distinguish CRT from generic diversity talk. Originating in
 
 Narrative critics should also treat storytelling as theory. Counter stories carry epistemic authority experiential. Fiction can model legal possibilities. Narrative method complements doctrine.
 
-Teachers should also avoid reducing intersectionality to identity lists. Crenshaw targets single axis frameworks. Overlapping systems produce qualitatively distinct experiences. Analysis must show interaction, not mere simple addition at all indeed today.
+Teachers should also avoid reducing intersectionality to identity lists. Crenshaw targets single axis frameworks. Overlapping systems produce qualitatively distinct experiences. Analysis must show interaction, not mere simple addition at all indeed today now.
 
 For practice, students should state CRT tenets ordinary racisms convergences interests liberalisms critiques. They should examine Delgados Stefancics storytelling counters parables chronicles methods. They should then apply Bells interest convergences dominants whites reforms alignments. Discussion should address Harriss whiteness properties values colorblindnesses. That exercise teaches critical race theory literary intersectionality analysis hands-on.
 

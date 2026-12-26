@@ -44,6 +44,8 @@ Students should also share graded designs in seminar rotation. Spoken review acc
 
 Students should also file graded designs with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Distributed transmission line guided waves parameters length per unit through modeling propagation current voltage equations telegrapher governing lines along.
 - Telegrapher equations series inductance shunt capacitance length per propagation wave defining expressions impedance characteristic constant propagation deriving derivation theory line grounding concretely.

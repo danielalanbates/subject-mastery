@@ -26,6 +26,8 @@ Students should also include future generations explicitly. Discounting can eras
 
 Boards should also hear directly from affected stakeholders. Summaries filtered by management lose urgency. Site visits and panels improve judgment.
 
+Students should also publish tradeoff decisions and reasons. Transparency lets stakeholders judge sincerity. Silence invites suspicion during conflicts.
+
 ## Key ideas
 - Friedman shareholder primacy profit doctrine Freeman stakeholder theory affected groups interests.
 - Primary secondary stakeholders salience power legitimacy urgency mappings management engagements.

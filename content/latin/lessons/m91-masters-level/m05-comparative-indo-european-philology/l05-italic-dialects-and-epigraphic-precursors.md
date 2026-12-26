@@ -26,6 +26,8 @@ Students should also connect Italic precursors modern Romance dialectology. Ital
 
 Students should also transliterate Oscan alphabets direction wise exercises. Script inventories unlock Samnite inscription readings.
 
+Students should also map Faliscan findspots Latin relatives neighboring. Geography proximity explains shared features dialectal.
+
 ## Key ideas
 - Oscan Umbrian Faliscan Italic dialects Latin sister languages ancient Italy inscriptions.
 - Tabulae Iguvinae bronze ritual tablets Umbrian liturgical texts epigraphic precursors.

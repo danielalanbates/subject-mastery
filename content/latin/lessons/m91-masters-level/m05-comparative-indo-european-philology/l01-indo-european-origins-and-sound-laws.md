@@ -26,6 +26,8 @@ Students should also connect sound laws computer phylogenetics. Algorithms build
 
 Students should also align cognate sets tables correspondence wise. Systematic layouts reveal sound law regularity clearly.
 
+Students should also test reconstructions daughters languages against. Independent branches validate proto hypotheses comparatively.
+
 ## Key ideas
 - Indo European proto language family branches centum satem dialect divisions.
 - Grimm consonant shift Verner voicing accent conditioned Germanic sound laws.

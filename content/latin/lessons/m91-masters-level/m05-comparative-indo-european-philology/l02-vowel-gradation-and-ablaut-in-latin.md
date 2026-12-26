@@ -26,6 +26,8 @@ Students should also connect ablaut accentual placements Indo European. Full zer
 
 Students should also derive ablaut paradigms English Germanic cognates. Strong verbs illustrate gradation familiarly speakers.
 
+Students should also separate ablaut weakening vowel processes Latin. Layer distinctions prevent morphological confusion analyses.
+
 ## Key ideas
 - Ablaut grades e zero o vowel alternations root perfective patterns Indo European.
 - Latin perfects reduplications capio cepi tango tetigi root variations paradigms.

@@ -26,6 +26,8 @@ Students should also connect supine stems infinitives Latin participles. Perfect
 
 Students should also drill principal parts generation paradigms systematic. Stem mastery accelerates Latin reading fluency.
 
+Students should also trace analogy leveling irregular verbs historically. Paradigm pressures reshape conjugations diachronically.
+
 ## Key ideas
 - Latin conjugations thematic athematic stems Indo European verb classes evolutions.
 - Principal parts perfect supine participial stems systems paradigm architecture generation.

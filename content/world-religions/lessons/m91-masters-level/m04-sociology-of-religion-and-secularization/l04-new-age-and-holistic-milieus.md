@@ -36,6 +36,8 @@ Students should also present milieus briefings in seminar rotation. Spoken prior
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving pastoral judgment.
 
+Students should also grade description fairness in peer briefings. Graded fairness prevents contemptuous dismissal of seekers here.
+
 ## Key ideas
 - New Age milieus healing astrology meditation eclectic spirituality institutions outside holistic health markets body mind spirit.
 - Workshop retreat online influencer networks nodes authority flows mapping post institutional religion shapes revelation.

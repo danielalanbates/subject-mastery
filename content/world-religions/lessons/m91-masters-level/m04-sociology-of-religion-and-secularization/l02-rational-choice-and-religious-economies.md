@@ -36,6 +36,8 @@ Students should also present economies briefings in seminar rotation. Spoken met
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving modeling judgment.
 
+Students should also grade metaphor discipline in peer briefings. Graded discipline prevents market gospel creep here.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

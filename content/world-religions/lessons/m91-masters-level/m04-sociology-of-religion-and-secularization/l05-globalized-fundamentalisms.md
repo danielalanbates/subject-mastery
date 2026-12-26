@@ -36,6 +36,8 @@ Students should also present fundamentalisms briefings in seminar rotation. Spok
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving comparison judgment.
 
+Students should also grade comparison fairness in peer briefings. Graded fairness prevents terrorism synonym errors here.
+
 ## Key ideas
 - Globalized fundamentalisms secular modernity reaction scripturalist movements traditions across media networks transnational transmission.
 - Marty Appleby project family resemblance criteria global movements comparative mapping summary criteria fair statement first.

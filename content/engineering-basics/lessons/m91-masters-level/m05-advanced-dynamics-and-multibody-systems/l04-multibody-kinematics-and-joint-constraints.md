@@ -36,6 +36,8 @@ Students should also present kinematics briefings in seminar rotation. Spoken ch
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving constraint judgment.
 
+Students should also grade mobility counting in peer models. Graded counting prevents constraint miscounting in mechanism designs.
+
 ## Key ideas
 - Multibody kinematics rigid bodies interconnected joints mechanical constraint equations joint types freedoms relative eliminating modeling mechanism errors prevention constraints first.
 - Position orientation rigid body parameterization translation rotation matrices pose systems describing completely chains kinematic open loop through computing poses.

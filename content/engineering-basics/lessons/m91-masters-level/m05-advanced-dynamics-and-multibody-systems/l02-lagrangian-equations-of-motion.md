@@ -36,6 +36,8 @@ Students should also present Lagrangian briefings in seminar rotation. Spoken co
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving coordinate judgment.
 
+Students should also grade coordinate singularity awareness in peer derivations. Graded awareness prevents gimbal surprises in robot models.
+
 ## Key ideas
 - Lagrangian equations generalized coordinates dynamics kinetic potential energies through mass matrices force vectors systematically emerging functions energy.
 - Derivation Euler Lagrange L defining kinetic minus potential pendulum equations deriving angular Cartesian coordinates both advantages comparison showing coordinates.

@@ -36,6 +36,8 @@ Students should also present phase portrait briefings in seminar rotation. Spoke
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving stability judgment.
 
+Students should also grade invariant identification in peer briefings. Graded identification prevents momentum confusion in phase portraits.
+
 ## Key ideas
 - Hamiltonian mechanics phase space canonical coordinates reformulating dynamics symplectic structure preserving flows exactly equations generating.
 - Legendre transform momenta conjugate coordinates independent variables swapping roles pendulum Lagrangian Hamiltonian transforming explicitly structure canonical showing.

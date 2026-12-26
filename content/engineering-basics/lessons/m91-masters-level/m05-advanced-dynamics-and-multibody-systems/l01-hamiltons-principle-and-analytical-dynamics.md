@@ -36,6 +36,8 @@ Students should also present Hamilton briefings in seminar rotation. Spoken deri
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving derivation judgment.
 
+Students should also grade endpoint treatment quality in peer derivations. Graded treatment prevents transversality neglect in variational papers.
+
 ## Key ideas
 - Hamilton principle action stationary true motions making intervals time over analytical dynamics energy functionals equations deriving.
 - Action integral kinetic minus potential time integrated particle equations stationarity fixed endpoints deriving concretely power variational showing.

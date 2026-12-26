@@ -30,6 +30,8 @@ Students should also teach World Englishes texts syllabi inclusive wise. Student
 
 Students should also design code meshing assignments reflective wise. Students justify variety switches rhetorical awareness.
 
+Students should also evaluate first year composition placements bias wise. Streaming decisions reproduce linguistic hierarchies often.
+
 ## Key ideas
 - Standard English ideology native speaker myth correctness intelligibility deficit discourses.
 - Matsuda Canagarajah translingual practices repertoires negotiations resources writers multilingual.

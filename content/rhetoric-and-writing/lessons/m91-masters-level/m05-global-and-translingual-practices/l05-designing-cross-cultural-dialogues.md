@@ -30,6 +30,8 @@ Students should also budget interpretation services dialogue wise. Language acce
 
 Students should also train facilitators suspension listening skills. Practicing restraint deepens dialogic quality.
 
+Students should also evaluate dialogue outcomes longitudinally follow up. Sustained effects matter beyond events.
+
 ## Key ideas
 - Bohm dialogue suspension assumptions listening facilitation protocols ground rules.
 - Freire dialogical pedagogy conscientization banking model problem posing education.

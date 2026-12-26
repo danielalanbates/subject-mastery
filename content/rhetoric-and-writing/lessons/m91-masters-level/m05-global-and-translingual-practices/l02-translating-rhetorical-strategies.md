@@ -30,6 +30,8 @@ Students should also adapt directness norms audience relational wise. Politeness
 
 Students should also foreignize key terms glossed strategically. Alterity preservation enriches target language cultures.
 
+Students should also diagram politeness strategies speech acts. Face threats vary cultures measurably.
+
 ## Key ideas
 - Kaplan contrastive rhetoric thought patterns paragraph organization cultural discourse.
 - Connor intercultural rhetoric revisions contrastive studies variation individual groups.

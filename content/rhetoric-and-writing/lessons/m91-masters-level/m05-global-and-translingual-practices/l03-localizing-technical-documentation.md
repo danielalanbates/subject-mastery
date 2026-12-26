@@ -30,6 +30,8 @@ Students should also maintain style guides locale wise updated. Conventions evol
 
 Students should also mirror layouts right left direction wise. Bidirectional engineering prevents broken interfaces.
 
+Students should also caption videos locales languages wise. Accessibility localization converge inclusive products.
+
 ## Key ideas
 - Internationalization strings externalization locale ready design software interfaces manuals.
 - Localization conventions dates numbers currencies formats culturally adapted documentation help.

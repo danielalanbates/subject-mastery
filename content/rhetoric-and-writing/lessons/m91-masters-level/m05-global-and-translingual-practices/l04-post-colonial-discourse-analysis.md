@@ -30,6 +30,8 @@ Students should also read Fanon primary texts translation careful wise. Colonial
 
 Students should also archive counter narratives community collections. Oral histories preserve resistances official archives omit.
 
+Students should also cite subaltern scholars primary authorities. Citation decolonizes knowledge production materially.
+
 ## Key ideas
 - Said Orientalism East West discourses representations Others colonial knowledge power.
 - Bhabha hybridity mimicry ambivalence third space negotiation colonial authority.

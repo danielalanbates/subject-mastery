@@ -19,6 +19,9 @@ Students should construct an incremental cash-flow diagram for two mutually excl
 Students should conclude by recommending a capital rationing selection under a fixed budget. They rank independent projects by profitability index and test budget feasibility. If indivisibilities prevent perfect packing, they enumerate feasible combinations instead. Students should report forgone present worth from rationing explicitly. Capital rationing is a political constraint, not a value criterion. Naming its cost helps executives negotiate budgets honestly.
 
 
+Students should also handle replacement analysis for defenders challenged by new technology. A defender with certain operating costs competes against challenger annual equivalents. Marginal cost of keeping the defender one more year decides retention. Sunk costs of the defender never enter that marginal comparison. Students often err by including book values irrelevantly. Replacement logic is marginal analysis applied to aging assets.
+
+
 ## Key ideas
 - Net present worth discounted cash flows minimum attractive rates wealth creation criterion project value measures.
 - Internal rate return zero present worth roots multiple modified reinvestment assumptions ranking conflicts scales.

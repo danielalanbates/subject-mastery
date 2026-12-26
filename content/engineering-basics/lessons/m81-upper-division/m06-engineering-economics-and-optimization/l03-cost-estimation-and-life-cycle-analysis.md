@@ -19,6 +19,9 @@ Students should compute life-cycle present worth for two HVAC systems with diffe
 Students should conclude by drafting an estimate basis memorandum for a homework facility project. The memorandum lists scope inclusions, exclusions, quantity sources, unit-price bases, and escalation assumptions. It also states the estimate class and contingency percentage with justification. Reviewers can then audit the number without hunting the author's memory. Basis memoranda are professional instruments, not homework decoration. They will recur in every estimating role students later hold.
 
 
+Students should also study learning curves in repetitive construction and fabrication. Unit costs fall by a characteristic percentage with each doubling of cumulative output. Students can estimate total cost for a production run from first-unit cost and learning rate. Aircraft airframes and ship hulls made this mathematics famous. Learning effects also explain why early estimates overstate later unit costs. Estimators must therefore ask how many units the client truly intends to build.
+
+
 ## Key ideas
 - Estimate classes order magnitude to definitive accuracy ranges definition maturities contingencies bases report ranges.
 - Parametric models capacity cost ratios analogous projects scaling exponents databases regressions adjustments estimates use.

@@ -19,6 +19,9 @@ Students should elicit a risk-aversion utility function from a decision maker in
 Students should conclude by computing expected value of sample information for a market-test decision. They compare EMV with and without test results before funding field research. If EVSI is below test cost, the rational recommendation is to decide now. Students should state prior probabilities and likelihoods behind the calculation. Information is valuable only when it can change an action. That principle should headline every decision-analysis report.
 
 
+Students should also compare minimax-regret and expected-value recommendations in a classroom controversy. Regret criteria protect decision makers from the worst hindsight across states. Expected-value criteria exploit assessed probabilities fully. When probabilities are disputed, regret analysis can break ties transparently. Students should state which criterion leadership actually endorses. Criterion choice is a governance decision, not a mathematical inevitability.
+
+
 ## Key ideas
 - Decision trees alternatives chance nodes branches foldbacks expected values policies optimal sequential decisions compute.
 - EMV maximax maximin Laplace Hurwicz regret criteria states probabilities ignorance risk postures compare matrices.

@@ -19,6 +19,9 @@ Students should solve a transportation LP with a northwest-corner start and step
 Students should conclude by interpreting shadow prices from a solver report in plain business language. Each shadow price states marginal profit from one more unit of a scarce resource. Nonbinding constraints correctly show zero shadow prices. Students should also report allowable ranges within which the current basis remains optimal. Decisions outside those ranges require re-optimization. Post-optimal analysis is where LP pays its consulting fees.
 
 
+Students should also relax integrality in a small integer program and inspect the LP bound. The relaxed optimum bounds the integer optimum and guides branch-and-bound search. Students should identify fractional variables and branching choices that resolve them. Engineering design often needs indivisible choices, such as whole pumps or sites. LP relaxation manages expectations about how much integrality costs. That gap analysis informs whether exact solving is worthwhile.
+
+
 ## Key ideas
 - LP variables objectives linear constraints feasible polytopes vertices optima corners linear functions attain.
 - Standard forms slacks surplus artificials big M phases simplex tableaus initial basics feasible construct.

@@ -19,6 +19,9 @@ Students should distinguish nominal rates, effective rates, and inflation-adjust
 Students should conclude by building a complete cash-flow diagram for a financed equipment purchase. The diagram should show down payment, loan proceeds, periodic payments, taxes, maintenance, and salvage. Equivalence factors then convert the diagram to present worth at the buyer's rate. Students should state whether payments occur at period beginnings or ends. That single convention shift changes values measurably. Diagrams force such choices into the open before arithmetic begins.
 
 
+Students should also practice interpolation between tabulated interest factors when exact rates are unavailable. Linear interpolation on present-worth factors approximates values for intermediate rates. Students should recognize when geometric-gradient series describe growing payment streams in concessions. Ferry tolls, rents, and royalties often grow at constant percentage rates. Those series have their own equivalence factors. Mastering them extends cash-flow modeling beyond flat annuities.
+
+
 ## Key ideas
 - Single payment compound present worth factors geometric limits interest periods future sums equivalence derive.
 - Uniform series annuities ordinary due deferred perpetuities payments timings factors values presentations compute.

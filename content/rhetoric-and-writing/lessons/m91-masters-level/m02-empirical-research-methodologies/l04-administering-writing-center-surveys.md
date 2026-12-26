@@ -30,6 +30,8 @@ Students should also segment survey invitations tutor trainees wise. Separate tr
 
 Students should also analyze open ended survey comments thematically. Free text enriches numeric patterns helpfully. Mixed insights emerge surveys.
 
+Students should also publish survey instruments appendices reports. Transparency allows replication studies future. Instruments are research contributions.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

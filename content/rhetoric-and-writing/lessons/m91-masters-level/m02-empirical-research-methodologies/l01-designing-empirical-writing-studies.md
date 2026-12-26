@@ -30,6 +30,8 @@ Students should also pilot research questions with colleagues. External critique
 
 Students should also document recruitment exclusions transparently. Sampling decisions shape generalizability bounds. Readers need populations defined precisely.
 
+Students should also archive instruments versions dated consents. Provenance supports replication attempts later. Records demonstrate ethical compliance.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

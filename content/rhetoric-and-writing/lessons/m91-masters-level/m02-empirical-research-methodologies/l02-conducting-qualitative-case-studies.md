@@ -28,7 +28,9 @@ Students should also maintain fieldnote logs daily entries. Contemporaneous reco
 
 Students should also audio record interviews consent wise. Transcripts preserve voices accurately research wise. Recordings support quotation verification.
 
-Students should also member check summaries not raw transcripts. Participants validate interpretations effectively goals. Feedback loops strengthen credibility.
+Students should also member check summaries not raw transcripts. Participants validate interpretations effectively for goals. Feedback loops strengthen credibility.
+
+Students should also shadow settings before formal observations. Familiarity reduces reactivity participants wise. Presence normalization improves authenticity.
 
 ## Key ideas
 - Bounded case systems Stake intrinsic instrumental Yin multiple Merriam particularistic.

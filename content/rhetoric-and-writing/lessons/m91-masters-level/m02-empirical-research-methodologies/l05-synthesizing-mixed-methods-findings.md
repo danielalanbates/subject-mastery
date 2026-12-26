@@ -30,6 +30,8 @@ Students should also weight strands by sample quality evidence. Unequal strands 
 
 Students should also hold integration workshops team wise. Joint sensemaking surfaces strand contradictions productively. Collaboration improves meta inferences.
 
+Students should also narrate divergence explanations findings wise. Contradictions interpreted openly build trust. Transparency strengthens mixed conclusions.
+
 ## Key ideas
 - Convergent parallel explanatory sequential mixed designs Creswell integration points.
 - Joint displays tables visual mappings meta inferences convergence divergence analysis.

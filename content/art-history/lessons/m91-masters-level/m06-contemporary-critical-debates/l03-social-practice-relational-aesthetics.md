@@ -34,6 +34,8 @@ Students should also evaluate projects by participant defined success. External 
 
 Students should also plan project endings and handovers carefully. Relationships continue beyond exhibition dates ethically. Exit strategies are care strategies.
 
+Students should also evaluate facilitation skills specifically trained. Hosting is artistic labor requiring preparation.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

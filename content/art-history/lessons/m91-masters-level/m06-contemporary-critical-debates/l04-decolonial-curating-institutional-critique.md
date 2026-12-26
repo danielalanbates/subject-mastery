@@ -34,6 +34,8 @@ Students should also publish restitution timelines publicly updated. Slow progre
 
 Students should also invite unions and staff into reform planning. Labor voices improve governance designs materially. Workers are institutional stakeholders directly.
 
+Students should also map decision rights in governance documents. Formal charts reveal where authority actually sits.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

@@ -34,6 +34,8 @@ Students should also compare outputs across model generations. Technical change 
 
 Students should also document prompt iterations and selections. Creative process archives support authorship claims. Generation logs are studio notes now.
 
+Students should also archive model versions used in artworks. Reproducibility depends on preserved computational environments.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

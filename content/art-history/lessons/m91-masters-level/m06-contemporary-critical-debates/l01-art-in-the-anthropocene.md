@@ -34,6 +34,8 @@ Students should also exhibit adaptation projects alongside damage records. Repai
 
 Students should also carbon audit travel for fieldwork honestly. Research mobility carries climate costs unavoidable. Offsets should follow reduction efforts first.
 
+Students should also teach climate imagery literacy in galleries. Visitors need tools for critical ecological reading.
+
 ## Key ideas
 - Anthropocene geological debates golden spikes plastics stratigraphies epoch markers.
 - Mining sacrifice zones oil pipelines refineries extraction landscapes infrastructures photography.

@@ -34,6 +34,8 @@ Students should also rehearsal defend prospectus questions mock wise. Oral prepa
 
 Students should also attach sample chapter excerpts to prospectuses. Writing samples demonstrate readiness tangibly. Committees judge prose capability directly.
 
+Students should also confirm library and archive access letters. Permissions evidence belongs proposal appendices.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

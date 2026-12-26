@@ -40,6 +40,8 @@ Students should also grade integration clarity in peer briefings. Graded clarity
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving integration honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Theistic evolution God creates evolutionary processes deep time BioLogos Collins evangelical integration.
 - Evolutionary consensus common descent selection drift speciation textbook literacy apologetic prerequisite scientific.

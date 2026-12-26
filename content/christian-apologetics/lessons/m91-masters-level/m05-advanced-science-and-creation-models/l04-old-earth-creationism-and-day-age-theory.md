@@ -40,6 +40,8 @@ Students should also grade taxonomy accuracy in peer briefings. Graded accuracy 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving taxonomy honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Old earth creationism ancient universe evolution resistance day age epochs literal days distinction.
 - Yom ordinal evening morning Genesis textual evidence weighting model preference textual leading initially.

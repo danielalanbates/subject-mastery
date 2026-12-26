@@ -40,6 +40,8 @@ Students should also grade scope honesty in peer briefings. Graded honesty preve
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving scope honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Borde Guth Vilenkin theorem inflationary past incompleteness average expansion positive conditions scope.
 - Inflation basics exponential expansion horizon problems summary clarity formalism before theorem study.

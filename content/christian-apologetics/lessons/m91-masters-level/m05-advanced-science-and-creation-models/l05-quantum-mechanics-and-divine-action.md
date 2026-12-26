@@ -40,6 +40,8 @@ Students should also grade assumption transparency in peer briefings. Graded tra
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving transparency honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
 - NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.

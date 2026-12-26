@@ -30,6 +30,12 @@ Students should also keep a sigma delta designs log for this module. Entries sho
 
 Students should then re-read Candy Schreier passage in seminar. Slow reading exposes noise shaping reasoning summaries flatten. Discussion debates loop stability directly. Primary sigma delta texts correct modulator folklore here.
 
+Students should also log modulator designs from assigned readings. Logged designs become seminar stability material.
+
+Students should also present modulator briefings in seminar rotation. Spoken spectrum defense sharpens deployment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
+
 ## Key ideas
 - Oversampling sigma delta modulation resolution for rate sample trading noise shaping bands signal out pushing quantization noise theory loop filter mastering before design audio converter shaping first.
 - Oversampling gain foundations bandwidth noise quantization spreading SNR band in improving predictably cases sample ratio oversampling benefits computing expectations enhancement resolution grounding computation.

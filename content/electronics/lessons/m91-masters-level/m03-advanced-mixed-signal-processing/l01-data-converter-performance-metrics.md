@@ -30,6 +30,12 @@ Students should also keep a converter metrics log for this module. Entries shoul
 
 Students should then re-read Walden survey passage in seminar. Slow reading exposes figure merit reasoning summaries flatten. Discussion debates FOM adequacy directly. Primary converter literature corrects marketing habits here.
 
+Students should also log converter metrics from assigned readings. Logged metrics become seminar datasheet material.
+
+Students should also present metrics briefings in seminar rotation. Spoken condition audits sharpen procurement claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving procurement judgment.
+
 ## Key ideas
 - Data converter metrics performance quantifying power speed resolution jointly distortion noise to signal ratio bits effective accuracy summarizing.
 - Quantization noise theory steps bit significant least limits noise signal theoretical establishing resolution wise values SNR ideal computing expectations metric grounding concretely.

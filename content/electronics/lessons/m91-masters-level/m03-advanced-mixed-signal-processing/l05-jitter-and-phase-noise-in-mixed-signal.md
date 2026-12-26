@@ -30,6 +30,12 @@ Students should also keep a jitter budgets log for this module. Entries should r
 
 Students should then re-read Leeson model passage in seminar. Slow reading exposes oscillator noise reasoning summaries flatten. Discussion debates model adequacy directly. Primary phase noise texts correct analyzer habits here.
 
+Students should also log jitter budgets from assigned readings. Logged budgets become seminar allocation material.
+
+Students should also present clock briefings in seminar rotation. Spoken contribution defense sharpens effort claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving effort judgment.
+
 ## Key ideas
 - Jitter phase noise mixed signal systems performance communication converter limiting uncertainty timing amplitude noise converting proportionally wise frequency experts.
 - Jitter definitions period RMS cycle to cycle edges timing measuring variation domain time computations jitter RMS from integrations noise phase connecting views domain spectral time computation.

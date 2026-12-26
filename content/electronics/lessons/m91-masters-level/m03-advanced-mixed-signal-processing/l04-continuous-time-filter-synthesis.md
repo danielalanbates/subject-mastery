@@ -30,6 +30,12 @@ Students should also keep a filter designs log for this module. Entries should r
 
 Students should then re-read Butterworth derivation passage in seminar. Slow reading exposes maximally flat reasoning summaries flatten. Discussion debates pole placement directly. Primary filter texts correct simulator habits here.
 
+Students should also log filter designs from assigned readings. Logged designs become seminar synthesis material.
+
+Students should also present synthesis briefings in seminar rotation. Spoken mask defense sharpens tolerance claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving tolerance judgment.
+
 ## Key ideas
 - Continuous time synthesis filter analog networks specifications frequency meeting designs families rolloff ripple phase trading elliptic Chebyshev Butterworth.
 - Butterworth responses flat maximally pole placements circle unit passband smooth wise responses frequency mapping poles coefficients Butterworth computing order wise sample literacy prototype grounding computation.

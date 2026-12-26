@@ -30,6 +30,12 @@ Students should also keep a converter architectures log for this module. Entries
 
 Students should then re-read Nyquist sampling passage in seminar. Slow reading exposes sampling reasoning summaries flatten. Discussion debates aliasing assumptions directly. Primary converter theory corrects selection folklore here.
 
+Students should also log converter architectures from assigned readings. Logged architectures become seminar selection material.
+
+Students should also present architecture briefings in seminar rotation. Spoken tradeoff defense sharpens confidence claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Nyquist rate architectures converter bandwidth signal rates at sampling families pipelined approximation successive flash resolution speed power trading.
 - Flash parallel comparators counts single cycle bits resolving speed extremely hungry power architecture comparators scaling power estimating resolution wise limits application grounding flash estimation.

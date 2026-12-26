@@ -26,6 +26,8 @@ Students should also connect Latin treatises modern scientific English dominance
 
 Students should also reconstruct Newton propositions geometrically diagrams. Synthetic proofs reveal historical mathematical reasoning seventeenth.
 
+Students should also track Latin vernacular transition publishing scientific. Audience choices signal shifting exclusivity language.
+
 ## Key ideas
 - Newton Principia Mathematica gravitation laws motion universal synthetic geometry proofs.
 - Galileo Sidereus Nuncius Dialogo telescopes Jovian moons vernacular Italian dialogue.

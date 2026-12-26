@@ -26,6 +26,8 @@ Students should also connect Petrarch to modern classicizing revivals. Renaissan
 
 Students should also imitate Petrarch letters Ciceronian models epistolary wise. Aemulatio exercises transform rivalry ancient emulation creative.
 
+Students should also translate Laura sonnets bilingual comparisons Petrarchan. Vernacular Latin innovations cross language creativity reveal.
+
 ## Key ideas
 - Petrarch Francesco humanism revival classical style Africa epic Scipio heroism.
 - Familiares epistles Ciceronian imitation models aemulatio emulation rivalry ancient.

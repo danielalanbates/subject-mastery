@@ -26,6 +26,8 @@ Students should also address eclecticism method evaluations evidence based. Gram
 
 Students should also speak Latin greetings routines daily opens. Micro immersion habits accumulate fluency learners gradually.
 
+Students should also grade Ørberg readings sequence chapters wise. Narrative progression scaffolds comprehensible input learners.
+
 ## Key ideas
 - Ørberg Lingua Latina per se illustrata natural method graded readings narrative Latin.
 - Wheelock Latin grammar translation traditional drills exercises pedagogy heritage methods.

@@ -29,6 +29,9 @@ Students should evaluate integrated information theory claims consciousness quan
 Students should assess illusionism claims experiences seemings realities theories errors introspection. Illusionists phenomenal beliefs false seemings consciousness explanations. Hard problem advanced level is illusionist consciousness critiques. Seemings explained illusion. Feelings denied eliminatively.
  Illusionist challenges feel realities directly students qualia arguments must answer.
 
+Students should also study Nagel bat article arguments forms subjective character philosophical positions. Primary Nagel text consciousness perspectives seminars foundational readings require. Hard problem advanced level is Nagel primary philosophy. Bats imagine experiences. Humans limit knowledge objectively.
+
+
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
 - Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.

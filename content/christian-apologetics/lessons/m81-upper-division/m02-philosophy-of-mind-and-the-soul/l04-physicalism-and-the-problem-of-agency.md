@@ -29,6 +29,9 @@ Students should connect agency providence grace theologies determinisms libertar
 Quantum indeterminacy libertarian freedoms students examine randomness gaps agent control luck problems. Indeterministic events choices responsibilities luck objections. Agency advanced level is quantum freedom debates. Random breaks determinism. Control lacks luckily.
  Luck objections libertarian gaps indeterminacies students responsibility theories must confront.
 
+Students should also analyze Frankfurt cases diagrams actual sequences unused intervener mechanisms responsibilities. Frankfurt scenarios alternate possibilities bypass responsibility theories test. Agency advanced level is Frankfurt case formalization. Interveners idle actually. Agents responsible actually sequences.
+
+
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.
 - Causal closure physical completeness conservation laws mental causation exclusion overdetermination problems raise.

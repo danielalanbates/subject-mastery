@@ -27,6 +27,9 @@ Students should compare resurrection identities Locke memory soul form body crit
 Students should read Aquinas soul subsistence texts primary arguments intellection separability operations. Primary Thomistic passages anthropology seminars. Hylomorphism integrated self advanced level is Aquinas primary texts study. Intellects operation subsist. Souls separate incomplete.
  Primary texts studied students Thomistic anthropology arguments seminars evaluate accurately.
 
+Students should also examine soul faculties vegetative sensitive intellectual hierarchies organisms Aristotelian texts. Faculty psychologies nutrition perception thought powers souls. Integrated self advanced level is faculty anthropology organisms. Plants vegetate souls. Animals perceive sensitively. Humans intellect rationally.
+
+
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.
 - Aristotle soul faculties nutrition perception thought hierarchy organisms living substances organize.

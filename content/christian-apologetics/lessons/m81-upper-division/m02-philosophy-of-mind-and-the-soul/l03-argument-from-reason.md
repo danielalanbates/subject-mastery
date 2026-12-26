@@ -29,6 +29,9 @@ Students should examine inference acts normativity logical laws minds ought prem
 Students should test functionalist replies Lewis pictorial argument implemented inferences logical relations physical realizers. Multiple realizability functions neurons computers analogies reasoning processes. Argument reason advanced level is functionalist reply evaluations. Realizers implement inferences. Pictorial relations physicalize computationally.
  Computational analogies reasoning processes students test Lewis pictorial claims against carefully.
 
+Students should also reconstruct Plantinga EAAN defeater argument probabilities reliability evolution naturalism theism premises. Probabilistic defeater arguments critics responses seminars formalize. Argument reason advanced level is Plantinga defeater scholarship. Beliefs naturalism defeats. Reliability theism restores.
+
+
 ## Key ideas
 - Lewis reason argument thoughts logical relations premises conclusions grounds neurons causes reduce cannot.
 - Pictorial spatial arrays atoms brains reasoning wholes parts inferences logical bridges require.

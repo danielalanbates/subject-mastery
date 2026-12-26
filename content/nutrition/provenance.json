@@ -1,1685 +1,2015 @@
 {
- "lessons": {
-  "nutrition/m01-foundations-of-nutrients-and-energy/l01-defining-essential-nutrients": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 247,
-   "words": 839
-  },
-  "nutrition/m01-foundations-of-nutrients-and-energy/l02-measuring-energy-in-calories": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 92,
-   "words": 715
-  },
-  "nutrition/m01-foundations-of-nutrients-and-energy/l03-role-of-macronutrients": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 697,
-   "words": 770
-  },
-  "nutrition/m01-foundations-of-nutrients-and-energy/l04-energy-density-and-nutrient-density": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 77,
-   "words": 861
-  },
-  "nutrition/m01-foundations-of-nutrients-and-energy/l05-units-of-measurement-in-nutrition": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 5,
-    "date": "2026-12-15",
-    "proposed": 5,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 218,
-   "words": 912
-  },
-  "nutrition/m02-carbohydrates-and-fiber/l01-simple-sugars-and-complex-starches": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 87,
-   "words": 901
-  },
-  "nutrition/m02-carbohydrates-and-fiber/l02-biological-role-of-glucose": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 107,
-   "words": 750
-  },
-  "nutrition/m02-carbohydrates-and-fiber/l03-dietary-fiber-and-health-outcomes": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 66,
-   "words": 779
-  },
-  "nutrition/m02-carbohydrates-and-fiber/l04-understanding-the-glycemic-index": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 86,
-   "words": 915
-  },
-  "nutrition/m02-carbohydrates-and-fiber/l05-carbohydrate-metabolism-and-storage": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 104,
-   "words": 776
-  },
-  "nutrition/m03-proteins-and-amino-acids/l01-building-blocks-of-amino-acids": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 86,
-   "words": 904
-  },
-  "nutrition/m03-proteins-and-amino-acids/l02-essential-versus-nonessential-amino-acids": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 57,
-   "words": 817
-  },
-  "nutrition/m03-proteins-and-amino-acids/l03-protein-quality-and-complementary-sources": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 66,
-   "words": 850
-  },
-  "nutrition/m03-proteins-and-amino-acids/l04-determining-individual-protein-requirements": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 50,
-   "words": 950
-  },
-  "nutrition/m03-proteins-and-amino-acids/l05-physiological-functions-of-proteins": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 114,
-   "words": 839
-  },
-  "nutrition/m04-lipids-and-essential-fats/l01-structure-of-saturated-and-unsaturated-fats": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 45,
-   "words": 845
-  },
-  "nutrition/m04-lipids-and-essential-fats/l02-impact-of-trans-fats": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 85,
-   "words": 879
-  },
-  "nutrition/m04-lipids-and-essential-fats/l03-essential-fatty-acids-and-omega-ratios": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 93,
-   "words": 950
-  },
-  "nutrition/m04-lipids-and-essential-fats/l04-cholesterol-functions-and-transport": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 79,
-   "words": 884
-  },
-  "nutrition/m04-lipids-and-essential-fats/l05-dietary-fats-and-heart-health": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 96,
-   "words": 991
-  },
-  "nutrition/m05-world-of-vitamins/l01-characteristics-of-fat-soluble-vitamins": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 80,
-   "words": 842
-  },
-  "nutrition/m05-world-of-vitamins/l02-roles-of-water-soluble-vitamins": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 73,
-   "words": 889
-  },
-  "nutrition/m05-world-of-vitamins/l03-metabolic-functions-of-b-vitamins": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 77,
-   "words": 771
-  },
-  "nutrition/m05-world-of-vitamins/l04-antioxidant-vitamins-and-cellular-health": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 49,
-   "words": 768
-  },
-  "nutrition/m05-world-of-vitamins/l05-managing-vitamin-deficiency-and-toxicity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 53,
-   "words": 840
-  },
-  "nutrition/m06-minerals-and-hydration/l01-major-minerals-and-bone-health": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 120,
-   "words": 845
-  },
-  "nutrition/m06-minerals-and-hydration/l02-trace-minerals-and-oxygen-transport": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 166,
-   "words": 928
-  },
-  "nutrition/m06-minerals-and-hydration/l03-electrolytes-and-fluid-balance": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 73,
-   "words": 841
-  },
-  "nutrition/m06-minerals-and-hydration/l04-physiology-of-hydration": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 118,
-   "words": 925
-  },
-  "nutrition/m06-minerals-and-hydration/l05-bioavailability-of-dietary-minerals": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 118,
-   "words": 821
-  },
-  "nutrition/m07-digestion-and-the-microbiome/l01-mechanical-and-chemical-digestion-processes": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 14,
-   "words": 858
-  },
-  "nutrition/m07-digestion-and-the-microbiome/l02-enzymes-and-nutrient-breakdown": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 10,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 14,
-   "words": 879
-  },
-  "nutrition/m07-digestion-and-the-microbiome/l03-absorption-in-the-small-intestine": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 11,
-   "words": 802
-  },
-  "nutrition/m07-digestion-and-the-microbiome/l04-large-intestine-and-microbiome": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 110,
-   "words": 745
-  },
-  "nutrition/m07-digestion-and-the-microbiome/l05-factors-influencing-gut-health": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 75,
-   "words": 745
-  },
-  "nutrition/m08-energy-balance-and-metabolism/l01-components-of-basal-metabolic-rate": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 72,
-   "words": 805
-  },
-  "nutrition/m08-energy-balance-and-metabolism/l02-thermic-effect-of-food-and-activity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 69,
-   "words": 805
-  },
-  "nutrition/m08-energy-balance-and-metabolism/l03-hormonal-regulation-of-hunger": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 65,
-   "words": 888
-  },
-  "nutrition/m08-energy-balance-and-metabolism/l04-complexity-of-body-weight-regulation": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 22,
-   "words": 874
-  },
-  "nutrition/m08-energy-balance-and-metabolism/l05-metabolic-adaptation-to-energy-changes": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 6,
-    "date": "2026-12-15",
-    "proposed": 6,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 9,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 1459,
-   "words": 903
-  },
-  "nutrition/m09-evaluating-dietary-patterns/l01-evidence-for-the-mediterranean-pattern": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 83,
-   "words": 946
-  },
-  "nutrition/m09-evaluating-dietary-patterns/l02-mechanisms-of-low-carbohydrate-diets": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 1558,
-   "words": 939
-  },
-  "nutrition/m09-evaluating-dietary-patterns/l03-plant-forward-patterns-and-longevity": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 7,
-    "date": "2026-12-15",
-    "proposed": 7,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 13,
-   "words": 983
-  },
-  "nutrition/m09-evaluating-dietary-patterns/l04-comparing-global-dietary-guidelines": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 14,
-   "words": 901
-  },
-  "nutrition/m09-evaluating-dietary-patterns/l05-cultural-contexts-of-eating-patterns": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 16,
-   "words": 786
-  },
-  "nutrition/m10-interpreting-nutrition-science/l01-observational-studies-versus-clinical-trials": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 16,
-   "words": 773
-  },
-  "nutrition/m10-interpreting-nutrition-science/l02-deciphering-nutrition-facts-labels": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 774
-  },
-  "nutrition/m10-interpreting-nutrition-science/l03-evaluating-supplement-claims-and-safety": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 837
-  },
-  "nutrition/m10-interpreting-nutrition-science/l04-identifying-bias-in-nutrition-research": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 73,
-   "words": 740
-  },
-  "nutrition/m10-interpreting-nutrition-science/l05-understanding-statistical-significance": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 118,
-   "words": 907
-  },
-  "nutrition/m11-nutrition-through-the-lifespan/l01-nutritional-demands-of-pregnancy": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 116,
-   "words": 787
-  },
-  "nutrition/m11-nutrition-through-the-lifespan/l02-growth-and-development-in-childhood": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 92,
-   "words": 882
-  },
-  "nutrition/m11-nutrition-through-the-lifespan/l03-physiological-changes-in-older-adults": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 55,
-   "words": 969
-  },
-  "nutrition/m11-nutrition-through-the-lifespan/l04-food-access-and-socioeconomic-factors": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 11,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 103,
-   "words": 916
-  },
-  "nutrition/m11-nutrition-through-the-lifespan/l05-public-policy-and-food-environments": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 133,
-   "words": 824
-  },
-  "nutrition/m12-synthesis-and-future-directions/l01-integrating-evidence-across-nutrients": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 736
-  },
-  "nutrition/m12-synthesis-and-future-directions/l02-current-areas-of-scientific-disagreement": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 50,
-   "words": 919
-  },
-  "nutrition/m12-synthesis-and-future-directions/l03-future-of-personalized-nutrition": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 85,
-   "words": 846
-  },
-  "nutrition/m12-synthesis-and-future-directions/l04-sustainable-food-systems-and-health": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 67,
-   "words": 804
-  },
-  "nutrition/m12-synthesis-and-future-directions/l05-applying-nutrition-science-to-life": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 25,
-   "words": 850
-  },
-  "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l01-glycolysis-and-gluconeogenesis-pathways": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 88,
-   "words": 903
-  },
-  "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l02-lipogenesis-and-beta-oxidation": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 83,
-   "words": 981
-  },
-  "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l03-amino-acid-catabolism-and-urea-cycle": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 41,
-   "words": 718
-  },
-  "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l04-integrated-metabolic-homeostasis": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 61,
-   "words": 781
-  },
-  "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l05-metabolic-flexibility-in-disease-states": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 65,
-   "words": 747
-  },
-  "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l01-introduction-to-nutrigenomics": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 46,
-   "words": 793
-  },
-  "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l02-epigenetic-modifications-by-diet": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 79,
-   "words": 734
-  },
-  "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l03-nutrigenetics-and-phenotypic-variations": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 46,
-   "words": 774
-  },
-  "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l04-micronutrients-as-enzyme-cofactors": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 38,
-   "words": 791
-  },
-  "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l05-advanced-biomarker-assessment": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 39,
-   "words": 689
-  },
-  "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l01-pathophysiology-of-insulin-resistance": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 47,
-   "words": 743
-  },
-  "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l02-gastrointestinal-malabsorption-syndromes": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 40,
-   "words": 857
-  },
-  "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l03-renal-disease-and-mineral-imbalances": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 57,
-   "words": 899
-  },
-  "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l04-hepatic-lipid-accumulation-mechanisms": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 100,
-   "words": 798
-  },
-  "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l05-systemic-inflammation-and-metabolism": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 66,
-   "words": 806
-  },
-  "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l01-cohort-studies-and-confounding-variables": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 38,
-   "words": 769
-  },
-  "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l02-randomized-controlled-trials-in-diet": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 46,
-   "words": 826
-  },
-  "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l03-dietary-assessment-methodology": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 73,
-   "words": 811
-  },
-  "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l04-meta-analysis-and-heterogeneity": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 12,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 11,
-   "words": 1016
-  },
-  "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l05-causality-criteria-in-nutrition-science": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 11,
-   "words": 982
-  },
-  "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l01-global-burden-of-malnutrition": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 10,
-   "words": 922
-  },
-  "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l02-socioeconomic-determinants-of-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 716
-  },
-  "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l03-translating-science-into-dietary-guidelines": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 70,
-   "words": 808
-  },
-  "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l04-food-systems-and-environmental": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 52,
-   "words": 824
-  },
-  "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l05-evaluating-community-nutrition-interventions": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 80,
-   "words": 842
-  },
-  "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l01-bioenergetics-of-high-intensity-exercise": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 53,
-   "words": 779
-  },
-  "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l02-periodized-carbohydrate-and-fat-fueling": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 47,
-   "words": 814
-  },
-  "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l03-muscle-protein-synthesis-and-hypertrophy": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 10,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 50,
-   "words": 922
-  },
-  "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l04-thermoregulation-and-fluid-replacement": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 96,
-   "words": 830
-  },
-  "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l05-evidence-base-for-ergogenic-supplements": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 127,
-   "words": 911
+  "lessons": {
+    "nutrition/m01-foundations-of-nutrients-and-energy/l01-defining-essential-nutrients": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 247,
+      "words": 839
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l02-measuring-energy-in-calories": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 92,
+      "words": 715
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l03-role-of-macronutrients": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 697,
+      "words": 770
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l04-energy-density-and-nutrient-density": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 861
+    },
+    "nutrition/m01-foundations-of-nutrients-and-energy/l05-units-of-measurement-in-nutrition": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 5,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 218,
+      "words": 912
+    },
+    "nutrition/m02-carbohydrates-and-fiber/l01-simple-sugars-and-complex-starches": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 87,
+      "words": 901
+    },
+    "nutrition/m02-carbohydrates-and-fiber/l02-biological-role-of-glucose": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 107,
+      "words": 750
+    },
+    "nutrition/m02-carbohydrates-and-fiber/l03-dietary-fiber-and-health-outcomes": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 66,
+      "words": 779
+    },
+    "nutrition/m02-carbohydrates-and-fiber/l04-understanding-the-glycemic-index": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 86,
+      "words": 915
+    },
+    "nutrition/m02-carbohydrates-and-fiber/l05-carbohydrate-metabolism-and-storage": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 104,
+      "words": 776
+    },
+    "nutrition/m03-proteins-and-amino-acids/l01-building-blocks-of-amino-acids": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 86,
+      "words": 904
+    },
+    "nutrition/m03-proteins-and-amino-acids/l02-essential-versus-nonessential-amino-acids": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 57,
+      "words": 817
+    },
+    "nutrition/m03-proteins-and-amino-acids/l03-protein-quality-and-complementary-sources": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 66,
+      "words": 850
+    },
+    "nutrition/m03-proteins-and-amino-acids/l04-determining-individual-protein-requirements": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 950
+    },
+    "nutrition/m03-proteins-and-amino-acids/l05-physiological-functions-of-proteins": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 114,
+      "words": 839
+    },
+    "nutrition/m04-lipids-and-essential-fats/l01-structure-of-saturated-and-unsaturated-fats": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 845
+    },
+    "nutrition/m04-lipids-and-essential-fats/l02-impact-of-trans-fats": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 879
+    },
+    "nutrition/m04-lipids-and-essential-fats/l03-essential-fatty-acids-and-omega-ratios": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 93,
+      "words": 950
+    },
+    "nutrition/m04-lipids-and-essential-fats/l04-cholesterol-functions-and-transport": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 79,
+      "words": 884
+    },
+    "nutrition/m04-lipids-and-essential-fats/l05-dietary-fats-and-heart-health": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 96,
+      "words": 991
+    },
+    "nutrition/m05-world-of-vitamins/l01-characteristics-of-fat-soluble-vitamins": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 842
+    },
+    "nutrition/m05-world-of-vitamins/l02-roles-of-water-soluble-vitamins": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 889
+    },
+    "nutrition/m05-world-of-vitamins/l03-metabolic-functions-of-b-vitamins": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 771
+    },
+    "nutrition/m05-world-of-vitamins/l04-antioxidant-vitamins-and-cellular-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 768
+    },
+    "nutrition/m05-world-of-vitamins/l05-managing-vitamin-deficiency-and-toxicity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 53,
+      "words": 840
+    },
+    "nutrition/m06-minerals-and-hydration/l01-major-minerals-and-bone-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 120,
+      "words": 845
+    },
+    "nutrition/m06-minerals-and-hydration/l02-trace-minerals-and-oxygen-transport": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 166,
+      "words": 928
+    },
+    "nutrition/m06-minerals-and-hydration/l03-electrolytes-and-fluid-balance": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 73,
+      "words": 841
+    },
+    "nutrition/m06-minerals-and-hydration/l04-physiology-of-hydration": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 118,
+      "words": 925
+    },
+    "nutrition/m06-minerals-and-hydration/l05-bioavailability-of-dietary-minerals": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 118,
+      "words": 821
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l01-mechanical-and-chemical-digestion-processes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 858
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l02-enzymes-and-nutrient-breakdown": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 879
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l03-absorption-in-the-small-intestine": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 802
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l04-large-intestine-and-microbiome": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 110,
+      "words": 745
+    },
+    "nutrition/m07-digestion-and-the-microbiome/l05-factors-influencing-gut-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 75,
+      "words": 745
+    },
+    "nutrition/m08-energy-balance-and-metabolism/l01-components-of-basal-metabolic-rate": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 72,
+      "words": 805
+    },
+    "nutrition/m08-energy-balance-and-metabolism/l02-thermic-effect-of-food-and-activity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 69,
+      "words": 805
+    },
+    "nutrition/m08-energy-balance-and-metabolism/l03-hormonal-regulation-of-hunger": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 65,
+      "words": 888
+    },
+    "nutrition/m08-energy-balance-and-metabolism/l04-complexity-of-body-weight-regulation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 874
+    },
+    "nutrition/m08-energy-balance-and-metabolism/l05-metabolic-adaptation-to-energy-changes": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 6,
+        "date": "2026-12-15",
+        "proposed": 6,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 1459,
+      "words": 903
+    },
+    "nutrition/m09-evaluating-dietary-patterns/l01-evidence-for-the-mediterranean-pattern": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 83,
+      "words": 946
+    },
+    "nutrition/m09-evaluating-dietary-patterns/l02-mechanisms-of-low-carbohydrate-diets": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1558,
+      "words": 939
+    },
+    "nutrition/m09-evaluating-dietary-patterns/l03-plant-forward-patterns-and-longevity": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 7,
+        "date": "2026-12-15",
+        "proposed": 7,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 13,
+      "words": 983
+    },
+    "nutrition/m09-evaluating-dietary-patterns/l04-comparing-global-dietary-guidelines": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 14,
+      "words": 901
+    },
+    "nutrition/m09-evaluating-dietary-patterns/l05-cultural-contexts-of-eating-patterns": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 16,
+      "words": 786
+    },
+    "nutrition/m10-interpreting-nutrition-science/l01-observational-studies-versus-clinical-trials": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 16,
+      "words": 773
+    },
+    "nutrition/m10-interpreting-nutrition-science/l02-deciphering-nutrition-facts-labels": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 774
+    },
+    "nutrition/m10-interpreting-nutrition-science/l03-evaluating-supplement-claims-and-safety": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 837
+    },
+    "nutrition/m10-interpreting-nutrition-science/l04-identifying-bias-in-nutrition-research": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 73,
+      "words": 740
+    },
+    "nutrition/m10-interpreting-nutrition-science/l05-understanding-statistical-significance": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 118,
+      "words": 907
+    },
+    "nutrition/m11-nutrition-through-the-lifespan/l01-nutritional-demands-of-pregnancy": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 116,
+      "words": 787
+    },
+    "nutrition/m11-nutrition-through-the-lifespan/l02-growth-and-development-in-childhood": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 92,
+      "words": 882
+    },
+    "nutrition/m11-nutrition-through-the-lifespan/l03-physiological-changes-in-older-adults": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 55,
+      "words": 969
+    },
+    "nutrition/m11-nutrition-through-the-lifespan/l04-food-access-and-socioeconomic-factors": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 103,
+      "words": 916
+    },
+    "nutrition/m11-nutrition-through-the-lifespan/l05-public-policy-and-food-environments": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 133,
+      "words": 824
+    },
+    "nutrition/m12-synthesis-and-future-directions/l01-integrating-evidence-across-nutrients": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 736
+    },
+    "nutrition/m12-synthesis-and-future-directions/l02-current-areas-of-scientific-disagreement": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 919
+    },
+    "nutrition/m12-synthesis-and-future-directions/l03-future-of-personalized-nutrition": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 846
+    },
+    "nutrition/m12-synthesis-and-future-directions/l04-sustainable-food-systems-and-health": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 67,
+      "words": 804
+    },
+    "nutrition/m12-synthesis-and-future-directions/l05-applying-nutrition-science-to-life": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 25,
+      "words": 850
+    },
+    "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l01-glycolysis-and-gluconeogenesis-pathways": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 903
+    },
+    "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l02-lipogenesis-and-beta-oxidation": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 83,
+      "words": 981
+    },
+    "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l03-amino-acid-catabolism-and-urea-cycle": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 41,
+      "words": 718
+    },
+    "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l04-integrated-metabolic-homeostasis": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 61,
+      "words": 781
+    },
+    "nutrition/m81-upper-division/m01-advanced-macronutrient-metabolism/l05-metabolic-flexibility-in-disease-states": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 65,
+      "words": 747
+    },
+    "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l01-introduction-to-nutrigenomics": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 793
+    },
+    "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l02-epigenetic-modifications-by-diet": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 79,
+      "words": 734
+    },
+    "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l03-nutrigenetics-and-phenotypic-variations": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 774
+    },
+    "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l04-micronutrients-as-enzyme-cofactors": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 38,
+      "words": 791
+    },
+    "nutrition/m81-upper-division/m02-nutritional-biochemistry-and-genetics/l05-advanced-biomarker-assessment": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 39,
+      "words": 689
+    },
+    "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l01-pathophysiology-of-insulin-resistance": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 47,
+      "words": 743
+    },
+    "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l02-gastrointestinal-malabsorption-syndromes": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 40,
+      "words": 857
+    },
+    "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l03-renal-disease-and-mineral-imbalances": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 899
+    },
+    "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l04-hepatic-lipid-accumulation-mechanisms": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 100,
+      "words": 798
+    },
+    "nutrition/m81-upper-division/m03-clinical-nutrition-and-pathophysiology/l05-systemic-inflammation-and-metabolism": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 66,
+      "words": 806
+    },
+    "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l01-cohort-studies-and-confounding-variables": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 38,
+      "words": 769
+    },
+    "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l02-randomized-controlled-trials-in-diet": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 46,
+      "words": 826
+    },
+    "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l03-dietary-assessment-methodology": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 73,
+      "words": 811
+    },
+    "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l04-meta-analysis-and-heterogeneity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 12,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 1016
+    },
+    "nutrition/m81-upper-division/m04-nutritional-epidemiology-and-research/l05-causality-criteria-in-nutrition-science": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 11,
+      "words": 982
+    },
+    "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l01-global-burden-of-malnutrition": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 10,
+      "words": 922
+    },
+    "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l02-socioeconomic-determinants-of-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 716
+    },
+    "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l03-translating-science-into-dietary-guidelines": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 70,
+      "words": 808
+    },
+    "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l04-food-systems-and-environmental": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 52,
+      "words": 824
+    },
+    "nutrition/m81-upper-division/m05-public-health-nutrition-and-policy/l05-evaluating-community-nutrition-interventions": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 80,
+      "words": 842
+    },
+    "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l01-bioenergetics-of-high-intensity-exercise": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 53,
+      "words": 779
+    },
+    "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l02-periodized-carbohydrate-and-fat-fueling": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 47,
+      "words": 814
+    },
+    "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l03-muscle-protein-synthesis-and-hypertrophy": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 50,
+      "words": 922
+    },
+    "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l04-thermoregulation-and-fluid-replacement": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 96,
+      "words": 830
+    },
+    "nutrition/m81-upper-division/m06-advanced-sports-nutrition-and-ergogenic-aids/l05-evidence-base-for-ergogenic-supplements": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 127,
+      "words": 911
+    },
+    "nutrition/m91-masters-level/m01-advanced-nutrient-physiology/l01-membrane-transport-of-nutrients": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1026
+    },
+    "nutrition/m91-masters-level/m01-advanced-nutrient-physiology/l02-nutrient-sensing-signaling-pathways": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1078
+    },
+    "nutrition/m91-masters-level/m01-advanced-nutrient-physiology/l03-endocrine-crosstalk-between-organs": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1063
+    },
+    "nutrition/m91-masters-level/m01-advanced-nutrient-physiology/l04-circadian-biology-and-meal-timing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 986
+    },
+    "nutrition/m91-masters-level/m01-advanced-nutrient-physiology/l05-gut-microbial-metabolite-signaling": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1054
+    },
+    "nutrition/m91-masters-level/m02-nutritional-assessment-science/l01-validity-and-reliability-in-assessment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 924
+    },
+    "nutrition/m91-masters-level/m02-nutritional-assessment-science/l02-measurement-error-in-self-reported-intake": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1008
+    },
+    "nutrition/m91-masters-level/m02-nutritional-assessment-science/l03-recovery-and-concentration-biomarkers": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1019
+    },
+    "nutrition/m91-masters-level/m02-nutritional-assessment-science/l04-body-composition-measurement-methods": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1032
+    },
+    "nutrition/m91-masters-level/m02-nutritional-assessment-science/l05-setting-dietary-reference-values": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1027
+    },
+    "nutrition/m91-masters-level/m03-biostatistics-for-nutrition-research/l01-study-design-and-sampling-choices": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 875
+    },
+    "nutrition/m91-masters-level/m03-biostatistics-for-nutrition-research/l02-regression-and-confounder-adjustment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 889
+    },
+    "nutrition/m91-masters-level/m03-biostatistics-for-nutrition-research/l03-modeling-nutrient-composition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 874
+    },
+    "nutrition/m91-masters-level/m03-biostatistics-for-nutrition-research/l04-causal-inference-beyond-randomization": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 936
+    },
+    "nutrition/m91-masters-level/m03-biostatistics-for-nutrition-research/l05-reproducibility-and-research-integrity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 901
+    },
+    "nutrition/m91-masters-level/m04-molecular-and-systems-nutrition/l01-metabolomics-in-dietary-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 981
+    },
+    "nutrition/m91-masters-level/m04-molecular-and-systems-nutrition/l02-microbiome-sequencing-and-interpretation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 965
+    },
+    "nutrition/m91-masters-level/m04-molecular-and-systems-nutrition/l03-interindividual-variability-in-dietary": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 910
+    },
+    "nutrition/m91-masters-level/m04-molecular-and-systems-nutrition/l04-machine-learning-for-diet-prediction": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 895
+    },
+    "nutrition/m91-masters-level/m04-molecular-and-systems-nutrition/l05-evidence-for-precision-nutrition-claims": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 903
+    },
+    "nutrition/m91-masters-level/m05-nutrition-and-chronic-disease-mechanisms/l01-nutrition-and-cardiovascular-disease": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 996
+    },
+    "nutrition/m91-masters-level/m05-nutrition-and-chronic-disease-mechanisms/l02-diet-and-cancer-risk-evidence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 950
+    },
+    "nutrition/m91-masters-level/m05-nutrition-and-chronic-disease-mechanisms/l03-nutrition-and-neurocognitive-health": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 953
+    },
+    "nutrition/m91-masters-level/m05-nutrition-and-chronic-disease-mechanisms/l04-nutritional-aspects-of-eating-disorders": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 998
+    },
+    "nutrition/m91-masters-level/m05-nutrition-and-chronic-disease-mechanisms/l05-early-life-programming-and-disease": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 941
+    },
+    "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l01-program-design-and-implementation-science": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 886
+    },
+    "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l02-economic-evaluation-of-nutrition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 911
+    },
+    "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l03-food-regulation-and-industry-influence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 971
+    },
+    "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l04-ethics-in-nutrition-research-and-practice": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 899
+    },
+    "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l05-communicating-uncertain-nutrition-science": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 866
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-nutrition-20261210-074426.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-nutrition-20261210-074426.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "agy:claude-sonnet-5-5-low"
- }
 }

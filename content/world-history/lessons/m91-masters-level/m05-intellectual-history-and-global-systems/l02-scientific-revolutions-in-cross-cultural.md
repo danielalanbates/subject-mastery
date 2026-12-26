@@ -17,7 +17,7 @@ Students should also study scientific instruments as cross-cultural knowledge ca
 Students should also examine medicine cross-cultural exchanges through variolation, cinchona, and Ayurvedic-Unani interactions during global health history study. Jenner's vaccination globalized through colonial logistics adapting local resistance and religious idioms. Students should trace therapeutic knowledge legitimations across healing systems competitively. Medical pluralism persisted beneath colonial professional monopolization attempts partially. Health knowledge circulations operated multidirectional despite power asymmetries structuring them.
 
 Students should also reconstruct Eurasian disease knowledge exchanges through plague tracts and anatomical translations during medical history study. Galenic medicine's Arabic-Greek-Latin transmission chains shaped medieval European therapeutics durably. Students should trace humoral modifications through Unani persistence in South Asian practice. Medical cosmopolitanism preceded laboratory science globalization by centuries substantially. Healing knowledge circulations operated within scholarly manuscript networks multilingually.
- Substantially by centuries preceding laboratory globalization operated medical cosmopolitanism through manuscript networks. indeed in circulation.
+ Substantially by centuries preceding laboratory globalization operated medical cosmopolitanism through manuscript networks. indeed in circulation. indeed in practice.
 
 ## Key ideas
 - Plural scientific revolutions unfolded across Islamic, Asian, and European sites against singular Eurocentric narratives.

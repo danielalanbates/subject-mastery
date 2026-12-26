@@ -26,6 +26,10 @@ Students should also study blockbuster economics and access. Attendance pressure
 
 Students should also invite community curators into planning. Co curation redistributes authority meaningfully. Exhibitions improve through shared authorship. Participation is curatorial reform.
 
+Students should also analyze thresholds and entry sequences. First rooms frame whole exhibition interpretations.
+
+Curators should also test sightlines with full scale mockups. Spatial surprises emerge only in three dimensional space.
+
 ## Key ideas
 - Barr MoMA diagrams chronologies salon hangings white cube neutrality contexts displays.
 - Critical curating authorship interventions counter exhibitions rehangings reclamings sightlines.

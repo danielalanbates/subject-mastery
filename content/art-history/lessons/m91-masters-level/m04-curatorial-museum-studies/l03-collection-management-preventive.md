@@ -24,7 +24,7 @@ Students should also examine digital curation virtual exhibitions next lesson fo
 
 Students should also address climate change impacts on buildings. Extreme weather stresses HVAC systems increasingly. Resilience planning belongs collections care. Future proofing is stewardship.
 
-Students should also digitize inventories for disaster recovery. Offsite copies preserve records copies. Documentation redundancy supports insurance claims. Digital backups are preventive conservation.
+Students should also digitize inventories for disaster recovery. Offsite copies preserve records copies. Documentation redundancy supports insurance claims. Digital backups are preventive conservation too.
 
 ## Key ideas
 - Registrar documentation accession deaccession loans inventories policies procedures governance.

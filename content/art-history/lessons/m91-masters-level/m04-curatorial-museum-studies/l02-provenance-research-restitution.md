@@ -24,7 +24,7 @@ Students should also examine collection management preventive conservation next 
 
 Students should also address statutes of limitations carefully. Legal bars may conflict moral claims. Museums weigh law and justice sometimes divergently. Ethical restitution exceeds legality.
 
-Students should also fund provenance staff permanently. Ad hoc projects miss collection wide gaps. Departments need researchers ongoing. Infrastructure sustains justice work.
+Students should also fund provenance staff permanently. Ad hoc projects miss collection wide gaps. Departments need researchers ongoing. Infrastructure sustains justice work well.
 
 ## Key ideas
 - Ownership chains object biographies transfers sales gaps red flags forced sales.

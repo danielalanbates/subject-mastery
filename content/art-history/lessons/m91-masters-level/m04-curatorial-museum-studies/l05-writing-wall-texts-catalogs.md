@@ -24,7 +24,7 @@ Students should also examine early modern global exchange next module following 
 
 Students should also include provenance lines on labels. Ownership histories belong public view. Transparency educates visitors materially. Labels carry restitution information.
 
-Students should also invite visitor responses interactively. Comment stations and digital replies extend texts. Dialogue complements authoritative panels. Participation improves exhibitions.
+Students should also invite visitor responses interactively. Comment stations and digital replies extend texts. Dialogue complements authoritative panels. Participation improves exhibitions greatly.
 
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.

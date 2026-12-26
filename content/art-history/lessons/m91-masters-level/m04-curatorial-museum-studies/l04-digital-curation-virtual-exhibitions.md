@@ -24,7 +24,7 @@ Students should also examine writing wall texts catalogs final lesson following 
 
 Students should also address three dimensional scanning and printing. Surrogates enable handling without risk. Digital objects circulate for teaching. Scanning expands curatorial possibilities.
 
-Students should also plan platform exit strategies. Vendors fold and formats expire. Exportable archives survive migrations. Longevity planning is curatorial responsibility.
+Students should also plan platform exit strategies. Vendors fold and formats expire. Exportable archives survive migrations. Longevity planning is curatorial responsibility always.
 
 ## Key ideas
 - Google Arts Culture platforms gigapixel imaging IIIF viewers ultrahigh resolution galleries.

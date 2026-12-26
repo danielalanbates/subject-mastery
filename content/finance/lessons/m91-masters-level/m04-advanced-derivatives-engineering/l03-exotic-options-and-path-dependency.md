@@ -22,6 +22,8 @@ Students should also study hedges through discontinuity deltas barriers proximit
 
 Students should also examine interest rate swaps pricing next lesson following themes following sequence following advanced derivatives engineering following. Students should assess conventions observations holidays activations. Averages histories payoffs paths. Graduate derivatives engineers should master exotics. Options thus path dependent values students engineer.
 
+Students should also stress barrier levels before trading. Small moves in knock levels change values materially. Scenario tables should accompany exotic quotes.
+
 ## Key ideas
 - Barrier knock in knock out up down ins outs continuous discrete monitoring reflection formulas.
 - Asian arithmetic geometric averages fixed floating strikes Monte Carlo closed forms dampened volatility.

@@ -22,6 +22,8 @@ Students should also study hedging through continuous discrete rebalances errors
 
 Students should also examine volatility smile surface next lesson following themes following sequence following advanced derivatives engineering following. Students should assess gaps tails jumps scenario hedges. Frictionless markets continuous assumptions critiques. Graduate options modelers should master PDE foundations. Differential thus arbitrage option pricing students replicate.
 
+Students should also verify no arbitrage bounds daily. Calls must exceed intrinsic values and respect put call parity. Violations usually signal stale quotes or dividend errors.
+
 ## Key ideas
 - Calls puts strikes expirations premiums European American styles options contracts definitions.
 - Geometric Brownian motion lognormal Ito lemma stochastic calculus Brownian dynamics stock prices.

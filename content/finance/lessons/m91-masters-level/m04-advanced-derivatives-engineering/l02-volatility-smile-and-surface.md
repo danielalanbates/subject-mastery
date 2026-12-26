@@ -22,6 +22,10 @@ Students should also study dynamics through spot moves surfaces shifts hedges. S
 
 Students should also examine exotic options path dependency next lesson following themes following sequence following advanced derivatives engineering following. Students should assess vega skew exposures scenarios shocks. Out sample crisis widenings calibrations. Graduate options modelers should master smile surfaces. Surface thus market volatilities strikes maturities students map.
 
+Students should also fit surfaces with arbitrage penalties. Negative butterflies reveal impossible density implications. Constrained fits protect hedges from phantom profits.
+
+Traders should also separate surface level, slope, and curvature shocks. Each shock maps to different inventory exposures. Risk reports should name those components distinctly.
+
 ## Key ideas
 - Implied volatilities inverting BSM prices strikes maturities smiles skews term structures surfaces.
 - Sticky strike delta moneyness dynamics interpolations calendar butterfly arbitrage free surface constructions.

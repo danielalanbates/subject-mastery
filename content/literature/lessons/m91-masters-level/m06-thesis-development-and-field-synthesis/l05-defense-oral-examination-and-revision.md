@@ -32,6 +32,8 @@ Candidates should also thank committees warmly at close. Collegial endings matte
 
 Students should also debrief immediately after mock vivas. Fresh notes capture examiner traps accurately.
 
+Students should also sleep and eat before defense days. Fatigue degrades oral performance measurably.
+
 ## Key ideas
 - Mock vivas rehearsals anticipated questions clarifications methodological challenges preparations.
 - Concise graceful answers concessions firm defenses bluffing avoidance honesty ownership.

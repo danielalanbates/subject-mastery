@@ -30,6 +30,8 @@ Students should also map neighboring fields method transfers. Adjacent literatur
 
 Mappers should also record dead ends encountered honestly. Failed scopings teach field terrain. Logs prevent repeated wanderings effectively.
 
+Students should also date field map versions explicitly. Intellectual movement becomes visible over time.
+
 ## Key ideas
 - Problem statements puzzles tensions stakes audiences formulations scopes periods regions.
 - Field maps subfields debates schools canons centers peripheries interlocutors venues.

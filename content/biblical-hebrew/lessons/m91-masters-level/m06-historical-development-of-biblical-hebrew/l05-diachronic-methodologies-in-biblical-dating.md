@@ -44,6 +44,8 @@ Students should also present dating ranges in seminar rotation. Spoken probabili
 
 Students should also archive dating analyses with dated revisions. Versioned analyses show evidence driven range change.
 
+Students should also grade every range claim by anchor firmness. Graded claims prevent soft anchors from carrying hard dates.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

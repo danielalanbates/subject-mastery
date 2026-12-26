@@ -44,6 +44,8 @@ Students should also present late profiles in seminar rotation. Spoken defense s
 
 Students should also archive late analyses with dated revisions. Versioned analyses show evidence driven dating change.
 
+Students should also grade every late claim by anchor independence. Graded claims prevent circular dating from hardening.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

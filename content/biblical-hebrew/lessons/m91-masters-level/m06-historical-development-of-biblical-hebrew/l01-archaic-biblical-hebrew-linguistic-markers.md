@@ -44,6 +44,8 @@ Students should also present marker dossiers in seminar rotation. Spoken grading
 
 Students should also archive archaic analyses with dated revisions. Versioned analyses show evidence driven dating change.
 
+Students should also grade every dating claim by cluster strength. Graded claims prevent single markers from dominating arguments.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

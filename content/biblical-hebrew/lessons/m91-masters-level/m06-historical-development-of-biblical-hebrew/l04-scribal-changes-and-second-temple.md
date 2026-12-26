@@ -44,6 +44,8 @@ Students should also present intervention dossiers in seminar rotation. Spoken m
 
 Students should also archive intervention analyses with dated revisions. Versioned analyses show evidence driven editorial change.
 
+Students should also grade every motive claim by parallel support. Graded claims prevent harmonization guesses from hardening.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

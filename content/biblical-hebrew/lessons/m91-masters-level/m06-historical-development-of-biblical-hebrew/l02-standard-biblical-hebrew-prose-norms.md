@@ -44,6 +44,8 @@ Students should also present deviation catalogues in seminar rotation. Spoken cl
 
 Students should also archive prose analyses with dated revisions. Versioned analyses show evidence driven norm refinement.
 
+Students should also grade every deviation claim by baseline distance. Graded claims prevent trivial variants from overreading.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

@@ -31,6 +31,9 @@ Students should conclude rhetoric seminars integrity preaching persuasion freedo
 Students should read Aristotle Rhetoric ethos pathos logos books primary seminars rhetorical arts. Primary Aristotle rhetorical texts enthymemes appeals students analyze speeches. Ethics persuasion advanced level is Aristotle primary rhetoric study. Proofs rhetorical enthymemes. Characters emotions arguments persuade.
  Appeals analyzed speeches students Aristotle rhetorical proofs apply seminars.
 
+Students should compare Aristotle Plato sophistry rhetoric truths manipulations pedagogies dialogues. Plato Gorgias Phaedrus rhetoric philosophies Aristotle arts. Ethics persuasion advanced level is comparative rhetoric essays ancient. Sophists corrupt rhetoric Plato charges. Aristotle disciplines art proofs.
+
+
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.
 - Manipulation bypass rational agencies covert deceptions vulnerabilities exploits freedoms persuasion boundaries cross.

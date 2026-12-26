@@ -33,6 +33,9 @@ Students should conclude technology seminars dominion limits sabbath tools perso
 Students should read Ellul technological system Heidegger enframing primary essays seminars technology critiques. Primary technique texts autonomous systems revealing frameworks students study. Technology image advanced level is Ellul Heidegger primary critique study. Systems enframe beings. Risks idolatries technique presents.
  Technique idolatries risks students Ellul Heidegger texts frameworks analyze.
 
+Students should compare Ellul Heidegger Searle Habermas technology critiques systems intentionality enhancements. Comparative technology philosophies autonomy enframing rooms eugenics. Technology image advanced level is comparative technology essays. Systems critique domination. Intentionality minds machines distinguishes.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

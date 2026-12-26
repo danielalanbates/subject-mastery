@@ -30,6 +30,12 @@ Students should also keep a strain measures log for this module. Entries should 
 
 Students should then re-read deformation gradient derivation passage in seminar. Slow reading exposes configuration concepts summaries flatten. Discussion debates reference current distinctions directly. Primary kinematics corrects small strain habits here.
 
+Students should also log strain measures from assigned readings. Logged measures become seminar selection material.
+
+Students should also present kinematics derivations in seminar rotation. Spoken geometric defense sharpens intuition claims.
+
+Students should also archive presented derivations with dated revisions. Versioned derivations show evolving intuition judgment.
+
 ## Key ideas
 - Finite strain kinematics deformation gradient reference current configurations mapping large deformations exact description.
 - Polar decomposition rotation stretch left right tensors factorization unique physical interpretation sample motions.

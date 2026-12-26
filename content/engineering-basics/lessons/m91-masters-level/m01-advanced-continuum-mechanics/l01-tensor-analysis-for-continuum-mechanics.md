@@ -30,6 +30,12 @@ Students should also keep a tensor notation log for this module. Entries should 
 
 Students should then re-read Cauchy stress derivation passage in seminar. Slow reading exposes balance arguments summaries flatten. Discussion debates assumptions directly. Primary derivation corrects notation memorization here.
 
+Students should also log notation conventions from assigned readings. Logged conventions become seminar translation material.
+
+Students should also present tensor derivations in seminar rotation. Spoken index defense sharpens formalism claims.
+
+Students should also archive presented derivations with dated revisions. Versioned derivations show evolving notation judgment.
+
 ## Key ideas
 - Tensor analysis continuum mechanics coordinate free language stress strain flux rotation transformation predictable language.
 - Dyadic outer products second order tensors stress dyads rotated bases components computing transformation laws verification.

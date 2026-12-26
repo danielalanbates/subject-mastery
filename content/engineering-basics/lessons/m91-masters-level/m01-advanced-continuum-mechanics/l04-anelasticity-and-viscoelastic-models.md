@@ -30,6 +30,12 @@ Students should also keep a viscoelastic models log for this module. Entries sho
 
 Students should then re-read Boltzmann superposition derivation passage in seminar. Slow reading exposes hereditary assumptions summaries flatten. Discussion debates memory kernel choices directly. Primary viscoelastic theory corrects curve fitting habits here.
 
+Students should also log viscoelastic models from assigned readings. Logged models become seminar identification material.
+
+Students should also present identification briefings in seminar rotation. Spoken fitting defense sharpens credibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
+
 ## Key ideas
 - Anelasticity viscoelastic delayed recoverable deformation elastic viscous extremes between creep relaxation hysteresis models capture.
 - Maxwell Kelvin Voigt spring dashpot elements relaxation creep responses step functions deriving characteristic behavior elements.

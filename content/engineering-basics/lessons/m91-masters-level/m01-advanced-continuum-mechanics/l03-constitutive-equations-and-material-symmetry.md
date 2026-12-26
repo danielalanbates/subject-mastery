@@ -30,6 +30,12 @@ Students should also keep a constitutive models log for this module. Entries sho
 
 Students should then re-read Truesdell passage in seminar. Slow reading exposes rational mechanics standards summaries flatten. Discussion debates standards directly. Primary rational mechanics corrects curve fitting habits here.
 
+Students should also log constitutive models from assigned readings. Logged models become seminar selection material.
+
+Students should also present symmetry reductions in seminar rotation. Spoken counting defense sharpens constants claims.
+
+Students should also archive presented reductions with dated revisions. Versioned reductions show evolving symmetry judgment.
+
 ## Key ideas
 - Constitutive equations stress deformation history relations material symmetry invariance requirements constants reduction independence.
 - Elasticity tensor major minor symmetries stiffness components reducing isotropic cubic transversely isotropic classes counting.

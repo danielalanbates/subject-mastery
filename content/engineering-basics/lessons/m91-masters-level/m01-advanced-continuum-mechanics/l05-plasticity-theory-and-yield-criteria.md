@@ -30,6 +30,12 @@ Students should also keep a yield criteria log for this module. Entries should r
 
 Students should then re-read Hill plasticity passage in seminar. Slow reading exposes classical reasoning summaries flatten. Discussion debates assumptions directly. Primary plasticity corrects code manual habits here.
 
+Students should also log yield criteria from assigned readings. Logged criteria become seminar selection material.
+
+Students should also present yield briefings in seminar rotation. Spoken surface defense sharpens credibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
+
 ## Key ideas
 - Plasticity theory permanent deformation yield stress exceeded elastic plastic response demarcation criteria yield surface geometry.
 - Tresca maximum shear hexagonal principal stress space loci plane stress plotting geometry revealing visual.

@@ -19,6 +19,9 @@ Students should also examine physics-informed architectures embedding conservati
 Students should also transfer machine learning potentials across compositions through fine-tuning pretrained models during adaptation exercises. Foundation potentials initialized then retrained on target chemistries reduce data needs. Students should measure fine-tuning gains against from-scratch training baselines honestly. Catastrophic forgetting of pretrained knowledge during aggressive fine-tuning risks occur measurably. Transfer protocols balance adaptation against retention carefully.
  Carefully balanced transfer protocols retain pretrained knowledge while adapting to target chemistries.
 
+Students should also benchmark machine learning potentials against DFT accuracy-cost tradeoffs during method selection exercises. Speedups of orders of magnitude justify modest accuracy losses for sampling applications. Students should quantify speedup on identical hardware fairly for comparisons. Pareto frontiers between fidelity and throughput guide method selection rationally. Application-specific error tolerances determine acceptable potential approximations.
+
+
 ## Key ideas
 - Neural, kernel, and graph potentials learn energies and forces from quantum reference data with local environment encodings.
 - Equivariant message-passing architectures capture many-body interactions efficiently respecting rotational symmetries structurally.

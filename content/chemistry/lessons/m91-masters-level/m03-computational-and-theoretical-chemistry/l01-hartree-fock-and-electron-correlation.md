@@ -19,6 +19,9 @@ Students should also examine anharmonic vibrational corrections beyond harmonic 
 Students should also study explicitly correlated F12 methods accelerating basis convergence during methodological reading. Geminal corrections capture electron cusps reducing cardinal number requirements substantially. F12 treatments approach complete-basis correlation energies with double-zeta quality bases efficiently. Students should consider F12 options when basis extrapolation dominates computational budgets. Explicit correlation reshapes practical coupled cluster economics meaningfully.
  Computational budgets are reshaped meaningfully by explicit correlation economics in coupled cluster practice.
 
+Students should also practice composite thermochemistry protocols combining coupled cluster with empirical corrections during benchmark exercises. Gaussian-n theory levels achieve kilojoule accuracy through error cancellation calibrations. Students should distinguish fitted empirical corrections from first-principles predictions honestly. Composite protocols deliver reference thermochemistry for kinetic model building valuably. Error statistics across diverse test sets govern protocol adoption decisions.
+
+
 ## Key ideas
 - Hartree-Fock self-consistent determinants neglect electron correlation systematically through single-configuration variational optimization.
 - Coupled cluster and multireference hierarchies recover correlation energy with diagnostics flagging single-reference breakdowns.

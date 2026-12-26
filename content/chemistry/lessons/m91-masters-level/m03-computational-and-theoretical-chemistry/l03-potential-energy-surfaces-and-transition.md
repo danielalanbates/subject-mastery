@@ -19,6 +19,9 @@ Students should also examine reaction dynamics beyond statistical theories throu
 Students should also explore automated reaction discovery enumerating pathways from graph-based reaction templates during computational mechanism studies. Untold numbers of elementary steps emerge from systematic network generation algorithms. Kinetic simulations prune networks identifying dominant channels versus negligible pathways. Students should validate automatically discovered mechanisms against experimental product distributions. Automation completeness claims require exhaustive search boundary statements honestly.
  Experimental product distributions validate automatically discovered mechanisms honestly when channel completeness is checked.
 
+Students should also characterize bifurcating reaction paths where single saddles lead to multiple products dynamically. Post-transition-state bifurcations violate conventional transition state branching predictions fundamentally. Trajectory calculations reveal valley-ridge inflections steering products through momentum effects. Students should test bifurcation hypotheses through isotope labeling product distributions experimentally. Nonstatistical branching increasingly recognized in supposedly simple reactions.
+
+
 ## Key ideas
 - Stationary point topology on potential surfaces classifies minima and transition states connected by reaction paths.
 - Intrinsic reaction coordinate following confirms saddle connectivity preventing misassigned mechanisms computationally.

@@ -19,6 +19,9 @@ Students should also study DFT-based molecular dynamics sampling finite-temperat
 Students should also apply density functional perturbation theory computing phonons and response properties during materials simulation study. Linear response yields vibrational spectra and dielectric tensors without supercell finite differences. Students should converge response q-point grids alongside ground-state sampling carefully. DFPT lattice dynamics connect electronic structure to thermal transport predictions valuably. Response theory extends DFT beyond static energetics productively.
  Productively beyond static energetics extends DFPT response theory into thermal transport predictions.
 
+Students should also study double-hybrid functionals incorporating perturbative correlation beyond hybrid exchange mixing during functional benchmarking exercises. Fifth-rung methods approach coupled cluster accuracy for main-group thermochemistry at reduced cost. Students should validate double hybrids against barrier and noncovalent benchmarks separately. Spin-component scaling variants refine correlation partitioning empirically. Jacob's ladder climbing continues toward fifth-rung predictive reliability.
+
+
 ## Key ideas
 - Hohenberg-Kohn and Kohn-Sham frameworks derive ground-state properties from densities through approximate exchange-correlation functionals.
 - Jacob's ladder climbs from LDA through meta-GGA and hybrids toward double hybrids balancing accuracy against cost.

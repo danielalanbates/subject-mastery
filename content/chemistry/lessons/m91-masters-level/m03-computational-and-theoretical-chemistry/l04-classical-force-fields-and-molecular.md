@@ -19,6 +19,9 @@ Students should also examine enhanced sampling convergence through round-trip di
 Students should also validate force fields against experimental observables beyond fitted properties during simulation benchmarking exercises. NMR order parameters and scattering profiles test simulated ensembles independently. Students should compare multiple force fields on identical systems before physical conclusions. Force field dependence of conclusions deserves explicit sensitivity reporting routinely. Ensemble reweighting against experimental data improves agreement cautiously.
  Experimental data reweighting improves simulated ensemble agreement cautiously when applied transparently.
 
+Students should also simulate membrane systems with asymmetric lipid compositions during biophysics exercises. Asymmetry maintenance through flippase activity remains far from equilibrium simulation targets. Students should construct bilayers with physiologically faithful leaflet compositions carefully. Membrane protein simulations inherit bilayer asymmetry artifacts otherwise. Asymmetric membrane modeling challenges standard symmetric setup defaults ubiquitously.
+
+
 ## Key ideas
 - Force fields decompose energies into bonded harmonics, torsions, Lennard-Jones, and electrostatic terms parameterized empirically.
 - Biomolecular families balance conformational propensities against solvation with class-specific extensions requiring matched selection.

@@ -20,7 +20,7 @@ Students should also quantify hormone crosstalk through combinatorial treatment 
 
 
 Students should also map hormone transporters distributing signals through tissues during developmental transport study. PIN polarization dynamics orient auxin flow creating concentration patterns. ABCB transporters modulate auxin fluxes alongside PINOID kinase regulation. Students should image transporter localization under hormonal feedback perturbations. Transport architecture determines gradient robustness against fluctuations.
-
+ Gradient robustness against fluctuations is determined by transport architecture in hormonal patterning systems.
 
 ## Key ideas
 - Auxin, cytokinin, gibberellin, abscisic acid, and ethylene networks coordinate growth and stress through antagonistic crosstalk.

@@ -17,7 +17,7 @@ Students should apply the Routh array to a cubic characteristic polynomial with 
 
 
 Students should conclude by sketching root loci for a servo with rate feedback added. They should show how derivative feedback pulls branches leftward and improves damping. Students should mark the gain where the locus crosses the imaginary axis. That crossing predicts the oscillation frequency observed in laboratory hunting. Connecting locus geometry to measured ringing completes the stability story. Seminars should dwell on that connection.
-
+ Seminars should dwell on connecting locus geometry to measured ringing in laboratory servos.
 
 ## Key ideas
 - Second order underdamped critically overdamped step rise peak settling overshoot metrics zeta omega formulas govern.

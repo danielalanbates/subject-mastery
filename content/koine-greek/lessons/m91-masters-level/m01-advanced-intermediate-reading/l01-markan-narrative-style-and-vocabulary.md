@@ -26,6 +26,8 @@ Students should also trace euthus formula distribution Gospel chapters. Clusters
 
 Students should also count euthus chapters distribution Gospel Mark. Formula geography reveals compositional urgency emphases narrative.
 
+Students should also read Mark continuous aloud sitting one. Breathless momentum episodes rapid audible performance enacts.
+
 ## Key ideas
 - Mark euthus immediacy adverbs rapid episode transitions narrative pace urgency.
 - Paratactic kai clause chains Koine simplicity vocabulary frequencies vivid presents.

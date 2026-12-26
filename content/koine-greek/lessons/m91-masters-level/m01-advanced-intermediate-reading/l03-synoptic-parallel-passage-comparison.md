@@ -26,6 +26,8 @@ Students should also connect synoptic problem modern source scholarship. Farrer 
 
 Students should also align pericopae three columns synopsis formats. Parallel layouts expose agreements disagreements wording redactional.
 
+Students should also distinguish source hypotheses harmonizing conflations readings. Evangelist voices distinct redactional respect source criticism.
+
 ## Key ideas
 - Triple tradition Mark Matthew Luke overlaps double tradition Q sayings materials.
 - Markan priority two source hypothesis solutions source problem synoptic hypotheses.

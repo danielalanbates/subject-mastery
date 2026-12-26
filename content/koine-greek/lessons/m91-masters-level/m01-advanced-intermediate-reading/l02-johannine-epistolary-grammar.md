@@ -26,6 +26,8 @@ Students should also connect Johannine epistles Gospel style continuities. Abidi
 
 Students should also drill meneo collocations phrases abiding recurrent exercises. Networks phrase accelerate epistle fluency students Johannine.
 
+Students should also chart hina clauses purpose syntactic roles epistles. Teleological mapping reveals theology Johannine instruction structures.
+
 ## Key ideas
 - First John antitheses dualisms light darkness truth lie love hate pairs theology.
 - Meneo abiding indwelling collocations commands love community conditions vocabulary.

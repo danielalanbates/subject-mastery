@@ -28,6 +28,8 @@ Students should also archive graphs with editions and measures referenced. Citat
 
 Students should also test graphs on naive score readers. Legibility failures reveal convention gaps quickly.
 
+Students should also archive graph drafts with dates. Revision history documents analytical thinking.
+
 ## Key ideas
 - Stem directions upper lower voices beam groupings slurs ties prolongation spans.
 - Filled open noteheads durations values scale degrees harmonic figures labels annotations.

@@ -26,6 +26,8 @@ Students should also document alternative sonata readings generously. Rival grap
 
 Students should also listen whole sonata movements uninterrupted. Global spans become audible through continuity. Sectional study resumes afterward informed.
 
+Students should also cadence map movements before graphing spans. Closures anchor formal segmentation reliably first.
+
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.
 - Development cores sequences liquidations dominant standing preparations recap resolutions.

@@ -28,6 +28,8 @@ Students should also test bass standings scale degree stability. Interrupted mot
 
 Students should also graph rival fundamentals side by side. Comparison exposes decision criteria explicitly.
 
+Students should also memorize masterwork Ursatze comparatively. Repertory patterns train structural intuition.
+
 ## Key ideas
 - Ursatz fundamental structure Urlinie scale degree descent bass arpeggiation tonic dominant.
 - Background middleground foreground layers prolongation reduction stepwise voice leading.

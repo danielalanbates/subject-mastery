@@ -28,6 +28,8 @@ Students should also maintain middleground graphs at multiple levels. Single lev
 
 Students should also sing middlegrounds before foreground work. Linear hearing precedes detail analysis pedagogically.
 
+Students should also mark cover tones colorfully distinct. Visual coding clarifies voice hierarchy instantly.
+
 ## Key ideas
 - Neighbor notes upper lower complete incomplete passing tones stepwise filling.
 - Arpeggiations unfoldings chord spans prolongation tonal stabilization middleground.

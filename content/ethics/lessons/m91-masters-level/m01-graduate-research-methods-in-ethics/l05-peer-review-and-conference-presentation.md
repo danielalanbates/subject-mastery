@@ -26,6 +26,10 @@ Students should also respond to reviewers with gratitude and precision. Adversar
 
 Presenters should also prepare accessible slides carefully. Dense text walls lose audiences quickly. Clear visuals support spoken arguments better.
 
+Students should also keep submission logs with dates and decisions. Career management needs records, not memory. Logs support timely follow ups.
+
+Presenters should also collect audience questions in writing. Written questions reveal persistent misunderstandings clearly. Follow up notes improve later papers.
+
 ## Key ideas
 - Blind double blind peer review referees editors standards revise resubmit decisions processes.
 - Point by point reviewer responses collegial rebuttals revisions manuscripts strengthenings.

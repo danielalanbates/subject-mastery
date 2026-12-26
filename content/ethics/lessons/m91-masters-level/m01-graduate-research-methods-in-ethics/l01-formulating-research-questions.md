@@ -26,6 +26,8 @@ Students should also keep a question journal during reading. Puzzles encountered
 
 Committees should also ask students to defend scope choices about cases, agents, and periods. Justified boundaries prevent sprawling projects.
 
+Students should also test questions against rival framings. Alternative problem statements reveal hidden presuppositions. Comparative framing sharpens research design.
+
 ## Key ideas
 - Descriptive explanatory normative conceptual research question types how why ought investigations.
 - Literature gaps debates tensions overlooked cases positions objections replies maps.

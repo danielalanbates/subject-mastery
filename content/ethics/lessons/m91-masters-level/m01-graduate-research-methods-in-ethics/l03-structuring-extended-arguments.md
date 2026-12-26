@@ -26,6 +26,10 @@ Students should also number claims and dependencies explicitly. Argument diagram
 
 Writers should also conclude chapters with burden summaries. Readers need reminders of what was established. Summaries also expose gaps needing repair.
 
+Students should also allocate pages by burden weight. Major claims need major defenses proportionally. Page budgets expose structural imbalances early.
+
+Editors should also check that conclusions match chapter claims. Drift between promise and delivery confuses readers. Alignment audits belong in revision.
+
 ## Key ideas
 - Central thesis subclaims proof burdens roadmap chapter section architectures dependencies.
 - Steelmanning strongest objections concessions distinctions counterexamples replies strawman avoidance.

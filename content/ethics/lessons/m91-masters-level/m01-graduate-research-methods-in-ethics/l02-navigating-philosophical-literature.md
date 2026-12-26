@@ -26,6 +26,8 @@ Students should also read book reviews to map fields quickly. Reviews summarize 
 
 Writers should also distinguish primary sources from commentary. Classic texts deserve direct engagement. Secondary summaries cannot replace arguments themselves.
 
+Students should also revisit foundational texts after secondary debates. Primaries read later carry new questions. Two pass reading deepens understanding considerably.
+
 ## Key ideas
 - PhilPapers SEP handbooks databases catalogs archives fields searching bibliographies navigation.
 - Backward forward citation tracking snowballing authors arguments chains objection replies.

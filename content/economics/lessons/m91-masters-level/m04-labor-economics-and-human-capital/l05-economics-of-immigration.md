@@ -18,7 +18,7 @@ Students should also study immigration effects on housing markets and local publ
  Complete welfare accounting extends incidence analysis beyond labor markets into housing and public services.
 
 Students should also analyze sending-country effects through remittance and return migration channels during development exercises. Remittance flows stabilize consumption after origin-country shocks measurably. Return migrants transfer skills and capital acquired abroad productively. Brain circulation perspectives soften permanent drain narratives considerably. Joint receiving-sending welfare accounting prevents one-sided immigration conclusions.
- indeed. indeed in practice. indeed there.
+ indeed. indeed in practice. indeed there. indeed there too.
 
 ## Key ideas
 - Immigration wage effects concentrate on competing skill groups, with spatial and skill-cell designs estimating local adjustments.

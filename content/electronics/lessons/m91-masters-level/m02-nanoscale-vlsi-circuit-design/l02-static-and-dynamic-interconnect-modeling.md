@@ -36,6 +36,8 @@ Students should also present signoff briefings in seminar rotation. Spoken margi
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving constraint judgment.
 
+Students should also grade extraction fidelity justification in peer briefings. Graded justification prevents default extraction dependence here.
+
 ## Key ideas
 - Static dynamic interconnect modeling wires chip on integrity signal predicting ringing crosstalk delay governing inductance capacitance resistance.
 - Lumped distributed RC models pi T networks segments wire discretizing parasitics representing accuracy distributed against approximations lumped comparing models suffice when showing.

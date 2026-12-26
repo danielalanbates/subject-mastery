@@ -36,6 +36,8 @@ Students should also present transient briefings in seminar rotation. Spoken tra
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving library judgment.
 
+Students should also grade characterization completeness in peer briefings. Graded completeness prevents model silicon surprises in libraries.
+
 ## Key ideas
 - Advanced CMOS inverter dynamics static curves beyond switching transients analyzing loading capacitive currents channel short governing power delay.
 - NMOS PMOS phases pull up down alternate output slewing operation inverter transitions input stepwise tracing voltages node mechanisms delay grounding.

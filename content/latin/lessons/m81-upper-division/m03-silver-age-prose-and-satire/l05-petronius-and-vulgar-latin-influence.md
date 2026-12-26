@@ -18,7 +18,7 @@ Petronius Arbiter Nero court wit arbiter elegantiarum Tacitus obituary death the
 Pompeian graffiti vulgar evidence students compare Petronius speeches features. Wall inscriptions tavern accounts electoral notices gladiator records spellings grammar colloquial Latin Pompeii destruction date corroborations. Students should collect inscription features syntax phonology compare literary vulgarisms frequencies. Vulgar Latin influence advanced level is epigraphic literary evidence triangulation. Walls speak. Freedmen echo.
 
 Romance language developments vulgar features students trace forward. Demonstratives articles replacements cases pronoun systems verb periphrases futures infinitives analyticity grows. Students should map Petronius features later Latin Romance trajectories comparative method. Vulgar Latin influence advanced level is diachronic sociolinguistics literary registers. Speech evolves. Texts fossilize stages.
- Pompeian walls dated eruption provide fixed points colloquial development students can triangulate.
+ Pompeian walls dated eruption provide fixed points colloquial development students can triangulate. Comparing inscription spellings with Cena speeches lets students test which vulgar features Petronius exaggerates for comic characterization effects.
 
 ## Key ideas
 - Petronius Satyricon prosimetric Menippean fragments picaresque episodes Encolpius narrator survive.

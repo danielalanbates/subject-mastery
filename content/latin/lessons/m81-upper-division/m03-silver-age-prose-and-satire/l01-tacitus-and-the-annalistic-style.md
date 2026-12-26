@@ -18,7 +18,7 @@ Agricola Germania monographs Tacitus students compare minor works styles. Agrico
 Tacitus syntax parsing drills students should practice periodic denseness. Ablative absolutes participial chains subordinate clauses compressed sentences students diagram main verbs compete Tacitean ellipsis omissions. Historical infinitives rapid narrative actions past scenes presents vividness. Students should translate Tacitus passages literal clause maps before elegant English versions judgments preserve. Annalistic style advanced level is syntactic compression interpretation discipline. Parse clauses. Infer omissions. Judge emperors.
 
 Tacitus versus Sallust Livy historiography students compare traditions. Sallust moral crisis brevity archaisms Tacitus inherits republican decline narratives. Livy monumental patriotic expansiveness annalistic abundance contrasts Tacitean compression. Students should situate Tacitus style historiographical choices traditions consciously warps. Annalistic style advanced level is tradition transformative historiography. Sallust bites. Livy monumentalizes. Tacitus cuts.
- Clause mapping drills over weeks build Tacitean parsing speed confidence examinations demand.
+ Clause mapping drills over weeks build Tacitean parsing speed confidence examinations demand. Students keeping style device notebooks across Tacitus readings accumulate pattern recognition that transfers to Sallust and later historians reliably.
 
 ## Key ideas
 - Tacitean brevity antithesis sententiae archaisms compressed moral historiography style forms.

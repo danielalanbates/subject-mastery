@@ -18,7 +18,7 @@ Natural Questions De Beneficiis Seneca works students survey philosophical range
 Seneca letter exercises imitation students practice composing moral letters. Daily incidents observations philosophical treatments exhortations closing Senecan structures students draft adapted topics. Aphorisms collections letters sententiae students anthologize themes virtues fortune time death. Stoic rhetoric advanced level is imitable epistolary exercises philosophical style training. Write letters mentor readers. Collect maxims wisdom.
 
 Seneca tragedies performance reception students survey stage histories. Seneca tragedies recited readings closet dramas influence Renaissance English revenge tragedy Hamlet models. Students should trace Senecan ghosts violence rhetoric early modern drama legacies. Stoic rhetoric advanced level is reception tragedies letters systems influence. Furor bloody. Sententiae echoed stages centuries.
- Imitation exercises letters reveal Senecan sentence rhythms modern readers rarely reproduce unaided.
+ Imitation exercises letters reveal Senecan sentence rhythms modern readers rarely reproduce unaided. Anthologizing sententiae by theme across letters gives students a working vocabulary of Roman moral exhortation usable in composition exercises.
 
 ## Key ideas
 - Senecan letters moral philosophy Stoic doctrines anecdotes principles applications exhortations structures.

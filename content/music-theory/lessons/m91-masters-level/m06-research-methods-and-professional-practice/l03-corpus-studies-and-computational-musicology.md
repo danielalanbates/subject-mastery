@@ -28,6 +28,8 @@ Students should also version corpora releases with changelogs. Users need know e
 
 Students should also validate encodings against recordings aurally. Listening checks symbolic representations independently. Ears audit data effectively.
 
+Students should also share encoding scripts openly repositories wise. Code transparency enables replication attempts. Open methods build trust fieldwide.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

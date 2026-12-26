@@ -28,6 +28,8 @@ Students should also rehearse conference papers timed strictly. Timing disciplin
 
 Students should also target journals fit audiences specifically. Venue choice shapes reception chances significantly. Strategy precedes submission decisions.
 
+Students should also thank reviewers and editors promptly always. Gratitude sustains peer review systems functioning. Courtesy is professional infrastructure.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

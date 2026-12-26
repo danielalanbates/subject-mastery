@@ -28,6 +28,8 @@ Students should also save database alerts for new publications. Current awarenes
 
 Students should also consult librarians before major searches. Reference expertise saves weeks floundering. Collaboration improves retrieval quality.
 
+Students should also export bibliographies before system migrations. Portability preserves decades research investments. Backups prevent catastrophic losses.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

@@ -28,6 +28,8 @@ Students should also observe experienced theory teachers periodically. Peer obse
 
 Students should also pilot assessments before grading stakes high. Trial items reveal ambiguity flaws early. Piloting improves fairness instruments.
 
+Students should also align teaching loads with research expectations realistically. Workload planning prevents burnout professionals. Sustainability belongs career design.
+
 ## Key ideas
 - Curriculum sequencing scaffolding spiraling outcomes learning maps gaps prevention.
 - Backward design Wiggins Grant desired results evidences performances understandings.

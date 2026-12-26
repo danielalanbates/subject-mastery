@@ -28,6 +28,8 @@ Students should also draft abstracts before full manuscripts. Compression clarif
 
 Students should also workshop analytical drafts peer wise regularly. External readers exposes assumed knowledge gaps. Community accelerates revision quality.
 
+Students should also maintain observation journals dated electronic wise. Listening logs accumulate analyzable records. Diaries support future manuscripts.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

@@ -19,6 +19,9 @@ Students should also examine single-cell epigenomics resolving chromatin heterog
 Students should also study chromatin fiber folding beyond nucleosome arrays during advanced structural reading. Forty-nanometer fiber models remain debated against disordered nucleosome organizations in vivo. Cryo-electron tomography now visualizes native chromatin textures at nanometer scales directly. Students should interpret fiber models against in situ imaging evidence cautiously. Higher-order folding constraints complement loop-domain organization functionally.
 
 
+Students should also explore chromatin accessibility dynamics during replication stress and repair during genome maintenance study. Remodelers expose damaged sites facilitating repair factor access transiently. Histone chaperones restore chromatin behind replication forks maintaining epigenetic states. Students should connect accessibility changes to repair pathway choices mechanistically. Genome maintenance integrates chromatin dynamics beyond transcriptional regulation.
+
+
 ## Key ideas
 - Histone modifications tune accessibility through writer, eraser, and reader proteins acting combinatorially on chromatin states.
 - ATP-dependent remodelers position nucleosomes controlling regulatory access assayed genome-wide by accessibility profiling methods.

@@ -19,6 +19,9 @@ Students should also examine gene drives spreading engineered alleles through po
 Students should also quantify editing efficiency through deep sequencing of targeted amplicons during experimental design exercises. Indel spectra predict functional knockout probabilities from repair outcome distributions. Base editing windows constrain targetable nucleotides positionally within protospacers. Students should report editing purity distinguishing desired alleles from byproducts explicitly. Amplicon sequencing alone misses large deletions and rearrangements importantly.
 
 
+Students should also validate edited organisms phenotypically beyond genotype confirmation during functional characterization exercises. Off-target and on-target collateral effects including large deletions escape amplicon assays. Long-read sequencing surveys structural outcomes at edited loci comprehensively. Students should phenotype edited lines against predicted loss-of-function expectations. Genotype-phenotype mismatches reveal hidden editing consequences importantly.
+
+
 ## Key ideas
 - Cas9 breaks guided by RNAs repaired through end joining or templated homology enabling knockouts and precise edits.
 - Base and prime editors achieve single-nucleotide and small replacements without double-strand break dependence.

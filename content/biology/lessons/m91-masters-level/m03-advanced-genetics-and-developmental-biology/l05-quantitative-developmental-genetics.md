@@ -19,6 +19,9 @@ Students should also examine maternal effects and genomic imprinting in quantita
 Students should also model developmental trajectories as multivariate functions through growth curve genetics during advanced analysis. Random regression models estimate genetic correlations across ages for size traits. Selection on early growth shapes adult morphology through correlated responses. Students should analyze ontogenetic allometry genetically rather than endpoint traits alone. Trajectory genetics reveals timing variation invisible to static measurements.
 
 
+Students should also estimate genetic correlations among developmental traits through multivariate models during breeding analysis. Pleiotropy and linkage generate correlated responses constraining independent trait evolution. Students should predict selection responses using genetic covariance matrices explicitly. Developmental constraints on evolvability emerge from covariance structure analyses. Multivariate quantification prevents single-trait selection optimism.
+
+
 ## Key ideas
 - Quantitative trait mapping associates genetic variation with developmental phenotypes across crosses and natural populations.
 - Canalization buffers development against perturbation while cryptic variation accumulates beneath robust phenotypes.

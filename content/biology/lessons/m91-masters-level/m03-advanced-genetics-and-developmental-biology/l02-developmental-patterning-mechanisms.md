@@ -19,6 +19,9 @@ Students should also examine regeneration patterning restoring positional inform
 Students should also analyze positional information precision through measurement of morphogen readout variability during quantitative study. Embryonic systems achieve boundary precision near single-cell resolution remarkably. Noise averaging through network integration and time averaging improves positional estimates. Students should model readout error budgets against observed boundary sharpness. Precision mechanisms reveal design principles robust patterning exploits.
 
 
+Students should also compare gradient systems across phyla for conserved and convergent patterning logics during evolutionary study. BMP and Wnt gradients recur across bilaterians with rewired downstream responses. Hox deployment conservation accompanies extensive cis-regulatory turnover evolutionarily. Students should distinguish conserved signals from divergent network implementations comparatively. Deep homology mixes with developmental systems drift pervasively.
+
+
 ## Key ideas
 - Morphogen gradients encode positional information interpreted through threshold transcriptional responses across embryonic fields.
 - Gene regulatory networks sharpen boundaries combinatorially through cross-repression, cascades, and Hox colinear specification.

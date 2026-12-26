@@ -16,7 +16,10 @@ Students should also study stem cell aging and rejuvenation through reprogrammin
 
 Students should also examine synthetic embryo models assembled from stem cells recapitulating postimplantation development during frontier research study. Blastoids and gastruloids model implantation and gastrulation events experimentally tractable. Ethical boundaries around integrated stem cell embryo models intensify governance debates. Students should distinguish model utility from embryo equivalence claims carefully. oversight frameworks evolve alongside technical capabilities rapidly.
 
-Students should also evaluate pluripotency quality through genomic imprinting and karyotype stability during cell line characterization exercises. Culture adaptation selects recurrent chromosomal abnormalities in human pluripotent lines measurably. Karyotyping and array comparatorscreening monitor genomic integrity routinely. Students should authenticate lines before differentiation experiments begin. Genomic drift confounds disease modeling conclusions silently.
+Students should also evaluate pluripotency quality through genomic imprinting and karyotype stability during cell line characterization exercises. Culture adaptation selects recurrent chromosomal abnormalities in human pluripotent lines measurably. Karyotyping and array comparative screening monitor genomic integrity routinely. Students should authenticate lines before differentiation experiments begin. Genomic drift confounds disease modeling conclusions silently.
+
+
+Students should also design differentiation protocols minimizing batch variability through defined media during bioprocess exercises. Undefined serum components undermine reproducibility across laboratories substantially. Chemically defined formulations improve protocol transferability and regulatory readiness. Students should benchmark differentiation efficiency against primary tissue references. Defined conditions enable mechanistic signaling dissection cleanly.
 
 
 ## Key ideas

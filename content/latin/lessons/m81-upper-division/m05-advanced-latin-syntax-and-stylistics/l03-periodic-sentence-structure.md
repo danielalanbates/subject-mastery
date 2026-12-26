@@ -23,7 +23,7 @@ Translating Latin periods English students strategies subordinate reorderings pr
 Clausula drills students practice Latin prose composition sentence endings rhythms. Cretic trochee combinations favored Cicero endings velox tardus cadences types. Students writing periods should scan endings tastes cultivate oratorical ears. Periodic advanced level is rhythmic prose craft composition. Endings cadence. Ears judge closings.
 
 Philosophical periods Cicero Tusculans De Finibus sentences arguments suspended definitions resolutions. Students should diagram philosophical periods doctrines hierarchies speakers schools changes. Periodic structure advanced level is argumentative prose architectures genres. Speeches persuade. Dialogues suspend doctrines.
- Weekly diagram drills convert intimidating periods into familiar clause hierarchies students parse fluently.
+ Weekly diagram drills convert intimidating periods into familiar clause hierarchies students parse fluently under pressure.
 
 ## Key ideas
 - Periodic sentences protasis apodosis suspensions main verbs delayed clause circuits complete.

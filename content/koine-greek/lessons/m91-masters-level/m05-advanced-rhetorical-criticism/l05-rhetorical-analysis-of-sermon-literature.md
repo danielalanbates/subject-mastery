@@ -24,6 +24,8 @@ Students should also study Gregory Nazianzen theological orations festival sermo
 
 Students should also connect patristic homilies modern expository preaching traditions. Verse by verse exposition inherits Chrysostom methods preaching. Homiletic pedagogy teaches patristic sermon analysis students. Ancient preaching forms contemporary pulpits shape.
 
+Students should also outline Chrysostom homilies pericopes sequential verse structures exposition. Preaching architectures lectionary contexts sermons homiletical reveal outlines.
+
 ## Key ideas
 - Chrysostom John homilies Gregory Nazianzen orations Basil Caesarea Nyssa catechetical sermons Greek.
 - Expository verse by verse homily commentary forms late antique preaching sequential exposition.

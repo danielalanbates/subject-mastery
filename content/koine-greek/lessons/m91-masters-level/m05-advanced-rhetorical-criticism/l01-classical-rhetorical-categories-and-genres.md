@@ -24,6 +24,8 @@ Students should also study epideictic rhetoric funeral orations praise blame. Pe
 
 Students should also connect rhetorical genres modern speech classifications. Political speeches deliberative judicial courtroom addresses persist. Occasions genres repeat cultures rhetorically. Aristotle taxonomy remains usable analytically.
 
+Students should also classify Romans passages genera dicendi styles levels three. Decorum matches occasions genres speakers elocution choices.
+
 ## Key ideas
 - Aristotle deliberative judicial epideictic three genres speeches rhetorical categories classical taxonomy.
 - Technai rhetorical handbooks Aristotle Cicero Quintilian institutions oratorical training systems paideia.

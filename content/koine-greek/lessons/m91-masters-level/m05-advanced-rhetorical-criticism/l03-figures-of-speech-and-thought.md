@@ -24,6 +24,8 @@ Students should also study rhetorical questions erotema Pauline argumentation. Q
 
 Students should also connect figures modern stylistics literary analysis. Stylistic devices persist prose poetry contemporary. Ancient catalogues inform modern textual analysis. Rhetoric legacy continues literary studies.
 
+Students should also spot anaphora polysyndeton repetitions biblical texts exercises drill. Schemes rhetorical become visible patterns textual practice.
+
 ## Key ideas
 - Bullinger Figures of Speech Used in the Bible catalogues schemes tropes biblical rhetoric.
 - Anaphora polysyndeton asyndeton repetition schemes rhetorical patterns Mark Paul texts.

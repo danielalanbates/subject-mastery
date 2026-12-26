@@ -24,6 +24,8 @@ Students should also study peroration epilogue emotional recapitulations epistle
 
 Students should also connect enthymemes modern informal logic arguments. Rhetorical syllogisms persist argumentation everyday reasoning. Premise suppression remains persuasive strategy discourse. Aristotle insights endure logic informal.
 
+Students should also reconstruct enthymemes premises suppressed Pauline arguments passages. Missing premises audiences supply culturally assumptions epistolary reveal.
+
 ## Key ideas
 - Dispositio exordium narratio propositio confirmatio peroratio speech parts arrangement classical.
 - Enthymeme rhetorical syllogism suppressed premises audiences supply culturally missing premises Paul.

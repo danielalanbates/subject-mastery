@@ -13,6 +13,9 @@ For practice derive SDOF equations compute naturals dampings classifications log
 Students should measure damping from a free-decay trace in the laboratory session. They record successive peak amplitudes on an oscilloscope or accelerometer trace. Plotting log amplitude against cycle number gives a straight line whose slope is the logarithmic decrement. Students should convert that slope to damping ratio and quality factor. They should also check whether decrements stay constant across amplitudes. Amplitude-dependent decrements betray Coulomb friction rather than viscous damping.
 
 
+Students should distinguish viscous, Coulomb, and structural damping by their decay envelopes in analysis. Viscous damping gives exponential amplitude decay with constant logarithmic decrement. Coulomb friction gives linear amplitude decay because energy loss per cycle grows with amplitude. Structural or hysteretic damping gives frequency-dependent but amplitude-independent loss. Students should fit each model to measured decay data and compare residuals. Model selection from envelope shape is a basic experimental skill.
+
+
 ## Key ideas
 - SDOF mass spring damper Newton equations stiffness damping forces harmonic exponential solutions derive.
 - Natural frequencies square roots stiffness masses damped frequencies damping diminished critical ratios zeta classify.

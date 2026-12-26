@@ -13,6 +13,9 @@ For practice compute precession nutation rates Campbell diagrams critical speeds
 Students should sketch a Campbell diagram for a simple Jeffcott rotor during seminar work. They plot forward and backward whirl natural frequencies against running speed. Intersections with the synchronous line mark critical speeds where unbalance resonates. Gyroscopic effects split forward and backward branches as speed rises. Students should mark the operating speed relative to the first critical. That single diagram explains most textbook rotor vibration cases.
 
 
+Students should diagnose subsynchronous vibration in a turbine case history during seminar discussion. Oil whirl appears near forty-two to forty-eight percent of running speed with a characteristic orbit. Oil whip locks onto a bearing natural frequency and grows violently. Students should distinguish those signatures from unbalance at running speed. Bearing clearance, oil viscosity, and preload all influence the stability margin. Correct diagnosis determines whether the remedy is alignment, clearance change, or bearing redesign.
+
+
 ## Key ideas
 - Angular momentum Euler equations inertia tensors torque free precessions nutations rigid bodies motions derive.
 - Gyroscopic couples spin precession moments axes changes torques gyroscopes tops vehicles rotors experience.

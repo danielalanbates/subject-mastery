@@ -13,6 +13,9 @@ For practice design passive mounts absorber tunings active semiactive controls i
 Students should select passive mounts for a sensitive optical bench in a design exercise. They compute static deflection from payload weight and required natural frequency. Natural frequency near two hertz typically demands roughly six millimetres of static sag. Students should check rocking modes and lateral stability under the actual centre of mass. They should also specify transmissibility at the dominant forcing frequency from nearby pumps. Mount selection is a coupled static-dynamic decision, not a catalogue guess.
 
 
+Students should design a tuned absorber for a machine frame resonance in a worked exercise. They choose absorber mass ratio, tune its stiffness to the excitation frequency, and estimate residual amplitude. Den Hartog tuning equalizes the two split peaks bordering the antiresonance. Students should then check sensitivity when excitation frequency drifts with temperature. Detuning by a few percent can destroy absorber effectiveness. Robustness checks therefore belong beside every absorber calculation.
+
+
 ## Key ideas
 - Passive isolators springs elastomeric air mounts stiffness static deflections natural frequencies transmissibilities frequency ratios above root two isolate.
 - Tuned dynamic absorbers secondary antiresonances Den Hartog mass ratios notch tuning primary resonances split designs.

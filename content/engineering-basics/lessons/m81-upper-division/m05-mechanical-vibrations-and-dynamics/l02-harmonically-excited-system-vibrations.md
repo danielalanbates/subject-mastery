@@ -13,6 +13,9 @@ For practice compute harmonic amplitudes phases resonance magnifications rotatin
 Students should compute the magnification factor curve for damping ratios from zero to zero point three in a spreadsheet exercise. They should mark the resonance peak and the ninety-degree phase crossing explicitly. The exercise shows that undamped resonance is infinite only as an idealization. Real machines always carry some damping, yet even small damping leaves large peaks. Students should read peak height and bandwidth together rather than peak height alone. Half-power bandwidth quantifies how sharply resonance punishes nearby operating speeds.
 
 
+Students should analyze rotating unbalance response across a critical speed in a laboratory exercise. Below the first critical, the rotor follows the unbalance force in phase. Near critical speed, amplitude peaks and phase lags approach ninety degrees. Above critical speed, the rotor self-centres and phase approaches one hundred eighty degrees. Students should record amplitude and phase during slow run-up and coast-down. The phase flip is the clearest experimental signature of resonance passage.
+
+
 ## Key ideas
 - Harmonic forcing sinusoidal steady particular amplitude phase frequency ratio damping magnification response functions derive.
 - Resonance natural frequency ratios unity undamped denominators vanish stiffness inertia cancellations damping peaks limit.

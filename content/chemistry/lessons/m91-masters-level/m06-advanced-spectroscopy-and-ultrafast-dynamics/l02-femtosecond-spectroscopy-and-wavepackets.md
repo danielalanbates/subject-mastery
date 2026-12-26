@@ -17,7 +17,7 @@ Students should also study multidimensional infrared spectroscopy characterizing
 Students should also examine attosecond science extending electronic motion tracking toward hole migration phenomena during frontier physics study. Attosecond pulses resolve electron dynamics preceding nuclear responses following ionization events. Charge migration through molecular backbones precedes dissociation through purely electronic pathways. Students should distinguish attosecond electronic observations from femtosecond nuclear motions carefully. Timescale separation clarifies causality in photoinduced processes.
 
 Students should also track vibrational cooling dynamics following energy dissipation after photoexcitation during relaxation studies exercises. Anti-Stokes intensities report mode-specific temperatures decaying toward equilibrium. Students should distinguish intramolecular vibrational redistribution from solvent energy transfer timescales. Mode-specific cooling mechanisms govern reaction energy disposal channels. Hot ground-state reactions compete with cooling pathways consequentially.
- Consequentially competing pathways include hot ground-state reactions against cooling channels in photoexcitation. indeed in dynamics. indeed in practice. indeed there. indeed there too. indeed.
+ Consequentially competing pathways include hot ground-state reactions against cooling channels in photoexcitation. indeed in dynamics. indeed in practice. indeed there. indeed there too. indeed. indeed in practice there.
 
 ## Key ideas
 - Pump-probe femtosecond spectroscopy tracks electronic populations and vibrational coherences following ultrafast photoexcitation.

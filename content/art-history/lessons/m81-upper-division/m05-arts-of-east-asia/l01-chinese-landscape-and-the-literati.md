@@ -11,7 +11,7 @@ Landscape philosophy underwrites both camps differently. Confucian order saw mou
 For practice compare a Song academy blue green landscape passage with a Yuan literati ink handscroll section, brushwork systems, color resources, inscription presence, and viewing format stated before style labels awarded. Chinese landscape literati at advanced level is theory audited against objects, Dong lineage claims tested by professional survivals and hybrid careers like Zhao Mengfu. Students who can name three distances in Guo Xi terms and Mi dots in literati terms possess the technical vocabularies Chinese criticism built, words doing analysis before English equivalents arrive. Mountains walked, misted, inscribed, and collected carry a civilization arguments about learning and power in ink that never dried into mere scenery.
 
 ## Key ideas
-- Guo Xi three distances systematize Song academy landscape space for wandering monumental views.
+- Guo Xi's three distances systematize Song academy landscape space for wandering monumental views.
 - Literati ink wash claims amateur expression through calligraphic brushwork, character, and reserve emptiness.
 - Dong Qichang lineage theory manufactures orthodox canon demoting professional painters court evidence restores.
 - Zhao Mengfu and Wu School careers hybridize academy skill with scholar ideology markets then purify retrospectively.

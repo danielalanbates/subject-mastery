@@ -1,1422 +1,1686 @@
 {
-  "lessons": {
-    "art-history/m01-visual-analysis-and-foundations/l01-formal-elements-of-art": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 850
-    },
-    "art-history/m01-visual-analysis-and-foundations/l02-principles-of-composition-and-design": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 13,
-      "words": 720
-    },
-    "art-history/m01-visual-analysis-and-foundations/l03-understanding-medium-and-technique": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 40,
-      "words": 759
-    },
-    "art-history/m01-visual-analysis-and-foundations/l04-decoding-iconography-and-symbolism": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 13,
-      "words": 791
-    },
-    "art-history/m01-visual-analysis-and-foundations/l05-historical-and-social-context": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 13,
-      "words": 739
-    },
-    "art-history/m02-prehistoric-art-and-origins/l01-first-images-in-caves": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 53,
-      "words": 853
-    },
-    "art-history/m02-prehistoric-art-and-origins/l02-portable-sculpture-and-fertility-figures": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 55,
-      "words": 900
-    },
-    "art-history/m02-prehistoric-art-and-origins/l03-megalithic-architecture-and-stonehenge": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 80,
-      "words": 740
-    },
-    "art-history/m02-prehistoric-art-and-origins/l04-interpreting-the-archaeological-record": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash",
-        "gemini:gemini-3.5-flash-lite",
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 56,
-      "words": 820
-    },
-    "art-history/m03-ancient-egypt-and-mesopotamia/l01-ziggurats-and-mesopotamian-power": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 92,
-      "words": 799
-    },
-    "art-history/m03-ancient-egypt-and-mesopotamia/l02-eternal-egyptian-canon": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 40,
-      "words": 907
-    },
-    "art-history/m03-ancient-egypt-and-mesopotamia/l03-pyramids-and-mortuary-architecture": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 71,
-      "words": 805
-    },
-    "art-history/m03-ancient-egypt-and-mesopotamia/l04-sculpture-of-the-old-kingdom": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 97,
-      "words": 861
-    },
-    "art-history/m03-ancient-egypt-and-mesopotamia/l05-new-kingdom-innovation-and-amarna": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 65,
-      "words": 839
-    },
-    "art-history/m04-greek-art-and-idealism/l01-geometric-and-archaic-foundations": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 122,
-      "words": 814
-    },
-    "art-history/m04-greek-art-and-idealism/l02-classical-revolution-in-sculpture": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 77,
-      "words": 884
-    },
-    "art-history/m04-greek-art-and-idealism/l03-parthenon-and-architectural-orders": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 714,
-      "words": 748
-    },
-    "art-history/m04-greek-art-and-idealism/l04-high-classical-proportion": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 88,
-      "words": 845
-    },
-    "art-history/m04-greek-art-and-idealism/l05-hellenistic-emotion-and-drama": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 70,
-      "words": 909
-    },
-    "art-history/m05-roman-art-and-engineering/l01-roman-portraiture-and-verism": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 813
-    },
-    "art-history/m05-roman-art-and-engineering/l02-engineering-the-roman-arch": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 377,
-      "words": 943
-    },
-    "art-history/m05-roman-art-and-engineering/l03-pantheon-and-the-dome": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 752
-    },
-    "art-history/m05-roman-art-and-engineering/l04-narrative-relief-and-propaganda": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 853
-    },
-    "art-history/m05-roman-art-and-engineering/l05-domestic-life-and-pompeian-murals": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 852
-    },
-    "art-history/m06-byzantine-and-medieval-art/l01-early-christian-symbolism": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 8,
-        "date": "2026-12-14",
-        "proposed": 8,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 105,
-      "words": 838
-    },
-    "art-history/m06-byzantine-and-medieval-art/l02-byzantine-icons-and-mosaics": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 118,
-      "words": 892
-    },
-    "art-history/m06-byzantine-and-medieval-art/l03-romanesque-pilgrimage-and-portals": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 8,
-        "date": "2026-12-14",
-        "proposed": 8,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 111,
-      "words": 926
-    },
-    "art-history/m06-byzantine-and-medieval-art/l04-gothic-cathedrals-and-light": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 66,
-      "words": 750
-    },
-    "art-history/m06-byzantine-and-medieval-art/l05-art-of-manuscript-illumination": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 239,
-      "words": 838
-    },
-    "art-history/m07-renaissance-revolution/l01-giotto-and-the-dawn-of-naturalism": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 65,
-      "words": 921
-    },
-    "art-history/m07-renaissance-revolution/l02-brunelleschi-and-linear-perspective": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 91,
-      "words": 867
-    },
-    "art-history/m07-renaissance-revolution/l03-leonardo-and-the-mystery-of-sfumato": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 7,
-        "date": "2026-12-14",
-        "proposed": 7,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 78,
-      "words": 862
-    },
-    "art-history/m07-renaissance-revolution/l04-michelangelo-and-the-heroic-body": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 32,
-      "words": 823
-    },
-    "art-history/m07-renaissance-revolution/l05-raphael-and-high-renaissance-harmony": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 72,
-      "words": 854
-    },
-    "art-history/m07-renaissance-revolution/l06-venetian-color-and-titian": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 0,
-        "date": "2026-12-14",
-        "proposed": 0,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 111,
-      "words": 883
-    },
-    "art-history/m08-baroque-and-dutch-painting/l01-caravaggio-and-the-shadow": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 809
-    },
-    "art-history/m08-baroque-and-dutch-painting/l02-bernini-and-baroque-spectacle": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 843
-    },
-    "art-history/m08-baroque-and-dutch-painting/l03-vel-zquez-and-the-spanish-court": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 869
-    },
-    "art-history/m08-baroque-and-dutch-painting/l04-rembrandt-and-the-inner-life": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 1,
-        "date": "2026-12-14",
-        "proposed": 1,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 10,
-      "words": 866
-    },
-    "art-history/m08-baroque-and-dutch-painting/l05-vermeer-and-the-quiet-interior": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 21,
-      "words": 853
-    },
-    "art-history/m09-long-nineteenth-century/l01-neoclassicism-and-the-enlightenment": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 12,
-      "words": 992
-    },
-    "art-history/m09-long-nineteenth-century/l02-romanticism-and-the-sublime": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 89,
-      "words": 824
-    },
-    "art-history/m09-long-nineteenth-century/l03-rise-of-realism": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 68,
-      "words": 843
-    },
-    "art-history/m09-long-nineteenth-century/l04-photography-and-the-new-image": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 122,
-      "words": 849
-    },
-    "art-history/m10-impressionism-and-post-impressionism/l01-monet-and-the-fleeting-moment": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 80,
-      "words": 840
-    },
-    "art-history/m10-impressionism-and-post-impressionism/l02-degas-and-the-modern-gaze": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 78,
-      "words": 818
-    },
-    "art-history/m10-impressionism-and-post-impressionism/l03-seurat-and-optical-mixing": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 181,
-      "words": 792
-    },
-    "art-history/m10-impressionism-and-post-impressionism/l04-van-gogh-and-expressive-color": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 75,
-      "words": 724
-    },
-    "art-history/m10-impressionism-and-post-impressionism/l05-c-zanne-and-modern-structure": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 186,
-      "words": 737
-    },
-    "art-history/m11-modern-and-contemporary-art/l01-picasso-and-the-cubist-fragment": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 83,
-      "words": 825
-    },
-    "art-history/m11-modern-and-contemporary-art/l02-kandinsky-and-pure-abstraction": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 5,
-        "date": "2026-12-14",
-        "proposed": 5,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 132,
-      "words": 931
-    },
-    "art-history/m11-modern-and-contemporary-art/l03-duchamp-and-the-readymade": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 77,
-      "words": 744
-    },
-    "art-history/m11-modern-and-contemporary-art/l04-abstract-expressionism-and-action": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 98,
-      "words": 819
-    },
-    "art-history/m11-modern-and-contemporary-art/l05-pop-art-and-consumer-culture": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 186,
-      "words": 759
-    },
-    "art-history/m11-modern-and-contemporary-art/l06-postmodernism-and-global-pluralism": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 3,
-        "date": "2026-12-14",
-        "proposed": 3,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 69,
-      "words": 915
-    },
-    "art-history/m12-capstone-art-and-society/l01-evolving-definition-of-art": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 78,
-      "words": 778
-    },
-    "art-history/m12-capstone-art-and-society/l02-art-as-a-tool-for-power": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 6,
-        "date": "2026-12-14",
-        "proposed": 6,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 58,
-      "words": 955
-    },
-    "art-history/m12-capstone-art-and-society/l03-museum-and-the-canon": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 2,
-        "date": "2026-12-14",
-        "proposed": 2,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 39,
-      "words": 838
-    },
-    "art-history/m12-capstone-art-and-society/l04-art-in-the-digital-age": {
-      "date": "2026-12-14",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "applied": 4,
-        "date": "2026-12-14",
-        "proposed": 4,
-        "reviewer": "claude sub-agent",
-        "verifier": "sample read by the orchestrator"
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 56,
-      "words": 825
-    },
-    "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l01-vasari-and-the-biographical-model": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 786
-    },
-    "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l02-winckelmann-and-the-birth-of-archaeology": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 781
-    },
-    "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l03-formalism-and-the-vienna-school": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 811
-    },
-    "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l04-iconology-and-the-warburg-institute": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 763
-    },
-    "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l05-social-history-and-marxist-approaches": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 828
-    },
-    "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l01-oil-painting-and-netherlandish-detail": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 820
-    },
-    "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l02-d-rer-and-the-printmaking-revolution": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 767
-    },
-    "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l03-isenheim-altarpiece-and-mysticism": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 814
-    },
-    "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l04-mannerism-and-the-artificial-style": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 791
-    },
-    "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l05-school-of-fontainebleau": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 804
-    },
-    "art-history/m81-upper-division/m03-enlightenment-and-rococo/l01-watteau-and-the-f-te-galante": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 711
-    },
-    "art-history/m81-upper-division/m03-enlightenment-and-rococo/l02-fragonard-and-the-libertine-spirit": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 804
-    },
-    "art-history/m81-upper-division/m03-enlightenment-and-rococo/l03-chardin-and-the-bourgeois-still-life": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 726
-    },
-    "art-history/m81-upper-division/m03-enlightenment-and-rococo/l04-grand-tour-and-veduta-painting": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 764
-    },
-    "art-history/m81-upper-division/m03-enlightenment-and-rococo/l05-david-and-the-revolutionary-aesthetic": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 748
-    },
-    "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l01-calligraphy-and-the-sacred-word": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 792
-    },
-    "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l02-great-mosque-of-c-rdoba": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 839
-    },
-    "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l03-persian-miniature-and-narrative-poetry": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 827
-    },
-    "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l04-taj-mahal-and-mughal-splendor": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 871
-    },
-    "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l05-geometric-pattern-and-infinite-design": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 849
-    },
-    "art-history/m81-upper-division/m05-arts-of-east-asia/l01-chinese-landscape-and-the-literati": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 745
-    },
-    "art-history/m81-upper-division/m05-arts-of-east-asia/l02-buddhist-sculpture-of-the-tang-dynasty": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 800
-    },
-    "art-history/m81-upper-division/m05-arts-of-east-asia/l03-zen-aesthetics-and-japanese-ink": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 842
-    },
-    "art-history/m81-upper-division/m05-arts-of-east-asia/l04-ukiyo-e-and-the-floating-world": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 838
-    },
-    "art-history/m81-upper-division/m05-arts-of-east-asia/l05-forbidden-city-and-imperial-power": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 887
-    },
-    "art-history/m81-upper-division/m06-critical-theory-in-art-history/l01-psychoanalysis-and-the-artists-subconscious": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 909
-    },
-    "art-history/m81-upper-division/m06-critical-theory-in-art-history/l02-feminist-interventions-in-the-canon": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 859
-    },
-    "art-history/m81-upper-division/m06-critical-theory-in-art-history/l03-post-colonialism-and-the-other": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 824
-    },
-    "art-history/m81-upper-division/m06-critical-theory-in-art-history/l04-semiotics-and-the-language-of-signs": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 815
-    },
-    "art-history/m81-upper-division/m06-critical-theory-in-art-history/l05-phenomenology-and-the-viewers-experience": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 834
-    }
-  },
-  "outline": {
-    "date": "2026-12-10",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3-flash-preview",
-    "raw": "outline-raw-art-history-20261210-074909.json"
-  },
-  "outline_advanced": {
+ "lessons": {
+  "art-history/m01-visual-analysis-and-foundations/l01-formal-elements-of-art": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 2,
     "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3-flash-preview"
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 850
   },
-  "outline_masters": {
+  "art-history/m01-visual-analysis-and-foundations/l02-principles-of-composition-and-design": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 1,
     "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 13,
+   "words": 720
+  },
+  "art-history/m01-visual-analysis-and-foundations/l03-understanding-medium-and-technique": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 40,
+   "words": 759
+  },
+  "art-history/m01-visual-analysis-and-foundations/l04-decoding-iconography-and-symbolism": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 13,
+   "words": 791
+  },
+  "art-history/m01-visual-analysis-and-foundations/l05-historical-and-social-context": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 13,
+   "words": 739
+  },
+  "art-history/m02-prehistoric-art-and-origins/l01-first-images-in-caves": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 53,
+   "words": 853
+  },
+  "art-history/m02-prehistoric-art-and-origins/l02-portable-sculpture-and-fertility-figures": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 55,
+   "words": 900
+  },
+  "art-history/m02-prehistoric-art-and-origins/l03-megalithic-architecture-and-stonehenge": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 80,
+   "words": 740
+  },
+  "art-history/m02-prehistoric-art-and-origins/l04-interpreting-the-archaeological-record": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash",
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 56,
+   "words": 820
+  },
+  "art-history/m03-ancient-egypt-and-mesopotamia/l01-ziggurats-and-mesopotamian-power": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 92,
+   "words": 799
+  },
+  "art-history/m03-ancient-egypt-and-mesopotamia/l02-eternal-egyptian-canon": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 40,
+   "words": 907
+  },
+  "art-history/m03-ancient-egypt-and-mesopotamia/l03-pyramids-and-mortuary-architecture": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 71,
+   "words": 805
+  },
+  "art-history/m03-ancient-egypt-and-mesopotamia/l04-sculpture-of-the-old-kingdom": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 97,
+   "words": 861
+  },
+  "art-history/m03-ancient-egypt-and-mesopotamia/l05-new-kingdom-innovation-and-amarna": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 65,
+   "words": 839
+  },
+  "art-history/m04-greek-art-and-idealism/l01-geometric-and-archaic-foundations": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 122,
+   "words": 814
+  },
+  "art-history/m04-greek-art-and-idealism/l02-classical-revolution-in-sculpture": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 77,
+   "words": 884
+  },
+  "art-history/m04-greek-art-and-idealism/l03-parthenon-and-architectural-orders": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 714,
+   "words": 748
+  },
+  "art-history/m04-greek-art-and-idealism/l04-high-classical-proportion": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 88,
+   "words": 845
+  },
+  "art-history/m04-greek-art-and-idealism/l05-hellenistic-emotion-and-drama": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 70,
+   "words": 909
+  },
+  "art-history/m05-roman-art-and-engineering/l01-roman-portraiture-and-verism": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 813
+  },
+  "art-history/m05-roman-art-and-engineering/l02-engineering-the-roman-arch": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 377,
+   "words": 943
+  },
+  "art-history/m05-roman-art-and-engineering/l03-pantheon-and-the-dome": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 752
+  },
+  "art-history/m05-roman-art-and-engineering/l04-narrative-relief-and-propaganda": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 853
+  },
+  "art-history/m05-roman-art-and-engineering/l05-domestic-life-and-pompeian-murals": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 852
+  },
+  "art-history/m06-byzantine-and-medieval-art/l01-early-christian-symbolism": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 8,
+    "date": "2026-12-14",
+    "proposed": 8,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 105,
+   "words": 838
+  },
+  "art-history/m06-byzantine-and-medieval-art/l02-byzantine-icons-and-mosaics": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 118,
+   "words": 892
+  },
+  "art-history/m06-byzantine-and-medieval-art/l03-romanesque-pilgrimage-and-portals": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 8,
+    "date": "2026-12-14",
+    "proposed": 8,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 111,
+   "words": 926
+  },
+  "art-history/m06-byzantine-and-medieval-art/l04-gothic-cathedrals-and-light": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 66,
+   "words": 750
+  },
+  "art-history/m06-byzantine-and-medieval-art/l05-art-of-manuscript-illumination": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 239,
+   "words": 838
+  },
+  "art-history/m07-renaissance-revolution/l01-giotto-and-the-dawn-of-naturalism": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 65,
+   "words": 921
+  },
+  "art-history/m07-renaissance-revolution/l02-brunelleschi-and-linear-perspective": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 91,
+   "words": 867
+  },
+  "art-history/m07-renaissance-revolution/l03-leonardo-and-the-mystery-of-sfumato": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 7,
+    "date": "2026-12-14",
+    "proposed": 7,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 78,
+   "words": 862
+  },
+  "art-history/m07-renaissance-revolution/l04-michelangelo-and-the-heroic-body": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 32,
+   "words": 823
+  },
+  "art-history/m07-renaissance-revolution/l05-raphael-and-high-renaissance-harmony": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 72,
+   "words": 854
+  },
+  "art-history/m07-renaissance-revolution/l06-venetian-color-and-titian": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 0,
+    "date": "2026-12-14",
+    "proposed": 0,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 111,
+   "words": 883
+  },
+  "art-history/m08-baroque-and-dutch-painting/l01-caravaggio-and-the-shadow": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 809
+  },
+  "art-history/m08-baroque-and-dutch-painting/l02-bernini-and-baroque-spectacle": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 843
+  },
+  "art-history/m08-baroque-and-dutch-painting/l03-vel-zquez-and-the-spanish-court": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 869
+  },
+  "art-history/m08-baroque-and-dutch-painting/l04-rembrandt-and-the-inner-life": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 1,
+    "date": "2026-12-14",
+    "proposed": 1,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 10,
+   "words": 866
+  },
+  "art-history/m08-baroque-and-dutch-painting/l05-vermeer-and-the-quiet-interior": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 21,
+   "words": 853
+  },
+  "art-history/m09-long-nineteenth-century/l01-neoclassicism-and-the-enlightenment": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 12,
+   "words": 992
+  },
+  "art-history/m09-long-nineteenth-century/l02-romanticism-and-the-sublime": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 89,
+   "words": 824
+  },
+  "art-history/m09-long-nineteenth-century/l03-rise-of-realism": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 68,
+   "words": 843
+  },
+  "art-history/m09-long-nineteenth-century/l04-photography-and-the-new-image": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 122,
+   "words": 849
+  },
+  "art-history/m10-impressionism-and-post-impressionism/l01-monet-and-the-fleeting-moment": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 80,
+   "words": 840
+  },
+  "art-history/m10-impressionism-and-post-impressionism/l02-degas-and-the-modern-gaze": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 78,
+   "words": 818
+  },
+  "art-history/m10-impressionism-and-post-impressionism/l03-seurat-and-optical-mixing": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 181,
+   "words": 792
+  },
+  "art-history/m10-impressionism-and-post-impressionism/l04-van-gogh-and-expressive-color": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 75,
+   "words": 724
+  },
+  "art-history/m10-impressionism-and-post-impressionism/l05-c-zanne-and-modern-structure": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 186,
+   "words": 737
+  },
+  "art-history/m11-modern-and-contemporary-art/l01-picasso-and-the-cubist-fragment": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 83,
+   "words": 825
+  },
+  "art-history/m11-modern-and-contemporary-art/l02-kandinsky-and-pure-abstraction": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 5,
+    "date": "2026-12-14",
+    "proposed": 5,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 132,
+   "words": 931
+  },
+  "art-history/m11-modern-and-contemporary-art/l03-duchamp-and-the-readymade": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 77,
+   "words": 744
+  },
+  "art-history/m11-modern-and-contemporary-art/l04-abstract-expressionism-and-action": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 98,
+   "words": 819
+  },
+  "art-history/m11-modern-and-contemporary-art/l05-pop-art-and-consumer-culture": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 186,
+   "words": 759
+  },
+  "art-history/m11-modern-and-contemporary-art/l06-postmodernism-and-global-pluralism": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 3,
+    "date": "2026-12-14",
+    "proposed": 3,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 69,
+   "words": 915
+  },
+  "art-history/m12-capstone-art-and-society/l01-evolving-definition-of-art": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 78,
+   "words": 778
+  },
+  "art-history/m12-capstone-art-and-society/l02-art-as-a-tool-for-power": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 6,
+    "date": "2026-12-14",
+    "proposed": 6,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 58,
+   "words": 955
+  },
+  "art-history/m12-capstone-art-and-society/l03-museum-and-the-canon": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 2,
+    "date": "2026-12-14",
+    "proposed": 2,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 39,
+   "words": 838
+  },
+  "art-history/m12-capstone-art-and-society/l04-art-in-the-digital-age": {
+   "date": "2026-12-14",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "applied": 4,
+    "date": "2026-12-14",
+    "proposed": 4,
+    "reviewer": "claude sub-agent",
+    "verifier": "sample read by the orchestrator"
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 56,
+   "words": 825
+  },
+  "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l01-vasari-and-the-biographical-model": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 786
+  },
+  "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l02-winckelmann-and-the-birth-of-archaeology": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 781
+  },
+  "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l03-formalism-and-the-vienna-school": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 811
+  },
+  "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l04-iconology-and-the-warburg-institute": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 5,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 763
+  },
+  "art-history/m81-upper-division/m01-historiography-and-art-history-methods/l05-social-history-and-marxist-approaches": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 828
+  },
+  "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l01-oil-painting-and-netherlandish-detail": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 820
+  },
+  "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l02-d-rer-and-the-printmaking-revolution": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 767
+  },
+  "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l03-isenheim-altarpiece-and-mysticism": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 814
+  },
+  "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l04-mannerism-and-the-artificial-style": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 791
+  },
+  "art-history/m81-upper-division/m02-northern-renaissance-and-mannerism/l05-school-of-fontainebleau": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 804
+  },
+  "art-history/m81-upper-division/m03-enlightenment-and-rococo/l01-watteau-and-the-f-te-galante": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 711
+  },
+  "art-history/m81-upper-division/m03-enlightenment-and-rococo/l02-fragonard-and-the-libertine-spirit": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 804
+  },
+  "art-history/m81-upper-division/m03-enlightenment-and-rococo/l03-chardin-and-the-bourgeois-still-life": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 726
+  },
+  "art-history/m81-upper-division/m03-enlightenment-and-rococo/l04-grand-tour-and-veduta-painting": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 764
+  },
+  "art-history/m81-upper-division/m03-enlightenment-and-rococo/l05-david-and-the-revolutionary-aesthetic": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 10,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 10 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 748
+  },
+  "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l01-calligraphy-and-the-sacred-word": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 792
+  },
+  "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l02-great-mosque-of-c-rdoba": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 839
+  },
+  "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l03-persian-miniature-and-narrative-poetry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 827
+  },
+  "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l04-taj-mahal-and-mughal-splendor": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 871
+  },
+  "art-history/m81-upper-division/m04-arts-of-the-islamic-world/l05-geometric-pattern-and-infinite-design": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 849
+  },
+  "art-history/m81-upper-division/m05-arts-of-east-asia/l01-chinese-landscape-and-the-literati": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 745
+  },
+  "art-history/m81-upper-division/m05-arts-of-east-asia/l02-buddhist-sculpture-of-the-tang-dynasty": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 800
+  },
+  "art-history/m81-upper-division/m05-arts-of-east-asia/l03-zen-aesthetics-and-japanese-ink": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 842
+  },
+  "art-history/m81-upper-division/m05-arts-of-east-asia/l04-ukiyo-e-and-the-floating-world": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 838
+  },
+  "art-history/m81-upper-division/m05-arts-of-east-asia/l05-forbidden-city-and-imperial-power": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 887
+  },
+  "art-history/m81-upper-division/m06-critical-theory-in-art-history/l01-psychoanalysis-and-the-artists-subconscious": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 4,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 909
+  },
+  "art-history/m81-upper-division/m06-critical-theory-in-art-history/l02-feminist-interventions-in-the-canon": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 6,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 6 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 859
+  },
+  "art-history/m81-upper-division/m06-critical-theory-in-art-history/l03-post-colonialism-and-the-other": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 824
+  },
+  "art-history/m81-upper-division/m06-critical-theory-in-art-history/l04-semiotics-and-the-language-of-signs": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 3,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 815
+  },
+  "art-history/m81-upper-division/m06-critical-theory-in-art-history/l05-phenomenology-and-the-viewers-experience": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 834
   }
+ },
+ "outline": {
+  "date": "2026-12-10",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3-flash-preview",
+  "raw": "outline-raw-art-history-20261210-074909.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3-flash-preview"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
+ }
 }

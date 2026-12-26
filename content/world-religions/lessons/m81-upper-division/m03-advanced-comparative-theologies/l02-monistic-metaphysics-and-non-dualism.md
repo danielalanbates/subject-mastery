@@ -26,7 +26,7 @@ Students should prepare Spinoza presentations substance attributes modes necessi
  Finitely expressions attributes necessitated modes students Spinoza Ethics diagrams trace.
 
 Students should conclude monism seminars unity appearances distinctions problems traditions charitable summaries. Charitable monism summaries Advaita Spinoza Tao Shaiva recognize systems fairly. Monistic metaphysics advanced level is charitable monism conclusions writing. Unities affirmed diversely. Distinctions questioned monistically theistically debated.
-
+ Theistically debated distinctions students monism seminars conclusions present.
 
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.

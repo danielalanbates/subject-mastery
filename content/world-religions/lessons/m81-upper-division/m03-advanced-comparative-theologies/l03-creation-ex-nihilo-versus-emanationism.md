@@ -26,7 +26,7 @@ Students should prepare ex nihilo patristic presentations Theophilus Irenaeus an
  Gnostics rejected demiurge evils students patristic creations anti eternalisms present.
 
 Students should conclude cosmogony seminars origins models creator distinctions contingencies goodness charitable summaries. Charitable cosmogony summaries Christians Neoplatonists Muslims Hindus Sufis recognize fairly. Creation emanation advanced level is charitable cosmogony conclusions writing. Beginnings debated models. Contingencies goodness argued metaphysically.
-
+ Metaphysically argued contingencies students cosmogony seminars conclusions present.
 
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.

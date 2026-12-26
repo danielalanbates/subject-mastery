@@ -26,7 +26,7 @@ Students should prepare moksha nirvana presentations diagnoses remedies selves e
  Soteriologically metaphysically argued selves students liberations comparisons seminars present.
 
 Students should conclude soteriology seminars diagnoses remedies ends traditions charitable accurate summaries insiders recognize. Charitable summaries salvations Christians Hindus Buddhists Muslims recognize positions fairly. Comparative soteriology advanced level is charitable salvific conclusions writing. Problems diagnosed diversely. Remedies ends compared respectfully.
-
+ Respectfully compared ends students salvific seminars conclusions traditions present.
 
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.

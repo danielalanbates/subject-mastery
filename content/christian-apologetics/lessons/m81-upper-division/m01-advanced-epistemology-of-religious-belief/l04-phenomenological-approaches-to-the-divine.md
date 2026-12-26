@@ -27,7 +27,7 @@ Students should collect first person religious experience accounts bracket descr
 
 
 Students should examine sacred places pilgrimages rituals phenomenological descriptions spaces times bodies. Pilgrim shrines temples calendars embodied sacred orientations. Phenomenological divine advanced level is embodied sacred practice descriptions. Bodies pilgrimage sacredly. Spaces orient worshippers.
-
+ Embodied descriptions pilgrimage spaces keep phenomenology concrete rather than abstract essences.
 
 ## Key ideas
 - Husserlian epoché brackets natural attitudes phenomena essences intentional consciousness structures describe.

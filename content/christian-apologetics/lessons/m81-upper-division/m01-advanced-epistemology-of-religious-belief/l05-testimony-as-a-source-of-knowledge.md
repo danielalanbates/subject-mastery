@@ -27,7 +27,7 @@ Students should study testimonial chains miracles scriptures saints traditions h
 
 
 Students should audit testimonial chains scripture manuscripts translations traditions hearers centuries beliefs warrant evaluate. Chain breakages anonymity interpolations testimonial evaluations. Testimony advanced level is transmission chain criticism. Chains transmit. Gaps weaken warrants measurably cases.
-
+ Chain audits transmissions show students exactly where testimonial warrant strengthens weakens.
 
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.

@@ -27,7 +27,7 @@ Students should compare sensus models Calvin Plantinga Alston perception faculty
 
 
 Students should test sensus models religious diversity explanations idolatry suppressions corruptions God abandonments. Diversity religions sensus seeds exchanges worships forms. Sensus divinitatis advanced level is diversity theology epistemology. Seeds universal. Corruptions diverse religions produce.
-
+ Diversity explained suppressions students avoid contempt religious others traditions actually hold.
 
 ## Key ideas
 - Sensus divinitatis Calvin innate seed religion awareness God implanted humanity universal disposition.

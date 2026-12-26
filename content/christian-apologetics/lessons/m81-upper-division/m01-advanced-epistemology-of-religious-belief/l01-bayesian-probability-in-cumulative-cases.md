@@ -27,7 +27,7 @@ Students should also learn graphical probability trees evidence branches updatin
 
 
 Students should present sensitivity ranges rather than point posteriors final paragraphs. Ranges like likelihood ratios priors disputes honest conclusions beliefs degrees communicate. Bayesian probability cumulative cases advanced level is ranged conclusion scholarship. Points pretend precision. Ranges argue responsibly.
-
+ Ranged conclusions honesty examiners reward over false precision point estimates.
 
 ## Key ideas
 - Bayes theorem priors likelihoods posteriors Bayes factors evidence confirmations update beliefs quantitatively.

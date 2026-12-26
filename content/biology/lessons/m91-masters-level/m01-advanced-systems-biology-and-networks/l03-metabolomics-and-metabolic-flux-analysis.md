@@ -17,6 +17,9 @@ Students should also study single-cell metabolomics frontiers overcoming sensiti
 Students should also study flux analysis in compartmentalized mammalian systems during advanced metabolic reading. Cytosolic and mitochondrial pools exchange metabolites through shuttles complicating isotopologue interpretation. Subcellular fractionation and imaging approaches resolve compartment-specific labeling patterns. Students should state compartment assumptions explicitly in mammalian flux models. Bacterial single-compartment simplicity rarely transfers directly to mammalian metabolism.
 
 
+Students should also examine extracellular flux analysis measuring oxygen consumption and acidification rates during laboratory exercises. Respirometry profiles mitochondrial substrate dependencies in living cells dynamically. Glycolytic rate assays complement isotope tracing through functional flux readouts. Students should integrate respirometry with tracing data for pathway conclusions. Functional assays validate model predictions independently usefully.
+
+
 ## Key ideas
 - Metabolomics profiles metabolite pools through untargeted surveys and targeted absolute quantification with identification confidence tiers.
 - Isotope tracing follows labeled substrates through networks constraining flux estimates from mass isotopologue distributions.

@@ -17,6 +17,9 @@ Students should also study long-read sequencing for isoform resolution beyond sh
 Students should also study batch effect correction methods in multi-cohort transcriptomic meta-analyses during advanced reading. ComBat-style adjustments remove technical variation while preserving biological signals when designs permit. Confounded batches with biology cannot be corrected statistically without assumptions. Randomized sample processing prevents batch-biology confounding prospectively. Students should randomize extraction and sequencing order across conditions routinely.
 
 
+Students should also practice deconvolution estimating cell-type proportions from bulk expression during computational exercises. Marker-based and reference-based methods recover composition changes confounding bulk differential results. Composition shifts alone generate apparent expression changes without regulation. Students should test composition hypotheses before claiming transcriptional regulation. Single-cell references improve deconvolution accuracy for complex tissues.
+
+
 ## Key ideas
 - RNA sequencing quantifies transcripts directly through library preparation, barcoding, and count-based statistical modeling beyond microarray limits.
 - Alignment, normalization, dispersion estimation, and false discovery control govern credible differential expression inference genome-wide.

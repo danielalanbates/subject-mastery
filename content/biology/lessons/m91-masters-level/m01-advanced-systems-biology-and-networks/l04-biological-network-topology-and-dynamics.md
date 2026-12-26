@@ -17,6 +17,9 @@ Students should also study network inference from observational omics data durin
 Students should also examine network controllability theory identifying driver nodes steering complex systems during advanced reading. Structural controllability predicts minimum inputs controlling networked dynamics mathematically. Biological validation of driver predictions remains limited empirically. Students should treat controllability rankings as hypotheses requiring perturbation tests. Theoretical control centrality does not guarantee experimental tractability.
 
 
+Students should also apply network alignment comparing interactomes across species during evolutionary systems exercises. Conserved modules reveal functional cores amid species-specific wiring variations. Alignment algorithms balance topological similarity against sequence homology evidence. Students should interpret conserved hubs as candidate essential functions cautiously. Alignment errors propagate into function transfer predictions measurably.
+
+
 ## Key ideas
 - Interaction, regulatory, and metabolic networks encode distinct relation types with hub, module, and motif topologies.
 - Recurring motifs implement filtering, oscillation, and combinatorial computation validated through perturbation dynamics.

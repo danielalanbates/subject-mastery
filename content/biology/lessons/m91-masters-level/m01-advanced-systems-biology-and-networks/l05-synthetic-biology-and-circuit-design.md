@@ -17,6 +17,9 @@ Students should also study cell-free synthetic biology prototyping circuits with
 Students should also practice burden-aware circuit design quantifying growth costs during laboratory exercises. Resource competition between circuit and host metabolism reduces fitness measurably as circuits grow. Burden monitors using constitutive reporters quantify load in real time. Students should budget cellular resources alongside signal logic in designs. Ignoring burden explains many circuit failures during evolution experiments.
 
 
+Students should also design biosensors coupling analyte detection to interpretable outputs during application exercises. Whole-cell sensors report environmental chemicals through engineered promoters responding dose-dependently. Dynamic range and specificity characterize sensor performance quantitatively. Field deployment requires stability without laboratory cultivation support. Students should validate biosensors against chemical reference methods rigorously.
+
+
 ## Key ideas
 - Standardized parts with measured transfer functions enable compositional genetic circuit design through abstraction hierarchies.
 - Logic gates, oscillators, toggles, and multicellular circuits implement computation subject to burden, crosstalk, and context constraints.

@@ -17,6 +17,9 @@ Students should also study clinical proteomics applications in biomarker validat
 Students should also learn data analysis standards for proteomics reporting including raw data deposition requirements during methods training. Spectrum annotation completeness determines reproducibility of peptide identifications across laboratories. Target-decoy strategies estimate false discovery rates controlling error at stated levels. Students should deposit raw files with search parameters in public repositories routinely. Reporting standards increasingly gate publication in proteomics journals.
 
 
+Students should also study absolute quantification strategies using spiked standards during assay design exercises. AQUA peptides and QconCAT concatamers calibrate copy numbers per cell estimates. Protein copy number estimates connect expression to biochemical reaction capacities meaningfully. Students should distinguish relative fold changes from absolute abundance claims carefully. Stoichiometric modeling requires absolute measurements panels rarely provide routinely.
+
+
 ## Key ideas
 - Bottom-up proteomics digests proteins, separates peptides, and infers identities from tandem mass spectra against sequence databases.
 - Data-independent acquisition and targeted assays trade discovery breadth against quantitative reproducibility and precision.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade criteria fidelity in peer briefings. Graded fidelity prevents external imposition on rival revelations.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving criteria honesty.
+
 ## Key ideas
 - Prophecy revelation models source mediation finality biblical Quranic shruti rival channels divine speech comparison.
 - Biblical typology predictive forthtelling apocalyptic functions coexist classification sample texts dominant function marking.

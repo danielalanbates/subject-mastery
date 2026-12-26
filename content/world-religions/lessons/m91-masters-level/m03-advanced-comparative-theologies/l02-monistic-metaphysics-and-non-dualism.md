@@ -38,6 +38,8 @@ Students should also archive presented typologies with dated revisions. Versione
 
 Students should also grade label discipline in peer briefings. Graded discipline prevents pantheism inflation across traditions.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving label honesty.
+
 ## Key ideas
 - Monistic metaphysics one substance principle nondualism duality denial self world mind matter types distinction.
 - Advaita brahman alone real world appearance ignorance levels truth Shankara careful summary illusion caricature prevention.

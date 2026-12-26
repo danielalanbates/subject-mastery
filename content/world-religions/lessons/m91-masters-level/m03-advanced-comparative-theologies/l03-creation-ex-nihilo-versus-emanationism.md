@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade freedom clarity in peer briefings. Graded clarity prevents necessity smuggling into creation models.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving freedom honesty.
+
 ## Key ideas
 - Creation ex nihilo freely will nothing makes God emanationism necessarily overflow deriving world contrast.
 - Genesis word being existence substrate absent ancient Near Eastern parallels fair weighing proof prevention.

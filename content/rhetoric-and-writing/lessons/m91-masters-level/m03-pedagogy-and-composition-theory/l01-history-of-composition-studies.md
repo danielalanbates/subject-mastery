@@ -32,6 +32,8 @@ Students should also study digital writing programs foundings. Online compositio
 
 Students should also compare paradigm labels Berlin Connors critically. Taxonomies simplify messy histories usefully. Historians should note simplifications debts.
 
+Students should also archive syllabi historical collections departmental wise. Course artifacts document pedagogical eras.
+
 ## Key ideas
 - Berlin current traditional rhetoric paradigms epistemologies expression histories scholarship.
 - Murray process expressivism invention prewriting drafting revising movements pedagogy.

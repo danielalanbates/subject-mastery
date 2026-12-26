@@ -32,6 +32,8 @@ Students should also embed reflection checkpoints drafts throughout. Metacogniti
 
 Students should also assess syllabi student feedback end term. Learners report process burdens outcomes honestly. Evidence revises future designs.
 
+Students should also conference every student at least once. Personal meetings humanize process guidance.
+
 ## Key ideas
 - Process syllabi backward outcomes sequences staged assignments calendars milestones.
 - Invention prewriting drafting conferences peer instructor feedback revision cycles.

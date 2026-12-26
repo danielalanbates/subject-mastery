@@ -32,6 +32,8 @@ Students should also publish portfolio prompts students transparently. Task tran
 
 Students should also calibrate rubrics examples annotated student wise. Anchor papers illustrate standards concretely. Examples reduce rater variance.
 
+Students should also require selection rationales item by item. Justifications evidence reflective judgment growth.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

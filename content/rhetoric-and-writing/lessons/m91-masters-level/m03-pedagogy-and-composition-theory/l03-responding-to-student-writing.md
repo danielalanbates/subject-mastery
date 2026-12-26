@@ -32,6 +32,8 @@ Students should also train tutors response methods writing center wise. Peer tut
 
 Students should also audio record conferences consent wise. Playback supports revision planning students. Voices preserve dialogic nuance.
 
+Students should also limit marginal comments per draft strategically. Focused feedback improves uptake revision.
+
 ## Key ideas
 - Marginal comments conferences praise correction directive modes student writing feedback.
 - Sommers Nancy revision commentaries Straub effectiveness typologies audit studies.

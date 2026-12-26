@@ -18,7 +18,7 @@ Students should also address attrition and survey measurement biases threatening
 
 
 Students should also study encouragement designs and partial compliance corrections during trial analysis exercises. Randomized nudges instrument for take-up when direct treatment assignment proves infeasible. Principal stratification characterizes complier populations receiving treatments. Students should report first-stage take-up rates alongside intent-to-treat estimates routinely. Compliance patterns reveal implementation barriers policy must address.
- indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too.
+ indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there.
 
 ## Key ideas
 - Randomization balances confounders enabling causal estimation through intent-to-treat and complier-scaled treatment effects.

@@ -25,6 +25,9 @@ Students should prepare Kierkegaard Abraham analyses Fear Trembling teleological
 Students should conclude existential seminars inward commitments absurd projects hopes fidelities existential educations. Existential educations selves commitments freedoms meanings students reflect autobiographically. Existentialism faith advanced level is existential reflective conclusions writing. Inwardness appropriated personally. Projects chosen authentically responsibly.
 
 
+Students should read Sartre Existence Precedes Essence lecture primary text seminars freedoms projects. Primary Sartre texts existentialisms humanisms projects responsibilities lectures. Existentialism faith advanced level is Sartre primary lectures study. Essences follow existences choices. Projects define selves freely authorship.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

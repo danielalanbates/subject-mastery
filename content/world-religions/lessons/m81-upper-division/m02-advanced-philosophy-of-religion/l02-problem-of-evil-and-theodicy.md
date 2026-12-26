@@ -25,6 +25,9 @@ Students should prepare Plantinga defense presentations feasible worlds transwor
 Students should conclude evil seminars defenses theodicies distinctions logical evidential horrendous cases pastoral humility. Humble conclusions sufferings frameworks students profess limits. Problem evil theodicy advanced level is humble evil conclusions writing. Defenses succeed logically maybe. Evidentials persist probabilities sufferings pastorally care.
 
 
+Students should read Rowe evidential evil articles fawn noseeum primary texts seminars probabilistic arguments. Primary Rowe texts gratuitous evils inductive atheisms students evaluate. Problem evil theodicy advanced level is Rowe primary evidential study. Fawns suffer apparently pointlessly. Inductions probabilify atheistically theists reply.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

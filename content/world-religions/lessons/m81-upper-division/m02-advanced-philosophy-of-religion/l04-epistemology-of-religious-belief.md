@@ -25,6 +25,9 @@ Students should prepare Plantinga warrant presentations proper basicality defeat
 Students should conclude epistemology seminars justification kinds warrant defeaters religious beliefs statuses summarily. Summaries models evidential Reformed Alstonian strengths limits cases. Epistemology religious belief advanced level is epistemic summary conclusions writing. Justifications differentiated. Statuses argued models.
 
 
+Students should read Plantinga Warrant Christian Belief model chapters primary seminars proper basicality. Primary Plantinga texts warrant sensus defeaters models students reconstruct. Epistemology religious advanced level is Plantinga primary warrant study. Designs warrant faculties properly. Objections great pumpkin replies.
+
+
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.
 - Reformed Plantinga proper basicality sensus divinitatis warrant circumstances defeaters Christian beliefs model.

@@ -25,6 +25,9 @@ Students should prepare Hick hypothesis presentations Real noumenon incarnation 
 Students should conclude pluralism seminars salvific models diversity rationalities traditions comparative theologies commitments. Comparative commitments exclusivist inclusivist pluralist positions students defend essays. Pluralism diversity advanced level is comparative soteriology conclusions writing. Models defended. Contradictions faced honestly traditions.
 
 
+Students should read Hick God Has Many Names pluralistic hypothesis primary chapters seminars Real experiences. Primary Hick texts interpretations transformations salvations religious diversity students evaluate. Pluralism diversity advanced level is Hick primary hypothesis study. Real experienced phenomenally. Salvations transformations self God centeredly.
+
+
 ## Key ideas
 - Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
 - Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.

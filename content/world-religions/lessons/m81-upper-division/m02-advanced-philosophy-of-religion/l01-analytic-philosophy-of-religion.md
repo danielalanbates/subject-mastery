@@ -25,6 +25,9 @@ Students should prepare modal argument presentations ontological Plantinga possi
 Students should conclude analytic seminars argument maps validity soundness distinctions theistic atheistic dialectics summaries. Summaries arguments premises conclusions objections replies essays foundations. Analytic philosophy religion advanced level is argument map conclusions writing. Dialectics mapped. Soundnesses argued premises.
 
 
+Students should read Plantinga God Freedom Evil ontological modal arguments primary texts seminars. Primary Plantinga texts FWD ontological versions students formalize. Analytic religion advanced level is Plantinga primary modal study. Possibilities maximal greatness arguments. Freedoms defenses world actualizations.
+
+
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
 - Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.

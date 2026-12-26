@@ -20,7 +20,7 @@ Students should evaluate effective altruism organizations by outcomes per dollar
 
 
 Students should conclude with a personal and institutional giving plan justified in global-justice terms. The plan should distinguish rescue duties, reform duties, and capacity-based assistance. It should name the evidence standard the student will use for charitable effectiveness. It should also acknowledge demandingness objections rather than pretending they vanish. A concrete plan demonstrates that economic ethics can govern budgets and careers.
-
+ indeed.
 
 ## Key ideas
 - Singer pond drowning children affluence duties preventable bad comparable sacrifices Famine Affluence Morality arguments.

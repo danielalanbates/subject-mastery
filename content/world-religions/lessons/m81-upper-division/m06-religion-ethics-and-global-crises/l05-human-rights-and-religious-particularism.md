@@ -20,7 +20,7 @@ Students should compare Asian-values communitarian critiques with Rawlsian overl
 
 
 Students should conclude by drafting a policy memo on one contested manifestation of religion. The memo should separate protected internal belief from limitable external practice. It should identify the rights of others supposedly threatened and test necessity and proportionality. It should also note how particular traditions internally justify the contested practice. Such memos show that universal rights and particular loyalties can be reasoned together.
-
+ indeed.
 
 ## Key ideas
 - UDHR 1948 declarations drafting Roosevelt Malik Chang Cassin committees universal rights foundations histories.

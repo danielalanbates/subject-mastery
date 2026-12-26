@@ -20,7 +20,7 @@ Students should weigh climate responsibilities using at least three principles i
 
 
 Students should conclude by drafting a congregation or community climate commitment grounded in their tradition's texts. The commitment should name one consumption practice, one advocacy action, and one act of solidarity with vulnerable neighbors. It should also state what the tradition forbids doing for the sake of emissions reduction. Such documents keep eco-theology from remaining purely academic. They also give examiners concrete evidence of applied ethics.
-
+ Applied commitments grounded texts give examiners concrete evidence applied ethics actually practiced communities.
 
 ## Key ideas
 - Lynn White 1967 thesis Christian orthodoxies dominion Genesis roots ecological crisis science technology histories.

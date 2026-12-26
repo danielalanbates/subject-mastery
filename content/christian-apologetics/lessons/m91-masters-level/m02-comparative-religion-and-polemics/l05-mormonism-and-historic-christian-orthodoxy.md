@@ -40,6 +40,8 @@ Students should also archive presented summaries with dated revisions. Versioned
 
 Students should also grade fairness quality in peer presentations. Graded fairness prevents courtesy from becoming vagueness.
 
+Students should also archive graded presentations with dated revisions. Versioned grades show improving dialogue habits.
+
 ## Key ideas
 - Mormonism Godhead three beings unity purpose Nicene essence contrast precise formulation.
 - Continuing revelation additional scripture Book Mormon canon claims insider sources summary.

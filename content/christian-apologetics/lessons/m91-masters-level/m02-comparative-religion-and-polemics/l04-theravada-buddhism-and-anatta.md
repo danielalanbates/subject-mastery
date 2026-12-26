@@ -40,6 +40,8 @@ Students should also archive presented summaries with dated revisions. Versioned
 
 Students should also grade accuracy quality in peer presentations. Graded accuracy prevents sympathy from becoming vagueness.
 
+Students should also archive graded presentations with dated revisions. Versioned grades show improving dialogue habits.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

@@ -40,6 +40,8 @@ Students should also archive presented charts with dated revisions. Versioned ch
 
 Students should also grade accuracy quality in peer presentations. Graded accuracy prevents courtesy from becoming vagueness.
 
+Students should also archive graded presentations with dated revisions. Versioned grades show improving dialogue habits.
+
 ## Key ideas
 - Islamic Christology Jesus prophet Messiah divinity denial crucifixion denial Quranic affirmations inventory.
 - Tahrif corruption doctrine meaning manuscript distinction developments charges early later formulations separation.

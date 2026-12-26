@@ -26,7 +26,7 @@ Priestly laws Leviticus students parse purity holiness syntaxes ritual prescript
  Sanction tables law collections let students compare covenant enforcement mechanisms systematically.
 
 Students should outline Deuteronomy blessings curses sanctions stipulations sequences covenant document structures. Outlines chapters twenty eight blessings curses lists obedience disobedience theologies. Legal prose advanced level is sanction list exegesis. Blessings list rewards. Curses catalogue treasons.
- Sanction outlines Deuteronomy chapters make covenant consequences visible students analysis.
+ Sanction outlines Deuteronomy chapters make covenant consequences visible students analysis. Visible sanction lists help students explain covenant theology to audiences unfamiliar legal forms.
 
 ## Key ideas
 - Casuistic laws if protasis apodosis case penalties conditional legal syntax stipulate cases.

@@ -1,21 +1,41 @@
 # The Sun's Layers and Atmosphere
 
-Imagine holding a small thermometer just two inches away from a roaring campfire. You would feel an intense wave of heat immediately. Yet if you travel away from that fire into the bitter chill of a winter evening, the warmth drops off fast. Now think about the Sun. As we journey inward from the freezing vacuum of space where distant asteroids and frozen comets drift, we approach a furnace so vast that its outermost breath reaches a temperature of over a million kelvins. Welcome to our home star, the dynamic engine at the center of the solar system.
+On 24 December 2024, Nasa's Parker Solar Probe swept to within about six point one million kilometers of the Sun's visible surface, closer than any spacecraft before it, moving at about one hundred ninety kilometers per second. At that distance it was flying through the Sun's outer atmosphere, the corona, where the gas is over a million kelvins. The surface it was looking down on is under six thousand. Heat normally flows from hot to cold, so how can the air above a fire be two hundred times hotter than the fire? To see why that question is so sharp, take the layers in order, from the center out.
 
-To truly understand how this stellar engine operates, we must look at it layer by layer, moving steadily from the inside out. Deep within the core, conditions are extreme beyond imagination. Immense gravitational pressure compresses matter until hydrogen nuclei fuse into helium, releasing enormous amounts of energy through nuclear fusion. Surrounding this core is the radiative zone. In this layer, energy travels outward not as a direct breeze, but in the form of photons that bounce endlessly through a dense soup of plasma. A single particle may take hundreds of thousands of years to make its slow, zig-zagging journey through this region.
+First, the interior. The core, the inner quarter or so of the Sun's radius, is where the energy is made, at about fifteen million kelvins; a later lesson in this module explains how. Around it lies the radiative zone, reaching out to about seventy percent of the radius. There energy moves only as light, absorbed and given off again countless times in a slow random walk. In the outer thirty percent, the convection zone, the gas is too opaque for light to carry the energy fast enough. So the gas itself overturns: hot gas rises, gives up its heat near the top, and sinks again, like thick soup on a stove.
 
-Above the radiative zone lies the convective zone. Here, the transport of energy shifts gears. Massive columns of hot gas bubble upward toward the surface, release their heat into space, cool down, and sink back down in a continuous churning motion. This process looks very much like water boiling vigorously in a large pot on a hot kitchen stove.
+Second, the photosphere, the layer we call the surface. It is not solid. It is the depth at which the gas changes from opaque to transparent, the deepest layer whose light escapes straight to us. That change happens over only a few hundred kilometers, under a thousandth of the Sun's radius, which is why the Sun's edge looks sharp. The photosphere is about five thousand eight hundred kelvins. Through a filtered telescope it looks grainy: each granule is the top of a rising convection cell, about the size of a large country. Never look at the Sun without a proper solar filter; ordinary sunglasses are not safe, and the damage to the eyes can be permanent.
 
-At the top of this convective churn sits the photosphere, which serves as the visible surface of the Sun. When we look at the Sun with a properly filtered telescope, the photosphere appears as the bright, grainy disk that defines our daytime sky. It has a temperature of about five thousand eight hundred kelvins. While this layer marks the boundary of the dense interior, the story of the Sun does not end there. A vast, complex solar atmosphere extends far beyond this bright boundary.
+Third, the atmosphere above. Just over the photosphere, the temperature dips to roughly four thousand kelvins, then climbs. The chromosphere, a layer a couple of thousand kilometers thick, glows red with hydrogen's strongest visible line and appears as a thin pink rim during a total solar eclipse. Above it, across a thin transition region, the temperature leaps to the corona's one to two million kelvins, the pearly halo seen at totality.
 
-Right above the photosphere lies the chromosphere, a reddish layer of lower density that glows brilliantly during a total solar eclipse when the blindingly bright disk of the Sun is blocked out by the Moon. As we move higher still into the outer atmosphere, the temperature behaves in a strange and surprising way. Instead of continuing to drop as we get farther from the central nuclear furnace, the temperature climbs sharply. This outer realm is the corona, a ghostly halo of plasma whose temperature soars to over a million kelvins. For many decades, the puzzle of why the corona is so much hotter than the surface below has driven intensive solar research, and it is still not fully solved, though heating by magnetic waves and by countless small magnetic explosions are the leading ideas.
+How do we know the corona is that hot? Its spectrum held a bright green line that matched no known element. In the early 1940s Bengt Edlén, building on work by Walter Grotrian, showed that the line comes from iron atoms stripped of thirteen of their twenty-six electrons. Only collisions in gas at about a million kelvins can strip iron that far.
 
-The outermost edge of the corona does not simply stop at a hard, well-defined boundary. Instead, the superheated gas escapes into space as a continuous, outward stream of charged particles known as the solar wind. This wind sweeps outward through the entire solar system at hundreds of kilometers per second, shaping the magnetic environments and upper atmospheres of every planet in its path.
+Here is the worked case: reading what a million-kelvin corona means.
 
-As an essential safety reminder, always remember that looking directly at the Sun without a certified solar filter can cause permanent, irreversible eye damage, and ordinary sunglasses are never safe for viewing our star. The layers of the Sun, from its bubbling interior surface to its scorching corona, set the stage for the dynamic magnetic spectacles we will explore next. In our upcoming lessons, we will examine how sunspots, the sunspot cycle, and disruptive space weather emerge from this turbulent plasma.
+Step one, the photosphere's light. By Wien's law from the lesson on thermal radiation, two thousand nine hundred divided by five thousand eight hundred gives a peak near half a micrometer, in visible light.
+
+Step two, the corona's light. Two thousand nine hundred divided by one and a half million gives about two thousandths of a micrometer, about two nanometers. That is in the X-ray band, so the corona is best studied from space.
+
+Step three, why the corona is faint to the eye. Near its base it holds roughly a hundred million times fewer particles in each cubic meter than the photosphere. So little gas sends out little visible light, about a millionth of the photosphere's, and we see it only when the Moon blocks the disk.
+
+Step four, why Parker Solar Probe survives. Temperature measures how fast each particle moves, not how much heat the gas can deliver. The corona is so thin that its fast particles rarely strike the spacecraft. The real load is sunlight, which its heat shield takes at well over a thousand degrees Celsius.
+
+What heats the corona is still an open question. The main candidates are magnetic waves carrying energy up from the churning convection zone, and countless small explosions where tangled magnetic fields snap and reconnect.
+
+A second question is settled. In 1958 Eugene Parker, the physicist the probe is named for, argued that a corona this hot cannot sit still: its pressure is far too great to be held in by the near-empty space beyond it. It must stream outward continuously as a solar wind. Mariner 2 measured that wind in 1962. The slow wind leaves at about four hundred kilometers per second and reaches Earth in a little over four days.
+
+Here is the usual mistake: thinking the Sun has a solid surface, with an atmosphere sitting on top. Every layer is gas, hot enough that many atoms have lost electrons. The photosphere is a level of visibility, not a floor.
+
+Now a check. The fast solar wind, pouring from dark patches of the corona called coronal holes, travels at about seven hundred fifty kilometers per second. How long does it take to cover the one hundred fifty million kilometers to Earth? Answer before going on.
+
+About two and a third days. One hundred fifty million divided by seven hundred fifty is two hundred thousand seconds, and a day has about eighty-six thousand four hundred.
+
+You can now name the Sun's layers in order, say how energy crosses each, explain why the edge looks sharp, and explain why the corona is hot, faint and blowing away.
 
 ## Key ideas
-- The Sun is structured in distinct interior zones, including the core and the radiative and convective zones, leading outward to the visible surface called the photosphere.
-- Above the photosphere lies the reddish chromosphere and the extremely hot corona, which reaches temperatures of over a million kelvins.
-- The outermost atmosphere streams continually outward into the solar system as the solar wind, sweeping past all the planets.
-- Looking directly at the Sun requires proper safety filters because unfiltered sunlight can permanently damage human eyes.
+
+- Energy made in the core crosses the radiative zone as light in a slow random walk, then rises through the outer thirty percent of the radius by convection.
+- The photosphere, at about five thousand eight hundred kelvins, is the gas layer where the Sun turns from opaque to transparent, not a solid surface.
+- Above it, the temperature climbs through the red chromosphere to the corona at one to two million kelvins, shown by iron atoms stripped of thirteen electrons.
+- The corona is extremely thin, so it glows faintly in visible light and brightly in X-rays near two nanometers, and what heats it is still unsettled.
+- The hot corona streams outward as the solar wind, predicted by Eugene Parker in 1958, at about four hundred to seven hundred fifty kilometers per second.

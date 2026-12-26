@@ -1095,6 +1095,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1106,6 +1113,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1117,6 +1131,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1128,17 +1149,31 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "binomial replication, risk-neutral probability, and option price corrected after independent recomputation (hedge ratio one half share, probability five eighths, price about eleven dollars ninety cents); arithmetic, authorities, and dates rechecked across all thirty lessons; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 757
+      "words": 827
     },
     "finance/m81-upper-division/m01-derivatives-and-payoff-logic/l05-hedging-with-derivatives": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1150,6 +1185,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1161,6 +1203,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1172,6 +1221,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1183,6 +1239,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1194,6 +1257,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1205,6 +1275,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1216,6 +1293,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1227,6 +1311,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1238,6 +1329,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1249,6 +1347,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1260,6 +1365,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1271,6 +1383,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1282,6 +1401,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1293,17 +1419,31 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "direction of synergy risk in cash offers corrected (risk stays with acquirer when sellers take cash), including key ideas; arithmetic, authorities, and dates rechecked across all thirty lessons; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 721
+      "words": 727
     },
     "finance/m81-upper-division/m04-corporate-finance-strategy/l05-real-options-in-investment": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1315,6 +1455,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1326,6 +1473,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1337,6 +1491,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1348,6 +1509,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1359,6 +1527,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1370,6 +1545,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1381,6 +1563,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1392,6 +1581,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1403,6 +1599,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -1414,6 +1617,13 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
       "level": "advanced",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,

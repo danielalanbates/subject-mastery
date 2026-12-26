@@ -44,6 +44,8 @@ Students should also share graded designs in seminar rotation. Spoken review acc
 
 Students should also file graded designs with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Ethnography participant observation prolonged immersion insider access analytical distance balance presence instrument risk.
 - Geertz thick description Evans Pritchard classics method summary findings only reading prevention precedence.

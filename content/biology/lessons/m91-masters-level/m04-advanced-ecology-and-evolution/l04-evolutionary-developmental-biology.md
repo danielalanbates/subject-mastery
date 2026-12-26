@@ -19,8 +19,8 @@ Students should also examine computational morphology modeling evolving developm
 Students should also study developmental novelty through gene regulatory network kernel conservation during comparative systems analysis. Kernel circuits resist evolutionary rewiring defining phylum-level body plan constraints. Signal transduction pathways form conserved kernels amid peripheral network turnover. Students should map kernel versus peripheral circuit evolution across taxa. Core conservation patterns reveal deep homology architecture principles.
 
 
-Students should also probe developmental system drift through comparative perturbation phenotyping during functional exercises. Identical morphological outcomes under divergent gene knockdowns demonstrate drift mechanistically. Compensation through parallel pathways buffers network rewiring effects phenotypically. Students should map drift extent across homologous developmental processes comparatively. Drift quantification informs homology assessments in evo-devo studies.
- Drift quantification informs homology assessments across evo-devo comparative studies. indeed. indeed there. indeed too. indeed there. indeed. indeed there.
+Students should also probe developmental system drift through comparative perturbation phenotyping during functional exercises. Identical morphological outcomes under divergent gene knockdowns demonstrate drift mechanistically. Compensation through parallel pathways buffers network rewiring effects phenotypically. Students should map drift extent across homologous developmental processes comparatively. Drift quantification informs homology assessments in evo-devo studies. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Conserved toolkit genes and regulatory networks pattern body plans with extensive downstream rewiring across phyla.

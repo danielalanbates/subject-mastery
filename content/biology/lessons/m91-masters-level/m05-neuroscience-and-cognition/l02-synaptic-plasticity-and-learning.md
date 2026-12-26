@@ -19,8 +19,8 @@ Students should also examine metaplasticity experiments priming synapses before 
 Students should also examine reward-modulated STDP rules linking timing with dopaminergic eligibility traces during reinforcement learning studies. Three-factor rules combine pre-post timing with outcome signals gating weight changes. Eligibility traces bridge delays between activity and reward evaluations temporally. Students should test three-factor predictions through delayed reward manipulations experimentally. Behavioral timescale plasticity extends windows beyond classical STDP substantially.
 
 
-Students should also study heterosynaptic plasticity spreading changes beyond activated inputs during circuit learning research. Neighboring inactive synapses weaken compensatorily maintaining total strength budgets. Lateral competition sharpens receptive fields through heterosynaptic depression mechanisms. Students should measure activated and control pathways within same cells experimentally. Heterosynaptic rules complete learning dynamics beyond homosynaptic versions.
- indeed. indeed in learning systems. indeed in circuits there. indeed there. indeed. indeed there.
+Students should also study heterosynaptic plasticity spreading changes beyond activated inputs during circuit learning research. Neighboring inactive synapses weaken compensatorily maintaining total strength budgets. Lateral competition sharpens receptive fields through heterosynaptic depression mechanisms. Students should measure activated and control pathways within same cells experimentally. Heterosynaptic rules complete learning dynamics beyond homosynaptic versions. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Hebbian and spike-timing rules strengthen causally linked synapses through calcium-dependent potentiation and depression pathways.

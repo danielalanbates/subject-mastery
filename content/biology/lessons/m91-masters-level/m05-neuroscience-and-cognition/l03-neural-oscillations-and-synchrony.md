@@ -19,8 +19,8 @@ Students should also examine oscillatory coding in pathological hypersynchrony e
 Students should also analyze oscillatory entrainment through rhythmic stimulation protocols during noninvasive brain stimulation study. Entrainment frequency specificity tests endogenous resonance hypotheses causally. Sensory evoked responses confound stimulation experiments requiring careful sham controls. Students should measure phase-resetting after pulses distinguishing entrainment from evoked responses. Causal oscillation claims demand perturbation rigor beyond power correlations.
 
 
-Students should also quantify oscillatory bursts as discrete events rather than continuous power during single-trial analysis exercises. Burst rate and duration often encode information better than averaged spectra. Students should detect bursts with threshold methods validated against surrogates. Trial-averaged spectra conceal transient rhythmic organization mechanistically. Event-based oscillation analysis reveals coding structure power analyses miss.
- Event-based analyses reveal transient rhythmic coding structure that averaged spectra conceal. indeed. indeed in practice. indeed there. indeed too. indeed there.
+Students should also quantify oscillatory bursts as discrete events rather than continuous power during single-trial analysis exercises. Burst rate and duration often encode information better than averaged spectra. Students should detect bursts with threshold methods validated against surrogates. Trial-averaged spectra conceal transient rhythmic organization mechanistically. Event-based oscillation analysis reveals coding structure power analyses miss. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Frequency-band oscillations coordinate processing through excitatory-inhibitory circuit generators with synaptic delay-set rhythms.

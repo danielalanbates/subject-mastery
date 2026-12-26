@@ -19,8 +19,8 @@ Students should also examine endemic equilibrium dynamics where pathogens persis
 Students should also model antimicrobial resistance transmission through healthcare and community reservoirs during One Health exercises. Resistance gene flow between human and animal populations complicates attribution. Antibiotic stewardship interventions reduce selection pressures measurably in hospital trials. Students should integrate genomic resistance tracking with consumption data. Resistance epidemiology spans ecological scales beyond patient-level treatment.
 
 
-Students should also evaluate wastewater surveillance detecting pathogen circulation independent of clinical testing during public health exercises. Sewage concentrations track community prevalence with lead times before case reports. Variant detection in wastewater reveals cryptic lineages missed clinically. Students should calibrate wastewater signals against incidence baselines locally. Population-level monitoring complements individual diagnostics powerfully.
- Individual diagnostics are complemented powerfully by population-level wastewater monitoring programs. indeed. indeed there. indeed too. indeed there. indeed in practice. indeed there. indeed there. indeed.
+Students should also evaluate wastewater surveillance detecting pathogen circulation independent of clinical testing during public health exercises. Sewage concentrations track community prevalence with lead times before case reports. Variant detection in wastewater reveals cryptic lineages missed clinically. Students should calibrate wastewater signals against incidence baselines locally. Population-level monitoring complements individual diagnostics powerfully. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins. Worked examples from the module readings illustrate each checklist item with concrete evidence.
+
 
 ## Key ideas
 - Compartmental models quantify transmission through reproduction numbers, generation intervals, and contact heterogeneity structures.

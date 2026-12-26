@@ -46,6 +46,8 @@ Students should also file graded fits with dated revision notes. Filed grades le
 
 Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
 
+Students should also share reviewed grades in seminar rotation. Spoken review accelerates final calibration here.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

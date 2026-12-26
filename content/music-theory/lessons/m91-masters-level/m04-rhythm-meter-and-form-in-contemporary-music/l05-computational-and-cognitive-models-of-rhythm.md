@@ -28,6 +28,8 @@ Students should also record tapping data in class experiments. Collective datase
 
 Students should also model swing timing ratios computationally. Groove parameters become measurable experimentally. Popular feel rewards scientific attention.
 
+Students should also fit Bayesian models to tapping datasets published. Replication strengthens cognitive claims robustly. Open data accelerates rhythm science.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

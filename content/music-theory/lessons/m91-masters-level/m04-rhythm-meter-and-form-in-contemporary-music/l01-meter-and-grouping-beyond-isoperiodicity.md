@@ -28,6 +28,8 @@ Students should also conduct aksak patterns with uneven gestures. Asymmetric bea
 
 Students should also notate additive meters with beaming explicit. Grouping notation communicates aksak structures clearly. Beams are analytical claims visually.
 
+Students should also study dance accompaniment in aksak traditions. Movement patterns generate grouping intuitions originally. Context enriches abstract meter models.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

@@ -28,6 +28,8 @@ Students should also map moment form boundaries by silence and texture. Disconti
 
 Students should also timeline open form choices made performers. Orderings become analyzable decisions documented. Agency leaves formal traces.
 
+Students should also document concert spatial arrangements photographically. Speaker placement shapes contemporary form perception. Space is compositional material now.
+
 ## Key ideas
 - Moment form Stockhausen blocks cuts continuities open mobile ordering choices.
 - Feldman durations Cage indeterminacy chance architectures textures densities layers.

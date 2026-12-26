@@ -28,6 +28,8 @@ Students should also rehearse Krebs layers with metronomes layered. Dual pulse t
 
 Students should also label displacement offsets in scores rehearsed. Markings guide accent realization practically. Notation supports performance decisions.
 
+Students should also diagram Krebs layers graphical notation wise. Visual taxonomies clarify conflict classifications instantly. Diagrams support rehearsal communication.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

@@ -1,0 +1,23 @@
+# Aktionsart versus Verbal Aspect
+
+Aktionsart versus verbal aspect distinction separates lexical situations verbs denote from grammatical viewpoints verb stems present situations. Aktionsart German action kind classifications activities states accomplishments achievements semelfactives Vendler verb classes inherent temporal contours situation types lexemes possess. Verbal aspect Greek stems imperfective perfective stative viewpoints grammatical categories morphologies encode authors choose. Students conflating aktionsart aspect produce exegetical fallacies present tense ongoing always, aorist punctiliar always claims grammars textbooks correct. Advanced Greek grammar analyzes lexical situation types stem viewpoints interactions contexts interpretations produce. Words carry actions. Stems view them.
+
+Vendler verb classification students apply Greek lexemes. States know love capacities no endpoints dynamic changes stative situations, activities run speak processes homogeneous endpoints absent, accomplishments build house processes endpoints inherent telic completions, achievements arrive die punctual endpoints transitions. Semelfactives glance cough instantaneous repeats iterable activities boundaries blur. Students should classify common Greek verbs lexical contours dictionaries aspectual potentials stems selections. Aktionsart lexical semantic potentials speakers authors exploit combinations.
+
+Interaction effects students analyze examples. Imperfective stems achievements present processes approaching endpoints imminent readings, perfective stems activities whole summaries bounded readings, stative stems states resulting achievements. States resulting achievements. Lexical telicity boundaries aspect viewpoints combine terminative non terminative readings contexts. Students should avoid mechanical formulas stem meanings alone outputs, interactions lexical aspect adverbials discourse contexts compositional interpretations generate. Aktionsart versus aspect advanced level is lexical grammar interface analysis. Separate categories. Combine contexts.
+
+Exegetical fallacies stem labels students guard against. Present tense theology claims ongoing salvation processes inferences verbal aspect lexical contexts ignored, aorist tense point action conversions moments punctiliar translations misunderstood. Original language fallacies Carson semantic distinctions warnings students study. Students should test aspectual theological claims lexical aktionsart discourse contexts alternative readings. Aktionsart aspect advanced level is fallacy prevention grammatical precision. Labels decode. Contexts decide.
+
+For practice classify verb lexemes aktionsart stem aspects passage interactions interpretive results. Aktionsart versus Verbal Aspect at advanced level is lexical situation types grammatical viewpoint distinction interactions. Students separating categories combine analyses read Greek verbs precisely. Lexemes contour events. Stems present contours viewpoints.
+
+Greek lexical aspect dictionaries resources students consult verb classes entries. Lexicons aspectual potentials transitivity telicity verbal roots Aktionsart resources students should verify passage uses contexts. Advanced level distinction is reference tools exegetical applications combined. Dictionaries classify. Contexts actualize.
+
+Translation choices aktionsart aspect interactions English students renderings test. Imperfective achievements English progressive approaching endpoints, perfective activities English simple past wholes summaries. Students should back translate English choices Greek stems assess preservation viewpoint lexical contours. Aktionsart aspect advanced level is translation grammar consciousness. English progressives view. Aorist wholes summarize.
+
+
+## Key ideas
+- Aktionsart lexical situation contours states activities accomplishments achievements verbs denote inherently.
+- Verbal aspect stem viewpoints imperfective perfective stative grammatical morphologies encode authors select.
+- Lexical grammatical interactions terminative readings contexts produce stem labels alone never determine.
+- Punctiliar aorist ongoing present fallacies lexical contexts ignored exegetical errors exemplify.
+- Vendler classes Greek lexemes classify aspectual potentials dictionaries contexts students test passages.

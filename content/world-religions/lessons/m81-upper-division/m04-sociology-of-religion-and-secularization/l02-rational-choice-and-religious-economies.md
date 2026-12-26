@@ -19,6 +19,9 @@ Students should write strictness case evaluations Amish evangelical Orthodox hig
 Students should prepare compensator formalizations Stark Bainbridge exchanges sacrifices commitments diagrams seminars religious organizations. Presentations unverifiable rewards aggregate commitments firms sects cults theories. Religious economies advanced level is compensator presentation practice. Exchanges promised beyond verification compensators. Sacrifices signal commitments aggregate organizations religiously.
 
 
+Students should prepare Iannaccone strictness presentations club goods sacrifices free riders strict churches seminars. Presentations costly screens solidarity benefits paradox strictness strengths vitality groups. Religious economies advanced level is strictness presentation practice. Screens exclude free riders costly sacrifices. Benefits concentrate committed members solidarities.
+
+
 ## Key ideas
 - Stark Bainbridge compensators unverifiable rewards sacrifices commitments religious explanations rational exchanges theory.
 - Supply side Stark Finke American religion vitality pluralism competitions disestablishments markets claims.

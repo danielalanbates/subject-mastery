@@ -19,6 +19,9 @@ Students should write invented traditions catalogues national days anthems flags
 Students should prepare Anderson imagined communities presentations print capitalism pilgrimages nations seminars maps. Presentations limited sovereign comradeships creole functionaries newspapers novels bureaucracies. Religion nationalism advanced level is Anderson presentation practice. Communities imagined media print capitalism historically. Pilgrimages functionaries colonial nations fostered.
 
 
+Students should prepare Hobsbawm inventions presentations invented traditions ceremonies pageantries nationalisms seminars catalogues. Presentations repetitions continuity pasts factitious response novel situations rituals. Nationalism modern states advanced level is Hobsbawm presentation practice. Ceremonies annually repeat nations. Pasts claimed continuities largely invented traditions factitiously.
+
+
 ## Key ideas
 - Anderson imagined communities nations limited sovereign comradeships print capitalism artifacts formations explain.
 - Hobsbawm invented traditions rituals repetitions factitious continuities pasts nationalisms pageantries catalog.

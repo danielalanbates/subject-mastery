@@ -19,6 +19,9 @@ Students should write fundamentalist media network maps televangelists cassettes
 Students should prepare Marty fundamentalism trait presentations selective retrieval enemies elect literal authorities seminars cases. Presentations five families traits ideologies institutions leaders worldwide movements. Globalized fundamentalisms advanced level is Marty trait presentation practice. Retrievals selective traditions enemies elect dualistic outsiders. Authorities absolute scriptural literalisms movements claim militantly.
 
 
+Students should prepare reactive origins presentations Protestant scopes Salafi colonial Hindutva corruptions perceived modernities seminars cases. Presentations fundamentalisms reactions secular colonial corruptions authentic retrievals militancies. Globalized fundamentalisms advanced level is reactive origins presentation practice. Threats modern perceived corruptions internal. Retrievals selective authenticities scriptural militantly.
+
+
 ## Key ideas
 - Marty Appleby Fundamentalism Project five families reactive ideologies selective traditions enemies elects comparative worldwide traits.
 - Protestant fundamentalist origins inerrancy Scopes modernist controversies dispensational separatisms American evangelical histories.

@@ -19,6 +19,9 @@ Students should write secularization thesis evaluations essays classical modern 
 Students should prepare Berger canopy presentations plausibility structures sacred canopies desecularization recantations seminars. Presentations Berger 1967 1999 revisions world religiously furiously exceptions. Secularization advanced level is Berger presentation practice seminars. Canopies maintain plausibilities socially. Exceptions Europe elites secularly sociologists note.
 
 
+Students should prepare Davie Europe presentations believing without belonging vicarious religions exceptionalisms seminars datasets. Presentations Grace Davie European religiosities institutions declines beliefs persistences. Secularization advanced level is Davie presentation practice. Belongings decline institutions Europe. Beliefs persist vicariously churches indirectly.
+
+
 ## Key ideas
 - Comte stages theological metaphysical positive positivism progress narratives religion superseded sciences classical predictions.
 - Weber disenchantment rationalization iron cages formal rationalities religious meanings retreat modernity diagnoses.

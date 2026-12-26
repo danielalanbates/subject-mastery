@@ -19,6 +19,9 @@ Students should write seeker bricolage profiles Roof generations marketplaces sp
 Students should prepare Roof marketplace presentations seeker generations boomers bricolage institutions seminars data. Presentations Spiritual Marketplace Wade Clark Roof generations spiritual journeys identities. New Age holistic advanced level is Roof presentation practice. Seekers journey generations institutionally distrustful. Bricolages assemble spiritualities marketplace consumers.
 
 
+Students should prepare Ferguson conspiracy presentations Aquarian holistic paradigms counterculture networks practitioners intellectuals seminars. Presentations Marilyn Ferguson Aquarian Conspiracy holistic educational transformational networks. Holistic milieus advanced level is Ferguson presentation practice. Paradigms holistic networks convene practitioners intellectuals counterculturally movements form.
+
+
 ## Key ideas
 - New Age monisms energies auras chakras channelings reincarnations crystals ascensions beliefs practices survey.
 - Ferguson Aquarian Conspiracy holistic paradigms counterculture 1970s movements networks intellectuals practitioners convene histories.

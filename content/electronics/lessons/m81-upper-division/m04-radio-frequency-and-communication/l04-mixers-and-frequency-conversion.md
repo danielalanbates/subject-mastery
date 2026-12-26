@@ -20,7 +20,7 @@ Students should also measure conversion loss and port isolation for a diode-ring
 
 
 Students should also study half-IF spurious responses in superheterodyne receivers during seminar work. Signals separated from the desired station by twice the IF can masquerade as true signals. Preselector filtering alone cannot always reject them because they lie near the desired band. Students should compute half-IF frequencies for a broadcast receiver case. Architecture choices such as upconversion exist largely to defeat such spurs. Spurious charts should accompany every receiver design review.
- Receiver design reviews should include spurious-response charts beside sensitivity specifications.
+ Receiver design reviews should include spurious-response charts beside sensitivity specifications. Spurious-response charts should accompany sensitivity specifications in every receiver design review.
 
 ## Key ideas
 - Heterodyne mixing local oscillator signals sum difference products intermediate frequencies translations spectra convert.

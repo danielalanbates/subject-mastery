@@ -20,7 +20,7 @@ Students should also compare air-core, ferrite, and ceramic resonator losses acr
 
 
 Students should also examine voltage magnification hazards in high-Q series tanks during laboratory safety discussion. Voltages across reactive elements can reach Q times the applied voltage at resonance. A modest input can therefore overvolt capacitors or probe equipment unexpectedly. Students should compute element voltages before energizing high-Q experiments. Series-resonance magnification is useful in filters and dangerous on benches. Safety calculations belong in every resonant-circuit lab protocol.
- Safety calculations for resonant magnification belong in every high-Q laboratory protocol students follow.
+ Safety calculations for resonant magnification belong in every high-Q laboratory protocol students follow. indeed in protocols.
 
 ## Key ideas
 - Series resonance reactances cancel impedance minima currents maxima voltages magnify Q times elements.

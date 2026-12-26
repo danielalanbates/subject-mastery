@@ -17,7 +17,7 @@ Students should conclude by fitting a complete small-signal model to one transis
 
 
 Students should also examine body effect in discrete MOSFETs during seminar discussion. Bulk-source voltage modulates threshold voltage and adds a body transconductance term. Source followers with unbypassed source resistance show this effect clearly in gain measurements. Students should predict the gain reduction before measuring it. Discrete devices tie body to ground, while integrated devices often tie body to source. That layout freedom changes small-signal models between contexts.
- Students should note how body connections differ between discrete and integrated device contexts. Body connections differ between discrete and integrated contexts, and small-signal models must reflect that difference.
+ Students should note how body connections differ between discrete and integrated device contexts. Body connections differ between discrete and integrated contexts, and small-signal models must reflect that difference. Model differences between contexts matter whenever students transfer discrete-device intuition to integrated layouts.
 
 ## Key ideas
 - Hybrid pi BJT base emitter resistances transconductance output Early capacitances incremental model parameters.

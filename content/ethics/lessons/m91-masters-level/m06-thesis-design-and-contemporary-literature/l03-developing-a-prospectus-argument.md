@@ -32,6 +32,8 @@ Writers should also version prospectus drafts with dates. Committees should see 
 
 Students should also align budgets with chapter plans. Unfunded fieldwork chapters are fantasy. Resource plans belong in prospectuses.
 
+Students should also invite committee feedback on drafts early. Surprises at defenses signal communication failures.
+
 ## Key ideas
 - Prospectus abstract introduction questions thesis literature chapters methods workplan timelines.
 - Committee criteria significance originality feasibility clarity expertise sources access.

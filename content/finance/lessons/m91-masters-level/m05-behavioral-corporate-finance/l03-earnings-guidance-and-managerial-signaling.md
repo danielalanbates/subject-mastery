@@ -22,6 +22,10 @@ Students should also study market effects through announcements returns volumes 
 
 Students should also examine merger waves market feedback next lesson following themes following sequence following behavioral corporate finance following. Students should assess corrections timeliness stale forecasts triggers. Investor reactions guidance qualities costs. Graduate signaling scholars should master disclosure guidance. Signaling thus managerial forecasts markets students credibly communicate.
 
+Students should also measure guidance revisions around earnings releases. Late revisions often signal prior forecast problems. Revision patterns belong beside accuracy scores.
+
+Analysts should also distinguish point estimates from ranges in reactions. Ranges communicate uncertainty more honestly. Markets may reward candor even when midpoints disappoint briefly.
+
 ## Key ideas
 - Annual quarterly range point guidance forecasts increases decreases reaffirmations frequencies horizons.
 - Error biases optimism conservatism walk downs analyst expectations forecast accuracy credibility.

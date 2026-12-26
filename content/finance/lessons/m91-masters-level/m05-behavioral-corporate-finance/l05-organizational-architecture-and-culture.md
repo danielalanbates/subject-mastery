@@ -22,6 +22,10 @@ Students should also study information systems through dashboards metrics report
 
 Students should also examine central bank policy transmission mechanisms next module following themes following sequence following global macroeconomics finance following. Students should assess heroes stories rituals promotions signals. Espoused enacted values consistencies. Graduate organization designers should master architecture culture. Culture thus norms decisions incentives firms students align.
 
+Students should also test whether local units can explain their metrics. Managers who cannot trace measures cannot improve them. Training should connect dashboards to daily decisions.
+
+Architects should also sunset obsolete controls. Accumulated approvals create delay without adding safety. Periodic reviews should retire rules that no longer match risks.
+
 ## Key ideas
 - Brickley Smith Zimmerman decision rights making ratifying implementing monitoring collocation knowledge incentives.
 - Performance evaluations rewards compensations promotions metrics organizational architecture systems designs.

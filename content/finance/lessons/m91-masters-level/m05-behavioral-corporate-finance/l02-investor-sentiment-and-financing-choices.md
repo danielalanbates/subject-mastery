@@ -22,6 +22,8 @@ Students should also study timing controls through risk news events windows disc
 
 Students should also examine earnings guidance managerial signaling next lesson following themes following sequence following behavioral corporate finance following. Students should assess motives disclosures consistencies relations. Mispricings valuations clienteles firms. Graduate corporate financiers should master sentiment choices. Financing thus market beliefs capital structures students time cater.
 
+Students should also track issuance aftermarket performance for years. Quick reversals suggest timing skill rather than permanent value creation.
+
 ## Key ideas
 - Baker Wurgler sentiment index fund discounts turnover IPO volumes dividend premiums surveys confidence media.
 - Baker Stein market timing equity issuances overvalued repurchases undervalued long run SEO underperformance.

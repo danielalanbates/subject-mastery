@@ -22,6 +22,8 @@ Students should also study debiasing through devil advocates premortems referenc
 
 Students should also examine investor sentiment financing choices next lesson following themes following sequence following behavioral corporate finance following. Students should assess synergies valuations independents opinions. Value horizons clawbacks disciplines. Graduate behavioral corporate financiers should master overconfidence. Investment thus executive beliefs capital allocations students challenge.
 
+Students should also separate optimism about the firm from optimism about personal skill. Both biases can coexist with different consequences. Surveys and forecast records can distinguish them.
+
 ## Key ideas
 - Overprecision overestimation overplacement managerial overconfidence bias forms measurements intervals peers.
 - Malmendier Tate option exercise late holding proxies investment cash sensitivities merger premiums.

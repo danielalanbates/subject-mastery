@@ -22,6 +22,8 @@ Students should also study governance through bidding wars auctions curses winne
 
 Students should also examine organizational architecture culture next lesson following themes following sequence following behavioral corporate finance following. Students should assess criteria precommitments hurdles auctions fevers. Market loops validations corrections overpayments. Graduate corporate financiers should master merger waves. Feedback thus prices deals learning students connect.
 
+Students should also code payment methods by wave. Stock heavy waves often signal overvaluation currencies. Cash waves reflect credit conditions more strongly.
+
 ## Key ideas
 - Conglomerate leveraged megamerger private equity technology merger waves clustering chronologies industries periods.
 - Mitchell Mulherin industry shocks deregulation technology demand input credit valuation liquidity disturbances.

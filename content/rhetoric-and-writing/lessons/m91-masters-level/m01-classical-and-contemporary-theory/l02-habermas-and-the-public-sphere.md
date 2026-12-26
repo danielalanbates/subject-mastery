@@ -32,6 +32,8 @@ Students should also design counterpublic case studies comparative wise. Paralle
 
 Students should also audit university public forums access wise. Barriers physical linguistic material exclude participants. Inclusion audits reform deliberation.
 
+Students should also chart platform moderation policies discursive wise. Governance rules function as speech regimes. Analysis connects Habermas Foucault productively.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

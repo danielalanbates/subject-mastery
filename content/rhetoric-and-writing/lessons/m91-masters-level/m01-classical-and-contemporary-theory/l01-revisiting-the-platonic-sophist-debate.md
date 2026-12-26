@@ -32,6 +32,8 @@ Students should also reconstruct Sophist fragments from testimonia. Hostile sour
 
 Students should also teach sophist debate through modern ads. Persuasion training continuities surprise students productively. Ancient parallels activate theory.
 
+Students should also publish dialogue staging notes reflective wise. Performance records aid future classical teaching. Documentation extends seminar learning.
+
 ## Key ideas
 - Plato Gorgias flattery cookery rhetoric justice soul care appearances critiques.
 - Protagoras man measure relativism sophistic technē fees virtue teaching fragments.

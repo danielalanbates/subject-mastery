@@ -32,6 +32,8 @@ Students should also write Perelman style arguments short form. Practicing schem
 
 Students should also collect audience value hierarchies empirically. Interviews reveal premises arguers assume wrongly. Data corrects imagined audiences.
 
+Students should also test argument schemes against speeches historical. Corpus exemplars validate technique taxonomies. Evidence grounds Perelman pedagogy.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

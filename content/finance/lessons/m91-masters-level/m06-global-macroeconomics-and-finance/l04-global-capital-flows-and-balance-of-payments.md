@@ -22,6 +22,8 @@ Students should also study reversals through sudden stops flights contagions mis
 
 Students should also examine macroprudential regulation stability final lesson following themes following sequence following global macroeconomics finance following. Students should assess valuation changes transactions positions assets. Dollar funding gaps banks offshore credit. Graduate global macro analysts should master flows payments. Payments thus cross border finance accounts students interpret.
 
+Students should also reconcile flows with international investment positions. Stock changes equal flows plus valuation effects. Persistent gaps indicate recording errors.
+
 ## Key ideas
 - Current goods services primary secondary incomes capital financial accounts BOP double entry identities.
 - BPM six IMF standards compilations errors omissions balancing FDI portfolio other investment reserves.

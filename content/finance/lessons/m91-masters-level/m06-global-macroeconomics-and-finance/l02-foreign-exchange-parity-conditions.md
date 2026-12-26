@@ -22,6 +22,8 @@ Students should also study deviations through risk premiums controls liquidities
 
 Students should also examine sovereign debt country risk next lesson following themes following sequence following global macroeconomics finance following. Students should assess transaction costs arbitrage constraints sheets balances. Nominal real appreciations inflations differentials. Graduate international finance scholars should master parity conditions. Conditions thus exchange linkages arbitrage students exploit.
 
+Students should also publish parity residuals by horizon. Persistent one sided errors reveal risk premiums or measurement problems. Transparent residuals guide hedging decisions.
+
 ## Key ideas
 - Covered interest parity forwards spots differentials arbitrage cross currency basis dollar funding.
 - Uncovered parity expected depreciations risk premiums forward bias carry trade puzzles forecast errors.

@@ -22,6 +22,8 @@ Students should also study mismatches through currency original sins maturities 
 
 Students should also examine global capital flows balance payments next lesson following themes following sequence following global macroeconomics finance following. Students should assess buffers reserves managements debts opportunistic issuances. Political transfer convertibility risks. Graduate country risk specialists should master sovereign credits. Debt thus government solvency markets students judge.
 
+Students should also compare local and foreign currency spreads. Divergence signals transfer risk beyond default risk. Investors should price those risks separately.
+
 ## Key ideas
 - Debt dynamics primary balances interest growth inflation stabilizing surpluses contingent liabilities sustainability.
 - Ratings scales outlooks spreads CDS yields EMBI local foreign currency sovereign market pricing.

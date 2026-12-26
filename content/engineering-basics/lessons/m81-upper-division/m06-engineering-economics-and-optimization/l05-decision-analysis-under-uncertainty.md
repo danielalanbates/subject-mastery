@@ -20,7 +20,7 @@ Students should conclude by computing expected value of sample information for a
 
 
 Students should also compare minimax-regret and expected-value recommendations in a classroom controversy. Regret criteria protect decision makers from the worst hindsight across states. Expected-value criteria exploit assessed probabilities fully. When probabilities are disputed, regret analysis can break ties transparently. Students should state which criterion leadership actually endorses. Criterion choice is a governance decision, not a mathematical inevitability.
-
+ Criterion choice is a governance decision that leadership should state explicitly before analysis begins.
 
 ## Key ideas
 - Decision trees alternatives chance nodes branches foldbacks expected values policies optimal sequential decisions compute.

@@ -20,7 +20,7 @@ Students should conclude by building a complete cash-flow diagram for a financed
 
 
 Students should also practice interpolation between tabulated interest factors when exact rates are unavailable. Linear interpolation on present-worth factors approximates values for intermediate rates. Students should recognize when geometric-gradient series describe growing payment streams in concessions. Ferry tolls, rents, and royalties often grow at constant percentage rates. Those series have their own equivalence factors. Mastering them extends cash-flow modeling beyond flat annuities.
-
+ Mastering geometric-gradient factors extends student modeling beyond flat annuities into growing concessions and royalties.
 
 ## Key ideas
 - Single payment compound present worth factors geometric limits interest periods future sums equivalence derive.

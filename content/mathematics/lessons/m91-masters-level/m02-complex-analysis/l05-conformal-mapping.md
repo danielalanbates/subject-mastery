@@ -17,7 +17,7 @@ Students should also study conformal invariance Laplace equations through domain
 Students should also examine automorphisms disk plane through Liouville classification affine maps entire automorphisms bijective constraints. Students should prove plane automorphisms affine linear forms using Casorati Picard growth arguments. Automorphism group rigidity contrasts disk automorphism richness Poincaré geometries. Function growth constraints classify global conformal self-maps dramatically. Entire automorphisms scarcity illustrates complex rigidity principles forcefully. Classification theorems crown courses foundational theories developed.
 
 Students should also study Joukowsky transformation airfoil profiles aerodynamics classic conformal applications during fluids mathematics exercises. Circle airfoil mappings lift circulation theorems Kutta-Joukowski forces predict. Students should connect Schwarz-Christoffel Möbius fluencies engineering problem solutions historically celebrated. Applied conformal mapping triumphs motivate pure theory learners appreciations. Aerodynamic applications demonstrate complex methods technological impact concretely.
- Concretely impact technological methods complex demonstrate triumphs applied mapping conformal admired pure learners. indeed.
+ Concretely impact technological methods complex demonstrate triumphs applied mapping conformal admired pure learners. indeed. indeed in practice.
 
 ## Key ideas
 - Möbius fractional linear maps circles lines cross-ratio invariants Riemann sphere automorphisms classify.

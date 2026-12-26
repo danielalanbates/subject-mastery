@@ -36,6 +36,8 @@ Students should also publish wreck surveys open access fully. Shared data preven
 
 Students should also coordinate wreck mapping with conservators early. Recovery without treatment destroys finds quickly.
 
+Students should also digitize manifest handwriting with checks. Transcription errors distort route reconstruction.
+
 ## Key ideas
 - Jingdezhen blue white porcelain export routes Indian cotton chintz calico textiles.
 - Spices nutmeg cloves pepper monopolies islands shipwreck cargoes manifests inventories.

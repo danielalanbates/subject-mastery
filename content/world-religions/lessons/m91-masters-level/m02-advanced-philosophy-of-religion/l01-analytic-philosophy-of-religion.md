@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Analytic philosophy religion linguistic analysis logic argument evaluation Swinburne Plantinga Craig positions.
 - Swinburne probabilistic Bayesian confirmation evidence accumulation priors diagramming commitments stated honestly.

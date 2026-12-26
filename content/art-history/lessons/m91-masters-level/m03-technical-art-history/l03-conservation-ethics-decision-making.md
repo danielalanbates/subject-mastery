@@ -30,7 +30,8 @@ Students should also mock cleanings on test panels first. Trials reveal solvent 
 
 Students should also photograph treatments stages sequentially. Documentation protects future conservators well.
 
-Students should also review treatment proposals peer wise. External readers catch ethical blind spots very well indeed today right now.
+Students should also review treatment proposals peer wise. External readers catch ethical blind spots very well Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Brandi restoration theory reversibility recognizability minimal intervention original material respect.

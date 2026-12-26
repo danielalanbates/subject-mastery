@@ -24,7 +24,7 @@ Students should also examine digital literature electronic text code next lesson
 
 Students should also address solarpunk hopeful climate imaginaries. Utopian worldbuilding counters doom fixation. Solutions oriented fictions recruit imagination. Hope is a narrative technology.
 
-Students should also interrogate carbon footprint of publishing itself. Print runs and shipping carry emissions. Material ecocriticism meets book history. Climate reading implicates readers.
+Students should also interrogate carbon footprint of publishing itself. Print runs and shipping carry emissions. Material ecocriticism meets book history. Climate reading implicates readers directly.
 
 ## Key ideas
 - Ghosh Great Derangement uncanny realism probability extreme weather climate fiction.

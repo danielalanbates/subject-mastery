@@ -24,7 +24,7 @@ Students should also examine global anglophone contemporary prize culture final 
 
 Students should also address autofiction beyond Europe and North America. Many traditions blend testimony and invention. Local genre names matter. Comparative life writing expands canon.
 
-Students should also study platform self writing as autofiction adjacent. Social posts perform curated selves daily. Literature absorbs that grammar. Digital selves pressure print forms.
+Students should also study platform self writing as autofiction adjacent. Social posts perform curated selves daily. Literature absorbs that grammar. Digital selves pressure print forms greatly.
 
 ## Key ideas
 - Lejeune autobiographical pact author narrator protagonist identity Doubrovsky autofiction coinage.

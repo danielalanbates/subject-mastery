@@ -26,6 +26,8 @@ Students should also study small presses and independent publishing. Prize ecosy
 
 Students should also address English only prize eligibility debates. Translation inclusion expands world literature. Language rules are cultural policy. Eligibility design shapes canons.
 
+Students should also audit prize rules for language eligibility. English only gates reproduce hegemony structurally. Reform proposals should widen translation access.
+
 ## Key ideas
 - Global anglophone postcolonial Englishes African Asian Caribbean formations linguistic imperialism.
 - Booker Pulitzer Nobel prizes shortlists juries Bourdieu field capital consecration sociology.

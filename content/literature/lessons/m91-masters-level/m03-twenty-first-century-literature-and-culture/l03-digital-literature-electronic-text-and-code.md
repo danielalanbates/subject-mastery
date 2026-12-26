@@ -24,7 +24,7 @@ Students should also examine autofiction crisis subject next lesson following th
 
 Students should also address accessibility in interactive works. Keyboard navigation and screen readers matter aesthetically. Exclusion is a design flaw. Inclusive digital literature expands form.
 
-Students should also compare print adaptations of digital works. Migration changes affordances and meanings. Preservation choices are interpretations. Versioning belongs in digital criticism.
+Students should also compare print adaptations of digital works. Migration changes affordances and meanings. Preservation choices are interpretations. Versioning belongs in digital criticism properly.
 
 ## Key ideas
 - ELO born digital electronic literature hypertext Afternoon Patchwork Girl Joyce Jackson.

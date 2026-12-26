@@ -15,6 +15,9 @@ For practice, students should simulate Taylor rule variants in a small New Keyne
 Students should also study escape clauses and flexibility provisions in fiscal rules during institutional design exercises. Rigid rules bind inappropriately during wars, pandemics, and financial collapses. Well-specified escape clauses suspend targets under verifiable emergencies with mandated correction paths. Independent fiscal councils monitor compliance credibly in several countries. Rule flexibility designed ex ante outperforms ad hoc suspension ex post in preserving credibility.
 
 
+Students should also evaluate nominal income targeting as an alternative monetary framework in comparative policy exercises. Level targeting compensates misses through subsequent opposite policy, stabilizing nominal spending paths. Price-level targeting similarly corrects base drift that inflation targeting tolerates. Makeup strategies improve lower-bound performance by promising future accommodation. Framework comparisons should weigh makeup benefits against communication complexity honestly.
+
+
 ## Key ideas
 - Monetary Taylor rules and fiscal debt or deficit rules anchor expectations through systematic state-contingent responses.
 - Ramsey optimality under commitment contrasts with time inconsistency, motivating delegation and institutional commitment devices.

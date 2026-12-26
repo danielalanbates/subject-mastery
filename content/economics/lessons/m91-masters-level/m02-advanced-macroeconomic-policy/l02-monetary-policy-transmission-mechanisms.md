@@ -15,6 +15,9 @@ For practice, students should trace a hypothetical rate increase through expecta
 Students should also examine distributional transmission through heterogeneous households with differing marginal propensities to consume. Rate changes redistribute resources between savers and borrowers through income and substitution effects. Hand-to-mouth households respond strongly to cash-flow changes while wealthy households respond through asset prices. Representative-agent models miss these offsetting distributional channels entirely. Heterogeneous-agent frameworks increasingly guide central bank scenario analysis for this reason.
 
 
+Students should also trace housing demand responses to mortgage rate changes in household-level data during empirical exercises. Long-term fixed-rate mortgage systems transmit policy through refinancing waves with powerful cash-flow effects. Housing wealth effects on consumption vary with credit access and local price dynamics. Regional housing markets respond heterogeneously to national rate changes through supply elasticities. Such evidence enriches aggregate transmission narratives with sectoral specificity.
+
+
 ## Key ideas
 - Transmission runs from short rates through expectations, asset prices, credit, balance sheets, and exchange rates to spending and inflation.
 - Expectations and forward guidance move long rates today by revising believed future policy paths.

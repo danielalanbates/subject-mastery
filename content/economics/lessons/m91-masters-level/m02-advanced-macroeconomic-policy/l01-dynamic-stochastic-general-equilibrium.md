@@ -15,6 +15,9 @@ For practice, students should build a small New Keynesian model with sticky pric
 Students should also study financial friction extensions in which borrowing constraints and intermediary balance sheets enter equilibrium conditions. Adding occasionally binding collateral constraints generates nonlinear amplification absent from frictionless cores. Estimated financial accelerator parameters often improve crisis-period fit substantially. Such extensions complicate solution methods because constraints bind intermittently across states. Nonlinear solution techniques therefore become necessary rather than ornamental in modern macroeconomics.
 
 
+Students should also confront DSGE models with microeconomic evidence on price setting frequencies and wage rigidity during advanced reading. Survey and scanner data discipline nominal rigidity parameters more credibly than aggregate fit alone. Microfoundations mismatched to micro data undermine policy experiments built upon them. Calibrating stickiness from aggregate moments alone invites criticism from empirical colleagues. Joint macro-micro discipline improves both estimation credibility and policy relevance measurably.
+
+
 ## Key ideas
 - Optimizing households, firms, and policy rules jointly determine equilibrium allocations, prices, and dynamics under random shocks.
 - Euler equations, labor conditions, and New Keynesian Phillips curves form the representative-agent core derived before simulation.

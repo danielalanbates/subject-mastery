@@ -15,6 +15,9 @@ For practice, students should project debt dynamics for a stylized economy under
 Students should also examine maturity structure choices that governments use to manage refinancing risk during seminar work. Short maturities reduce interest costs in calm markets but concentrate rollover risk during stress. Long maturities stabilize financing at higher average cost with credibility benefits. Currency composition choices interact with maturity because foreign issuance adds exchange exposure. Debt management strategy therefore belongs inside sustainability analysis rather than beside it.
 
 
+Students should also study debt restructuring instruments including maturity extensions, coupon reductions, and GDP-linked bonds during advanced reading. GDP-linked instruments index payments to output realizations, sharing cyclical risk between debtor and creditors. Collective action clauses limit holdout disruption during negotiated exchanges. Maturity reprofiling without face-value haircuts preserves market access faster in liquidity crises. Instrument choice should match crisis type rather than applying uniform templates.
+
+
 ## Key ideas
 - Debt dynamics combine primary balances, interest-growth differentials, and stock-flow adjustments governing sustainability paths.
 - Intertemporal constraints link current debt to future surpluses, with nonlinear premia creating crisis thresholds and multiple equilibria.

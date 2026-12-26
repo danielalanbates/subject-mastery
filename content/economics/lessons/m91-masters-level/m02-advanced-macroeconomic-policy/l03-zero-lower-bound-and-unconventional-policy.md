@@ -15,6 +15,9 @@ For practice, students should simulate a New Keynesian model hitting the zero lo
 Students should also study yield curve control as an unconventional framework adopted by several central banks. Pegging specific maturities caps long rates directly, substituting quantity commitments for price expectations alone. Exit from yield curve control risks abrupt repricing when credibility of the peg weakens. Fiscal dominance concerns intensify when central banks absorb issuance at capped yields. Students should compare yield curve control with purchase programs by commitment mechanism.
 
 
+Students should also analyze central bank balance sheet risks arising from large-scale asset holdings during seminar discussion. Duration losses during tightening campaigns can erase capital and complicate remittance policies. Negative equity concerns are operationally manageable for sovereign currency issuers but politically sensitive. Transparency about loss-bearing arrangements preserves independence credibility better than denial. Students should read balance sheet disclosures as policy documents in their own right.
+
+
 ## Key ideas
 - The zero lower bound prevents sufficiently negative real rates during recessions, risking deflationary spirals when expectations adjust adversely.
 - Forward guidance substitutes promised future accommodation for current cuts, with credibility determining effectiveness.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade noise floor evidence in peer selections. Graded evidence prevents megapixel marketing procurement errors.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
+
 ## Key ideas
 - Optical sensors imaging arrays measurements digital into scenes converting calibrated architectures pixel circuits readout charge transfer determining quality image noise models mastering before design system camera students first megapixel preventing confusion marketing.
 - CCD CMOS architectures sensor charge coupled active pixel versus transfer readout pixels tradeoffs fundamentally architectures comparing wise power speed noise systematically choices selection sensor grounding comparison systematic.

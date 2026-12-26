@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade coherence justification in peer selections. Graded justification prevents brightness folklore in procurements.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving justification honesty.
+
 ## Key ideas
 - Optoelectronic semiconductor sources junctions in recombination carrier from light emitting diodes laser diodes threshold coherence differing emitting physics recombination.
 - LED spontaneous emission radiative carrier injection incoherently photons emitting efficiency quantum internal estimating wise devices sample discussions efficacy grounding LED estimation concretely here.

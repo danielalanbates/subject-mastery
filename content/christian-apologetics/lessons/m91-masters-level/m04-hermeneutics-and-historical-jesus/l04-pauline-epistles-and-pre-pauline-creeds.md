@@ -30,6 +30,12 @@ Students should also keep a creeds log for this module. Entries should record pa
 
 Students should then re-read the Corinthian creed in seminar aloud. Slow communal reading exposes formulaic rhythm directly. Discussion debates clause boundaries. Rhythm aids source perception surprisingly.
 
+Students should also log creed candidates from assigned readings. Logged candidates become seminar isolation material.
+
+Students should also present creed defenses in seminar rotation. Spoken criteria defense sharpens dating claims.
+
+Students should also archive presented defenses with dated revisions. Versioned defenses show evolving confidence judgment.
+
 ## Key ideas
 - Pre-Pauline creeds First Corinthians fifteen received delivered tradition death resurrection summaries earliest.
 - Identification criteria non-Pauline vocabulary parallelism Aramaic remnants fragments testing convergence.

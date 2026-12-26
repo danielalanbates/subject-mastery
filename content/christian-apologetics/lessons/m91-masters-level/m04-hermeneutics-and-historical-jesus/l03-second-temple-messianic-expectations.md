@@ -30,6 +30,12 @@ Students should also keep an expectations log for this module. Entries should re
 
 Students should then re-read one expectation text in seminar. Slow reading exposes features summaries homogenize. Discussion restores diversity. Primary plurality corrects textbook singularity.
 
+Students should also log expectation texts from assigned readings. Logged texts become seminar map material.
+
+Students should also present expectation maps in seminar rotation. Spoken map defense sharpens novelty claims.
+
+Students should also archive presented maps with dated revisions. Versioned maps show evolving diversity judgment.
+
 ## Key ideas
 - Second Temple messianic diversity Davidic priestly prophetic heavenly expectations mapping consensus absence.
 - Psalms Solomon righteous king political purge Jerusalem features hope royal characterization summary.

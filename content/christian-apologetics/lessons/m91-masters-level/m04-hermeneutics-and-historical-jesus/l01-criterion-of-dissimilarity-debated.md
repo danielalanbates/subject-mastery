@@ -30,6 +30,12 @@ Students should also keep a criteria log for this module. Entries should record 
 
 Students should then re-read one classic form critical passage in seminar. Slow reading exposes assumptions modern summaries flatten. Discussion debates assumptions directly. Primary method texts discipline later reactions.
 
+Students should also log criterion applications from assigned readings. Logged applications become seminar verdict material.
+
+Students should also present dissimilarity verdicts in seminar rotation. Spoken two front defense sharpens method.
+
+Students should also archive presented verdicts with dated revisions. Versioned verdicts show evolving method judgment.
+
 ## Key ideas
 - Dissimilarity criterion Judaism church double difference authenticity kernel form criticism origins logic.
 - Bultmann school community transmission reconstruction step reasoning fair presentation before demolition.

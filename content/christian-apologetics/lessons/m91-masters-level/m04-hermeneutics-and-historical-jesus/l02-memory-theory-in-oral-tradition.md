@@ -30,6 +30,12 @@ Students should also keep a memory studies log for this module. Entries should r
 
 Students should then re-read one Dunn passage in seminar. Slow reading exposes qualifications summaries often drop. Discussion restores the qualifications. Primary nuance prevents slogan memory theory.
 
+Students should also log memory studies from assigned readings. Logged studies become seminar implication material.
+
+Students should also present memory models in seminar rotation. Spoken model defense sharpens interdisciplinary claims.
+
+Students should also archive presented models with dated revisions. Versioned models show evolving interdisciplinary judgment.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

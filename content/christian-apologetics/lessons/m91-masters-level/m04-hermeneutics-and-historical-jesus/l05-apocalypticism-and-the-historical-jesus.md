@@ -30,6 +30,12 @@ Students should also keep an apocalyptic sayings log for this module. Entries sh
 
 Students should then re-read Schweitzer excerpt in seminar. Slow reading exposes rhetorical force summaries dull. Discussion debates force versus evidence. Primary persuasion deserves analysis itself.
 
+Students should also log apocalyptic sayings from assigned readings. Logged sayings become seminar dossier material.
+
+Students should also present framework fits in seminar rotation. Spoken fit defense sharpens portrait claims.
+
+Students should also archive presented fits with dated revisions. Versioned fits show evolving framework judgment.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

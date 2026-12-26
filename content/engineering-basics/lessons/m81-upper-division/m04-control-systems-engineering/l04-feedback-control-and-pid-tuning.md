@@ -13,6 +13,9 @@ For practice tune PI PID loops reaction ultimate gain methods anti windup deriva
 Students should tune a simulated temperature loop by the Ziegler-Nichols reaction-curve method in the laboratory session. They record the process reaction curve from a step test on the simulator. From dead time and time constant they compute proportional, integral, and derivative settings. Students should then observe offset, overshoot, and actuator movement in closed loop. Retuning with more conservative internal-model settings usually reduces oscillation. Comparing both tunings teaches robustness better than any lecture.
 
 
+Students should implement anti-windup protection in a simulated level-control loop during laboratory work. They drive the valve to saturation with a large setpoint change and watch integral accumulation. Without anti-windup the loop overshoots badly after saturation ends. Back-calculation and clamping schemes both prevent that pathology. Students should tune the tracking time constant and justify its value. Anti-windup competence separates industrial controllers from textbook toys.
+
+
 ## Key ideas
 - Proportional gains bands offsets steady errors disturbances loop gains stabilities only controllers limit.
 - Integral action times reset offsets eliminate accumulations errors windups saturations actuators anti windup require.

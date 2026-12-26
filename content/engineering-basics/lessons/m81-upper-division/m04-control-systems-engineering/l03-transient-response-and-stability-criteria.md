@@ -13,6 +13,9 @@ For practice compute transient metrics second order systems Routh arrays stabili
 Students should compute rise time, peak time, and percent overshoot for a standard second-order servo in class. They should vary damping ratio from zero point two to one point two and tabulate each metric. The table shows why specifications ask for damping near zero point seven in many servos. Students should also compute the two-percent settling time for each case. Speed and smoothness trade off in ways numbers make unavoidable.
 
 
+Students should apply the Routh array to a cubic characteristic polynomial with a symbolic gain parameter. They should find the gain range for stability and the oscillation frequency at the boundary. Auxiliary polynomials at marginal gain give the sustained oscillation frequency directly. Students should verify that frequency by factoring poles at the critical gain. This exercise connects algebraic criteria to observable hunting in servos. It also prepares PID stability-limit experiments.
+
+
 ## Key ideas
 - Second order underdamped critically overdamped step rise peak settling overshoot metrics zeta omega formulas govern.
 - Natural frequency damping ratio pole locations s planes dominance residues time responses shapes determine.

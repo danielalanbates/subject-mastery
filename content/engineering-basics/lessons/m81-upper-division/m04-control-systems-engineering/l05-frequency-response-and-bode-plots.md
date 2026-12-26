@@ -13,6 +13,9 @@ For practice construct Bode plots margins crossovers resonant peaks bandwidths s
 Students should construct Bode plots for a third-order servo transfer function by hand before using software. They list poles and zeros, break frequencies, and initial magnitude slope. Asymptotic magnitude segments change by twenty decibels per decade at each first-order break. Phase contributions accumulate from minus ninety degrees per pole across roughly two decades. Students should then read gain and phase margins directly from their plots. Software checks afterward catch arithmetic slips.
 
 
+Students should interpret phase margin physically in seminar discussion. A phase margin of thirty degrees roughly corresponds to a well-damped closed loop with modest overshoot. Margins below twenty degrees ring noticeably after steps. Margins above sixty degrees feel sluggish even when stable. Students should connect those impressions to sensitivity peaks on Bode plots. That connection turns margin numbers into design intuition.
+
+
 ## Key ideas
 - Bode magnitude decibels log frequencies asymptotes break slopes poles zeros corners phase curves plot.
 - Pole zero factors first double orders slope changes twenty decibel decades phase contributions accumulate.

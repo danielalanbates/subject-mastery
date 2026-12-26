@@ -13,6 +13,9 @@ For practice reduce block diagrams Mason formulas feedback sensitivities disturb
 Students should reduce a nested three-loop diagram by hand in a structured exercise. They should label every summing junction sign before moving any block. Most reduction errors come from dropped negative signs at pickoff points. After reducing, they should verify the result by Mason's formula independently. Agreement between block algebra and Mason calculations gives students confidence. Disagreement almost always traces to a junction-sign error worth hunting.
 
 
+Students should analyze sensitivity functions for a feedback loop with controller and plant blocks. The sensitivity S divides parameter disturbances by one plus loop gain. Where loop gain is large, sensitivity shrinks and tracking improves. Where loop gain is small, disturbances pass through almost unchanged. Students should sketch sensitivity against frequency and mark the waterbed effect. Raising bandwidth in one band necessarily raises sensitivity peaks elsewhere.
+
+
 ## Key ideas
 - Series cascade products parallel summing feedback closed loop denominators block algebra rules reductions govern.
 - Summing junctions pickoff points takeoffs moving blocks commutation rules carefully reductions preserve transfers inputs.

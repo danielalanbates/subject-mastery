@@ -13,6 +13,9 @@ For practice derive transfer functions mechanical electrical systems partial fra
 Students should model a series RL circuit and a mass-spring-damper side by side in a seminar exercise. Both systems produce second-order transfer functions with analogous effort and flow variables. Computing step responses from each transfer function by partial fractions makes the analogy concrete. Students should point to the poles and explain the damping in physical terms for each system. Analogical modeling becomes reliable once students can move between domains without mixing units.
 
 
+Students should derive transfer functions from differential equations with nonzero initial conditions carefully. The standard transfer function assumes zero initial conditions, so nonzero states enter as additional forcing terms. Students should separate zero-state response from zero-input response in their derivations. That separation matters in servo start-up problems and in disturbance rejection calculations. Examiners penalize students who silently drop initial-condition terms. Explicit bookkeeping prevents that common loss of marks.
+
+
 ## Key ideas
 - Laplace pairs derivatives s multiplications initials impulses steps exponentials sinusoids transforms tables convert.
 - Transfer functions output input ratios zero initials differential polynomials poles zeros relative degrees define systems.

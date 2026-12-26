@@ -28,6 +28,8 @@ Students should also build paradigmatic tables Greek morphology systematically d
 
 Students should also describe Greek synchronically system states snapshots stages before diachronic etymologies histories language properly precede analyses.
 
+Students should also map phonemic inventories oppositions Greek structural phonology. Distributional tests establish meaningful units sound language.
+
 ## Key ideas
 - Saussure sign signifier signified arbitrariness langue parole collective system distinctions.
 - Paradigmatic syntagmatic axes selections combinations structural axes Greek morphology tables.

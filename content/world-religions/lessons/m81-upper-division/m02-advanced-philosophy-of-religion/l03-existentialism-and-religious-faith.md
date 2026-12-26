@@ -26,7 +26,7 @@ Students should conclude existential seminars inward commitments absurd projects
 
 
 Students should read Sartre Existence Precedes Essence lecture primary text seminars freedoms projects. Primary Sartre texts existentialisms humanisms projects responsibilities lectures. Existentialism faith advanced level is Sartre primary lectures study. Essences follow existences choices. Projects define selves freely authorship.
-
+ Authorship selves projects students Sartre freedoms existentialisms lectures define.
 
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.

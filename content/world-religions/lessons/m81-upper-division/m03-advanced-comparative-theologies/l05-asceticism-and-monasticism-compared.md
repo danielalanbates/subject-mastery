@@ -13,6 +13,9 @@ For practice compare desert Benedictine Buddhist Hindu Islamic renunciations rul
 Islamic zuhd Sufi asceticism students examine worldly renunciations heart purifications retreats khalwa dhikr remembrances sheikhs disciples. Zuhd detachments dunya world ascetic Prophet Muhammad ascetic models Sufi orders tariqas disciplined paths. Students should compare Sufi renunciations Christian Buddhist Hindu monastic aims. Asceticism compared advanced level is Sufi zuhd asceticisms summations. Hearts purified remembrances retreats. Sheikh guides disciples path tariqa.
 
 
+Students should chart ascetic systems solitudes communalities rules motivations liberations traditions seminars. Charts hermits cenobites sanghas sannyasis Sufis renunciations aims sanctions communal solitaries. Asceticism monasticism compared advanced level is ascetic charting practice seminars. Disciplines mapped traditions. Motivations distinguished liberations salvations.
+
+
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.
 - Buddhist vinaya sangha mendicancy celibacy precepts homeless renunciations nirvana paths communal discipline.

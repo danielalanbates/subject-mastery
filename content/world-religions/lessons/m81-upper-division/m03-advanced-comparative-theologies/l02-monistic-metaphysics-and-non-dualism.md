@@ -13,6 +13,9 @@ For practice compare Advaita Spinoza Tao unity appearances identities complement
 Kashmir Shaivism nondualism students glimpse Shiva consciousness recognition pratyabhijna manifestation abhasa freedoms. Pratyabhijna recognition Shiva selves identities manifestations freedoms consciousness lights. Students should compare Shaivite recognition Advaita identities Spinoza modes monisms. Monistic metaphysics advanced level is Shaivite recognition nondualism summations. Selves recognize Shiva identities. Manifestations appear consciousness freely.
 
 
+Students should diagram monistic systems Brahman substance Tao Shiva identities appearances modes recognitions forms. Diagrams monisms distinctions dissolutions problems arguments traditions. Monistic metaphysics advanced level is monism diagramming practice seminars. Unities mapped systems. Appearances explained epistemically metaphysically.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

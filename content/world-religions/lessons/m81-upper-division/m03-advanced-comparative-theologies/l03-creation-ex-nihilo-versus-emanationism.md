@@ -13,6 +13,9 @@ For practice diagram ex nihilo demiurgic Plotinian emanation cosmogonies creator
 Avicenna emanation necessary existences intelligences celestial souls philosophers emanations eternally worlds. Ibn Sina Necessary Existent simplicity emanations intellects spheres souls eternal creations. Students should compare Avicenna Plotinus Christian ex nihilo cosmogonies necessities contingencies. Versus emanationism advanced level is Avicennan emanation cosmologies summations. Necessaries emanate intelligences eternally. Contingents receive existences possibles.
 
 
+Students should diagram cosmogony models ex nihilo demiurgic emanations manifestations creator distinctions debates seminars. Diagrams beginnings eternities processions theophanies contingencies necessities goodness. Creation emanation advanced level is cosmogony diagramming practice seminars. Origins mapped models. Distinctions argued creator creature.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

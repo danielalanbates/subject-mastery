@@ -13,6 +13,9 @@ For practice compare soteriological diagnoses remedies ends Christian Hindu Budd
 Islamic falah students examine success worlds hereafter deeds judgments mercy intercessions prophetic salvations hopes. Falah diagnoses misguidance remedies guidance prophets scriptures deeds mercies. Students should compare falah Christian salvation Hindu liberation Buddhist nirvana ends evidences. Comparative soteriology advanced level is Islamic salvation hopes summations. Deeds weighed judgment mercies intercede prophets hopes.
 
 
+Students should diagram soteriological diagnoses remedies ends saviors paths traditions comparative charts seminars. Diagrams sins ignorances cravings misguidances remedies graces knowledges paths awakenings mercies deeds. Comparative soteriology advanced level is diagnosis remedy charting practice. Problems mapped traditions. Remedies compared ends salvific.
+
+
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.

@@ -38,6 +38,8 @@ Students should also calculate tessellation crossings on paper. Manual boundary 
 
 Students should also compare geometric distances across keys. Transposition invariance emerges from models clearly.
 
+Students should also name configuration types before measuring. Taxonomy precedes metric calculation usefully.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

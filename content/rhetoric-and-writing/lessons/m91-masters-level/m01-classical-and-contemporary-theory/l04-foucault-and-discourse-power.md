@@ -28,6 +28,8 @@ Students should also trace surveillance discourses archives present. Foucault an
 
 Students should also code statements eligibility rules archives wise. Speaker permissions become visible patterns. Analysis quantifies discursive authority.
 
+Students should also map confessional technologies contemporary writing. Therapy and social media avowals shape subjects. Foucault analytics remain diagnostic.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

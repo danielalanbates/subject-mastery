@@ -28,6 +28,8 @@ Students should also compare Plato Isocrates educational programs. Rival rhetori
 
 Students should also stage Gorgias readings aloud seminar wise. Vocal performance reveals irony dialogic staging. Embodiment deepens classical comprehension.
 
+Students should also reconstruct Sophist fragments from testimonia. Hostile sources require triangulation methodological care. Reconstruction is scholarly advocacy too.
+
 ## Key ideas
 - Plato Gorgias flattery cookery rhetoric justice soul care appearances critiques.
 - Protagoras man measure relativism sophistic technē fees virtue teaching fragments.

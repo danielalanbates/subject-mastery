@@ -28,6 +28,8 @@ Students should also map contemporary counterpublics digitally. Hashtags and for
 
 Students should also interview deliberative forum participants reflectively. Lived experiences test communicative ideals empirically. Qualitative data grounds sphere theory.
 
+Students should also design counterpublic case studies comparative wise. Parallel publics differ by inclusion structures. Comparison tests Fraser refinements.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

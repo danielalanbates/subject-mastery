@@ -28,6 +28,8 @@ Students should also practice dissociation on policy debates. Splitting concepts
 
 Students should also diagram audience premises before unit debates. Mapping values prevents strawman arguments. Preparation improves persuasion ethics.
 
+Students should also write Perelman style arguments short form. Practicing schemes builds analytical fluency. Production teaches reception.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

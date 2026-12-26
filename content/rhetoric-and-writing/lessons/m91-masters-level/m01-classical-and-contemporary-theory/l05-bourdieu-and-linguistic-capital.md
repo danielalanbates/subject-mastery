@@ -28,6 +28,8 @@ Students should also audit hiring language requirements critically. Job ads enco
 
 Students should also survey students linguistic repertoires assets first. Inventories recognize resources schools overlook. Asset mapping guides inclusive teaching.
 
+Students should also study professional jargon as capital fields. Occupational codes gatekeep belonging powerfully. Linguistic socialization deserves analysis.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

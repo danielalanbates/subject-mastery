@@ -20,7 +20,7 @@ Students should conclude by interpreting shadow prices from a solver report in p
 
 
 Students should also relax integrality in a small integer program and inspect the LP bound. The relaxed optimum bounds the integer optimum and guides branch-and-bound search. Students should identify fractional variables and branching choices that resolve them. Engineering design often needs indivisible choices, such as whole pumps or sites. LP relaxation manages expectations about how much integrality costs. That gap analysis informs whether exact solving is worthwhile.
- Branch-and-bound search resolves fractional choices in integer programs arising from indivisible engineering designs. Students should report LP relaxation gaps when justifying exact integer solutions.
+ Branch-and-bound search resolves fractional choices in integer programs arising from indivisible engineering designs. Students should report LP relaxation gaps when justifying exact integer solutions. in seminar reports that follow.
 
 ## Key ideas
 - LP variables objectives linear constraints feasible polytopes vertices optima corners linear functions attain.

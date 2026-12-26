@@ -26,6 +26,8 @@ Students should also negotiate interlibrary loan timelines early. Rare scores tr
 
 Students should also save database alerts for new publications. Current awareness prevents literature gaps forming. Alerts are bibliographic maintenance.
 
+Students should also consult librarians before major searches. Reference expertise saves weeks floundering. Collaboration improves retrieval quality.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

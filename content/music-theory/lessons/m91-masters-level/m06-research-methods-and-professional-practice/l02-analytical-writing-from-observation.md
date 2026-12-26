@@ -26,6 +26,8 @@ Students should also maintain analytical journals dated entries. Listening diari
 
 Students should also draft abstracts before full manuscripts. Compression clarifies arguments early stages. Abstracts become proposals seeds.
 
+Students should also workshop analytical drafts peer wise regularly. External readers exposes assumed knowledge gaps. Community accelerates revision quality.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

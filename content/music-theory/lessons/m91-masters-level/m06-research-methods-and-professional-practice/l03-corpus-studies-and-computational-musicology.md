@@ -26,6 +26,8 @@ Students should also address copyright in encoded scores. Modern editions restri
 
 Students should also version corpora releases with changelogs. Users need know encoding changes affecting analyses. Releases support reproducibility scholars.
 
+Students should also validate encodings against recordings aurally. Listening checks symbolic representations independently. Ears audit data effectively.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

@@ -26,6 +26,8 @@ Students should also seek mentorship across career stages continuously. Advisors
 
 Students should also rehearse conference papers timed strictly. Timing discipline respects audiences sessions. Practice prevents rushed endings.
 
+Students should also target journals fit audiences specifically. Venue choice shapes reception chances significantly. Strategy precedes submission decisions.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

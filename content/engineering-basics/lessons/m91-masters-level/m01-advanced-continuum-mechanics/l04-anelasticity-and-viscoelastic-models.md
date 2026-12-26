@@ -36,6 +36,8 @@ Students should also present identification briefings in seminar rotation. Spoke
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
 
+Students should also grade fitting honesty in peer briefings. Graded honesty prevents Prony overfitting in simulation specs.
+
 ## Key ideas
 - Anelasticity viscoelastic delayed recoverable deformation elastic viscous extremes between creep relaxation hysteresis models capture.
 - Maxwell Kelvin Voigt spring dashpot elements relaxation creep responses step functions deriving characteristic behavior elements.

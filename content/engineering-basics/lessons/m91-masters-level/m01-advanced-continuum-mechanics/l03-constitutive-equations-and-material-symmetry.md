@@ -36,6 +36,8 @@ Students should also present symmetry reductions in seminar rotation. Spoken cou
 
 Students should also archive presented reductions with dated revisions. Versioned reductions show evolving symmetry judgment.
 
+Students should also grade constants counting in peer reductions. Graded counting prevents parameter proliferation in material models.
+
 ## Key ideas
 - Constitutive equations stress deformation history relations material symmetry invariance requirements constants reduction independence.
 - Elasticity tensor major minor symmetries stiffness components reducing isotropic cubic transversely isotropic classes counting.

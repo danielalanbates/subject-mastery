@@ -36,6 +36,8 @@ Students should also present yield briefings in seminar rotation. Spoken surface
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
 
+Students should also grade criterion fit in peer briefings. Graded fit prevents default von Mises abuse in forming codes.
+
 ## Key ideas
 - Plasticity theory permanent deformation yield stress exceeded elastic plastic response demarcation criteria yield surface geometry.
 - Tresca maximum shear hexagonal principal stress space loci plane stress plotting geometry revealing visual.

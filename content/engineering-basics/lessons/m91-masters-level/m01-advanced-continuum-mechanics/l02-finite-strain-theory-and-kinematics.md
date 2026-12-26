@@ -36,6 +36,8 @@ Students should also present kinematics derivations in seminar rotation. Spoken 
 
 Students should also archive presented derivations with dated revisions. Versioned derivations show evolving intuition judgment.
 
+Students should also grade measure selection in peer derivations. Graded selection prevents infinitesimal misuse at large strains.
+
 ## Key ideas
 - Finite strain kinematics deformation gradient reference current configurations mapping large deformations exact description.
 - Polar decomposition rotation stretch left right tensors factorization unique physical interpretation sample motions.

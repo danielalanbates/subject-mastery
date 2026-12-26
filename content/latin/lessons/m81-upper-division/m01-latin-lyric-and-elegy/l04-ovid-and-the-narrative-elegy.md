@@ -15,6 +15,11 @@ Ovid exile poetry Tristia letters Augustus pleas Tomis isolation elegiac laments
 Metamorphoses narrative transitions tales links gods transformations erotic violence themes modern readings critical discomforts. Students should confront sexual violence myths Ovid retellings women voices transformations silences readings perspectives. Fasti fragmentary calendar unfinished exile interruption projects scales. Ovid narrative elegy advanced level is genre fluidity myth retelling ironic mastery exile adaptation. Students tracing voices transformations read Ovid surfaces depths responsibly. Heroines complain. Gods transform. Poets exile themselves narrating.
 
 
+Ovidian pentameter wit students should hear couplets closures punch lines. Elegiac couplets setup hexameter expansions pentameter epigrammatic turns reversals lovers observations witty generalizations. Ars Amatoria precepts examples anecdotes myths applications didactic parody lessons comic serious layers. Students reading couplets aloud pauses pentameter breaks comic timing effects performances capture. Ovid fluency deceptive simplicity vocabulary syntax regular hexameter variations fewer spondaic substitutions. Hexameter regularities students scan patterns narrative speeds Metamorphoses transformations momentum. Narrative elegy advanced level is couplet storytelling timing mastery. Pentameters snap shut. Tales transform swiftly.
+
+Heroides students should read letters aloud female voices rhetorical impersonation exercises ancient progymnasmata traditions. Ethopoeia speech in character training schools Ovid letters literary expansions exercises grand. Students composing ethopoeia letters myths practice Ovidian techniques voices arguments situations. Narrative elegy advanced level includes writing exercises imitations ancient rhetorical education. Heroines voices students inhabit learn Ovid art. Impersonate responsibly. Read aloud carefully.
+
+
 ## Key ideas
 - Ovid elegy narrative expansiveness Amores Ars Heroides Metamorphoses Fasti genre mastery displays.
 - Corinna persona cycles elegiac stock situations wit ironic variants programmatic poems frame.

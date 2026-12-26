@@ -15,6 +15,11 @@ Horace epodes iambic predecessors Archilochus blame meters invective experiments
 Odes book four later Augustan celebrations Drusus Tiberius stepsons campaigns poems closing Horace career retrospectives. Carmen Saeculare choral hymn games Augustus commission public lyric ceremonial voices. Students should examine Horace late odes ceremonial functions aging poet laureate roles. Meter personas politics Horace corpus arcs Philippi shield abandonment young soldier old age honors. Horace Roman Odes advanced level is career lyric synthesis Augustan Rome. Students mapping books meters personas read Horace whole poet. Youth wars. Age sings. Odes endure monuments.
 
 
+Horace sympotic poems wine drinking songs guests occasions voices convivial philosophies students contextualize performances. Odes addressees Maecenas friends lovers soldiers politicians lyric occasions network readings reveal. Students anthologized odes alone lose addressee occasions sequences books architecture. Horace recusatio proems epic refusals lyric modesty poses politics patronage negotiations. Roman Odes advanced level is occasional lyric systems books addressees occasions meters. Students mapping addressees occasions meters read Horace convivial Rome. Wine pours arguments. Friends receive odes.
+
+Greek lyric models Horace transforms students using Greek texts translations compare Horace adaptations topics meters Romanizations. Sappho Alcaeus fragments Horace odes intertexts scholarly source studies. Anacreontic wine love songs Horace convivial versions symposium traditions. Roman Odes advanced level is intertextual lyric adaptation Greek Rome. Students tracing models innovations appreciate Horace synthesis originality. Greek songs Romanize. Horace signs adaptations.
+
+
 ## Key ideas
 - Roman Odes one three one six programmatic Augustan moral regeneration ancestral exempla themes.
 - Alcaic Sapphic aeolic stanzas Horace Greek adaptations Latin lyric architectures innovate.

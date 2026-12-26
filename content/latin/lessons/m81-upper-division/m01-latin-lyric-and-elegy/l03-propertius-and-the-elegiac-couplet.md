@@ -15,6 +15,11 @@ Propertius book four Roman aetiological elegies topography history themes expand
 Elegiac tradition after Propertius Tibullus simplicity pastoral Tibullan elegies countryside innocence death themes contrasts Propertius urban sophistication. Students comparing elegists modes Ovid fluency Tibullus plainness Propertius density genre spectrum Augustan elegy map complete. Elegiac couplet advanced level is genre system poets differentiate voices conventions. Students reading elegists comparatively hear Augustan elegy diversity styles movements. Couplets fall. Voices differentiate.
 
 
+Commentary use Propertius students should practice efficiently. Mythological dictionaries place name indexes annotations editions unpack allusions poems syntax students gloss unfamiliar references before interpreting lines. Propertius hyperbaton separations adjective noun distant words order puzzles syntactic parsing techniques exercises. Students should parse couplets clauses connect separated modifiers agreement endings before translating word order English. Density rewards grammatical patience rushed translations miss myths arguments couplets encode. Propertius difficultysystematic reading skills advanced Latin training builds gradually.
+
+Elegiac persona exclusus amator locked doors lover night vigils poems stock scenes variations students inventory genre conventions. Cynthia door poems guardian watchmen rival exclusions lover theatrical performances. Propertius book endings Cynthia renunciation speeches death dreams underworld address poems lover commitments tested. Students should track persona developments books sequences not isolate poems anthologies alone. Elegiac couplet advanced level is living genre conventions couplets enact variations. Locked doors open interpretations. Cynthia speaks back lovers.
+
+
 ## Key ideas
 - Elegiac couplet hexameter pentameter pairs distich units erotic elegy poems structure.
 - Pentameter two dactylic hemiepeis medial breaks restricted substitutions scans distinguish.

@@ -30,7 +30,7 @@ Students should also share syntheses with trusted peers. External readers spot g
 
 Reflectors should also schedule annual revisits deliberately. Growth changes which lessons matter most.
 
-Students should also invite mentors to review draft syntheses carefully together right now today.
+Students should also invite mentors to review draft syntheses carefully together right now today soon.
 
 ## Key ideas
 - Kolb concrete experience reflective observation abstract conceptualization active experimentation learning cycle styles.

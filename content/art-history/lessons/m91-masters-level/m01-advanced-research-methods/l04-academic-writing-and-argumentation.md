@@ -32,7 +32,7 @@ Writers should also end paragraphs with analytic payoffs. Summaries without anal
 
 Students should also keep style sheets for recurring terms. Consistency signals editorial care visibly. Glossaries help long manuscripts cohere well.
 
-Students should also test introductions on naive readers. Opening clarity predicts whole manuscript reception very well indeed today now.
+Students should also test introductions on naive readers. Opening clarity predicts whole manuscript reception very well indeed today right now.
 
 ## Key ideas
 - Claims warrants evidence conclusions argument anatomy paragraph topic evidence analysis.

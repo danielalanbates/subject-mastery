@@ -22,6 +22,8 @@ Students should also study technologies through RPA scripts APIs lakes warehouse
 
 Students should also examine ethics contemporary issues next module following themes following sequence following ethics contemporary issues following. Students should assess aging repeats roots remediations processes changes. Alert fatigue control failures owners. Graduate audit managers should master continuous assurance. Monitoring thus real time controls accountability organizations students assure.
 
+Students should also test monitors after system upgrades. Interface changes can silently break extracts. Regression tests keep continuous assurance reliable.
+
 ## Key ideas
 - Continuous near continuous full population auditing tests rules thresholds duplicates segregations ERP extractions.
 - CCM purchases payables payroll journals controls alerts overrides approvals dormant vendors investigations routing.

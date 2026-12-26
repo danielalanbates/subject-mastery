@@ -22,6 +22,8 @@ Students should also study changes through year edits risk factors MDNA boilerpl
 
 Students should also examine digital ledger forensics next lesson following themes following sequence following data analytics forensic accounting following. Students should assess size industry controls peer benchmarks lengths. Market reactions enforcement outcomes textual features. Graduate disclosure scientists should master text analytics. Disclosures thus language risks signals students decode.
 
+Students should also version dictionaries and preprocessing steps. Small list changes can alter firm rankings noticeably. Reproducible pipelines let readers audit those choices.
+
 ## Key ideas
 - Loughran McDonald sentiment uncertainty litigious constrain dictionaries filings proportions tone measurements.
 - Fog Flesch Kincaid readability syllables sentences words complexity obfuscation plain English disclosures.

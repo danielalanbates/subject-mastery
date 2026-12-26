@@ -22,6 +22,8 @@ Students should also study correlations through application operating network lo
 
 Students should also examine continuous auditing monitoring next lesson following themes following sequence following data analytics forensic accounting following. Students should assess copies originals write protections hash mismatches notes. Observations inferences evidence handling. Graduate examiners should master digital evidence. Ledger forensics thus electronic accounting truths investigators reconstruct.
 
+Students should also document every search term and filter. Courts and reviewers must be able to reproduce selections. Transparent queries protect credibility under challenge.
+
 ## Key ideas
 - Forensic imaging hashes write blockers chain custody legal holds servers databases backups preservation.
 - ERP SAP Oracle NetSuite permissions segregations audit trails deletions modifications overrides approvals logs.

@@ -22,6 +22,8 @@ Students should also study evaluations through precision recall AUC PR threshold
 
 Students should also examine textual analysis disclosures next lesson following themes following sequence following data analytics forensic accounting following. Students should validate point time correctness deployment simulations. Investigator feedback labels refreshes. Graduate data scientists should master fraud operations. ML thus adaptive financial crime detection students engineer responsibly.
 
+Students should also report performance separately by channel and segment. Aggregate scores can hide weak spots where fraud concentrates. Segment reports guide staffing and feature work.
+
 ## Key ideas
 - Transactions ledgers invoices payments features velocities amounts merchants devices geographies histories labels outcomes.
 - Logistic forests boosting SVM neural classifiers ensembles nonlinear hyperparameters fraud prediction models.

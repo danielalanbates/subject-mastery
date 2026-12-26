@@ -23,7 +23,7 @@ Students should write rhetoric ethics guidelines preaching advertising evangelis
 
 
 Students should practice rhetorical analyses sermons advertisements speeches ethos pathos logos techniques. Analyses enthymemes manipulations integrity judgments speeches. Ethics persuasion advanced level is rhetorical analysis practice seminars. Appeals identified. Manipulations exposed.
-
+ Exposed manipulations speeches analyses students integrity judgments practice seminars.
 
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.

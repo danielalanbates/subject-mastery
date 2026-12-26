@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade scaling claim realism in peer briefings. Graded realism prevents square law abuse at short channels.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving realism honesty.
+
 ## Key ideas
 - Short channel effects transistors length channel depletion widths approaching drain induced barrier lowering velocity saturation behavior reshaping transistor.
 - Long channel square law saturation quadratic overdrive gate dependences classically assumptions failure identifying where numerically corrections channel short grounding.

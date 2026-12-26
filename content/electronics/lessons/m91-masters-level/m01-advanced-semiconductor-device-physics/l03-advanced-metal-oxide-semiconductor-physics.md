@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade threshold prediction method in peer briefings. Graded method prevents nominal only design errors here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving method honesty.
+
 ## Key ideas
 - Advanced metal oxide semiconductor physics MOS capacitor transistor operation extending threshold voltage shifts charges work functions effects channel short.
 - Band diagrams MOS capacitor flat band accumulation depletion inversion regimes sketches bending band each regime carefully voltage gate sweeps tracing.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade gap prediction honesty in peer briefings. Graded honesty prevents naive band citation in device papers.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving gap honesty.
+
 ## Key ideas
 - Quantum mechanics semiconductors Bloch waves periodic potentials crystal explaining band structures periodicity from theory.
 - Schrodinger periodic potentials Bloch theorem solutions modulated periodic functions nearly free models gaps deriving emergence electron.

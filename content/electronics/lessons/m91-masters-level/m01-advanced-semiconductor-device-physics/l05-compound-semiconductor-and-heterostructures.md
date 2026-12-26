@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade strain balance justification in peer designs. Graded justification prevents relaxation surprises in epitaxy campaigns.
 
+Students should also archive graded designs with dated revisions. Versioned grades show improving strain honesty.
+
 ## Key ideas
 - Compound semiconductors heterostructures dissimilar materials joining engineered gaps band mobilities elements group combining wells quantum gases dimensional two creating joining.
 - Alloy composition band gap engineering direct indirect transitions tuning bowing parameters interpolation models gaps band using composition beneficially optoelectronics.

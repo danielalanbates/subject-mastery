@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade confidence band honesty in peer briefings. Graded honesty prevents critical Reynolds slogan misuse here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving band honesty.
+
 ## Key ideas
 - Stability theory laminar disturbance amplification turbulence transition predicting linear infinitesimal perturbations eigenvalue problems tracking analysis.
 - Orr Sommerfeld normal modes spatial temporal growth rates ansatz separation profiles shear sample deriving expressions.

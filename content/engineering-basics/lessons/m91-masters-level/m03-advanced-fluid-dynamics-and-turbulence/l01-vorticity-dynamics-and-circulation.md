@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade assumption statement quality in peer briefings. Graded statements prevent circulation misuse in lift calculations.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving assumption honesty.
+
 ## Key ideas
 - Vorticity dynamics curl velocity rotation fluid motion circulation line integral loops strength measuring.
 - Kelvin circulation theorem material loops conservation baroclinic torques absent viscosity deriving assumptions barotropic inviscid.

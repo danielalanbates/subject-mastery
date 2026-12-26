@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade validation honesty in peer briefings. Graded honesty prevents coefficient tuning masquerading as validation here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving validation honesty.
+
 ## Key ideas
 - RANS Reynolds averaged Navier Stokes turbulence closure modeled stresses boundary layer eddy viscosity near wall relations.
 - Boussinesq hypothesis turbulent stress mean strain rate proportional analogy isotropy assumptions deriving definitions eddy viscosity.

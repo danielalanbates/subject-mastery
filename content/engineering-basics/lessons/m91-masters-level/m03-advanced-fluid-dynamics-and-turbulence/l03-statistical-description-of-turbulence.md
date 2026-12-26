@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade convergence reporting in peer briefings. Graded reporting prevents under sampled spectra publication here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving reporting honesty.
+
 ## Key ideas
 - Statistical description turbulence averages correlations instantaneous fields replacing Reynolds decomposition mean fluctuations separating.
 - Reynolds stress closure problem momentum equations deriving averaging operations time ensemble budgets emerging terms.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade verification completeness in peer briefings. Graded completeness prevents single mesh contour publishing here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving verification honesty.
+
 ## Key ideas
 - Computational fluid dynamics discretization governing equations algebraic systems converting finite volume difference spectral methods.
 - Finite volume cell balances fluxes conservation discretely guaranteeing convection diffusion sample cell deriving discretization.

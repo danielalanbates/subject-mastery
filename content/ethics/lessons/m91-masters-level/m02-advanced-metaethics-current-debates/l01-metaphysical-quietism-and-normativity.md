@@ -28,6 +28,8 @@ Students should also note that quietism itself faces meta questions. Declaring q
 
 Students should also trace influence on moral particularism. Quietist sympathies support case based reasoning. Principles may distort situated judgment. Practice first theories later.
 
+Students should also compare quietism with deflationism about truth. Both resist substantive metaphysical inflation. Therapy and deflation share anti foundational instincts.
+
 ## Key ideas
 - Quietist dissolution metaphysical questions language games forms of life Wittgenstein practices.
 - McDowell sensibility conceptual capacities world mindedness reasons responsiveness moral perception.

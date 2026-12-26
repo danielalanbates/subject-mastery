@@ -28,6 +28,8 @@ Students should also consider ecological validity of vignettes. Artificial cases
 
 Students should also publish null results and failed replications. File drawers distort experimental philosophy. Transparency norms serve cumulative progress. Negative findings deserve journals too.
 
+Students should also report demographics of every sample fully. Age, culture, and expertise distributions condition conclusions. Demographic transparency is methodological honesty.
+
 ## Key ideas
 - Knobe Weinberg Nichols Stich armchair cases Gettier trolley vignette surveys demographics.
 - Cross cultural variation order framing WEIRD samples restrictionism Singer reliability critiques.

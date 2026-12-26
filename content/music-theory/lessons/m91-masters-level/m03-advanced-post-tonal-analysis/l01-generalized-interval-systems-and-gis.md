@@ -26,6 +26,8 @@ Students should also connect GIS to set class theory. Interval vectors become fu
 
 Students should also embed rhythmic intervals in GIS systems. Temporal spaces mirror pitch isomorphisms revealingly. Generality was Lewin central ambition throughout.
 
+Students should also teach GIS with integer pitch exercises. Arithmetic play builds abstract fluency gradually. Numbers demystify post tonal systems.
+
 ## Key ideas
 - Lewin generalized interval systems interval functions embeddings generators cycles.
 - Pitch class modulo arithmetic integer spaces chromatic whole tone interval cycles.

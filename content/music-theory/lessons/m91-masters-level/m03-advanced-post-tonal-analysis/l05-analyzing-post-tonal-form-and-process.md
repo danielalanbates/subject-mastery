@@ -26,6 +26,8 @@ Students should also study spectralism as process music. Harmonic spectra genera
 
 Students should also timeline process changes measure by measure. Micro tracking reveals gradual transformations clearly. Granularity complements whole piece listening.
 
+Students should also graph gesture contours using software timelines. Visual trajectories support process arguments persuasively. Tools extend analytical perception.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

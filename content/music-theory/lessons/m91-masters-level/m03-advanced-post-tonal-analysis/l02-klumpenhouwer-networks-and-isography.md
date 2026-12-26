@@ -26,6 +26,8 @@ Students should also teach network reading visually first. Students see relation
 
 Students should also draw isographies for home row collections. Familiar sets become network laboratories pedagogically. Hand graphs build relational intuition.
 
+Students should also compare networks across transpositions systematically. Invariance patterns emerge through repeated mapping. Comparison validates isography claims.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

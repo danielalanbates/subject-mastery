@@ -26,6 +26,8 @@ Students should also connect sets to jazz and popular harmony. Chord collections
 
 Students should also segment film cues with set labels. Media repertories test post tonal methods practically. Theory earns relevance through application.
 
+Students should also compute interval vectors for jazz voicings. Popular chords become set laboratories too. Repertory breadth strengthens theory.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

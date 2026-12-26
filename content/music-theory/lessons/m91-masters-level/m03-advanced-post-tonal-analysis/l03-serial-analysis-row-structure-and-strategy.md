@@ -26,6 +26,8 @@ Students should also connect serialism to electronic studios. Princeton and Colu
 
 Students should also audiate aggregates as pitch fields. Saturation hearing supports hexachord recognition aurally. Total chromatic contexts need listening training.
 
+Students should also construct matrices for favorite rows manually. Hand matrices teach invariance locations visibly. Paper construction precedes software use.
+
 ## Key ideas
 - Twelve tone rows P I R RI forms matrices Babbitt Schoenberg Webern operations.
 - Hexachordal combinatoriality aggregates partitions invariants derived rows sources.

@@ -26,6 +26,8 @@ Students should also include fairness constraints where outcomes affect people. 
 
 Analysts should also show near optimal alternatives. Decision makers benefit from seeing tradeoffs explicitly. Slightly suboptimal but robust plans often win approval.
 
+Students should also reoptimize after major disruptions. Static plans decay when conditions change suddenly. Rolling horizons keep recommendations relevant.
+
 ## Key ideas
 - Descriptive diagnostic predictive prescriptive analytics stages summaries causes forecasts recommendations.
 - Linear programming objectives constraints simplex corners feasible shadow prices dual sensitivities.

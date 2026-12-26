@@ -28,6 +28,8 @@ Product teams should also test recommendations for diversity and fatigue. Narrow
 
 Operations teams should also audit automation exceptions weekly. Manual queues reveal where models fail. Exception patterns guide the next training round.
 
+Students should also instrument override rates by user group. Wide variation signals training or trust problems.
+
 ## Key ideas
 - Supervised unsupervised reinforcement paradigms labels clusters anomalies agents actions rewards learning.
 - Marketing recommendations propensities churn pricing chatbots demand campaign applications ML.

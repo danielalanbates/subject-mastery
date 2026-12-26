@@ -28,6 +28,8 @@ Champions should also share small wins broadly. Early successes recruit skeptics
 
 Teams should also retire unused dashboards regularly. Metric sprawl confuses leaders and wastes maintenance. Curation is part of culture building.
 
+Students should also celebrate well run failed experiments. Punishing failures teaches people to hide them. Learning celebrations sustain experimentation.
+
 ## Key ideas
 - Davenport Harris analytical beginnings aspirations companies competitors maturity stages capabilities.
 - Data literacy questioning analyzing communicating managers hypotheses statistics training skills.

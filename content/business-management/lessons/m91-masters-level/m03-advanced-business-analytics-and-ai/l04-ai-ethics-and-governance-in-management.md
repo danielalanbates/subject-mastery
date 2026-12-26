@@ -26,6 +26,8 @@ Students should also test models with synthetic edge cases. Rare inputs often tr
 
 Governance teams should also retire models that cannot be monitored. Unobservable systems cannot be governed responsibly. Sunset decisions protect the organization.
 
+Students should also involve affected communities in design reviews. Lived experience reveals harms metrics can miss.
+
 ## Key ideas
 - Design development deployment monitoring retirement lifecycles NIST govern map measure manage RMF.
 - EU AI Act unacceptable high limited minimal biometrics employment credit enforcement classifications duties.

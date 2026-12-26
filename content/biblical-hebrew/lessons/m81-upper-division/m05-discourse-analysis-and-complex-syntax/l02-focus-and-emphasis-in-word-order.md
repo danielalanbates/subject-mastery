@@ -1,0 +1,28 @@
+# Focus and Emphasis in Word Order
+
+Focus emphasis word order Hebrew clauses constituents fronted topics foci constituents positions prominence given new information statuses. Verb subject object default orders narrative clauses fronted objects subjects adverbials emphases contrasts topics shifts. Students must learn information structure Hebrew syntax fronting topicalization focal constituents contrastive emphases discourse functions. Focus emphasis advanced level is clause constituent prominence information flow grammar. Fronting highlights. Defaults background.
+
+Default VSO orders students parse narrative clauses. Verb initial mainline events subjects objects following syntaxes narrative sequences. Nominal clauses subject predicate orders topics comments beginnings. Students should map default orders clauses genres narratives laws poetry. Word order advanced level is canonical constituent sequences Hebrew clauses. Verbs lead narratives. Subjects topic nominal clauses.
+
+Fronting objects emphases students identify movements. Object fronted clause initial before verbs subjects focal contrasts exclusions surprises. Adverbial frontings time place settings topics frames. Students should test fronting claims discourse contexts given new statuses contrast alternatives. Focus emphasis advanced level is constituent fronting pragmatics. Fronted objects focalize. Adverbials frame topics.
+
+Pronoun subjects emphases students examine independent pronouns subjects verbs. Pronoun subjects before verbs contrastive topics exclusions they themselves emphases. Students should distinguish pronoun subjects required forms narrative continuities emphatic subjects foci. Word order advanced level is pronominal subject emphasis grammar. Pronouns front topics. Emphases contrast participants.
+
+For practice map clause orders topics foci frontings pronouns given new statuses passages. Focus and Emphasis in Word Order at advanced level is constituent prominence information structure Hebrew syntax. Students testing frontings discourse contexts read Hebrew emphasis accurately. Verbs default lead. Frontings highlight foci.
+
+Object fronting Genesis narratives students examine topicalized objects first clauses emphases. Object fronted clauses before subjects verbs surprises rescues emphases. Students should test object frontings given new contrasts. Focus emphasis advanced level is object topicalization syntax. Objects front rescue emphases. Subjects follow verbs.
+
+Adverbial fronting settings students parse time place phrases clause initial frames. Temporal locative frontings scene settings topics backgrounds. Students should distinguish frame adverbials foci constituents positions. Word order advanced level is frame setting syntax. Times front scenes. Places ground episodes.
+
+
+Subject frontings pronouns contrasts students distinguish emphatic pronoun subjects required continuities. Independent pronouns before verbs exclusive contrasts topics. Students should test pronoun subjects given new statuses. Focus emphasis advanced level is pronominal fronting pragmatics. Pronouns emphasize selves. Zeros continue topics.
+
+Verb frontings narrative emphases students examine verb initial surprises commands. Verb initial imperatives orders events emphases. Students should map verb positions peaks commands. Word order advanced level is verbal prominence syntax. Verbs command frontally. Events peak initially.
+
+
+## Key ideas
+- Default verb subject object narrative orders nominal subject predicate clauses canonical sequences form.
+- Fronted objects adverbials clause initial emphases contrasts topics frames constituent movements mark.
+- Independent pronoun subjects contrastive topics exclusions emphases participants before verbs signal.
+- Given new information statuses discourse contexts fronting claims students test alternatives.
+- Information structure prominence clause positions Hebrew syntax functions authors exploit emphases.

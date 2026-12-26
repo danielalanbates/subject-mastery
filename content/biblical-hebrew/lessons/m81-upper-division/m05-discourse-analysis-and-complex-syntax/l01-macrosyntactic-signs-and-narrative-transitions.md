@@ -1,0 +1,28 @@
+# Macrosyntactic Signs and Narrative Transitions
+
+Macrosyntactic signs narrative transitions Hebrew discourse markers waw consecutive sequences disjunctive waw scene shifts time place participants boundaries. Waw consecutive wayyiqtol mainline narrative sequence events chains episodes advances foregrounds. Disjunctive waw waw pronoun subjects clause openings backgrounds circumstances simultaneous scenes settings. Students must learn macrosyntax discourse segmentation narrative transitions episodes paragraphs arguments structures. Macrosyntactic signs advanced level is Hebrew discourse architecture boundaries mainlines. Wayyiqtol advances. Disjunctives background.
+
+Wayyiqtol narrative sequence students parse forms functions. Waw consecutive imperfect verbs short forms narrative past sequences mainlines episodes Genesis Samuel Kings histories. Students should chain wayyiqtol verbs episodes events advances backgrounds interruptions. Macrosyntactic signs advanced level is narrative mainline grammar. Consecutives advance stories. Disjunctives interrupt backgrounds.
+
+Disjunctive waw clauses students identify backgrounds. Waw plus pronoun noun subject clause openings circumstantial simultaneous actions settings simultaneous mainlines. Temporal locative phrases fronted clauses scene settings. Students should distinguish consecutive sequences disjunctive backgrounds clauses narratives. Narrative transitions advanced level is waw syntax discourse functions. Pronouns disjoin. Waws sequence.
+
+Discourse markers boundaries students catalogue. Temporal phrases then in those days after these things scene transitions, summarising phrases, vocatives speech introductions quotative frames next module. Students should mark boundary features pericopes episodes arguments paragraphs. Macrosyntactic signs advanced level is Hebrew text segmentation grammar. Markers open episodes. Waws close units chains.
+
+For practice map wayyiqtol chains disjunctive backgrounds passage boundaries markers episodes. Macrosyntactic Signs and Narrative Transitions at advanced level is waw consecutive disjunctive discourse architecture segmentation. Students chaining mainlines backgrounds read Hebrew narrative structures. Wayyiqtol marches events. Waw disjoints settings.
+
+Wayyiqtol chain breaks students identify disjunctive interruptions backgrounds flashbacks simultaneous clauses. Consecutive chains broken pronoun subjects temporal phrases fronted adverbials backgrounds. Students should mark chain interruptions episodes functions. Macrosyntactic signs advanced level is narrative interruption grammar. Chains break backgrounds. Flashbacks disjoin.
+
+Episode boundaries summaries students mark narrative closings transitions openings. Summaries recapitulate episodes scenes shifts new settings persons times. Students should outline Genesis episodes boundaries waw chains settings. Narrative transitions advanced level is episode macrosyntax. Closings summarize. Openings disjoin scenes.
+
+
+Participant shifts boundaries students mark name introductions pronoun switches settings changes. New participants episodes openings full names descriptions. Students should chart participant boundaries Genesis Samuel narratives. Macrosyntactic signs advanced level is participant boundary grammar. Names introduce casts. Pronouns continue participants.
+
+Temporal phrases transitions students catalogue then after days evening morning narrative clocks. Time adverbials scene shifts episodes chronologies. Students should map temporal boundaries pericopes days. Narrative transitions advanced level is temporal macrosyntax. Days open scenes. Evenings close episodes.
+
+
+## Key ideas
+- Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.
+- Disjunctive waw pronoun subject openings backgrounds circumstances simultaneous settings clauses interrupt.
+- Temporal locative scene phrases transitions boundaries episodes paragraphs segments mark.
+- Macrosyntactic markers summaries vocatives quotatives discourse units openings closings signal.
+- Narrative foreground background functions waw forms students distinguish clauses chains parse.

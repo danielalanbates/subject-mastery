@@ -22,6 +22,10 @@ Students should also study applications through macroeconomic views risk budgets
 
 Students should also examine risk parity strategy design next lesson following themes following sequence following quantitative asset management following. Students should assess confidence sensitivities taus views. Walk forward backtests allocations robustness. Graduate portfolio managers should master allocation models. Allocation thus priors views portfolios students construct.
 
+Students should also compare posterior portfolios with equilibrium weights. Large deviations should correspond to strong views. Unexplained tilts often reveal optimizer artifacts.
+
+Allocators should also archive view rationales and data sources. Future committees need to know why views were expressed. Documentation supports accountability when views fail.
+
 ## Key ideas
 - Reverse optimization market capitalizations implied equilibrium returns risk aversion weights Black Litterman priors.
 - Absolute relative views confidence matrices tau scaling posterior expected returns blending formulas.

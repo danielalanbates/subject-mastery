@@ -22,6 +22,8 @@ Students should also study operations through executions borrows recalls locates
 
 Students should also examine Black Litterman allocation model next lesson following themes following sequence following quantitative asset management following. Students should assess capacities turnovers costs capitals. Neutral hedged portfolios deviations. Graduate portfolio quants should master stat arb. Arbitrage thus statistical pricing relationships traders exploit.
 
+Students should also report spread half lives by pair. Fast reverting spreads suit short holds, while slow ones tie up capital. Pair rankings should weigh speed against expected profit.
+
 ## Key ideas
 - Pairs cointegration ADF Johansen unit roots hedge ratios spreads residuals stationary relationships formations.
 - Ornstein Uhlenbeck mean reversion half lives z scores entry exit thresholds stop holding periods.

@@ -22,6 +22,10 @@ Students should also study implementations through AUM flows costs taxes capacit
 
 Students should also examine backtesting pitfalls overfitting next lesson following themes following sequence following quantitative asset management following. Students should assess timing confidences uncertainties sizings. Valuation crowding constraints rotations. Graduate allocators should master factor strategies. Timing thus premiums cycles exposures students manage.
 
+Students should also decompose smart beta returns into factor and residual parts. Residual returns may reflect stock selection or timing luck. Attribution prevents repackaged beta from masquerading as alpha.
+
+Managers should also cap single factor concentration. Extreme tilts amplify drawdowns when crowded factors reverse. Risk budgets should constrain factor exposures explicitly.
+
 ## Key ideas
 - Equal fundamental volatility quality momentum value smart beta indexes rules buffers capitalization benchmarks.
 - Fama French market size value Carhart momentum five factor profitability investment premiums models.

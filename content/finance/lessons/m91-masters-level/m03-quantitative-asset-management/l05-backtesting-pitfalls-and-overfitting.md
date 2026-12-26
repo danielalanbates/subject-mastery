@@ -22,6 +22,8 @@ Students should also study realism through commissions spreads slippages impacts
 
 Students should also examine advanced derivatives engineering next module following themes following sequence following advanced derivatives engineering following. Students should assess pilots capitals fills latencies scales. Regimes breaks stresses volatilities correlations. Graduate quants should master backtest skepticism. Overfitting thus past noise future losses students guard.
 
+Students should also stress test parameter neighborhoods. Brittle optima surrounded by poor neighbors signal overfitting. Smooth performance plateaus are more credible.
+
 ## Key ideas
 - Look ahead survivorship data snooping multiple testing false discoveries historical biases corrections.
 - Curve fitting parameters thresholds in sample out sample gaps degrees freedom trial counts.

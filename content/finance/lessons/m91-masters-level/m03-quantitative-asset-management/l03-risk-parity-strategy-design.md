@@ -22,6 +22,8 @@ Students should also study implementation through futures swaps financing collat
 
 Students should also examine smart beta factor timing next lesson following themes following sequence following quantitative asset management following. Students should assess suitability drawdown capacities clients leverages. Crisis correlations diversifications assumptions failures. Graduate allocators should master parity strategies. Strategy thus balanced risk budgets portfolios students allocate.
 
+Students should also rebalance risk budgets, not just weights. Volatility changes can drift contributions materially. Scheduled risk checks restore intended budgets.
+
 ## Key ideas
 - Risk contributions marginal volatilities correlations Euler budgets equalizations assets groups factors.
 - Leveraged low volatility bonds commodities equity risk targets all weather growth inflation regimes.

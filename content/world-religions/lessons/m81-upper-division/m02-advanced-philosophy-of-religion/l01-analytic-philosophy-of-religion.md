@@ -29,7 +29,7 @@ Students should read Plantinga God Freedom Evil ontological modal arguments prim
  Actualizations worlds freedoms students Plantinga defenses formalize arguments modal.
 
 Students should compare Anselm Plantinga ontological arguments greatest conceivable maximal greatness possible worlds premises. Comparative ontological essays necessity existence great making properties. Analytic religion advanced level is comparative ontological essays writing. Anselm conceives greatly existing. Plantinga possibilizes maximal greatness modally.
- Modally possibilized greatness students Plantinga arguments maximal properties evaluate. Maximal properties evaluated arguments students ontological essays present. Ontological essays should separate validity questions from possibility premise disputes clearly. Premise disputes separated validity students ontological arguments evaluate fairly.
+ Modally possibilized greatness students Plantinga arguments maximal properties evaluate. Maximal properties evaluated arguments students ontological essays present. Ontological essays should separate validity questions from possibility premise disputes clearly. Premise disputes separated validity students ontological arguments evaluate fairly. Fairly evaluated ontological arguments students validity soundness distinguish seminars.
 
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.

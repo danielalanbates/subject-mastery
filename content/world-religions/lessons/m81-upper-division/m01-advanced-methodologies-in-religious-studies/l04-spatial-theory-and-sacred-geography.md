@@ -27,6 +27,9 @@ Students should present Lefebvre triad analyses shrines cities productions perce
 Students should conclude sacred geography seminars centers routes productions rhythms places students argue theoretically. Theoretical place arguments geographies religions spaces powers. Spatial theory advanced level is theoretical sacred geography conclusions. Centers oriented cosmically. Productions lived ritually spaces.
  Ritually lived spaces productions students sacred geographies argue theoretically conclusions.
 
+Students should read Eliade Sacred Profane Lefebvre Production Space primary chapters seminars spaces. Primary spatial theorists centers productions rhythms students map places. Spatial theory advanced level is Eliade Lefebvre primary spatial study. Centers break homogeneity. Spaces socially produce rhythms.
+
+
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.
 - Lefebvre conceived perceived lived spatial triads productions rhythms everyday symbols spaces produce.

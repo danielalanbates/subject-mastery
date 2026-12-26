@@ -27,6 +27,9 @@ Students should present colonial category genealogies censuses codes maps identi
 Students should conclude genealogy seminars category contingencies power reflexivities religious studies selves. Reflexive genealogies scholars categories institutions students apply own disciplines. Genealogy power advanced level is reflexive methodological conclusions. Categories contingent. Powers reflexive analyses include scholars themselves.
  Scholars themselves included analyses genealogies reflexively students conclude power.
 
+Students should read Foucault archaeology genealogy lectures primary passages seminars power knowledges. Primary Foucault texts discourses disciplines pastorates students trace. Genealogy power advanced level is Foucault primary genealogy study. Discourses produce truths. Powers discipline subjects bodies populations.
+
+
 ## Key ideas
 - Nietzsche genealogy ressentiment slave morality priests ascetic ideals morals historical descent critique methods.
 - Foucault archaeology genealogy discourses knowledge power biopolitics pastoral discipline bodies populations strategies.

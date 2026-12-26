@@ -27,6 +27,9 @@ Students should present epoché description exercises peers evaluate brackets in
 Students should conclude phenomenology seminars lived religion bodies practices experiences descriptions foundations. Foundations lived religions phenomenology ethnography CSR methods triangulate. Phenomenology lived experience advanced level is methodological foundations conclusions. Experiences described primarily. Interpretations follow descriptions disciplined.
  Disciplined descriptions interpretations follow experiences students phenomenology seminars produce.
 
+Students should read Husserl Cartesian Meditations intentionality noesis noema primary passages seminars. Primary Husserl texts phenomenological reductions consciousness analyses students engage. Phenomenology lived advanced level is Husserl primary reductions study. Meditations reduce prejudices. Intentionalities correlate acts objects.
+
+
 ## Key ideas
 - Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.
 - Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.

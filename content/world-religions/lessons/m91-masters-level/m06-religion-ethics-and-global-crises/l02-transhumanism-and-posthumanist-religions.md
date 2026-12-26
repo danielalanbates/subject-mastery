@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Transhumanism technological transcendence biological limits enhancement machine intelligence posthumanist religions sacralized versions projects.
 - Humanity Plus singularity literature enhancement trajectories organizational manifestos founding summary neutral evaluation theological before.

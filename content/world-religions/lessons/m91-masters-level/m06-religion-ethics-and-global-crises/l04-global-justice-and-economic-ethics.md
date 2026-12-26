@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Global justice wealthy societies duties poor neighbors borders across economic ethics markets redistribution vocation weighing.
 - Jubilee gleaning debt release Israelite responsibility laws biblical economic texts close exegesis historical context.

@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Just war criteria legitimate authority just cause proportionality last resort permission strict moral framework.
 - Pacifism refusal killing altogether Anabaptist Quaker testimonies scripturally grounded ecclesiology peace church witness articulation.

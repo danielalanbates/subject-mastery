@@ -28,7 +28,7 @@ Evaluators should also sample nonparticipants for comparisons. Counterfactuals n
 
 Reporters should also publish uncertainty ranges beside monetized values. Point estimates hide valuation judgment. Ranges communicate honesty to stakeholders.
 
-Students should also revisit theories of change annually. Context shifts can break assumed pathways. Updated theories keep indicators relevant.
+Students should also revisit theories of change annually. Context shifts can break assumed pathways. Updated theories keep indicators relevant for decisions today.
 
 ## Key ideas
 - Inputs activities outputs outcomes impacts chains theories change assumptions indicators pathways.

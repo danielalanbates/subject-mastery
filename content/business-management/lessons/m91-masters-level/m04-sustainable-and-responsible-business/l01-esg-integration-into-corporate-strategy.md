@@ -24,7 +24,7 @@ Students should also examine circular economy business models next lesson follow
 
 Students should also stress test portfolios against transition scenarios. Stranded assets reveal hidden carbon exposure. Scenario results should inform capital plans annually.
 
-Boards should also require ESG data quality ratings. Estimates vary widely in reliability. Decision makers need uncertainty flags beside headline scores always.
+Boards should also require ESG data quality ratings. Estimates vary widely in reliability. Decision makers need uncertainty flags beside headline scores always visible.
 
 ## Key ideas
 - Environmental social governance pillars emissions labors rights boards ethics transparency dimensions.

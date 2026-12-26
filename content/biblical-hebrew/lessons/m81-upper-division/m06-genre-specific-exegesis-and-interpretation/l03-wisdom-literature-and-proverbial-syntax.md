@@ -20,6 +20,11 @@ Qohelet refrains conclusions students trace fear God keep commandments enjoy por
 Better-than sayings Proverbs students collect comparative choices life death wisdom folly wealth health. Better sayings comparative evaluations proverb lines. Students should table better-than pairs values. Proverbial syntax advanced level is comparative wisdom evaluations. Better little. Choosings contrast lives.
 
 
+Job whirlwind speeches students parse divine questions creation power wisdom beyond friends retribution. Whirlwind theophany speeches animals Leviathan Behemoth wonders arguments. Students should outline Job divine speeches forms theologies. Wisdom literature advanced level is theophany wisdom limits. God answers questions. Job repents dust.
+
+Proverb personified Wisdom students read chapters eight nine houses feasts ways cries. Wisdom Lady invitations streets feasts foolish woman counter invitations. Students should compare Wisdom Folly personifications calls. Proverbial syntax advanced level is personified wisdom invitations. Wisdom feasts. Folly seduces contrastively.
+
+
 ## Key ideas
 - Proverb bicola antithetic synonymous synthetic sayings sentence teachings cola relations form.
 - Better-than comparatives imperatives parental instructions motivations consequences proverb forms teach.

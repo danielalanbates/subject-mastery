@@ -20,6 +20,11 @@ Lexical field theologies students map covenant grace righteousness faith words d
 Genre theological syntheses students produce canon readings laws prophets wisdom apocalypses theologies integrated. Biblical theologies genre grammars speakers covenants wisdom timetables. Students should outline canon theological movements genres voices. Integration advanced level is canonical grammar theology synthesis. Covenants progress. Genres witness theologies.
 
 
+Syntactical theology claims students test progressions aspect tense fallacies commentaries expose. Perfect tense theologies completed salvation claims waw consecutive providence overclaims cases. Students should audit popular grammar theology assertions evidence. Integrating advanced level is fallacy audit theological grammar. Claims proportioned. Evidence constrains doctrines.
+
+Discourse grammar theologies students integrate waw mainlines backgrounds providence foregrounds narratives. Narrative theologies discourse markers summaries peaks theological emphases. Students should argue providence foreground background evidence passages. Grammar theological advanced level is discourse theological method. Mainlines foreground providence. Backgrounds frame settings.
+
+
 ## Key ideas
 - Grammar theology integration observations inferences doctrinal conclusions evidence proportioned exegetical method requires.
 - Waw consecutive providence infinitive absolute certainty theological claims syntax alternative readings test.

@@ -20,6 +20,11 @@ Daniel seventy weeks chronology students calculate apocalyptic timetables years 
 Zechariah temple rebuilding visions students contextualize Darius dates Zerubbabel lampstand mountains grace emphases post exilic temple. Students should map Zechariah rebuilding prophecies temple priests king messiahs. Hebrew apocalyptic advanced level is post exilic vision temple hope. Zerubbabel builds. Joshua priests. Mountains flatten grace.
 
 
+Daniel statue metals head gold silver bronze iron feet clay kingdoms successions students map. Statue kingdoms Babylon Media Persia Greece Rome identifications debates. Students should argue kingdom identifications historical evidence texts interpretations. Apocalyptic Hebrew advanced level is Daniel kingdom symbolism debates. Metals succeed empires. Stone smites kingdoms theologically.
+
+Zechariah horses night patrol students interpret earth rest oppressors ages temple judgments. Horses colored riders patrols reports rest after exile oppressions. Students should map Zechariah vision cycles historical contexts Darius. Hebrew apocalyptic advanced level is Zechariah patrol visions temple. Horses report earth. Riders rest judgments pending.
+
+
 ## Key ideas
 - Daniel visions beasts horns kingdoms interpreters angelic dialogues Aramaic Hebrew bilingual reports frame.
 - Zechariah night visions horses horns lampstand measuring cycles Darius temple rebuilding sequences form.

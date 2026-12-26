@@ -20,6 +20,11 @@ Covenant blessings curses Deuteronomy twenty eight students map sanctions obedie
 Law collections Exodus Leviticus Numbers students compare apodictic casuistic distributions genres. Covenant Code holiness laws priestly laws apodictic Decalogue forms. Students should classify laws collections theologies. Covenantal language advanced level is law collections genre histories. Codes differ forms. Priests legislate holiness.
 
 
+Sanctions clauses law collections students compare penalties executions compensations fines deaths statutes. Apodictic sanctions implicit covenant curses explicit case penalties. Students should table sanction forms collections. Legal prose advanced level is sanction syntax comparisons. Cases penalize explicitly. Commands curse implicitly.
+
+Priestly laws Leviticus students parse purity holiness syntaxes ritual prescriptions. Holiness code chapters peoples priests offerings impurities clean unclean judgments. Students should outline Leviticus legal prose ritual theologies. Covenantal language advanced level is priestly legal rhetoric. Holiness separates. Purity regulates worship.
+
+
 ## Key ideas
 - Casuistic laws if protasis apodosis case penalties conditional legal syntax stipulate cases.
 - Apodictic commands Decalogue absolute prohibitions unconditional thou shalt forms covenant laws.

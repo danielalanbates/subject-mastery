@@ -1757,7 +1757,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 740
+      "words": 740,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m01-advanced-probability-theory/l02-advanced-conditional-expectation": {
       "date": "2026-12-25",
@@ -1768,7 +1775,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 774
+      "words": 774,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m01-advanced-probability-theory/l03-martingales-in-discrete-time": {
       "date": "2026-12-25",
@@ -1779,7 +1793,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 725
+      "words": 725,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m01-advanced-probability-theory/l04-optional-stopping-theorems": {
       "date": "2026-12-25",
@@ -1790,7 +1811,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 754
+      "words": 754,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m01-advanced-probability-theory/l05-advanced-convergence-concepts": {
       "date": "2026-12-25",
@@ -1801,7 +1829,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 821
+      "words": 821,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m02-advanced-statistical-inference/l01-decision-theory-and-loss-functions": {
       "date": "2026-12-25",
@@ -1812,7 +1847,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 746
+      "words": 746,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m02-advanced-statistical-inference/l02-admissibility-and-stein-paradox": {
       "date": "2026-12-25",
@@ -1823,7 +1865,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 814
+      "words": 814,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m02-advanced-statistical-inference/l03-asymptotic-efficiency-and-fisher-information": {
       "date": "2026-12-25",
@@ -1834,7 +1883,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 761
+      "words": 761,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m02-advanced-statistical-inference/l04-likelihood-ratio-tests-and-wilks-theorem": {
       "date": "2026-12-25",
@@ -1845,7 +1901,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 776
+      "words": 776,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m02-advanced-statistical-inference/l05-nonparametric-estimation-and-kernel-density": {
       "date": "2026-12-25",
@@ -1856,7 +1919,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 805
+      "words": 805,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l01-matrix-formulation-of-linear-models": {
       "date": "2026-12-25",
@@ -1867,7 +1937,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 760
+      "words": 760,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l02-multicollinearity-and-ridge-regression": {
       "date": "2026-12-25",
@@ -1878,7 +1955,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 766
+      "words": 766,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l03-lasso-and-variable-selection": {
       "date": "2026-12-25",
@@ -1889,7 +1973,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 825
+      "words": 825,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l04-linear-mixed-effects-models": {
       "date": "2026-12-25",
@@ -1900,7 +1991,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 843
+      "words": 843,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l05-response-surface-methodology": {
       "date": "2026-12-25",
@@ -1911,7 +2009,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 818
+      "words": 818,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l01-conjugate-priors-and-exponential-families": {
       "date": "2026-12-25",
@@ -1922,7 +2027,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 814
+      "words": 814,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l02-metropolis-hastings-algorithms-in-practice": {
       "date": "2026-12-25",
@@ -1933,7 +2045,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 826
+      "words": 826,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l03-gibbs-sampling-and-data-augmentation": {
       "date": "2026-12-25",
@@ -1944,7 +2063,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 837
+      "words": 837,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l04-hierarchical-bayesian-modeling": {
       "date": "2026-12-25",
@@ -1955,7 +2081,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 857
+      "words": 857,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l05-bayesian-model-selection-and-dic": {
       "date": "2026-12-25",
@@ -1966,7 +2099,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 934
+      "words": 934,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l01-bias-variance-tradeoff-in-prediction": {
       "date": "2026-12-25",
@@ -1977,7 +2117,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 830
+      "words": 830,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l02-splines-and-additive-models": {
       "date": "2026-12-25",
@@ -1988,7 +2135,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 861
+      "words": 861,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l03-tree-ensembles-and-random-forests": {
       "date": "2026-12-25",
@@ -1999,7 +2153,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 932
+      "words": 932,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l04-support-vector-machines-and-kernels": {
       "date": "2026-12-25",
@@ -2010,7 +2171,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 904
+      "words": 904,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l05-clustering-and-dimensionality-reduction": {
       "date": "2026-12-25",
@@ -2021,7 +2189,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 873
+      "words": 873,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l01-potential-outcomes-and-causal-inference": {
       "date": "2026-12-25",
@@ -2032,7 +2207,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 877
+      "words": 877,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l02-instrumental-variables-and-regression-discontinuity": {
       "date": "2026-12-25",
@@ -2043,7 +2225,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 932
+      "words": 932,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l03-survival-analysis-and-censored-data": {
       "date": "2026-12-25",
@@ -2054,7 +2243,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 915
+      "words": 915,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l04-spatial-statistics-and-point-processes": {
       "date": "2026-12-25",
@@ -2065,7 +2261,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 962
+      "words": 962,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l05-missing-data-mechanisms-and-imputation": {
       "date": "2026-12-25",
@@ -2076,7 +2279,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 962
+      "words": 962,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

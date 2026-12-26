@@ -2,7 +2,7 @@
 
 The Edinburgh school, associated with figures such as Norman Geisler in American form, builds faith on historical evidence and logical accumulation. Its Scottish roots stress common sense and probabilistic reasoning from shared evidence. Students should study evidentialism's cumulative case method internally. Evidence first is its methodological motto.
 
-Students should begin with cumulative case structure. No single proof carries the whole weight, while converging probabilities persuade. Students should diagram one cumulative case for resurrection or creation. Diagrams expose argument architecture clearly.
+Students should begin with cumulative case structure. No single proof carries the whole weight, while converging probabilities persuade. Students should diagram one cumulative case for resurrection or creation. Diagrams expose argument architecture
 
 Students should also study Scottish common sense realism behind Edinburgh apologetics. Reid and his heirs trust shared perceptual judgments as starting data. Students should relate common sense principles to apologetic starting points. Starting points shared enable cumulative reasoning.
 

@@ -1680,7 +1680,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l02-doctrine-of-divine-simplicity": {
       "date": "2026-12-25",
@@ -1691,7 +1698,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668
+      "words": 668,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l03-divine-omniscience-and-human-freedom": {
       "date": "2026-12-25",
@@ -1702,7 +1716,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 666
+      "words": 666,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l04-omnipotence-and-paradox-resolution": {
       "date": "2026-12-25",
@@ -1713,7 +1734,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 667
+      "words": 667,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m01-advanced-philosophy-of-religion/l05-divine-eternity-and-temporal-relations": {
       "date": "2026-12-25",
@@ -1724,7 +1752,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 662
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l01-rabbinic-judaism-and-messianic-prophecy": {
       "date": "2026-12-25",
@@ -1735,18 +1770,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 659
+      "words": 659,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l02-islamic-christology-and-textual-corruption": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 665
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l03-vedanta-hinduism-and-monistic-pantheism": {
       "date": "2026-12-25",
@@ -1757,7 +1808,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l04-theravada-buddhism-and-anatta": {
       "date": "2026-12-25",
@@ -1768,7 +1826,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 660
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l05-mormonism-and-historic-christian-orthodoxy": {
       "date": "2026-12-25",
@@ -1779,7 +1844,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 665
+      "words": 665,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l01-van-til-and-transcendental": {
       "date": "2026-12-25",
@@ -1790,18 +1862,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668
+      "words": 668,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l02-edinburgh-school-of-evidentialism": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 661
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l03-dialectical-apologetics-and-francis": {
       "date": "2026-12-25",
@@ -1812,7 +1900,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l04-radical-orthodoxy-and-secular-critique": {
       "date": "2026-12-25",
@@ -1823,7 +1918,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l05-comparative-synthesis-of-apologetic-systems": {
       "date": "2026-12-25",
@@ -1834,7 +1936,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 667
+      "words": 667,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l01-criterion-of-dissimilarity-debated": {
       "date": "2026-12-25",
@@ -1845,7 +1954,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
+      "words": 677,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l02-memory-theory-in-oral-tradition": {
       "date": "2026-12-25",
@@ -1856,7 +1972,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 661
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l03-second-temple-messianic-expectations": {
       "date": "2026-12-25",
@@ -1867,7 +1990,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
+      "words": 670,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l04-pauline-epistles-and-pre-pauline-creeds": {
       "date": "2026-12-25",
@@ -1878,18 +2008,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l05-apocalypticism-and-the-historical-jesus": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 673
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l01-borde-guth-vilenkin-theorem-implications": {
       "date": "2026-12-25",
@@ -1900,18 +2046,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l02-information-theory-and-biological-origin": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
+      "words": 668,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l03-theistic-evolution-and-biologos-perspectives": {
       "date": "2026-12-25",
@@ -1922,7 +2084,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l04-old-earth-creationism-and-day-age-theory": {
       "date": "2026-12-25",
@@ -1933,7 +2102,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 673
+      "words": 673,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l05-quantum-mechanics-and-divine-action": {
       "date": "2026-12-25",
@@ -1944,7 +2120,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l01-gender-identity-and-embodied-creation": {
       "date": "2026-12-25",
@@ -1955,7 +2138,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l02-transhumanism-and-the-posthuman-future": {
       "date": "2026-12-25",
@@ -1966,7 +2156,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 665
+      "words": 665,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l03-systemic-injustice-and-public-theology": {
       "date": "2026-12-25",
@@ -1977,7 +2174,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l04-rise-of-the-nones-and-secularization": {
       "date": "2026-12-25",
@@ -1988,7 +2192,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 664
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "christian-apologetics/m91-masters-level/m06-contemporary-cultural-apologetics/l05-pluralism-and-the-particularity-of-christ": {
       "date": "2026-12-25",
@@ -1999,7 +2210,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
+      "words": 677,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

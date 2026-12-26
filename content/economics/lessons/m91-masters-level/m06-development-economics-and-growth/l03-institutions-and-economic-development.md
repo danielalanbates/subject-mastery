@@ -17,6 +17,9 @@ Students should also study informal institutions where formal rules diverge from
 Students should also study institutional quality measurement through firm surveys and administrative data during empirical exercises. Perception indices aggregate expert judgments with methodological criticisms continuing. Objective indicators including court delays and registration times complement perceptions usefully. Students should triangulate institutional measures before ranking reform priorities. Index construction choices affect country rankings materially at margins.
 
 
+Students should also examine subnational institutional variation within countries during comparative federalism study. State-level governance quality varies widely inside large federations measurably. Firm location choices respond to subnational enforcement differences revealingly. Students should exploit within-country variation identifying institutional effects holding national factors constant. Federal systems provide identification opportunities cross-country designs lack.
+
+
 ## Key ideas
 - Inclusive institutions protect broad investment incentives while extractive institutions concentrate rents discouraging productive activity.
 - Colonial settler mortality instruments link historical institutional strategies to modern income divergences with ongoing geography debates.

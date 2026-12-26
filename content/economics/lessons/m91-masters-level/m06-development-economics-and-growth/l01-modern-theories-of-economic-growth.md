@@ -17,6 +17,9 @@ Students should also study growth diagnostics methodology identifying binding co
 Students should also study middle-income trap dynamics stalling convergence at intermediate income levels during comparative work. Wage growth without productivity upgrading erodes competitiveness in tradable sectors persistently. Human capital and innovation systems fail upgrading beyond imitation-stage capabilities in trap cases. Industrial policy debates return through trap escape prescriptions contestedly. Students should diagnose trap mechanisms country-specifically rather than labeling stagnation automatically.
 
 
+Students should also practice growth accounting decompositions with intangible capital adjustments during empirical exercises. Capitalizing research, software, and organizational investment alters productivity residuals substantially. Cross-country technology diffusion lags explain residual gaps beyond domestic innovation efforts. Students should compare growth conclusions under conventional and intangible-augmented accounts explicitly. Measurement frameworks shape growth theory testing more than often acknowledged.
+
+
 ## Key ideas
 - Neoclassical growth converges conditionally to steady states set by accumulation and exogenous technology at diminishing returns.
 - Endogenous models internalize innovation through research, human capital externalities, product variety, and creative destruction.

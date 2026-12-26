@@ -17,6 +17,9 @@ Students should also study quasi-experimental complements where randomization pr
 Students should also address attrition and survey measurement biases threatening trial validity during fieldwork planning. Differential attrition by treatment arm biases outcome comparisons without corrections. Lee bounds and inverse probability weighting address attrition sensitivity transparently. Administrative outcomes reduce survey cost and reactivity where records permit. Students should pre-specify attrition handling in analysis plans explicitly.
 
 
+Students should also study encouragement designs and partial compliance corrections during trial analysis exercises. Randomized nudges instrument for take-up when direct treatment assignment proves infeasible. Principal stratification characterizes complier populations receiving treatments. Students should report first-stage take-up rates alongside intent-to-treat estimates routinely. Compliance patterns reveal implementation barriers policy must address.
+
+
 ## Key ideas
 - Randomization balances confounders enabling causal estimation through intent-to-treat and complier-scaled treatment effects.
 - Unit, cluster, stratified, and saturation designs trade efficiency against spillover measurement and implementation realism.

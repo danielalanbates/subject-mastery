@@ -17,6 +17,9 @@ Students should also study aid effectiveness through project-level evaluations c
 Students should also examine tied aid and procurement rules distorting recipient procurement efficiency during aid architecture study. Donor-country sourcing requirements raise project costs measurably in evaluations. Untying initiatives improved flexibility for food and technical assistance categories progressively. Students should compare delivered value per dollar across tying regimes empirically. Procurement reform gains complement allocation debates significantly.
 
 
+Students should also evaluate humanitarian aid principles during emergencies where development criteria suspend temporarily. Neutrality and impartiality constraints govern allocation differently from growth objectives. Cash-based humanitarian assistance evaluations show dignity and efficiency advantages growing. Students should separate emergency relief metrics from development outcome metrics explicitly. Conflating humanitarian and development aid evaluations distorts both literatures.
+
+
 ## Key ideas
 - Aid effectiveness conditional on institutions remains contested, with type disaggregation separating health, humanitarian, and budget support.
 - Fungibility and conditionality design determine whether earmarked transfers change marginal recipient spending actually.

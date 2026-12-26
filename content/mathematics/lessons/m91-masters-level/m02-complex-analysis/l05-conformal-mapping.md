@@ -19,6 +19,9 @@ Students should also examine automorphisms disk plane through Liouville classifi
 Students should also study Joukowsky transformation airfoil profiles aerodynamics classic conformal applications during fluids mathematics exercises. Circle airfoil mappings lift circulation theorems Kutta-Joukowski forces predict. Students should connect Schwarz-Christoffel Möbius fluencies engineering problem solutions historically celebrated. Applied conformal mapping triumphs motivate pure theory learners appreciations. Aerodynamic applications demonstrate complex methods technological impact concretely.
  Concretely impact technological methods complex demonstrate triumphs applied mapping conformal admired pure learners. indeed. indeed in practice. indeed there.
 
+Students should also study Koebe distortion quarter theorems univalent functions coefficient bounds during geometric function theory study. Bieberbach area theorem coefficient conjectures de Branges proof famous results students hear. Students should appreciate univalent function theory research traditions classical conformal roots growing. Geometric complex analysis specializes mapping properties functions injective domains. Research frontiers grow elementary conformal seeds lectures plant valuably.
+
+
 ## Key ideas
 - Möbius fractional linear maps circles lines cross-ratio invariants Riemann sphere automorphisms classify.
 - Schwarz Pick contraction hyperbolic metrics disk automorphisms rigidity derivative bounds quantify.

@@ -19,6 +19,9 @@ Students should also examine Mittag-Leffler Weierstrass factorization theorems e
 Students should also study binomial series expansions fractional powers generalized exponents through convergence radius one disk phenomena during series exercises. Binomial functions branches cuts handle multivaluedness definitional choices carefully requiring. Students should track branch selections expansions intervals sectors domains appropriately. Generalized fractional powers preview Riemann surface functions arising naturally. Series expansions transcendental algebraic functions unify computational techniques subject-wide.
  Subject-wide techniques computational unify expansions transcendental algebraic functions generalized fractional powers. indeed. indeed in practice. indeed there.
 
+Students should also study uniform convergence annuli compact subsets through Laurent operational justifications during series exercises. Termwise differentiation integration annuli interiors uniform convergence compacts justify safely. Students should verify compact containment hypotheses before manipulations series students perform. Uniformity discipline series operations complex domains requires consistently applied. Laurent manipulations foundations reward careful hypothesis tracking students practice.
+
+
 ## Key ideas
 - Taylor disks radii nearest singularity distances analytic continuation overlapping expansions stitching identity guarantees.
 - Laurent annuli positive negative powers regional representations singular principal parts classify locally.

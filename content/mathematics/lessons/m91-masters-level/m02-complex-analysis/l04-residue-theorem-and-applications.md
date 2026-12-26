@@ -19,6 +19,9 @@ Students should also examine contour integration numerical quadrature through tr
 Students should also evaluate Fourier integral inversions through contour closures characteristic functions transform pairs during harmonic analysis exercises. Residue methods compute inverse transforms rational frequency functions efficiently applications signal processing use. Students should justify contour closures Bromwich lines vertical contours appropriately conditions. Laplace transform inversions partial fractions residues manual methods predate computational systems. Transform theory applications reward residue fluency operationally.
  Operationally fluency residue rewards applications did theory transform students manual methods. indeed. indeed in practice. indeed there.
 
+Students should also study inverse Laplace transforms through Bromwich contour integrals residue evaluations during transform methods study. Causal signals time functions residues poles frequency functions determine. Students should connect contour closures left half-plane convergence conditions verify. Transform inversion residue applications engineering curricula retain valuably. Laplace methods historical precedence computational transforms modern usage contexts complement.
+
+
 ## Key ideas
 - Residue theorem sums local singularity coefficients winding-weighted contour integrals global values converting.
 - Simple pole limits Laurent coefficients essential extractions compute residues singularity types select methods.

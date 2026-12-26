@@ -30,6 +30,8 @@ Students should also caption videos and transcribe audio fully. Accessibility is
 
 Students should also test virtual tours screen reader wise. Assistive navigation defines inclusion quality clearly.
 
+Students should also mirror content across devices tested. Responsive layouts survive varied screens better.
+
 ## Key ideas
 - Google Arts Culture platforms gigapixel imaging IIIF viewers ultrahigh resolution galleries.
 - Virtual navigation tours hotspots stories pathways interactives annotations layers narratives.

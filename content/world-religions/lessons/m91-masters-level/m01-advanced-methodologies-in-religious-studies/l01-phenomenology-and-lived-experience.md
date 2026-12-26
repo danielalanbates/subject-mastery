@@ -36,6 +36,8 @@ Students should also present lived experience briefings in seminar rotation. Spo
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving restraint judgment.
 
+Students should also grade restraint quality in peer briefings. Graded restraint prevents reductionism in descriptive papers.
+
 ## Key ideas
 - Phenomenology epoché bracketing lived experience sacred description before explanation method discipline.
 - Husserl intentional experience suspension external belief reality study purely practice exercise skill.

@@ -36,6 +36,8 @@ Students should also present geography briefings in seminar rotation. Spoken map
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving spatial judgment.
 
+Students should also grade map honesty in peer briefings. Graded honesty prevents postcard geography in spatial papers.
+
 ## Key ideas
 - Sacred geography produced space Lefebvre socially made container neutral thesis application temple precinct.
 - Pilgrimage routes roads stations shrines sequence narratives bodily itinerary charting annotations meaning.

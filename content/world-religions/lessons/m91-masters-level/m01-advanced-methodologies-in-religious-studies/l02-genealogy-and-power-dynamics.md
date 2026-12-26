@@ -36,6 +36,8 @@ Students should also present genealogy briefings in seminar rotation. Spoken cat
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving unmasking judgment.
 
+Students should also grade unmasking discipline in peer briefings. Graded discipline prevents conspiracy style genealogy here.
+
 ## Key ideas
 - Genealogy power dynamics Foucault knowledge production institutions discipline resistance contingency unmasking method.
 - Religion category modern Western Asad private belief colonial administration tracing categories political work.

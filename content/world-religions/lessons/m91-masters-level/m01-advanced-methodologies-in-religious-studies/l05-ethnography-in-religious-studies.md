@@ -36,6 +36,8 @@ Students should also present fieldwork designs in seminar rotation. Spoken ethic
 
 Students should also archive presented designs with dated revisions. Versioned designs show evolving reflexive judgment.
 
+Students should also grade protocol completeness in peer designs. Graded completeness prevents impressionistic fieldwork planning here.
+
 ## Key ideas
 - Ethnography participant observation prolonged immersion insider access analytical distance balance presence instrument risk.
 - Geertz thick description Evans Pritchard classics method summary findings only reading prevention precedence.

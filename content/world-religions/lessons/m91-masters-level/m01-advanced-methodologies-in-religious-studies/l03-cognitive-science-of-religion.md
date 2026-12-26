@@ -36,6 +36,8 @@ Students should also present CSR briefings in seminar rotation. Spoken mechanism
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
 
+Students should also grade mechanism honesty in peer briefings. Graded honesty prevents laboratory slogan theology here.
+
 ## Key ideas
 - Cognitive science religion agency detection theory mind memory biases god concepts cross cultural formation.
 - Hyperactive agency detection ambiguous events intention attribution adaptive overreach experiments design thresholds.

@@ -30,6 +30,12 @@ Students should also keep a spatial data log for this module. Entries should rec
 
 Students should then re-read one Lefebvre excerpt in seminar. Slow reading exposes spatial theory moves summaries flatten. Discussion debates applicability directly. Primary theory corrects tourism level analysis here.
 
+Students should also log spatial data from assigned readings. Logged data become seminar mapping material.
+
+Students should also present geography briefings in seminar rotation. Spoken map defense sharpens spatial claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving spatial judgment.
+
 ## Key ideas
 - Sacred geography produced space Lefebvre socially made container neutral thesis application temple precinct.
 - Pilgrimage routes roads stations shrines sequence narratives bodily itinerary charting annotations meaning.

@@ -30,6 +30,12 @@ Students should also keep a fieldnotes log for this module. Entries should recor
 
 Students should then re-read one Geertz passage in seminar. Slow reading exposes thick description moves summaries flatten. Discussion debates descriptive adequacy directly. Primary ethnography calibrates student writing here.
 
+Students should also log fieldnote separations from assigned readings. Logged separations become seminar honesty material.
+
+Students should also present fieldwork designs in seminar rotation. Spoken ethics defense sharpens design claims.
+
+Students should also archive presented designs with dated revisions. Versioned designs show evolving reflexive judgment.
+
 ## Key ideas
 - Ethnography participant observation prolonged immersion insider access analytical distance balance presence instrument risk.
 - Geertz thick description Evans Pritchard classics method summary findings only reading prevention precedence.

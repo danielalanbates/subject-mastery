@@ -30,6 +30,12 @@ Students should also keep a power audit log for this module. Entries should reco
 
 Students should then re-read one Foucault passage in seminar. Slow reading exposes method moves summaries flatten. Discussion debates moves directly. Primary genealogy corrects slogan usages here.
 
+Students should also log power audits from assigned readings. Logged audits become seminar unmasking material.
+
+Students should also present genealogy briefings in seminar rotation. Spoken category tracing sharpens contingency claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving unmasking judgment.
+
 ## Key ideas
 - Genealogy power dynamics Foucault knowledge production institutions discipline resistance contingency unmasking method.
 - Religion category modern Western Asad private belief colonial administration tracing categories political work.

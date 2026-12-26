@@ -30,6 +30,12 @@ Students should also keep a bracketing log for this module. Entries should recor
 
 Students should then re-read one Otto passage in seminar. Slow reading exposes experiential language summaries flatten. Discussion debates category universality directly. Primary phenomenology corrects secondary polemics here.
 
+Students should also log bracketing attempts from assigned readings. Logged attempts become seminar discipline material.
+
+Students should also present lived experience briefings in seminar rotation. Spoken epoché defense sharpens method claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving restraint judgment.
+
 ## Key ideas
 - Phenomenology epoché bracketing lived experience sacred description before explanation method discipline.
 - Husserl intentional experience suspension external belief reality study purely practice exercise skill.

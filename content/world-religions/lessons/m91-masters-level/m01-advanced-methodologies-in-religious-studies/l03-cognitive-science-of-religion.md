@@ -30,6 +30,12 @@ Students should also keep a mechanisms log for this module. Entries should recor
 
 Students should then re-read one Barrett passage in seminar. Slow reading exposes inferential steps summaries flatten. Discussion debates inferential gaps directly. Primary cognitive work corrects popular distortions here.
 
+Students should also log mechanism evidence from assigned readings. Logged evidence becomes seminar gap material.
+
+Students should also present CSR briefings in seminar rotation. Spoken mechanism defense sharpens explanatory claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Cognitive science religion agency detection theory mind memory biases god concepts cross cultural formation.
 - Hyperactive agency detection ambiguous events intention attribution adaptive overreach experiments design thresholds.

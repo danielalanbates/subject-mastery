@@ -36,6 +36,8 @@ Students should also present monism typologies in seminar rotation. Spoken place
 
 Students should also archive presented typologies with dated revisions. Versioned typologies show evolving classification judgment.
 
+Students should also grade label discipline in peer briefings. Graded discipline prevents pantheism inflation across traditions.
+
 ## Key ideas
 - Monistic metaphysics one substance principle nondualism duality denial self world mind matter types distinction.
 - Advaita brahman alone real world appearance ignorance levels truth Shankara careful summary illusion caricature prevention.

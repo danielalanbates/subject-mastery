@@ -36,6 +36,8 @@ Students should also present soteriology matrices in seminar rotation. Spoken ce
 
 Students should also archive presented matrices with dated revisions. Versioned matrices show evolving fairness judgment.
 
+Students should also grade matrix fairness in peer briefings. Graded fairness prevents flattening diverse goals into one.
+
 ## Key ideas
 - Comparative soteriology salvation liberation enlightenment grammars diagnosis remedy agent goal structures mapping.
 - Christian atonement justification sanctification sin death deliverance models biblical warrants summary testing.

@@ -36,6 +36,8 @@ Students should also present creation briefings in seminar rotation. Spoken free
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving cosmology judgment.
 
+Students should also grade freedom clarity in peer briefings. Graded clarity prevents necessity smuggling into creation models.
+
 ## Key ideas
 - Creation ex nihilo freely will nothing makes God emanationism necessarily overflow deriving world contrast.
 - Genesis word being existence substrate absent ancient Near Eastern parallels fair weighing proof prevention.

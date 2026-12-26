@@ -36,6 +36,8 @@ Students should also present asceticism briefings in seminar rotation. Spoken mo
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving motive judgment.
 
+Students should also grade motive accuracy in peer briefings. Graded accuracy prevents austerity contest framing here.
+
 ## Key ideas
 - Asceticism monasticism renunciation institutionalized communal rules offices motives practices functions social comparison.
 - Benedict Rule prayer labor obedience rhythms communal primary reading romantic monasticism prevention summary.

@@ -19,6 +19,9 @@ Students should also examine Herrnhut Moravian diaspora settlements' economic or
 Students should also analyze pietist diary practices through spiritual journals recording regeneration progress daily self-examination disciplines during devotion history study. Diary technologies formed pietist subjectivities through written introspection methodically. Students should compare diary conventions across class and gender positions accessibly written. Ego-documents preserve interiority formations sermons alone cannot evidence sufficiently. Pietist self-writing archives enrich lived religion historiography substantially.
  Substantially lived religion historiography is enriched by pietist self-writing archives preserved. indeed. indeed in practice. indeed there.
 
+Students should also study pietist educational publishing through Halle presses distributing textbooks and mission reports widely during print history study. Halle publishing infrastructures scaled pietist formation materials transnationally efficiently. Students should quantify print runs and distribution geographies Halle imprints achieved. Media revolutions undergirded pietist globalizations materially. Print historiography tracks revival movements' communicative capacities revealingly.
+
+
 ## Key ideas
 - Pietist collegia and Halle institutions reformed established churches toward heartfelt regeneration and practical activism.
 - Evangelical awakenings transnationalized conversionism through itinerancy, print, and society organization innovatively.

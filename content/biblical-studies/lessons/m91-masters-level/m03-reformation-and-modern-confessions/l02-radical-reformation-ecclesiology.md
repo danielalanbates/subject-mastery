@@ -19,6 +19,9 @@ Students should also examine radical ecclesiology's global diffusions through Me
 Students should also study radical communities' hymnody and martyrologies through Martyrs Mirror preservation functions during memory studies. Van Braght's compendium curated Anabaptist suffering narratives identity-forming for descendants. Students should analyze martyr stories' pedagogy shaping nonresistance commitments intergenerationally. Memory texts constitute ecclesiological formation resources functionally. Radical traditions survive through narrative transmission mechanisms documentably.
  Documentably through narrative transmission mechanisms radical traditions survive functionally as scenarios. indeed in memory. indeed in practice. indeed there.
 
+Students should also examine Swiss Brethren missionary networks through Hutterite chronicles documenting expansions and martyrdoms during movement history study. Chronicle traditions curated collective memory theologically interpretive rather than merely factual records. Students should analyze chronicle editing choices preserving community self-understanding generationally. Movement historiographies function ecclesiologically forming descendants' identities actively. Sectarian memory studies reveal persistence mechanisms narrative-based.
+
+
 ## Key ideas
 - Gathered voluntary congregations replaced territorial parish establishments through covenant discipline and believer's baptism enactments.
 - Münster catastrophe fragmented radical spectrum assessments requiring case-discriminated historiography against monolithic fanatic labels.

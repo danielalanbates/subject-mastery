@@ -19,6 +19,9 @@ Students should also examine covenant theology in African and Asian Reformed chu
 Students should also study covenant renewals through church-owned covenant documents New England congregations periodically reaffirmed liturgically during worship history study. Covenant renewals enacted communal identity reconstitution ritually after revival declensions perceived. Students should analyze renewal liturgies' scriptural collages covenant memory constructing. Ritualized covenants embodied federal theology congregationally performed regularities. Liturgical covenant practices ground systematic abstractions empirically.
  Empirically systematic abstractions are grounded by liturgical covenant practices performed regularly. indeed. indeed in practice. indeed there.
 
+Students should also trace covenant theology through Scottish Westminster Assembly debates drafting confessional chapters politically contested during British civil war contexts study. Assembly theologians negotiated federal schemes amid presbyterian-episcopal polity struggles contemporaneous. Students should read confessional articles as products of committee politics as well as exegesis. Westminster standards' covenant formulations carry civil war imprints discernibly. Confessional production histories enrich systematic appropriations responsibly.
+
+
 ## Key ideas
 - Federal covenant schemes architected Reformed systematics integrating election, church, and ethics covenantally.
 - New England preparationism operationalized covenant through conversion morphology and visible saint discernment communally.

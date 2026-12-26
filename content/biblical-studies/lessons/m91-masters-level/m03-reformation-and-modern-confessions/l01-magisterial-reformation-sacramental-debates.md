@@ -19,6 +19,9 @@ Students should also examine non-magisterial sacramental experiments through Lor
 Students should also analyze eucharistic adoration practices and elevation customs in Lutheran territories during ritual history study. Corpus Christi processions persisted in some Lutheran locales despite doctrinal repudiations sacrificial. Students should examine ritual survivals demonstrating reformations' uneven lived implementations locally. Material worship practices often lagged confessional theologies generationally. Ritual archives correct text-only Reformation histories valuably.
  Valuably text-only Reformation histories are corrected by ritual archives of survivals. indeed. indeed in practice. indeed there.
 
+Students should also study confessionalization's disciplinary effects through church ordinances regulating marriage, schooling, and poor relief territorially during social history study. Magisterial churches deployed sacramental membership as governance levers over populations comprehensively. Students should trace visitation protocols enforcing catechetical standards parishes unevenly. Confessional identities formed through disciplinary routines beyond doctrinal assent alone. State-church cooperation structured early modern subject formation materially.
+
+
 ## Key ideas
 - Eucharistic presence debates at Marburg structured confessional identities through signification and ubiquity doctrines durably.
 - Formula Concord and Anglican Articles functioned as diplomatic codifications with reception trajectories exceeding intentions.

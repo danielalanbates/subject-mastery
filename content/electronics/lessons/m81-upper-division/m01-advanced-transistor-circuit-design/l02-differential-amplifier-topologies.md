@@ -17,7 +17,7 @@ Students should conclude by designing a MOS diff pair input stage for an op-amp 
 
 
 Students should also analyze emitter-degenerated diff pairs and their gain-swing tradeoffs. Degeneration extends linear range at the expense of transconductance gain. Input common-mode range widens when tail devices have extra headroom. Students should sketch transfer curves for degenerated and unde-generated pairs. The sketches show where clipping begins in each case. Degeneration budgeting belongs in every precision input-stage design.
-
+ Precision input-stage designs always budget degeneration against linear range and available headroom.
 
 ## Key ideas
 - BJT diff pairs long tailed half circuits differential common mode signals tail currents constrain pairs.

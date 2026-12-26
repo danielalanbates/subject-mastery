@@ -17,7 +17,7 @@ Students should conclude by architecting a three-stage discrete amplifier on pap
 
 
 Students should also examine phase splitting and compensation needs in three-stage amplifiers. Each stage adds a pole, and total phase shift threatens closed-loop stability. Miller compensation places a dominant pole deliberately to tame that phase. Students should locate poles stage by stage before proposing compensation. Compensation designed without pole locations is guesswork. This preview sets up the next module's feedback work directly.
-
+ Pole locations should be identified stage by stage before any compensation is proposed.
 
 ## Key ideas
 - Stage cascades gains multiply loadings input output impedances interstage interactions overall responses determine.

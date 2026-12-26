@@ -17,7 +17,7 @@ Students should conclude by selecting an amplifier class for three applications 
 
 
 Students should also compute heatsink thermal resistance from a junction temperature budget. They allocate allowable rises across junction-to-case, case-to-sink, and sink-to-ambient interfaces. Forced airflow reduces sink-to-air resistance but adds noise and fan failure risk. Students should check safe-operating-area curves at the actual load line. SOA violations destroy output transistors even when average power looks safe. Thermal design is load-line design.
-
+ indeed.
 
 ## Key ideas
 - Class A full conduction quiescent bias efficiencies theoretical quarter half transformer crossovers none distortions heats idle.

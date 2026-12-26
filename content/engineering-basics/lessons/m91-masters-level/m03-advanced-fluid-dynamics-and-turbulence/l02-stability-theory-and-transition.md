@@ -30,6 +30,12 @@ Students should also keep a stability predictions log for this module. Entries s
 
 Students should then re-read Orr Sommerfeld derivation passage in seminar. Slow reading exposes eigenvalue reasoning summaries flatten. Discussion debates normal mode adequacy directly. Primary stability theory corrects transition folklore here.
 
+Students should also log stability predictions from assigned readings. Logged predictions become seminar threshold material.
+
+Students should also present stability briefings in seminar rotation. Spoken curve defense sharpens confidence claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Stability theory laminar disturbance amplification turbulence transition predicting linear infinitesimal perturbations eigenvalue problems tracking analysis.
 - Orr Sommerfeld normal modes spatial temporal growth rates ansatz separation profiles shear sample deriving expressions.

@@ -30,6 +30,12 @@ Students should also keep a turbulence statistics log for this module. Entries s
 
 Students should then re-read Kolmogorov derivation passage in seminar. Slow reading exposes dimensional reasoning summaries flatten. Discussion debates universality assumptions directly. Primary turbulence theory corrects scaling folklore here.
 
+Students should also log turbulence statistics from assigned readings. Logged statistics become seminar scaling material.
+
+Students should also present statistics briefings in seminar rotation. Spoken fit defense sharpens universality claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving universality judgment.
+
 ## Key ideas
 - Statistical description turbulence averages correlations instantaneous fields replacing Reynolds decomposition mean fluctuations separating.
 - Reynolds stress closure problem momentum equations deriving averaging operations time ensemble budgets emerging terms.

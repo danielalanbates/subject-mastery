@@ -30,6 +30,12 @@ Students should also keep a discretization studies log for this module. Entries 
 
 Students should then re-read Patankar passage in seminar. Slow reading exposes finite volume reasoning summaries flatten. Discussion debates flux formulation directly. Primary CFD texts correct software button habits here.
 
+Students should also log discretization schemes from assigned readings. Logged schemes become seminar verification material.
+
+Students should also present CFD briefings in seminar rotation. Spoken convergence defense sharpens readiness claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving readiness judgment.
+
 ## Key ideas
 - Computational fluid dynamics discretization governing equations algebraic systems converting finite volume difference spectral methods.
 - Finite volume cell balances fluxes conservation discretely guaranteeing convection diffusion sample cell deriving discretization.

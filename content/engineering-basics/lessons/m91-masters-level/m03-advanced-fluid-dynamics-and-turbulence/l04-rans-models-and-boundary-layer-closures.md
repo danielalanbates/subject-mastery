@@ -30,6 +30,12 @@ Students should also keep a RANS models log for this module. Entries should reco
 
 Students should then re-read Launder Spalding passage in seminar. Slow reading exposes two equation reasoning summaries flatten. Discussion debates constants origins directly. Primary turbulence modeling corrects coefficient folklore here.
 
+Students should also log closure models from assigned readings. Logged models become seminar selection material.
+
+Students should also present RANS briefings in seminar rotation. Spoken validation defense sharpens credibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
+
 ## Key ideas
 - RANS Reynolds averaged Navier Stokes turbulence closure modeled stresses boundary layer eddy viscosity near wall relations.
 - Boussinesq hypothesis turbulent stress mean strain rate proportional analogy isotropy assumptions deriving definitions eddy viscosity.

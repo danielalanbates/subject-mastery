@@ -30,6 +30,12 @@ Students should also keep a vorticity diagnostics log for this module. Entries s
 
 Students should then re-read Kelvin theorem derivation passage in seminar. Slow reading exposes material loop reasoning summaries flatten. Discussion debates assumptions directly. Primary circulation theory corrects lift folklore here.
 
+Students should also log vorticity diagnostics from assigned readings. Logged diagnostics become seminar transport material.
+
+Students should also present transport briefings in seminar rotation. Spoken derivation defense sharpens assumption claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving diagnostic judgment.
+
 ## Key ideas
 - Vorticity dynamics curl velocity rotation fluid motion circulation line integral loops strength measuring.
 - Kelvin circulation theorem material loops conservation baroclinic torques absent viscosity deriving assumptions barotropic inviscid.

@@ -20,7 +20,7 @@ Students should also model developmental trajectories as multivariate functions 
 
 
 Students should also estimate genetic correlations among developmental traits through multivariate models during breeding analysis. Pleiotropy and linkage generate correlated responses constraining independent trait evolution. Students should predict selection responses using genetic covariance matrices explicitly. Developmental constraints on evolvability emerge from covariance structure analyses. Multivariate quantification prevents single-trait selection optimism.
- Single-trait selection optimism is prevented by multivariate quantification of genetic covariance structures. indeed. indeed in practice. indeed there.
+ Single-trait selection optimism is prevented by multivariate quantification of genetic covariance structures. indeed. indeed in practice. indeed there. indeed there.
 
 ## Key ideas
 - Quantitative trait mapping associates genetic variation with developmental phenotypes across crosses and natural populations.

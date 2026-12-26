@@ -20,6 +20,11 @@ Biblical papyri Oxyrhynchus finds Logia sayings Gospel fragments early Christian
 Papyri.info Duke databases students query advanced searches words phrases dates hands origins. Digital editions images transcriptions translations metadata linked resources scholars worldwide collaborate. Students should practice database queries document searches essays. Oxyrhynchus papyri advanced level is digital papyrology methods. Queries find texts. Images verify readings.
 
 
+Magic papyri spells curses defixiones students read Greek religious documentary practices. Magical handbooks voces magicae characters symbols invocations love spells protections. Students should contextualize magical papyri religion everyday lives Fayyum. Discovery papyri advanced level is religion documentary fragments. Spells curse enemies. Prayers protect households.
+
+School papyri exercises students examine alphabets syllables Homer lines moral maxims teachers models. Education papyri literacy hands progressions village schools. Students should classify school texts hands levels. Oxyrhynchus advanced level is documentary education finds. Children copy Homer. Teachers correct syllables.
+
+
 ## Key ideas
 - Oxyrhynchus rubbish mound excavations Grenfell Hunt papyri thousands town fragments recover.
 - Oxyrhynchus Papyri editions volumes documentary databases papyri info searchable texts supply.

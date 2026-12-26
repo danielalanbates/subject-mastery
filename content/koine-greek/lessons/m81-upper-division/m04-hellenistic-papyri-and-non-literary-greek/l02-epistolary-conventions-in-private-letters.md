@@ -20,6 +20,11 @@ New Testament letter collections papyri comparisons students argue Pauline formu
 Business letters papyri students read trade orders accounts agents shipments instructions. Merchants slaves stewards goods prices ventures letters commerce families. Students should gloss business vocabularies commodities instructions. Private letters advanced level is commercial documentary Greek. Orders ship goods. Accounts settle balances.
 
 
+Recommendation letters papyri students trace bearers introductions patrons clients trusts. Letters commendation carriers qualifications requests favors recipients obligations. Students should compare Paul Phoebe recommendation Romans sixteen documentary patterns. Epistolary conventions advanced level is patronage letter networks. Bearers carry trust. Letters introduce strangers.
+
+Consolation letters papyri deaths illnesses griefs philosophers letters conventions. Consolatory formulas fate gods endure deaths advice. Students should read consolation papyri next Seneca consolations literatures. Private letters advanced level is grief documentary rhetoric. Formulas console bereaved. Fates cited commonly.
+
+
 ## Key ideas
 - Private letter prescripts health wishes proems bodies closings subscriptions formulas structure documents.
 - Addressee relationships sender recipient greetings health prayers bodies requests closings hands mark.

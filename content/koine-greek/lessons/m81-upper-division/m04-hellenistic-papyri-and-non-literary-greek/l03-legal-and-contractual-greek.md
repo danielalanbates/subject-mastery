@@ -20,6 +20,11 @@ Tax receipts ostraca pottery shards students read taxes grain money receipts vil
 Wills papyri students trace testators children spouses slaves legacies guardians dispute clauses. Testamentary formulas openings health mind soundness witnesses seals openings archives. Students should diagram will structures clauses. Legal Greek advanced level is testamentary formulary families property. Wills dispose estates. Courts open seals.
 
 
+Adoptions apprenticeships papyri contracts children services crafts years conditions. Apprentice weavers smiths contracts masters terms food clothing fees completions. Students should parse apprenticeship clauses obligations masters boys. Legal contractual Greek advanced level is labor training documents. Masters teach crafts. Contracts bind years.
+
+Loans maritime bottomry Maritime loans ships cargoes risks Hellenistic trade finance. Students should trace maritime loan clauses sea perils interest repayments ports. Contractual Greek advanced level is commercial risk finance papyri. Ships pledge cargoes. Lenders risk seas.
+
+
 ## Key ideas
 - Legal papyri sales loans leases wills marriages manumissions transactional documents categories span.
 - Clauses parties objects prices warranties penalties oaths validity formulas bind agreements.

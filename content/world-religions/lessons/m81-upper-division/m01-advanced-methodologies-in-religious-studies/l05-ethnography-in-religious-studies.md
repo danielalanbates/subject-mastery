@@ -28,7 +28,7 @@ Students should conclude ethnography seminars fieldwork ethics representations p
  Accountable outputs communities ethnographies students ethically conclude fieldwork writings.
 
 Students should read Geertz Interpretation Cultures thick description cockfight primary essays seminars ethnographies. Primary Geertz texts interpretive anthropology public symbols students write vignettes. Ethnography advanced level is Geertz primary interpretive study. Webs meanings spun. Descriptions thickly stratified symbols.
- Stratified symbols meanings students Geertz webs interpretations write vignettes. Vignettes written symbols students meanings Geertzian descriptions layer contexts. Daily fieldnotes preserve ritual details that memory reconstructs inaccurately after long delays. Delays long after details ritual students fieldnotes accurate preserve entries daily. entries written.
+ Stratified symbols meanings students Geertz webs interpretations write vignettes. Vignettes written symbols students meanings Geertzian descriptions layer contexts. Daily fieldnotes preserve ritual details that memory reconstructs inaccurately after long delays. Entries written daily preserve ritual details accurately against long delays.
 
 ## Key ideas
 - Participant observation fieldwork long presence languages routines rapport trust rituals calendars learn immersively researchers.

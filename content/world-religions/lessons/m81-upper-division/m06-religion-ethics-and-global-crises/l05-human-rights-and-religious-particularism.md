@@ -19,8 +19,7 @@ Students should trace the UDHR drafting record before repeating claims that righ
 Students should compare Asian-values communitarian critiques with Rawlsian overlapping consensus in seminar debate. Communitarians such as Lee Kuan Yew prioritized duties, family, and state order over individual rights claims. Rawls replied that citizens holding diverse comprehensive doctrines can still converge politically on rights. That convergence needs no single metaphysical foundation, only shared political conceptions. Students should test both accounts against apostasy and blasphemy cases in Muslim-majority states.
 
 
-Students should conclude by drafting a policy memo on one contested manifestation of religion. The memo should separate protected internal belief from limitable external practice. It should identify the rights of others supposedly threatened and test necessity and proportionality. It should also note how particular traditions internally justify the contested practice. Such memos show that universal rights and particular loyalties can be reasoned together.
- indeed.
+Students should conclude by drafting a policy memo on one contested manifestation of religion. The memo should separate protected internal belief from limitable external practice. It should identify the rights of others supposedly threatened and test necessity and proportionality. It should also note how particular traditions internally justify the contested practice. Such memos show that universal rights and particular loyalties can be reasoned together, indeed.
 
 ## Key ideas
 - UDHR 1948 declarations drafting Roosevelt Malik Chang Cassin committees universal rights foundations histories.

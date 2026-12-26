@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade thermal path justification in peer integrations. Graded justification prevents package overheating in product antennas.
 
+Students should also archive graded integrations with dated revisions. Versioned grades show improving thermal honesty.
+
 ## Key ideas
 - Millimeter wave antenna integration copackages closely electronics radio with radiators losses package spacing element array beamforming networks interacting tightly arrays theory mastering before design package antenna first.
 - Phased array beamforming phase shifters electronically beams steering patterns element multiplying array factor array computing patterns geometries linear sample understanding steering beam grounding computation concretely.

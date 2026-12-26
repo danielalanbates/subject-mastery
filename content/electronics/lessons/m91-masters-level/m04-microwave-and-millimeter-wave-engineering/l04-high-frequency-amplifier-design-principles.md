@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade stability margin evidence in peer designs. Graded evidence prevents oscillation surprises in production amplifiers.
 
+Students should also archive graded designs with dated revisions. Versioned grades show improving margin honesty.
+
 ## Key ideas
 - High frequency amplifier principles design power stability noise gain balancing together devices parameters S bias networks matching circuits interacting systemically.
 - Unilateral approximations merit of figure cascadability isolation direction signal one way assuming bounds error unilateral computing wise sample gain necessity design bilateral grounding computation.

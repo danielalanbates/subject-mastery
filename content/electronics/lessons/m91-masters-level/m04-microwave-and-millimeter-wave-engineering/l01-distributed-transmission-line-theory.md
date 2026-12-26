@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade bandwidth justification in peer matching designs. Graded justification prevents narrowband surprises in production lines.
 
+Students should also archive graded designs with dated revisions. Versioned grades show improving bandwidth honesty.
+
 ## Key ideas
 - Distributed transmission line guided waves parameters length per unit through modeling propagation current voltage equations telegrapher governing lines along.
 - Telegrapher equations series inductance shunt capacitance length per propagation wave defining expressions impedance characteristic constant propagation deriving derivation theory line grounding concretely.

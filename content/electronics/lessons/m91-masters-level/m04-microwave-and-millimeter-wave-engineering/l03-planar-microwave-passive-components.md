@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade simulation convergence reporting in peer briefings. Graded reporting prevents simulation only publication habits here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving convergence honesty.
+
 ## Key ideas
 - Planar microwave passives components filters couplers dividers substrates on implementing lithographically networks selective frequency creating lines coupled resonators distributed.
 - Coupled lines transmission even odd modes constants propagation split coupling quantifying coefficients coupling computing wise width gap coupler directional design grounding computation.

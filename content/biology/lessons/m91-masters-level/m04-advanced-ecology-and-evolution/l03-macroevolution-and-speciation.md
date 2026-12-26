@@ -20,7 +20,7 @@ Students should also test tempo heterogeneity through diversification models all
 
 
 Students should also reconstruct ancestral ranges through biogeographic models during historical biogeography exercises. Dispersal-vicariance analyses infer area histories from phylogenies and geology jointly. Founder-event speciation explains island radiations requiring jump dispersal parameters. Students should compare model fits across dispersal scenarios explicitly. Geological plate histories constrain plausible range evolution pathways.
-
+ Geological plate histories constrain plausible range evolution pathways in biogeographic inference.
 
 ## Key ideas
 - Speciation proceeds through geographic, ecological, and genetic barrier accumulation across divergence continua.

@@ -20,7 +20,7 @@ Students should also quantify ecosystem carbon losses through erosion and latera
 
 
 Students should also apply eddy covariance flux towers estimating ecosystem exchanges during synthesis exercises. Half-hourly turbulence measurements integrate carbon and water fluxes over heterogeneous footprints. Flux partitioning algorithms separate photosynthesis from respiration model-dependently. Students should propagate partitioning uncertainty into annual budget estimates. Tower networks now constrain continental carbon balances globally.
-
+ Continental carbon balances are now constrained globally by flux tower networks.
 
 ## Key ideas
 - Ecosystem budgets balance primary production, decomposition, and nutrient stocks through stoichiometric constraints on growth.

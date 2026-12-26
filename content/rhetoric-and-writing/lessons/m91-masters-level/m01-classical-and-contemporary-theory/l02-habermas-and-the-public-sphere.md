@@ -24,6 +24,8 @@ Students should also study Warner publics and publics as discourse. Michael Warn
 
 Students should also address Habermas Eurocentrism critiques importantly. Bourgeois Europe centered narrative excludes others. Decolonial publics challenge universal frames. Pluralization continues theory work.
 
+Students should also map contemporary counterpublics digitally. Hashtags and forums create parallel publics visibly. Fraser theory tests platform eras.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

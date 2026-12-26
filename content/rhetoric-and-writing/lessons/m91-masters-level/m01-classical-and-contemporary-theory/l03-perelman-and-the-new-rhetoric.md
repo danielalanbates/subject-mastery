@@ -24,6 +24,8 @@ Students should also study legal argumentation Perelman applications. Courts exe
 
 Students should also connect Perelman to contemporary misinformation debates. Adherence techniques spread falsehoods efficiently. Rhetorical literacy defends publics democratically. Critique serves civic health.
 
+Students should also practice dissociation on policy debates. Splitting concepts reveals hidden premises operating. Technique analysis sharpens critique.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

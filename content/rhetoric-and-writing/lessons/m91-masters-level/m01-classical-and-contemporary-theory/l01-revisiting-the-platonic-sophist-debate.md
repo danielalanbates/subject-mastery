@@ -24,6 +24,8 @@ Students should also study Isocrates against Plato rhetorically. Civic education
 
 Students should also connect sophist fees to modern expertise markets. Paid persuasion training recurs digitally. Ancient debates illuminate influencer economies. History repeats rhetorically.
 
+Students should also compare Plato Isocrates educational programs. Rival rhetorics competed Athenian institutions publicly. Context clarifies philosophical stakes.
+
 ## Key ideas
 - Plato Gorgias flattery cookery rhetoric justice soul care appearances critiques.
 - Protagoras man measure relativism sophistic technē fees virtue teaching fragments.

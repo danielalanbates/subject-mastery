@@ -24,6 +24,8 @@ Students should also study code meshing pedagogies affirmatively. Mixing varieti
 
 Students should also address accent discrimination in hiring markets. Voice biases affect employment outcomes measurably. Linguistic justice campaigns challenge gatekeeping. Policy must confront phonetic prejudice.
 
+Students should also audit hiring language requirements critically. Job ads encode linguistic gatekeeping norms. Advertisement texts reveal capital demands.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

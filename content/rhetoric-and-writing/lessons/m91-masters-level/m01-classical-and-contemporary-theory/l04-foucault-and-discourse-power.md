@@ -24,6 +24,8 @@ Students should also study Foucault on confession and sexuality. Subjectivation 
 
 Students should also connect discourse analysis computational text mining. Large corpora expose regime patterns statistically. Methods update archaeology digitally. Scale transforms discourse study.
 
+Students should also trace surveillance discourses archives present. Foucault analytics illuminate data governance debates. Genealogy informs technology criticism.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

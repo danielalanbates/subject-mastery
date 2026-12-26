@@ -34,6 +34,10 @@ Students should also evaluate the lectio difficilior rule and its limits. Harder
 
 Students should also weigh intrinsic probability against external attestation in sample dossiers. Balanced weighing prevents single-criterion editing habits.
 
+Students should also draft a minority report for every passage they edit. Minority reports institutionalize fair hearing for rejected readings.
+
+Students should also compare their eclectic choices with a published edition's. Divergences become the most instructive seminar material available.
+
 ## Key ideas
 - Eclectic method variant by variant witnesses Masoretic Qumran versions disciplined judgment case.
 - Transcriptional probability scribal harmonization omission smoothing harder reading explains direction corruption.

@@ -34,6 +34,8 @@ Students should also examine Greek renderings of Hebrew paronomasia and wordplay
 
 Students should also test retroversions against Qumran Hebrew where available. Dead Sea parallels arbitrate Greek-based reconstructions decisively.
 
+Students should also track one disputed reading through Greek manuscripts and daughter versions. Layered transmission histories prevent simplistic appeals to the Septuagint.
+
 ## Key ideas
 - Septuagint Vorlage Greek translation Hebrew parent differing Masoretic consonants retranslation recovery.
 - Retroversion principles misunderstandings definite consonants free renderings concealment calibration cases clear.

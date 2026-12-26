@@ -32,7 +32,9 @@ Students should also inspect Aleppo facsimile pages for marginal Masoretic notes
 
 Students should also compare the two codices' handling of one famous variant. Famous variants teach editorial reasoning publicly and memorably.
 
-Students should also study how Aleppo's loss was partially compensated by daughter manuscripts. Related witnesses outdoors the lost leaves informed modern reconstruction work.
+Students should also study how Aleppo's loss was partially compensated by daughter manuscripts. Related witnesses outside the lost leaves informed modern reconstruction work.
+
+Students should also read a codicological description article for each codex. Descriptions train students to see manuscripts as manufactured objects.
 
 ## Key ideas
 - Aleppo Codex Aaron ben Asher exemplar authority lost portions reconstruction flagging requirements.

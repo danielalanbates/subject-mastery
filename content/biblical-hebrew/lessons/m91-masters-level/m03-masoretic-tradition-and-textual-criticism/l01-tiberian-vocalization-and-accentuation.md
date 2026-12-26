@@ -34,6 +34,8 @@ Students should also drill accent hierarchy from the greatest disjunctive downwa
 
 Students should also note where Masoretic pointing preserves archaic pronunciation. Archaisms in pointing are phonological fossils worth collecting carefully.
 
+Students should also keep a personal pointing error log through the term. Reviewed errors convert passive recognition into active command.
+
 ## Key ideas
 - Tiberian Masoretes vowel points accents ninth tenth centuries reading tradition written interpretation.
 - Seven vowel system reduced vowels stress syllable closure patterns pointing rules automaticity.

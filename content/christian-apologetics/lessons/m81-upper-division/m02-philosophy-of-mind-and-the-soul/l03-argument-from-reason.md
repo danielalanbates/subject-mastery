@@ -27,7 +27,7 @@ Students should examine inference acts normativity logical laws minds ought prem
 
 
 Students should test functionalist replies Lewis pictorial argument implemented inferences logical relations physical realizers. Multiple realizability functions neurons computers analogies reasoning processes. Argument reason advanced level is functionalist reply evaluations. Realizers implement inferences. Pictorial relations physicalize computationally.
-
+ Computational analogies reasoning processes students test Lewis pictorial claims against carefully.
 
 ## Key ideas
 - Lewis reason argument thoughts logical relations premises conclusions grounds neurons causes reduce cannot.

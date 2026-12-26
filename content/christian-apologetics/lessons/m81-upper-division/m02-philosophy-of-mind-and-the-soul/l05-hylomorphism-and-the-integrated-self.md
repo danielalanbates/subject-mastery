@@ -25,7 +25,7 @@ Students should compare resurrection identities Locke memory soul form body crit
 
 
 Students should read Aquinas soul subsistence texts primary arguments intellection separability operations. Primary Thomistic passages anthropology seminars. Hylomorphism integrated self advanced level is Aquinas primary texts study. Intellects operation subsist. Souls separate incomplete.
-
+ Primary texts studied students Thomistic anthropology arguments seminars evaluate accurately.
 
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.

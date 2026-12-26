@@ -27,7 +27,7 @@ Students should compare dualist physicalist emergent person theories cases split
 
 
 Students should critique Descartes God veracity foundations real distinction arguments circularity objections. Cartesian circle critics clear distinct ideas God guarantee leverage. Dualism advanced level is Cartesian circle scholarship. Certainties question. Arguments circle allegedly.
-
+ Cartesian circle criticisms students master before defending real distinction arguments seminars.
 
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.

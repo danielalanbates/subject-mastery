@@ -27,7 +27,7 @@ Students should evaluate integrated information theory claims consciousness quan
 
 
 Students should assess illusionism claims experiences seemings realities theories errors introspection. Illusionists phenomenal beliefs false seemings consciousness explanations. Hard problem advanced level is illusionist consciousness critiques. Seemings explained illusion. Feelings denied eliminatively.
-
+ Illusionist challenges feel realities directly students qualia arguments must answer.
 
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.

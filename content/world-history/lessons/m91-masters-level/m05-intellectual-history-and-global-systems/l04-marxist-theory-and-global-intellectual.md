@@ -17,7 +17,7 @@ Students should also study Marxist historiographies of national liberation writi
 Students should also examine Soviet academic Marxism through institutional historiography producing official pasts state-directed during Cold War study. Short Course history codified party narratives legitimating leadership successions. Students should compare archival openings post-1991 revising established Soviet narratives substantially. Marxist state knowledge production paradoxes illuminate ideology-materiality relations. Historiographical transitions track political regime transformations reflexively.
 
 Students should also analyze Marxist literary criticism through Lukács and Western Marxist aesthetics traditions during cultural theory study. Reification concepts migrated from factory analyses toward consumer culture critiques broadly. Students should trace theoretical appropriations by Frankfurt School diasporas exiled globally. Exile networks transformed Marxist intellectual production geographically through forced migrations. Western Marxism's textual turn reflected political defeats strategically processed theoretically.
-
+ Theoretically processed strategically reflected political defeats in Western Marxism's textual turn analyses.
 
 ## Key ideas
 - Marxist doctrines pluralized through translation and situated adaptations diverging from orthodox codifications globally.

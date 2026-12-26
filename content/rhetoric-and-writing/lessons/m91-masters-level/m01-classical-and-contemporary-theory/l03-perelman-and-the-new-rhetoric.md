@@ -36,6 +36,8 @@ Students should also test argument schemes against speeches historical. Corpus e
 
 Students should also archive dissociation examples annotated collections. Taxonomy teaching needs vivid exemplars.
 
+Students should also debate values hierarchies classroom wise. Moral premises become explicit through contestation.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

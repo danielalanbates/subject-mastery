@@ -34,6 +34,8 @@ Students should also mentor first generation students linguistic navigation. Cap
 
 Students should also revisit Bernsteins codes critiques contemporary. Deficit interpretations require careful correction.
 
+Students should also design code meshing assignments affirmatively. Mixing varieties builds strategic repertoires.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

@@ -34,6 +34,8 @@ Students should also archive discourse statements corpus wise. Text collections 
 
 Students should also trace genealogies present institutions backward. History of present clarifies current regimes.
 
+Students should also map statement exclusions archives wise. Silences pattern power allocation visibly.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

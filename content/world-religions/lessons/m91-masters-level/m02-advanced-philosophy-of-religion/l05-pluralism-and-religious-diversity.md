@@ -40,6 +40,8 @@ Students should also grade matrix fairness in peer briefings. Graded fairness pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving matrix honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Religious diversity sincere contradictions ultimate matters pluralism exclusivism inclusivism rival accounts models.
 - Hick Real ineffable exceeds conceptions personal nonpersonal culturally conditioned hypothesis summary restatement.

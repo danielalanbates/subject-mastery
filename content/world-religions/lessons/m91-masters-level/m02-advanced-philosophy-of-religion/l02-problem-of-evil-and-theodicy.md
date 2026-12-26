@@ -40,6 +40,8 @@ Students should also grade pastoral adequacy in peer briefings. Graded adequacy 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving pastoral honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Problem evil logical evidential versions good powerful God suffering permission tension formulation precise.
 - Mackie trilemma willing able alternatives Plantinga free will defense reply formalization dilemma.

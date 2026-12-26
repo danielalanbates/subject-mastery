@@ -40,6 +40,8 @@ Students should also grade warrant clarity in peer briefings. Graded clarity pre
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving warrant honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Epistemology religious belief justification rational faith claims evidentialism Reformed epistemology Clifford ethics.
 - Clifford insufficient evidence wrong universally principle assessment ordinary practices plausibility empirical testing.

@@ -40,6 +40,8 @@ Students should also grade appropriation fidelity in peer briefings. Graded fide
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fidelity honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Existentialism freedom responsibility meaning absurdity Kierkegaard Jaspers Sartre traditions diverse shaping.
 - Kierkegaard absurd leap subjective truth pseudonym positions accurate summary attribution confusion prevention.

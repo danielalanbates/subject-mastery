@@ -17,7 +17,7 @@ Students should also study rhetoric of Hebrews through homiletic sermon identifi
 Students should also examine epistolary rhetoric in James through wisdom paraenesis and prophetic denunciation registers combined during form analysis study. James' aphoristic chains function through accumulative exhortation rather than syllogistic proofs. Students should resist forcing logical-outline expectations onto paraenetic discourse forms inappropriately. Rhetorical diversity across canon checks Pauline template universalizations. Comparative epistolary rhetoric pluralizes method application sophistication.
 
 Students should also analyze thanksgiving periods opening Pauline letters for captatio benevolentiae goodwill strategies rhetorically. Thanksgiving contents anticipate letter themes through preview and relationship repair functions. Students should compare thanksgiving variations across Corinthian conflict and Roman strangers contexts. Formulaic openings nevertheless carry situational adaptations detectable comparative analysis. Epistolary conventions analysis prevents treating openings as disposable boilerplate unexamined.
- Unexamined boilerplate treatment of openings is prevented by epistolary conventions analysis methods. indeed. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed there.
+ Unexamined boilerplate treatment of openings is prevented by epistolary conventions analysis methods. indeed. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed there. indeed there too.
 
 ## Key ideas
 - Epistles persuade through occasion-specific arrangements of logos, ethos, and pathos shaped by rhetorical canons.

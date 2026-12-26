@@ -26,6 +26,10 @@ Students should also read postwar little magazines and reviews. Journals mediate
 
 Students should also include decolonization literatures in mid century. New nations produced modernisms simultaneously. Metropolitan periodizations miss those turns. Global mid century corrects Euro timelines.
 
+Students should also study war writing continuities across nineteen forty five. Witness forms persisted into postwar fiction. Trauma timelines resist clean period breaks.
+
+Critics should also examine drama revivals after the war. Stage economics and censorship shaped playwrights. Theatre archives complement novel histories.
+
 ## Key ideas
 - Late modernism period debates nineteen forties fifties experiments Beckett nouveau roman.
 - Mid century turn Angry Young Men Beat confessional Cold War patronage movements.

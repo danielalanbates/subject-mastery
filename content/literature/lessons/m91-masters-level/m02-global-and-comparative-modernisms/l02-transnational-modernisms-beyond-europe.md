@@ -24,7 +24,7 @@ Students should also examine print culture translation circulation next lesson f
 
 Students should also compare formal innovations across regions carefully. Fragmentation and montage appear independently often. Shared print conditions may explain convergence. Formal comparison needs material grounding.
 
-Students should also include oral and performance modernisms. Print bias narrows modernist archives. Storytelling and theatre carried modernist energies. Media plurality expands the field.
+Students should also include oral and performance modernisms. Print bias narrows modernist archives. Storytelling and theatre carried modernist energies. Media plurality expands the field considerably.
 
 ## Key ideas
 - Eisenstadt multiple modernities vernacular colonial anti colonial appropriation resistance forms.

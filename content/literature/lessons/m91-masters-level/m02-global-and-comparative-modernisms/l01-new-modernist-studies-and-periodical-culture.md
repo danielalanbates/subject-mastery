@@ -24,7 +24,7 @@ Students should also examine transnational modernisms beyond Europe next lesson 
 
 Students should also trace women editors and contributors systematically. Little magazines depended on under credited editorial labor. Recovery work corrects coterie myths. Gender analysis belongs in periodical studies.
 
-Students should also study reading practices of subscribers. Marginalia and letters show reception. Circulation numbers need skepticism. Audiences were smaller and stranger than influence claims suggest.
+Students should also study reading practices of subscribers. Marginalia and letters show reception. Circulation numbers need skepticism. Audiences were smaller and stranger than influence claims suggest today.
 
 ## Key ideas
 - Marcus Nicholls NMS redefinition expanded chronology decentered canon minor texts.

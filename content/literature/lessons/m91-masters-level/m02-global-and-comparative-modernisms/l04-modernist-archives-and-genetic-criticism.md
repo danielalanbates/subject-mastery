@@ -26,6 +26,10 @@ Students should also handle restricted and sensitive papers ethically. Donor con
 
 Students should also compare notebook keeping across authors. Diaries and commonplace books feed drafts. Reading traces illuminate composition. Private writing is workshop evidence.
 
+Students should also compare fair copies with working drafts. Clean copies hide decision struggles. Messy pages preserve thinking visibly.
+
+Editors should also cite shelfmarks precisely in genetic work. Archive references let readers verify claims. Citation discipline is archival ethics.
+
 ## Key ideas
 - Genetic criticism critique genetique avant textes dossiers manuscripts notebooks drafts revisions.
 - Archival fonds provenance arrangement original order digitization surrogates cataloging standards.

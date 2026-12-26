@@ -24,7 +24,7 @@ Students should also examine modernist archives genetic criticism next lesson fo
 
 Students should also study censorship archives comparatively. Bans redirect circulation underground often. Smuggled editions testify demand. Repression shapes literary geographies.
 
-Students should also digitize circulation evidence responsibly. Databases of inscriptions and sales enable mapping. Privacy and provenance need care. Digital book history multiplies insight.
+Students should also digitize circulation evidence responsibly. Databases of inscriptions and sales enable mapping. Privacy and provenance need care. Digital book history multiplies insight greatly.
 
 ## Key ideas
 - Darnton communications circuit author publisher printer shipper seller reader production cycles.

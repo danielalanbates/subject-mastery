@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Rise nones unaffiliation surveys Pew generational cohort replacement mechanisms demographic accuracy.
 - Secularization Berger pluralism taken granted faith undermining theory revisions evidence accumulated humility.

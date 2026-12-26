@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Systemic injustice institutions patterned harms prejudice beyond housing policing wealth health explanation models.
 - Amos Isaiah Micah court corruption exploitation prophetic indictment close exegesis textual grounding.

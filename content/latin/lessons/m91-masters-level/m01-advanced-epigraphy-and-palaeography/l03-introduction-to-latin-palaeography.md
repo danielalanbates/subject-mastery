@@ -24,6 +24,8 @@ Students should also study Gothic textualis later medieval hands. Blackletter pr
 
 Students should also address digital palaeography imaging multispectral. Ultraviolet reveals faded inks undertexts. Technology extends eyes paleographers. Imaging complements expertise.
 
+Students should also date hands comparative tables feature wise. Anchored samples reduce uncertainty attributions manuscript. Systems outperform impressions solitary.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

@@ -24,6 +24,8 @@ Students should also study legal abbreviations court hands specifically. Law man
 
 Students should also address digital abbreviation expansion tools. Databases suggest expansions contextually automatically. Human adjudication remains necessary ambiguities. Software assists decoders.
 
+Students should also transcribe abbreviations diplomatic editions scholarly wise. Original signs remain visible readers scholarly. Expansion conventions should stated prefatory.
+
 ## Key ideas
 - Suspensions contractions macrons bars curls lines medieval abbreviation systems signs.
 - Nomina sacra sacred names divine special Christian manuscript symbols conventions.

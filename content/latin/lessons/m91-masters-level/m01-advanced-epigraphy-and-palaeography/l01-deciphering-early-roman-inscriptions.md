@@ -24,6 +24,8 @@ Students should also study graffiti Pompeian walls everyday scripts. Informal ha
 
 Students should also address forgery detection inscription wise. Fakes often betray letter forms anachronisms. Provenance checks authenticate stones antiquities. Skepticism protects corpus.
 
+Students should also photograph stones raking light conditions. Oblique illumination reveals cut depths letter grooves. Imaging conditions should recorded metadata wise.
+
 ## Key ideas
 - Early Roman archaic alphabets lapidary scripts boustrophedon letter forms directions.
 - Lapis Niger Forum Duenos vase Praeneste fibula inscriptions rituals prayers curses.

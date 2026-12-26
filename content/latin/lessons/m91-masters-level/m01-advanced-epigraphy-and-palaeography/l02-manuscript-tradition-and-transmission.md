@@ -24,6 +24,8 @@ Students should also study palimpsests erased overwritten layers manuscripts. Un
 
 Students should also address digital stemmatics computational phylogenetics. Algorithms build trees variants automatically now. Software assists but editors adjudicate. Computation extends recensio.
 
+Students should also collate manuscripts multiple witnesses fully before stemmata. Partial collations mislead genealogical arguments stemmatic. Completeness is recensio foundation methodological.
+
 ## Key ideas
 - Manuscript witnesses scribal copies families classifications codices archetypes stemmata.
 - Lachmann recensio examinatio emendatio eliminatio codices descripti editorial method.

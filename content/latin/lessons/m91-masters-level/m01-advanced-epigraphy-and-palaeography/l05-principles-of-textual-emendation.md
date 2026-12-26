@@ -24,6 +24,8 @@ Students should also study emendation ethics authorial intention limits. Editors
 
 Students should also connect emendation to translation choices. Interpreters must choose variant readings translating. Apparatus awareness affects renderings. Editors and translators collaborate necessarily.
 
+Students should also test conjectures meter sense grammar against. Triple constraints validate restorations proposed. Plausibility requires convergence criteria multiple.
+
 ## Key ideas
 - Emendatio ope ingenii conjectures corruptions divination ingenuity Housman Bentley.
 - Madvig critical principles necessity plausibility recensio examinatio diagnosis steps.

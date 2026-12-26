@@ -34,6 +34,8 @@ Students should also test algorithms on held out corpora. Validation sets preven
 
 Students should also publish encoding guidelines for contributors. Shared conventions ensure corpora consistency. Guidelines scale collaborative projects.
 
+Students should also archive raw encodings alongside cleaned versions. Provenance chains support error tracing later.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

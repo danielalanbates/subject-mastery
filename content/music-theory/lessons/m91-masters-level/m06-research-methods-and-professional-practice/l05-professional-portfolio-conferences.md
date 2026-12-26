@@ -34,6 +34,8 @@ Students should also maintain ORCID and profile records updated. Digital identit
 
 Students should also prepare elevator summaries thirty seconds wise. Concise pitches open conversations opportunities. Brevity persuades busy readers.
 
+Students should also follow up conference contacts within days. Prompt messages convert meetings collaborations. Timing matters networking wise.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

@@ -30,6 +30,12 @@ Students should also keep a silicon photonics log for this module. Entries shoul
 
 Students should then re-read silicon photonics survey passage in seminar. Slow reading exposes integration reasoning summaries flatten. Discussion debates platform assumptions directly. Primary photonics texts correct silicon dogma here.
 
+Students should also log photonic components from assigned readings. Logged components become seminar platform material.
+
+Students should also present photonics briefings in seminar rotation. Spoken loss defense sharpens investment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
+
 ## Key ideas
 - Integrated silicon photonics chips sharing detectors modulators waveguides optical placing circuits photonic scalable enabling compatibility fabrication CMOS economically photonics.
 - Slab waveguide theory mode effective indices core cladding confinement interfaces between modes indices effective computing geometries sample wise silicon intuition design photonic grounding computation.

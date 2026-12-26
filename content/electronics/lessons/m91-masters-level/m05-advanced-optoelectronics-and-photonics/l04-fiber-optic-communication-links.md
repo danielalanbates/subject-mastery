@@ -30,6 +30,12 @@ Students should also keep a fiber links log for this module. Entries should reco
 
 Students should then re-read fiber dispersion passage in seminar. Slow reading exposes propagation reasoning summaries flatten. Discussion debates dispersion compensation directly. Primary fiber texts correct link folklore here.
 
+Students should also log fiber systems from assigned readings. Logged systems become seminar budget material.
+
+Students should also present link briefings in seminar rotation. Spoken margin defense sharpens deployment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
+
 ## Key ideas
 - Fiber optic links communication waveguides silica through light modulated carrying capacity reach limiting jointly noise nonlinearity dispersion systems folklore capacity preventing budgets link mastering before deployment students first.
 - Step index multimode fiber profiles index core cladding reflection internal total rays guiding wise theory fiber multimode index step apertures numerical computing counts modes fibers sample wise choices selection fiber grounding computation concretely.

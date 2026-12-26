@@ -30,6 +30,12 @@ Students should also keep an optical sensors log for this module. Entries should
 
 Students should then re-read sensor noise passage in seminar. Slow reading exposes detection reasoning summaries flatten. Discussion debates noise floor assumptions directly. Primary imaging texts correct camera folklore here.
 
+Students should also log sensor architectures from assigned readings. Logged architectures become seminar selection material.
+
+Students should also present sensor briefings in seminar rotation. Spoken noise defense sharpens procurement claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving procurement judgment.
+
 ## Key ideas
 - Optical sensors imaging arrays measurements digital into scenes converting calibrated architectures pixel circuits readout charge transfer determining quality image noise models mastering before design system camera students first megapixel preventing confusion marketing.
 - CCD CMOS architectures sensor charge coupled active pixel versus transfer readout pixels tradeoffs fundamentally architectures comparing wise power speed noise systematically choices selection sensor grounding comparison systematic.

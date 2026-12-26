@@ -30,6 +30,12 @@ Students should also keep a photodetectors log for this module. Entries should r
 
 Students should then re-read photodiode transit derivation passage in seminar. Slow reading exposes bandwidth reasoning summaries flatten. Discussion debates transit assumptions directly. Primary detector texts correct receiver folklore here.
 
+Students should also log photodetector types from assigned readings. Logged types become seminar selection material.
+
+Students should also present detector briefings in seminar rotation. Spoken sensitivity defense sharpens receiver claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving receiver judgment.
+
 ## Key ideas
 - High speed photodetectors signals electrical to light converting toward terahertz limited bandwidth avalanche PIN photodiodes gain responsivity noise speed trading.
 - PIN operation intrinsic layers carriers drifting sweeping quickly fields electric transit times estimating thickness layer absorber wise calculations ceiling bandwidth grounding estimation.

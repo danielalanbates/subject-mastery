@@ -24,6 +24,8 @@ Students should also study Sappho fragments Horatian reception chains. Greek lyr
 
 Students should also connect lyric meters modern song forms. Strophic pop structures descend ancient patterns. Rhythm familiarity persists musically. Meter history lives popularly.
 
+Students should also imitate Sapphic stanzas English verse attempts. Translation exercises reveal stanza constraints Horatian. Imitation deepens metrical hearing.
+
 ## Key ideas
 - Sapphic Alcaic stanzas Horace lyric systems Greek adaptations Odes Epodes.
 - Catullus hendecasyllabic eleven syllable polymeters Galliambic libellus collections.

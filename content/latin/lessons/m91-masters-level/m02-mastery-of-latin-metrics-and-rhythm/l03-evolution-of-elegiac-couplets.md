@@ -24,6 +24,8 @@ Students should also study inscriptions elegiac verse epitaphs funerary. Tombsto
 
 Students should also connect elegiac couplets English heroic couplets traditions. Pope Dryden adaptations transformed distich logics. English couplets descend classical models indirectly. Reception metrics comparative enrich.
 
+Students should also write elegiac couplets love themes classical wise. Distich composition teaches pointe crafting. Creation illuminates Alexandrian refinements.
+
 ## Key ideas
 - Elegiac couplet distich alternating hexameter pentameter lines pairs structures.
 - Callimachus Alexandrian refinements brevity Aetia fragments poetics elegiac origins.

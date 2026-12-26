@@ -24,6 +24,8 @@ Students should also study goliardic verse secular rhythms. Students songs parod
 
 Students should also connect accentual verse modern hymnody inheritances. Congregational meters descend medieval patterns. Worship singing preserves accentual traditions. Meter history lives liturgically.
 
+Students should also chant sequences Latin liturgical groups. Corporate singing embodies accentual beats medieval. Liturgy teaches rhythm historically.
+
 ## Key ideas
 - Medieval accentual verse stress beats trochaic hymns sequences rhythmic offices.
 - Dies Irae sequence stanzas hymn patterns quantitative accentual transitions hybrids.

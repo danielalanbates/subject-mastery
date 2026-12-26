@@ -24,6 +24,8 @@ Students should also study Terence double plots metrically. Adelphoe scenes alte
 
 Students should also connect Plautine meter modern farce rhythms. Rapid exchanges television comedy descend. Timing traditions persist performance. Ancient rhythms entertain presently.
 
+Students should also stage Plautus scenes student actors lively. Performance timing comic rhythms emerges rehearsal. Embodiment recovers dramatic meter.
+
 ## Key ideas
 - Plautine iambic senarii trochaic septenarii dramatic meters lines cantica songs.
 - Polymetric cantica musical interludes song passages theatrical variety numbers.

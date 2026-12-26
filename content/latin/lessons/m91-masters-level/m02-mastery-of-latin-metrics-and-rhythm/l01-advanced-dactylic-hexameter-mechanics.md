@@ -24,6 +24,8 @@ Students should also study spondaic hexameters gravity solemn occasions. Slow fe
 
 Students should also connect hexameter to English imitation attempts. Longfellow Evangeline dactylic experiments English. Translation metrics challenge prosodies. Comparative meter informs Latin hearing.
 
+Students should also compose hexameter lines original Latin wise. Writing dactyls spondees internalizes substitution rules. Composition tests scansion knowledge actively.
+
 ## Key ideas
 - Hexameter six feet dactyl spondee substitutions fifth foot exceptions patterns rules.
 - Caesurae third fourth half line bridges breaks phrasing perception structures.

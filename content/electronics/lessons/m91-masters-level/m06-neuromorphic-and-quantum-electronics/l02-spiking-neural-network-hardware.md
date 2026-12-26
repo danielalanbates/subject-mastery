@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade benchmark fairness evidence in peer briefings. Graded evidence prevents spike folklore adoption here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving fairness honesty.
+
 ## Key ideas
 - Spiking neural network hardware timing spike wise driven event information processing networks efficiencies energy asynchronously spikes sparse communicating neurons fire integrate leaky models neuron mastering before design architecture hardware students first folklore spike preventing models.
 - Leaky integrate fire dynamics neuron potentials membrane leak integrate inputs threshold reaching spikes emitting responses neuron simulating wise injection current sample intuition computation spiking grounding simulation.

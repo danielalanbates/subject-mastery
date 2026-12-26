@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade heat budget completeness in peer briefings. Graded completeness prevents wiring surprises in cryogenic systems.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving completeness honesty.
+
 ## Key ideas
 - Cryogenic CMOS control electronics temperatures cold deep at transistors conventional operating toward millikelvin processors quantum nearby control requiring electronics wiring load heat reducing physics device temperature low mastering before integration cryogenic students first errors extrapolation model temperature room preventing physics.
 - MOSFET cryogenic operation temperatures voltages threshold mobility freeze carrier out behaviors shifting wise devices sample shifts threshold cryogenic measuring modeling compact low temperature grounding measurement.

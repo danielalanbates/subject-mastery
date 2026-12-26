@@ -17,7 +17,7 @@ Students should also study chaplaincy in military and correctional settings thro
 Students should also examine pastoral care research through outcome studies measuring spiritual interventions' effects patient well-being hospitalizations during evidence study. Randomized chaplaincy visits trials face blinding and outcome selection challenges methodologically formidable. Students should appraise evidence quality before adopting intervention protocols institutionally. CPE outcome research bases expand slowly profession legitimacy requires. Empirical chaplaincy studies complement reflective case traditions valuably.
 
 Students should also examine pastoral care in pandemic wards through remote presence technologies families separated from dying patients during crisis chaplaincy study. Tablet-mediated final conversations created new grief-care competencies chaplains developed rapidly. Students should reflect on embodied presence irreplaceability mediated alternatives tradeoffs honestly. Crisis innovations persisted some practices normalization post-emergency periods selectively. Pandemic chaplaincy archives document pastoral adaptation under extreme constraints.
- Documented adaptation under extreme constraints is provided by pandemic chaplaincy archives preserved. indeed. indeed in practice.
+ Documented adaptation under extreme constraints is provided by pandemic chaplaincy archives preserved. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Clinical pastoral education verbatim supervision integrates theological reflection with healthcare encounters formationally.

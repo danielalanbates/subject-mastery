@@ -28,6 +28,8 @@ Students should also interview participants after projects conclude. Retrospecti
 
 Students should also budget participant compensation fairly always. Unpaid labor extracts value from communities repeatedly. Payment is relational ethics materialized.
 
+Students should also archive conversation transcripts with consent. Dialogue records support future relational scholarship. Ephemerality needs ethical preservation strategies.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

@@ -28,6 +28,8 @@ Students should also circulate prospectus drafts to peer readers. External criti
 
 Students should also align chapter drafts with timeline milestones. Writing backward from deadlines prevents terminal rushing. Calendars discipline production effectively.
 
+Students should also prepare prospectus summaries for public readers. Plain language tests conceptual clarity brutally. Accessibility strengthens academic proposals.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

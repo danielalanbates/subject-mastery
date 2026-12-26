@@ -28,6 +28,8 @@ Students should also collaborate with geologists on deep time narratives. Scient
 
 Students should also map extraction sites photographically over seasons. Longitudinal imagery reveals landscape transformations visibly. Time series strengthen environmental arguments.
 
+Students should also invite Indigenous climate knowledge holders centrally. Traditional ecological knowledge predates geological debates valuably. Authority should be shared and credited.
+
 ## Key ideas
 - Anthropocene geological debates golden spikes plastics stratigraphies epoch markers.
 - Mining sacrifice zones oil pipelines refineries extraction landscapes infrastructures photography.

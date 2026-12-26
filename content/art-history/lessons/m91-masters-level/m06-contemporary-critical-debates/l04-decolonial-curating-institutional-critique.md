@@ -28,6 +28,8 @@ Students should also audit museum partnerships and land acknowledgments. Symboli
 
 Students should also track staff demographics and pay equity. Workforce data exposes reform gaps quantitatively. Justice metrics guide institutional change.
 
+Students should also review board minutes for mission drift evidence. Governance archives reveal decision patterns over time. Institutional history belongs critique.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

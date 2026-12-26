@@ -28,6 +28,8 @@ Students should also test generated images against dataset sources. Provenance a
 
 Students should also negotiate dataset licenses for student projects. Educational use still requires permission clearances. Rights literacy prevents infringement surprises.
 
+Students should also study model cards and dataset documentation. Transparency artifacts reveal intended uses and limits. Documentation literacy is AI criticism now.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

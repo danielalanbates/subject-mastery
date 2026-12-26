@@ -19,6 +19,9 @@ Students should also examine emerging detector and phase plate technologies impr
 Students should also confront radiation damage limits in cryo-EM reconstructions during imaging physics study. Electron exposure destroys high-resolution features earliest through radiolysis of specimens. Dose-symmetric acquisition schemes preserve early frames weighted appropriately for resolution. Students should understand dose budgeting as fundamental resolution constraint. Detector improvements cannot repeal radiation chemistry limits on information extraction.
  Information extraction limits follow fundamentally from radiation chemistry budgets in electron imaging. Radiation chemistry budgets fundamentally constrain information extraction in electron imaging dose planning.
 
+Students should also consider particle picking biases in automated extraction during computational exercises. Template matching and neural network pickers miss rare conformations systematically. Manual curation of two-dimensional classes reveals missed populations worth recovering. Students should audit picked particle distributions against micrograph contents visually. Picking bias shapes final reconstructions more than refinement settings do.
+
+
 ## Key ideas
 - Single-particle cryo-EM averages thousands of frozen particle images computationally without requiring crystal periodicity.
 - Motion correction, dose weighting, classification, and iterative refinement convert noisy projections into density maps.

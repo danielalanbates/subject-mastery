@@ -19,6 +19,9 @@ Students should also examine NMR crystallography and solid-state methods for fib
 Students should also apply NMR to intrinsically disordered protein ensembles during advanced dynamics study. Chemical shift averaging and paramagnetic effects characterize fleeting contacts in disordered states. Single-molecule FRET complements NMR ensembles through distance distributions independently. Students should integrate methods describing heterogeneous conformational landscapes jointly. Disorder quantification requires ensemble formalisms beyond single-structure reporting.
  Ensemble formalisms describe disordered states more honestly than singular conformation reporting conventions. Singular conformation reporting conventions describe disordered ensemble states less honestly than distribution formalisms.
 
+Students should also use NMR relaxation to characterize enzyme active site dynamics during catalysis study. Millisecond motions governing conformational selection appear in dispersion profiles measurably. Resting-state structures alone rarely explain catalytic rate enhancements fully. Students should relate dynamics to mutational rate effects experimentally. Dynamic allostery hypotheses require relaxation evidence beyond static comparisons.
+
+
 ## Key ideas
 - Chemical shifts, couplings, NOE distances, and relaxation rates encode structure and dynamics of biomolecules in solution.
 - Isotope labeling and triple-resonance experiments assign crowded spectra enabling restraint-based ensemble calculation.

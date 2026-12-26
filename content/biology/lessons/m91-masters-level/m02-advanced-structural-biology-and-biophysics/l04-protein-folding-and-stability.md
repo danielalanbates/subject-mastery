@@ -19,6 +19,9 @@ Students should also examine intrinsically disordered proteins defying folded-na
 Students should also examine co-translational folding intermediates trapped on ribosomes during advanced translation study. Cryo-EM reconstructions of translating ribosomes reveal nascent chain compaction states. Arrest peptides and codon pauses synchronize domain folding temporally. Students should interpret in vitro folding pathways against cotranslational realities cautiously. Cellular synthesis contexts reshape folding landscapes substantially.
  Cellular synthesis contexts reshape folding landscapes substantially relative to dilute in vitro conditions. Dilute in vitro conditions differ substantially from cellular synthesis contexts shaping folding landscapes.
 
+Students should also quantify folding cooperativity through calorimetric unfolding shapes during thermodynamics exercises. Two-state transitions produce coincident spectroscopic and calorimetric peaks diagnostic patterns. Intermediates separate transitions revealing discrete unfolding units structurally. Students should test reversibility before thermodynamic parameter extraction. Irreversible aggregation invalidates equilibrium interpretations of melting curves.
+
+
 ## Key ideas
 - Sequence determines native folds through marginal thermodynamic stability balancing hydrophobic collapse against conformational entropy.
 - Energy landscape frameworks and phi-value analysis describe pathways from nucleation through transition states to native basins.

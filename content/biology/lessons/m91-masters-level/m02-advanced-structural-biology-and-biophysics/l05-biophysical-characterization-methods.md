@@ -19,6 +19,9 @@ Students should also examine microscale thermophoresis and nano differential sca
 Students should also integrate biophysical data into binding mechanism models during integrative analysis exercises. Kinetic, thermodynamic, and structural observables jointly constrain mechanistic proposals. Global fitting across methods exposes inconsistencies single-method studies conceal. Students should report method discrepancies explicitly rather than selecting favorable results. Orthogonal convergence builds mechanistic confidence more than precision within one technique.
  Mechanistic confidence grows from orthogonal convergence more than single-technique precision alone. Precision within single techniques builds less mechanistic confidence than orthogonal convergence across methods.
 
+Students should also apply biophysical screening cascades in drug discovery pipelines during translational exercises. Primary binding screens feed kinetic and thermodynamic confirmation tiers sequentially. Structure-activity relationships emerge from integrated biophysical profiles rather than affinity alone. Students should prioritize compounds by residence time and thermodynamic signatures jointly. Screening cascade design determines lead quality systematically.
+
+
 ## Key ideas
 - Binding kinetics, thermodynamics, spectroscopy, and hydrodynamics measure interactions through orthogonal physical observables.
 - SPR and interferometry resolve association rates with mass transport controls required for credible kinetic constants.

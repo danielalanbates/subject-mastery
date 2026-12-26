@@ -40,6 +40,8 @@ Students should also grade scaling claim realism in peer briefings. Graded reali
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving realism honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Short channel effects transistors length channel depletion widths approaching drain induced barrier lowering velocity saturation behavior reshaping transistor.
 - Long channel square law saturation quadratic overdrive gate dependences classically assumptions failure identifying where numerically corrections channel short grounding.

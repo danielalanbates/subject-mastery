@@ -40,6 +40,8 @@ Students should also grade strain balance justification in peer designs. Graded 
 
 Students should also archive graded designs with dated revisions. Versioned grades show improving strain honesty.
 
+Students should also share graded designs in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Compound semiconductors heterostructures dissimilar materials joining engineered gaps band mobilities elements group combining wells quantum gases dimensional two creating joining.
 - Alloy composition band gap engineering direct indirect transitions tuning bowing parameters interpolation models gaps band using composition beneficially optoelectronics.

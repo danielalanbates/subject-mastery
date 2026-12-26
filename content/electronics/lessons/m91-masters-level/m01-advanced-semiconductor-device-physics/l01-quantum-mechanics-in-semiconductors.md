@@ -40,6 +40,8 @@ Students should also grade gap prediction honesty in peer briefings. Graded hone
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving gap honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Quantum mechanics semiconductors Bloch waves periodic potentials crystal explaining band structures periodicity from theory.
 - Schrodinger periodic potentials Bloch theorem solutions modulated periodic functions nearly free models gaps deriving emergence electron.

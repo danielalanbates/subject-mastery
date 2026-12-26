@@ -19,6 +19,9 @@ Students should distinguish viscous, Coulomb, and structural damping by their de
 Students should conclude by predicting free response for a vehicle suspension corner from measured parameters. They combine sprung mass, suspension stiffness, and damper coefficient into damping ratio. A pothole impulse response then shows whether occupants feel one smooth decay or repeated oscillation. Students should relate the chosen damping ratio to ride comfort and road holding tradeoffs. Suspension tuning is applied SDOF theory at production scale. The laboratory decay fitting directly informs that tuning judgment.
  Laboratory decay fitting informs production suspension tuning once students identify measured parameters.
 
+Students should also test rotational SDOF systems, such as a torsional pendulum used for damping identification. The governing equation replaces mass with mass moment of inertia and force with torque. Natural frequency then follows from torsional stiffness divided by inertia. Laboratory torsional pendulums measure material damping cleanly because gravity effects cancel. Students should derive the rotational analogue themselves rather than memorizing a second formula set. Transfer between translational and rotational forms is a sign of real understanding.
+
+
 ## Key ideas
 - SDOF mass spring damper Newton equations stiffness damping forces harmonic exponential solutions derive.
 - Natural frequencies square roots stiffness masses damped frequencies damping diminished critical ratios zeta classify.

@@ -19,6 +19,9 @@ Students should analyze rotating unbalance response across a critical speed in a
 Students should conclude by specifying isolation requirements for a foundation-mounted compressor. They need the operating speed, unbalance spectrum, and allowable transmitted force. From those inputs they choose mount stiffness placing the ratio safely above root two. They must still traverse resonance at startup, so damping and run-up procedure matter. Students should state the startup passage plan explicitly. Isolation design without a passage plan fails in the first week of operation.
  Isolation designs without explicit startup passage plans often fail during the first week.
 
+Students should also analyze base excitation, where the support moves rather than a force applied to the mass. Seismic and road-profile inputs enter through base motion in such problems. Absolute and relative transmissibilities then differ and must be distinguished carefully. Students should compute both for a vehicle seat over a sinusoidal road profile. Confusing absolute with relative motion is a frequent examination error. The distinction also matters for sensor placement in vibration testing.
+
+
 ## Key ideas
 - Harmonic forcing sinusoidal steady particular amplitude phase frequency ratio damping magnification response functions derive.
 - Resonance natural frequency ratios unity undamped denominators vanish stiffness inertia cancellations damping peaks limit.

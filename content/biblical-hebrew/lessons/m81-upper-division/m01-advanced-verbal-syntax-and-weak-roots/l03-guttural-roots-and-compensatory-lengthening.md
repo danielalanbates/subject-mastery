@@ -26,7 +26,7 @@ Ugaritic cognates guttural phonology students preview comparative Semitic histor
  Comparative previews motivate students vowel lengthenings sound histories behind paradigms. Diachronic motivations help students remember lengthening patterns paradigms otherwise arbitrary lists.
 
 Segholate noun drills students paradigm melekh alike kings cities nouns construct plurals. Vowel reductions constructs segholate patterns suffixes students systematically write columns. Guttural roots advanced level is segholate paradigm fluency. Kings reduce. Cities pluralize.
- Written paradigm columns segholate nouns fix vowel reductions memory better than rereading lists.
+ Written paradigm columns segholate nouns fix vowel reductions memory better than rereading lists. lists alone.
 
 ## Key ideas
 - Guttural consonants aleph he het ayin laryngeal pharyngeal radicals vowel qualities lower.

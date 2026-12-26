@@ -26,7 +26,7 @@ Change of state verbs students distinguish stative become verbs hayah be become.
  Nominal clause practice helps students translate verbless stative sentences without inserting phantom verbs. Phantom copula insertion avoided translations preserve Hebrew nominal clause starkness readers should hear.
 
 Stative perfect lists students memorize frequent roots kavod qadosh tov yafe contexts. Lists lexicons stative classes students review terms. Intransitive advanced level is lexeme class memorization practical. Frequent statives recur. Lists save parsing time.
- Frequent stative roots encountered weekly readings become sight vocabulary students parse instantly.
+ Frequent stative roots encountered weekly readings become sight vocabulary students parse instantly. instantly in narrative reading.
 
 ## Key ideas
 - Stative qal verbs quality possession capacity states predicates perfect a e vowel patterns mark.

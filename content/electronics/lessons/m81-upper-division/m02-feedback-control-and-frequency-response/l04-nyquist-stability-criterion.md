@@ -17,7 +17,7 @@ Students should conclude by applying Nyquist analysis to a conditionally stable 
 
 
 Students should also handle open-loop unstable plants, such as inverted pendulums, with Nyquist plots. Encirclements must exceed the open-loop unstable pole count for closed-loop stability. Students should draw the required clockwise encirclements explicitly. That exercise corrects the beginner misconception that minus-one avoidance always means stable. Unstable plants inhabit every robotics laboratory. Nyquist counting handles them without modification.
-
+ Unstable plants require encirclement counting rather than simple critical-point avoidance in every design.
 
 ## Key ideas
 - Argument principle contour mappings logarithmic zeros poles winding numbers images curves enclosed count theorem.

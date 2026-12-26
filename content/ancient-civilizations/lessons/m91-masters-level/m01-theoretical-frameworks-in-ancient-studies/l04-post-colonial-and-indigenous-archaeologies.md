@@ -24,7 +24,7 @@ Students should also examine network theory complexity science final lesson foll
 
 Students should also return research data in community languages. English archives may be inaccessible locally. Bilingual products increase real use.
 
-Programs should also fund descendant scholars long term. Short grants extract knowledge without building capacity. Enduring partnerships change who produces archaeology across generations.
+Programs should also fund descendant scholars long term. Short grants extract knowledge without building capacity. Enduring partnerships change who produces archaeology across several generations now.
 
 ## Key ideas
 - Said Orientalism colonial representations museums loot classifications diffusion civilizational critiques narratives.

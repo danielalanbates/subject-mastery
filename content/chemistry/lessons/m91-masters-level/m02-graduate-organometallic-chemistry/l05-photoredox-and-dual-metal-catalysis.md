@@ -19,6 +19,9 @@ Students should also examine solar fuels photoredox coupling light harvesting to
 Students should also design photoredox enantioselective transformations through chiral photocatalysts or dual chiral metal complexes during asymmetric synthesis study. Chiral-at-metal iridium catalysts control stereochemistry through octahedral chirality directly. Students should screen chiral photocatalyst libraries against radical coupling targets systematically. Enantioselective photoredox remains frontier expanding rapidly through catalyst innovation. Asymmetric induction mechanisms in excited states differ fundamentally from thermal analogues.
 
 
+Students should also scale photoredox reactions addressing photon penetration limits during process engineering study. Batch reactors suffer Beer-Lambert attenuation limiting irradiated volumes practically. Continuous flow photoreactors maintain uniform irradiation through thin channels efficiently. Students should model photon flux distributions when scaling photochemistry. Flow photochemistry enables kilogram-scale radical processes industrially.
+
+
 ## Key ideas
 - Excited photocatalysts access extreme redox potentials enabling radical and ion generation under visible illumination.
 - Quenching cycle analysis distinguishes reductive, oxidative, energy-transfer, and electron-transfer photoredox mechanisms.

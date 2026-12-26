@@ -19,6 +19,9 @@ Students should also examine metathesis in polymer depolymerization recycling th
 Students should also apply ethenolysis and cross-metathesis converting seed-oil feedstocks during renewable chemistry exercises. Plant oleochemicals upgrade to specialty olefins through metathesis cleavage pathways valuably. Students should evaluate feedstock variability effects on catalyst productivity honestly. Bio-based metathesis competes with petrochemical routes on sustainability metrics. Renewable olefin processes exemplify metathesis industrial relevance beyond synthesis laboratories.
 
 
+Students should also perform ring-opening metathesis polymerization synthesizing functional polymers during materials laboratory exercises. Norbornene monomers polymerize livingly through ruthenium catalysis retaining backbone unsaturation valuably. Post-polymerization modifications functionalize ROMP backbones through hydrogenation or thiol-ene chemistry. Students should control molecular weight distributions through initiation rate management. Living ROMP enables block copolymer architectures systematically.
+
+
 ## Key ideas
 - Chauvin metallacyclobutane mechanism with metal alkylidene chain carriers underlies productive olefin redistribution catalysis.
 - Ruthenium, molybdenum, and tungsten catalysts trade functional tolerance against activity and stereocontrol capabilities.

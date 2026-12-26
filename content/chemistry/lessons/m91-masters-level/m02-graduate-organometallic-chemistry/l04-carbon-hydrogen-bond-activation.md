@@ -19,6 +19,9 @@ Students should also examine electrochemical C-H activation replacing chemical o
 Students should also apply C-H activation to polymer late-stage functionalization during materials chemistry exercises. Post-polymerization C-H modifications diversify commodity polymers into specialty materials efficiently. Students should control crosslinking side reactions during polymer C-H functionalizations carefully. Site-selective polymer editing expands materials property tuning opportunities. Macromolecular C-H activation bridges catalysis and materials applications.
 
 
+Students should also exploit C-H activation in total synthesis compressing routes to complex natural products during synthesis design exercises. Directed oxidations install oxygenation patterns classical routes reach laboriously. Students should evaluate C-H steps by selectivity reliability on advanced intermediates specifically. Late-stage C-H diversification of natural product scaffolds generates analog libraries efficiently. Route compression through C-H activation transforms synthesis planning fundamentally.
+
+
 ## Key ideas
 - Concerted metalation-deprotonation, oxidative addition, sigma-bond metathesis, and hydrogen abstraction cleave C-H bonds mechanistically diversely.
 - Directing groups and transient mediators control regioselectivity positioning metals at targeted bonds predictably.

@@ -19,6 +19,9 @@ Students should also examine stereospecific cross-couplings retaining alkene and
 Students should also optimize cross-couplings through high-throughput experimentation mapping multidimensional condition spaces during process research exercises. Nanomole-scale screening rapidly interrogates ligand, base, and solvent combinations systematically. Machine learning models learn from screening data proposing improved conditions iteratively. Students should validate microscale hits at preparative scale before process adoption. Screening-to-scale translation pitfalls include mixing and oxygen sensitivity.
 
 
+Students should also examine palladium residue control in pharmaceutical couplings during regulatory process study. Metal scavengers and crystallization strategies reduce palladium below ten parts per million limits. Students should integrate metal removal into coupling process design early. Elemental impurity guidelines govern catalyst selection and purification jointly. Regulatory constraints shape coupling platform choices industrially decisively.
+
+
 ## Key ideas
 - Cross-coupling cycles unite oxidative addition, transmetalation, and reductive elimination across diverse nucleophile and electrophile partners.
 - Turnover-limiting steps shift mechanistically requiring kinetic identification rather than assumed textbook bottlenecks universally.

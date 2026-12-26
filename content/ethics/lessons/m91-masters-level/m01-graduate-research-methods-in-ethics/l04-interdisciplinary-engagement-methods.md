@@ -22,6 +22,10 @@ Students should also study interfaces through neuroethics responsibilities brain
 
 Students should also examine peer review conference presentation final lesson following themes following sequence following graduate research methods ethics following. Students should assess ownerships datas agreements credits disputes. Questions designs shapings involvements early. Graduate collaborative researchers should master interdisciplinarity. Methods thus shared inquiries ethics disciplines students integrate.
 
+Students should also co design instruments with partner methods experts. Surveys and interviews need validation expertise. Methodological deference improves data quality.
+
+Teams should also schedule integration meetings early and often. Surprises discovered late derail joint papers. Regular synthesis sessions maintain shared understanding.
+
 ## Key ideas
 - Disciplinary teams questions methods coauthorship credit translations vocabularies standards collaborations.
 - Empirical ethics experiments surveys interviews ethnographies intuitions judgments behaviors measurements.

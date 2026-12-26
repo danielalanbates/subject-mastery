@@ -22,6 +22,10 @@ Students should also study networks through collaborations invitations feedbacks
 
 Students should also examine advanced metaethics current debates next module following themes following sequence following advanced metaethics current debates following. Students should assess fits journals venues standards. Deadlines revisions acceptances expirations trusts. Graduate ethics scholars should master scholarly communication. Presentation thus criticism revision communities students engage.
 
+Students should also respond to reviewers with gratitude and precision. Adversarial rebuttals persuade few editors. Point by point courtesy wins revisions.
+
+Presenters should also prepare accessible slides carefully. Dense text walls lose audiences quickly. Clear visuals support spoken arguments better.
+
 ## Key ideas
 - Blind double blind peer review referees editors standards revise resubmit decisions processes.
 - Point by point reviewer responses collegial rebuttals revisions manuscripts strengthenings.

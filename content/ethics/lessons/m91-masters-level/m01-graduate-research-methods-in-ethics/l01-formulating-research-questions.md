@@ -22,6 +22,10 @@ Students should also study refinements through counterexamples objections replie
 
 Students should also examine navigating philosophical literature next lesson following themes following sequence following graduate research methods ethics following. Students should assess languages archives fieldworks constraints. Subquestions staged timelines feasibilities. Graduate ethics researchers should master question formulation. Questions thus arguable inquiries ethics students design.
 
+Students should also keep a question journal during reading. Puzzles encountered in seminars become thesis seeds. Dated entries track evolving interests.
+
+Committees should also ask students to defend scope choices about cases, agents, and periods. Justified boundaries prevent sprawling projects.
+
 ## Key ideas
 - Descriptive explanatory normative conceptual research question types how why ought investigations.
 - Literature gaps debates tensions overlooked cases positions objections replies maps.

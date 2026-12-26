@@ -22,6 +22,10 @@ Students should also study notes through Zoteros managers annotations summaries 
 
 Students should also examine structuring extended arguments next lesson following themes following sequence following graduate research methods ethics following. Students should assess chains objections replies progressions dialectics. Tags collections consistent hygienes bibliographies. Graduate ethics researchers should master literature navigation. Literature thus scholarly conversations students join contribute.
 
+Students should also read book reviews to map fields quickly. Reviews summarize debates and identify leaders. Bibliographic essays compress years of literature.
+
+Writers should also distinguish primary sources from commentary. Classic texts deserve direct engagement. Secondary summaries cannot replace arguments themselves.
+
 ## Key ideas
 - PhilPapers SEP handbooks databases catalogs archives fields searching bibliographies navigation.
 - Backward forward citation tracking snowballing authors arguments chains objection replies.

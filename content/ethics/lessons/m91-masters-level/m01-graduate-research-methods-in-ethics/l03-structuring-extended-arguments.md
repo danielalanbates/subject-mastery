@@ -22,6 +22,10 @@ Students should also study transitions through signpostings conclusions openings
 
 Students should also examine interdisciplinary engagement methods next lesson following themes following sequence following graduate research methods ethics following. Students should assess examples thought experiments intuitions tests benchmarks. Redundancies cuts repetitions sections advances. Graduate ethics thesis writers should master extended structure. Arguments thus sustained cases chapters students build revise.
 
+Students should also number claims and dependencies explicitly. Argument diagrams reveal circular reasoning early. Visual maps guide chapter ordering.
+
+Writers should also conclude chapters with burden summaries. Readers need reminders of what was established. Summaries also expose gaps needing repair.
+
 ## Key ideas
 - Central thesis subclaims proof burdens roadmap chapter section architectures dependencies.
 - Steelmanning strongest objections concessions distinctions counterexamples replies strawman avoidance.

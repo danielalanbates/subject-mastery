@@ -44,6 +44,8 @@ Students should also share graded matrices in seminar rotation. Spoken review ac
 
 Students should also file graded matrices with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Comparative synthesis starting point authority audience goal schools mapping matrices caricature prevention.
 - Van Til revelation evidential shared evidence Schaeffer modern presuppositions Milbank genealogy starting points.

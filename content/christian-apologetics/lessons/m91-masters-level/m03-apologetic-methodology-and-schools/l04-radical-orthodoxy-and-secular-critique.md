@@ -44,6 +44,8 @@ Students should also share graded audits in seminar rotation. Spoken review acce
 
 Students should also file graded audits with dated revision notes. Filed grades let peers audit improving discipline.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Radical Orthodoxy Milbank secular modernity rival theology genealogy neutrality unmasking argument critique.
 - Participation metaphysics created things divine being pantheistic collapse avoidance retrieval ancient resources.

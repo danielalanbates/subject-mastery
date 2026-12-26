@@ -24,6 +24,14 @@ Students should also examine textbook syntheses of standard Hebrew grammar. Mode
 
 Students should finally present a standard prose analysis with a deviation catalogue. The presentation should defend each deviation classification. Students conclude by stating baseline confidence. Secure baselines enable historical argument.
 
+Students should also study standard narrative openings with wayyiqtol. Openings launch episodes in normative sequence.
+
+Students should also catalogue standard speech introduction formulas. Saying frames structure prose dialogue conventionally.
+
+Students should also compare nominal clause rates by book. Rates profile genre and period together.
+
+Students should also drill paradigm generation for common verbs. Generated forms consolidate standard morphology productively.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

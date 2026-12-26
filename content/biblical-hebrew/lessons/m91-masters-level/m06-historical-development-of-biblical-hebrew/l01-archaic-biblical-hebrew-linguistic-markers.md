@@ -24,6 +24,14 @@ Students should also compare Hebrew archaism with Ugaritic poetic archaism. Shar
 
 Students should finally present an archaic marker dossier for one poem. The dossier should rank markers by diagnostic strength. Students conclude by defending a date range. Ranges honor uncertainty responsibly.
 
+Students should also study archaic suffix forms on nouns. Old endings survive fossilized in blessings and titles.
+
+Students should also examine archaic conjunction use in early poems. Asyndetic joining marks ancient poetic syntax clearly.
+
+Students should also compare archaic vocabulary with inscriptional Hebrew. Inscriptions confirm which poetic words lived in speech.
+
+Students should also log archaic markers by poem and confidence. Logged clusters prevent single marker dating errors.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

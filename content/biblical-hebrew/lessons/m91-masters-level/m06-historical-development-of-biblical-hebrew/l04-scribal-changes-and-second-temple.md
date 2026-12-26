@@ -24,6 +24,14 @@ Students should also study translation as scribal change in the Septuagint. Tran
 
 Students should finally present a scribal intervention dossier for one book section. The dossier should classify changes by type and motive. Students conclude by assessing textual stability. Stability and fluidity coexisted then.
 
+Students should also study title expansions in copied prophetic books. Added honorifics show reverence growth scribally.
+
+Students should also catalogue numerical corrections across parallel accounts. Number changes expose chronology editing habits.
+
+Students should also examine euphemistic substitutions in copied texts. Reverent replacements reveal theological sensitivities of scribes.
+
+Students should also log harmonizations by motive category. Motive logs convert variants into editorial history.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

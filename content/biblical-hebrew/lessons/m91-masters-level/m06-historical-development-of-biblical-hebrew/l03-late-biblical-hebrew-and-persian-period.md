@@ -24,6 +24,14 @@ Students should also examine Qumran Hebrew as a late witness separate from bibli
 
 Students should finally present a Persian period linguistic profile of one book. The profile should rank features by diagnostic strength. Students conclude by defending a composition window. Windows honor evidence limits.
 
+Students should also study late infinitive constructions in Chronicles. Analytic infinitives expand verbal expression late.
+
+Students should also catalogue late conjunction preferences in Qohelet. Connector choices fingerprint late reasoning styles.
+
+Students should also examine late prepositional phrases of time. Temporal phrasing shifts under Aramaic influence measurably.
+
+Students should also log loanwords by semantic domain in Ezra. Domain logs date imperial contact precisely.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

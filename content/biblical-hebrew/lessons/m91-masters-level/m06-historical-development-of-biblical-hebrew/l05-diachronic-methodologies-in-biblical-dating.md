@@ -24,6 +24,14 @@ Students should also study radiocarbon and paleographic anchors as complementary
 
 Students should finally defend a composition date range before the seminar. The defense must survive genre, scribal, and circularity challenges. Students conclude by grading their confidence. Calibrated dating is the discipline's promise.
 
+Students should also study textbook feature lists and their critics. Paired reading exposes dating method fault lines.
+
+Students should also build small corpora for frequency testing. Hand built corpora teach statistical caution viscerally.
+
+Students should also control for book length in feature counts. Raw counts mislead without normalization denominators.
+
+Students should also archive dating reports with revision histories. Versioned reports model falsifiable scholarship.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

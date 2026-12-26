@@ -26,7 +26,7 @@ Students should also connect patristic homilies modern expository preaching trad
 
 Students should also outline Chrysostom homilies pericopes sequential verse structures exposition. Preaching architectures lectionary contexts sermons homiletical reveal outlines.
 
-Students should also track second person congregational applications homilies applications. Preachers bridge texts hearers pastorally telos sermon application is.
+Students should also track second person congregational applications homilies applications. Preachers bridge texts hearers pastorally because application is the sermon telos.
 
 ## Key ideas
 - Chrysostom John homilies Gregory Nazianzen orations Basil Caesarea Nyssa catechetical sermons Greek.

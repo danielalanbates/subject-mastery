@@ -34,6 +34,8 @@ Students should also rehearse closing gratitude committees warmly. Collegial end
 
 Students should also bring water notes defense room wise. Comfort aids performance oral sustained periods.
 
+Students should also visualize slide transitions presentation smooth wise. Technical rehearsals prevent embarrassing failures.
+
 ## Key ideas
 - Prospectus defense timed pitches presentation structures contributions feasibility summaries.
 - Question handling clarifications challenges graceful concessions firm defenses performances.

@@ -34,6 +34,8 @@ Students should also log anticipated questions categories tally wise. Patterns f
 
 Students should also practice concessions phrasing templates rehearsed. Formulae responses help graceful tone pressure under.
 
+Students should also schedule mock defenses weeks before real. Lead time allows revision cycles multiple.
+
 ## Key ideas
 - Committee objection types methods literatures feasibility scope significance probes questions.
 - Anticipated clarifications challenges methodological probes responses concessions defenses evidences.

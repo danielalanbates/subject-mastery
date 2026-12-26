@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Advanced CMOS inverter dynamics static curves beyond switching transients analyzing loading capacitive currents channel short governing power delay.
 - NMOS PMOS phases pull up down alternate output slewing operation inverter transitions input stepwise tracing voltages node mechanisms delay grounding.

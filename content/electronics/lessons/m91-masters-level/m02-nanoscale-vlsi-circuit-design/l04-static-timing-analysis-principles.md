@@ -42,6 +42,8 @@ Students should also archive graded closures with dated revisions. Versioned gra
 
 Students should also share graded closures in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded closures with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Static timing analysis clock periods across operation circuit guaranteeing simulation without slack determining algorithms graph times required arrival.
 - Timing graph construction networks timing defining paths critically edges nodes delays arcs cells circuits datapath sample graphs building timing construction computation slack grounding concretely.

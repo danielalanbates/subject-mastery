@@ -22,6 +22,8 @@ Students should also study sentiment indexes through Baker Wurgler optimisms pes
 
 Students should also examine advanced corporate taxation next module following themes following sequence following advanced corporate taxation following. Students should design disclosures bounded rationality summaries comparabilities complexities. Mispricing risks corrections arbitrageurs. Graduate empiricists should master behavioral capital markets. Mispricing thus psychology prices accounting students integrate.
 
+Students should also track whether anomalies survive transaction costs. Paper profits can vanish after spreads and fees. Net returns determine whether mispricing is exploitable.
+
 ## Key ideas
 - Kahneman Tversky prospect theory loss aversion reference dependence probability weighting framing heuristics biases.
 - Barberis Shleifer Vishny sentiment regime switching under overreaction noise traders resale risks limits.

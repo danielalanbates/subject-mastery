@@ -22,6 +22,8 @@ Students should also study windows through contemporaneous annual short announce
 
 Students should also examine value relevance financial disclosures next lesson following themes following sequence following empirical capital markets research following. Students should assess persistence components transitory permanent values. Discount growth risks determinants. Graduate capital markets scholars should master ERC evidence. Response thus earnings news prices students quantify.
 
+Students should also report ERCs by earnings sign separately. Good news and bad news often receive different weights. Interaction terms make that asymmetry explicit.
+
 ## Key ideas
 - ERC slope abnormal returns scaled unexpected earnings announcement windows price reactions surprises.
 - Determinants persistence transitory permanent growth opportunities discount rates risk betas interest leverages.

@@ -22,6 +22,8 @@ Students should also study conservatism through loss asymmetries timeliness reco
 
 Students should also examine behavioral finance mispricing next lesson following themes following sequence following empirical capital markets research following. Students should assess decision usefulness associations investors. Other information dynamics persistences conservatisms. Graduate accounting researchers should master relevance evidence. Relevance thus numbers values decisions students link.
 
+Students should also winsorize extreme per share values before regressions. A few tiny denominators can dominate scaled samples. Robustness checks should show results with and without trimming.
+
 ## Key ideas
 - Association prices returns earnings book values decision usefulness information content value relevance definitions.
 - Ohlson Feltham valuation book abnormal earnings clean surplus residual income dividend discount LID dynamics.

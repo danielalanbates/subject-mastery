@@ -42,6 +42,8 @@ Students should also archive graded cases with dated revisions. Versioned grades
 
 Students should also share graded cases in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded cases with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Edinburgh evidentialism cumulative case probabilities converging lines shared evidence historical logical accumulation.
 - Scottish common sense Reid perceptual judgments starting data realism apologetic foundations reasoning.

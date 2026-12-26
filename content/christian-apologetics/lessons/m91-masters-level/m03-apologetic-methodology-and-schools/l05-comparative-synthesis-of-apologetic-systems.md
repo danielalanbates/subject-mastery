@@ -42,6 +42,8 @@ Students should also archive graded matrices with dated revisions. Versioned gra
 
 Students should also share graded matrices in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded matrices with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Comparative synthesis starting point authority audience goal schools mapping matrices caricature prevention.
 - Van Til revelation evidential shared evidence Schaeffer modern presuppositions Milbank genealogy starting points.

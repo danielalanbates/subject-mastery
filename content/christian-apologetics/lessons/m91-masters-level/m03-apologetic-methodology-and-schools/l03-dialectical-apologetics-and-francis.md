@@ -42,6 +42,8 @@ Students should also archive graded dialogues with dated revisions. Versioned gr
 
 Students should also share graded dialogues in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded dialogues with dated revision notes. Filed grades let peers audit improving listening.
+
 ## Key ideas
 - Schaeffer dialectical apologetics L Abri conversation long listening existential answers community credibility.
 - Presupposition analysis modern movements existentialism naturalism theology internal critique lectures fair summary.

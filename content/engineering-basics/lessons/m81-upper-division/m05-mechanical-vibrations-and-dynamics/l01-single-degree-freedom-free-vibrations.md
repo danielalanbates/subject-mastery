@@ -1,0 +1,21 @@
+# Single Degree Freedom Free Vibrations
+
+Single degree freedom free vibrations mass spring damper equations natural frequencies damped undamped logarithmic decrements critical damping ratios. SDOF systems students derive Newton second law stiffness mass damping forces harmonic oscillations exponential decays resonances characteristics. Students must learn free vibration analyses natural frequencies damping ratios logarithmic decrement measurements quality factors. Free vibrations advanced level is SDOF equation solutions damping classifications. Masses oscillate springs. Dampers dissipate energies enveloping decays oscillation amplitudes logarithmically.
+
+Equation formulation students derive mass spring damper force balances displacements velocities accelerations spring forces damping proportional velocities viscous models. Students should formulate translational rotational SDOF equations gravity statics offsets coordinate origins equilibria. Single degree freedom advanced level is SDOF modeling equations derivations. Springs restore proportionally Hookean displacements. Dampers resist velocities viscosities proportionally fluid dashpots.
+
+Natural frequency damping students compute undamped naturals square roots stiffness masses damped frequencies diminished damping square roots critical ratios zeta classifications underdamped oscillations. Students should classify underdamped critically overdamped regimes logarithmic decrements successive amplitudes cycles energy dissipations per. Free vibrations advanced level is natural damped frequency damping ratio computations. Underdampeds oscillate decaying envelopes. Overdampeds creep nonoscillatory returns equilibria overdamped ratios above unity.
+
+Logarithmic decrement measurements students perform experimental decays oscilloscope traces peaks ratios logarithms cycles quality factors damping estimates. Log decrements two pi zeta over square root one minus zeta squared approximations small dampings energies losses. Students should fit decay envelopes measured oscillations identify nonlinearities Coulomb frictions amplitude dependent dampings. Single degree freedom free advanced level is experimental damping identification methods. Peaks successive ratio logs decrement defines. Energies losses cycles percent proportional zeta quads.
+
+For practice derive SDOF equations compute naturals dampings classifications log decrement fits experimental traces quality factors. Single Degree Freedom Free Vibrations at advanced level is mass spring damper oscillations exponential envelopes energy dissipations. Students distinguishing viscous Coulomb structural dampings models resistances motions predict free responses machines structures instruments suspensions vehicles buildings seismic oscillations material damping models.
+
+Students should measure damping from a free-decay trace in the laboratory session. They record successive peak amplitudes on an oscilloscope or accelerometer trace. Plotting log amplitude against cycle number gives a straight line whose slope is the logarithmic decrement. Students should convert that slope to damping ratio and quality factor. They should also check whether decrements stay constant across amplitudes. Amplitude-dependent decrements betray Coulomb friction rather than viscous damping.
+
+
+## Key ideas
+- SDOF mass spring damper Newton equations stiffness damping forces harmonic exponential solutions derive.
+- Natural frequencies square roots stiffness masses damped frequencies damping diminished critical ratios zeta classify.
+- Underdamped critically overdamped oscillations decays creep returns logarithmic decrement successive amplitude ratios measure.
+- Logarithmic decrement peaks cycles logarithms quality factors energy losses per cycle damping estimates experimental fits.
+- Viscous Coulomb structural damping models velocity proportional friction independent frequency amplitude motions resistances distinguish.

@@ -46,6 +46,8 @@ Students should also file graded briefings with dated revision notes. Filed grad
 
 Students should also review filed grades before final presentations. Reviewed grades focus revision effort very efficiently.
 
+Students should also share reviewed grades in seminar rotation. Spoken review accelerates final calibration here.
+
 ## Key ideas
 - Information theory biological origin specified information codes messages instructions analogy strength evaluation.
 - Shannon information statistical uncertainty semantic information distinction rigorous conflation confusion popular.

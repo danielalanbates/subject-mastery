@@ -28,7 +28,7 @@ Students should also recruit readers outside the subfield. Outsiders test proble
 
 Students should also map neighboring fields method transfers. Adjacent literatures offer tools and cautions. Boundary crossing enriches problems deliberately.
 
-Mappers should also record dead ends encountered honestly. Failed scopings teach field terrain. Logs prevent repeated wanderings.
+Mappers should also record dead ends encountered honestly. Failed scopings teach field terrain. Logs prevent repeated wanderings effectively.
 
 ## Key ideas
 - Problem statements puzzles tensions stakes audiences formulations scopes periods regions.

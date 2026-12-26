@@ -30,6 +30,8 @@ Students should also cut prospectuses ruthlessly in revision. Length signals ins
 
 Writers should also circulate abstracts for timed reading tests. Twenty second comprehension is the benchmark. Clarity survives speed or fails.
 
+Students should also read abstracts aloud for rhythm. Awkward cadence signals tangled claims clearly.
+
 ## Key ideas
 - Prospectus questions literatures chapters methods timelines budgets documents components.
 - Descriptive informative structured abstracts purposes methods findings conclusions types.

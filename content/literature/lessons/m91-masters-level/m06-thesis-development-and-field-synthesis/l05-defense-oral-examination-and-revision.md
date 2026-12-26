@@ -30,6 +30,8 @@ Students should also bring printed correction copies to meetings. Examiners appr
 
 Candidates should also thank committees warmly at close. Collegial endings matter professionally. Gratitude is part of examination conduct.
 
+Students should also debrief immediately after mock vivas. Fresh notes capture examiner traps accurately.
+
 ## Key ideas
 - Mock vivas rehearsals anticipated questions clarifications methodological challenges preparations.
 - Concise graceful answers concessions firm defenses bluffing avoidance honesty ownership.

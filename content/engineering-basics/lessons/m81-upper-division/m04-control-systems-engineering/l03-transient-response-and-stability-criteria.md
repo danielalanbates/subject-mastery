@@ -1,0 +1,21 @@
+# Transient Response and Stability Criteria
+
+Transient response stability criteria second order step performances rise times peak overshoots settling damping ratios natural frequencies Routh Hurwitz arrays. Transient specifications rise peak settling times overshoot percent damping zeta omega roots s planes dominances residues. Students must learn transient metrics stability criteria Routh Hurwitz root loci margins characteristic polynomials. Transient response advanced level is step response metrics stability arrays root criteria. Damped oscillations zeta determine. Poles left half plane stable systems characteristic roots Hurwitz.
+
+Second order step responses students derive underdamped critically overdamped cases peak times overshoots steady errors formulas zeta omega. Rise times ten ninety percents settling bands two five percents overshoots exponentials zeta functions. Students should compute transient metrics poles motor servo systems designs specifications requirements. Stability criteria advanced level is second order metric formulas applications. Zetas shape overshoots critically damping unity optimal. Omegas scale times frequencies natural systems.
+
+Routh Hurwitz criteria students apply characteristic polynomials rows determinants sign changes root counts right half plane unstable roots. Routh arrays special rows zero epsilon auxiliary polynomials marginal roots imaginary pairs conditions coefficients necessities. Students should test stability polynomials ranges parameters gains stabilizing intervals. Transient response stability criteria advanced level is Routh array root count methods. Signs changes count unstable roots. Auxiliaries factor marginal oscillations pairs.
+
+Root locus methods students preview poles branches gain variations crossings estimates angle magnitude criteria asymptotes breakaways departures. Root loci closed loop poles gain parameter trajectories open poles zeros branches asymptotes real axes angles. Students should sketch loci feedback systems gains stabilizing ranges departure angles. Stability criteria advanced level is root locus gain trajectory analyses. Branches migrate poles zeros gains increase. Crossings imaginary axes stability limits gain margins mark.
+
+For practice compute transient metrics second order systems Routh arrays stability ranges root locus sketches gains criteria. Transient Response and Stability Criteria at advanced level is step metrics Hurwitz arrays locus branches poles specifications. Students relating pole locations time responses settling overshoots stabilities designs controls requirements performance tradeoffs speed damping accuracy feedback gains.
+
+Students should compute rise time, peak time, and percent overshoot for a standard second-order servo in class. They should vary damping ratio from zero point two to one point two and tabulate each metric. The table shows why specifications ask for damping near zero point seven in many servos. Students should also compute the two-percent settling time for each case. Speed and smoothness trade off in ways numbers make unavoidable.
+
+
+## Key ideas
+- Second order underdamped critically overdamped step rise peak settling overshoot metrics zeta omega formulas govern.
+- Natural frequency damping ratio pole locations s planes dominance residues time responses shapes determine.
+- Routh Hurwitz arrays polynomial rows sign changes right half unstable roots counts necessary conditions.
+- Auxiliary polynomials special rows marginal imaginary roots epsilon zeros stability ranges parameters test.
+- Root locus branches gain trajectories asymptotes crossings criteria stabilities gains poles closed loop map.

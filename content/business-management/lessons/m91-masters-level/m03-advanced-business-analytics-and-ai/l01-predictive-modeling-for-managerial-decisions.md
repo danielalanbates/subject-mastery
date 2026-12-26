@@ -22,6 +22,10 @@ Students should also study decisions through expected values interventions capac
 
 Students should also examine machine learning applications business next lesson following themes following sequence following advanced business analytics AI following. Students should assess rankings accuracies profits thresholds. Future information leakages duplicates targets. Graduate business scientists should master predictive decisions. Decisions thus forecasts actions resources students improve.
 
+Students should also compare models with naive baselines. Simple averages and last value forecasts set credibility floors. Complex models must beat those baselines out of sample.
+
+Teams should also log feature definitions and data snapshots. Reproducibility lets reviewers rerun winning models. Versioned pipelines prevent silent training changes.
+
 ## Key ideas
 - Classification regression time series forecasting churn demand default tasks predictive modeling targets.
 - Train validation test temporal random stratified splits leakage cross validation hyperparameter tuning.

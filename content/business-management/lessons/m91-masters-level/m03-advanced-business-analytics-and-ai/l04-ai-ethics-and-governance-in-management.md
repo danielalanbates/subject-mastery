@@ -22,6 +22,10 @@ Students should also study privacies through explainabilities securities documen
 
 Students should also examine building analytics driven culture final lesson modules following themes following sequence following advanced business analytics AI following. Students should assess contestations appeals remedies feedbacks models. Human oversight transparencies accountabilities. Graduate AI ethicists should master responsible management. Management thus trustworthy intelligent systems organizations students govern.
 
+Students should also test models with synthetic edge cases. Rare inputs often trigger unfair or unsafe outputs. Adversarial testing belongs in validation suites.
+
+Governance teams should also retire models that cannot be monitored. Unobservable systems cannot be governed responsibly. Sunset decisions protect the organization.
+
 ## Key ideas
 - Design development deployment monitoring retirement lifecycles NIST govern map measure manage RMF.
 - EU AI Act unacceptable high limited minimal biometrics employment credit enforcement classifications duties.

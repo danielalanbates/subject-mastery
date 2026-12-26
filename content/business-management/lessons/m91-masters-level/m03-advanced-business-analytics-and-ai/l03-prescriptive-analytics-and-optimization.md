@@ -22,6 +22,10 @@ Students should also study implementations through workflows dashboards APIs rec
 
 Students should also examine AI ethics governance management next lesson following themes following sequence following advanced business analytics AI following. Students should assess overrides adoptions metrics recommendations. Scenarios decisions objectives constraints. Graduate optimization specialists should master prescriptive systems. Analytics thus best actions decisions students compute recommend.
 
+Students should also include fairness constraints where outcomes affect people. Optimization can otherwise concentrate burdens unfairly. Constraint design is policy design.
+
+Analysts should also show near optimal alternatives. Decision makers benefit from seeing tradeoffs explicitly. Slightly suboptimal but robust plans often win approval.
+
 ## Key ideas
 - Descriptive diagnostic predictive prescriptive analytics stages summaries causes forecasts recommendations.
 - Linear programming objectives constraints simplex corners feasible shadow prices dual sensitivities.

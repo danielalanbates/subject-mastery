@@ -22,6 +22,12 @@ Students should also study leadership through sponsorships executives behaviors 
 
 Students should also examine sustainable responsible business strategy next module following themes following sequence following sustainable responsible business strategy following. Students should assess reviews outcomes forecasts calibrations cycles. Evidence decisions behaviors leaders. Graduate analytics leaders should master culture transformations. Culture thus data informed organizations students create.
 
+Students should also protect time for analysis in busy teams. Data requests added without capacity produce shallow work. Managers should sequence questions by decision value.
+
+Champions should also share small wins broadly. Early successes recruit skeptics more effectively than mandates. Visible impact builds momentum for deeper change.
+
+Teams should also retire unused dashboards regularly. Metric sprawl confuses leaders and wastes maintenance. Curation is part of culture building.
+
 ## Key ideas
 - Davenport Harris analytical beginnings aspirations companies competitors maturity stages capabilities.
 - Data literacy questioning analyzing communicating managers hypotheses statistics training skills.

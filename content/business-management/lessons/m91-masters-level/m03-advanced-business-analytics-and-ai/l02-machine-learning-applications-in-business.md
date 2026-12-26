@@ -22,6 +22,12 @@ Students should also study governances through biases risks experiences candidat
 
 Students should also examine prescriptive analytics optimization next lesson following themes following sequence following advanced business analytics AI following. Students should assess overrides confidences reasons accountabilities. Human workflows integrations decisions. Graduate business ML leaders should master applications. Business thus intelligent processes decisions students augment.
 
+Students should also estimate total cost of ownership. Data pipelines, monitoring, and retraining exceed initial build costs. Business cases should include those recurring expenses.
+
+Product teams should also test recommendations for diversity and fatigue. Narrow suggestions can trap users in bubbles. Serendipity and rotation improve long term satisfaction.
+
+Operations teams should also audit automation exceptions weekly. Manual queues reveal where models fail. Exception patterns guide the next training round.
+
 ## Key ideas
 - Supervised unsupervised reinforcement paradigms labels clusters anomalies agents actions rewards learning.
 - Marketing recommendations propensities churn pricing chatbots demand campaign applications ML.

@@ -26,7 +26,7 @@ Discourse grammar theologies students integrate waw mainlines backgrounds provid
  Fallacy audits popular claims protect students theological constructions grammar actually supports.
 
 Semantic field studies students conduct covenant grace righteousness faith domains occurrences collocations arguments. Field maps lexemes theologies words concepts arguments. Students should present field evidence theological conclusions proportioned. Integration advanced level is lexical field theology scholarship. Fields argue concepts. Occurrences ground theologies.
- Field maps occurrences let students argue theologies lexicon evidence actually supplies. Lexicon evidence cited explicitly strengthens theological arguments examiners evaluate semester projects. Explicit citations lexicon data examiners credit theological grammatically grounded arguments.
+ Field maps occurrences let students argue theologies lexicon evidence actually supplies. Lexicon evidence cited explicitly strengthens theological arguments examiners evaluate semester projects. Explicit citations lexicon data examiners credit theological grammatically grounded arguments. Grounded arguments earn examiners trust in final semester projects.
 
 ## Key ideas
 - Grammar theology integration observations inferences doctrinal conclusions evidence proportioned exegetical method requires.

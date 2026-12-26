@@ -26,7 +26,7 @@ Proverb personified Wisdom students read chapters eight nine houses feasts ways 
  Personification maps Wisdom Folly invitations clarify proverbial choosing imagery texts present.
 
 Qohelet arguments students outline experiments vanities refrains portions enjoyments death conclusions fear God. Qohelet cyclical observations arguments book movements. Students should diagram Qohelet refrains conclusions. Wisdom literature advanced level is Qohelet argument architecture. Vapor cycles observations. Portions conclude enjoyments.
- Argument diagrams Qohelet refrains prevent vapor slogans replacing book actual observations. Observations documented book order keep Qohelet conclusions anchored texts students read. Anchored observations texts prevent slogans replacing Qohelet actual argument steps.
+ Argument diagrams Qohelet refrains prevent vapor slogans replacing book actual observations. Observations documented book order keep Qohelet conclusions anchored texts students read. Anchored observations texts prevent slogans replacing Qohelet actual argument steps. Argument steps documented Qohelet keep interpretations accountable to the book itself.
 
 ## Key ideas
 - Proverb bicola antithetic synonymous synthetic sayings sentence teachings cola relations form.

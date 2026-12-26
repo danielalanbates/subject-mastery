@@ -42,6 +42,8 @@ Students should also archive graded selections with dated revisions. Versioned g
 
 Students should also share graded selections in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded selections with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Nyquist rate architectures converter bandwidth signal rates at sampling families pipelined approximation successive flash resolution speed power trading.
 - Flash parallel comparators counts single cycle bits resolving speed extremely hungry power architecture comparators scaling power estimating resolution wise limits application grounding flash estimation.

@@ -17,7 +17,7 @@ Students should also study continuity in metric spaces through epsilon generaliz
 Students should also examine approximate continuity and Lusin theorem precursors through measurable functions agreeing continuous large subsets measure lessons anticipate. Almost everywhere continuity phenomena measurable functions exhibit surprisingly broadly. Students should anticipate Lusin conclusions descriptive set theory connections later courses develop. Continuity notions proliferate refined variants advanced analysis students encounter. Taxonomy awareness prevents conflating pointwise uniform approximate notions ambiguously. Concept differentiation constitutes graduate analysis maturity signs.
 
 Students should also study uniform continuity through modulus functions quantifying local oscillation decay rates during quantitative analysis exercises. Modulus existence characterizes uniform continuity compact domains theorem states. Students should estimate moduli functions examples Lipschitz Hölder classes compare. Quantitative continuity scales bridge qualitative definitions applications interpolation. Modulus literacy supports numerical analysis error analyses later courses require.
-
+ Require later courses numerical analysis error analyses quantitative continuity scales bridging applications.
 
 ## Key ideas
 - Pointwise epsilon delta continuity localizes closeness preservation inputs outputs domain points individually.

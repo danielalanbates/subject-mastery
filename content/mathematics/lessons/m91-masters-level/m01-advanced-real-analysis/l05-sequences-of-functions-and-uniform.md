@@ -17,7 +17,7 @@ Students should also study uniform convergence on compacta through local uniform
 Students should also examine double sequences and iterated limits through function sequences two-parameter generalizations during advanced topics study. Uniformity iterated limits interchange criteria Fubini-Tonelli measure analogues prepare. Students should connect Tonelli theorems measure lessons forthcoming conceptually. Uniform interchange themes recur integration theory systematically. Integrated analysis curriculum spirals themes reinforcing mastery cumulatively. Students benefit recognizing recurring quantifier interchange motifs.
 
 Students should also study convergence of measures through weak convergence probability theory precursors during applied analysis study. Pointwise convergence densities integrals masses escaping phenomena illustrate. Students should connect uniform concepts probability limits theorems students will meet. Analysis-probability interfaces reward foundations mastery applications broadly. Curriculum spirals revisit uniformity probability contexts enrichedly later.
-
+ Enrichedly later probability contexts revisit uniformity curriculum spirals applications broadly rewarding.
 
 ## Key ideas
 - Uniform convergence simultaneous closeness all points preserves continuity integration against pointwise-only failures.

@@ -17,7 +17,7 @@ Students should also study order topology on extended reals through one-point an
 Students should also examine fractal sets through self-similarity dimensions Cantor dust Sierpinski carpets Hausdorff dimension measures later measure lessons motivate. Topological methods alone insufficient fractal parameterizations dimension theories supply. Students should contrast topological invariance metric dimension non-invariance instructively. Fractal geometry applications natural phenomena mathematical modeling students encounter. Real topology foundational contexts fractal studies enrich appreciations.
 
 Students should also study connectedness through separation intervals unions disjoint nonempty open sets impossible arguments during topology exercises. Clopen sets interval classify trivially full empty connectedness proofs use. Students should prove disconnectedness rationals explicit clopen partitions constructively. Connectedness intuitions rigorized through clopen characterization theorems students master. Real line connectedness uniqueness continuum characterizations topology courses exploit foundationally.
-
+ Foundationally continuum characterizations uniqueness topology exploit connectedness real line courses subsequently.
 
 ## Key ideas
 - Open interval bases generate real topology classifying points interior closure boundary relative sets.

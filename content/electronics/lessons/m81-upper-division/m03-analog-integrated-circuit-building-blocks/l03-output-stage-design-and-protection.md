@@ -13,6 +13,9 @@ For practice design output followers bias servos current limits foldbacks therma
 Students should measure crossover distortion in a class-AB amplifier as quiescent current is varied in the laboratory. At zero bias a visible dead zone flattens small signals near zero crossings. Increasing idle current shrinks the notch until thermal drift begins to matter. Students should record heatsink temperature alongside each adjustment. The bias point that minimizes distortion at room temperature may drift with self-heating. Thermal tracking thus matters as much as initial adjustment.
 
 
+Students should test foldback current limiting into a short circuit in a supervised laboratory exercise. Supply power dissipation collapses under foldback instead of staying maximal. Students should compare foldback with constant-current limiting thermally. They should also observe hiccup-mode recovery after the fault clears. Protection behaviour during faults matters as much as nominal output performance. Bench fault testing is therefore mandatory before release.
+
+
 ## Key ideas
 - Class AB push pull followers bias quiescent crossovers Vbe multipliers servos temperatures thermal couplings stabilize.
 - Emitter source followers low output impedances drive loads currents complements NPN PNP MOS pairs.

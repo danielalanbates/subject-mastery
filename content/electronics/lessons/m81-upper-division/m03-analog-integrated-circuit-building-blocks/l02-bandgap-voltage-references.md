@@ -13,6 +13,9 @@ For practice design Brokaw references tempco cancellations curvature trimmings s
 Students should design a Brokaw reference for a target output near one point two volts in a worked exercise. They choose transistor area ratios and resistor ratios so PTAT current cancels CTAT emitter slope. Students should plot output versus temperature and identify residual curvature bow. Adding a curvature-correction current then flattens that bow across the commercial range. The exercise shows why bandgap design is coefficient matching, not magic silicon voltage worship.
 
 
+Students should verify startup behaviour of a bandgap core across process corners in simulation. They sweep supply ramps slowly and quickly while monitoring core current. Any corner that settles at zero current reveals a missing startup path. Students should add a leakage-based or switched startup branch and retest. Startup verification belongs in the design review checklist. References that fail to start invalidate every downstream specification.
+
+
 ## Key ideas
 - Silicon bandgap one point two volts PTAT currents CTAT emitter voltages tempco cancellation temperature stable references.
 - Brokaw Banba topologies bipolar pairs area resistor ratios opamp current loops circuits design.

@@ -13,6 +13,9 @@ For practice derive SC resistances design integrators filters switch timings cha
 Students should verify the switched-capacitor equivalent resistance formula in a bench simulation exercise. They switch a capacitor between two voltage sources at a known clock rate. Average current divided by voltage difference should match capacitance times clock frequency. Students should then sweep clock frequency and confirm linearity. This equivalence underlies every SC filter they will design. Simulation verification prevents formula misuse under exam pressure.
 
 
+Students should design a first-order SC low-pass filter from an equivalent-resistance prototype. They replace the input resistor with a switched capacitor whose value sets the time constant. Clock frequency then tunes cutoff electronically across process spread. Students should verify transfer function by charge conservation at the summing node. Parasitic-insensitive variants should be drawn for the integrator stage. Bottom-plate sampling timing must be stated explicitly.
+
+
 ## Key ideas
 - Switched capacitors charge packets cycles currents voltages equivalent resistances inverse frequency capacitance products derive.
 - Two phase nonoverlapping clocks bottom plate sampling phases switches samples transfers avoid injection errors timing.

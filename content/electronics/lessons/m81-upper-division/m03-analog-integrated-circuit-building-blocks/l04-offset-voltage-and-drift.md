@@ -13,6 +13,9 @@ For practice estimate Pelgrom offsets layout matching drift budgets trimming cho
 Students should estimate input offset from Pelgrom coefficients for a MOS pair in a design exercise. Given threshold mismatch coefficient and device areas, they compute standard deviation of offset. Doubling device area reduces random offset by root two, at capacitance cost. Students should then add systematic gradient estimates from die placement. The exercise connects layout area decisions directly to datasheet offset distributions. Precision design begins with that arithmetic.
 
 
+Students should compare chopper, auto-zero, and trimmed architectures for a precision DC amplifier specification. Choppers modulate continuously and leave ripple that filtering must remove. Auto-zero samples offsets periodically and injects switching charge each correction. Trimming is permanent but cannot correct later drift or stress shifts. Students should recommend one approach from the signal-frequency content. DC sensor signals usually justify chopping despite ripple management costs.
+
+
 ## Key ideas
 - Input offsets differential mismatches thresholds betas mobilities systematic random Pelgrom area laws mismatch physics.
 - Layout common centroid interdigitation dummy edge devices gradients stresses orientations matching offsets reduce techniques.

@@ -13,6 +13,9 @@ For practice trace opamp schematics blocks biases gains poles compensations outp
 Students should trace signal flow through a 741-style schematic during seminar work. The differential pair senses the inputs, the current mirror loads converts it to single-ended form, and the second stage provides most voltage gain. Students should label bias branches, compensation capacitor, and output followers on the diagram. Naming each block's function turns a dense schematic into a readable signal chain. That tracing skill transfers directly to interpreting any datasheet internal diagram.
 
 
+Students should compare folded-cascode and two-stage op-amp architectures in a specification table. Columns should list supply range, slew rate, noise, offset, and output swing. Folded cascodes win bandwidth and low-voltage operation, while two-stage designs win simplicity and slew current economy. Students should recommend an architecture for a battery-powered sensor front end explicitly. That recommendation must defend headroom choices at low supplies. Architecture selection is specification negotiation.
+
+
 ## Key ideas
 - Differential input stages pairs mirrors loads tail currents offsets common modes first opamp blocks.
 - Second gain stages CE CS cascodes Miller compensation poles slews gains stages set.

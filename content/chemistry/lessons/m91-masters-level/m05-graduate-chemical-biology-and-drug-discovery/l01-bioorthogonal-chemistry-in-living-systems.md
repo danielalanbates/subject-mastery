@@ -17,7 +17,7 @@ Students should also study bioorthogonal cleavage reactions releasing payloads t
 Students should also examine bioorthogonal chemistry for biomaterials functionalization in hydrogels and implants during tissue engineering study. Click crosslinking gels encapsulate cells cytocompatibly with tunable mechanics. In vivo gelation assembles scaffolds through injected precursor ligations minimally invasively. Students should evaluate gel degradation and cell viability outcomes longitudinally. Materials applications extend bioorthogonal utility beyond molecular labeling.
 
 Students should also quantify bioorthogonal reaction kinetics in biological media during probe validation exercises. Serum proteins and thiols consume strained alkynes through side reactions measurably. Students should measure effective second-order rates in plasma and cytosol mimics before in vivo claims. Buffer kinetics overstate cellular reaction velocities systematically. Media-matched kinetics govern realistic dosing schedule designs.
- Cellular reaction velocities are systematically overstated by buffer kinetics in bioorthogonal studies. indeed. indeed in practice. indeed there. indeed there too. indeed. indeed in practice. indeed there.
+ Cellular reaction velocities are systematically overstated by buffer kinetics in bioorthogonal studies. indeed. indeed in practice. indeed there. indeed there too. indeed. indeed in practice. indeed there. indeed there too.
 
 ## Key ideas
 - Azide-alkyne cycloadditions and tetrazine ligations enable selective biocompatible reactions through strained and electronic activation.

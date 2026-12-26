@@ -28,7 +28,7 @@ Students should also address English only prize eligibility debates. Translation
 
 Students should also audit prize rules for language eligibility. English only gates reproduce hegemony structurally. Reform proposals should widen translation access greatly.
 
-Students should also track longlist diversity over decades. Patterns reveal structural gatekeeping clearly. Historical prize data corrects anecdotal impressions.
+Students should also track longlist diversity over decades. Patterns reveal structural gatekeeping clearly. Historical prize data corrects anecdotal impressions well.
 
 ## Key ideas
 - Global anglophone postcolonial Englishes African Asian Caribbean formations linguistic imperialism.

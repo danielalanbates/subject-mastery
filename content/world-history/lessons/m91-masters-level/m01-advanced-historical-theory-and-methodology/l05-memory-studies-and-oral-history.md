@@ -1,0 +1,27 @@
+# Memory Studies and Oral History
+
+Memory studies examine how societies remember, forget, and commemorate pasts in present contexts. Maurice Halbwachs established collective memory as socially framed reconstruction rather than individual storage. Pierre Nora's lieux de mémoire catalogued sites crystallizing memory where living milieux faded. Assmann distinguished communicative memory across generations from cultural memory institutionalized durably. Students should analyze commemorative practices as present politics rather than transparent retrospection. Monument dedications reveal issuing generations' needs more reliably than depicted events.
+
+Oral history records spoken testimony capturing experience and meaning unavailable in written archives. Alessandro Portelli demonstrated importance of factually wrong tales revealing collective symbolism and desire. Interviewer effects shape narratives through questions, presence, and power asymmetries in encounters. Students should treat oral sources as co-produced performances situated in interview contexts. Transcript conventions themselves mediate between speech events and archival texts.
+
+Trauma studies address memory fragmentation, latency, and testimony ethics in violence aftermaths. Holocaust testimony projects pioneered large-scale recording preserving survivor voices institutionally. Postmemory concept describes second-generation inheritance of traumatic memories mediated imaginatively. Truth commissions institutionalized testimony collection linking memory to transitional justice processes. Students should navigate ethical obligations toward narrators distinct from extraction imperatives. Consent, retraumatization risks, and ownership govern responsible oral history practice.
+
+Digital memory environments transform commemoration through social media, virtual memorials, and algorithmic curation. Hashtag memorialization distributes mourning practices transnationally instantaneously during crises. Platform moderation decisions shape visible memory landscapes commercially governed opaque. Students should archive born-digital memory traces before platform volatility erases them. Ephemerality challenges commemorative durability assumptions inherited from stone monuments. Digital preservation infrastructures increasingly determine future memory recoverability.
+
+Memory laws and politics criminalize or mandate particular past narratives state-sanctionedly controversially. European memory laws penalize denial of genocide crimes debated regarding academic freedom. Decommunization and decolonization statue removals enact memory regime transitions symbolically. Students should analyze memory legislation as historiographical governance mechanisms explicitly. State memory regimes compete with scholarly pluralism through legal enforcement. Mnemonic security discourses frame history policies as national defense matters.
+
+For practice, students should conduct an oral history interview with informed consent protocols implemented. They should analyze narrative structure identifying silences, rehearsals, and performative shifts. They should then compare testimony against documentary records evaluating divergences interpretively. Discussion should address interviewer influence visible in transcript exchanges. That exercise teaches oral history methods ethically grounded.
+
+Students should also study memory ethnography observing commemorative rituals in participant communities during fieldwork-oriented study. Anniversary ceremonies reveal official scripts contestations through embodied participation analysis. Students should record ritual variation across years tracking memory regime instabilities. Ethnographic memory methods complement textual commemoration studies valuably. Participant observation exposes gaps between prescribed and practiced remembrance.
+
+Students should also examine forensic memory practices exhuming mass graves recovering evidence through osteology during human rights study. Forensic anthropology links material remains to testimony corroborating or contesting narratives authoritatively. Students should integrate forensic findings with archival and oral evidence chains carefully. Exhumations enact memory justice materially beyond symbolic commemoration. Scientific evidence standards govern courtroom admissibility of recovered remains.
+
+Students should also apply memory frameworks evaluating museum exhibitions as narrative arguments spatially arranged during public history study. Object sequencing and label rhetoric emplot national stories through visitor pathways curated. Students should audit exhibition silences against scholarly consensus and community consultations. Museums function as memory institutions competing with textbooks and media representations. Exhibition critique reveals commemorative politics materially embodied in galleries.
+
+
+## Key ideas
+- Collective memory frameworks analyze socially situated reconstruction through sites, rituals, and generational transmission mechanisms.
+- Oral history treats testimony as co-produced performance where narrative errors reveal symbolic meanings valuably.
+- Trauma testimony and truth commissions institutionalize memory collection with ethical obligations toward narrators primarily.
+- Digital platforms redistribute commemoration while ephemerality threatens preservation of born-digital memory traces.
+- Memory laws, statue politics, and forensic exhumations enact state and scientific governance over past narratives.

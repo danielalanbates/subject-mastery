@@ -13,6 +13,9 @@ For practice interpret boiling curves predict critical fluxes condensation modes
 Students should sketch a pool-boiling curve and mark each regime with its physical mechanism. Natural convection dominates at tiny superheats before nucleation begins. Nucleate boiling peaks at critical heat flux as bubble sites proliferate. Transition boiling collapses as vapor films blanket the surface intermittently. Film boiling then sustains low flux across an insulating vapor layer. Students should mark minimum film-boiling point and Leidenfrost behavior on the same sketch. This single picture answers most boiling examination questions.
 
 
+Students should estimate condensation heat transfer on a horizontal tube bank using Nusselt film theory. Film thickness grows down the tube as condensate accumulates, so lower tubes in a bank see inundation. Students should apply inundation corrections in their estimates. They should also allow for non-condensable gases blanketing tubes in operating condensers. Venting and air-removal design often matters as much as tube metallurgy. Field reports confirm that neglect here costs megawatts.
+
+
 ## Key ideas
 - Pool boiling Nukiyama curves nucleate transition film regimes superheat fluxes natural convective mechanisms.
 - Critical heat flux burnout dryout crises nucleate peaks minimum film Leidenfrost boiling safety margins.

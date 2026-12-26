@@ -13,6 +13,9 @@ For practice solve vapor compression state points Carnot bounds absorption COPs 
 Students should solve a vapor-compression heat pump case at winter design conditions in the laboratory session. They read refrigerant state enthalpies from tables at evaporator and condenser pressures. Compressor work follows from the actual inlet and exit enthalpies divided by isentropic efficiency. Heating COP then compares delivered heat with compressor work. Students should compare that COP with the Carnot bound at the same lift. The gap quantifies throttling and heat-exchanger irreversibilities in one number.
 
 
+Students should compare refrigerants on capacity, COP, safety, and environmental regulation in a selection table. Ammonia offers excellent thermodynamics but toxicity demands machinery-room discipline. Carbon dioxide works at high pressures and suits supermarket booster systems. Hydrofluorocarbons face phase-down rules because of global-warming potential. Students should match refrigerant choice to application rather than declaring a universal winner. Regulatory literacy is part of refrigeration engineering now.
+
+
 ## Key ideas
 - Vapor compression compressor condenser throttle evaporator refrigerant cycles state points enthalpies pressures temperatures analyses.
 - Carnot refrigeration COP temperature ratios reversible bounds heat pump COPs unity exceed works minima.

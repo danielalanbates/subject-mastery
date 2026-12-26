@@ -13,6 +13,9 @@ For practice compute Rankine regenerative reheat Brayton pressure ratio combined
 Students should compute a regenerative Rankine cycle with one open feedwater heater in a worked example. They balance the heater mixing streams to find extraction fractions from turbine stages. Repeating the calculation with reheat added shows how each improvement shifts efficiency and exhaust quality. Students should report steam consumption and heat rate alongside thermal efficiency. Heat rate connects thermodynamics to fuel cost per kilowatt-hour. Examiners expect all three numbers, not efficiency alone.
 
 
+Students should compare a combined-cycle gas turbine plant with separate gas and steam plants of equal capacity. The combined plant recovers exhaust heat into steam instead of venting it. Students should compute the combined efficiency from gas-turbine output plus steam-turbine output over total fuel input. They should also discuss startup flexibility, since steam drums warm slowly. Grid operators value that flexibility differently from nameplate efficiency. A complete answer weighs both.
+
+
 ## Key ideas
 - Rankine steam ideal regenerative reheat superheat cycles pump turbine boiler condenser efficiencies compute.
 - Supercritical ultrasupercritical pressures temperatures creep corrosion materials steam plant metallurgies limits impose.

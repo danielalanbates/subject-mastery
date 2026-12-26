@@ -13,6 +13,9 @@ For practice compute stream exergies dead states destruct components Gouy Stodol
 Students should audit a simple steam plant component by component using exergy balances. They will typically find the boiler destroying the largest share through combustion and finite-temperature heat transfer. The condenser destroys less energy but still wastes work potential through low-temperature rejection. Turbine and pump destructions are smaller yet economically meaningful. Students should rank components by destruction rate and propose one improvement for the largest. That ranking exercise is the practical payoff of second-law analysis.
 
 
+Students should distinguish energy efficiency from exergy rational efficiency in a short essay. A furnace can show high first-law efficiency while destroying most fuel exergy through combustion irreversibility. Heat pumps look miraculous in first-law COP terms yet still destroy exergy across finite temperature lifts. Rational efficiency, defined by product exergy over fuel exergy, exposes those differences. Students should compute both efficiencies for one system. The contrast is the central lesson of second-law analysis.
+
+
 ## Key ideas
 - Exergy maximum useful works dead states environments equilibrium departures physical chemical potentials streams carry.
 - Gouy Stodola lost works entropy generations environment temperatures exergy destructions equal irreversibilities components.

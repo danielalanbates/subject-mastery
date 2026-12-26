@@ -13,6 +13,9 @@ For practice compute lumped decays Heisler series transients finite difference s
 Students should implement an explicit finite-difference rod model and test its stability limit in a programming exercise. They discretize a one-dimensional rod with insulated sides and fixed end temperatures. The Fourier mesh ratio must stay below one-half for explicit stability in one dimension. Students should deliberately violate the limit once and observe oscillations grow in their output. That failure experience teaches stability more durably than any warning paragraph. They should then switch to an implicit scheme and remove the restriction.
 
 
+Students should solve a slab quench problem by Heisler charts and then by one-term series approximation. They read center temperature from dimensionless charts at the required Fourier number. Comparing chart and series values teaches when one-term truncation suffices. Students should state the Fourier threshold they used and why. Early-time transients need more series terms or numerical methods. Knowing each method's time window prevents confident misuse.
+
+
 ## Key ideas
 - Lumped capacitance Biot below zero point one uniform temperatures exponential decays time constants resistances.
 - Heat equation separation variables eigenfunctions slabs cylinders spheres eigenvalues transcendental roots series solutions.

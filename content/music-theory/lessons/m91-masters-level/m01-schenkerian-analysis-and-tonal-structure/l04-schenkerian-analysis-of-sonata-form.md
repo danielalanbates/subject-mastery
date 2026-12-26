@@ -36,6 +36,8 @@ Students should also rehearse recapitulation returns at keyboard. Tonal arrival 
 
 Students should also compare sonata graphs across composers. Classical spans reveal shared and divergent practices. Repertory comparison prevents single piece fetishism very effectively.
 
+Students should also annotate development standing dominants graphically. Preparation spans show tension accumulation clearly to readers.
+
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.
 - Development cores sequences liquidations dominant standing preparations recap resolutions.

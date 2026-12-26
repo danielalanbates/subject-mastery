@@ -20,6 +20,11 @@ Contrastive fronting corrections exclusions students identify ou focal particles
 Givenness diagnostics students apply anaphoric chains articles pronouns topics statuses. Referents mentioned clauses accessible given statuses new nouns foci. Students should recompute given new labels passages arguments. Word order advanced level is accessibility diagnostics discourse. Mentions given. Introductions new.
 
 
+Particles men de correlations students analyze balances contrasts clause pairs. Men de topic continuities contrastive alternatives balances information structures. Students should tag men de constructions passages foci topics. Word order advanced level is correlative discourse syntax. Men sets. De contrasts.
+
+Question word orders interrogatives foci students examine wh words fronted information requests. Interrogative pronouns syntactical positions emphases questions answers dialogues John passages. Students should map question foci replies. Information structure advanced level is interrogative pragmatics. Questions front unknowns. Answers focus.
+
+
 ## Key ideas
 - Topics clause initial known referents comments new assertions information structures organize.
 - Foci pre verbal contrastive post verbal new crucial prominence positions emphasize.

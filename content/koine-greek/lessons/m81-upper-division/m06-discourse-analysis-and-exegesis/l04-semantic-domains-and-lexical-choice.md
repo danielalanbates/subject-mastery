@@ -20,6 +20,11 @@ Metaphorical domain mappings students analyze heart mind flesh spirit body soul 
 Register lexical choices authors students compare literary documentary vocabularies registers. Paul Luke John vocabularies domains frequencies authors styles. Students should profile lexeme distributions corpora authors. Lexical choice advanced level is authorial domain profiles. Vocabularies fingerprint authors. Domains distribute.
 
 
+Polysemy domain assignments students resolve words multiple fields senses contexts decide. Logos word speech reason account Christ domains multiple senses passages. Students should assign domain senses occurrences arguments lexicon entries. Lexical choice advanced level is polysemy domain resolution. Words branch senses. Contexts select.
+
+Euphemism taboo lexical substitutions students note death sleep sex body vocabulary domains. Sleep metaphors death euphemisms Greek literatures New Testament. Students should trace euphemistic domain transfers. Semantic domains advanced level is taboo metaphor vocabularies. Deaths sleep. Bodies metaphored.
+
+
 ## Key ideas
 - Semantic domains meaning fields lexicons Louw Nida classifications senses words belong organize.
 - Near synonyms lexical choices components manners registers authors discourse contexts select.

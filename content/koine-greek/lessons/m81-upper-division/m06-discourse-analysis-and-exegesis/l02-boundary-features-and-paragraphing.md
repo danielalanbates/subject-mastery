@@ -20,6 +20,11 @@ Summaries conclusions boundary features students mark epistle sections restateme
 Vocative shifts speakers audiences boundaries students tag prayers addresses turns. O vocatives interruptions apostrophes direct addresses sections Mark passages. Students diagram address shifts discourse units. Paragraphing advanced level is participant boundary markers. Vocatives turn audiences. Episodes pivot speakers.
 
 
+Temporal scene shifts boundaries narratives students mark days nights journeys places settings. Scene transitions settings phrases Place time markers episodes open. Students should chain scene boundaries Gospel narratives. Paragraphing advanced level is narrative setting segmentation. Days open scenes. Places close episodes.
+
+Epistle closing boundary features benedictions grace formulas autographs travel plans. Closing sections prayers greetings holy kisses signatures. Students should outline closings Romans Corinthians specimens. Boundary features advanced level is epistolary closure structures. Benedictions close. Travel plans transition.
+
+
 ## Key ideas
 - Discourse boundaries conjunctions particles topics settings vocatives summaries markers signal.
 - Paragraph pericopes episodes sections argument units openings closings transitions structure.

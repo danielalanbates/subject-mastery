@@ -20,7 +20,7 @@ Students should read the opening chapters of Truth and Method where Gadamer reha
 
 
 Students should conclude the hermeneutics unit by writing a reflective methods statement for their own research plans. The statement should name their operative prejudices, their tradition of training, and their intended applicative questions. It should also state how they will invite correction from texts and from conversation partners. Such statements turn Gadamer from theory into scholarly discipline. Examiners reward students who show reflexive awareness rather than pretending to view texts from nowhere.
-
+ Reflexive methods statements should accompany every major interpretive essay students submit this term.
 
 ## Key ideas
 - Gadamer prejudices fore understandings historically effected consciousness traditions authorities enabling prejudgments rehabilitate.

@@ -20,7 +20,7 @@ Students should study Bhabha's mimicry carefully before applying it to scripture
 
 
 Students should conclude by writing a decolonial reading of one short passage for a community audience. The reading should name whose interests the passage has historically served. It should also recover voices of the displaced, the translated, or the colonized within the passage. Finally it should propose a contemporary practice of reading that resists imperial reuse. Such writing moves postcolonial hermeneutics from critique to responsible appropriation.
-
+ Responsible appropriation practices should follow critique whenever students write for community audiences.
 
 ## Key ideas
 - Horsley empire criticism Roman hegemonies Biblical counter empire kingdom texts hidden imperial readings expose.

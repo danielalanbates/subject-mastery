@@ -28,7 +28,7 @@ Students should also compare naturalism with non naturalist realism rivals. Moor
 
 Students should also examine Pettit responses and functionalist variants. Role properties may identify moral concepts functionally. Multiple realization complicates type identity. Functional naturalism hedges cluster commitments.
 
-Students should also test identity claims against new sciences. Psychology may revise cluster memberships over time. Naturalism must stay revisable and empirical.
+Students should also test identity claims against new sciences. Psychology may revise cluster memberships over time. Naturalism must stay revisable and empirical always.
 
 ## Key ideas
 - Moore open question fallacy Hume is ought gap analytical synthetic naturalism identities.

@@ -28,6 +28,8 @@ Students should also imitate Petrarch letters Ciceronian models epistolary wise.
 
 Students should also translate Laura sonnets bilingual comparisons Petrarchan. Vernacular Latin innovations cross language creativity reveal.
 
+Students should also study Petrarch coronation laureate ceremony Capitoline. Public honor reinvented ancient poet laureate office.
+
 ## Key ideas
 - Petrarch Francesco humanism revival classical style Africa epic Scipio heroism.
 - Familiares epistles Ciceronian imitation models aemulatio emulation rivalry ancient.

@@ -28,6 +28,8 @@ Students should also perform Colloquies dialogues classroom staging wise. Conver
 
 Students should also collect Adagia proverbs copiousness style exercises. Abundance drills build rhetorical flexibility writers.
 
+Students should also situate Folly praise Reformation dangers religious contexts. Confessional risks shaped satire humanist circulation Europe.
+
 ## Key ideas
 - Erasmus Praise Folly Stultitiae Laus persona Folly self praise ironic satire voice.
 - Colloquies dialogues schoolboy courtier conversations educational satire humanist pedagogy.

@@ -28,6 +28,8 @@ Students should also debate Utopia abolition property proposals structured. Book
 
 Students should also trace Hythlodaeus narration reliability signals textual. Irony markers complicate endorsement straightforward utopian readings.
 
+Students should also connect Utopia dystopian descendants modern literatures. Ideal commonwealths invert nightmares genre centuries later.
+
 ## Key ideas
 - More Utopia island commonwealth property abolition institutions designs Hythlodaeus Raphael.
 - Lucian Menippean satire dialogues dead classical traditions formal antecedents Morean.

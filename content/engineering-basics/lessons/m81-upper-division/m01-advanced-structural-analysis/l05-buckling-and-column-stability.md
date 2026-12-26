@@ -16,6 +16,9 @@ Students should compute Euler critical loads for the same column with pinned, fi
 Students should examine a failed slender column case history in seminar discussion. Often the investigation finds inadequate lateral bracing rather than undersized cross-sections. Effective length depends on bracing points actually provided, not on the designer's hopes. Students should sketch how one missing brace doubles effective length and quarters critical load. That arithmetic explains why erection-stage buckling collapses recur in practice. Inspection of bracing therefore belongs in every stability review.
 
 
+Students should apply a modern steel column curve to a worked design example in class. They compute the largest slenderness ratio, then the corresponding critical stress from the governing specification. Axial capacity follows from critical stress times area, before eccentricity and interaction checks. Timber and concrete columns use related but distinct empirical formulas. Students should compare how each material's code handles creep, moisture, or reinforcement. The comparison shows that Euler theory survives inside codes as a limiting regime.
+
+
 ## Key ideas
 - Euler critical loads pinned sine modes differential equations inertia lengths end conditions effective factors derive.
 - Effective length factors pinned fixed free restraints equivalent buckling lengths column end conditions approximate.

@@ -16,6 +16,9 @@ Students should assemble a two-member truss stiffness system by hand before open
 Students should derive the beam element stiffness coefficients from cubic shape functions in a guided exercise. They impose unit end displacements one at a time and compute the forces required. Those columns of the stiffness matrix show familiar carry-over factors for prismatic members. Fixed-end forces from transverse loads are then added as equivalent nodal load vectors. Students should check symmetry of the assembled matrix as an arithmetic safeguard. Any asymmetry signals a transformation or assembly error worth finding immediately.
 
 
+Students should discuss conditioning and units in stiffness assemblies before trusting computer output. Mixing inches and feet or kips and pounds silently corrupts global matrices. Rotational and translational degrees of freedom also carry different units, so matrix entries vary wildly in magnitude. Good solvers use scaling and sparse factorization to handle these systems. Students should always run an equilibrium check on recovered reactions. Software trust without checks is how unit errors reach drawings.
+
+
 ## Key ideas
 - Element stiffness local coordinates truss axial beam bending matrices members relate nodal forces displacements.
 - Global assembly connectivity transformation matrices direction cosines rotations coordinates members elements combine systematically.

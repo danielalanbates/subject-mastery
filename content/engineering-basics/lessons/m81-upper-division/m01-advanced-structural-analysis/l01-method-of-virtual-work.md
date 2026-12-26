@@ -16,6 +16,9 @@ Students should compute a cantilever beam tip deflection by virtual work in a wo
 Students should state explicitly which deformation modes they neglect in each virtual-work calculation. Beam problems usually neglect axial and shear strain energy because bending dominates. Truss problems need only axial energy, which simplifies summations greatly. Frame problems may need axial terms for columns under large gravity loads. Examiners expect students to justify omissions rather than silently assuming them. A short assumptions paragraph therefore belongs in every virtual-work solution.
 
 
+Students should relate virtual work to Castigliano's theorem in a short comparison paragraph. Virtual work accommodates rigid supports and mechanisms through carefully chosen unit loads. Castigliano differentiates strain energy with respect to loads already present in the structure. Both methods exploit energy conjugacy, but their failure modes differ. Virtual work fails when the unit-load system is not in equilibrium. Castigliano fails when loads needed for differentiation are absent and must be introduced artificially. Knowing both prevents method-selection errors on examinations.
+
+
 ## Key ideas
 - Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.
 - Truss deflections unit load methods real member forces virtual forces axial stiffness summations compute.

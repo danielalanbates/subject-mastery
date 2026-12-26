@@ -16,6 +16,9 @@ Students should draw the influence line for midspan moment in a simply supported
 Students should compute maximum shear at a section by placing axle groups according to influence-line ordinates. The largest ordinates near the section govern, so axles cluster there for maximum effect. Uniform loads cover only positive or only negative ordinate regions depending on the desired extreme. Absolute maximum moment in a beam often occurs under an axle near midspan, not exactly at midspan. Students should verify that subtlety with a two-axle example. Envelope diagrams then wrap all section maxima into a design curve.
 
 
+Students should construct truss influence lines by the static method in a panel-by-panel exercise. They place a unit load at successive panel points and compute the target member force each time. Straight-line interpolation between panel points then gives the influence line under floor-system loading. Students should identify which diagonals change sign as the unit load crosses panels. That sign pattern explains why some truss members need design for both tension and compression. Influence-line literacy therefore directly informs member sizing.
+
+
 ## Key ideas
 - Influence ordinates unit load positions reactions moments shears deflections response functions moving loads define.
 - Muller Breslau release constraints dummy displacements deflected shapes influence ordinates reciprocal principle derive.

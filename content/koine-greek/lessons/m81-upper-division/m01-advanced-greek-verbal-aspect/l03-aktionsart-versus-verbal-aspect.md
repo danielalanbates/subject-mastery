@@ -20,6 +20,11 @@ Compositional aspect aktionsart interactions formal semantics students glimpse p
 Exegetical manuals aspect fallacies catalogues students study Carson warnings. Punctiliar aorist conversions momentary salvation claims generations sermons propagate aspect labels ignored lexemes. Students should collect fallacy examples commentaries evaluate corrections scholarship offers. Distinction advanced level is methodological hygiene Greek exegesis. Concepts separate. Fallacies avoided.
 
 
+Students writing exegesis papers should state aktionsart aspect analyses separate short paragraphs evidence each. Lexical classes dictionaries passages support viewpoint choices stem discourse contexts support conclusions each defensible. Examiners reward distinction explicitly arguments aspectual theologies build. Aktionsart versus aspect advanced level is written exegetical precision. Separate claims. Evidence each kind.
+
+Verb frame transitivity students include aktionsart analyses participants arguments structures. Intransitive states transitive accomplishments creations passive affected transformations lexical valency aspect interactions. Students should parse complements arguments verbs passages. Distinction advanced level is lexical syntax semantics integrated. Verbs take arguments. Arguments contour actions.
+
+
 ## Key ideas
 - Aktionsart lexical situation contours states activities accomplishments achievements verbs denote inherently.
 - Verbal aspect stem viewpoints imperfective perfective stative grammatical morphologies encode authors select.

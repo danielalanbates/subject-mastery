@@ -20,6 +20,11 @@ Articular infinitives nouns actions students parse genitive causal dative means 
 Imperative aspect in prayer petitions Lord Prayer verbs students examine closely. Daily bread give aorist imperative forgive debts leave aorist imperatives familiar liturgical texts. Students should not force ongoing single act distributions contexts lexemes prove. Aspect non indicative advanced level is liturgical imperative exegesis. Prayers request aspects. Contexts interpret.
 
 
+Subjunctive aspect clauses purpose result conditions subordinate clauses stem choices prospective viewpoints. Hortatory subjunctives exhortations communities aorist decisive present ongoing stem choices. Students should map subjunctive aspects clause functions. Non indicative aspect advanced level is modal clause stem syntax. Subjunctives project events aspectually.
+
+Optative survivals Koine prayers wishes classical formulae students recognize Luke Acts speeches. Optative particles care potential wishes indirect discourse classical remnants. Students should parse optatives historical linguistic survivals not paradigms produce freely. Aspect non indicative advanced level is diachronic mood survivals. Classical moods fade. Koine subjunctives expand.
+
+
 ## Key ideas
 - Participles stems imperfective perfective stative viewpoint functions adverbial adjectival substantival classify.
 - Imperatives present aorist stem aspect ongoing single act command distributions mark.

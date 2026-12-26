@@ -20,6 +20,11 @@ Futures Greek verbs prospective aspect students debate stem classifications. Fut
 Temporal adverbials semantic domains students study lexicons temporal words now then. Greek temporal vocabulary deictic systems speaker centers passages locate. Students should gloss temporal adverbs discourse functions not dictionary glosses alone. Aspectual choice advanced level is temporal lexicon discourse pragmatics. Nows anchor speakers. Thens sequence stories.
 
 
+Deictic centers epistles narratives students track speaker narrator positions times. I now writing you then reading futures visits letters temporal bridges. Students should diagram deictic shifts passages pronouns adverbs verbs jointly. Temporal reference advanced level is deixis grammar discourse. Centers shift texts. Readers reconstruct.
+
+Aspect choice translation studies students test English renderings back translations aspectual preservation. Progressives simples perfects English viewpoint resources imperfectly map Greek stems. Students should annotate translation choices aspectual losses gains passages. Choice advanced level is translation aspect awareness. English views differently. Greek stems choose again.
+
+
 ## Key ideas
 - Temporal reference augments adverbs sequences discourse deixis time locations indicate.
 - Aspectual stem choices viewpoint selections authors independent absolute time constraints make.

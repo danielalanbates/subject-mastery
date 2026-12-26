@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Carrier transport phenomena electrons holes motion fields gradients under drift diffusion equations governing baseline device simulation semiconductors.
 - Drift electric fields under transport mobility field velocity drift multiplying approximately profiles field doping sample currents computing equations continuity grounding concretely.

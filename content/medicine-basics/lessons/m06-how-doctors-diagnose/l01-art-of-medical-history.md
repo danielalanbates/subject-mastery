@@ -21,7 +21,7 @@ You can now describe the parts of a medical history, explain why a disease's sha
 ## Key ideas
 
 - A medical history gathers symptoms through a structured interview covering the presenting complaint, its course, past illnesses, medicines, family history and daily life.
-- In a 1975 Nottingham study of eighty clinic patients, the history alone pointed to the final diagnosis in sixty-six.
+- In a 1975 English study of eighty clinic patients, the history alone pointed to the final diagnosis in sixty-six.
 - The history is powerful because each disease has a typical shape in time, with characteristic triggers, accompanying symptoms and course.
 - Fainting after long standing with warning symptoms fits reflex fainting, while fainting during exercise or with a family history of sudden death needs urgent heart assessment.
 - Open questions and uninterrupted listening at the start of a visit bring out concerns that rapid closed questions miss.

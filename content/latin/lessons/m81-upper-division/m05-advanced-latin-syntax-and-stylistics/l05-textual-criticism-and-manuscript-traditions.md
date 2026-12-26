@@ -18,7 +18,7 @@ Editorial theory students survey conservative best text Lachmannian eclectic ecl
 Famous crux cases Latin texts students study editor debates examples. Catullus lacunae Vergil half lines Aeneid incomplete verses author death traditions. Students should examine apparatus entries famous passages editors choices influence interpretations. Manuscript traditions advanced level is crux case scholarship. Half lines haunt. Lacunae invite.
 
 Papyri fragments Latin literary texts Oxyrhynchus Herculaneum students glimpse recoveries. Ancient book rolls fragments readings independent medieval traditions witnesses. Students should value papyri stemmata branches ancient exemplars dates. Textual criticism advanced level is ancient medieval witness integrations. Papyri speak fragments. Codices complete mostly.
-
+ Apparatus reading habits formed early save students years naive single edition dependence.
 
 ## Key ideas
 - Manuscript copying errors omissions interpolations gloss intrusions lacunae traditions corrupt texts processes.

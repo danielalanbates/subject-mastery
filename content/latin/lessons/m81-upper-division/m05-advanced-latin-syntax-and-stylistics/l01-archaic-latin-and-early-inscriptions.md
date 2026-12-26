@@ -18,7 +18,7 @@ Numismatic legends coin inscriptions students read abbreviations magistrate name
 Archaic Latin literary fragments Plautus Terence early dramatists colloquial archaic features students compare inscriptions. Saturnian verse early epic dramatic cantica metres linguistic forms ages. Students should distinguish literary archaizing authors later writers classicizing archaic touches from genuine early documents. Archaic Latin advanced level is documentary literary evidence discrimination. Stones primary. Poets stylize.
 
 Italic languages comparative contexts Oscan Umbrian inscriptions students glimpse Indo European masters module later. Latin Italic branches shared innovations divergences epigraphic corpora. Students should appreciate Latin not isolated ancient Italy languages ecosystem. Archaic inscriptions advanced level is Italic comparative philology beginnings. Languages neighbor. Stones converse.
-
+ Dating convergent evidence disciplines students enthusiasm single feature chronologies often mislead.
 
 ## Key ideas
 - Archaic inscriptions Duenos Lapis Niger Twelve Tables Scipio elogia documentary Latin evidence supply.

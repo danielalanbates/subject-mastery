@@ -18,7 +18,7 @@ Historical sentence rhythms Latin prose evolution students survey. Early paratac
 Periods speeches openings Cicero exordia sentences propositions periodic previews arguments promises structurally. Proem periods thesis statements suspended verbs promises resolutions audiences expect. Students should analyze exordia periods rhetorical introductions functions. Periodic sentence structure advanced level is speech architecture sentence scales. Openings promise. Endings discharge.
 
 Translating Latin periods English students strategies subordinate reorderings preserve emphases compromises. English SVO orders periods verb early positions Latin suspensions cannot replicate fully. Students should choose priorities information hierarchy suspense cadence clauses losses acknowledge translators notes. Periodic advanced level is translation syntax negotiation. English reorders. Latin suspends. Meanings compromise.
-
+ Diagramming habits practiced weekly make long Ciceronian sentences tractable under examination pressure reliably.
 
 ## Key ideas
 - Periodic sentences protasis apodosis suspensions main verbs delayed clause circuits complete.

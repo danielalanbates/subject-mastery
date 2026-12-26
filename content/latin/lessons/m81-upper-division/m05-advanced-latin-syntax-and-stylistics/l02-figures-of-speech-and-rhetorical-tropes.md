@@ -18,7 +18,7 @@ Figure density stylometry students may quantify passages counts devices effects 
 Sound figures Latin poetry students hear performances alliterations assonances Vergil module applications. Onomatopoeia mimetic words sound enactments battle storms rivers shapes. Students should annotate sound patterns lines recitations effects literary. Figures speech advanced level is phonetic stylistics poetry prose. Sounds enact. Schemes sing.
 
 Argumentative tropes political discourse students analyze metaphor frames public policy module connections. War on poverty tax relief family values frames metaphors synecdoches debates shape policies. Students should trace tropes contemporary texts Latin traditions conceptual continuities. Figures rhetorical tropes advanced level is conceptual political rhetoric analysis. Metaphors govern. Frames legislate minds.
-
+ Taxonomy exercises gain value only when students argue effects passages audiences experience directly.
 
 ## Key ideas
 - Tropes metaphor metonymy synecdoche irony transfer meanings words senses contexts.

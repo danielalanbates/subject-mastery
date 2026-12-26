@@ -18,7 +18,7 @@ Asianism Atticism style debates ancient rhetorical schools students contextualiz
 Epigram Martial brevity Silver extremes students read couplets pointed closures wit violent brevity. Epigrammatic books urban Rome social types satire miniatures. Students should compare Martial closures Seneca sententiae brevity economies. Brevity copiousness advanced level is genre epigram periodic extremes. Couplets point. Periods expand.
 
 Modern Latin prose styles Neo Latin humanist revivals Ciceronianism debates Erasmus Ciceronianus satire. Students should trace Cicero model cults Renaissance prose compositions standards. Brevity copiousness advanced level is reception style paradigms centuries. Humanists imitate Cicero. Erasmus mocks.
-
+ Corpus metrics paired close readings prevent style labels floating free textual evidence.
 
 ## Key ideas
 - Ciceronian copiousness periodic abundance amplifications synonyms exempla republican oratory fullness characterizes.

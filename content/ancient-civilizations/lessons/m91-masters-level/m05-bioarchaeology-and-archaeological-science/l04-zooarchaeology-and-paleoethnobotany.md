@@ -28,7 +28,7 @@ Botanists should also identify wood charcoal to species where possible. Fuel cho
 
 Researchers should also integrate residue analysis on vessels. Lipids and proteins reveal cooking contents directly. Residues connect crops and herds to meals.
 
-Students should also study dung and fodder remains. Herd diets appear in coprolites and stable isotope analyses very clearly indeed today right now always widely.
+Students should also study dung and fodder remains. Herd diets appear in coprolites and stable isotope analyses very clearly indeed today right now always widely found.
 
 ## Key ideas
 - NISP MNI biomass meat weight utility faunal quantification killoff age sex herd management.

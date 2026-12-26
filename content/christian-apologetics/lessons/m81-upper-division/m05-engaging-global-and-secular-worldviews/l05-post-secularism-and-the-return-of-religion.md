@@ -32,7 +32,7 @@ Students should also read Berger desecularization essays Habermas postsecular ad
  Primary sociology texts students Berger Habermas proposals evaluate directly.
 
 Students should summarize secularization essays regions datasets Berger recantations Habermas proposals. Essays decline return narratives regional evidences frameworks. Post secularism advanced level is comparative secularization essays. Regions weighed. Frameworks tested.
-
+ Tested frameworks datasets students secularization narratives regional evidences evaluate fairly.
 
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.

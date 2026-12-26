@@ -26,7 +26,7 @@ Synthetic purpose result bicola students classify purpose result relations lines
  Relational subtypes named completions prevent synthetic labels becoming residual wastebaskets arguments hide.
 
 Genesis creation staircase repetitions students map days formulas tops seventh rest culmination week. Climactic parallelism creation narrative readings titles later module preview. Students should chart repeated phrases day structures. Synthetic climactic advanced level is creation gradatio analysis. Formulas repeat. Days ascend.
-
+ Day by day creation maps make climactic repetitions impossible miss in Genesis readings.
 
 ## Key ideas
 - Synthetic parallelism second cola complete first incomplete sentences thoughts bicola syntaxes combine.

@@ -26,7 +26,7 @@ Shepherd metaphor Psalm twenty three students exegete line by line mappings. She
  Verse by verse metaphor mapping keeps psalm exegesis analogical theology disciplined rather than literalistic.
 
 Translations metaphors anthropomorphisms students compare renderings literal analogical choices English Bibles. Modern translations smoothing human imagery God bodies emotions softenings. Students should audit translations metaphor preservation losses. Anthropomorphism advanced level is translation figurative language fidelity. Images smoothed. Meanings shift translations.
-
+ Translation audits metaphor preservation reveal doctrinal softenings modern readers rarely notice.
 
 ## Key ideas
 - Anthropomorphisms God body parts emotions actions human analogies descriptions poetic modes classify.

@@ -16,6 +16,9 @@ Students should estimate flat-plate drag both ways, laminar Blasius and turbulen
 Students should examine adverse-pressure-gradient separation on an airfoil suction side in seminar sketches. Decelerating flow near the trailing edge loses momentum and detaches under certain incidence angles. Separated regions thicken wakes, raise pressure drag, and eventually stall lift. Suction slots, blowing, vortex generators, and slats all manipulate this layer by different mechanisms. Students should match each control device to the separation problem it actually solves. Device selection without mechanism reasoning produces decorative engineering.
 
 
+Students should conclude by comparing laminar and turbulent profiles at the same Reynolds number. The turbulent profile is fuller, with momentum concentrated nearer the wall. That fullness explains higher wall shear despite a thicker layer overall. Students should sketch both profiles with displacement and momentum thicknesses marked. The sketch should also show why integral methods using assumed profiles work at all. Integral methods trade profile detail for tractable ordinary differential equations.
+
+
 ## Key ideas
 - Prandtl boundary layers thin viscous regions walls outer inviscid Euler flows asymptotic matchings 1904 concepts.
 - Boundary equations reduced orders thicknesses scaling square roots Reynolds diffusivities lengths flat plates.

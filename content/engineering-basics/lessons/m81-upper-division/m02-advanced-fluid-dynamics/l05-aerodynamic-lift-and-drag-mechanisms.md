@@ -16,6 +16,9 @@ Students should compute a drag polar budget for a light aircraft at cruise speed
 Students should integrate pressure measurements from a wind-tunnel airfoil run to obtain lift and moment coefficients. They should also compute circulation from the Kutta-Joukowski relation and compare it with the tunnel balance. Discrepancies invite discussion of viscous decambering and tunnel-wall corrections. Students should identify the stall angle where suction peaks collapse and drag rises sharply. Reporting both inviscid prediction and measured reality in one table satisfies examiners. It also models honest aerodynamic practice.
 
 
+Students should conclude by proposing one drag-reduction modification for a trainer aircraft and defending it quantitatively. Winglet, laminar-flow glove, fairing cleanup, and gap sealing are acceptable topics. The defense should estimate percentage drag saved and identify the cruise condition where it matters. It should also name maintenance penalties and certification risks. Quantitative humility distinguishes engineering proposals from brochure claims.
+
+
 ## Key ideas
 - Circulation bound vortices Kutta Joukowski lift density velocity products theorem spans airfoil loadings generate.
 - Kutta condition sharp trailing edges smooth flows rear stagnation circulations select physically airfoil.

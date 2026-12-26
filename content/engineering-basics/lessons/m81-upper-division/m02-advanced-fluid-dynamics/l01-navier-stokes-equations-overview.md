@@ -16,6 +16,9 @@ Students should derive the channel-flow momentum balance in a guided seminar exe
 Students should nondimensionalize the Navier-Stokes equations during seminar discussion. Scaling lengths, velocities, and pressures exposes the Reynolds number as the ratio of inertia to viscosity. In the momentum equation that single parameter decides whether laminar analytics or turbulence modeling applies. Students should also scale pressure differently for slow incompressible flows, where viscous scaling is natural. This exercise teaches why Reynolds number organizes all of fluid mechanics. It also explains why wind-tunnel tests match Reynolds number when possible.
 
 
+Students should conclude the governing-equations unit by writing boundary conditions for three canonical problems. Channel flow needs no-slip walls and periodic or specified inlet profiles. Flow past a cylinder needs far-field uniformity and a wake condition downstream. Pipe flow needs axis symmetry and a specified pressure gradient or flow rate. Stating conditions precisely prevents most student errors in later turbulence modeling. Equations without conditions are wishes, not problems.
+
+
 ## Key ideas
 - Continuity mass conservation momentum equations Newtonian viscous stresses strain rates pressure body forces balance elements.
 - Incompressible simplifications density constant divergences velocities vanish continuity momentum forms reduce.

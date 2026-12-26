@@ -16,6 +16,9 @@ Students should compute nozzle area ratios for a choked converging-diverging noz
 Students should calculate normal-shock jumps for a pitot tube in supersonic flight during the laboratory session. The measured pitot pressure exceeds free-stream static pressure by a Mach-dependent factor. Inverting that relation estimates flight Mach number from two pressure readings. Students should apply the Rayleigh pitot formula rather than Bernoulli incorrectly. This classic measurement teaches why compressible relations cannot be replaced by incompressible shortcuts at moderate Mach numbers. Even Mach zero point eight flows punish incompressible assumptions.
 
 
+Students should conclude by classifying five flight regimes encountered from takeoff to hypersonic test flight. Subsonic cruise needs mainly incompressible-plus corrections. Transonic flight brings drag divergence and buffet concerns near Mach one. Supersonic cruise adds wave drag and inlet design problems. Hypersonic vehicles face dissociation and extreme heating. Students should match each regime to its dominant physical complication in a summary table.
+
+
 ## Key ideas
 - Mach ratios velocities sound speeds local subsonic transonic supersonic hypersonic regimes classify flows.
 - Sound speeds square roots gamma pressure densities temperatures acoustic propagations medium elastic properties define.

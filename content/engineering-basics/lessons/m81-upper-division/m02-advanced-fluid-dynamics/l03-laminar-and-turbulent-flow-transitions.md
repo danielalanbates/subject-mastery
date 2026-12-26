@@ -16,6 +16,9 @@ Students should compare natural transition with bypass transition in wind-tunnel
 Students should compute intermittency-weighted skin friction for a transitional plate segment in class. Emmons spot theory treats the layer as a time-varying mixture of laminar and turbulent states. The intermittency factor gamma weights local friction between its laminar and turbulent values. Students should integrate that weighted friction to obtain total drag across the transition zone. They should compare the result with the abrupt-transition approximation. The comparison shows how spot spreading smooths engineering estimates.
 
 
+Students should conclude by recommending transition-delay strategies for a small wind-turbine blade design. Options include leading-edge smoothness, favorable pressure gradients, and surface suction where feasible. Each option carries manufacturing cost and roughness-degradation risks in service. Students should weigh annual energy gain against maintenance reality outdoors. A recommendation unsupported by cost discussion fails the engineering brief. Examiners expect that balance.
+
+
 ## Key ideas
 - Reynolds critical plate five hundred thousand pipe two thousand three hundred transitions disturbances stabilities mark.
 - Orr Sommerfeld Tollmien Schlichting eigen growth neutral curves wave packets linear stability theories compute.

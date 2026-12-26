@@ -28,6 +28,8 @@ Students should also test their proto inventory against newly published cognate 
 
 Students should also keep confidence ratings attached to every reconstructed segment. High confidence segments earn different weight in arguments than provisional ones.
 
+Students should also archive their correspondence tables with example counts. Future revisions can then locate exactly which sets forced each change.
+
 ## Key ideas
 - Proto-Semitic consonant correspondences Hebrew Arabic Akkadian Ugaritic Ethiopic regularity reconstruction.
 - Emphatic pharyngeal guttural series mergers shifts daughter reflex tables systematic comparison.

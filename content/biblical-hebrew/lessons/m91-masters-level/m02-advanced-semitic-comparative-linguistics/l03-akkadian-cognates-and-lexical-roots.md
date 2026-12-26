@@ -28,6 +28,10 @@ Students should also check cognate proposals against Hebrew-Aramaic differentiat
 
 Students should also record textual attestations with dates for every cognate cited. Undated dictionary forms hide semantic change that arguments need to see.
 
+Students should also verify each cognate in the Chicago Assyrian Dictionary article entries. Dictionary articles collect attestations that secondary summaries often omit.
+
+Students should also distinguish semantic loans from formal loans in their dossiers. Meaning borrowing without form borrowing leaves different historical traces.
+
 ## Key ideas
 - Akkadian cuneiform cognates Hebrew roots correspondences sound regular dictionary evidence critical.
 - Semantic divergence narrowing broadening specialization daughter careers cognation not synonymy.

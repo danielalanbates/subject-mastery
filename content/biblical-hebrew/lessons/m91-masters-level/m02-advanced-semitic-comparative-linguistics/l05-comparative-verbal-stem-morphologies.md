@@ -28,6 +28,10 @@ Students should also examine stem vowel melodies as carriers of function across 
 
 Students should also compare passive stem productivity across Hebrew, Arabic, and Akkadian. Productivity differences reveal each language's preferred voice strategies.
 
+Students should also chart stem functions for verbs of speaking across all three languages. Speech verbs show causative and declarative specializations clearly.
+
+Students should also test rare stem generation against dictionary attestations. Generated forms that no text attests reveal template overgeneralization quickly.
+
 ## Key ideas
 - Semitic stems voice causation reflexivity templates Hebrew binyanim Arabic awzan Akkadian comparison.
 - Causative Hiphil Form IV S-stem prefixes common source daughter phonology functions mapping.

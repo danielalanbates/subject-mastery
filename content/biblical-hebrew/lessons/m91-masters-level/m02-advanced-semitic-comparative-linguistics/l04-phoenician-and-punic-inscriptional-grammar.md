@@ -28,6 +28,10 @@ Students should also study Phoenician spelling of divine names in votive formula
 
 Students should also translate a tomb curse formula and parse its syntax completely. Curse syntax protects the dead with legal threats in durable stone.
 
+Students should also parse every verb in a building inscription against Hebrew paradigms. Verbal parsing exposes dialect morphology faster than noun lists do.
+
+Students should also map inscription findspots across the Mediterranean world. Distribution maps the Phoenician diaspora better than any single text can.
+
 ## Key ideas
 - Phoenician Punic consonantal alphabet defective spelling matres lectionis vowel supplementation caution.
 - Funerary votive building formulas tomb curse bless son glossary high frequency core dialect.

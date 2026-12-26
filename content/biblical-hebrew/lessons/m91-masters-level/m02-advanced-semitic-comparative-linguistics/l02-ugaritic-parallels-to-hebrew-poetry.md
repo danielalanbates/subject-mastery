@@ -28,6 +28,10 @@ Students should also compare lament structures in Ugaritic funerary texts with H
 
 Students should also catalogue divine council scenes in both literatures. Council imagery frames prophetic visions and psalmic throne songs similarly.
 
+Students should also read one Ugaritic epic episode in transliteration parse by parse. Slow parsing converts vague parallel impressions into grammatical knowledge.
+
+Students should also grade every proposed parallel in their notes by strength. Weak parallels should be retained in notes but excluded from conclusions.
+
 ## Key ideas
 - Ugaritic Ras Shamra poetry parallelism cola pairs Hebrew Psalter shared Canaanite inheritance.
 - Divine epithets El Baal rider clouds bull imagery Hebrew transformation theological adaptation.

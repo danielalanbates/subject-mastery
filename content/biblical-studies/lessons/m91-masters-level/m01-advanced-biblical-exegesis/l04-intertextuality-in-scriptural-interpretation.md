@@ -17,7 +17,7 @@ Students should also study inner-biblical exegesis through Deuteronomy's reuse o
 Students should also examine midrashic intertextuality through rabbinic techniques (gezera shava, kal va-chomer) connecting verses analogically during Jewish exegesis study. Analogy rules formalized textual linkage permissions within rabbinic hermeneutics systemically. Students should compare rabbinic linkage criteria against New Testament echo practices comparatively. Shared Second Temple interpretive culture underlies later divergences productively understood. Hermeneutical traditions contextualize apostolic scriptural arguments historically richer.
 
 Students should also trace Psalm quotations' reuse across New Testament writings measuring volume and frequency patterns during echo mapping exercises. Psalm 110:1 emerges maximized citation frequency messianic argumentation structuring. Students should analyze contextual resemantization as verses migrate argumentative settings. Portable proof-texts acquired new functions through intertextual redeployment creatively. Quotation density maps theological centers gravity tradition-wide revealingly.
- Revealingly theological gravity centers tradition-wide are mapped by quotation density patterns. indeed in echoes.
+ Revealingly theological gravity centers tradition-wide are mapped by quotation density patterns. indeed in echoes. indeed in practice.
 
 ## Key ideas
 - Hays' seven tests grade scriptural echoes by availability, volume, recurrence, and satisfaction criteria responsibly.

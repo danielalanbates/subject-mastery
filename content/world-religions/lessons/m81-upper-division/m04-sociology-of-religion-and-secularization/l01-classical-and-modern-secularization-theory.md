@@ -26,7 +26,7 @@ Students should conclude secularization seminars classical modern theories regio
 
 
 Students should read Berger Sacred Canopy plausibility structures primary 1967 text recantation essays 1999 seminars. Primary Berger texts sacred canopies world furiously religious scholars compare revisions directly. Secularization advanced level is Berger primary canopy recantation study. Plausibilities socially maintained sacred canopies. Desecularizations globally revised Berger later argues.
- Later Berger revised desecularizations globally students canopy plausibilities primary texts compare. Direct comparison Berger texts helps students see why secularization theory was substantially revised. Revised theory sophistication students dataset evaluations seminars profess conclusions.
+ Later Berger revised desecularizations globally students canopy plausibilities primary texts compare. Direct comparison Berger texts helps students see why secularization theory was substantially revised. Revised theory sophistication students dataset evaluations seminars profess conclusions. Regional dataset comparisons should replace universal decline slogans in student conclusions.
 
 ## Key ideas
 - Comte stages theological metaphysical positive positivism progress narratives religion superseded sciences classical predictions.

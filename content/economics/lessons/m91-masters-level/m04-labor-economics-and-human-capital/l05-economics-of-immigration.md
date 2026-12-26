@@ -15,7 +15,7 @@ For practice, students should estimate wage effects of an immigration episode us
 Students should also study unauthorized immigration labor markets and regularization effects during advanced work. Legalization programs raise wages and tax compliance among previously unauthorized workers measurably. Employer sanctions and enforcement shift hiring toward unauthorized channels paradoxically. Border enforcement raises smuggling costs while deterring circular migration in some episodes. Students should evaluate enforcement policies by intended and perverse margin effects jointly. Comprehensive policy analysis exceeds border-focused empirics alone.
 
 Students should also study immigration effects on housing markets and local public services during regional analysis. Population inflows raise rents benefiting incumbent landlords while burdening renters. School and hospital congestion effects vary with local fiscal capacity. Housing supply elasticities mediate price versus quantity adjustments locally. Incidence analysis must extend beyond labor markets for complete welfare accounting.
-
+ Complete welfare accounting extends incidence analysis beyond labor markets into housing and public services.
 
 ## Key ideas
 - Immigration wage effects concentrate on competing skill groups, with spatial and skill-cell designs estimating local adjustments.

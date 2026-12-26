@@ -15,7 +15,7 @@ For practice, students should estimate Mincer equations with experience profiles
 Students should also study on-the-job training measurement through wage growth decomposition methods in advanced reading. Training incidence surveys and employer reports quantify investment volumes beyond formal schooling. Apprenticeship system comparisons reveal institutional determinants of skill formation across countries. Portability of certified skills affects worker mobility and wage bargaining power. Students should connect training institutions to observed wage structures internationally. Comparative evidence prevents overgeneralizing single-country training findings.
 
 Students should also examine training measurement problems in wage-tenure profiles during empirical exercises. Tenure-wage correlations confound specific training with match quality and selection effects. Job displacement studies identify firm-specific capital losses through post-displacement wage drops. Exogenous separations from plant closings isolate tenure value credibly. Students should interpret tenure premiums cautiously given sorting into long matches.
-
+ indeed.
 
 ## Key ideas
 - Human capital investments in schooling, training, and health yield earnings streams evaluated against opportunity costs including forgone income.

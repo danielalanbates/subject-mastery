@@ -15,7 +15,7 @@ For practice, students should estimate hedonic wage regressions including fatali
 Students should also study compensating differentials for remote work arrangements emerging after recent technology shifts. Commuting cost savings and schedule flexibility command measurable wage discounts in vacancy data. Employer monitoring technologies alter autonomy amenities in remote supervision. Hybrid arrangements split attribute bundles unevenly across occupations. Students should track how attribute definitions evolve with technology in hedonic models. Static attribute lists age quickly in rapidly changing labor markets.
 
 Students should also study equalizing differences in total compensation including employer benefit costs during compensation analysis. Health insurance and retirement contributions form large compensation shares varying by job. Benefit valuation differences distort cash wage comparisons across sectors systematically. Students should construct total compensation measures before estimating attribute premiums. Mandated benefit incidence reappears here through compensation composition choices.
-
+ Mandate incidence reappears through compensation composition in benefit cost analysis.
 
 ## Key ideas
 - Hedonic wage theory equalizes total compensation across job attributes through sorting by worker tastes and firm offers.

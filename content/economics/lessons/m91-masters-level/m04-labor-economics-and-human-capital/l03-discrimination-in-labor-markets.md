@@ -15,7 +15,7 @@ For practice, students should design a correspondence audit varying one group si
 Students should also study algorithmic discrimination in automated hiring and screening systems during advanced reading. Training data encode historical biases that algorithms may amplify at scale. Adverse impact testing requirements expand legal exposure for automated decision tools. Explainability demands conflict with proprietary model opacity in enforcement contexts. Students should audit algorithmic tools by outcome parity across groups routinely. New discrimination margins emerge with each automation wave.
 
 Students should also examine customer and coworker discrimination channels beyond employer tastes during advanced study. Customer prejudice sustains occupational segregation even when employers internalize no personal distaste. Coworker preferences affect team assignment and promotion dynamics measurably. Market structure mediates which discrimination sources survive competitive pressure. Students should identify the discriminating agent in every market outcome study.
-
+ Market outcome studies should identify the discriminating agent explicitly before assigning mechanisms.
 
 ## Key ideas
 - Taste-based, statistical, crowding, and monopsony mechanisms sustain labor market discrimination through distinct equilibrium logics.

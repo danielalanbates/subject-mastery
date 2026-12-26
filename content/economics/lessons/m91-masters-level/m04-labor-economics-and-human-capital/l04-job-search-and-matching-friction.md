@@ -15,7 +15,7 @@ For practice, students should estimate discrete-time hazard models of unemployme
 Students should also study matching in gig and platform labor markets during recent empirical work. Algorithmic assignment replaces sequential sampling with centralized matching rules. Surge pricing and rating systems redistribute search rents between workers and platforms. Portable benefits debates arise from employment classification frictions in platform models. Students should adapt classical search intuition to algorithmic matching environments carefully. Platform data now permit testing search predictions at unprecedented scale.
 
 Students should also model search with liquidity constraints affecting reservation behavior during benefit design exercises. Hand-to-mouth unemployed accept offers faster as assets deplete under declining benefit profiles. Asset tests in insurance programs interact with search incentives measurably. Household borrowing access changes optimal benefit phase-out designs. Liquidity heterogeneity therefore belongs in empirical duration models.
-
+ Empirical duration models should include liquidity heterogeneity explicitly for credible search estimates.
 
 ## Key ideas
 - Sequential search models derive reservation wages from offer arrival, search costs, discounting, and outside options over time.

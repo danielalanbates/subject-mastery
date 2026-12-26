@@ -17,10 +17,8 @@ Students should also study visionary politics through Hildegard's prophetic lett
 Students should also examine mystical theology in Islamic and Jewish medieval parallels through Sufi and Kabbalistic texts comparatively during interreligious study. Ibn Arabi's futuhat and Zoharic theosophies developed union vocabularies parallel structures. Students should compare apophatic strategies across Abrahamic contemplative traditions carefully without flattening differences. Shared Neoplatonic inheritances contextualize parallel developments genealogically. Comparative mysticism methods respect theological particularities while mapping structural resonances.
 
 Students should also study mystical theology through art historical sources including visionary imagery in Books of Hours during interdisciplinary exercises. Miniatures visualizing union and Passion meditation guided affective devotion materially. Students should analyze image-text interactions shaping mystical experience formation historically. Visual sources expand evidence beyond surviving textual treatises elite-produced. Material culture methods democratize mystical theology historiography valuably.
- Valuably historiography for mystical theology is democratized by material culture methods.
 
 Students should also analyze communal mysticisms through Beguine courtly love spiritualities in Low Countries urban contexts during lay religion study. Beguinages structured women's devotional autonomy outside monastic enclosure constraints partially. Students should trace Beguine writings' transmission through vernacular manuscripts urbanely. Lay mysticism expanded beyond cloistered elites geographically socially. Urban devotional movements democratized mystical theology access historically.
- indeed there.
 
 ## Key ideas
 - Dionysian apophasis and Bernardine affectivity established divergent medieval mystical paths through negation and devotion.

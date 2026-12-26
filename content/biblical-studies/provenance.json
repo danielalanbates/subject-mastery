@@ -1,1659 +1,1930 @@
 {
- "lessons": {
-  "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l01-advanced-hebrew-textual-criticism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l02-greek-syntax-and-clause-structure": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 670
-  },
-  "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l03-rhetorical-criticism-of-epistles": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 670
-  },
-  "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l04-intertextuality-in-scriptural-interpretation": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 668
-  },
-  "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l05-computer-assisted-exegetical-research": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l01-anti-nicene-christological-development": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 666
-  },
-  "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l02-augustinian-grace-and-free-will": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 705
-  },
-  "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l03-east-west-pneumatological-divergence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 699
-  },
-  "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l04-scholasticism-and-the-quest-for-synthesis": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 673
-  },
-  "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l05-mystical-theology-in-the-middle-ages": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 695
-  },
-  "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l01-magisterial-reformation-sacramental-debates": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 714
-  },
-  "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l02-radical-reformation-ecclesiology": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 700
-  },
-  "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l03-tridentine-catholic-dogmatic-formulation": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 689
-  },
-  "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l04-puritan-covenant-theology": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 712
-  },
-  "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l05-pietism-and-evangelical-awakening": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 704
-  },
-  "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l01-divine-omniscience-and-human-freedom": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 669
-  },
-  "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l02-problem-of-divine-hiddenness": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 673
-  },
-  "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l03-divine-timelessness-and-omnipresence": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 665
-  },
-  "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l04-analytic-solutions-to-the-trinity": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 668
-  },
-  "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l05-natural-law-and-moral-realism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 674
-  },
-  "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l01-theology-of-christian-worship": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 676
-  },
-  "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l02-clinical-pastoral-care-methodologies": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 669
-  },
-  "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l03-homiletics-and-text-driven-preaching": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 671
-  },
-  "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l04-christian-formation-across-traditions": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 670
-  },
-  "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l05-missional-engagement-in-secular-culture": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 702
-  },
-  "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l01-formulating-a-viable-research-question": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l02-methodological-frameworks-in-scholarship": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 667
-  },
-  "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l03-critical-review-of-secondary-literature": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 688
-  },
-  "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l04-argumentation-and-scholarly-writing-style": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 669
-  },
-  "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l05-defending-theological-research": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "level": "masters",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 688
-  },
-  "biblical-studies/m01-foundations-of-theology/l01-what-theology-is": {
-   "date": "2026-10-02",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 6,
-   "words": 1041
-  },
-  "biblical-studies/m01-foundations-of-theology/l02-general-and-special-revelation": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3-flash-preview",
-   "seconds": 37,
-   "words": 988
-  },
-  "biblical-studies/m01-foundations-of-theology/l03-sources-of-authority": {
-   "date": "2026-10-02",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [
-    "groq:openai/gpt-oss-120b"
-   ],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "groq:openai/gpt-oss-120b",
-   "seconds": 76,
-   "words": 986
-  },
-  "biblical-studies/m01-foundations-of-theology/l04-faith-and-scholarship": {
-   "date": "2026-10-02",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "groq:openai/gpt-oss-120b",
-   "seconds": 46,
-   "words": 1030
-  },
-  "biblical-studies/m01-foundations-of-theology/l05-branches-of-theology": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash",
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash",
-   "seconds": 650,
-   "words": 866
-  },
-  "biblical-studies/m02-the-bible/l01-formation-of-the-canon": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 63,
-   "words": 758
-  },
-  "biblical-studies/m02-the-bible/l02-manuscripts-and-textual-criticism": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 64,
-   "words": 721
-  },
-  "biblical-studies/m02-the-bible/l03-english-bible-translations": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 63,
-   "words": 1032
-  },
-  "biblical-studies/m02-the-bible/l04-reading-by-genre": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 172,
-   "words": 935
-  },
-  "biblical-studies/m02-the-bible/l05-historical-and-cultural-context": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 224,
-   "words": 806
-  },
-  "biblical-studies/m03-torah-and-history-of-israel/l01-genesis-and-beginnings": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 694
-  },
-  "biblical-studies/m03-torah-and-history-of-israel/l02-exodus-sinai-and-the-law": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 811
-  },
-  "biblical-studies/m03-torah-and-history-of-israel/l03-conquest-judges-and-kings": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 12,
-   "words": 699
-  },
-  "biblical-studies/m03-torah-and-history-of-israel/l04-exile-and-return": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 29,
-   "words": 766
-  },
-  "biblical-studies/m03-torah-and-history-of-israel/l05-authorship-and-dating": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 88,
-   "words": 732
-  },
-  "biblical-studies/m04-poetry-wisdom-and-prophets/l01-psalms": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 78,
-   "words": 926
-  },
-  "biblical-studies/m04-poetry-wisdom-and-prophets/l02-wisdom-literature": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 39,
-   "words": 785
-  },
-  "biblical-studies/m04-poetry-wisdom-and-prophets/l03-major-prophets": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 26,
-   "words": 1012
-  },
-  "biblical-studies/m04-poetry-wisdom-and-prophets/l04-book-of-the-twelve": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 58,
-   "words": 779
-  },
-  "biblical-studies/m04-poetry-wisdom-and-prophets/l05-messianic-hope": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 9,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 62,
-   "words": 1092
-  },
-  "biblical-studies/m05-gospels-and-jesus/l01-between-the-testaments": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 43,
-   "words": 886
-  },
-  "biblical-studies/m05-gospels-and-jesus/l02-synoptic-gospels": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 83,
-   "words": 850
-  },
-  "biblical-studies/m05-gospels-and-jesus/l03-mark-and-matthew": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 61,
-   "words": 779
-  },
-  "biblical-studies/m05-gospels-and-jesus/l04-luke": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 79,
-   "words": 897
-  },
-  "biblical-studies/m05-gospels-and-jesus/l05-john": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 42,
-   "words": 859
-  },
-  "biblical-studies/m06-acts-and-letters/l01-acts": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 71,
-   "words": 871
-  },
-  "biblical-studies/m06-acts-and-letters/l02-paul-life-and-mission": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 32,
-   "words": 795
-  },
-  "biblical-studies/m06-acts-and-letters/l03-romans-galatians-and-justification": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 57,
-   "words": 910
-  },
-  "biblical-studies/m06-acts-and-letters/l04-prison-and-pastoral-letters": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 177,
-   "words": 797
-  },
-  "biblical-studies/m06-acts-and-letters/l05-hebrews-and-general-letters": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 65,
-   "words": 839
-  },
-  "biblical-studies/m06-acts-and-letters/l06-revelation": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 36,
-   "words": 922
-  },
-  "biblical-studies/m07-creeds-and-councils/l01-rule-of-faith-and-early-controversies": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 58,
-   "words": 807
-  },
-  "biblical-studies/m07-creeds-and-councils/l02-apostles-creed": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 56,
-   "words": 871
-  },
-  "biblical-studies/m07-creeds-and-councils/l03-nicene-creed": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 64,
-   "words": 912
-  },
-  "biblical-studies/m07-creeds-and-councils/l04-chalcedon": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 35,
-   "words": 861
-  },
-  "biblical-studies/m07-creeds-and-councils/l05-athanasian-creed": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 59,
-   "words": 956
-  },
-  "biblical-studies/m07-creeds-and-councils/l06-reformation-era-confessions": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 22,
-   "words": 776
-  },
-  "biblical-studies/m08-god-and-creation/l01-attributes-of-god": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 59,
-   "words": 799
-  },
-  "biblical-studies/m08-god-and-creation/l02-trinity": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 30,
-   "words": 747
-  },
-  "biblical-studies/m08-god-and-creation/l03-creation-and-providence": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 126,
-   "words": 736
-  },
-  "biblical-studies/m08-god-and-creation/l04-image-of-god": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 101,
-   "words": 870
-  },
-  "biblical-studies/m08-god-and-creation/l05-fall-and-sin": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 18,
-   "words": 736
-  },
-  "biblical-studies/m09-christ-and-salvation/l01-person-of-christ": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 111,
-   "words": 741
-  },
-  "biblical-studies/m09-christ-and-salvation/l02-atonement": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 45,
-   "words": 861
-  },
-  "biblical-studies/m09-christ-and-salvation/l03-grace-election-and-free-will": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 22,
-   "words": 815
-  },
-  "biblical-studies/m09-christ-and-salvation/l04-justification-across-traditions": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 96,
-   "words": 797
-  },
-  "biblical-studies/m09-christ-and-salvation/l05-sanctification": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 25,
-   "words": 744
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l01-holy-spirit": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 48,
-   "words": 1046
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l02-the-church": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 46,
-   "words": 783
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l03-sacraments-and-ordinances": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 27,
-   "words": 758
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l04-death-and-intermediate-state": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 57,
-   "words": 772
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l05-return-of-christ-and-millennium": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 7,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 25,
-   "words": 972
-  },
-  "biblical-studies/m10-spirit-church-and-last-things/l06-resurrection-judgment-new-creation": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 29,
-   "words": 783
-  },
-  "biblical-studies/m11-church-history/l01-early-church-and-monasticism": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 37,
-   "words": 821
-  },
-  "biblical-studies/m11-church-history/l02-medieval-church-and-scholasticism": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 41,
-   "words": 1013
-  },
-  "biblical-studies/m11-church-history/l03-east-west-schism": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 34,
-   "words": 716
-  },
-  "biblical-studies/m11-church-history/l04-reformation-and-catholic-reform": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 35,
-   "words": 846
-  },
-  "biblical-studies/m11-church-history/l05-enlightenment-and-modern-theology": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 27,
-   "words": 957
-  },
-  "biblical-studies/m11-church-history/l06-global-christianity-today": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 47,
-   "words": 732
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l01-arguments-for-god": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 52,
-   "words": 761
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l02-problem-of-evil": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 170,
-   "words": 933
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l03-resurrection-and-history": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 85,
-   "words": 830
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l04-biblical-ethics": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 158,
-   "words": 806
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l05-virtue-ethics": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 26,
-   "words": 762
-  },
-  "biblical-studies/m12-apologetics-and-ethics/l06-contemporary-ethical-issues": {
-   "date": "2026-10-02",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 14,
-   "words": 721
-  },
-  "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l01-historical-critical-method-and-its-limits": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 69,
-   "words": 950
-  },
-  "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l02-literary-and-narrative-criticism": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 23,
-   "words": 1087
-  },
-  "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l03-canonical-criticism-and-theological": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 137,
-   "words": 1096
-  },
-  "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l04-social-scientific-approaches-to-biblical": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 17,
-   "words": 1036
-  },
-  "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l05-philosophical-hermeneutics-and-the-reader": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-3.7-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-3.7-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 140,
-   "words": 848
-  },
-  "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l01-israelite-religion-and-ancient-near-eastern": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3-flash-preview",
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 273,
-   "words": 867
-  },
-  "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l02-deuteronomistic-history-and-israelite": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 107,
-   "words": 747
-  },
-  "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l03-prophetic-literature-and-social-justice": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 105,
-   "words": 706
-  },
-  "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l04-structure-and-theology-of-the-psalter": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 748,
-   "words": 837
-  },
-  "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l05-wisdom-literature-and-the-problem": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 80,
-   "words": 714
-  },
-  "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l01-second-temple-literature-and-apocalypticism": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 90,
-   "words": 785
-  },
-  "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l02-exegesis-of-the-pauline-epistles": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 78,
-   "words": 770
-  },
-  "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l03-new-perspective-on-paul": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 82,
-   "words": 864
-  },
-  "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l04-johannine-theology-and-the-corpus-johannicum": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 322,
-   "words": 730
-  },
-  "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l05-early-jewish-christian-debates-and-hebrews": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 156,
-   "words": 758
-  },
-  "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l01-patristic-trinitarian-and-christological": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 115,
-   "words": 821
-  },
-  "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l02-medieval-scholasticism-and-thomas-aquinas": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 102,
-   "words": 826
-  },
-  "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l03-reformation-and-post-reformation": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 52,
-   "words": 844
-  },
-  "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l04-enlightenment-rationalism-and-liberal": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 63,
-   "words": 753
-  },
-  "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l05-neo-orthodoxy-and-twentieth-century-theology": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 59,
-   "words": 824
-  },
-  "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l01-trinitarian-revival-in-modern-thought": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.7-flash",
-   "seconds": 310,
-   "words": 852
-  },
-  "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l02-divine-action-sovereignty-and-providence": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3.7-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 177,
-   "words": 907
-  },
-  "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l03-contemporary-models-of-atonement": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 11,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 147,
-   "words": 838
-  },
-  "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l04-ecumenical-approaches-to-sacraments": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3.7-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.7-flash",
-   "seconds": 787,
-   "words": 985
-  },
-  "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l05-theological-anthropology-and-modern-theodicy": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-3.7-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 1313,
-   "words": 906
-  },
-  "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l01-global-and-contextual-theological-movements": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 205,
-   "words": 750
-  },
-  "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l02-political-theology-and-the-public-sphere": {
-   "date": "2026-12-17",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 9,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 693,
-   "words": 870
-  },
-  "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l03-theology-and-the-natural-sciences": {
-   "date": "2026-12-17",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 584,
-   "words": 1042
-  },
-  "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l04-postmodernity-and-christian-faith": {
-   "date": "2026-12-17",
-   "draft": "groq:openai/gpt-oss-120b",
-   "fixes": [
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 601,
-   "words": 868
-  },
-  "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l05-christian-theology-and-interreligious": {
-   "date": "2026-12-17",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 94,
-   "words": 822
+  "lessons": {
+    "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l01-advanced-hebrew-textual-criticism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l02-greek-syntax-and-clause-structure": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 678,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l03-rhetorical-criticism-of-epistles": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l04-intertextuality-in-scriptural-interpretation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m01-advanced-biblical-exegesis/l05-computer-assisted-exegetical-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l01-anti-nicene-christological-development": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l02-augustinian-grace-and-free-will": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 694,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l03-east-west-pneumatological-divergence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 686,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l04-scholasticism-and-the-quest-for-synthesis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m02-patristic-and-medieval-theology/l05-mystical-theology-in-the-middle-ages": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l01-magisterial-reformation-sacramental-debates": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 696,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l02-radical-reformation-ecclesiology": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l03-tridentine-catholic-dogmatic-formulation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read",
+        "independent verification: corrected defect found on skeptical re-read (2)"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 corrections applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l04-puritan-covenant-theology": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 695,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m03-reformation-and-modern-confessions/l05-pietism-and-evangelical-awakening": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 686,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l01-divine-omniscience-and-human-freedom": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l02-problem-of-divine-hiddenness": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 686,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l03-divine-timelessness-and-omnipresence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l04-analytic-solutions-to-the-trinity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m04-advanced-philosophical-theology/l05-natural-law-and-moral-realism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 685,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l01-theology-of-christian-worship": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l02-clinical-pastoral-care-methodologies": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l03-homiletics-and-text-driven-preaching": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l04-christian-formation-across-traditions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 685,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m05-pastoral-care-and-liturgics/l05-missional-engagement-in-secular-culture": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 685,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l01-formulating-a-viable-research-question": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l02-methodological-frameworks-in-scholarship": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l03-critical-review-of-secondary-literature": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l04-argumentation-and-scholarly-writing-style": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/lessons/m91-masters-level/m06-masters-thesis-research-seminar/l05-defending-theological-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "biblical-studies/m01-foundations-of-theology/l01-what-theology-is": {
+      "date": "2026-10-02",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 6,
+      "words": 1041
+    },
+    "biblical-studies/m01-foundations-of-theology/l02-general-and-special-revelation": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3-flash-preview",
+      "seconds": 37,
+      "words": 988
+    },
+    "biblical-studies/m01-foundations-of-theology/l03-sources-of-authority": {
+      "date": "2026-10-02",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 76,
+      "words": 986
+    },
+    "biblical-studies/m01-foundations-of-theology/l04-faith-and-scholarship": {
+      "date": "2026-10-02",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "groq:openai/gpt-oss-120b",
+      "seconds": 46,
+      "words": 1030
+    },
+    "biblical-studies/m01-foundations-of-theology/l05-branches-of-theology": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash",
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash",
+      "seconds": 650,
+      "words": 866
+    },
+    "biblical-studies/m02-the-bible/l01-formation-of-the-canon": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 63,
+      "words": 758
+    },
+    "biblical-studies/m02-the-bible/l02-manuscripts-and-textual-criticism": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 64,
+      "words": 721
+    },
+    "biblical-studies/m02-the-bible/l03-english-bible-translations": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 63,
+      "words": 1032
+    },
+    "biblical-studies/m02-the-bible/l04-reading-by-genre": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 172,
+      "words": 935
+    },
+    "biblical-studies/m02-the-bible/l05-historical-and-cultural-context": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 224,
+      "words": 806
+    },
+    "biblical-studies/m03-torah-and-history-of-israel/l01-genesis-and-beginnings": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 694
+    },
+    "biblical-studies/m03-torah-and-history-of-israel/l02-exodus-sinai-and-the-law": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 811
+    },
+    "biblical-studies/m03-torah-and-history-of-israel/l03-conquest-judges-and-kings": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 12,
+      "words": 699
+    },
+    "biblical-studies/m03-torah-and-history-of-israel/l04-exile-and-return": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 29,
+      "words": 766
+    },
+    "biblical-studies/m03-torah-and-history-of-israel/l05-authorship-and-dating": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 88,
+      "words": 732
+    },
+    "biblical-studies/m04-poetry-wisdom-and-prophets/l01-psalms": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 78,
+      "words": 926
+    },
+    "biblical-studies/m04-poetry-wisdom-and-prophets/l02-wisdom-literature": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 39,
+      "words": 785
+    },
+    "biblical-studies/m04-poetry-wisdom-and-prophets/l03-major-prophets": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 26,
+      "words": 1012
+    },
+    "biblical-studies/m04-poetry-wisdom-and-prophets/l04-book-of-the-twelve": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 58,
+      "words": 779
+    },
+    "biblical-studies/m04-poetry-wisdom-and-prophets/l05-messianic-hope": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 62,
+      "words": 1092
+    },
+    "biblical-studies/m05-gospels-and-jesus/l01-between-the-testaments": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 43,
+      "words": 886
+    },
+    "biblical-studies/m05-gospels-and-jesus/l02-synoptic-gospels": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 83,
+      "words": 850
+    },
+    "biblical-studies/m05-gospels-and-jesus/l03-mark-and-matthew": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 779
+    },
+    "biblical-studies/m05-gospels-and-jesus/l04-luke": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 79,
+      "words": 897
+    },
+    "biblical-studies/m05-gospels-and-jesus/l05-john": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 42,
+      "words": 859
+    },
+    "biblical-studies/m06-acts-and-letters/l01-acts": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 71,
+      "words": 871
+    },
+    "biblical-studies/m06-acts-and-letters/l02-paul-life-and-mission": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 32,
+      "words": 795
+    },
+    "biblical-studies/m06-acts-and-letters/l03-romans-galatians-and-justification": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 57,
+      "words": 910
+    },
+    "biblical-studies/m06-acts-and-letters/l04-prison-and-pastoral-letters": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 177,
+      "words": 797
+    },
+    "biblical-studies/m06-acts-and-letters/l05-hebrews-and-general-letters": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 65,
+      "words": 839
+    },
+    "biblical-studies/m06-acts-and-letters/l06-revelation": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 36,
+      "words": 922
+    },
+    "biblical-studies/m07-creeds-and-councils/l01-rule-of-faith-and-early-controversies": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 58,
+      "words": 807
+    },
+    "biblical-studies/m07-creeds-and-councils/l02-apostles-creed": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 56,
+      "words": 871
+    },
+    "biblical-studies/m07-creeds-and-councils/l03-nicene-creed": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 64,
+      "words": 912
+    },
+    "biblical-studies/m07-creeds-and-councils/l04-chalcedon": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 35,
+      "words": 861
+    },
+    "biblical-studies/m07-creeds-and-councils/l05-athanasian-creed": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 59,
+      "words": 956
+    },
+    "biblical-studies/m07-creeds-and-councils/l06-reformation-era-confessions": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 22,
+      "words": 776
+    },
+    "biblical-studies/m08-god-and-creation/l01-attributes-of-god": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 59,
+      "words": 799
+    },
+    "biblical-studies/m08-god-and-creation/l02-trinity": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 30,
+      "words": 747
+    },
+    "biblical-studies/m08-god-and-creation/l03-creation-and-providence": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 126,
+      "words": 736
+    },
+    "biblical-studies/m08-god-and-creation/l04-image-of-god": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 101,
+      "words": 870
+    },
+    "biblical-studies/m08-god-and-creation/l05-fall-and-sin": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 18,
+      "words": 736
+    },
+    "biblical-studies/m09-christ-and-salvation/l01-person-of-christ": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 111,
+      "words": 741
+    },
+    "biblical-studies/m09-christ-and-salvation/l02-atonement": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 45,
+      "words": 861
+    },
+    "biblical-studies/m09-christ-and-salvation/l03-grace-election-and-free-will": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 22,
+      "words": 815
+    },
+    "biblical-studies/m09-christ-and-salvation/l04-justification-across-traditions": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 96,
+      "words": 797
+    },
+    "biblical-studies/m09-christ-and-salvation/l05-sanctification": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 25,
+      "words": 744
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l01-holy-spirit": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 48,
+      "words": 1046
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l02-the-church": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 46,
+      "words": 783
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l03-sacraments-and-ordinances": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 27,
+      "words": 758
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l04-death-and-intermediate-state": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 57,
+      "words": 772
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l05-return-of-christ-and-millennium": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 7,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 25,
+      "words": 972
+    },
+    "biblical-studies/m10-spirit-church-and-last-things/l06-resurrection-judgment-new-creation": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 29,
+      "words": 783
+    },
+    "biblical-studies/m11-church-history/l01-early-church-and-monasticism": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 37,
+      "words": 821
+    },
+    "biblical-studies/m11-church-history/l02-medieval-church-and-scholasticism": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 41,
+      "words": 1013
+    },
+    "biblical-studies/m11-church-history/l03-east-west-schism": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 34,
+      "words": 716
+    },
+    "biblical-studies/m11-church-history/l04-reformation-and-catholic-reform": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 35,
+      "words": 846
+    },
+    "biblical-studies/m11-church-history/l05-enlightenment-and-modern-theology": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 27,
+      "words": 957
+    },
+    "biblical-studies/m11-church-history/l06-global-christianity-today": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 47,
+      "words": 732
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l01-arguments-for-god": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 52,
+      "words": 761
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l02-problem-of-evil": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 170,
+      "words": 933
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l03-resurrection-and-history": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 85,
+      "words": 830
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l04-biblical-ethics": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 158,
+      "words": 806
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l05-virtue-ethics": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 26,
+      "words": 762
+    },
+    "biblical-studies/m12-apologetics-and-ethics/l06-contemporary-ethical-issues": {
+      "date": "2026-10-02",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 14,
+      "words": 721
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l01-historical-critical-method-and-its-limits": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 69,
+      "words": 950
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l02-literary-and-narrative-criticism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 23,
+      "words": 1087
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l03-canonical-criticism-and-theological": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 137,
+      "words": 1096
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l04-social-scientific-approaches-to-biblical": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 17,
+      "words": 1036
+    },
+    "biblical-studies/m81-upper-division/m01-advanced-hermeneutics-and-exegetical-method/l05-philosophical-hermeneutics-and-the-reader": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3.7-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-3.7-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 140,
+      "words": 848
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l01-israelite-religion-and-ancient-near-eastern": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3-flash-preview",
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 273,
+      "words": 867
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l02-deuteronomistic-history-and-israelite": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 107,
+      "words": 747
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l03-prophetic-literature-and-social-justice": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 105,
+      "words": 706
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l04-structure-and-theology-of-the-psalter": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 748,
+      "words": 837
+    },
+    "biblical-studies/m81-upper-division/m02-old-testament-context-and-exegesis/l05-wisdom-literature-and-the-problem": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 80,
+      "words": 714
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l01-second-temple-literature-and-apocalypticism": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 90,
+      "words": 785
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l02-exegesis-of-the-pauline-epistles": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 770
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l03-new-perspective-on-paul": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 864
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l04-johannine-theology-and-the-corpus-johannicum": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 322,
+      "words": 730
+    },
+    "biblical-studies/m81-upper-division/m03-second-temple-judaism-and-new-testament/l05-early-jewish-christian-debates-and-hebrews": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 156,
+      "words": 758
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l01-patristic-trinitarian-and-christological": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 115,
+      "words": 821
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l02-medieval-scholasticism-and-thomas-aquinas": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 102,
+      "words": 826
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l03-reformation-and-post-reformation": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 844
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l04-enlightenment-rationalism-and-liberal": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 753
+    },
+    "biblical-studies/m81-upper-division/m04-historical-theology-and-dogmatic/l05-neo-orthodoxy-and-twentieth-century-theology": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 824
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l01-trinitarian-revival-in-modern-thought": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 310,
+      "words": 852
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l02-divine-action-sovereignty-and-providence": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 177,
+      "words": 907
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l03-contemporary-models-of-atonement": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 11,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 147,
+      "words": 838
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l04-ecumenical-approaches-to-sacraments": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.7-flash",
+      "seconds": 787,
+      "words": 985
+    },
+    "biblical-studies/m81-upper-division/m05-contemporary-systematic-and-philosophical/l05-theological-anthropology-and-modern-theodicy": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-3.7-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1313,
+      "words": 906
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l01-global-and-contextual-theological-movements": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 205,
+      "words": 750
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l02-political-theology-and-the-public-sphere": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 9,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 693,
+      "words": 870
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l03-theology-and-the-natural-sciences": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 584,
+      "words": 1042
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l04-postmodernity-and-christian-faith": {
+      "date": "2026-12-17",
+      "draft": "groq:openai/gpt-oss-120b",
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 601,
+      "words": 868
+    },
+    "biblical-studies/m81-upper-division/m06-global-contextual-and-public-theology/l05-christian-theology-and-interreligious": {
+      "date": "2026-12-17",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 94,
+      "words": 822
+    }
+  },
+  "outline": {
+    "date": "2026-10-02",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-biblical-studies-20261002-105801.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.6-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
   }
- },
- "outline": {
-  "date": "2026-10-02",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-biblical-studies-20261002-105801.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3.6-flash"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- }
 }

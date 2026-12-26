@@ -30,7 +30,7 @@ Students should also notate quartal voicings in jazz standards. Repertory practi
 
 Students should also derive quartal operations from fourth stacks. Stack logic generates consistent transformations. Simple generators organize extensions.
 
-Students should also catalog dominant seventh resolutions transformationally. Tension releases map network directions clearly.
+Students should also catalog dominant seventh resolutions transformationally. Tension releases map network directions
 
 Students should also compare quartal and tertian hearings. Stack ambiguity changes analytical priorities.
 
@@ -38,7 +38,8 @@ Students should also voice clusters pianistically exploratory. Hand shapes revea
 
 Students should also test cluster operations by ear first. Sound judgments precede algebraic naming safely.
 
-Students should also archive extension maps with repertory links. Examples ground abstract operations very concretely.
+Students should also archive extension maps with repertory links. Examples ground abstract operations very concretely. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.

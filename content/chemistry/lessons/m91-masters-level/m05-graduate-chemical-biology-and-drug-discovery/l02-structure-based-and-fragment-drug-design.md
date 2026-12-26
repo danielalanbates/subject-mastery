@@ -17,7 +17,7 @@ Students should also study covalent fragment screening expanding electrophile li
 Students should also examine macrocycle design constraining peptide-like ligands into bioavailable conformations during modality innovation study. Macrocyclization preorganizes binding conformations reducing entropic penalties bindingly. Permeability through chameleonic behavior shields polar groups in membrane transit contexts. Students should measure macrocycle conformations across solvent environments by NMR. Cyclization strategies bridge small molecules and biologics therapeutically.
 
 Students should also apply water network analysis identifying conserved waters mediating binding interactions during design exercises. Structural waters in pockets contribute enthalpic and entropic signatures upon displacement. Students should test water displacement hypotheses through co-crystal structures across analog series. Conserved waters can be mimicked or exploited by substituents strategically. Hydration thermodynamics integrates into rigorous free energy calculations.
- Hydration thermodynamics integrates into rigorous free energy calculations for binding predictions. indeed. indeed in practice. indeed there.
+ Hydration thermodynamics integrates into rigorous free energy calculations for binding predictions. indeed. indeed in practice. indeed there. indeed there too.
 
 ## Key ideas
 - Crystal and cryo-EM structures guide ligand elaboration from fragment hits through iterative design cycles.

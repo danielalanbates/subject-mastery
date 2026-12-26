@@ -23,7 +23,7 @@ Intentional changes liturgical adaptations lectionary incipits headings lessons 
 Singular readings manuscripts scribes unique errors students catalog apparatuses singular variants percentages. Sinaiticus Vaticanus correctors singular readings ink corrections errors profiles quantitative. Students should use scribal habits databases studies. Intentional changes advanced level is quantitative scribal profiles. Singulars fingerprint copyists. Corrections reveal comparisons.
 
 Homoioteleuton examples John passages omissions students classify lengths eye skips. Similar line endings phrases triggers omissions scribes scribes leaps lines. Students should annotate omissions triggers manuscripts parallels. Habits advanced level is error trigger analysis. Endings resemble. Eyes leap.
- Trigger annotations omissions turn error catalogues into predictive scribal psychology students apply.
+ Trigger annotations omissions turn error catalogues into predictive scribal psychology students apply. Predictive profiles scribes let students anticipate likely errors before collating variants passages.
 
 ## Key ideas
 - Unintentional scribal errors homoioteleuton dittography haplography itacisms transpositions mechanical origins explain variants.

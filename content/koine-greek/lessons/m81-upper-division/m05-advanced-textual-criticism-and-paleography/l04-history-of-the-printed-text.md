@@ -23,7 +23,7 @@ UBS Greek New Testament translators editions Committee decisions text translatio
 Griesbach Lachmann genealogical editions nineteenth century stemmatic reconstructions texts methods. Karl Lachmann classical genealogical recension New Testament Lachmann texts. Students should trace genealogical editions theories influences. Printed text advanced level is stemmatics editions histories. Families reconstruct archetypes. Methods standardize.
 
 Digital editions ECM INTF Münster institute transcriptions online virtual manuscript rooms. Students should use INTF manuscript database images transcriptions CBGM tools. Printed text advanced level is digital critical editions infrastructures. Münster transcribes. Centers collaborate globally.
- Edition genealogies traced students appreciate readings inherited school texts actually carry histories.
+ Edition genealogies traced students appreciate readings inherited school texts actually carry histories. Apparatus literacy students gain editions histories reading choices printed generations inherited.
 
 ## Key ideas
 - Erasmus Novum Instrumentum Greek Latin editions Basel minuscules Revelation back translations print foundations lay.

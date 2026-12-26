@@ -16,7 +16,7 @@ Comparative electoral systems brand strategies vary students note. Party centere
 
 
 Students analyzing campaign finance rhetoric should follow money messages jointly. Donor appeals policy audiences simultaneously loyalty signaling, super PAC independent expenditures attack frames candidates disclaim deniability structures. Disclosure loopholes dark money channels democratic accountability debates reforms propose. Campaign rhetoric political branding advanced level is financed persuasion systems voters media regulators evaluate jointly. Money amplifies messages. Branding organizes amplification.
-
+ Disclosure records open to public scrutiny make such analyses reproducible by students.
 
 ## Key ideas
 - Campaign rhetoric builds candidate brands narratives logos slogans issue ownership voter heuristics use.

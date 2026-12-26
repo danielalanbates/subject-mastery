@@ -26,6 +26,8 @@ Students should also study money changers and exchange rates. Travelers and trad
 
 Historians should also avoid equating temples with modern banks. Sacred deposits often financed sanctuaries. Analogy to banking must be qualified carefully.
 
+Students should also trace check-like payment orders in papyri. Instructions to bankers enabled transfers without coin movement.
+
 ## Key ideas
 - Lydian electrum Greek tetradrachms Roman denarii aurei coinage denominations weight fineness standards.
 - Debasements Gresham effects hoards fiscal crises monetization small change transaction depths.

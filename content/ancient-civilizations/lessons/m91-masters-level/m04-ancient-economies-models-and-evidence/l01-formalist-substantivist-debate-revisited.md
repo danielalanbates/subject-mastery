@@ -26,6 +26,8 @@ Students should also test formalism predictions in port markets. Price responsiv
 
 Substantivists should also concede market behavior where evidenced. Embedded economies contain exchange islands. Regional variation defeats universal primitivism.
 
+Students should also name the scale of every economic claim. Household, city, and empire economies obey different logics.
+
 ## Key ideas
 - Formalism scarcity utility maximization supply demand prices markets rational choice efficiency.
 - Polanyi embeddedness reciprocity redistribution exchange householding instituted processes integration forms.

@@ -26,6 +26,8 @@ Students should also examine resistance evidence in workplaces. Tool marks, flig
 
 Researchers should also compare ancient and modern slavery carefully. Differences in race, law, and reproduction matter. Analogy must respect historical specificity.
 
+Students should also study manumission records and freedperson careers. Former slaves appear as artisans and traders widely.
+
 ## Key ideas
 - Finley slave societies societies with slaves mine latifundia plantation household slavery systems.
 - Free tenant wage artisan slave labor statuses organizations households workshops estates regimes.

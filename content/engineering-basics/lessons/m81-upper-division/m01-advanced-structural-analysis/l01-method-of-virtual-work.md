@@ -20,7 +20,7 @@ Students should relate virtual work to Castigliano's theorem in a short comparis
 
 
 Students should conclude by solving one truss deflection problem two ways and reconciling the answers. The joint-by-joint method and the virtual-work method should agree within rounding. Any disagreement signals a member-force error in one method. Students should write the reconciliation explicitly rather than discarding one result. Examiners reward that habit because practicing engineers cross-check energy methods routinely.
- indeed.
+ indeed. indeed in practice.
 
 ## Key ideas
 - Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.

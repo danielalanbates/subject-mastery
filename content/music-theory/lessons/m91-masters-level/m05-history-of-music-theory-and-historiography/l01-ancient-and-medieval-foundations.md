@@ -30,6 +30,8 @@ Students should also sing Guidonian hexachords in liturgical contexts. Chant lab
 
 Students should also compare Greek genera with Indian shruti systems. Cross cultural tuning expands foundational scope. Comparison decenter Hellenic exclusivity.
 
+Students should also preserve chant manuscripts digitized accessibly. Imaging supports classroom hexachord exercises. Open sources widen medieval studies.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

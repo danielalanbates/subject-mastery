@@ -30,6 +30,8 @@ Students should also audit German theory translations critically. English render
 
 Students should also visit German institute archives when possible. Institutional papers illuminate disciplinary foundings. Travel deepens historiography.
 
+Students should also debate Ursatz universality evidence based. Empirical challenges should be heard fairly. Balance strengthens theory culture.
+
 ## Key ideas
 - Riemann functions dualism parallels mediants Harmonielehre German pedagogical systems.
 - Schenker Ursatz Urlinie organic wholes backgrounds Kurth energetic lines romantic.

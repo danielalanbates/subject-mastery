@@ -30,6 +30,8 @@ Students should also study Rameau reception in America. Transmission altered fun
 
 Students should also teach functions via jazz progressions comparatively. Popular harmony inherits classical lineages visibly. Pedagogy bridges repertories usefully.
 
+Students should also notate fundamental basses for student harmonies. Rameau analysis becomes compositional exercise. Writing reinforces theory.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

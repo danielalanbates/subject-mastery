@@ -30,6 +30,8 @@ Students should also interview retired theory teachers oral historically. Pedago
 
 Students should also data mine textbook indexes historically quantified. Word frequencies track theoretical priorities shifting. Bibliometrics reveal canon change.
 
+Students should also archive textbook copies annotated personally. Marginalia reveal generations of study. Personal copies are historical sources.
+
 ## Key ideas
 - Piston Harmony textbooks counterpoint orchestration curricula editions revisions American pedagogy.
 - Forte set theory pitch classes prime forms Babbitt serialism Princeton universities.

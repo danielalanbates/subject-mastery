@@ -30,6 +30,8 @@ Students should also mentor undergraduate public writers. Training expands schol
 
 Students should also collaborate community music organizations directly. Partnerships ground public scholarship ethically. Engagement needs reciprocity structures.
 
+Students should also evaluate conference programs representation wise. Speaker rosters expose inclusion patterns. Data drives advocacy informedly.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

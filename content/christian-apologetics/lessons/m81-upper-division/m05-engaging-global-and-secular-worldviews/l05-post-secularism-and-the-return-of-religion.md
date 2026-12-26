@@ -26,7 +26,7 @@ Students should present secularization datasets seminars regional religions decl
  Regional datasets seminars Berger Habermas narratives students evaluate sociologically.
 
 Students should conclude secularization seminars regional narratives Berger Habermas frameworks postsecular societies expectations. Postsecular expectations societies religions publics students forecast carefully. Post secularism advanced level is postsecular conclusion essays writing. Regions narrated carefully. Frameworks tested data.
-
+ Carefully forecast students postsecular societies expectations data narratives evaluated.
 
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.

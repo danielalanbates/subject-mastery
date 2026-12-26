@@ -28,7 +28,7 @@ Students should present tawhid objections Trinity Christians steelmanned respons
  Interfaith dialogues practiced seminars students respect objections Muslim partners actually raise.
 
 Students should conclude interfaith Trinity seminars unity affirmations person distinctions charitable accurate summaries partners recognize. Charitable summaries Muslims Christians recognize positions fairly. Islamic philosophy advanced level is charitable interfaith conclusion writing. Both affirm unity God. Persons distinctions debated respectfully.
-
+ Fair summaries partners recognize build interfaith trust seminars actually need.
 
 ## Key ideas
 - Tawhid Islamic absolute unity God shirk association sins Trinity persons number gods objections.

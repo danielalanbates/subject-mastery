@@ -24,6 +24,12 @@ Students should then write a dating report for an assigned inscription, stating 
 
 Students should finally compare paleographic dating with art historical seriation in neighboring fields. Both disciplines order forms by development and anchor by context. Students articulate shared logic and distinct pitfalls. Comparative method strengthens judgment across archaeology.
 
+Students should also build a reference album of dated letterforms by century and region. Visual familiarity precedes verbal trait description in expert recognition.
+
+Students should also test their trait matrix against a deliberately misdated specimen. False anchors in practice teach why calibration documents must be scrutinized.
+
+Students should also record uncertainty ranges in writing for every assigned inscription. A narrow range earns trust only when the trait evidence is unusually dense.
+
 ## Key ideas
 - Paleographic dating letterform seriation anchors trait clusters Hebrew script development.
 - Diagnostic letters aleph he mem taw inventories securely dated inscription calibration sequence.

@@ -24,6 +24,8 @@ Students should also map the spring, tunnel, and pool topography of Jerusalem's 
 
 Students should finally present the inscription beside the relevant Kings passage and argue what each source contributes that the other lacks. The inscription gives the crews' voice, while Kings gives royal framing and theological judgment. Neither source alone is complete. Source triangulation is the historian's core skill.
 
+Students should also compare the inscription's blessing formula with late monarchic prayers. Thanksgiving language moved readily between tunnel wall and temple liturgy.
+
 ## Key ideas
 - Siloam inscription Hezekiah tunnel breakthrough crews cutting pick water pool report.
 - Later Hebrew script word divider dots segmentation consonantal prose reading method.

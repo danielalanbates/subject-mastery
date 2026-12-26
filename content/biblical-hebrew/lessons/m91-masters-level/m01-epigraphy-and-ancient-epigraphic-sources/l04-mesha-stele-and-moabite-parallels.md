@@ -24,6 +24,10 @@ Students should also map Dibon, Medeba, and other named places against biblical 
 
 Students should finally write a synoptic commentary comparing Mesha and Kings on rebellion, motive, and outcome. The commentary should separate shared fact from theological framing in each source. Students conclude by stating what Moabite prose adds that Hebrew narratives alone cannot supply. Comparison is the lesson's destination.
 
+Students should also study the stele's verb inventory for building, capturing, and dwelling. Moabite dialect verb shapes illuminate cognate Hebrew forms in narrative prose.
+
+Students should also examine how the stone's modern reconstruction was assembled from fragments. Joining pieces requires matching breaks, letter strokes, and syntax together.
+
 ## Key ideas
 - Mesha stele Moabite Dibon ninth century Chemosh deliverance rebellion building inscription.
 - Squeeze photographs copies transmission preservation damaged stone readings lost evidence.

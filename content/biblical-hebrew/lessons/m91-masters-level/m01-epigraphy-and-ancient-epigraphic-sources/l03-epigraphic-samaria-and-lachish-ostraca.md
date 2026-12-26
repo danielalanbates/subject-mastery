@@ -24,6 +24,10 @@ Students should then draft a mock supply docket in Hebrew using Samaria formulas
 
 Students should finally write a comparative note on routine and crisis documentation. The note should cite formula stability in Samaria and formula breaking under pressure at Lachish. Genre responds to emergency observably. Students conclude by arguing which corpus teaches more about Hebrew prose style.
 
+Students should also practice reading faded ink by tracing letter remnants against known formulas. Contextual supplements must be marked as supplements in every transcription.
+
+Students should also plot the Samaria source villages on a map of the northern kingdom. Delivery distances reveal estate structure and road networks behind the dockets.
+
 ## Key ideas
 - Samaria ostraca wine oil delivery dockets year formulas palace storerooms administration.
 - Lachish letters gate room siege reports signal fires Azekah Babylonian destruction crisis.

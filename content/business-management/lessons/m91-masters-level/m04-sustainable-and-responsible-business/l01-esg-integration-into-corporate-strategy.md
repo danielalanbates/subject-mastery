@@ -22,6 +22,10 @@ Students should also study governance through pay targets incentives metrics exe
 
 Students should also examine circular economy business models next lesson following themes following sequence following sustainable responsible business following. Students should assess milestones interims baselines boundaries restatements. Procurement footprints suppliers costs. Graduate sustainability managers should master ESG integration. Strategy thus responsible value creation firms students govern.
 
+Students should also stress test portfolios against transition scenarios. Stranded assets reveal hidden carbon exposure. Scenario results should inform capital plans annually.
+
+Boards should also require ESG data quality ratings. Estimates vary widely in reliability. Decision makers need uncertainty flags beside headline scores.
+
 ## Key ideas
 - Environmental social governance pillars emissions labors rights boards ethics transparency dimensions.
 - Double financial impact materiality stakeholders planet enterprise values sustainability risks opportunities.

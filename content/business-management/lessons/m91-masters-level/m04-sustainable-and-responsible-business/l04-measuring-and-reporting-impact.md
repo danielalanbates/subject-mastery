@@ -22,6 +22,12 @@ Students should also study governance through targets baselines milestones accou
 
 Students should also examine stakeholder capitalism long term value final lesson following themes following sequence following sustainable responsible business following. Students should assess boundaries exclusions coverages portfolios totals. Stable definitions comparabilities restatements. Graduate impact reporters should master measurement credibility. Impact thus outcomes values accountability students demonstrate.
 
+Students should also separate outputs from outcomes in dashboards. Activities completed are not benefits achieved. Outcome indicators should dominate executive reviews.
+
+Evaluators should also sample nonparticipants for comparisons. Counterfactuals need credible control groups. Selection effects otherwise inflate impact claims.
+
+Reporters should also publish uncertainty ranges beside monetized values. Point estimates hide valuation judgment. Ranges communicate honesty to stakeholders.
+
 ## Key ideas
 - Inputs activities outputs outcomes impacts chains theories change assumptions indicators pathways.
 - Deadweight attribution displacement drop off durability adjustments counterfactual impact estimations.

@@ -22,6 +22,10 @@ Students should also study capitals through financial naturals socials humans cr
 
 Students should also examine strategic innovation corporate entrepreneurship next module following themes following sequence following strategic innovation corporate entrepreneurship following. Students should assess stewardships investors policies transitions horizons. Durable trusts capabilities resiliences. Graduate long term leaders should master stakeholder capitalism. Capitalism thus shared prosperity durability firms students build.
 
+Students should also include future generations explicitly. Discounting can erase their interests mathematically. Sustainability constraints should bound optimization.
+
+Boards should also hear directly from affected stakeholders. Summaries filtered by management lose urgency. Site visits and panels improve judgment.
+
 ## Key ideas
 - Friedman shareholder primacy profit doctrine Freeman stakeholder theory affected groups interests.
 - Primary secondary stakeholders salience power legitimacy urgency mappings management engagements.

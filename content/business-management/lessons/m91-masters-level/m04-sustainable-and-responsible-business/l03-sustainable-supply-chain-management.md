@@ -22,6 +22,8 @@ Students should also study resilience through diversifications nearshorings buff
 
 Students should also examine measuring reporting impact next lesson following themes following sequence following sustainable responsible business following. Students should assess purchasing practices prices contracts investments suppliers. Emissions shipments loads routes optimizations. Graduate sustainable supply leaders should master chains. Chain thus responsible global networks students steer.
 
+Students should also track grievance cases to closure. Worker voice systems reveal problems audits miss. Closure rates belong in supplier scorecards.
+
 ## Key ideas
 - Tier suppliers raw materials components manufacturing logistics distribution use disposal mappings footprints.
 - Scope one two three emissions supplier intensities hotspots value chain measurements accountings.

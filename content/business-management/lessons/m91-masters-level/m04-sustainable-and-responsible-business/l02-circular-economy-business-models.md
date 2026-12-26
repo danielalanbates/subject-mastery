@@ -22,6 +22,10 @@ Students should also study metrics through MCI circularities recycled contents r
 
 Students should also examine sustainable supply chain management next lesson following themes following sequence following sustainable responsible business following. Students should assess cohorts returns rates supplies. Downcycling cascades materials. Graduate circular managers should master business models. Models thus waste free value loops students build.
 
+Students should also finance reverse networks realistically. Collection costs can exceed material values. Dense routes and partnerships improve economics.
+
+Designers should also test repair workflows with users. Procedures that frustrate owners kill return rates. Convenience determines loop participation.
+
 ## Key ideas
 - Eliminate waste circulate products regenerate nature circular principles loops cascades designs.
 - Product service systems leasing subscriptions pay per use outcomes ownership longevity incentives.

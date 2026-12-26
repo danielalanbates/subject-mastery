@@ -26,7 +26,7 @@ Students should conclude nationalism seminars imagined invented sacred communiti
 
 
 Students should read Anderson Imagined Communities chapters print capitalism nations primary seminars Hobsbawm traditions. Primary Anderson Hobsbawm texts imagined invented nations students map rituals artifacts. Religion nationalism advanced level is Anderson Hobsbawm primary nations study texts. Communities imagined print capitalism artifacts. Traditions invented repetitions ceremonies factitiously annual nationals.
- Annual nationals rituals factitiously students invented traditions ceremonies catalogues document. Documented national ceremonies show students how invented traditions manufacture continuity claims annually. Annually claims continuity manufacture traditions invented students ceremonies document national. in seminar analyses.
+ Annual nationals rituals factitiously students invented traditions ceremonies catalogues document. Documented national ceremonies show students how invented traditions manufacture continuity claims annually. Documented national ceremonies show how invented traditions annually manufacture continuity claims, in seminar analyses.
 
 ## Key ideas
 - Anderson imagined communities nations limited sovereign comradeships print capitalism artifacts formations explain.

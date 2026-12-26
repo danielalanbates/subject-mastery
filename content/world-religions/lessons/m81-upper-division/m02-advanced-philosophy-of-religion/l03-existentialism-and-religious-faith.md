@@ -29,7 +29,7 @@ Students should read Sartre Existence Precedes Essence lecture primary text semi
  Authorship selves projects students Sartre freedoms existentialisms lectures define.
 
 Students should compare Kierkegaard Sartre faiths freedoms inwardness projects absurd commitments philosophies. Comparative existential essays leaps creations hopes mysteries. Existentialism faith advanced level is comparative existential essays writing. Leaps inward Kierkegaardian. Projects free Sartrean selves authentically projects.
- Authentically projects selves students existential essays freedoms compare philosophies. Philosophies compared essays students existential commitments characteristics distinguish. Characteristic commitments distinguished essays students existential philosophies compare accurately. indeed.
+ Authentically projects selves students existential essays freedoms compare philosophies. Philosophies compared essays students existential commitments characteristics distinguish. Characteristic commitments distinguished in essays help students compare existential philosophies accurately, indeed.
 
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.

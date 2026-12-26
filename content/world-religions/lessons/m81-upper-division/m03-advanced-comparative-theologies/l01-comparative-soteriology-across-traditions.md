@@ -2,7 +2,7 @@
 
 Comparative soteriology across traditions salvation liberation moksha nirvana atonement enlightenment recoveries healings liberations humans sufferings. Soteriological diagnoses problems sins ignorance cravings bondages alienations remedies graces paths awakenings. Students must learn comparative soteriologies Christian atonement Hindu moksha Buddhist nirvana liberation Islamic falah models. Comparative soteriology advanced level is salvific diagnoses remedies traditions comparisons. Sins diagnosed variously. Liberations remedy diversely.
 
-Christian soteriologies students summarize atonement Christus Victor Anselm satisfaction Abelard moral influence Eastern theosis deifications. Atonement models penal substitutions ransom recapitulation government moral influences deification participation. Students should compare atonement theories scriptures traditions effects. Advanced comparative theologies level is Christian salvation models diversity. Victories won Christ. Deifications participations transform humans theosis East emphasizes.
+Christian soteriologies students summarize atonement Christus Victor Anselm's satisfaction, Abelard's moral influence, Eastern theosis deification. Atonement models include penal substitution, ransom, recapitulation, government, moral influence, and deification participation. Students should compare atonement theories scriptures traditions effects. Advanced comparative theologies level is Christian salvation models diversity. Victories won Christ. Deifications participations transform humans theosis East emphasizes.
 
 Hindu moksha students examine release samsara liberation atman Brahman identities karma duties devotion paths bhakti jnana karma raja. Moksha diagnoses ignorance bondage remedies knowledge devotion actions meditations selves realize Brahman. Students should compare moksha nirvana Christian salvation diagnoses ends. Comparative soteriology advanced level is Hindu liberation paths summations. Ignorances bind samsarically. Knowledges liberate identities Brahman realizations.
 
@@ -32,7 +32,7 @@ Students should read Aulen Christus Victor atonement histories primary seminars 
  Later developments Latin students Aulen theories histories atonement seminar compare. Seminar comparisons students atonement theories histories Aulen primary texts present. Primary texts read seminars students atonement theories compare histories.
 
 ## Key ideas
-- Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
+- Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations save.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.
 - Buddhist nirvana craving cessation dukkha eightfold awakening three poisons fires extinguishment liberation ends.
 - Islamic falah successes this world next judgment deeds mercy prophets salvific Islamic hopes frame.

@@ -29,7 +29,7 @@ Students should read Hick God Has Many Names pluralistic hypothesis primary chap
  God centered transformations salvations students Hick diversity hypothesis evaluate.
 
 Students should compare Hick Rahner exclusivist salvific universals particularities Real graces mediations models. Comparative soteriology essays anonymous Christians noumenal Real explicit faiths. Pluralism diversity advanced level is comparative soteriology essays writing second. Universals mediated Christ Rahner inclusivists claim. Reals phenomenal Hick pluralists hypothesize.
- Pluralists hypothesize Reals phenomenally students Hick models soteriology comparative evaluate. Soteriology comparative models students salvific claims traditions evaluate. Salvific claims evaluated traditions students comparative models seminar presentations defend. Defended presentations seminar students salvific models traditions comparative argue. indeed. indeed in essays.
+ Pluralists hypothesize Reals phenomenally students Hick models soteriology comparative evaluate. Soteriology comparative models students salvific claims traditions evaluate. Salvific claims evaluated traditions students comparative models seminar presentations defend. Students defend presented salvific models through comparative tradition arguments in seminars, indeed in essays.
 
 ## Key ideas
 - Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.

@@ -17,7 +17,7 @@ Students should also study central banking evolution from private note issues to
 Students should also examine tax havens and offshore finance jurisdictions evolving from imperial preferences protected secrecy during contemporary history study. City of London's post-1945 reinvention through Eurodollar markets sustained financial centrality declining industrial base notwithstanding. Students should connect offshore structures to multinational profit shifting mechanisms concretely. Financialization scholarship requires archival work on regulatory arbitrage constructions. Secrecy jurisdictions constitute contemporary imperial-like hierarchies functionally.
 
 Students should also study reparations finance after the First World War through Dawes and Young plan restructurings during interwar history study. American lending recycled German indemnity payments to Allied creditors in circular flows fragile. Students should map triangular debt chains collapsing after 1929 stock market transmission. Reparations finance demonstrates political debt burdens destabilizing monetary systems macroeconomically. Interwar financial architecture failures warn against purely commercial readings of sovereign obligations.
-
+ Macroeconomically monetary systems were destabilized by political debt burdens in reparations finance.
 
 ## Key ideas
 - Imperial finance intermediated through London and Paris channeled rentier savings toward railways, mines, and sovereign debts.

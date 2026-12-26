@@ -44,6 +44,8 @@ Students should also share graded formulations in seminar rotation. Spoken revie
 
 Students should also file graded formulations with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Multidisciplinary design optimization frameworks disciplines coupled coordinating system optima toward thermal controls structures aerodynamics trades variables shared through.
 - MDO formulations problem disciplinary analyses variables exchanging constraints coupling formally graph coupling diagramming sizing aircraft one pathways iteration revealing.

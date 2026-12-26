@@ -30,6 +30,12 @@ Students should also keep an optimization formulations log for this module. Entr
 
 Students should then re-read KKT derivation passage in seminar. Slow reading exposes complementarity reasoning summaries flatten. Discussion debates qualification assumptions directly. Primary optimality theory corrects solver folklore here.
 
+Students should also log optimization formulations from assigned readings. Logged formulations become seminar KKT material.
+
+Students should also present KKT briefings in seminar rotation. Spoken verification defense sharpens scaling claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving scaling judgment.
+
 ## Key ideas
 - Nonlinear programming conditions optimality Kuhn Tucker Karush characterizing constraints inequality equality under qualifications constraint theory.
 - Convex optimization foundations feasible convex sets global minima guaranteeing local conditions sufficient problems design sample testing convexity.

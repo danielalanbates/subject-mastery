@@ -30,6 +30,12 @@ Students should also keep a metaheuristic experiments log for this module. Entri
 
 Students should then re-read Kirkpatrick annealing passage in seminar. Slow reading exposes thermodynamic analogy reasoning summaries flatten. Discussion debates cooling adequacy directly. Primary metaheuristic texts correct algorithm folklore here.
 
+Students should also log metaheuristic experiments from assigned readings. Logged experiments become seminar benchmark material.
+
+Students should also present benchmark briefings in seminar rotation. Spoken convergence defense sharpens credibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
+
 ## Key ideas
 - Metaheuristic global search optimization rugged landscapes gradients without genetic annealing simulated swarm particle algorithms stochastic exploring.
 - Simulated annealing temperature acceptance minima local escaping probabilistically cooling schedules varying test function rugged annealing practice dynamics acceptance revealing.

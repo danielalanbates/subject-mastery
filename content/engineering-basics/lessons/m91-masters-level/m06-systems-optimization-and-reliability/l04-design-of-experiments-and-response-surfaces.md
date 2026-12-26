@@ -30,6 +30,12 @@ Students should also keep a DOE campaigns log for this module. Entries should re
 
 Students should then re-read Box Hunter passage in seminar. Slow reading exposes experimental design reasoning summaries flatten. Discussion debates factorial logic directly. Primary DOE texts correct trial error habits here.
 
+Students should also log DOE campaigns from assigned readings. Logged campaigns become seminar planning material.
+
+Students should also present DOE briefings in seminar rotation. Spoken surface defense sharpens trust claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving trust judgment.
+
 ## Key ideas
 - Design experiments factor spaces simulations efficiently planning response surfaces surrogate models fitting runs planned predictions responses.
 - Factorial designs two level main effects interactions estimating fractional matrices constructing manually aliasing risks teaching small cases.

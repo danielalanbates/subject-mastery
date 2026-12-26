@@ -30,6 +30,12 @@ Students should also keep a reliability studies log for this module. Entries sho
 
 Students should then re-read Hasofer Lind passage in seminar. Slow reading exposes invariant measure reasoning summaries flatten. Discussion debates beta definitions directly. Primary reliability theory corrects safety factor habits here.
 
+Students should also log reliability studies from assigned readings. Logged studies become seminar sensitivity material.
+
+Students should also present reliability briefings in seminar rotation. Spoken sensitivity defense sharpens priority claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving priority judgment.
+
 ## Key ideas
 - Probabilistic methods structural reliability uncertain loads strengths quantifying limit state functions failure surfaces variable random space defining.
 - Reliability index beta standardized distance failure surface measuring probabilistically problems bar simple computing indices margins safety grounding probabilistically.

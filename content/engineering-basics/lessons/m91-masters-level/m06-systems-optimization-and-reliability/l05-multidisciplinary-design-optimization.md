@@ -30,6 +30,12 @@ Students should also keep an MDO architectures log for this module. Entries shou
 
 Students should then re-read Sobieszczanski passage in seminar. Slow reading exposes MDO architecture reasoning summaries flatten. Discussion debates formulation choices directly. Primary MDO texts correct software habits here.
 
+Students should also log MDO architectures from assigned readings. Logged architectures become seminar coupling material.
+
+Students should also present MDO briefings in seminar rotation. Spoken convergence defense sharpens deployment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
+
 ## Key ideas
 - Multidisciplinary design optimization frameworks disciplines coupled coordinating system optima toward thermal controls structures aerodynamics trades variables shared through.
 - MDO formulations problem disciplinary analyses variables exchanging constraints coupling formally graph coupling diagramming sizing aircraft one pathways iteration revealing.

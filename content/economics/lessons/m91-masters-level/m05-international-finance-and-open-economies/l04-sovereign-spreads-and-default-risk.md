@@ -17,6 +17,9 @@ Students should also study local currency sovereign debt pricing under inflation
 Students should also apply spread analysis to subnational and corporate sovereign-linked borrowers during credit exercises. Regional governments in federations face distinct bailout expectations affecting spreads. State-owned enterprise borrowing embeds implicit sovereign support premiums measurably. Students should trace contingent support assumptions through entity-level pricing. Sovereign ceilings historically constrained corporate borrowing costs internationally.
 
 
+Students should also study spread behavior around debt restructuring announcements during event study exercises. Pre-restructuring spread widening embeds expected haircuts with negotiation uncertainty. Post-agreement spread compression rewards resolution clarity measurably. Holdout litigation delays prolong wide spreads beyond fundamental recovery. Event windows around restructuring milestones reveal information arrival patterns clearly.
+
+
 ## Key ideas
 - Sovereign spreads combine expected default losses with risk premiums under recovery assumptions sensitive to restructuring outcomes.
 - Fundamentals, terms of trade, global risk appetite, and contagion jointly determine emerging market spread dynamics.

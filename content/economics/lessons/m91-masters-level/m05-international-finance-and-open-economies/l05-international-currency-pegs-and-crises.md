@@ -17,6 +17,9 @@ Students should also study target zone models where bands stabilize expectations
 Students should also examine peg defenses through interest rate hikes and their output costs during crisis case studies. Defending pegs with penalty rates contracts credit rapidly worsening recessions. Reserve depletion timelines constrain defense duration objectively. Political turnover frequently forces abandonment despite economic defense capacity. Students should weigh defense costs against exit costs dynamically.
 
 
+Students should also analyze crawling pegs and basket pegs as intermediate regime compromises during comparative exercises. Crawls preannounce depreciation paths accommodating inflation differentials gradually. Basket pegs diversify anchor exposure reducing single-currency shocks sensitivity. Students should evaluate intermediate regimes by shock absorption versus credibility tradeoffs. Corner-versus-intermediate debates resist universal resolution empirically.
+
+
 ## Key ideas
 - Peg hardness varies from currency boards and dollarization to soft bands preserving partial monetary flexibility.
 - First-generation attacks follow reserve depletion from inconsistent policies, while second-generation attacks exploit self-fulfilling defense costs.

@@ -17,6 +17,9 @@ Students should also study exchange rate determination through global dollar cyc
 Students should also study exchange rates as predictors of macroeconomic variables through financial conditions channels during forecasting exercises. Appreciations tighten financial conditions with lagged output effects varying by openness. Depreciation episodes transmit through balance sheets asymmetrically by sector. Students should model exchange rates jointly with domestic financial variables where possible. Single-equation exchange models miss these feedback mechanisms routinely.
 
 
+Students should also examine exchange rate forecasting with mixed-frequency and real-time data during empirical projects. Vintage data revisions distort pseudo-out-of-sample evaluations when final revised series replace real-time releases. News-based nowcasting models exploit timely indicators for exchange-relevant fundamentals. Students should reconstruct real-time information sets conscientiously in forecast exercises. Look-ahead bias from revised data flatters model performance spuriously.
+
+
 ## Key ideas
 - Monetary, overshooting, portfolio balance, and news models explain exchange levels through distinct horizon mechanisms.
 - Purchasing power parity tendencies operate long-run despite persistent short-run deviations from rigidities and segmentation.

@@ -17,6 +17,9 @@ Students should also study reserve accumulation as self-insurance supplementing 
 Students should also evaluate intermediate regime sustainability under global financial cycles during policy exercises. Managed floats attempt retaining autonomy with damped volatility through intervention. Reserve buffers and macroprudential tools supplement regime choices jointly. Students should assess whether intermediate corners deliver promised combinations empirically. Corner solution rhetoric often exceeds achievable insulation in practice.
 
 
+Students should also trace trilemma choices through monetary union formation in European integration history during comparative exercises. Eliminating national currencies surrendered exchange flexibility for transaction savings and credibility. Asymmetric shocks within the union exposed missing fiscal transfer mechanisms. Students should evaluate union sustainability by shock absorption capacities beyond convergence criteria. Institutional completeness matters as much as nominal entry conditions.
+
+
 ## Key ideas
 - The trilemma prohibits simultaneously fixing exchange rates, opening capital accounts, and maintaining independent monetary policy.
 - Mundell-Fleming multipliers reverse fiscal and monetary potency across fixed and floating regimes under perfect mobility.

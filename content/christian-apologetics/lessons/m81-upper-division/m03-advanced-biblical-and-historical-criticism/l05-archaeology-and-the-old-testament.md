@@ -21,6 +21,9 @@ Bullae Jerusalem administrations students read seal impressions officials names 
 Samaria ostraca Israel administration students read receipts wine oil palace deliveries eighth century sherds. Samaria ostraca clan names deliveries dates deliveries northern kingdom bureaucracy. Archaeology Old Testament advanced level is northern administration writings. Sherds record wine. Bureaucracies function Israel.
 
 
+Students should date Tel Dan Stele palaeography Aramaic king claims House David scholarly debates. Stele fragments author Hazael kingships David dynasty readings. Archaeology Old Testament advanced level is Tel Dan inscription debates. Fragments name kings. Dynasties read disputed letters.
+
+
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.
 - Tel Dan Stele House David Ketef Hinnom blessings Mesha Moab inscriptional corroborations supply.

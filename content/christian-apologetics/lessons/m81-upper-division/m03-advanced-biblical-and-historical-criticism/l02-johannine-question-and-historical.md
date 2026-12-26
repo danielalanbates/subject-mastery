@@ -21,6 +21,9 @@ Signs source Johannine students identify miracle signs narratives discourses the
 Johannine chronology passovers students count four Passovers Jesus ministry years dating crucifixion Nisan. Passover chronology Synoptic one meal discrepancies calendrical explanations. Students should argue Johannine chronology historical theological designs. Question historical reliability advanced level is Johannine calendrical narratives. Passovers four. Calendars diverge Synoptics.
 
 
+Students should exegete John one fourteen Word flesh dwelt glory tabernacled theological prologue author designs. Prologue hymns logos creations incarnation witnesses Baptist testimonies. Johannine question advanced level is prologue theology authorship. Logos eternally. Flesh incarnates glory visibly.
+
+
 ## Key ideas
 - Johannine question Fourth Gospel authorship beloved disciple eyewitness apostle elder identities traditions debate.
 - Synoptic differences temple cleansing chronology passovers discourses signs sayings Fourth Gospel presents.

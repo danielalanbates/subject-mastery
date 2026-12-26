@@ -21,6 +21,9 @@ Athanasius Festal Letter students read thirty nine books canon closed churches l
 Muratorian fragment readings students translate canon lists apostolic churches books received rejected heretical writings. Fragment dating second third centuries canon boundaries Shepherds absent. Students should reconstruct Muratorian list gaps entries. Canonization advanced level is Muratorian canon scholarship. Lists receive books. Heresies exclude writings.
 
 
+Students should chart Eusebius canon categories books acknowledged disputed rejected term projects lists compare. Categories homologoumena antilegomena spurious heretical writings Eusebius classifications. Canonization advanced level is categorized canon testimonies. Categories sort books. Fathers recognize degrees acceptance.
+
+
 ## Key ideas
 - Canonization Muratorian Athanasius lists fathers testimonies Scripture collections churches recognize books history.
 - Old Testament tripartite Torah Prophets Writings Josephus twenty four Septuagint deuterocanonical disputes.

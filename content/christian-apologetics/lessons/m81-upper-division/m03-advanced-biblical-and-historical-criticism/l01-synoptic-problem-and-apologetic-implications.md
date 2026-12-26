@@ -23,6 +23,9 @@ Q hypothesis evidences students assess sayings double tradition agreements Matth
 Matthew Luke special materials students survey M L traditions sources independent materials infancy passion. Special Matthean Luke stories parables genealogies infancy Acts continuities. Students should inventory single traditions source hypotheses. Apologetic implications advanced level is special materials independence. Single traditions attest uniquely. Sources may oral written.
 
 
+Students should chart synopsis columns agreements term projects assignments Parallel columns evidence sources models argue visibly. Charts Mark Matthew Luke pericopes orders statistics compile. Synoptic problem advanced level is visible source arguments. Columns align. Models test phenomena.
+
+
 ## Key ideas
 - Synoptic problem Matthew Mark Luke agreements triple double single traditions source relationships pose.
 - Two source Farrer Griesbach hypotheses order agreements editorial fatigue phenomena test sources models.

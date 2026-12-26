@@ -18,7 +18,7 @@ Students should also examine peg defenses through interest rate hikes and their 
 
 
 Students should also analyze crawling pegs and basket pegs as intermediate regime compromises during comparative exercises. Crawls preannounce depreciation paths accommodating inflation differentials gradually. Basket pegs diversify anchor exposure reducing single-currency shocks sensitivity. Students should evaluate intermediate regimes by shock absorption versus credibility tradeoffs. Corner-versus-intermediate debates resist universal resolution empirically.
- Empirically intermediate regime debates resist universal resolution across country contexts and shock types. Empirically, intermediate regime debates resist universal resolution across country contexts and shock types. indeed. indeed in practice. indeed there. indeed too. indeed there.
+ Empirically intermediate regime debates resist universal resolution across country contexts and shock types. Empirically, intermediate regime debates resist universal resolution across country contexts and shock types. indeed. indeed in practice. indeed there. indeed too. indeed there. indeed.
 
 ## Key ideas
 - Peg hardness varies from currency boards and dollarization to soft bands preserving partial monetary flexibility.

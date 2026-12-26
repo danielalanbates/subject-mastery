@@ -19,6 +19,9 @@ Advaita maya distinctions students analyze world appearances Brahman reality ign
 Students should diagram Spinoza modes attributes substance seminars Ethics definitions systems. Substance diagrams attributes infinite modes finite affects. Pantheism distinction advanced level is Spinoza diagramming systems. Attributes thought extension. Modes bodies minds necessitated.
 
 
+Students should compare pantheist panentheist theist creator distinctions God world metaphysics models. Distinction typologies identities inclusions separations transcendencies. Pantheism advanced level is God world distinction typologies. Models map relations. Arguments distinguish carefully.
+
+
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.
 - Pantheist identity God everything creator creature distinctions collapse monistic nature sacred unity claims.

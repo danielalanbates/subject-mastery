@@ -19,6 +19,9 @@ Marginal cases dignity arguments students examine Singer species membership capa
 Students should evaluate species dignity arguments memberships human kinds equal worth nature teleologies. Species membership Singer critiques dignities natural kinds. Secular humanism advanced level is species membership ethics debates. Humans share dignity species. Capacities differ individuals marginal cases.
 
 
+Students should compare Kantian humanist Christian dignity equal worth grounds capacities imago relations. Dignity genealogies philosophers theologians secular religious agreements tensions. Secular humanism advanced level is dignity genealogy comparisons. Worths affirmed widely. Grounds disputed traditions.
+
+
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.
 - Naturalistic dignity capacities autonomy vulnerabilities capabilities marginal cases equal worth persons grounds.

@@ -19,6 +19,9 @@ European secularization data students inspect attendance beliefs clergy vocation
 Students should map United States religion datasets attendance beliefs exceptions secularization theses tests. American religion persistence pluralism markets religious economies Stark Finke. Post secularism advanced level is American religion sociology debates. Markets supply religion. Secularizations lag Europe.
 
 
+Students should evaluate Habermas translation provisos cases religious speech public institutions democracies. Translation cases mosque speech bioethics arguments secular thresholds. Post secularism advanced level is postsecular public reason cases. Voices translated institutionally. Citizens cooperate inclusively Habermas hopes.
+
+
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.
 - Desecularization Berger recantation world furiously religious two exceptions elites Europe America sociology.

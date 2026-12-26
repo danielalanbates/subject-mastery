@@ -19,6 +19,9 @@ Yogacara consciousness only students glimpse Vijanavada mind only stores alaya s
 Students should diagram twelve nidanas meditation seminars links ignorance craving clinging becoming. Dependent origination visualizations wheels life twelve spokes conditions. Buddhist metaphysics soul advanced level is nidana diagramming meditation. Links condition birth suffering. Cessations liberate nirvana.
 
 
+Students should compare anatta Christian soul doctrines streams persons resurrection identities metaphysics dialogues. Personhood continuity clinging selves emptiness liberations. Buddhist metaphysics advanced level is comparative personhood metaphysics religions. Streams continue persons. Souls persist Christians affirm.
+
+
 ## Key ideas
 - Anatta no self doctrine aggregates skandhas impermanence suffering marks existence Buddhist metaphysics deny.
 - Five aggregates form feeling perception formations consciousness self controller search unfindable arguments conclude.

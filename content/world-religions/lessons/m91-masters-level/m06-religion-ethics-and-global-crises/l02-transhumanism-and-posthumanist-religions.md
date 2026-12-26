@@ -36,6 +36,8 @@ Students should also present posthuman briefings in seminar rotation. Spoken ris
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving criteria judgment.
 
+Students should also grade criteria clarity in peer briefings. Graded clarity prevents enhancement slogan theology here.
+
 ## Key ideas
 - Transhumanism technological transcendence biological limits enhancement machine intelligence posthumanist religions sacralized versions projects.
 - Humanity Plus singularity literature enhancement trajectories organizational manifestos founding summary neutral evaluation theological before.

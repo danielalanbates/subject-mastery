@@ -36,6 +36,8 @@ Students should also present global justice briefings in seminar rotation. Spoke
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving policy judgment.
 
+Students should also grade evidence honesty in peer briefings. Graded honesty prevents slogan development theology here.
+
 ## Key ideas
 - Global justice wealthy societies duties poor neighbors borders across economic ethics markets redistribution vocation weighing.
 - Jubilee gleaning debt release Israelite responsibility laws biblical economic texts close exegesis historical context.

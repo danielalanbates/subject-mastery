@@ -36,6 +36,8 @@ Students should also present rights briefings in seminar rotation. Spoken model 
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
 
+Students should also grade case accuracy in peer briefings. Graded accuracy prevents rights slogan theology here.
+
 ## Key ideas
 - Human rights universal protections particular traditions transcending religious particularism distinct vocabularies moral communities keeping.
 - Universal Declaration postwar drafting diplomats diversity religious amid compromises influences documented assessment history.

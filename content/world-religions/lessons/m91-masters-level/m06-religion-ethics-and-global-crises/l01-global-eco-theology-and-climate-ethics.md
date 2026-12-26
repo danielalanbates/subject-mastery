@@ -36,6 +36,8 @@ Students should also present eco theology briefings in seminar rotation. Spoken 
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving action judgment.
 
+Students should also grade stewardship honesty in peer briefings. Graded honesty prevents greenwashing in creation care plans.
+
 ## Key ideas
 - Eco theology creation care scripture tradition ecological science climate ethics duties generations future vulnerable neighbors.
 - Radah shamar Genesis dominion semantics domination readings responsible care weighing Hebrew proof text prevention slogan.

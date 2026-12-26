@@ -36,6 +36,8 @@ Students should also present war ethics briefings in seminar rotation. Spoken ca
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving application judgment.
 
+Students should also grade case honesty in peer briefings. Graded honesty prevents criteria without application here.
+
 ## Key ideas
 - Just war criteria legitimate authority just cause proportionality last resort permission strict moral framework.
 - Pacifism refusal killing altogether Anabaptist Quaker testimonies scripturally grounded ecclesiology peace church witness articulation.

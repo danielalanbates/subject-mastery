@@ -26,7 +26,7 @@ Students should conclude religious economies seminars supply compensators strict
 
 
 Students should read Stark Finke Acts Faith supply side American religion primary chapters seminars markets. Primary Stark Finke texts churching competitions deregulations students test datasets historical. Religious economies advanced level is Stark Finke primary supply study. Markets deregulate vitalize American religion supplies competitively. Monopolies established churches enervate participation historically.
- Historically participation rates churches established monopolies enervate students Stark datasets test. Historical datasets let students test supply-side claims rather than accepting market metaphors uncritically. Uncritically metaphors market students supply-side claims datasets test historical. indeed. indeed in essays. presentations seminars.
+ Historically participation rates churches established monopolies enervate students Stark datasets test. Historical datasets let students test supply-side claims rather than accepting market metaphors uncritically. Uncritically metaphors market students supply-side claims datasets test historical. indeed. indeed in essays. presentations seminars. in seminar work.
 
 ## Key ideas
 - Stark Bainbridge compensators unverifiable rewards sacrifices commitments religious explanations rational exchanges theory.

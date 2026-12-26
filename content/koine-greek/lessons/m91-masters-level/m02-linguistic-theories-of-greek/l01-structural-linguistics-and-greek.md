@@ -26,6 +26,8 @@ Students should also connect structural linguistics discourse analysis developme
 
 Students should also build paradigmatic tables Greek morphology systematically drill. Oppositions paradigmatic contracts reveal systems morphological inventories.
 
+Students should also describe Greek synchronically system states snapshots stages before diachronic etymologies histories language properly precede analyses.
+
 ## Key ideas
 - Saussure sign signifier signified arbitrariness langue parole collective system distinctions.
 - Paradigmatic syntagmatic axes selections combinations structural axes Greek morphology tables.

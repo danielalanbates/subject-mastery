@@ -16,6 +16,9 @@ Students should draw Nyquist plots for a third-order servo loop at three gain se
 Students should conclude by applying Nyquist analysis to a conditionally stable loop from the literature. Multiple magnitude crossings make Bode margins ambiguous while encirclements remain unambiguous. Students should identify gain intervals where encirclement count changes. That exercise explains why experienced designers distrust margin readings alone. Nyquist's criterion remains the court of final appeal for linear stability. Bode shortcuts serve intuition, never jurisdiction.
 
 
+Students should also handle open-loop unstable plants, such as inverted pendulums, with Nyquist plots. Encirclements must exceed the open-loop unstable pole count for closed-loop stability. Students should draw the required clockwise encirclements explicitly. That exercise corrects the beginner misconception that minus-one avoidance always means stable. Unstable plants inhabit every robotics laboratory. Nyquist counting handles them without modification.
+
+
 ## Key ideas
 - Argument principle contour mappings logarithmic zeros poles winding numbers images curves enclosed count theorem.
 - Nyquist plots frequency responses imaginary axis contours critical point minus one encirclements map.

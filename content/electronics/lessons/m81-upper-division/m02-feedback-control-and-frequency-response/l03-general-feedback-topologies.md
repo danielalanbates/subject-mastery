@@ -16,6 +16,9 @@ Students should classify four amplifier configurations by sampling and mixing in
 Students should conclude by choosing a feedback topology for a photodiode transimpedance stage specification. Shunt-current mixing samples output voltage while summing input current at a virtual ground. Students should compute transimpedance gain, bandwidth limited by diode capacitance, and noise gain. They should verify stability phase for capacitive sources explicitly. Topology choice here is dictated by source physics, not preference. Such reasoning transfers to every sensor interface design.
 
 
+Students should also derive input and output impedances using Blackman's formula in a guided exercise. They null the independent source, measure impedance-driven loop gain, and apply series or shunt limits. Comparing Blackman results with two-port feedback theory checks the algebra. Students should note which configurations raise and which lower each port impedance. Impedance transformation by feedback is a design resource, not a curiosity. Sensor and load matching often dictates topology choice.
+
+
 ## Key ideas
 - Series shunt voltage sampling current mixing four topologies classified output inputs feedback configurations define.
 - Voltage series noninverting gains input impedances boosted output low bandwidth distortion loop gains improve.

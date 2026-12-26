@@ -16,6 +16,9 @@ Students should sketch Bode plots for a standard op-amp open-loop response by ha
 Students should conclude by scaling a normalized low-pass prototype to a kilohertz audio filter specification. They divide prototype frequencies by the desired corner and scale impedances to kilohms. Capacitor values then follow from time-constant preservation at the new scale. Students should verify cutoff and attenuation against the prototype response shape. Scaling errors in powers of ten are the classic student blunder here. A units check sentence in every solution prevents that blunder.
 
 
+Students should also practice reading phase margins directly from Bode sketches of measured loops. They mark unity-gain crossover and subtract phase from one hundred eighty degrees. That reading predicts ringing severity in step responses. Students should confirm the prediction on an oscilloscope trace. Margin literacy connects frequency plots to time-domain behaviour immediately. It also previews compensation work later in this module.
+
+
 ## Key ideas
 - Bode magnitude decibel asymptotes break frequencies pole zero slopes twenty decibels decade orders change.
 - Phase contributions transitions poles zeros degrees decades corrections resonant damping peaks exact curves deviate.

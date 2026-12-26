@@ -16,6 +16,9 @@ Students should compute Miller input capacitance for a common-emitter stage with
 Students should conclude by estimating slew rate limits from compensation capacitance in a design exercise. The compensation capacitor must charge and discharge through the first-stage transconductance current. Maximum output slope equals tail current divided by compensation capacitance. Students should compute that limit and compare it with full-power bandwidth requirements. Internal compensation thus trades speed for stability knowingly. Datasheet slew specifications stop looking arbitrary after this calculation.
 
 
+Students should also examine nondominant pole locations in Miller-compensated op-amps from datasheet plots. The second pole typically sits a decade above unity-gain frequency in well-designed parts. Students should estimate phase margin loss from that second pole at crossover. They should then explain why capacitive loads erode margin by lowering the output pole. Load-pulled poles explain many breadboard oscillations. Compensation design must therefore include load specifications.
+
+
 ## Key ideas
 - Miller effect bridging capacitances input output inverting gains apparent input capacitance multiplied one plus gain.
 - Miller theorem decomposition floating impedances grounded sources gains currents voltages equivalent transformations apply circuits.

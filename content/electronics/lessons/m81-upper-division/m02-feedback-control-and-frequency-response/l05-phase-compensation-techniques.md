@@ -16,6 +16,9 @@ Students should design a lead compensator for a motor position servo from explic
 Students should conclude by comparing lead, lag, and PID compensation for the same servo plant. Lead action buys phase and bandwidth at noise cost. Lag action buys steady-state accuracy at phase-margin cost. PID combines both with integral memory and derivative filtering. Students should recommend one structure from the written specifications rather than habit. Examiners probe that recommendation logic specifically. Structure selection is design judgment, not algebra.
 
 
+Students should also design lag compensation for a type-one servo with steady-state error limits. They place the lag pole a decade below crossover to limit phase erosion. Integral gain then rises independently through the lag ratio. Students should verify steady-state error against the original specification. They should also confirm that crossover phase margin survives the lag network. Lag design succeeds when accuracy improves without spending margin.
+
+
 ## Key ideas
 - Lead compensators phase boosts crossovers zero pole pairs alpha ratios geometric centers derivative noise filtered.
 - Lag compensators poles near origins steady errors constants accuracies bandwidth sacrifices phase erosions minimal place.

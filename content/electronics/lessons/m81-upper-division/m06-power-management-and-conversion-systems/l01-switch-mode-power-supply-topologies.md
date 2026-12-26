@@ -20,7 +20,7 @@ Students should also analyze discontinuous conduction mode small-signal behavior
 
 
 Students should also calculate switch voltage stress for flyback and forward topologies in a design review. Flyback switches withstand reflected output voltage plus input and leakage ringing. Forward switches withstand twice the input in single-ended designs. Students should add snubber dissipation to efficiency budgets. Stress arithmetic decides device voltage ratings before any purchase. Waveform sketches with measured ringing belong in the review package.
- indeed. Students should include measured ringing waveforms in the review package when calculating switch stresses.
+ Students should include measured ringing waveforms in the review package when calculating switch stresses, indeed.
 
 ## Key ideas
 - Buck converters duties voltage ratios inductors CCM DCM boundaries ripples capacitors synchronous rectifiers design.

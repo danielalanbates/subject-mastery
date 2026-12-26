@@ -20,7 +20,7 @@ Students should also analyze jitter transfer from reference to VCO output in PLL
 
 
 Students should also design loop filters for type-II PLL dynamics in a guided calculation. The charge-pump current, VCO gain, and divider ratio set loop gain constants. Students place filter poles and zero for desired natural frequency and damping. They then check phase margin against unmodeled delay. Type-II loops track frequency steps with zero steady-state phase error. That property explains their dominance in synthesizers and clock recovery.
- Zero steady-state phase error explains type-II dominance in synthesizers and clock recovery. indeed.
+ Zero steady-state phase error explains type-II dominance in synthesizers and clock recovery, indeed.
 
 ## Key ideas
 - Phase detectors XOR multiplier charge pump tri state frequency phase compares edges pulses currents errors UP DN.

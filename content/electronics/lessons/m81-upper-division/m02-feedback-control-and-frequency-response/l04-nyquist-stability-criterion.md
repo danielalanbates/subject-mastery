@@ -17,7 +17,7 @@ Students should conclude by applying Nyquist analysis to a conditionally stable 
 
 
 Students should also handle open-loop unstable plants, such as inverted pendulums, with Nyquist plots. Encirclements must exceed the open-loop unstable pole count for closed-loop stability. Students should draw the required clockwise encirclements explicitly. That exercise corrects the beginner misconception that minus-one avoidance always means stable. Unstable plants inhabit every robotics laboratory. Nyquist counting handles them without modification.
- Unstable plants require encirclement counting rather than simple critical-point avoidance in every design. Critical-point avoidance alone cannot certify stability for open-loop unstable plants in practice.
+ Unstable plants require encirclement counting rather than simple critical-point avoidance in every design.
 
 Students should also treat time delay explicitly in Nyquist exercises. Pure delay adds phase proportional to frequency without changing magnitude. Margins therefore shrink rapidly as crossover frequency rises in delayed loops. Students should compute phase loss from transport lag at crossover in milliseconds. That computation explains why high-gain delayed servos oscillate. Delay budgets belong on every servo specification sheet.
 

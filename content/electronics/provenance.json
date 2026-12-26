@@ -1,1400 +1,1656 @@
 {
-  "lessons": {
-    "electronics/m01-electric-charge-current-and-voltage/l01-nature-of-electric-charge": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 71,
-      "words": 742
-    },
-    "electronics/m01-electric-charge-current-and-voltage/l02-electric-current-and-charge-flow": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 64,
-      "words": 782
-    },
-    "electronics/m01-electric-charge-current-and-voltage/l03-potential-difference-and-voltage": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 116,
-      "words": 689
-    },
-    "electronics/m01-electric-charge-current-and-voltage/l04-water-analogy-for-circuits": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 35,
-      "words": 795
-    },
-    "electronics/m01-electric-charge-current-and-voltage/l05-measuring-electrical-quantities": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual",
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 47,
-      "words": 908
-    },
-    "electronics/m02-resistance-and-ohms-law/l01-electrical-resistance-and-conductors": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 524,
-      "words": 807
-    },
-    "electronics/m02-resistance-and-ohms-law/l02-applying-ohms-law": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 803
-    },
-    "electronics/m02-resistance-and-ohms-law/l03-resistors-connected-in-series": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 822
-    },
-    "electronics/m02-resistance-and-ohms-law/l04-resistors-connected-in-parallel": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 848
-    },
-    "electronics/m02-resistance-and-ohms-law/l05-electrical-power-dissipation": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 7,
-      "words": 875
-    },
-    "electronics/m03-kirchhoffs-circuit-laws/l01-kirchhoffs-current-law-and-junctions": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 67,
-      "words": 875
-    },
-    "electronics/m03-kirchhoffs-circuit-laws/l02-kirchhoffs-voltage-law-and-loops": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 44,
-      "words": 887
-    },
-    "electronics/m03-kirchhoffs-circuit-laws/l03-combining-equivalent-resistor-networks": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 50,
-      "words": 779
-    },
-    "electronics/m03-kirchhoffs-circuit-laws/l04-analyzing-a-single-loop-circuit": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 40,
-      "words": 874
-    },
-    "electronics/m03-kirchhoffs-circuit-laws/l05-analyzing-multi-loop-circuit-networks": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 84,
-      "words": 903
-    },
-    "electronics/m04-capacitors-and-inductors/l01-capacitance-and-electric-field-energy": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 1046
-    },
-    "electronics/m04-capacitors-and-inductors/l02-charging-and-discharging-capacitors": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 1019
-    },
-    "electronics/m04-capacitors-and-inductors/l03-inductance-and-magnetic-field-energy": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 14,
-      "words": 1057
-    },
-    "electronics/m04-capacitors-and-inductors/l04-transient-responses-in-inductive-circuits": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 13,
-      "words": 1014
-    },
-    "electronics/m04-capacitors-and-inductors/l05-comparing-energy-storage-mechanisms": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 15,
-      "words": 1084
-    },
-    "electronics/m05-alternating-current-fundamentals/l01-comparing-direct-and-alternating-current": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 4
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 758
-    },
-    "electronics/m05-alternating-current-fundamentals/l02-frequency-period-and-wavelength": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 725
-    },
-    "electronics/m05-alternating-current-fundamentals/l03-peak-amplitude-and-rms-voltage": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 11,
-      "words": 907
-    },
-    "electronics/m05-alternating-current-fundamentals/l04-phase-differences-and-waveform-alignment": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 752
-    },
-    "electronics/m05-alternating-current-fundamentals/l05-introduction-to-reactance-and-impedance": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual",
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 824
-    },
-    "electronics/m06-semiconductor-diodes/l01-semiconductor-physics-and-doping": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 12,
-      "words": 816
-    },
-    "electronics/m06-semiconductor-diodes/l02-p-n-junction-barrier": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 10,
-      "words": 768
-    },
-    "electronics/m06-semiconductor-diodes/l03-forward-and-reverse-diode-biasing": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 783
-    },
-    "electronics/m06-semiconductor-diodes/l04-diode-rectification-circuits": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 6,
-      "words": 714
-    },
-    "electronics/m06-semiconductor-diodes/l05-light-emitting-diodes-and-optoelectronics": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 753
-    },
-    "electronics/m07-transistors-for-switching-and-amplification/l01-transistor-as-an-electronic-valve": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 44,
-      "words": 831
-    },
-    "electronics/m07-transistors-for-switching-and-amplification/l02-bipolar-junction-transistor-fundamentals": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 89,
-      "words": 854
-    },
-    "electronics/m07-transistors-for-switching-and-amplification/l03-field-effect-transistor-fundamentals": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 60,
-      "words": 845
-    },
-    "electronics/m07-transistors-for-switching-and-amplification/l04-operating-transistors-as-electronic-switches": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 97,
-      "words": 884
-    },
-    "electronics/m07-transistors-for-switching-and-amplification/l05-operating-transistors-as-linear-amplifiers": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 129,
-      "words": 900
-    },
-    "electronics/m08-operational-amplifier-foundations/l01-characteristics-of-ideal-operational": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1091
-    },
-    "electronics/m08-operational-amplifier-foundations/l02-negative-feedback-and-stability": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1101
-    },
-    "electronics/m08-operational-amplifier-foundations/l03-inverting-and-non-inverting-amplifiers": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1048
-    },
-    "electronics/m08-operational-amplifier-foundations/l04-voltage-followers-and-signal-buffering": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1070
-    },
-    "electronics/m08-operational-amplifier-foundations/l05-summing-and-difference-amplifiers": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1074
-    },
-    "electronics/m09-digital-electronics-and-logic-gates/l01-logic-levels-and-binary-representation": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1058
-    },
-    "electronics/m09-digital-electronics-and-logic-gates/l02-fundamental-logic-gates": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1015
-    },
-    "electronics/m09-digital-electronics-and-logic-gates/l03-combinational-logic-networks": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1063
-    },
-    "electronics/m09-digital-electronics-and-logic-gates/l04-binary-arithmetic-circuits": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1057
-    },
-    "electronics/m09-digital-electronics-and-logic-gates/l05-sequential-logic-and-digital-memory": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1058
-    },
-    "electronics/m10-sensors-and-signal-processing/l01-transducers-and-physical-sensing": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 985
-    },
-    "electronics/m10-sensors-and-signal-processing/l02-analog-signal-conditioning": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1044
-    },
-    "electronics/m10-sensors-and-signal-processing/l03-analog-to-digital-conversion-mechanics": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1094
-    },
-    "electronics/m10-sensors-and-signal-processing/l04-sampling-rate-and-resolution": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1009
-    },
-    "electronics/m10-sensors-and-signal-processing/l05-digital-to-analog-signal-reconstruction": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1048
-    },
-    "electronics/m11-power-electronics-and-energy-storage/l01-linear-voltage-regulators": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1059
-    },
-    "electronics/m11-power-electronics-and-energy-storage/l02-switching-power-converters": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1085
-    },
-    "electronics/m11-power-electronics-and-energy-storage/l03-battery-chemistries-and-storage": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1101
-    },
-    "electronics/m11-power-electronics-and-energy-storage/l04-battery-charging-and-protection": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1058
-    },
-    "electronics/m11-power-electronics-and-energy-storage/l05-high-voltage-hazards-and-professional": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1066
-    },
-    "electronics/m12-capstone-device-deconstruction/l01-system-architecture-of-a-smart-thermostat": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 996
-    },
-    "electronics/m12-capstone-device-deconstruction/l02-power-management-and-distribution": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1102
-    },
-    "electronics/m12-capstone-device-deconstruction/l03-sensor-signal-processing-pipeline": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1066
-    },
-    "electronics/m12-capstone-device-deconstruction/l04-microcontroller-logic-and-driver-actuation": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1049
-    },
-    "electronics/m12-capstone-device-deconstruction/l05-tracing-complete-circuit-pathways": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1090
-    },
-    "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l01-small-signal-transistor-modeling": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l02-differential-amplifier-topologies": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 679
-    },
-    "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l03-current-mirrors-and-active-loads": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
-    },
-    "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l04-multi-stage-amplifier-cascading": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l05-power-amplification-classes": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 681
-    },
-    "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l01-bode-plots-and-frequency-scaling": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l02-miller-effect-and-pole-splitting": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 690
-    },
-    "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l03-general-feedback-topologies": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 678
-    },
-    "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l04-nyquist-stability-criterion": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 683
-    },
-    "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l05-phase-compensation-techniques": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 688
-    },
-    "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l01-internal-architecture-of-op-amps": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 705
-    },
-    "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l02-bandgap-voltage-references": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 684
-    },
-    "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l03-output-stage-design-and-protection": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l04-offset-voltage-and-drift": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 681
-    },
-    "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l05-switched-capacitor-circuit-fundamentals": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
-    },
-    "electronics/m81-upper-division/m04-radio-frequency-and-communication/l01-resonant-circuits-and-quality-factor": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "electronics/m81-upper-division/m04-radio-frequency-and-communication/l02-radio-frequency-impedance-matching": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "electronics/m81-upper-division/m04-radio-frequency-and-communication/l03-amplitude-and-frequency-modulation": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
-    },
-    "electronics/m81-upper-division/m04-radio-frequency-and-communication/l04-mixers-and-frequency-conversion": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668
-    },
-    "electronics/m81-upper-division/m04-radio-frequency-and-communication/l05-phase-locked-loop-operation": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
-    },
-    "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l01-synchronous-state-machine-design": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l02-memory-architecture-and-organization": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l03-microcontroller-peripheral-interfacing": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 673
-    },
-    "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l04-serial-communication-protocols": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 687
-    },
-    "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l05-fpga-and-hardware-description-languages": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
-    },
-    "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l01-switch-mode-power-supply-topologies": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l02-pulse-width-modulation-control-loops": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
-    },
-    "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l03-magnetic-component-design-principles": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
-    },
-    "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l04-thermal-management-and-heat-sinking": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l05-electromagnetic-interference-mitigation": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    }
+ "lessons": {
+  "electronics/m01-electric-charge-current-and-voltage/l01-nature-of-electric-charge": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 71,
+   "words": 742
   },
-  "outline": {
-    "date": "2026-12-10",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.5-flash",
-    "raw": "outline-raw-electronics-20261210-075511.json"
+  "electronics/m01-electric-charge-current-and-voltage/l02-electric-current-and-charge-flow": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 64,
+   "words": 782
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-2.5-flash"
+  "electronics/m01-electric-charge-current-and-voltage/l03-potential-difference-and-voltage": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 116,
+   "words": 689
   },
-  "outline_masters": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-2.5-flash"
+  "electronics/m01-electric-charge-current-and-voltage/l04-water-analogy-for-circuits": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 35,
+   "words": 795
+  },
+  "electronics/m01-electric-charge-current-and-voltage/l05-measuring-electrical-quantities": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual",
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 47,
+   "words": 908
+  },
+  "electronics/m02-resistance-and-ohms-law/l01-electrical-resistance-and-conductors": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 524,
+   "words": 807
+  },
+  "electronics/m02-resistance-and-ohms-law/l02-applying-ohms-law": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 803
+  },
+  "electronics/m02-resistance-and-ohms-law/l03-resistors-connected-in-series": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 822
+  },
+  "electronics/m02-resistance-and-ohms-law/l04-resistors-connected-in-parallel": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 848
+  },
+  "electronics/m02-resistance-and-ohms-law/l05-electrical-power-dissipation": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 7,
+   "words": 875
+  },
+  "electronics/m03-kirchhoffs-circuit-laws/l01-kirchhoffs-current-law-and-junctions": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 67,
+   "words": 875
+  },
+  "electronics/m03-kirchhoffs-circuit-laws/l02-kirchhoffs-voltage-law-and-loops": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 44,
+   "words": 887
+  },
+  "electronics/m03-kirchhoffs-circuit-laws/l03-combining-equivalent-resistor-networks": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 50,
+   "words": 779
+  },
+  "electronics/m03-kirchhoffs-circuit-laws/l04-analyzing-a-single-loop-circuit": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 40,
+   "words": 874
+  },
+  "electronics/m03-kirchhoffs-circuit-laws/l05-analyzing-multi-loop-circuit-networks": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 84,
+   "words": 903
+  },
+  "electronics/m04-capacitors-and-inductors/l01-capacitance-and-electric-field-energy": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 1046
+  },
+  "electronics/m04-capacitors-and-inductors/l02-charging-and-discharging-capacitors": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 1019
+  },
+  "electronics/m04-capacitors-and-inductors/l03-inductance-and-magnetic-field-energy": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 14,
+   "words": 1057
+  },
+  "electronics/m04-capacitors-and-inductors/l04-transient-responses-in-inductive-circuits": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 13,
+   "words": 1014
+  },
+  "electronics/m04-capacitors-and-inductors/l05-comparing-energy-storage-mechanisms": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 15,
+   "words": 1084
+  },
+  "electronics/m05-alternating-current-fundamentals/l01-comparing-direct-and-alternating-current": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 4
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 758
+  },
+  "electronics/m05-alternating-current-fundamentals/l02-frequency-period-and-wavelength": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 725
+  },
+  "electronics/m05-alternating-current-fundamentals/l03-peak-amplitude-and-rms-voltage": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 11,
+   "words": 907
+  },
+  "electronics/m05-alternating-current-fundamentals/l04-phase-differences-and-waveform-alignment": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 752
+  },
+  "electronics/m05-alternating-current-fundamentals/l05-introduction-to-reactance-and-impedance": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual",
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 824
+  },
+  "electronics/m06-semiconductor-diodes/l01-semiconductor-physics-and-doping": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 12,
+   "words": 816
+  },
+  "electronics/m06-semiconductor-diodes/l02-p-n-junction-barrier": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 10,
+   "words": 768
+  },
+  "electronics/m06-semiconductor-diodes/l03-forward-and-reverse-diode-biasing": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 783
+  },
+  "electronics/m06-semiconductor-diodes/l04-diode-rectification-circuits": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 6,
+   "words": 714
+  },
+  "electronics/m06-semiconductor-diodes/l05-light-emitting-diodes-and-optoelectronics": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 753
+  },
+  "electronics/m07-transistors-for-switching-and-amplification/l01-transistor-as-an-electronic-valve": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 44,
+   "words": 831
+  },
+  "electronics/m07-transistors-for-switching-and-amplification/l02-bipolar-junction-transistor-fundamentals": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 89,
+   "words": 854
+  },
+  "electronics/m07-transistors-for-switching-and-amplification/l03-field-effect-transistor-fundamentals": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 60,
+   "words": 845
+  },
+  "electronics/m07-transistors-for-switching-and-amplification/l04-operating-transistors-as-electronic-switches": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 97,
+   "words": 884
+  },
+  "electronics/m07-transistors-for-switching-and-amplification/l05-operating-transistors-as-linear-amplifiers": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 129,
+   "words": 900
+  },
+  "electronics/m08-operational-amplifier-foundations/l01-characteristics-of-ideal-operational": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1091
+  },
+  "electronics/m08-operational-amplifier-foundations/l02-negative-feedback-and-stability": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1101
+  },
+  "electronics/m08-operational-amplifier-foundations/l03-inverting-and-non-inverting-amplifiers": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1048
+  },
+  "electronics/m08-operational-amplifier-foundations/l04-voltage-followers-and-signal-buffering": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1070
+  },
+  "electronics/m08-operational-amplifier-foundations/l05-summing-and-difference-amplifiers": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1074
+  },
+  "electronics/m09-digital-electronics-and-logic-gates/l01-logic-levels-and-binary-representation": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1058
+  },
+  "electronics/m09-digital-electronics-and-logic-gates/l02-fundamental-logic-gates": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1015
+  },
+  "electronics/m09-digital-electronics-and-logic-gates/l03-combinational-logic-networks": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1063
+  },
+  "electronics/m09-digital-electronics-and-logic-gates/l04-binary-arithmetic-circuits": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1057
+  },
+  "electronics/m09-digital-electronics-and-logic-gates/l05-sequential-logic-and-digital-memory": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1058
+  },
+  "electronics/m10-sensors-and-signal-processing/l01-transducers-and-physical-sensing": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 985
+  },
+  "electronics/m10-sensors-and-signal-processing/l02-analog-signal-conditioning": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1044
+  },
+  "electronics/m10-sensors-and-signal-processing/l03-analog-to-digital-conversion-mechanics": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1094
+  },
+  "electronics/m10-sensors-and-signal-processing/l04-sampling-rate-and-resolution": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1009
+  },
+  "electronics/m10-sensors-and-signal-processing/l05-digital-to-analog-signal-reconstruction": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1048
+  },
+  "electronics/m11-power-electronics-and-energy-storage/l01-linear-voltage-regulators": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1059
+  },
+  "electronics/m11-power-electronics-and-energy-storage/l02-switching-power-converters": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1085
+  },
+  "electronics/m11-power-electronics-and-energy-storage/l03-battery-chemistries-and-storage": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1101
+  },
+  "electronics/m11-power-electronics-and-energy-storage/l04-battery-charging-and-protection": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1058
+  },
+  "electronics/m11-power-electronics-and-energy-storage/l05-high-voltage-hazards-and-professional": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1066
+  },
+  "electronics/m12-capstone-device-deconstruction/l01-system-architecture-of-a-smart-thermostat": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 996
+  },
+  "electronics/m12-capstone-device-deconstruction/l02-power-management-and-distribution": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1102
+  },
+  "electronics/m12-capstone-device-deconstruction/l03-sensor-signal-processing-pipeline": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1066
+  },
+  "electronics/m12-capstone-device-deconstruction/l04-microcontroller-logic-and-driver-actuation": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1049
+  },
+  "electronics/m12-capstone-device-deconstruction/l05-tracing-complete-circuit-pathways": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1090
+  },
+  "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l01-small-signal-transistor-modeling": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l02-differential-amplifier-topologies": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 679
+  },
+  "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l03-current-mirrors-and-active-loads": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l04-multi-stage-amplifier-cascading": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "electronics/m81-upper-division/m01-advanced-transistor-circuit-design/l05-power-amplification-classes": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 681
+  },
+  "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l01-bode-plots-and-frequency-scaling": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l02-miller-effect-and-pole-splitting": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 690
+  },
+  "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l03-general-feedback-topologies": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 678
+  },
+  "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l04-nyquist-stability-criterion": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 683
+  },
+  "electronics/m81-upper-division/m02-feedback-control-and-frequency-response/l05-phase-compensation-techniques": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 688
+  },
+  "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l01-internal-architecture-of-op-amps": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 705
+  },
+  "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l02-bandgap-voltage-references": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 684
+  },
+  "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l03-output-stage-design-and-protection": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l04-offset-voltage-and-drift": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 681
+  },
+  "electronics/m81-upper-division/m03-analog-integrated-circuit-building-blocks/l05-switched-capacitor-circuit-fundamentals": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "electronics/m81-upper-division/m04-radio-frequency-and-communication/l01-resonant-circuits-and-quality-factor": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "electronics/m81-upper-division/m04-radio-frequency-and-communication/l02-radio-frequency-impedance-matching": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "electronics/m81-upper-division/m04-radio-frequency-and-communication/l03-amplitude-and-frequency-modulation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 677
+  },
+  "electronics/m81-upper-division/m04-radio-frequency-and-communication/l04-mixers-and-frequency-conversion": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 668
+  },
+  "electronics/m81-upper-division/m04-radio-frequency-and-communication/l05-phase-locked-loop-operation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 675
+  },
+  "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l01-synchronous-state-machine-design": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l02-memory-architecture-and-organization": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l03-microcontroller-peripheral-interfacing": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
+  },
+  "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l04-serial-communication-protocols": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 687
+  },
+  "electronics/m81-upper-division/m05-advanced-digital-and-microcontroller-systems/l05-fpga-and-hardware-description-languages": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l01-switch-mode-power-supply-topologies": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l02-pulse-width-modulation-control-loops": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 677
+  },
+  "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l03-magnetic-component-design-principles": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 677
+  },
+  "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l04-thermal-management-and-heat-sinking": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "electronics/m81-upper-division/m06-power-management-and-conversion-systems/l05-electromagnetic-interference-mitigation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
   }
+ },
+ "outline": {
+  "date": "2026-12-10",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.5-flash",
+  "raw": "outline-raw-electronics-20261210-075511.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-2.5-flash"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-2.5-flash"
+ }
 }

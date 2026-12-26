@@ -17,7 +17,7 @@ Students should conclude by architecting a three-stage discrete amplifier on pap
 
 
 Students should also examine phase splitting and compensation needs in three-stage amplifiers. Each stage adds a pole, and total phase shift threatens closed-loop stability. Miller compensation places a dominant pole deliberately to tame that phase. Students should locate poles stage by stage before proposing compensation. Compensation designed without pole locations is guesswork. This preview sets up the next module's feedback work directly.
- Pole locations should be identified stage by stage before any compensation is proposed. Compensation proposals without pole locations are guesswork in multi-stage amplifier design practice. Stage-by-stage pole identification should precede every compensation proposal in cascaded amplifiers. Pole-by-pole identification keeps compensation design honest in cascaded amplifier stages. Honest compensation design begins with identified poles in every cascaded stage. Identified poles in each stage make compensation proposals testable rather than speculative guesses. Identified poles make compensation proposals testable instead of speculative in cascaded stages. Identified dominant poles guide compensation choices in every cascaded amplifier stage.
+ Pole locations should be identified stage by stage before any compensation is proposed, because compensation without identified poles is guesswork.
 
 ## Key ideas
 - Stage cascades gains multiply loadings input output impedances interstage interactions overall responses determine.

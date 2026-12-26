@@ -13,6 +13,9 @@ For practice design charge pump loops filters VCO gains lock ranges acquisition 
 Students should simulate a charge-pump PLL locking to a reference in a laboratory exercise. They watch phase error shrink after loop closure from an initial frequency offset. Varying loop filter bandwidth shows the tradeoff between lock speed and reference noise passing. Students should record lock time against bandwidth across several settings. That tradeoff curve is the central PLL design chart. It also previews jitter budgets in clocking applications.
 
 
+Students should conclude by budgeting reference spurs for a fractional-N synthesizer specification. Fractional division spurs appear at offsets determined by the fractional ratio. Sigma-delta modulation shapes quantization noise but leaves in-band spur remnants. Students should estimate spur levels from modulator order and loop bandwidth. Synthesizer datasheets then read as engineering compromises, not magic numbers. Spur budgeting is synthesizer literacy.
+
+
 ## Key ideas
 - Phase detectors XOR multiplier charge pump tri state frequency phase compares edges pulses currents errors UP DN.
 - Voltage controlled oscillators tuning gains frequencies voltages dividers feedbacks loops divide outputs references compare.

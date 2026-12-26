@@ -13,6 +13,9 @@ For practice navigate Smith charts design L networks quarter wave sections stub 
 Students should navigate a Smith chart to match a complex antenna load at a design frequency in class. They plot the normalized load, then add series reactance to reach the constant-resistance circle. A shunt element finally moves along that circle to the chart centre. Students should read the required L and C values from scale arcs. They should then verify with a vector network analyzer if available. Chart fluency replaces blind trial-and-error tuning on the bench.
 
 
+Students should conclude by comparing conjugate power matching with noise matching for a low-noise amplifier stage. Conjugate matching maximizes delivered power but not necessarily noise figure. Optimum noise impedance from the datasheet often differs from conjugate impedance. Students should plot noise circles and select a compromise input network. That compromise is everyday receiver front-end practice. Maximum power and minimum noise are different design targets.
+
+
 ## Key ideas
 - Conjugate matches source load impedances complex maximum power transfers available powers sources deliver.
 - Reflection coefficients return losses VSWR standing waves mismatches lines ratios powers reflect measure.

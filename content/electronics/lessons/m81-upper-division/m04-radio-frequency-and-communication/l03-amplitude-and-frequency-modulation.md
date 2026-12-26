@@ -13,6 +13,9 @@ For practice compute AM sideband powers efficiencies FM Bessel spectra Carson ba
 Students should compute AM sideband power and efficiency for a broadcast transmitter in a worked example. With modulation depth eighty percent, sideband power is thirty-two percent of total power. Students should then compare that efficiency with suppressed-carrier operation. The comparison explains why SSB saves power and bandwidth simultaneously. They should also sketch the spectrum with carrier and two sidebands labelled. Spectral pictures anchor modulation arithmetic durably.
 
 
+Students should conclude by computing FM bandwidth with Carson's rule for an FM broadcast channel. Frequency deviation of seventy-five kilohertz with fifteen kilohertz audio gives roughly two hundred kilohertz occupancy. Students should compare that with the allocated two-hundred-kilohertz channel raster. They should also locate significant Bessel sidebands for the deviation ratio. Regulatory channel plans stop being arbitrary after such arithmetic. Spectrum occupancy is modulation mathematics made law.
+
+
 ## Key ideas
 - AM carrier sidebands powers amplitudes envelopes modulation depths overmodulation synchronous envelope detectors information carry.
 - DSB SC SSB suppressed single sideband generations filtering phasing Hilbert spectra powers efficiency save.

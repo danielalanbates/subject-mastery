@@ -13,6 +13,9 @@ For practice compute heterodyne translations image placements conversion gains s
 Students should compute image frequencies for a superheterodyne receiver with a given intermediate frequency. Desired signals and image signals differ by twice the IF. Students should choose preselector selectivity from that spacing and the expected image strength. They should compare high-side and low-side oscillator injection for tracking ease. Image rejection specifications in datasheets then become concrete numbers. Receivers succeed or fail largely on image handling.
 
 
+Students should conclude by predicting third-order intermodulation products from two blockers in a receiver exercise. Products land at twice one frequency minus the other, and at twice the second minus the first. Students should compute their frequencies and distances from the desired channel. Input-referred intercept points then estimate product levels. Mixer linearity specifications become tangible through such predictions. Spurious-response planning precedes hardware purchase decisions.
+
+
 ## Key ideas
 - Heterodyne mixing local oscillator signals sum difference products intermediate frequencies translations spectra convert.
 - Superheterodyne preselectors mixers IF filters amplifiers detectors chains images selectivity sensitivities architectures.

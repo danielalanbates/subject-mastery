@@ -13,6 +13,9 @@ For practice compute series parallel resonances Q bandwidths loaded tanks couple
 Students should measure Q of a laboratory tank circuit from its half-power bandwidth in a bench exercise. They sweep frequency with a signal generator and record output voltage. Frequencies where voltage falls to seventy-one percent of peak bracket the bandwidth. Dividing centre frequency by that bandwidth gives loaded Q. Removing the external load then shows unloaded coil Q separately. The exercise teaches why coupling always widens observed bandwidths.
 
 
+Students should conclude by designing a double-tuned bandpass filter for a receiver preselector exercise. They choose coupling coefficient and loaded Q values for a flat-top passband. Students should simulate the coupled-resonator response and inspect ripple. Adjusting coupling then shows critical versus overcoupled behaviour directly. The exercise connects Q theory to filter shape decisions. Preselector design is where resonant literacy pays rent.
+
+
 ## Key ideas
 - Series resonance reactances cancel impedance minima currents maxima voltages magnify Q times elements.
 - Parallel resonance susceptances cancel tank impedances maxima circulating currents dynamic resistances parallel losses.

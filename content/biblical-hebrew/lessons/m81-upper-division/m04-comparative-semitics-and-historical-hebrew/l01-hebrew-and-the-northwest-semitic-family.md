@@ -20,6 +20,11 @@ Canaanite subgroup innovations students define shared sound changes morphology d
 Ugaritic scribal schools alphabet cuneiform signs students tablets colophons scribes names schools. Ugaritic scribes training alphabets epics rituals letters administrative tablets. Students should appreciate Ugaritic scribal culture Ras Shamra. Northwest Semitic advanced level is scribal schools tablets. Scribes copy epics. Schools teach alphabets.
 
 
+Aramaic branch comparisons students place Hebrew family tree wider Semitic: Akkadian East, Arabic South, Ethiopic later branches. Comparative Semitic trees students scholarly debates classifications nodes. Students should map Semitic family branches Hebrew positions. Northwest Semitic advanced level is Semitic genealogy context. Akkadian eastern cousin. Arabic southern cousin.
+
+Inscriptional Hebrew dialects Israel Judah northern southern scripts languages students explore Samaria Yehud seals ostraca. Northern Israelite Hebrew features southern Judahite standards biblical texts standardizations. Students should map dialect geography inscriptions. Family advanced level is Hebrew dialect geography. Samaria north speaks variantly. Judah standardizes texts.
+
+
 ## Key ideas
 - Northwest Semitic Hebrew Phoenician Ugaritic Moabite Ammonite Canaanite family branches classify.
 - Ugaritic alphabetic cuneiform epics Baal Aqhat Kirta mythologies Hebrew poetry parallels supply.

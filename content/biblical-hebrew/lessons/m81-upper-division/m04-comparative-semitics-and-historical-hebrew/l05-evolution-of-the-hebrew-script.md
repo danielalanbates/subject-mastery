@@ -20,6 +20,11 @@ Phoenician letter forms students trace strokes simplifications linear alphabets 
 Greek alphabet derivations Phoenician letters vowels additions students survey adaptation stories Herodotus Cadmus legends alphabets travelers. Greek vowels epsilon omicron letters Phoenician consonants repurposed. Students should trace Greek letter innovations. Evolution advanced level is alphabet transmission Mediterranean. Phoenicia exports letters. Greece vowels them.
 
 
+Letter finals developments students date final forms kaf mem nun pe tzadi Final letters scripts medieval conventions. Students should identify final form occurrences inscriptions scrolls codices. Script evolution advanced level is final letter conventions histories. Finals end words. Scribes distinguish positions.
+
+Aramaic cursive hands documents students compare Jewish Aramaic papyri Elephantine letters scripts colonies. Elephantine Jewish colony five century BCE Aramaic papyri letters hands. Students should date Aramaic cursive hands evolution square scripts. Evolution advanced level is Elephantine Aramaic paleography. Colonies write Aramaic. Hands evolve cursively.
+
+
 ## Key ideas
 - Proto Sinai pictographs acrophonic principles Semitic workers mine inscriptions alphabet births origins.
 - Phoenician twenty two consonant letters linear standardization alphabet Greek derivations spread.

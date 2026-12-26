@@ -20,6 +20,11 @@ Esther late Hebrew Persian court vocabulary harem king decrees offices. Esther P
 Aramaic Daniel Hebrew chapters students distinguish Aramaic sections Hebrew frames bilingual books. Daniel Hebrew chapters one eight Aramaic middle bilingual compositions histories. Students should parse Daniel bilingual structures translations. Aramaic influence advanced level is Daniel bilingual book formation. Hebrew frames Aramaic tales. Visions switch languages.
 
 
+Late syntax nominal sentences students measure frequencies Chronicles Ezra prose shifts. Participle nominal clauses relative asher expansions stats late books. Students should quantify syntax features books dating arguments. Late Biblical Hebrew advanced level is syntactic diachrony statistics. Nominal sentences increase. Participles expand late prose.
+
+Aramaic loanwords Hebrew late books students catalogue offices edicts treasuries satraps? Persian officials Aramaic terms. Students should trace administrative Aramaisms post exilic books. Aramaic influence advanced level is imperial administrative vocabulary borrowings. Satraps govern Aramaically. Treasuries register empire.
+
+
 ## Key ideas
 - Late Biblical Hebrew Chronicles Ezra Nehemiah Esther Daniel Persian period post exilic syntaxes vocabularies.
 - Aramaic influence imperial lingua franca bilingual books Daniel Ezra passages dialect sections.

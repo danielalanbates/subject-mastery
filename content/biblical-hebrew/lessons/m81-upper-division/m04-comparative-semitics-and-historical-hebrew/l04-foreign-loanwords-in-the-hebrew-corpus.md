@@ -20,6 +20,11 @@ Greek loanwords students reassess Alexander Daniel terms instruments clothes nam
 Sanskrit Indian trade words students trace peacocks apes ivory Ophir commodities etymologies. Indian Ocean trade Solomon fleets loanwords routes languages. Students should map exotic commodities etymologies trade networks. Loanwords advanced level is Indian Ocean commerce vocabularies. Peacocks voyage words. Ivory travels tongues.
 
 
+Egyptian etymologies debated words students assess evidence phonologies contexts cognates. Yam sea Egyptian etymology proposals competing native Semitic derivations. Students should weigh loanword claims criteria donor phonology semantic fields dates. Corpus advanced level is contested etymologies method. Loans argue carefully. Cognates caution borrowings.
+
+Cultural borrowings objects practices students trace vessels garments foods technologies names travel things. Material culture words archaeology artifacts contexts. Students should correlate loanwords artifact histories trade routes. Foreign loanwords advanced level is material culture philology. Objects travel. Words follow goods.
+
+
 ## Key ideas
 - Egyptian loanwords papyrus linen chariots Nile trade military borrowings Hebrew vocabularies enter.
 - Akkadian diplomatic scribal loans Amarna letters boundary stones treaty terms Mesopotamian contacts supply.

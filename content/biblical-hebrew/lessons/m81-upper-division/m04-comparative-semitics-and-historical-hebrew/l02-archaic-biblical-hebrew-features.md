@@ -20,6 +20,11 @@ Archaic pronouns suffixes students catalogue -hu -ha older forms later -o -ah de
 Genitive pronouns archaic constructions students identify suffixes nouns older syntaxes. Pronominal genitives nouns archaic poems blessings Moses. Students should parse archaic genitive pronouns contexts. Biblical Hebrew advanced level is archaic pronominal syntax. Genitives suffix anciently. Poems preserve pronouns.
 
 
+Verb forms archaic poems students catalogue consecutive perfects yod prefixes endings survivals. Archaic imperfect endings second person masculine plural -na forms Deborah songs. Students should tabulate archaic verb endings poems. Features advanced level is archaic verbal morphology fossils. Endings survive poems. Scribes modernize occasionally.
+
+Divine epithets archaic poems students trace El Elyon Shaddai names titles Ugaritic parallels. Epithets gods councils mountains mother goddesses parallels. Students should compare divine names poems traditions. Archaic Hebrew advanced level is divine epithet histories. El older. YHWH later prominence.
+
+
 ## Key ideas
 - Archaic Hebrew early poems blessings songs old endings suffix pronouns fossil morphology features.
 - Third feminine plural archaic endings yod suffixes older pronoun forms ancient poems retain.

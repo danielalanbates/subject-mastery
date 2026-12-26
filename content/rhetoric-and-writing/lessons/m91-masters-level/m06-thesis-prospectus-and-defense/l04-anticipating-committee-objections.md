@@ -32,6 +32,8 @@ Students should also anticipate methods objections literature specific wise. Com
 
 Students should also log anticipated questions categories tally wise. Patterns focus rehearsal efforts candidates.
 
+Students should also practice concessions phrasing templates rehearsed. Formulae responses help graceful tone pressure under.
+
 ## Key ideas
 - Committee objection types methods literatures feasibility scope significance probes questions.
 - Anticipated clarifications challenges methodological probes responses concessions defenses evidences.

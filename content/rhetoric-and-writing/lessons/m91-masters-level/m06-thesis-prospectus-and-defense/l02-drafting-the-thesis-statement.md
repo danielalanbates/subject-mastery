@@ -32,6 +32,8 @@ Students should also read thesis statements aloud rhythm wise. Awkward cadence s
 
 Students should also compress thesis statements one sentence drills. Brevity exposes vagueness mercilessly candidates.
 
+Students should also hedge claims appropriately discipline wise. Overclaiming invites committee resistance predictable.
+
 ## Key ideas
 - Thesis statements arguable contestable claims precision scope formulations assertions.
 - Topic to question to thesis conversions claims arguments topics statements.

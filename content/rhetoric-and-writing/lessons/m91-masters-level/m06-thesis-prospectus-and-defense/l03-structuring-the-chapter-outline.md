@@ -32,6 +32,8 @@ Students should also draft chapter conclusions provisional summaries early. Endi
 
 Students should also workshop outlines mock readers through. Sequence feedback reveals confusion architecture.
 
+Students should also archive outline versions dated progress wise. Evolution documents architectural thinking development.
+
 ## Key ideas
 - Chapter functions sequences dependencies burdens standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

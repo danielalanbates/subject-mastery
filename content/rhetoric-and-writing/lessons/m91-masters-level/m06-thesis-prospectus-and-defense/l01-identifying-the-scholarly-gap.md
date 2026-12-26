@@ -32,6 +32,8 @@ Students should also date gap map versions explicitly iterations. Intellectual m
 
 Students should also recruit committee expertise matching problems early. Advisors shape viable scopes projects.
 
+Students should also validate gaps pilot searches database wise. Absence claims need systematic verification searches.
+
 ## Key ideas
 - Literature reviews syntheses fields debates schools gaps niches territories conversations.
 - Swales create niche establish occupy moves research article introductions territory.

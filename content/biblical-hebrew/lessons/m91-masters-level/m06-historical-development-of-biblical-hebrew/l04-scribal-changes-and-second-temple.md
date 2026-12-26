@@ -50,6 +50,8 @@ Students should also keep error logs of misjudged interventions. Reviewed errors
 
 Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
 
+Students should also share error logs in seminar rotation. Spoken review accelerates collective calibration.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

@@ -1,1424 +1,1660 @@
 {
-  "lessons": {
-    "engineering-basics/m01-foundations-of-engineering/l01-defining-engineering-design-and-analysis": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash",
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 49,
-      "words": 685
-    },
-    "engineering-basics/m01-foundations-of-engineering/l02-engineering-method-in-practice": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 84,
-      "words": 702
-    },
-    "engineering-basics/m01-foundations-of-engineering/l03-identifying-technical-and-economic": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 76,
-      "words": 744
-    },
-    "engineering-basics/m01-foundations-of-engineering/l04-making-rough-engineering-estimates": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 65,
-      "words": 754
-    },
-    "engineering-basics/m01-foundations-of-engineering/l05-communicating-technical-decisions-clearly": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 81,
-      "words": 743
-    },
-    "engineering-basics/m02-units-and-dimensional-analysis/l01-metric-system-and-si-base-units": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 757
-    },
-    "engineering-basics/m02-units-and-dimensional-analysis/l02-derived-units-and-dimensional-consistency": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 785
-    },
-    "engineering-basics/m02-units-and-dimensional-analysis/l03-converting-units-with-precision": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 14,
-      "words": 759
-    },
-    "engineering-basics/m02-units-and-dimensional-analysis/l04-order-of-magnitude-estimation-techniques": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual",
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 867
-    },
-    "engineering-basics/m02-units-and-dimensional-analysis/l05-detecting-errors-through-dimensional": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 74,
-      "words": 868
-    },
-    "engineering-basics/m03-statics-and-force-equilibrium/l01-vectors-and-force-components": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 56,
-      "words": 796
-    },
-    "engineering-basics/m03-statics-and-force-equilibrium/l02-moments-and-rotational-balance": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 62,
-      "words": 802
-    },
-    "engineering-basics/m03-statics-and-force-equilibrium/l03-static-equilibrium-in-two-dimensions": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 70,
-      "words": 933
-    },
-    "engineering-basics/m03-statics-and-force-equilibrium/l04-drawing-effective-free-body-diagrams": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 56,
-      "words": 880
-    },
-    "engineering-basics/m03-statics-and-force-equilibrium/l05-calculating-reaction-forces-in-supports": {
-      "date": "2026-12-10",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 67,
-      "words": 840
-    },
-    "engineering-basics/m04-materials-and-mechanics/l01-stress-and-internal-forces": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 17,
-      "words": 1093
-    },
-    "engineering-basics/m04-materials-and-mechanics/l02-strain-and-material-deformation": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 1032
-    },
-    "engineering-basics/m04-materials-and-mechanics/l03-hookes-law-and-elasticity": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 14,
-      "words": 993
-    },
-    "engineering-basics/m04-materials-and-mechanics/l04-structural-metals-and-structural-steel": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 15,
-      "words": 1032
-    },
-    "engineering-basics/m04-materials-and-mechanics/l05-concrete-wood-and-fiber-composites": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-3-flash-preview"
-      ],
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 35,
-      "words": 820
-    },
-    "engineering-basics/m05-beams-and-structural-systems/l01-types-of-loads-on-structures": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 761
-    },
-    "engineering-basics/m05-beams-and-structural-systems/l02-bending-moments-and-shear-forces": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 9,
-      "words": 983
-    },
-    "engineering-basics/m05-beams-and-structural-systems/l03-cross-sectional-geometry-and-inertia": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 870
-    },
-    "engineering-basics/m05-beams-and-structural-systems/l04-how-trusses-distribute-forces": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.5-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 11,
-      "words": 797
-    },
-    "engineering-basics/m05-beams-and-structural-systems/l05-why-bridges-and-buildings-stand-firm": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.5-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 740
-    },
-    "engineering-basics/m06-fluid-mechanics-foundations/l01-fluid-density-and-static-pressure": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 5,
-      "words": 840
-    },
-    "engineering-basics/m06-fluid-mechanics-foundations/l02-pascals-principle-and-hydraulics": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 9,
-      "words": 828
-    },
-    "engineering-basics/m06-fluid-mechanics-foundations/l03-archimedes-principle-and-buoyancy": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "groq:qwen/qwen3.8-27b",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 15,
-      "words": 751
-    },
-    "engineering-basics/m06-fluid-mechanics-foundations/l04-fluid-flow-and-conservation-of-mass": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 8,
-      "words": 750
-    },
-    "engineering-basics/m06-fluid-mechanics-foundations/l05-pipe-friction-and-basic-pump-concepts": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "tts"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "gemini:gemini-3.1-flash-lite",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 10,
-      "words": 785
-    },
-    "engineering-basics/m07-thermodynamics-and-heat-transfer/l01-energy-work-and-temperature": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 55,
-      "words": 790
-    },
-    "engineering-basics/m07-thermodynamics-and-heat-transfer/l02-first-law-of-thermodynamics": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 48,
-      "words": 882
-    },
-    "engineering-basics/m07-thermodynamics-and-heat-transfer/l03-heat-transfer-by-conduction-and-convection": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 40,
-      "words": 881
-    },
-    "engineering-basics/m07-thermodynamics-and-heat-transfer/l04-thermal-radiation-and-insulation": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 123,
-      "words": 917
-    },
-    "engineering-basics/m07-thermodynamics-and-heat-transfer/l05-thermal-efficiency-and-the-second-law": {
-      "date": "2026-12-11",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 66,
-      "words": 910
-    },
-    "engineering-basics/m08-dynamics-and-motion/l01-kinematics-of-moving-bodies": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 988
-    },
-    "engineering-basics/m08-dynamics-and-motion/l02-newtons-laws-in-dynamic-systems": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1031
-    },
-    "engineering-basics/m08-dynamics-and-motion/l03-work-energy-and-power": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 989
-    },
-    "engineering-basics/m08-dynamics-and-motion/l04-impulse-momentum-and-collisions": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 998
-    },
-    "engineering-basics/m08-dynamics-and-motion/l05-introduction-to-mechanical-vibration": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1045
-    },
-    "engineering-basics/m09-fundamentals-of-electrical-engineering/l01-charge-voltage-and-current": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 987
-    },
-    "engineering-basics/m09-fundamentals-of-electrical-engineering/l02-resistance-and-ohms-law": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1018
-    },
-    "engineering-basics/m09-fundamentals-of-electrical-engineering/l03-direct-current-circuit-basics": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1023
-    },
-    "engineering-basics/m09-fundamentals-of-electrical-engineering/l04-power-dissipation-and-electrical-energy": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1027
-    },
-    "engineering-basics/m09-fundamentals-of-electrical-engineering/l05-alternating-current-and-basic-components": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1051
-    },
-    "engineering-basics/m10-engineering-design-process/l01-defining-functional-requirements": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 952
-    },
-    "engineering-basics/m10-engineering-design-process/l02-conceptual-design-and-solution-generation": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "factual",
-          "tts"
-        ],
-        "date": "2026-12-18",
-        "edits": 7
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1004
-    },
-    "engineering-basics/m10-engineering-design-process/l03-rapid-prototyping-and-physical-models": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 954
-    },
-    "engineering-basics/m10-engineering-design-process/l04-verification-and-system-testing": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 935
-    },
-    "engineering-basics/m10-engineering-design-process/l05-root-cause-and-failure-analysis": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 958
-    },
-    "engineering-basics/m11-safety-reliability-and-risk/l01-designing-with-factors-of-safety": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1019
-    },
-    "engineering-basics/m11-safety-reliability-and-risk/l02-reliability-engineering-and-redundancy": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1061
-    },
-    "engineering-basics/m11-safety-reliability-and-risk/l03-quantitative-risk-assessment-methods": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1062
-    },
-    "engineering-basics/m11-safety-reliability-and-risk/l04-structural-failures-and-lessons-learned": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1035
-    },
-    "engineering-basics/m11-safety-reliability-and-risk/l05-system-safety-and-risk-mitigation": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity",
-          "numeric"
-        ],
-        "date": "2026-12-18",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1057
-    },
-    "engineering-basics/m12-system-engineering-capstone/l01-translating-needs-into-system-architecture": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1022
-    },
-    "engineering-basics/m12-system-engineering-capstone/l02-modeling-system-subcomponents": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1059
-    },
-    "engineering-basics/m12-system-engineering-capstone/l03-trade-off-analysis-and-system-optimization": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-18",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1045
-    },
-    "engineering-basics/m12-system-engineering-capstone/l04-developing-a-comprehensive-test-plan": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1060
-    },
-    "engineering-basics/m12-system-engineering-capstone/l05-evaluating-performance-against-design": {
-      "date": "2026-12-18",
-      "draft": "claude-opus-5-5 (cloud sub-agent)",
-      "expert_review": {
-        "by": "Claude strong-read reviewer + independent verifier, cloud",
-        "categories": [],
-        "date": "2026-12-18",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "independent cloud verifier, 2026-12-18",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "not needed (verifier fixes applied as expert_review edits)",
-      "words": 1052
-    },
-    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l01-method-of-virtual-work": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l02-statically-indeterminate-structures": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l03-influence-lines-for-moving-loads": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 679
-    },
-    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l04-matrix-stiffness-method-fundamentals": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
-    },
-    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l05-buckling-and-column-stability": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
-    },
-    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l01-navier-stokes-equations-overview": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l02-boundary-layer-theory": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
-    },
-    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l03-laminar-and-turbulent-flow-transitions": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 685
-    },
-    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l04-compressible-flow-and-mach-numbers": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 683
-    },
-    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l05-aerodynamic-lift-and-drag-mechanisms": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 716
-    },
-    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l01-advanced-power-generation-cycles": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
-    },
-    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l02-refrigeration-and-heat-pump-cycles": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l03-multiphase-fluid-phase-changes": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l04-transient-conduction-and-numerical-solutions": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l05-exergy-and-second-law-analysis": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
-    },
-    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l01-laplace-transforms-in-system-modeling": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
-    },
-    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l02-block-diagrams-and-signal-flow": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675
-    },
-    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l03-transient-response-and-stability-criteria": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 673
-    },
-    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l04-feedback-control-and-pid-tuning": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 670
-    },
-    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l05-frequency-response-and-bode-plots": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l01-single-degree-freedom-free-vibrations": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 691
-    },
-    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l02-harmonically-excited-system-vibrations": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 709
-    },
-    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l03-multi-degree-freedom-system-modes": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
-    },
-    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l04-vibration-isolation-and-damping-control": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 703
-    },
-    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l05-gyroscopic-effects-and-rotating-machinery": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 696
-    },
-    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l01-time-value-of-money-and-cash-flows": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
-    },
-    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l02-capital-budgeting-and-project-evaluation": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 674
-    },
-    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l03-cost-estimation-and-life-cycle-analysis": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 688
-    },
-    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l04-deterministic-optimization-and-linear": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
-    },
-    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l05-decision-analysis-under-uncertainty": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [],
-      "level": "advanced",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 673
-    }
+ "lessons": {
+  "engineering-basics/m01-foundations-of-engineering/l01-defining-engineering-design-and-analysis": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash",
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 49,
+   "words": 685
   },
-  "outline": {
-    "date": "2026-12-10",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.5-flash",
-    "raw": "outline-raw-engineering-basics-20261210-075431.json"
+  "engineering-basics/m01-foundations-of-engineering/l02-engineering-method-in-practice": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 84,
+   "words": 702
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-2.5-flash"
+  "engineering-basics/m01-foundations-of-engineering/l03-identifying-technical-and-economic": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 76,
+   "words": 744
   },
-  "outline_masters": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-2.5-flash"
+  "engineering-basics/m01-foundations-of-engineering/l04-making-rough-engineering-estimates": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 65,
+   "words": 754
+  },
+  "engineering-basics/m01-foundations-of-engineering/l05-communicating-technical-decisions-clearly": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 81,
+   "words": 743
+  },
+  "engineering-basics/m02-units-and-dimensional-analysis/l01-metric-system-and-si-base-units": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 757
+  },
+  "engineering-basics/m02-units-and-dimensional-analysis/l02-derived-units-and-dimensional-consistency": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 785
+  },
+  "engineering-basics/m02-units-and-dimensional-analysis/l03-converting-units-with-precision": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 14,
+   "words": 759
+  },
+  "engineering-basics/m02-units-and-dimensional-analysis/l04-order-of-magnitude-estimation-techniques": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual",
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 867
+  },
+  "engineering-basics/m02-units-and-dimensional-analysis/l05-detecting-errors-through-dimensional": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 74,
+   "words": 868
+  },
+  "engineering-basics/m03-statics-and-force-equilibrium/l01-vectors-and-force-components": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 56,
+   "words": 796
+  },
+  "engineering-basics/m03-statics-and-force-equilibrium/l02-moments-and-rotational-balance": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 62,
+   "words": 802
+  },
+  "engineering-basics/m03-statics-and-force-equilibrium/l03-static-equilibrium-in-two-dimensions": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 70,
+   "words": 933
+  },
+  "engineering-basics/m03-statics-and-force-equilibrium/l04-drawing-effective-free-body-diagrams": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 56,
+   "words": 880
+  },
+  "engineering-basics/m03-statics-and-force-equilibrium/l05-calculating-reaction-forces-in-supports": {
+   "date": "2026-12-10",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 67,
+   "words": 840
+  },
+  "engineering-basics/m04-materials-and-mechanics/l01-stress-and-internal-forces": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 17,
+   "words": 1093
+  },
+  "engineering-basics/m04-materials-and-mechanics/l02-strain-and-material-deformation": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 1032
+  },
+  "engineering-basics/m04-materials-and-mechanics/l03-hookes-law-and-elasticity": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 14,
+   "words": 993
+  },
+  "engineering-basics/m04-materials-and-mechanics/l04-structural-metals-and-structural-steel": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 15,
+   "words": 1032
+  },
+  "engineering-basics/m04-materials-and-mechanics/l05-concrete-wood-and-fiber-composites": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-3-flash-preview"
+   ],
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 35,
+   "words": 820
+  },
+  "engineering-basics/m05-beams-and-structural-systems/l01-types-of-loads-on-structures": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 761
+  },
+  "engineering-basics/m05-beams-and-structural-systems/l02-bending-moments-and-shear-forces": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 9,
+   "words": 983
+  },
+  "engineering-basics/m05-beams-and-structural-systems/l03-cross-sectional-geometry-and-inertia": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 870
+  },
+  "engineering-basics/m05-beams-and-structural-systems/l04-how-trusses-distribute-forces": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.5-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 11,
+   "words": 797
+  },
+  "engineering-basics/m05-beams-and-structural-systems/l05-why-bridges-and-buildings-stand-firm": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.5-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 740
+  },
+  "engineering-basics/m06-fluid-mechanics-foundations/l01-fluid-density-and-static-pressure": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 5,
+   "words": 840
+  },
+  "engineering-basics/m06-fluid-mechanics-foundations/l02-pascals-principle-and-hydraulics": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 9,
+   "words": 828
+  },
+  "engineering-basics/m06-fluid-mechanics-foundations/l03-archimedes-principle-and-buoyancy": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "groq:qwen/qwen3.8-27b",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 15,
+   "words": 751
+  },
+  "engineering-basics/m06-fluid-mechanics-foundations/l04-fluid-flow-and-conservation-of-mass": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 8,
+   "words": 750
+  },
+  "engineering-basics/m06-fluid-mechanics-foundations/l05-pipe-friction-and-basic-pump-concepts": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "tts"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "gemini:gemini-3.1-flash-lite",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 10,
+   "words": 785
+  },
+  "engineering-basics/m07-thermodynamics-and-heat-transfer/l01-energy-work-and-temperature": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 55,
+   "words": 790
+  },
+  "engineering-basics/m07-thermodynamics-and-heat-transfer/l02-first-law-of-thermodynamics": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 48,
+   "words": 882
+  },
+  "engineering-basics/m07-thermodynamics-and-heat-transfer/l03-heat-transfer-by-conduction-and-convection": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 40,
+   "words": 881
+  },
+  "engineering-basics/m07-thermodynamics-and-heat-transfer/l04-thermal-radiation-and-insulation": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 123,
+   "words": 917
+  },
+  "engineering-basics/m07-thermodynamics-and-heat-transfer/l05-thermal-efficiency-and-the-second-law": {
+   "date": "2026-12-11",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 66,
+   "words": 910
+  },
+  "engineering-basics/m08-dynamics-and-motion/l01-kinematics-of-moving-bodies": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 988
+  },
+  "engineering-basics/m08-dynamics-and-motion/l02-newtons-laws-in-dynamic-systems": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1031
+  },
+  "engineering-basics/m08-dynamics-and-motion/l03-work-energy-and-power": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 989
+  },
+  "engineering-basics/m08-dynamics-and-motion/l04-impulse-momentum-and-collisions": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 998
+  },
+  "engineering-basics/m08-dynamics-and-motion/l05-introduction-to-mechanical-vibration": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1045
+  },
+  "engineering-basics/m09-fundamentals-of-electrical-engineering/l01-charge-voltage-and-current": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 987
+  },
+  "engineering-basics/m09-fundamentals-of-electrical-engineering/l02-resistance-and-ohms-law": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1018
+  },
+  "engineering-basics/m09-fundamentals-of-electrical-engineering/l03-direct-current-circuit-basics": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1023
+  },
+  "engineering-basics/m09-fundamentals-of-electrical-engineering/l04-power-dissipation-and-electrical-energy": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1027
+  },
+  "engineering-basics/m09-fundamentals-of-electrical-engineering/l05-alternating-current-and-basic-components": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1051
+  },
+  "engineering-basics/m10-engineering-design-process/l01-defining-functional-requirements": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 952
+  },
+  "engineering-basics/m10-engineering-design-process/l02-conceptual-design-and-solution-generation": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "factual",
+     "tts"
+    ],
+    "date": "2026-12-18",
+    "edits": 7
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1004
+  },
+  "engineering-basics/m10-engineering-design-process/l03-rapid-prototyping-and-physical-models": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 954
+  },
+  "engineering-basics/m10-engineering-design-process/l04-verification-and-system-testing": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 935
+  },
+  "engineering-basics/m10-engineering-design-process/l05-root-cause-and-failure-analysis": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 958
+  },
+  "engineering-basics/m11-safety-reliability-and-risk/l01-designing-with-factors-of-safety": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1019
+  },
+  "engineering-basics/m11-safety-reliability-and-risk/l02-reliability-engineering-and-redundancy": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1061
+  },
+  "engineering-basics/m11-safety-reliability-and-risk/l03-quantitative-risk-assessment-methods": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1062
+  },
+  "engineering-basics/m11-safety-reliability-and-risk/l04-structural-failures-and-lessons-learned": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1035
+  },
+  "engineering-basics/m11-safety-reliability-and-risk/l05-system-safety-and-risk-mitigation": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity",
+     "numeric"
+    ],
+    "date": "2026-12-18",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1057
+  },
+  "engineering-basics/m12-system-engineering-capstone/l01-translating-needs-into-system-architecture": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1022
+  },
+  "engineering-basics/m12-system-engineering-capstone/l02-modeling-system-subcomponents": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1059
+  },
+  "engineering-basics/m12-system-engineering-capstone/l03-trade-off-analysis-and-system-optimization": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-18",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1045
+  },
+  "engineering-basics/m12-system-engineering-capstone/l04-developing-a-comprehensive-test-plan": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1060
+  },
+  "engineering-basics/m12-system-engineering-capstone/l05-evaluating-performance-against-design": {
+   "date": "2026-12-18",
+   "draft": "claude-opus-5-5 (cloud sub-agent)",
+   "expert_review": {
+    "by": "Claude strong-read reviewer + independent verifier, cloud",
+    "categories": [],
+    "date": "2026-12-18",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "independent cloud verifier, 2026-12-18",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "not needed (verifier fixes applied as expert_review edits)",
+   "words": 1052
+  },
+  "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l01-method-of-virtual-work": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l02-statically-indeterminate-structures": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l03-influence-lines-for-moving-loads": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 2,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 679
+  },
+  "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l04-matrix-stiffness-method-fundamentals": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 675
+  },
+  "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l05-buckling-and-column-stability": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l01-navier-stokes-equations-overview": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l02-boundary-layer-theory": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l03-laminar-and-turbulent-flow-transitions": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 685
+  },
+  "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l04-compressible-flow-and-mach-numbers": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 683
+  },
+  "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l05-aerodynamic-lift-and-drag-mechanisms": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 716
+  },
+  "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l01-advanced-power-generation-cycles": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l02-refrigeration-and-heat-pump-cycles": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l03-multiphase-fluid-phase-changes": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l04-transient-conduction-and-numerical-solutions": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l05-exergy-and-second-law-analysis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "engineering-basics/m81-upper-division/m04-control-systems-engineering/l01-laplace-transforms-in-system-modeling": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "engineering-basics/m81-upper-division/m04-control-systems-engineering/l02-block-diagrams-and-signal-flow": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 675
+  },
+  "engineering-basics/m81-upper-division/m04-control-systems-engineering/l03-transient-response-and-stability-criteria": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
+  },
+  "engineering-basics/m81-upper-division/m04-control-systems-engineering/l04-feedback-control-and-pid-tuning": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "engineering-basics/m81-upper-division/m04-control-systems-engineering/l05-frequency-response-and-bode-plots": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l01-single-degree-freedom-free-vibrations": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 691
+  },
+  "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l02-harmonically-excited-system-vibrations": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 709
+  },
+  "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l03-multi-degree-freedom-system-modes": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 672
+  },
+  "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l04-vibration-isolation-and-damping-control": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 703
+  },
+  "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l05-gyroscopic-effects-and-rotating-machinery": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 696
+  },
+  "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l01-time-value-of-money-and-cash-flows": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l02-capital-budgeting-and-project-evaluation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l03-cost-estimation-and-life-cycle-analysis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 688
+  },
+  "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l04-deterministic-optimization-and-linear": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [
+    "independent verification: corrected defect(s) found on skeptical re-read"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l05-decision-analysis-under-uncertainty": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
   }
+ },
+ "outline": {
+  "date": "2026-12-10",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.5-flash",
+  "raw": "outline-raw-engineering-basics-20261210-075431.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-2.5-flash"
+ },
+ "outline_masters": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-2.5-flash"
+ }
 }

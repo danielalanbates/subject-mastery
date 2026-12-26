@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade seed reporting completeness in peer briefings. Graded completeness prevents single run claims in stochastic searches.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving reporting honesty.
+
 ## Key ideas
 - Metaheuristic global search optimization rugged landscapes gradients without genetic annealing simulated swarm particle algorithms stochastic exploring.
 - Simulated annealing temperature acceptance minima local escaping probabilistically cooling schedules varying test function rugged annealing practice dynamics acceptance revealing.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade distribution justification in peer analyses. Graded justification prevents safety factor folklore in reliability claims.
 
+Students should also archive graded analyses with dated revisions. Versioned grades show improving justification honesty.
+
 ## Key ideas
 - Probabilistic methods structural reliability uncertain loads strengths quantifying limit state functions failure surfaces variable random space defining.
 - Reliability index beta standardized distance failure surface measuring probabilistically problems bar simple computing indices margins safety grounding probabilistically.

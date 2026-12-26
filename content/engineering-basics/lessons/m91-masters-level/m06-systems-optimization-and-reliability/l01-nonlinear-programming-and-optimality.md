@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade scaling treatment in peer formulations. Graded treatment prevents solver convergence failures in production designs.
 
+Students should also archive graded formulations with dated revisions. Versioned grades show improving scaling honesty.
+
 ## Key ideas
 - Nonlinear programming conditions optimality Kuhn Tucker Karush characterizing constraints inequality equality under qualifications constraint theory.
 - Convex optimization foundations feasible convex sets global minima guaranteeing local conditions sufficient problems design sample testing convexity.

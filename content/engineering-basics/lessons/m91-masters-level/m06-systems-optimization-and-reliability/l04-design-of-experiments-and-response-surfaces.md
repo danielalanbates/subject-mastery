@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade aliasing awareness in peer campaign plans. Graded awareness prevents confounded effects in simulation studies.
 
+Students should also archive graded plans with dated revisions. Versioned grades show improving aliasing honesty.
+
 ## Key ideas
 - Design experiments factor spaces simulations efficiently planning response surfaces surrogate models fitting runs planned predictions responses.
 - Factorial designs two level main effects interactions estimating fractional matrices constructing manually aliasing risks teaching small cases.

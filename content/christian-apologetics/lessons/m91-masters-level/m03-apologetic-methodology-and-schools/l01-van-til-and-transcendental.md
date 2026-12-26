@@ -40,6 +40,8 @@ Students should also grade circularity exposure in peer arguments. Graded exposu
 
 Students should also archive graded arguments with dated revisions. Versioned grades show improving dialectical honesty.
 
+Students should also share graded arguments in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Van Til presuppositionalism incompatible presuppositions God knowledge transcendental method must presuppose question.
 - Revelation axiom starting point neutral ground refusal principled argument system internal structure.

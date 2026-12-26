@@ -40,6 +40,8 @@ Students should also grade probability honesty in peer cases. Graded honesty pre
 
 Students should also archive graded cases with dated revisions. Versioned grades show improving probability honesty.
 
+Students should also share graded cases in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Edinburgh evidentialism cumulative case probabilities converging lines shared evidence historical logical accumulation.
 - Scottish common sense Reid perceptual judgments starting data realism apologetic foundations reasoning.

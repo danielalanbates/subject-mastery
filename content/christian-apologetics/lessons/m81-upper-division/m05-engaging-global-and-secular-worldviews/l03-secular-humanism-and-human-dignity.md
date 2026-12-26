@@ -22,6 +22,9 @@ Students should evaluate species dignity arguments memberships human kinds equal
 Students should compare Kantian humanist Christian dignity equal worth grounds capacities imago relations. Dignity genealogies philosophers theologians secular religious agreements tensions. Secular humanism advanced level is dignity genealogy comparisons. Worths affirmed widely. Grounds disputed traditions.
 
 
+Students should present dignity foundations debates seminars secular theistic grounds marginal cases. Dignity presentations capacities kinds relations equal worths. Secular humanism advanced level is dignity foundations presentations. Grounds argued. Cases test theories.
+
+
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.
 - Naturalistic dignity capacities autonomy vulnerabilities capabilities marginal cases equal worth persons grounds.

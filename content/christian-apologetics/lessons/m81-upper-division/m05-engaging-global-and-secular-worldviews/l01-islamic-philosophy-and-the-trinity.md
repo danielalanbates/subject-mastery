@@ -24,6 +24,9 @@ Students should exegete Qur'an Jesus crucifixion verses surah Nisa interpretatio
 Students should compare tawhid Trinity unity arguments Muslim Christian theologians dialogues respectfully steelmanned. Comparative monotheisms persons natures accusations replies. Islamic philosophy advanced level is comparative tawhid Trinity dialogues. Unity affirmed both. Persons understood differently traditions.
 
 
+Students should present tawhid objections Trinity Christians steelmanned responses seminars dialogues interfaith. Interfaith presentations persons natures accusations respectfully modeled. Islamic philosophy Trinity advanced level is interfaith Trinity dialogues practice. Objections heard fairly. Replies distinguish carefully.
+
+
 ## Key ideas
 - Tawhid Islamic absolute unity God shirk association sins Trinity persons number gods objections.
 - Qur'anic Jesus Isa prophet Messiah spirit word virgin birth crucifixion denials mainstream interpretations teach.

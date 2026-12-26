@@ -30,6 +30,12 @@ Students should also keep a fundamentalisms log for this module. Entries should 
 
 Students should then re-read Marty project passage in seminar. Slow reading exposes comparative criteria summaries flatten. Discussion debates criteria adequacy directly. Primary comparative work corrects headline usage here.
 
+Students should also log movement features from assigned readings. Logged features become seminar matrix material.
+
+Students should also present fundamentalisms briefings in seminar rotation. Spoken strategy defense sharpens engagement claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving comparison judgment.
+
 ## Key ideas
 - Globalized fundamentalisms secular modernity reaction scripturalist movements traditions across media networks transnational transmission.
 - Marty Appleby project family resemblance criteria global movements comparative mapping summary criteria fair statement first.

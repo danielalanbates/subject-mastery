@@ -30,6 +30,12 @@ Students should also keep a milieus log for this module. Entries should record p
 
 Students should then re-read one New Age primary text in seminar. Slow reading exposes insider logic summaries mock. Discussion debates logic respectfully directly. Primary voices correct seminar caricatures here.
 
+Students should also log milieu practices from assigned readings. Logged practices become seminar grading material.
+
+Students should also present milieus briefings in seminar rotation. Spoken priority defense sharpens pastoral claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving pastoral judgment.
+
 ## Key ideas
 - New Age milieus healing astrology meditation eclectic spirituality institutions outside holistic health markets body mind spirit.
 - Workshop retreat online influencer networks nodes authority flows mapping post institutional religion shapes revelation.

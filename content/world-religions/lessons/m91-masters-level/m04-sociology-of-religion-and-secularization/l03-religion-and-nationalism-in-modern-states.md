@@ -30,6 +30,12 @@ Students should also keep a church state log for this module. Entries should rec
 
 Students should then re-read Bellah passage in seminar. Slow reading exposes civil religion claims summaries flatten. Discussion debates prophetic adequacy directly. Primary civil religion corrects patriotic reflexes here.
 
+Students should also log church state bargains from assigned readings. Logged bargains become seminar comparison material.
+
+Students should also present nationalism briefings in seminar rotation. Spoken distance defense sharpens prophetic claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving distance judgment.
+
 ## Key ideas
 - Religion nationalism modern states sacralize territory history peoplehood legitimacy instrumentalize faith states church bargains.
 - Bellah civil religion American civic rituals national creeds sacralizing prophetic critique assessment devotion idolatry distinction.

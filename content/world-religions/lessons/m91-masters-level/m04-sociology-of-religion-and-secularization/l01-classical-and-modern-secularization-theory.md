@@ -30,6 +30,12 @@ Students should also keep a secularization indicators log for this module. Entri
 
 Students should then re-read Berger passage in seminar. Slow reading exposes early certainty later revisions softened. Discussion debates certainty sources directly. Primary theory corrects textbook simplifications here.
 
+Students should also log indicators from assigned readings. Logged indicators become seminar dashboard material.
+
+Students should also present theory briefings in seminar rotation. Spoken regional defense sharpens prediction claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving theory judgment.
+
 ## Key ideas
 - Secularization theory modernization authority transfer secular institutions classical decline prediction modern transformation revision.
 - Comte Marx positivist stages opium class power religion fate mechanisms theorists distinguished fair summary.

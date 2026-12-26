@@ -30,6 +30,12 @@ Students should also keep a religious economies log for this module. Entries sho
 
 Students should then re-read Iannaccone passage in seminar. Slow reading exposes strictness logic summaries flatten. Discussion debates logic adequacy directly. Primary sociology corrects popular strictness slogans here.
 
+Students should also log model predictions from assigned readings. Logged predictions become seminar evidence material.
+
+Students should also present economies briefings in seminar rotation. Spoken metaphor defense sharpens translation claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving modeling judgment.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

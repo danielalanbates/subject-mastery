@@ -1,0 +1,24 @@
+# Pantheism and the Problem of Distinction
+
+Pantheism problem distinction God everything Spinoza Deus sive Natura substance attributes modes one substance infinite distinctions finite modes. Pantheist arguments nature sacred unity all mystical participations God world identities creator creature distinctions collapse monisms. Students must learn pantheism panentheism distinctions Spinoza substance modes immanence transcendence theologies. Pantheism advanced level is monistic God world metaphysics distinctions problems. Everything God. Distinctions modes only.
+
+Spinoza substance metaphysics students reconstruct. One substance God Natura infinite attributes thought extension finite modes bodies minds necessitarian determinisms. Students should diagram Spinoza Ethics definitions substance attributes modes affects conatus. Pantheism distinction advanced level is Spinozist monism necessitarian systems. Substance self caused. Modes modalize attributes infinitely.
+
+Panentheism distinctions students compare world in God all things God exceeds world transcendencies immanences participations. Panentheist models Clayton Hartshorne Whitehead process God world dipolar risks. Students should distinguish pantheist identity panentheist inclusion personhood relations. Problem distinction advanced level is panentheist inclusion metaphysics theologies. Worlds in God include. Gods exceed worlds panentheistically.
+
+Mystical monism experiences students examine unity advaita nondual awarenesses ocean drops self Brahman atman identities. Mystical participations unity experiences all distinctions illusory maya appearances monisms. Students should test experiential unity metaphysical identity inferences Advaita Vedanta next world religions topics. Pantheism advanced level is nondual mystical metaphysics claims. Drops ocean selves. Distinctions maya appearances.
+
+For practice diagram Spinoza substance modes panentheist inclusions mystical monisms creator distinctions evaluations. Pantheism and the Problem of Distinction at advanced level is God world identity inclusion transcendence metaphysics. Students distinguishing monisms theisms argue distinction problems precisely. God all nature pantheistically. World in God panentheistically.
+
+Process theology panentheism students examine Whitehead Hartshorne dipolar God primordial consequent natures worlds becoming. Process God affected worlds relations creativity categories panentheist inclusions. Students should diagram process metaphysics God world risks advances. Pantheism distinction advanced level is process panentheism theologies. Gods become worlds. Worlds become God process mutually.
+
+
+Advaita maya distinctions students analyze world appearances Brahman reality ignorance superimpositions liberation knowledge. Maya illusion names forms Brahman sole reality atman identity liberations. Students should compare Advaita Spinoza distinctions monisms theologies. Pantheism distinction advanced level is Advaita maya monisms. Worlds appear Brahman. Ignorance superimposes names forms.
+
+
+## Key ideas
+- Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.
+- Pantheist identity God everything creator creature distinctions collapse monistic nature sacred unity claims.
+- Panentheist inclusion world in God God exceeds world transcendence immanence participations distinguish.
+- Finite modes bodies minds affects conatus Spinoza definitions Ethics substance modalize infinitely.
+- Advaita nondual mysticisms maya appearances atman Brahman identities monistic experiences metaphysics infer.

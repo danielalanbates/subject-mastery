@@ -1,0 +1,24 @@
+# Buddhist Metaphysics and the Soul
+
+Buddhist metaphysics soul anatta no self anatman aggregates skandhas impermanence anicca dependent origination pratitya samutpada emptiness sunyata. Anatta doctrine no permanent self soul aggregates form feelings perceptions formations consciousness emptiness persons continua streams. Students must learn Buddhist metaphysics no self emptiness interdependence suffering cessation nirvana paths meditations. Buddhist metaphysics soul advanced level is anatta emptiness dependent origination soteriologies. Selves empty. Aggregates stream impermanently.
+
+Anatta arguments students formalize. Five aggregates examination permanent controller unfindable self soul substantial identities denied anicca dukkha anatta marks existence. Students should compare Pudgalavadins person pudgala affirmations in some Abhidharma schools, Mahayana emptiness developments. Soul Buddhist metaphysics advanced level is no self aggregate analyses. Controllers absent aggregates. Persons conventionally designated streams.
+
+Dependent origination interdependence students study twelve nidanas ignorance formations consciousness name form six senses contact feeling craving clinging becoming birth aging death. Pratitya samutpada conditionality no self first causes emptiness Nagarjuna Madhyamaka sunyata interdependence nature. Students should diagram twelve links emptiness interpretations. Buddhist metaphysics soul advanced level is origination emptiness Nagarjuna philosophies. Links condition ignorance. Emptiness empties own view.
+
+Rebirth without transmigrating souls: students examine karma continuities flames lamps analogies persons streams causal series. Rebirth without soul carriers consciousness series karmic seeds dispositions Buddhists explain. Students should test person continuity resurrection soul comparisons stream models. Buddhist metaphysics soul advanced level is rebirth continuity without substances. Flames light lamps. Series continue causally.
+
+For practice diagram aggregates twelve nidanas emptiness rebirth stream models soul comparisons. Buddhist Metaphysics and the Soul at advanced level is anatta dependent origination emptiness rebirth metaphysics. Students steelmanning no self arguments engage Buddhist persons worldviews respectfully. Aggregates impermanent streams. Emptiness interdependence all dharmas.
+
+Nagarjuna emptiness arguments students formalize tetralemma neither exists nonexists both neither form emptiness views. Emptiness own nature emptied Madhyamaka dialectics provisional ultimate truths. Students should read Mulamadhyamakakarika twenty seven verses world views paradoxes. Buddhist metaphysics soul advanced level is Nagarjuna dialectical emptiness. Views emptied emptiness. Truths two levels conventional ultimate.
+
+
+Yogacara consciousness only students glimpse Vijanavada mind only stores alaya seeds appearances idealisms Buddhist. Alaya vijnana storehouse consciousness seeds karmas transformation basis idealist metaphysics. Students should compare Yogacara emptiness Madhyamaka Buddhist metaphysics schools. Soul Buddhist metaphysics advanced level is Yogacara consciousness theories. Minds only appearances. Seeds store karmas.
+
+
+## Key ideas
+- Anatta no self doctrine aggregates skandhas impermanence suffering marks existence Buddhist metaphysics deny.
+- Five aggregates form feeling perception formations consciousness self controller search unfindable arguments conclude.
+- Dependent origination twelve nidanas ignorance craving clinging becoming birth conditional chains interdependence.
+- Nagarjuna emptiness sunyata interdependence lack intrinsic nature own emptiness views philosophical developments.
+- Rebirth streams karma seeds consciousness continuities lamps flames soul transmigration without explain.

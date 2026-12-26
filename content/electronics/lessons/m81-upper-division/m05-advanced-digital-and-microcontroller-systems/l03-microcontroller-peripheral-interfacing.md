@@ -20,7 +20,7 @@ Students should also configure interrupt priorities and nesting for competing pe
 
 
 Students should also calibrate an ADC channel against a precision reference in the laboratory session. They sweep input voltages and fit offset and gain errors. Correction coefficients then live in firmware calibration tables. Students should verify residual error after correction across temperature. Uncalibrated converters waste resolution on systematic errors. Calibration converts datasheet accuracy into system accuracy.
- Uncalibrated converters waste resolution on systematic errors that firmware calibration tables can remove.
+ Uncalibrated converters waste resolution on systematic errors that firmware calibration tables can remove. Calibration tables convert datasheet converter accuracy into usable system accuracy.
 
 ## Key ideas
 - GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.

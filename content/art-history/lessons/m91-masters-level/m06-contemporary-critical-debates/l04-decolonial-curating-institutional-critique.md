@@ -30,6 +30,8 @@ Students should also track staff demographics and pay equity. Workforce data exp
 
 Students should also review board minutes for mission drift evidence. Governance archives reveal decision patterns over time. Institutional history belongs critique.
 
+Students should also publish restitution timelines publicly updated. Slow progress needs visible accountability mechanisms. Delay without communication erodes trust.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

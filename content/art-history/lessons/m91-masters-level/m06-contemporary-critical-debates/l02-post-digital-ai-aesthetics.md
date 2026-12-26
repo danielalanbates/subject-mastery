@@ -30,6 +30,8 @@ Students should also negotiate dataset licenses for student projects. Educationa
 
 Students should also study model cards and dataset documentation. Transparency artifacts reveal intended uses and limits. Documentation literacy is AI criticism now.
 
+Students should also compare outputs across model generations. Technical change alters aesthetics and biases measurably. Version histories matter critical analysis.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

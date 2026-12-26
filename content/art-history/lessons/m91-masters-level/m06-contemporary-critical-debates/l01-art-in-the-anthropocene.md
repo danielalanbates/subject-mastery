@@ -30,6 +30,8 @@ Students should also map extraction sites photographically over seasons. Longitu
 
 Students should also invite Indigenous climate knowledge holders centrally. Traditional ecological knowledge predates geological debates valuably. Authority should be shared and credited.
 
+Students should also exhibit adaptation projects alongside damage records. Repair and resilience complete climate narratives balancedly. Hope requires evidence practices too.
+
 ## Key ideas
 - Anthropocene geological debates golden spikes plastics stratigraphies epoch markers.
 - Mining sacrifice zones oil pipelines refineries extraction landscapes infrastructures photography.

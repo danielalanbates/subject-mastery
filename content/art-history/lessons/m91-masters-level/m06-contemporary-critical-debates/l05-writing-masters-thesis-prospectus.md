@@ -30,6 +30,8 @@ Students should also align chapter drafts with timeline milestones. Writing back
 
 Students should also prepare prospectus summaries for public readers. Plain language tests conceptual clarity brutally. Accessibility strengthens academic proposals.
 
+Students should also rehearsal defend prospectus questions mock wise. Oral preparation reveals argument weaknesses early. Practice improves committee performance.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

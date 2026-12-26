@@ -28,7 +28,8 @@ Students should also consider disagreement about disagreement itself. Meta disag
 
 Students should also apply peer disagreement to politics and religion. Partisanship distorts peer identification badly. Independent credentials are contested. Humility norms deserve procedural support.
 
-Students should also distinguish disagreement from mere difference. Different tastes need not trigger conciliation. Peerhood requires evidential parity claims always assessed very carefully indeed today.
+Students should also distinguish disagreement from mere difference. Different tastes need not trigger conciliation. Peerhood requires evidential parity claims always assessed very carefully Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Epistemic peers symmetric evidence conciliation Kelly Elga steadfastness split credences.

@@ -30,7 +30,8 @@ Students should also revisit foundational texts after secondary debates. Primari
 
 Students should also annotate margins with dialectical roles. Tagging claims as objections or replies speeds synthesis.
 
-Students should also archive search strings and dates. Reproducible searches support systematic reviews later very well indeed.
+Students should also archive search strings and dates. Reproducible searches support systematic reviews later very well Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - PhilPapers SEP handbooks databases catalogs archives fields searching bibliographies navigation.

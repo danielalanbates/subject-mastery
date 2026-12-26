@@ -16,6 +16,9 @@ Avicenna emanation necessary existences intelligences celestial souls philosophe
 Students should diagram cosmogony models ex nihilo demiurgic emanations manifestations creator distinctions debates seminars. Diagrams beginnings eternities processions theophanies contingencies necessities goodness. Creation emanation advanced level is cosmogony diagramming practice seminars. Origins mapped models. Distinctions argued creator creature.
 
 
+Students should write cosmogony evaluation essays ex nihilo Plotinian Avicennan Sufi creation models. Essays beginnings eternities contingencies goodness manifestations creator distinctions. Creation emanation advanced level is comparative cosmogony essays writing. Models steelmanned traditions. Arguments contingencies necessities weighed.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

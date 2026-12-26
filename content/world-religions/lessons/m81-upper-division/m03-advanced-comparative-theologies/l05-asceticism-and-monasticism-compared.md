@@ -16,6 +16,9 @@ Islamic zuhd Sufi asceticism students examine worldly renunciations heart purifi
 Students should chart ascetic systems solitudes communalities rules motivations liberations traditions seminars. Charts hermits cenobites sanghas sannyasis Sufis renunciations aims sanctions communal solitaries. Asceticism monasticism compared advanced level is ascetic charting practice seminars. Disciplines mapped traditions. Motivations distinguished liberations salvations.
 
 
+Students should write asceticism comparison essays desert vinaya sannyasa zuhd motivations rules liberations. Essays solitudes communalities renunciations aims world views salvations. Asceticism monasticism compared advanced level is comparative ascetic essays writing. Disciplines charted traditions. Aims distinguished religions.
+
+
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.
 - Buddhist vinaya sangha mendicancy celibacy precepts homeless renunciations nirvana paths communal discipline.

@@ -16,6 +16,9 @@ Kashmir Shaivism nondualism students glimpse Shiva consciousness recognition pra
 Students should diagram monistic systems Brahman substance Tao Shiva identities appearances modes recognitions forms. Diagrams monisms distinctions dissolutions problems arguments traditions. Monistic metaphysics advanced level is monism diagramming practice seminars. Unities mapped systems. Appearances explained epistemically metaphysically.
 
 
+Students should write monism evaluation essays Advaita Spinoza Tao Shaivism identities appearances problems. Essays unity realities distinctions dissolutions knowledge liberations necessities. Monistic metaphysics advanced level is comparative monism essays writing. Unities steelmanned diversely. Distinctions defended theistically dualistically arguments.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

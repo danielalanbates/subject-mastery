@@ -16,6 +16,9 @@ Buddhist revelation awakenings students examine Buddha enlightenment discoveries
 Students should chart revelation models personal authorless awakened scriptures memories tests traditions seminars. Charts prophets wahy sruti buddhas mediations inspirations preservations communities. Prophecy revelation advanced level is revelation model charting practice. Mediations distinguished traditions. Authentications tests compared scriptures.
 
 
+Students should write revelation model essays prophets wahy sruti buddhas mediations truths authentications. Essays personal authorless awakened revelations preservations tests communities scriptures. Prophecy revelation advanced level is comparative revelation essays writing. Models distinguished traditions. Authentications criteria compared scriptures histories.
+
+
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
 - Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.

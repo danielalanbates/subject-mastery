@@ -17,7 +17,7 @@ Students should also study coarse-grained models abstracting chemical detail for
 Students should also examine enhanced sampling convergence through round-trip diagnostics during advanced simulation study. Replica exchange acceptance rates indicate temperature ladder adequacy for barrier crossing. Metadynamics bias deposition rates balance exploration against reconstruction accuracy tradeoffs. Students should report sampling inefficiencies honestly alongside free energy profiles. Unconverged enhanced sampling produces precise-looking artifacts dangerously.
 
 Students should also validate force fields against experimental observables beyond fitted properties during simulation benchmarking exercises. NMR order parameters and scattering profiles test simulated ensembles independently. Students should compare multiple force fields on identical systems before physical conclusions. Force field dependence of conclusions deserves explicit sensitivity reporting routinely. Ensemble reweighting against experimental data improves agreement cautiously.
-
+ Experimental data reweighting improves simulated ensemble agreement cautiously when applied transparently.
 
 ## Key ideas
 - Force fields decompose energies into bonded harmonics, torsions, Lennard-Jones, and electrostatic terms parameterized empirically.

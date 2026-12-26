@@ -17,7 +17,7 @@ Students should also study orbital localization and energy decomposition analyse
 Students should also examine anharmonic vibrational corrections beyond harmonic frequency approximations during thermochemistry study. Anharmonicity shifts fundamental frequencies and overtone positions measurably. Vibrational perturbation theory computes anharmonic constants efficiently for medium molecules. Students should include anharmonic corrections in precision thermochemistry protocols. Harmonic approximations limit accuracy at benchmark levels despite electronic excellence.
 
 Students should also study explicitly correlated F12 methods accelerating basis convergence during methodological reading. Geminal corrections capture electron cusps reducing cardinal number requirements substantially. F12 treatments approach complete-basis correlation energies with double-zeta quality bases efficiently. Students should consider F12 options when basis extrapolation dominates computational budgets. Explicit correlation reshapes practical coupled cluster economics meaningfully.
-
+ Computational budgets are reshaped meaningfully by explicit correlation economics in coupled cluster practice.
 
 ## Key ideas
 - Hartree-Fock self-consistent determinants neglect electron correlation systematically through single-configuration variational optimization.

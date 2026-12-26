@@ -17,7 +17,7 @@ Students should also study uncertainty quantification in machine learned potenti
 Students should also examine physics-informed architectures embedding conservation laws and asymptotic behaviors during model development study. Energy conservation through force-as-gradient constructions guarantees dynamical stability. Long-range electrostatics incorporated explicitly corrects locality truncations in charged systems. Students should test physical constraints satisfaction as architecture validation criteria. Physics priors improve data efficiency measurably in reported benchmarks.
 
 Students should also transfer machine learning potentials across compositions through fine-tuning pretrained models during adaptation exercises. Foundation potentials initialized then retrained on target chemistries reduce data needs. Students should measure fine-tuning gains against from-scratch training baselines honestly. Catastrophic forgetting of pretrained knowledge during aggressive fine-tuning risks occur measurably. Transfer protocols balance adaptation against retention carefully.
-
+ Carefully balanced transfer protocols retain pretrained knowledge while adapting to target chemistries.
 
 ## Key ideas
 - Neural, kernel, and graph potentials learn energies and forces from quantum reference data with local environment encodings.

@@ -17,7 +17,7 @@ Students should also apply DFT to periodic solids with plane-wave representation
 Students should also study DFT-based molecular dynamics sampling finite-temperature structures during simulation research. Born-Oppenheimer molecular dynamics propagates nuclei on DFT surfaces trajectories directly. Machine-learned functionals accelerate AIMD sampling for routine reactive simulations increasingly. Students should validate AIMD thermostats and time steps against equilibration diagnostics. Nuclear quantum effects require path integral extensions for hydrogen systems.
 
 Students should also apply density functional perturbation theory computing phonons and response properties during materials simulation study. Linear response yields vibrational spectra and dielectric tensors without supercell finite differences. Students should converge response q-point grids alongside ground-state sampling carefully. DFPT lattice dynamics connect electronic structure to thermal transport predictions valuably. Response theory extends DFT beyond static energetics productively.
-
+ Productively beyond static energetics extends DFPT response theory into thermal transport predictions.
 
 ## Key ideas
 - Hohenberg-Kohn and Kohn-Sham frameworks derive ground-state properties from densities through approximate exchange-correlation functionals.

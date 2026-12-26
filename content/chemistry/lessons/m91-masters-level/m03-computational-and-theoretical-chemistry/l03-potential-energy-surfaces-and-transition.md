@@ -17,7 +17,7 @@ Students should also study free energy surfaces incorporating entropy through en
 Students should also examine reaction dynamics beyond statistical theories through trajectory studies during physical chemistry research. Mode-specific excitation tests energy randomization assumptions underlying RRKM theory. Nonstatistical dynamics bypass intermediates directly to products trajectory-specified. Students should compare statistical predictions against quasiclassical trajectory branching patterns. Dynamical effects increasingly recognized in supposedly thermal reactions.
 
 Students should also explore automated reaction discovery enumerating pathways from graph-based reaction templates during computational mechanism studies. Untold numbers of elementary steps emerge from systematic network generation algorithms. Kinetic simulations prune networks identifying dominant channels versus negligible pathways. Students should validate automatically discovered mechanisms against experimental product distributions. Automation completeness claims require exhaustive search boundary statements honestly.
-
+ Experimental product distributions validate automatically discovered mechanisms honestly when channel completeness is checked.
 
 ## Key ideas
 - Stationary point topology on potential surfaces classifies minima and transition states connected by reaction paths.

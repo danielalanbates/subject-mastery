@@ -19,6 +19,9 @@ Students should compare Gadamer's rehabilitation of prejudice with Ricoeur's her
 Students should read the opening chapters of Truth and Method where Gadamer rehabilitates prejudice, authority, and tradition. They should mark passages where Gadamer distinguishes enabling prejudgments from blind prejudices. Then they should summarize his account of historically effected consciousness in their own words. Finally they should apply the fusion of horizons to one short psalm or surah in a supervised exercise. Primary reading prevents Gadamer from becoming a slogan about bias.
 
 
+Students should conclude the hermeneutics unit by writing a reflective methods statement for their own research plans. The statement should name their operative prejudices, their tradition of training, and their intended applicative questions. It should also state how they will invite correction from texts and from conversation partners. Such statements turn Gadamer from theory into scholarly discipline. Examiners reward students who show reflexive awareness rather than pretending to view texts from nowhere.
+
+
 ## Key ideas
 - Gadamer prejudices fore understandings historically effected consciousness traditions authorities enabling prejudgments rehabilitate.
 - Wirkungsgeschichte effective histories temporal distances classical texts productive alienations understanding conditions form.

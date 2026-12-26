@@ -19,6 +19,9 @@ Students should compare Caputo's weak theology with traditional doctrines of div
 Students should read Derrida on the gift and forgiveness where pure giving seems annulled by recognition or return. They should explain why a gift recognized as gift already enters an economy of exchange. Then they should ask whether unconditional forgiveness remains intelligible once every act is conditioned. Caputo's radical theology takes up Derrida's aporias to describe a God who loves without omnipotent control. Students should assess whether that move preserves faith or dissolves its object.
 
 
+Students should conclude by comparing Derrida's messianicity without messianism with traditional eschatological hope. Derrida insists that the future must remain open to a coming other that cannot be programmed. Christian hope, by contrast, confesses a definite coming in Christ and a consummation to come. Students should ask whether openness and confession can be held together without contradiction. This final comparison prevents deconstruction from being mistaken for simple indecision.
+
+
 ## Key ideas
 - Derrida différance difference deferral traces signs supplements metaphysics presence logocentrism decenter hierarchies.
 - Binary oppositions speech writing soul body inside outside reversals underminings deconstructive readings perform.

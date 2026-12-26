@@ -19,6 +19,9 @@ Students should keep a reading journal that records emotional responses to assig
 Students should compare Iser and Fish on where textual meaning resides in a seminar paper. Iser locates meaning in the reader's concretization of blanks within a structured appeal. Fish locates meaning even earlier, in strategies that interpretive communities teach their members. A persuasive paper uses Fish to explain communal disagreement and Iser to explain individual reading suspense. Students should then test both accounts against a psalm read aloud in worship. The comparison prevents reader-response theory from becoming a license for arbitrary readings.
 
 
+Students should conclude by defending one interpretive claim with explicit reader-response evidence. Evidence may include gap analysis, journal entries, or documented community strategies. The defense should acknowledge where the text resists their preferred filling of blanks. It should also show how their interpretive community trained them to read as they do. Such conclusions demonstrate that reader-response theory can support disciplined argument rather than relativism.
+
+
 ## Key ideas
 - Iser implied readers gaps blanks negations repertoire wandering viewpoints concretizations literary works readers assemble.
 - Fish interpretive communities strategies produce meanings texts readings persuasions academic church communities constitute.

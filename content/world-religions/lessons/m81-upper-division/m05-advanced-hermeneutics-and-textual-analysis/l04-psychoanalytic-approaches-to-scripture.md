@@ -19,6 +19,9 @@ Students should evaluate Freud's Moses hypothesis against archaeological and tex
 Students should apply Girard's scapegoat mechanism to a persecution text and then to the crucifixion accounts. In Girard's reading, unanimous violence against a victim founds sacred order and conceals its own arbitrariness. The Gospels, he argues, expose that mechanism by telling the story from the victim's side. Students should test that claim against the narrative details of trial and crowd scenes. This exercise shows how psychoanalytic theory can become a revelatory hermeneutic.
 
 
+Students should conclude by evaluating the difference between therapeutic, literary, and theological uses of psychoanalysis. A therapeutic reading aims at healing compulsive patterns in readers. A literary reading uses symptom and desire language to interpret narrative texture. A theological reading claims that psychoanalysis reveals truths about sin, grace, or revelation. Students should state which use they are making in any given essay and defend its limits. Confusing these uses produces most of the avoidable errors in this literature.
+
+
 ## Key ideas
 - Freud Moses Monotheism Egyptian Moses murder guilt totem fathers religions infantile wish illusions psychoanalytic theories.
 - Future Illusion helplessness projections exalted fathers obsessive neurosis collective religions Freud diagnoses.

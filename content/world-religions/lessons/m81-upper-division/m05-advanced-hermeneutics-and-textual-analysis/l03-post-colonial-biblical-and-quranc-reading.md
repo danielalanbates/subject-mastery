@@ -19,6 +19,9 @@ Students should examine one colonial translation history, such as Bible translat
 Students should study Bhabha's mimicry carefully before applying it to scripture. Colonial mimicry produces subjects who are almost the same as the colonizer but not quite. That small difference can menace colonial authority because it exposes the original as a performance. Indigenous Bible readers and Qur'an readers often inhabit exactly such hybrid positions. Students should look for texts where imitation becomes quiet subversion rather than simple assimilation.
 
 
+Students should conclude by writing a decolonial reading of one short passage for a community audience. The reading should name whose interests the passage has historically served. It should also recover voices of the displaced, the translated, or the colonized within the passage. Finally it should propose a contemporary practice of reading that resists imperial reuse. Such writing moves postcolonial hermeneutics from critique to responsible appropriation.
+
+
 ## Key ideas
 - Horsley empire criticism Roman hegemonies Biblical counter empire kingdom texts hidden imperial readings expose.
 - Dube Segovia postcolonial Biblical diasporas mestizaje colonial lenses readings John conquest texts reread.

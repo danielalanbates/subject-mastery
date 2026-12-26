@@ -22,6 +22,10 @@ Students should also study governance through openness APIs standards controls c
 
 Students should also examine ecosystem strategy network effects next lesson following themes following sequence following digital transformation platform strategy following. Students should assess liquidities segments categories geos matches. Trust safeties moderations fees rates. Graduate platform designers should master mechanics models. Business thus networked value creation students orchestrate.
 
+Students should also audit subsidy efficiency by cohort. Subsidies should create retained users, not rented transactions. Cohort retention reveals whether pricing works.
+
+Platforms should also design dispute resolution early. Participant conflicts scale with interactions. Fair appeals preserve trust and supply.
+
 ## Key ideas
 - Multisided producers consumers advertisers developers sides interactions value units currencies transactions.
 - Pricing subsidizations sensitive sides money sides elasticities chicken egg critical mass tipping.

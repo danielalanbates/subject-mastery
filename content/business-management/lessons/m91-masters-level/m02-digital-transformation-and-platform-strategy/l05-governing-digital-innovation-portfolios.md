@@ -22,6 +22,10 @@ Students should also study options through experiments learnings pivots valuatio
 
 Students should also examine advanced business analytics AI next module following themes following sequence following advanced business analytics AI following. Students should assess honest kills exits disciplined celebrations. Option values informations scalings hurdles. Graduate innovation leaders should master portfolio governance. Governing thus bets learnings futures firms students balance.
 
+Students should also track learning velocity beside financial returns. Fast experiments that kill weak ideas save capital. Learning metrics reward disciplined exploration.
+
+Boards should also review portfolio concentration risks. Correlated bets can fail together. Diversification across technologies and customers matters.
+
 ## Key ideas
 - Incremental sustaining disruptive transformative innovation portfolio mixes horizons resources risks allocations.
 - Cooper stage gate go kill hold recycle criteria markets technologies capabilities evidences.

@@ -22,6 +22,10 @@ Students should also study roadmaps through pilots scalings legacies modernizati
 
 Students should also examine platform business model mechanics next lesson following themes following sequence following digital transformation platform strategy following. Students should assess supports trainings roles adoptions units. Data integrations governances access qualities. Graduate CIOs strategists should master transformation frameworks. Transformation thus technology business cultures students reinvent.
 
+Students should also benchmark maturity against direct competitors. Internal progress can still lag market standards. External benchmarks prevent complacency.
+
+Transformation teams should also sequence data platform work before advanced analytics. Models built on fragmented data disappoint users. Foundations first, intelligence second.
+
 ## Key ideas
 - Digitization analogue digitalization processes transformation reinvention distinctions frameworks scopes.
 - Kane five maturity stages beginning emerging exploring maturing transforming capability assessments.

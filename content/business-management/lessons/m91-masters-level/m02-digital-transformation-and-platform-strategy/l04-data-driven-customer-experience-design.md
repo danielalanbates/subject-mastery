@@ -22,6 +22,10 @@ Students should also study measurements through NPS CSAT CES scores linkages rev
 
 Students should also examine governing digital innovation portfolios next lesson following themes following sequence following digital transformation platform strategy following. Students should assess segmentations intents lifecycles branches journeys. Feedback loops recoveries complaints. Graduate experience managers should master CX design. Experience thus data informed customer journeys students craft.
 
+Students should also close feedback loops visibly. Customers who report problems should learn what changed. Visible fixes encourage future participation.
+
+Designers should also test journeys on accessibility criteria. Keyboard navigation, contrast, and screen readers affect inclusion. Accessible design improves experience for everyone.
+
 ## Key ideas
 - Journeys touchpoints moments awareness purchase onboarding renewal advocacy maps pain delight.
 - Service blueprints frontstage backstage processes supports journey designs channels segments.

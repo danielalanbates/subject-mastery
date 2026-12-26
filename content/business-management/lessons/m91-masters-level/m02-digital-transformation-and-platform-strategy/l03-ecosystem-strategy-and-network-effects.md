@@ -22,6 +22,10 @@ Students should also study governance through fairness transparencies agreements
 
 Students should also examine data driven customer experience design next lesson following themes following sequence following digital transformation platform strategy following. Students should distinguish scale economies interaction values mechanisms. Subsidies pricings growths users. Graduate platform strategists should master ecosystems. Effects thus partner networks value students amplify.
 
+Students should also track complementor entry and exit rates. Healthy ecosystems attract new partners steadily. Churn signals governance or capture problems.
+
+Orchestrators should also publish ecosystem health dashboards. Partners need visibility into bottlenecks and demand. Transparency encourages coordinated investment.
+
 ## Key ideas
 - Moore ecosystems keystone dominators hub landlords niche complementors suppliers customers competitors maps.
 - Adner structured collaboration initiatives alignments activities positions values milestones orchestrations.

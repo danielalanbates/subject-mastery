@@ -28,6 +28,8 @@ Students should also listen whole sonata movements uninterrupted. Global spans b
 
 Students should also cadence map movements before graphing spans. Closures anchor formal segmentation reliably first.
 
+Students should also mark medial caesuras performatively in rehearsal. Pauses and energies articulate formal joints.
+
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.
 - Development cores sequences liquidations dominant standing preparations recap resolutions.

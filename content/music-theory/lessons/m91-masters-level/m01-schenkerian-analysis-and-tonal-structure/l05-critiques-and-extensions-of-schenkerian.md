@@ -30,6 +30,8 @@ Students should also read Schenker writings primary critically. Founder texts co
 
 Students should also assign critique and defense debates paired. Advocacy exercises deepen balanced judgment.
 
+Students should also update syllabi with recent critiques annually. Theory curricula should track living debates.
+
 ## Key ideas
 - Feminist critiques McClary tonal teleology gender codings organicism canon exclusions.
 - Schenker German nationalism ideology history tools founder politics ethical inheritance.

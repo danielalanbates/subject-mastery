@@ -30,6 +30,8 @@ Students should also graph rival fundamentals side by side. Comparison exposes d
 
 Students should also memorize masterwork Ursatze comparatively. Repertory patterns train structural intuition.
 
+Students should also defend Ursatz choices orally timed. Verbal argument reveals graph assumptions clearly.
+
 ## Key ideas
 - Ursatz fundamental structure Urlinie scale degree descent bass arpeggiation tonic dominant.
 - Background middleground foreground layers prolongation reduction stepwise voice leading.

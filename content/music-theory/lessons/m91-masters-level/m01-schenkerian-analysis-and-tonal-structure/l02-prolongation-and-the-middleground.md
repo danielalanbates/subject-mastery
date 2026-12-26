@@ -30,6 +30,8 @@ Students should also sing middlegrounds before foreground work. Linear hearing p
 
 Students should also mark cover tones colorfully distinct. Visual coding clarifies voice hierarchy instantly.
 
+Students should also compare middlegrounds across editions. Editorial variants affect prolongational readings.
+
 ## Key ideas
 - Neighbor notes upper lower complete incomplete passing tones stepwise filling.
 - Arpeggiations unfoldings chord spans prolongation tonal stabilization middleground.

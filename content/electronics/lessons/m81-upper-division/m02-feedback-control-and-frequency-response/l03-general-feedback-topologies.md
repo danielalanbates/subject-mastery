@@ -19,6 +19,9 @@ Students should conclude by choosing a feedback topology for a photodiode transi
 Students should also derive input and output impedances using Blackman's formula in a guided exercise. They null the independent source, measure impedance-driven loop gain, and apply series or shunt limits. Comparing Blackman results with two-port feedback theory checks the algebra. Students should note which configurations raise and which lower each port impedance. Impedance transformation by feedback is a design resource, not a curiosity. Sensor and load matching often dictates topology choice.
  Impedance transformation through feedback is a design resource students should exploit deliberately. Deliberate topology selection transforms impedances toward source and load requirements in amplifiers.
 
+Students should also compare distortion reduction across the four topologies quantitatively. Feedback reduces distortion generated inside the loop by roughly the return difference. Distortion in output stages outside the sampled loop survives feedback largely untouched. Students should identify which distortion sources their topology actually encloses. That distinction explains disappointing THD measurements in otherwise correct builds. Topology diagrams should mark enclosed nonlinearities explicitly.
+
+
 ## Key ideas
 - Series shunt voltage sampling current mixing four topologies classified output inputs feedback configurations define.
 - Voltage series noninverting gains input impedances boosted output low bandwidth distortion loop gains improve.

@@ -16,6 +16,9 @@ Resurrection body identities hylomorphism students argue soul forms new matter p
 Embodied cognition hylomorphism students connect perception action organisms environments forms transactions. Enactive minds bodies worlds organisms forms capabilities. Students should compare hylomorphic embodiment enactivist neuroscience. Integrated self advanced level is embodied cognition anthropology. Bodies enact minds. Forms enable actions.
 
 
+Plant embodiment resurrection theologies students examine body soul spirit scriptures hylomorphic readings. Pauline spiritual body soma pneumatikon transformed matter forms persons. Students should exegete resurrection anthropologies hylomorphic frameworks. Integrated self advanced level is Pauline resurrection anthropology. Bodies pneumatic. Forms transform matter resurrectedly.
+
+
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.
 - Aristotle soul faculties nutrition perception thought hierarchy organisms living substances organize.

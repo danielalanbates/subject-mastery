@@ -18,6 +18,9 @@ Manipulation arguments compatibilism Pereboom four case arguments determinism fr
 Reasons responsiveness compatibilism Fischer Ravizza responsible agency guidance control histories. Guidance control reasons mechanisms actual sequences causal histories responsibility conditions. Students should test guidance control manipulation cases. Physicalism agency advanced level is guidance control compatibilism. Reasons guide mechanisms. Histories own actions responsibility relevantly.
 
 
+Agent causal libertarianism Chisholm O'Connor agents basic causal powers actions originate persons. Agent causation theories irreducible agent powers events reasons pairings. Students should formalize agent causal primitives criticisms objections. Agency advanced level is agent causation metaphysics. Agents cause basically. Events explain derivatively.
+
+
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.
 - Causal closure physical completeness conservation laws mental causation exclusion overdetermination problems raise.

@@ -18,6 +18,9 @@ Split brain cases persons unity students examine commissurotomy patients two str
 Interaction dualism mechanisms students propose psychophysical laws God coordination occasionalisms parallelisms theories. Occasional causation Malebranche God causal intermediary, pre established harmony Leibniz monads parallelism. Students should compare interaction solutions problems. Substance dualism advanced level is causal interaction theories. Laws connect substances. Harmonies coordinate minds bodies.
 
 
+Swinburne dualist arguments souls bodies identities separability reflexive awareness persons properties souls. Students should study Swinburne soul arguments simplicity criteria personal identity. Dualism advanced level is contemporary soul philosophy. Souls property bundles. Persons persist separably.
+
+
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.
 - Cogito clear distinct separability God veracity arguments Cartesian metaphysical foundations build.

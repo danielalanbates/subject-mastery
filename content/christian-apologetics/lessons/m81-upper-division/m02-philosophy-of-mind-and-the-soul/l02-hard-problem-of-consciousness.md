@@ -18,6 +18,9 @@ Mary color room Jackson knowledge argument students formalize qualia new knowled
 Panpsychism consciousness fundamentals students examine Strawson Goff ubiquity mental qualities matter metaphysics. Panpsychist properties proto phenomenal microexperiences combination problems subjects summing. Students should test panpsychist solutions hard problem combination objections. Consciousness advanced level is panpsychist metaphysics evaluations. Particles feel proto. Subjects combine mysteriously.
 
 
+Access consciousness Block distinction phenomenal access Block states students clarify terminology debates. Phenomenal consciousness experiential feels access consciousness information availability reports discriminations. Students should separate concepts hard problem arguments. Consciousness advanced level is access phenomenal distinctions. Access reports. Phenomenal feels.
+
+
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
 - Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.

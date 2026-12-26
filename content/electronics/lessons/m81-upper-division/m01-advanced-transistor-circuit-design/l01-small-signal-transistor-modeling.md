@@ -16,6 +16,9 @@ Students should extract hybrid-pi parameters from a measured bias point in a lab
 Students should conclude by fitting a complete small-signal model to one transistor type across bias conditions. They tabulate transconductance, output resistance, and capacitances at three collector currents. Students should check whether unity-gain frequency stays roughly constant across those biases. That constancy validates the fT concept they will use in amplifier bandwidth estimates. A model that cannot reproduce measured fT is not yet usable for design.
 
 
+Students should also examine body effect in discrete MOSFETs during seminar discussion. Bulk-source voltage modulates threshold voltage and adds a body transconductance term. Source followers with unbypassed source resistance show this effect clearly in gain measurements. Students should predict the gain reduction before measuring it. Discrete devices tie body to ground, while integrated devices often tie body to source. That layout freedom changes small-signal models between contexts.
+
+
 ## Key ideas
 - Hybrid pi BJT base emitter resistances transconductance output Early capacitances incremental model parameters.
 - Intrinsic capacitances diffusion junction charges transit poles zeros fT gain bandwidth frequency effects model.

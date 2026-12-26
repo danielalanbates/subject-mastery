@@ -16,6 +16,9 @@ Students should measure mirror accuracy versus compliance voltage in a bench exe
 Students should conclude by comparing simple, Wilson, and cascode mirrors in one accuracy table. Columns should list output resistance, compliance voltage, systematic error, and area cost. Students should recommend a topology for a low-voltage battery-powered stage explicitly. That recommendation must sacrifice either accuracy or headroom knowingly. Mirror selection is headroom budgeting under uncertainty. Tables like this belong in design notebooks.
 
 
+Students should also study startup and compliance failure modes in mirror-fed bias networks. A mirror without a startup path can latch at zero current after power sequencing errors. Widlar and low-voltage mirrors address different subsets of these pathologies. Students should trace branch currents through a brownout transient on paper. Bias networks must recover from every supply ramp the system can produce. Startup analysis is reliability analysis here.
+
+
 ## Key ideas
 - Simple mirrors diode connected copies ratios dimensions areas Early length errors compliance saturations headrooms limit.
 - Wilson cascodes regulated wide swing low voltage shields drains impedances outputs multiply accuracies improve while stacking headroom voltage.

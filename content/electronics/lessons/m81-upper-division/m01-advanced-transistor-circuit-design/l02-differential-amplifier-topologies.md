@@ -16,6 +16,9 @@ Students should measure common-mode rejection for a discrete diff pair in the la
 Students should conclude by designing a MOS diff pair input stage for an op-amp specification exercise. They choose tail current and device dimensions from gain, common-mode range, and offset requirements. Layout planning uses common-centroid placement and dummy edge devices. Students should estimate offset from Pelgrom coefficients and process data. Specifications drive every one of those choices explicitly. Input-stage design is where op-amp quality is decided.
 
 
+Students should also analyze emitter-degenerated diff pairs and their gain-swing tradeoffs. Degeneration extends linear range at the expense of transconductance gain. Input common-mode range widens when tail devices have extra headroom. Students should sketch transfer curves for degenerated and unde-generated pairs. The sketches show where clipping begins in each case. Degeneration budgeting belongs in every precision input-stage design.
+
+
 ## Key ideas
 - BJT diff pairs long tailed half circuits differential common mode signals tail currents constrain pairs.
 - MOS diff pairs square law overdrives headrooms common ranges matching Pelgrom layout gradients offsets.

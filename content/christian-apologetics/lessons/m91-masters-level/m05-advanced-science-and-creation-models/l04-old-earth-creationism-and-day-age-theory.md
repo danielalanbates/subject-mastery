@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade taxonomy accuracy in peer briefings. Graded accuracy prevents label confusion in creation debates.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving taxonomy honesty.
+
 ## Key ideas
 - Old earth creationism ancient universe evolution resistance day age epochs literal days distinction.
 - Yom ordinal evening morning Genesis textual evidence weighting model preference textual leading initially.

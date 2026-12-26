@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade assumption transparency in peer briefings. Graded transparency prevents gap smuggling in divine action models.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving transparency honesty.
+
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
 - NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.

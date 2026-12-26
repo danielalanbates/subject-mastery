@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade definition precision in peer briefings. Graded precision prevents equivocation in information arguments.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving precision honesty.
+
 ## Key ideas
 - Information theory biological origin specified information codes messages instructions analogy strength evaluation.
 - Shannon information statistical uncertainty semantic information distinction rigorous conflation confusion popular.

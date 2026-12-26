@@ -28,6 +28,10 @@ Comparativists should also report when variables fail. Honest null results impro
 
 Teams should also archive case matrices and coding decisions. Replication requires transparent classifications. Open comparative datasets invite correction.
 
+Students should also define outcomes before coding variables. Collapse, transformation, and persistence need explicit criteria. Vague outcomes produce vague comparisons.
+
+Synthesizers should also invite regional specialists to audit matrices. Local experts catch miscoded cases quickly. Peer review should include area expertise.
+
 ## Key ideas
 - Mill agreement difference concomitant variation controlled comparison case selection confoundings.
 - Carneiro circumscription warfare population pressure valley environments hydraulic Wittfogel debates.

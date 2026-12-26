@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Thermal radiation exchange enclosures surfaces among transfer radiative view factors via gray diffuse assumptions simplifying properties surface tractably.
 - Blackbody Planck Stefan Boltzmann laws emissive power total distribution anchoring theory sample temperatures computing magnitudes radiation grounding viscerally.

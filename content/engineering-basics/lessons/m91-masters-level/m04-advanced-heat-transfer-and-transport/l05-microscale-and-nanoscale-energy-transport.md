@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Microscale nanoscale energy transport Fourier conduction continuum assumptions departing phonon ballistic effects conductivity size dependent nanostructures dominating.
 - Phonon lattice vibrations heat dielectrics carry charge without movement mean free paths scattering mechanisms explaining dependence size conductivity grounding.

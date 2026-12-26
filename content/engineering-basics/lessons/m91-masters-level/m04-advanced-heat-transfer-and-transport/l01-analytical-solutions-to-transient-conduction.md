@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Analytical transient conduction separation variables heat equation solving eigenfunction expansions slabs cylinders spheres temperature histories.
 - Heisler charts lumped capacitance Biot limits exact series testing against design estimates approximating practically charts usage grounding.

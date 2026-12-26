@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Phase change thermodynamics melting freezing boiling condensation equilibria kinetics nucleation interface motion rates governing transformations.
 - Clausius Clapeyron saturation vapor pressure temperature slopes latent heat volume change deriving computation curves saturation accurate.

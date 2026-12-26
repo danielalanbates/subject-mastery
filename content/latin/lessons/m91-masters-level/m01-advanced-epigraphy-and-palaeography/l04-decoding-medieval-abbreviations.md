@@ -28,6 +28,8 @@ Students should also transcribe abbreviations diplomatic editions scholarly wise
 
 Students should also expand common suspensions drills timed practice. Speed matters reading archival manuscripts daily. Fluency emerges repetition drills systematic.
 
+Students should also memorize Tironian signs list frequent. Shorthand fluency unlocks legal administrative manuscripts.
+
 ## Key ideas
 - Suspensions contractions macrons bars curls lines medieval abbreviation systems signs.
 - Nomina sacra sacred names divine special Christian manuscript symbols conventions.

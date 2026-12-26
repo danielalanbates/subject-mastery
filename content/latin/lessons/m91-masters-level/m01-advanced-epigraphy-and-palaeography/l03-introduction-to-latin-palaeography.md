@@ -28,6 +28,8 @@ Students should also date hands comparative tables feature wise. Anchored sample
 
 Students should also visit scriptoria reconstructions museum exhibits. Tangible writing environments illuminate scribal labor. Material contexts deepen palaeography.
 
+Students should also practice Caroline letterforms ductus exercises. Handwriting drills internalize script movements.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

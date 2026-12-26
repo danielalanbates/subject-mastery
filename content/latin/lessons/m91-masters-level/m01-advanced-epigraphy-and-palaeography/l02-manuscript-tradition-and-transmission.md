@@ -28,6 +28,8 @@ Students should also collate manuscripts multiple witnesses fully before stemmat
 
 Students should also identify codices descripti eliminations before stemmata. Copied copies add no independent evidence witnesses. Eliminatio prevents false genealogies.
 
+Students should also trace palimpsest undertexts imaging multispectral. Recovered layers reveal lost transmission branches.
+
 ## Key ideas
 - Manuscript witnesses scribal copies families classifications codices archetypes stemmata.
 - Lachmann recensio examinatio emendatio eliminatio codices descripti editorial method.

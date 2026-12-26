@@ -28,6 +28,8 @@ Students should also test conjectures meter sense grammar against. Triple constr
 
 Students should also print conjectures apparatus discussion accompanying. Readers evaluate plausibility evidence presented transparently. Argumentation should accompany emendations bold.
 
+Students should also study failed conjectures failures instructive history. Famous errors teach restraint editorial humility.
+
 ## Key ideas
 - Emendatio ope ingenii conjectures corruptions divination ingenuity Housman Bentley.
 - Madvig critical principles necessity plausibility recensio examinatio diagnosis steps.

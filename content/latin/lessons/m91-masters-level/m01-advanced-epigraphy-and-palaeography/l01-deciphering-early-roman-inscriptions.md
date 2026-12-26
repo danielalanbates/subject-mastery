@@ -28,6 +28,8 @@ Students should also photograph stones raking light conditions. Oblique illumina
 
 Students should also record squeezes provenances stones find contexts. Paper archives preserve readings lost originals damaged. Documentation outlives stones.
 
+Students should also learn letter inventories archaic alphabets. Missing signs challenge decipherment attempts directly.
+
 ## Key ideas
 - Early Roman archaic alphabets lapidary scripts boustrophedon letter forms directions.
 - Lapis Niger Forum Duenos vase Praeneste fibula inscriptions rituals prayers curses.

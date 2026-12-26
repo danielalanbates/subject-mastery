@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Borde Guth Vilenkin theorem inflationary past incompleteness average expansion positive conditions scope.
 - Inflation basics exponential expansion horizon problems summary clarity formalism before theorem study.

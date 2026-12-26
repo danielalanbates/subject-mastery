@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Theistic evolution God creates evolutionary processes deep time BioLogos Collins evangelical integration.
 - Evolutionary consensus common descent selection drift speciation textbook literacy apologetic prerequisite scientific.

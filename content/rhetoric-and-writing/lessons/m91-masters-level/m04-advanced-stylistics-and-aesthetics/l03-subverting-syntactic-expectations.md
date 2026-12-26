@@ -32,6 +32,8 @@ Students should also teach deviation spotting undergraduate workshops. Students 
 
 Students should also practice syntactic imitation exercises deliberate wise. Copying masters sentence architecture internalizes patterns. Imitation precedes innovation stylistically.
 
+Students should also collect humorous syntax violations examples. Comedy reveals norm expectations playfully. Examples enliven deviation teaching.
+
 ## Key ideas
 - Mukarovsky foregrounding Prague school deviation standard language norms background.
 - Shklovsky ostranenie defamiliarization estrangement device perception automatization habits.

@@ -32,6 +32,8 @@ Students should also collect cadence examples beloved speeches. Memorized period
 
 Students should also analyze endings beloved novels cadentially. Closures reveal rhythmic signatures authorial fingerprints. Comparative endings train stylistic recognition.
 
+Students should also diagram clause embeddings tree wise. Hierarchies become visible structural maps. Diagrams support syntactic instruction.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

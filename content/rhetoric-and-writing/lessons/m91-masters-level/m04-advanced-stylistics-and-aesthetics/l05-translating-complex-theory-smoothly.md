@@ -30,6 +30,8 @@ Students should also sequence glossaries before chapters difficult. Advance defi
 
 Students should also footnote untranslatable terms first occurrences. Glosses signal scholarly care precision. Readers thank transparent translators.
 
+Students should also build analogy banks theory concepts. Reusable examples accelerate translation drafting. Banks improve consistency popularizations.
+
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.
 - Untranslatables Bourdieu field terms strategic retention glossed precision traditions.

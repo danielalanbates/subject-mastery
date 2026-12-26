@@ -30,6 +30,8 @@ Students should also compare hedges across disciplines journals. Corpus samples 
 
 Students should also revise abstracts voice calibrated audience wise. Conference reviewers judge stance quickly. Abstract personas affect acceptance chances.
 
+Students should also compare grant proposal voices successful funded. Exemplars calibrate confidence prudence balances.
+
 ## Key ideas
 - Hyland hedging stance engagement boosters self mention metadiscourse academic voice.
 - Swales research article moves territory niche occupying announcing findings structure.

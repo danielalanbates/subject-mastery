@@ -19,6 +19,9 @@ Students should diagram soteriological diagnoses remedies ends saviors paths tra
 Students should write comparative soteriology essays diagnoses remedies Brahman nirvana atonement falah models weighed. Essays salvific problems ends saviors paths graces knowledges awakenings deeds. Comparative soteriology advanced level is comparative salvific essays writing. Diagnoses distinguished traditions. Remedies evaluated scriptures practices.
 
 
+Students should prepare atonement theosis presentations Christian salvation models Eastern Western theories seminars. Presentations Victor satisfaction influence deification participations scriptures traditions. Comparative soteriology advanced level is Christian models presentation practice. Theories distinguished historically. Participations theosis Eastern emphases.
+
+
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.

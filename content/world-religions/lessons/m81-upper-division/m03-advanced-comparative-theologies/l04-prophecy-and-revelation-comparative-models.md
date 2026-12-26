@@ -19,6 +19,9 @@ Students should chart revelation models personal authorless awakened scriptures 
 Students should write revelation model essays prophets wahy sruti buddhas mediations truths authentications. Essays personal authorless awakened revelations preservations tests communities scriptures. Prophecy revelation advanced level is comparative revelation essays writing. Models distinguished traditions. Authentications criteria compared scriptures histories.
 
 
+Students should prepare Deuteronomy prophecy tests presentations Jeremiah Hananiah conflicts predictive covenantal authentications seminars. Presentations true false prophets signs fulfillments covenant lawsuits criteria. Prophecy revelation advanced level is Deuteronomy tests presentation practice. Fulfillments test predictions. Covenantal loyalties test prophets messages.
+
+
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
 - Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.

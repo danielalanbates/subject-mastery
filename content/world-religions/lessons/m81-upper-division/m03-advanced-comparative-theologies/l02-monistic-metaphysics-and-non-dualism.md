@@ -19,6 +19,9 @@ Students should diagram monistic systems Brahman substance Tao Shiva identities 
 Students should write monism evaluation essays Advaita Spinoza Tao Shaivism identities appearances problems. Essays unity realities distinctions dissolutions knowledge liberations necessities. Monistic metaphysics advanced level is comparative monism essays writing. Unities steelmanned diversely. Distinctions defended theistically dualistically arguments.
 
 
+Students should prepare Advaita presentations Brahman atman maya knowledge liberations Shankara arguments seminars. Presentations superimpositions avidya sruti authorities realizations identities. Monistic metaphysics advanced level is Advaita presentation practice. Ignorances diagnosed superimposed. Knowledges liberate identities realizing Brahman atman.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

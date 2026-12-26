@@ -19,6 +19,9 @@ Students should chart ascetic systems solitudes communalities rules motivations 
 Students should write asceticism comparison essays desert vinaya sannyasa zuhd motivations rules liberations. Essays solitudes communalities renunciations aims world views salvations. Asceticism monasticism compared advanced level is comparative ascetic essays writing. Disciplines charted traditions. Aims distinguished religions.
 
 
+Students should prepare Benedictine Rule presentations stability obedience conversion cenobitic communities daily offices seminars. Presentations Benedict rules flexibility communal disciplines Western monasticisms. Asceticism compared advanced level is Benedict presentation practice. Obediences stabilize communities. Conversions manners Lenten disciplines progressive.
+
+
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.
 - Buddhist vinaya sangha mendicancy celibacy precepts homeless renunciations nirvana paths communal discipline.

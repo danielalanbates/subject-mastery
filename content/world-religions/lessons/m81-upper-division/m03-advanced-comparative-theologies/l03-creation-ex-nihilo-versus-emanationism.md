@@ -19,6 +19,9 @@ Students should diagram cosmogony models ex nihilo demiurgic emanations manifest
 Students should write cosmogony evaluation essays ex nihilo Plotinian Avicennan Sufi creation models. Essays beginnings eternities contingencies goodness manifestations creator distinctions. Creation emanation advanced level is comparative cosmogony essays writing. Models steelmanned traditions. Arguments contingencies necessities weighed.
 
 
+Students should prepare Plotinus emanation presentations One Nous Soul processions reversions seminars hypostases. Presentations processions contemplations matter privations ascensions souls. Creation emanation advanced level is Plotinian presentation practice. Overflows contemplated eternally. Returns ascended souls hypostatically processional metaphysics.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

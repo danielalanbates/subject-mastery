@@ -28,7 +28,8 @@ Students should also collect midcourse student feedback formatively. Early corre
 
 Students should also align office hours with assignment cycles. Help arrives when students need it most. Availability design is pedagogy design truly.
 
-Students should also pilot new assignments with small groups. Early trials reveal unclear instructions very quickly indeed today right now always widely found indeed today right now.
+Students should also pilot new assignments with small groups. Early trials reveal unclear instructions very quickly Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Backward design Wiggins McTighe outcomes assessments units scaffolds alignment stages.

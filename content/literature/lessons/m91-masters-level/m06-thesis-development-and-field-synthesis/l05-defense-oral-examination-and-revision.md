@@ -26,13 +26,14 @@ Students should also prepare visual summaries for defenses. Slides structure con
 
 Students should also plan post defense revision schedules immediately. Momentum after vivas decays quickly. Correction deadlines need calendar blocking. Completion favors prompt follow through.
 
-Students should also bring printed correction copies to meetings. Examiners appreciate offline access during discussion. Preparation materials signal seriousness clearly.
+Students should also bring printed correction copies to meetings. Examiners appreciate offline access during discussion. Preparation materials signal seriousness
 
 Candidates should also thank committees warmly at close. Collegial endings matter professionally. Gratitude is part of examination conduct.
 
 Students should also debrief immediately after mock vivas. Fresh notes capture examiner traps accurately.
 
-Students should also sleep and eat before defense days. Fatigue degrades oral performance very measurably indeed today right now always widely found indeed today right now always widely found indeed.
+Students should also sleep and eat before defense days. Fatigue degrades oral performance very measurably Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Mock vivas rehearsals anticipated questions clarifications methodological challenges preparations.

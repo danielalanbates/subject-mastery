@@ -28,7 +28,8 @@ Students should also state ethics approvals and consent needs. Human subjects wo
 
 Students should also align vocabulary across chapters consistently. Framework terms should not drift meaning. Concept glossaries stabilize long arguments.
 
-Methodologists should also report failed pilots transparently. Dead ends justify final designs. Honesty strengthens committee trust very substantially indeed today right now always widely found.
+Methodologists should also report failed pilots transparently. Dead ends justify final designs. Honesty strengthens committee trust very substantially Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Theoretical frameworks concepts assumptions lenses alignment questions evidences selection.

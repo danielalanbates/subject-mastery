@@ -26,7 +26,8 @@ Students should also address autofiction beyond Europe and North America. Many t
 
 Students should also study platform self writing as autofiction adjacent. Social posts perform curated selves daily. Literature absorbs that grammar. Digital selves pressure print forms greatly.
 
-Students should also check name changes and composites carefully. Altered identities signal fictional shaping. Readers should notice pact adjustments very carefully indeed today right now always widely.
+Students should also check name changes and composites carefully. Altered identities signal fictional shaping. Readers should notice pact adjustments very carefully Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Lejeune autobiographical pact author narrator protagonist identity Doubrovsky autofiction coinage.

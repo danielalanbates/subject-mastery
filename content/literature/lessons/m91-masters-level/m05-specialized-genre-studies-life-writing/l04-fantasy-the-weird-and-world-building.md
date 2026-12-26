@@ -26,7 +26,8 @@ Students should also address Tolkien appendices and franchise world building. Tr
 
 Students should also study wonder as aesthetic category seriously. Awe and terror organize fantasy affect. Eucatastrophe promises grace structurally. Emotional architecture matters greatly.
 
-Students should also map secondary world timelines carefully. Internal chronology consistency sustains belief. Appendices can encode history very elegantly indeed today right now always widely found indeed today now.
+Students should also map secondary world timelines carefully. Internal chronology consistency sustains belief. Appendices can encode history very elegantly Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Mendlesohn portal quest intrusion immersive rhetorics Todorov hesitation uncanny marvelous.

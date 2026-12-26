@@ -26,7 +26,8 @@ Students should also consider neuroscience interfaces cautiously. Affect theory 
 
 Students should also practice reparative reading exercises explicitly. Seeking sustenance alongside critique changes stance. Paranoia alone misses nourishment. Sedgwick balances both hermeneutics.
 
-Students should also map shame passages with Sedgwick closely. Shame circulates through exposure and aversion. Reparative moves follow paranoid diagnosis very closely indeed today right now always widely found indeed today right now always found.
+Students should also map shame passages with Sedgwick closely. Shame circulates through exposure and aversion. Reparative moves follow paranoid diagnosis very closely Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Massumi Spinoza affect emotion feeling prepersonal intensity qualified named distinctions.

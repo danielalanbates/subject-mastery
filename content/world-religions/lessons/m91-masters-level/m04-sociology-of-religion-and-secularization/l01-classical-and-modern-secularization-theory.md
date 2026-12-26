@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade indicator honesty in peer briefings. Graded honesty prevents decline slogans without regional data.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving indicator honesty.
+
 ## Key ideas
 - Secularization theory modernization authority transfer secular institutions classical decline prediction modern transformation revision.
 - Comte Marx positivist stages opium class power religion fate mechanisms theorists distinguished fair summary.

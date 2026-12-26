@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade comparison fairness in peer briefings. Graded fairness prevents terrorism synonym errors here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving comparison honesty.
+
 ## Key ideas
 - Globalized fundamentalisms secular modernity reaction scripturalist movements traditions across media networks transnational transmission.
 - Marty Appleby project family resemblance criteria global movements comparative mapping summary criteria fair statement first.

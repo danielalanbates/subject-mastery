@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade distance honesty in peer briefings. Graded honesty prevents patriotic reflex theology here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving distance honesty.
+
 ## Key ideas
 - Religion nationalism modern states sacralize territory history peoplehood legitimacy instrumentalize faith states church bargains.
 - Bellah civil religion American civic rituals national creeds sacralizing prophetic critique assessment devotion idolatry distinction.

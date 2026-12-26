@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade metaphor discipline in peer briefings. Graded discipline prevents market gospel creep here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving metaphor honesty.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

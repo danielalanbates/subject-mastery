@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade description fairness in peer briefings. Graded fairness prevents contemptuous dismissal of seekers here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving fairness honesty.
+
 ## Key ideas
 - New Age milieus healing astrology meditation eclectic spirituality institutions outside holistic health markets body mind spirit.
 - Workshop retreat online influencer networks nodes authority flows mapping post institutional religion shapes revelation.

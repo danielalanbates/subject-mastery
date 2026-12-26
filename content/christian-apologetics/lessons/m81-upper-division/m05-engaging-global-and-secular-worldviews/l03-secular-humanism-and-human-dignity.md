@@ -29,7 +29,7 @@ Students should conclude dignity seminars secular theistic common worth grounds 
  Joint protections persons alliances dignity debates ongoing foundations scholarly.
 
 Students should also read Amsterdam Declaration humanist values texts primary seminars dignity commitments. Declaration texts reasons rights responsibilities planet students quote accurately. Secular humanism dignity advanced level is Amsterdam primary documents. Rights declared humanly. Duties planet responsibility.
-
+ Primary declarations quoted students humanist commitments seminar discussions ground.
 
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.

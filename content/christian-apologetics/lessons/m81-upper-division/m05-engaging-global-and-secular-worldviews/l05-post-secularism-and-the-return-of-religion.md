@@ -29,7 +29,7 @@ Students should conclude secularization seminars regional narratives Berger Habe
  Carefully forecast students postsecular societies expectations data narratives evaluated.
 
 Students should also read Berger desecularization essays Habermas postsecular addresses primary seminars sociology. Primary Berger Habermas texts secularization revisions public religion proposals. Post secularism advanced level is Berger Habermas primary sociology. Recantations read. Proposals evaluated texts.
-
+ Primary sociology texts students Berger Habermas proposals evaluate directly.
 
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.

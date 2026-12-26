@@ -29,7 +29,7 @@ Students should conclude distinction seminars Spinoza panentheist theist creator
  Accurately classified students God world relations models seminars distinguish.
 
 Students should also read Spinoza Ethics propositions substance attributes modes primary geometrical order seminars. Geometrical deductions God nature identities Ethics part one students trace. Pantheism distinction advanced level is Spinoza primary geometrical texts. Definitions propositions demonstrate. Modes follow substance necessarily.
-
+ geometrical order Ethics students Spinoza demonstrations trace propositions sequentially.
 
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.

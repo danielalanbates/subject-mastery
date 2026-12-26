@@ -28,7 +28,7 @@ Students should conclude CSR seminars byproduct explanations truth distinctions 
  Separately assessed truths philosophies CSR explanations students nonreductively conclude.
 
 Students should read Barrett Boyer CSR experiments theories primary articles seminars god concepts memories. Primary CSR articles agency MCI teleology students evaluate evidences. Cognitive science religion advanced level is CSR primary experiments study. Experiments test intuitions. Concepts transmit memorably cognitively.
- Cognitively memorably transmitted concepts students CSR experiments predictions test. indeed.
+ Cognitively memorably transmitted concepts students CSR experiments predictions test. indeed. Experimentally tested predictions distinguish CSR theories from speculative origin stories.
 
 ## Key ideas
 - HADD hyperactive agency detection Barrett Guthrie ambiguous agents minds infer anthropomorphic projections.

@@ -22,6 +22,10 @@ Students should also study syntheses through embedded formalisms institutions in
 
 Students should also examine new institutional economics antiquity next lesson following themes following sequence following ancient economies models evidence following. Students should assess lenses tools theories prices. Variations regions cases generalizations. Graduate ancient economists should master debate syntheses. Debate thus markets societies ancient worlds students interrogate.
 
+Students should also test formalism predictions in port markets. Price responsiveness should appear where information flows freely. Absence of response signals institutional constraints.
+
+Substantivists should also concede market behavior where evidenced. Embedded economies contain exchange islands. Regional variation defeats universal primitivism.
+
 ## Key ideas
 - Formalism scarcity utility maximization supply demand prices markets rational choice efficiency.
 - Polanyi embeddedness reciprocity redistribution exchange householding instituted processes integration forms.

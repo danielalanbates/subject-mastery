@@ -22,6 +22,10 @@ Students should also study welfares through Allens wages heights healths livings
 
 Students should also examine bioarchaeology archaeological science next module following themes following sequence following bioarchaeology archaeological science following. Students should assess sparsities series wages locals histories prices. Symmetries regions analyses worlds. Graduate divergence scholars should master labor debates. Debate thus coercion productivity ancient modern students weigh.
 
+Students should also examine resistance evidence in workplaces. Tool marks, flight, and sabotage attest agency. Enslaved workers were actors, not inputs.
+
+Researchers should also compare ancient and modern slavery carefully. Differences in race, law, and reproduction matter. Analogy must respect historical specificity.
+
 ## Key ideas
 - Finley slave societies societies with slaves mine latifundia plantation household slavery systems.
 - Free tenant wage artisan slave labor statuses organizations households workshops estates regimes.

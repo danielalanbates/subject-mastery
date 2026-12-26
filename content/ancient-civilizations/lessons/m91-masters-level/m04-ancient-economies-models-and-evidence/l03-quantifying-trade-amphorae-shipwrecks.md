@@ -22,6 +22,10 @@ Students should also study biases through preservations visibilities discoveries
 
 Students should also examine money credit financial intermediation next lesson following themes following sequence following ancient economies models evidence following. Students should assess precision falses appendices methods. Sources ores signatures fields mixing models. Graduate ancient trade scholars should master quantification. Trade thus measured commerce uncertainties students report transparently.
 
+Students should also compare amphora counts with coin distributions. Independent proxies should tell congruent trade stories. Divergence signals recovery or recording biases affecting one dataset.
+
+Analysts should also date wrecks by multiple criteria. Cargo typologies, coins, and radiocarbon should converge. Single criteria dates deserve wider error ranges.
+
 ## Key ideas
 - Amphora typologies fabrics stamps capacities EVEs sherd counts vessel equivalents quantification.
 - Parker shipwreck database cargoes chronologies destruction rates preservation discovery biases corrections.

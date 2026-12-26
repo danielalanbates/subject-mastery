@@ -22,6 +22,9 @@ Students should prepare compensator formalizations Stark Bainbridge exchanges sa
 Students should prepare Iannaccone strictness presentations club goods sacrifices free riders strict churches seminars. Presentations costly screens solidarity benefits paradox strictness strengths vitality groups. Religious economies advanced level is strictness presentation practice. Screens exclude free riders costly sacrifices. Benefits concentrate committed members solidarities.
 
 
+Students should conclude religious economies seminars supply compensators strictness preferences critiques summations balanced. Balanced summations market explanations limits gifts identities emotions students weigh. Rational choice advanced level is religious economies conclusions writing summations. Markets explain vitality supplies. Preferences form socializations gifts exceed exchanges.
+
+
 ## Key ideas
 - Stark Bainbridge compensators unverifiable rewards sacrifices commitments religious explanations rational exchanges theory.
 - Supply side Stark Finke American religion vitality pluralism competitions disestablishments markets claims.

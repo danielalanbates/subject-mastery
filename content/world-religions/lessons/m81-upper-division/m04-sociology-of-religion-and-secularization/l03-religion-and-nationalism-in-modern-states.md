@@ -22,6 +22,9 @@ Students should prepare Anderson imagined communities presentations print capita
 Students should prepare Hobsbawm inventions presentations invented traditions ceremonies pageantries nationalisms seminars catalogues. Presentations repetitions continuity pasts factitious response novel situations rituals. Nationalism modern states advanced level is Hobsbawm presentation practice. Ceremonies annually repeat nations. Pasts claimed continuities largely invented traditions factitiously.
 
 
+Students should conclude nationalism seminars imagined invented sacred communities civil religions homelands summations. Summations Anderson Hobsbawm Bellah nations religions fusions students map cases. Religion nationalism advanced level is nationalism religion conclusions writing summations. Communities imagined print rituals sacred nations civilly religions elected providentially homelands claimed.
+
+
 ## Key ideas
 - Anderson imagined communities nations limited sovereign comradeships print capitalism artifacts formations explain.
 - Hobsbawm invented traditions rituals repetitions factitious continuities pasts nationalisms pageantries catalog.

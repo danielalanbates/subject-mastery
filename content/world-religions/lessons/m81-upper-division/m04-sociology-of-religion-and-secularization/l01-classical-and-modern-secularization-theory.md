@@ -22,6 +22,9 @@ Students should prepare Berger canopy presentations plausibility structures sacr
 Students should prepare Davie Europe presentations believing without belonging vicarious religions exceptionalisms seminars datasets. Presentations Grace Davie European religiosities institutions declines beliefs persistences. Secularization advanced level is Davie presentation practice. Belongings decline institutions Europe. Beliefs persist vicariously churches indirectly.
 
 
+Students should conclude secularization seminars classical modern theories regional revisions Berger Davie Stark assessments summations. Summations predictions datasets exceptions theories sophistication students profess. Secularization advanced level is secularization theory conclusions writing summations. Europes exceptionalize processes. Worlds desecularize Berger globally revised.
+
+
 ## Key ideas
 - Comte stages theological metaphysical positive positivism progress narratives religion superseded sciences classical predictions.
 - Weber disenchantment rationalization iron cages formal rationalities religious meanings retreat modernity diagnoses.

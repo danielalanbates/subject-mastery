@@ -22,6 +22,9 @@ Students should prepare Roof marketplace presentations seeker generations boomer
 Students should prepare Ferguson conspiracy presentations Aquarian holistic paradigms counterculture networks practitioners intellectuals seminars. Presentations Marilyn Ferguson Aquarian Conspiracy holistic educational transformational networks. Holistic milieus advanced level is Ferguson presentation practice. Paradigms holistic networks convene practitioners intellectuals counterculturally movements form.
 
 
+Students should conclude holistic milieu seminars seekers bricolages marketplaces networks wellness summations. Summations New Age monisms Roof generations Ferguson paradigms students map milieus. Holistic milieus advanced level is New Age conclusions writing summations. Seekers assemble faiths marketplaces personally. Healings commodities networks circulate holistically providers consumers.
+
+
 ## Key ideas
 - New Age monisms energies auras chakras channelings reincarnations crystals ascensions beliefs practices survey.
 - Ferguson Aquarian Conspiracy holistic paradigms counterculture 1970s movements networks intellectuals practitioners convene histories.

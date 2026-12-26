@@ -40,6 +40,8 @@ Students should also grade budget allocation completeness in peer briefings. Gra
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving allocation honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Jitter phase noise mixed signal systems performance communication converter limiting uncertainty timing amplitude noise converting proportionally wise frequency experts.
 - Jitter definitions period RMS cycle to cycle edges timing measuring variation domain time computations jitter RMS from integrations noise phase connecting views domain spectral time computation.

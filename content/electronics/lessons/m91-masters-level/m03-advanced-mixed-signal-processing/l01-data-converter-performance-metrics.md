@@ -40,6 +40,8 @@ Students should also grade condition audit completeness in peer briefings. Grade
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving audit honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Data converter metrics performance quantifying power speed resolution jointly distortion noise to signal ratio bits effective accuracy summarizing.
 - Quantization noise theory steps bit significant least limits noise signal theoretical establishing resolution wise values SNR ideal computing expectations metric grounding concretely.

@@ -40,6 +40,8 @@ Students should also grade stability margin reporting in peer designs. Graded re
 
 Students should also archive graded designs with dated revisions. Versioned grades show improving margin honesty.
 
+Students should also share graded designs in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Oversampling sigma delta modulation resolution for rate sample trading noise shaping bands signal out pushing quantization noise theory loop filter mastering before design audio converter shaping first.
 - Oversampling gain foundations bandwidth noise quantization spreading SNR band in improving predictably cases sample ratio oversampling benefits computing expectations enhancement resolution grounding computation.

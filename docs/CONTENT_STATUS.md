@@ -122,7 +122,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Finance | Upper Division | 30/30 | planned |
 | Finance | Master's Level | 30/30 | planned |
 | Business Management | Upper Division | 30/30 | planned |
-| Business Management | Master's Level | 0/30 | planned |
+| Business Management | Master's Level | 30/30 | planned |
 | Ancient Civilizations | Upper Division | 30/30 | planned |
 | Ancient Civilizations | Master's Level | 0/30 | planned |
 | Ethics | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2220/2640 | |
+| **All** | | 2250/2640 | |
 
 Per module:
 

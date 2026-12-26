@@ -36,6 +36,8 @@ Students should also present dialectical dialogues in seminar rotation. Spoken l
 
 Students should also archive presented dialogues with dated revisions. Versioned dialogues show evolving listening skill.
 
+Students should also grade listening quality in peer dialogues. Graded listening prevents monologue habits in apologetic practice.
+
 ## Key ideas
 - Schaeffer dialectical apologetics L Abri conversation long listening existential answers community credibility.
 - Presupposition analysis modern movements existentialism naturalism theology internal critique lectures fair summary.

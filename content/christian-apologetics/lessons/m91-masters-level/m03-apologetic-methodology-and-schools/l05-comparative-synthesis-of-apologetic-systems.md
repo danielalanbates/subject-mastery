@@ -36,6 +36,8 @@ Students should also present synthesis matrices in seminar rotation. Spoken cell
 
 Students should also archive presented matrices with dated revisions. Versioned matrices show evolving comparative judgment.
 
+Students should also grade matrix honesty in peer syntheses. Graded honesty prevents caricature cells in school comparisons.
+
 ## Key ideas
 - Comparative synthesis starting point authority audience goal schools mapping matrices caricature prevention.
 - Van Til revelation evidential shared evidence Schaeffer modern presuppositions Milbank genealogy starting points.

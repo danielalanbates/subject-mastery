@@ -36,6 +36,8 @@ Students should also present cumulative cases in seminar rotation. Spoken weight
 
 Students should also archive presented cases with dated revisions. Versioned cases show evolving probability judgment.
 
+Students should also grade probability honesty in peer cases. Graded honesty prevents weight inflation in cumulative arguments.
+
 ## Key ideas
 - Edinburgh evidentialism cumulative case probabilities converging lines shared evidence historical logical accumulation.
 - Scottish common sense Reid perceptual judgments starting data realism apologetic foundations reasoning.

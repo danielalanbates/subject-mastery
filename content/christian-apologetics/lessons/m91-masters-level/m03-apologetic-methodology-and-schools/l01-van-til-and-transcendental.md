@@ -36,6 +36,8 @@ Students should also present transcendental arguments in seminar rotation. Spoke
 
 Students should also archive presented arguments with dated revisions. Versioned arguments show evolving judgment over the term.
 
+Students should also grade circularity exposure in peer arguments. Graded exposure prevents slogan theology in seminar papers.
+
 ## Key ideas
 - Van Til presuppositionalism incompatible presuppositions God knowledge transcendental method must presuppose question.
 - Revelation axiom starting point neutral ground refusal principled argument system internal structure.

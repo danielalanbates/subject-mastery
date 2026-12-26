@@ -30,6 +30,8 @@ Students should also audiate mediant cycles before labeling. Internal hearing pr
 
 Students should also trace Wagner leitmotif harmonies transformationally. Character themes move through mediant networks. Narrative and harmony intertwine analyses.
 
+Students should also graph Liszt cycles as circular tours. Closed loops visualize mediant returns elegantly.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

@@ -30,6 +30,8 @@ Students should also test dualist symmetry claims by singing. Undertone melodies
 
 Students should also diagram Riemann function networks spatially. Tonics and dominants become navigable visually. Maps reveal variant relationships.
 
+Students should also compare undertone series audibly synthesized. Hearing tests philosophical constructions directly.
+
 ## Key ideas
 - Dualistic symmetry overtone undertone series major minor mirror constructions Hauptmann.
 - Riemann T D P functions tonics dominants parallels mediants variants networks.

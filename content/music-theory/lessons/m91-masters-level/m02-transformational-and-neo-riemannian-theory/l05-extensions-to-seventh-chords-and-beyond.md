@@ -30,6 +30,8 @@ Students should also notate quartal voicings in jazz standards. Repertory practi
 
 Students should also derive quartal operations from fourth stacks. Stack logic generates consistent transformations. Simple generators organize extensions.
 
+Students should also catalog dominant seventh resolutions transformationally. Tension releases map network directions clearly.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

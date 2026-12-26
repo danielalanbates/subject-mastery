@@ -30,6 +30,8 @@ Students should also visualize orbifold folds with physical models. Tangible quo
 
 Students should also embed popular song chords geometrically. Current repertory tests parsimony models freshly. Geometry meets everyday hearing.
 
+Students should also model jazz ii V I geometrically. Functional paths have measurable parsimony costs.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

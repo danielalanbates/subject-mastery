@@ -25,6 +25,9 @@ Qere statistics books students tabulate perpetual legitimate frequencies distrib
 Divine name Tetragrammaticon translations LORD capitals students explain English Bible conventions. YHWH Adonai perpetual qere LORD substitutions all caps traditions. Students should render divine name passages editions policies footnotes. Understanding advanced level is divine name translation conventions. Capitals signal substitutes. Vowels hybridize names.
  Distribution tables perpetual readings help students predict qere types passages encounter.
 
+Apparatuses BHS kethiv qere entries students read symbols qere notations margins. BHS apparatus qere perpetuum marks kethiv readings students decode. Kethiv qere advanced level is critical apparatus literacy. Symbols encode margins. Editions record traditions.
+
+
 ## Key ideas
 - Kethiv written consonants spellings qere read pronunciations vowels traditions margins record discrepancies.
 - Orthographic plene defective spellings lexical euphemisms numerical readings categories pairs classify.

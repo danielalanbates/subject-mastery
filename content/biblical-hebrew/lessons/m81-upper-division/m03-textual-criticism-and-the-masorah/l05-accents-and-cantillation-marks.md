@@ -25,6 +25,9 @@ Accent Accent spacing rules conjunctive chains words groups students parse. Merc
 Silluq etnachta verse halves students diagram mid verse major pauses second halves. Hebrew verse colon halves accents mirror syntax thought units. Students should map etnachta silluq domains verses. Accents advanced level is verse colon punctuation. Mid pauses half verses. Ends seal wholes.
  Spacing groupings accents give visual syntax students silent reading often overlook entirely.
 
+Accent mistakes chanting students hear errors melodies syntax misunderstandings communities correct. Cantillation errors verse meanings pauses wrong groups words. Students should diagnose chant errors syntax accents. Marks advanced level is oral accent competence. Chants reveal parsing. Errors expose misunderstandings.
+
+
 ## Key ideas
 - Disjunctive accents etnachta tifcha segolta pauses verse clause hierarchies govern domains.
 - Conjunctive accents mercha munach mahpakh connectors words phrases join flows.

@@ -25,6 +25,9 @@ War Scroll eschatology students read sectarian war plans angels lots final battl
 Pesharim commentaries students analyze Habakkuk pesher Teacher Wicked Priest historical allusions sectarian exegesis. Pesharim lemma comment forms contemporary events interpretations. Students should read pesher passages lemma interpretations. Dead Sea Scrolls advanced level is sectarian biblical commentaries. Texts lemma. Events decode prophecies sectarianly.
  Sectarian dualisms war hymns pesharim contexts scrolls students classify provenances carefully.
 
+Damascus Document sectarian rules students read covenant penal codes purity sabbath community laws. Damascus Document admonition laws fragments Zadokite traditions. Students should compare Community Rule Damascus codes sectarian laws. Scrolls Hebrew advanced level is sectarian legal documents. Covenants bind sectaries. Laws govern purity.
+
+
 ## Key ideas
 - Qumran cave scrolls jars fragments biblical books sectarian rules hymns parchment witnesses preserve.
 - Great Isaiah scroll complete ancient Hebrew Bible manuscript cave discoveries publication histories trace.

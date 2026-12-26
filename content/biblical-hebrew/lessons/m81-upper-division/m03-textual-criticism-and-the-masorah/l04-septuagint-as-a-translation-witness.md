@@ -25,6 +25,9 @@ Greek Pentateuch retroversions students practice legal cultic vocabulary equival
 Recensional Greek texts kaige revisions students trace toward proto Masoretic standards corrections. Kaige group Greek revisions Hebrew alignments Second Temple periods. Students should identify revision layers Greek books. Septuagint witness advanced level is Greek recensional histories. Revisers Hebraize Greek. Standards converge Masoretic.
  Recensional layers Greek texts remind students retroversions must date translation stages.
 
+Greek Esther additions students retrovert prayers letters dreams plot expansions Masoretic alignments. Esther Greek additions court documents prayers religious vocabularies insertions. Students should align additions Hebrew Esther scrolls Greek. Translation witness advanced level is Esther Greek expansions criticism. Additions pray Greekly. Plots expand Hebrew.
+
+
 ## Key ideas
 - Septuagint Greek renderings Hebrew Vorlagen retroversions textual histories witnesses reconstruct editions.
 - Jeremiah shorter Greek edition order omissions Hebrew expansions scrolls alignments famous divergence.

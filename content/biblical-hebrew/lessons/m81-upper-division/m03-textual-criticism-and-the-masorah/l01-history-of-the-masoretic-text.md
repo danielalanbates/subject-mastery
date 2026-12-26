@@ -25,6 +25,9 @@ Pointing systems comparative students trace Babylonian Palestinian vowel signs s
 Counts masorah mid letters words verses books students marvel scribal accuracies checks. Middle letter Torah vav counts words verses centers codices masoretic notes. Students should verify counts manuscripts editions examples. History advanced level is masoretic counting accuracies. Letters counted. Centers marked.
  Counting accuracies masoretes impress students manuscripts facsimiles actually inspect closely.
 
+Facsimile inspection Aleppo Leningrad pages scripts vocalizations accents masorah margins students practice. Digital manuscript libraries images codices pages readers study plates. Masoretic history advanced level is facsimile codex literacy. Pages visualize traditions. Hands date centuries.
+
+
 ## Key ideas
 - Proto Masoretic scrolls Second Temple plurality consonantal traditions converge Masoretic standardization.
 - Masoretes guardians consonants vowels accents margins counts letters verses Tiberian schools standardize.

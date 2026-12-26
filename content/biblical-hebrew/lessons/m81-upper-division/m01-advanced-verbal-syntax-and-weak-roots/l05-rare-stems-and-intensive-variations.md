@@ -20,6 +20,11 @@ Pilpel reduplication roots students identify whole root repetitions tremble crus
 Poel nouns denominatives students trace noun derived intensive verbs. Poel verbs denominative nouns roots meanings derive. Students should connect poel lexemes nominal roots. Rare stems advanced level is denominative intensive derivations. Nouns verbalize. Roots intensify.
 
 
+Hithpoel reflexive intensives students identify forms self actions trembling rolling. Hitpolel verbs roots poel reflexive stem prefixes hit assimilations. Students should paradigm hitpolel examples lexicons. Rare stems advanced level is reflexive intensive stem variants. Selves tremble. Roots roll reflexively.
+
+Stem frequency statistics students appreciate common rare distributions Hebrew Bible verbs. Qal niphal piel hiphil dominate token counts rare stems handful lexemes. Students should weight rare stem arguments frequencies texts. Intensive variations advanced level is corpus stem frequency literacy. Common stems rule. Rare stems annotate.
+
+
 ## Key ideas
 - Seven common binyanim qal niphal piel pual hiphil hophal hitpael stem inventories dominate Hebrew verbs.
 - Rare poel polel pilpel stems geminate hollow reduplicative intensive active roots form.

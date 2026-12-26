@@ -20,6 +20,11 @@ Hollow verb waw consecutive forms students parse narrative sequences qum arose f
 Proper names hollow roots students identify names qum names theophoric qam Yahweh arose patterns. Students should parse proper name roots verb histories. Hollow verbs advanced level is onomastics roots. Names remember verbs. Roots hide names.
 
 
+Hollow verb dictionaries notation gimel waw gimel students decode entries roots. Lexicons hollow classes symbols middle weak verbs lookup methods. Students should practice entry searches qum forms paradigms. Middle weak advanced level is lexicon hollow navigation. Symbols encode middles. Entries paradigm verbs.
+
+Hollow verb infinitives students parse qum arise infinitive construct forms. Infinitive hollow forms qum infinitive vowels lengthenings. Students should distinguish infinitive construct absolute hollow forms. Verbs advanced level is infinitive hollow morphology. Infinitives rise. Vowels lengthen.
+
+
 ## Key ideas
 - Hollow verbs middle radical waw yod gimel weak roots qum shuv muth exemplify.
 - Diphthong monophthongization aw ay long vowels medial radicals disappear forms contract.

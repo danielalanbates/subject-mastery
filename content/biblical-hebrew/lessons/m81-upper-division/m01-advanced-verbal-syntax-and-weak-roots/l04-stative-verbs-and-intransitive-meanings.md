@@ -20,6 +20,11 @@ Qal stative perfect vowel classes students distinguish a e classes roots lexemes
 Intransitive daniel? Daniel Aramaic sections Hebrew books kings narratives intransitive verbs passages. Students should parse intransitive clauses narrative divine speech contexts. Meanings advanced level is clause valency exegesis. Subjects act intransitively. Objects absent clauses.
 
 
+Stative syntax nominal clauses students analyze verbless predicates adjectives subjects. Nominal clauses adjective predicates stative meanings clauses copulas implied. Students should translate nominal stative clauses contexts. Intransitive advanced level is nominal clause stativity. Adjectives predicate states. Copulas absent.
+
+Change of state verbs students distinguish stative become verbs hayah be become. Becoming statives transitions qualities events verbs. Students should parse hayah clauses complements names adjectives. Stative verbs advanced level is becoming state transitions. Beings become. Complements predicate changes.
+
+
 ## Key ideas
 - Stative qal verbs quality possession capacity states predicates perfect a e vowel patterns mark.
 - Intransitive verbs motion position change subjects undergo states no direct objects take.

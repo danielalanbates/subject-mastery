@@ -20,6 +20,11 @@ Weak verb parsing drills students should repeat paradigms writing sheets columns
 Lexicon root symbols students decode gimel he aleph notation entries weak classes. Dictionaries BDB HALOT root lists weak notations verbs students lookup roots forms. Students should practice dictionary searches unseen weak verbs methods examinations. Weak roots advanced level is lexicon navigation skills. Roots find entries. Entries explain forms.
 
 
+Final he verbs jussive imperfects students distinguish apocopated forms commands wishes. Jussive lamed he forms final he retained. Apocopation drops he jussive shortenings. Students should parse volitional lamed he forms contexts prayers laws. Weak roots advanced level is volitional final contraction syntax. Jussives shorten. Wishes drop he.
+
+Aleph quiescence orthography manuscripts Students should note aleph spellings vocalizations scrolls editions periods. Aleph final spellings unpointed texts readers vocalize contexts. Lamed aleph advanced level is orthographic vocalization reading. Aleph written. Vowels supplied readers.
+
+
 ## Key ideas
 - Lamed he verbs final he radicals apocopation vowel lengthening perfect suffix contractions parse.
 - Lamed aleph verbs final aleph quiescence vocalizations imperfect participle forms retain.

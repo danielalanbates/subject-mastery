@@ -20,6 +20,11 @@ Segholate nouns students paradigm melekh king construct plural vowel reductions.
 Guttural verbs niphal piel stems students parse derived forms guttural roots. Niphal Niphal forms guttural shewa restrictions vowel vocalizations. Students should paradigm derived stems guttural verbs. Lengthening advanced level is derived stem phonology. Stems interact gutturals. Vowels adapt.
 
 
+Ayin verbs students paradigm raah see guttural hollow interactions. Raah middle ayin forms vowels lowerings participle raah seer nouns. Students should conjugate raah across stems. Guttural roots advanced level is ayin medial verb paradigms. Raah sees. Ayin lowers vowels.
+
+Ugaritic cognates guttural phonology students preview comparative Semitic histories. Proto Semitic laryngeals pharyngeals Hebrew outcomes comparative reconstructions. Students should connect guttural lengthenings diachronic phonology. Lengthening advanced level is comparative Semitic evidence. Ancestors gutturals. Hebrew outcomes vowels.
+
+
 ## Key ideas
 - Guttural consonants aleph he het ayin laryngeal pharyngeal radicals vowel qualities lower.
 - Dagesh gemination vocal shewa gutturals resist syllable onset restrictions phonology governs.

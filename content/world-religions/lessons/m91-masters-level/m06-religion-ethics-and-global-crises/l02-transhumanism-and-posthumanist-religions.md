@@ -30,6 +30,12 @@ Students should also keep an enhancement movements log for this module. Entries 
 
 Students should then re-read one transhumanist manifesto passage in seminar. Slow reading exposes promises summaries hype or fear. Discussion debates promises soberly directly. Primary futurism corrects secondary polemics here.
 
+Students should also log enhancement movements from assigned readings. Logged movements become seminar comparison material.
+
+Students should also present posthuman briefings in seminar rotation. Spoken risk defense sharpens criteria claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving criteria judgment.
+
 ## Key ideas
 - Transhumanism technological transcendence biological limits enhancement machine intelligence posthumanist religions sacralized versions projects.
 - Humanity Plus singularity literature enhancement trajectories organizational manifestos founding summary neutral evaluation theological before.

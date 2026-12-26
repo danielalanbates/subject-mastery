@@ -30,6 +30,12 @@ Students should also keep a creation care texts log for this module. Entries sho
 
 Students should then re-read Genesis creation passage in seminar. Slow reading exposes stewardship semantics dominion slogans flatten. Discussion debates semantics directly. Primary creation texts correct eco polemics here.
 
+Students should also log creation texts from assigned readings. Logged texts become seminar exegesis material.
+
+Students should also present eco theology briefings in seminar rotation. Spoken priority defense sharpens action claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving action judgment.
+
 ## Key ideas
 - Eco theology creation care scripture tradition ecological science climate ethics duties generations future vulnerable neighbors.
 - Radah shamar Genesis dominion semantics domination readings responsible care weighing Hebrew proof text prevention slogan.

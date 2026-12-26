@@ -30,6 +30,12 @@ Students should also keep a rights cases log for this module. Entries should rec
 
 Students should then re-read Declaration preamble in seminar. Slow reading exposes universal claims particularists test. Discussion debates universality meaning directly. Primary rights text corrects seminar assumptions here.
 
+Students should also log rights cases from assigned readings. Logged cases become seminar friction material.
+
+Students should also present rights briefings in seminar rotation. Spoken model defense sharpens universality claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
+
 ## Key ideas
 - Human rights universal protections particular traditions transcending religious particularism distinct vocabularies moral communities keeping.
 - Universal Declaration postwar drafting diplomats diversity religious amid compromises influences documented assessment history.

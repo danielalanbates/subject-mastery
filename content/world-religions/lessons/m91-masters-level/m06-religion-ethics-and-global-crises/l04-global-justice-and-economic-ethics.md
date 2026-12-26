@@ -30,6 +30,12 @@ Students should also keep a global justice texts log for this module. Entries sh
 
 Students should then re-read Jubilee passage in seminar. Slow reading exposes economic theology headlines flatten. Discussion debates application directly. Primary economics texts correct ideological reflexes here.
 
+Students should also log justice texts from assigned readings. Logged texts become seminar exegesis material.
+
+Students should also present global justice briefings in seminar rotation. Spoken duty defense sharpens policy claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving policy judgment.
+
 ## Key ideas
 - Global justice wealthy societies duties poor neighbors borders across economic ethics markets redistribution vocation weighing.
 - Jubilee gleaning debt release Israelite responsibility laws biblical economic texts close exegesis historical context.

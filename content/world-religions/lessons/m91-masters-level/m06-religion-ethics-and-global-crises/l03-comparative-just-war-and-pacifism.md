@@ -30,6 +30,12 @@ Students should also keep a war ethics criteria log for this module. Entries sho
 
 Students should then re-read Augustine passage in seminar. Slow reading exposes just war reasoning summaries flatten. Discussion debates criteria applicability directly. Primary tradition corrects modern improvisations here.
 
+Students should also log war criteria from assigned readings. Logged criteria become seminar matrix material.
+
+Students should also present war ethics briefings in seminar rotation. Spoken case defense sharpens application claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving application judgment.
+
 ## Key ideas
 - Just war criteria legitimate authority just cause proportionality last resort permission strict moral framework.
 - Pacifism refusal killing altogether Anabaptist Quaker testimonies scripturally grounded ecclesiology peace church witness articulation.

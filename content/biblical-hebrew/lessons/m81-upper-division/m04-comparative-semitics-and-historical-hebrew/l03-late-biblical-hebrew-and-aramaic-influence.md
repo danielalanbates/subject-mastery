@@ -28,6 +28,9 @@ Aramaic loanwords Hebrew late books students catalogue offices edicts treasuries
 Persian period Yehud province students context late books governors Zerubbabel Nehemiah administrations. Yehud coins seals Aramaic Hebrew bilingual province documents. Students should correlate late Hebrew books provincial histories. Late Biblical Hebrew advanced level is Yehud province linguistics. Governors seal Yehud. Books late date.
  Provincial Yehud contexts anchor late book linguistic claims in documented administrations. Documented administrations give late linguistic claims institutional grounding students can cite.
 
+Late Hebrew syntax statistics students compute books relative clauses participles nominal sentences distributions. Quantitative diachrony arguments books features counts. Students should table syntax frequencies Chronicles Ezra Esther. Late Biblical Hebrew advanced level is quantitative late syntax. Counts date books. Features cluster late.
+
+
 ## Key ideas
 - Late Biblical Hebrew Chronicles Ezra Nehemiah Esther Daniel Persian period post exilic syntaxes vocabularies.
 - Aramaic influence imperial lingua franca bilingual books Daniel Ezra passages dialect sections.

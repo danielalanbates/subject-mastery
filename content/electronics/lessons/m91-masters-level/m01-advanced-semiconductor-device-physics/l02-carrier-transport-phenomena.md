@@ -36,6 +36,8 @@ Students should also present transport briefings in seminar rotation. Spoken cal
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving validity judgment.
 
+Students should also grade calibration justification in peer briefings. Graded justification prevents default TCAD setting dependence here.
+
 ## Key ideas
 - Carrier transport phenomena electrons holes motion fields gradients under drift diffusion equations governing baseline device simulation semiconductors.
 - Drift electric fields under transport mobility field velocity drift multiplying approximately profiles field doping sample currents computing equations continuity grounding concretely.

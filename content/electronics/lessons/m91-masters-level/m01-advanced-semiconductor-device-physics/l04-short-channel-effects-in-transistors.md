@@ -36,6 +36,8 @@ Students should also present scaling briefings in seminar rotation. Spoken trend
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving risk judgment.
 
+Students should also grade scaling claim realism in peer briefings. Graded realism prevents square law abuse at short channels.
+
 ## Key ideas
 - Short channel effects transistors length channel depletion widths approaching drain induced barrier lowering velocity saturation behavior reshaping transistor.
 - Long channel square law saturation quadratic overdrive gate dependences classically assumptions failure identifying where numerically corrections channel short grounding.

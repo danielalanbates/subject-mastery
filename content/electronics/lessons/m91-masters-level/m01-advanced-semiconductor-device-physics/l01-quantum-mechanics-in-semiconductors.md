@@ -36,6 +36,8 @@ Students should also present band briefings in seminar rotation. Spoken derivati
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
 
+Students should also grade gap prediction honesty in peer briefings. Graded honesty prevents naive band citation in device papers.
+
 ## Key ideas
 - Quantum mechanics semiconductors Bloch waves periodic potentials crystal explaining band structures periodicity from theory.
 - Schrodinger periodic potentials Bloch theorem solutions modulated periodic functions nearly free models gaps deriving emergence electron.

@@ -36,6 +36,8 @@ Students should also present MOS briefings in seminar rotation. Spoken band defe
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving prediction judgment.
 
+Students should also grade threshold prediction method in peer briefings. Graded method prevents nominal only design errors here.
+
 ## Key ideas
 - Advanced metal oxide semiconductor physics MOS capacitor transistor operation extending threshold voltage shifts charges work functions effects channel short.
 - Band diagrams MOS capacitor flat band accumulation depletion inversion regimes sketches bending band each regime carefully voltage gate sweeps tracing.

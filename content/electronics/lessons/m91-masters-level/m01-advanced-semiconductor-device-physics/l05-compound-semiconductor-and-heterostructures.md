@@ -36,6 +36,8 @@ Students should also present heterostructure briefings in seminar rotation. Spok
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving growth judgment.
 
+Students should also grade strain balance justification in peer designs. Graded justification prevents relaxation surprises in epitaxy campaigns.
+
 ## Key ideas
 - Compound semiconductors heterostructures dissimilar materials joining engineered gaps band mobilities elements group combining wells quantum gases dimensional two creating joining.
 - Alloy composition band gap engineering direct indirect transitions tuning bowing parameters interpolation models gaps band using composition beneficially optoelectronics.

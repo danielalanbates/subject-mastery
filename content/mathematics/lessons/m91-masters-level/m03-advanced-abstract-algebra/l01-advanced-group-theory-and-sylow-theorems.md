@@ -17,7 +17,7 @@ Students should also study nilpotent and solvable groups through commutator seri
 Students should also examine free groups presentations generators relations universal properties encoding arbitrary groups generators relations specifications. Nielsen transformations automorphisms free groups Nielsen reduced words algorithms study. Students should construct presentations familiar groups generators relations minimal sets find. Presentation theory underlies fundamental groups topology coverings presentations applications. Algebraic topology's group presentations connect algebra topology fields deeply. Free constructions universal property methods transfer widely mathematics.
 
 Students should also study group cohomology through extensions classified cohomology groups low degrees cocycles coboundaries constructions during advanced group theory study. Extensions groups splitting obstructions cohomology classifies projective representations Schur multipliers physics applications connect. Students should preview group cohomology algebraic topology connections later courses develop. Cohomology language unifies extension problems across algebra topology fields. Group cohomology research traditions graduate algebra sequences introduce.
- Graduate algebra sequences introduce traditions research cohomology group specializing students later. indeed. indeed in practice. indeed there. indeed there too. indeed there.
+ Graduate algebra sequences introduce traditions research cohomology group specializing students later. indeed. indeed in practice. indeed there. indeed there too. indeed there. indeed there too.
 
 ## Key ideas
 - Coset orbit counting Lagrange Sylow theorems constrain subgroup existence conjugacy numbers arithmetic congruences.

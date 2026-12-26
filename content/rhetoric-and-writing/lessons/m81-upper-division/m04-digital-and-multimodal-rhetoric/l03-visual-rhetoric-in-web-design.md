@@ -13,7 +13,7 @@ For practice audit one site visual hierarchy credibility signals accessibility d
 Web typography rhetoric deserves deeper treatment students designing interfaces practice. Typeface personalities geometric humanist slab serif voices brands index, scale modular ratios hierarchies rhythm pages readers scan. Line length measure columns reading speeds screens, leading tracking letter forms legibility vision diversity. Variable fonts responsive typography systems web performance loading crafts modern design teams integrate. Students auditing typography should name type choices hierarchy effects accessibility readings aloud screen simulations. Typography is voice visible pages arguments organizations make before words topics.
 
 Iconography systems visual vocabularies interface literacies global users vary. Icons metaphors mailboxes floppy disks cultural technologies generations decode differently, labels redundant text accessibility standards icon only navigation risks. Illustration styles flat 3D photographic brand illustration systems visual identities coherence sites build. Data visualization web dashboards rhetorical graphics expert audiences next module science links. Students designing visual systems should test icon comprehension users different ages cultures locales deployment markets reach. Visual rhetoric web design advanced level integrates typography iconography imagery layout systems persuasive coherent interfaces. Test symbols users. Types speak visually. Icons translate unevenly.
-
+ Systematic audits pairing heuristic checklists with live user task testing produce findings design teams can act on confidently.
 
 ## Key ideas
 - Web visual rhetoric layout typography color imagery persuade credibility usability before verbal reading.

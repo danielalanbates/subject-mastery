@@ -28,7 +28,7 @@ Students should also interrogate green consumerism in publishing. Eco labels and
 
 Students should also map sacrifice zones in assigned texts. Zip codes and toxins distribute unevenly geographically. Justice mapping grounds ecocritical claims empirically.
 
-Critics should also consult indigenous land histories locally. Settler pastoral ideals erase prior stewardship. Decolonial ecocriticism restores those records fully and very carefully indeed today right now always widely.
+Critics should also consult indigenous land histories locally. Settler pastoral ideals erase prior stewardship. Decolonial ecocriticism restores those records fully and very carefully indeed today right now always widely found.
 
 ## Key ideas
 - First wave wilderness nature writing Glotfelty Rueckert second wave environmental justice.

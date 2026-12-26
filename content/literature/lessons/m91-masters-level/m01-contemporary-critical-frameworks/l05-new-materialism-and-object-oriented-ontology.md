@@ -26,7 +26,7 @@ Students should also address anthropocentrism critiques from ecofeminism. Flat o
 
 Students should also apply thing theory to digital objects. Files, platforms, and algorithms act in reading lives. Materiality includes infrastructure. New materialism meets media studies productively.
 
-Students should also trace server infrastructures materially. Clouds have cables, mines, and cooling systems. Digital materialism grounds virtuality claims very firmly indeed today right now always widely found.
+Students should also trace server infrastructures materially. Clouds have cables, mines, and cooling systems. Digital materialism grounds virtuality claims very firmly indeed today right now always widely found indeed.
 
 ## Key ideas
 - Barad intra action apparatuses agential cuts phenomena diffraction Bennett vibrant matter.

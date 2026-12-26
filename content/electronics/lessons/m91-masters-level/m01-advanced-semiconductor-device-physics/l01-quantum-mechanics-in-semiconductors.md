@@ -30,6 +30,12 @@ Students should also keep a band models log for this module. Entries should reco
 
 Students should then re-read Bloch theorem passage in seminar. Slow reading exposes periodicity reasoning summaries flatten. Discussion debates approximation adequacy directly. Primary solid state texts correct classical habits here.
 
+Students should also log band models from assigned readings. Logged models become seminar modeling material.
+
+Students should also present band briefings in seminar rotation. Spoken derivation defense sharpens confidence claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Quantum mechanics semiconductors Bloch waves periodic potentials crystal explaining band structures periodicity from theory.
 - Schrodinger periodic potentials Bloch theorem solutions modulated periodic functions nearly free models gaps deriving emergence electron.

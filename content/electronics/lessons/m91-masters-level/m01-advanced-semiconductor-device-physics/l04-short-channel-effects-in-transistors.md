@@ -30,6 +30,12 @@ Students should also keep a short channel effects log for this module. Entries s
 
 Students should then re-read Dennard scaling passage in seminar. Slow reading exposes scaling assumption reasoning summaries flatten. Discussion debates scaling continuation directly. Primary scaling theory corrects roadmap optimism here.
 
+Students should also log scaling effects from assigned readings. Logged effects become seminar roadmap material.
+
+Students should also present scaling briefings in seminar rotation. Spoken trend defense sharpens risk claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving risk judgment.
+
 ## Key ideas
 - Short channel effects transistors length channel depletion widths approaching drain induced barrier lowering velocity saturation behavior reshaping transistor.
 - Long channel square law saturation quadratic overdrive gate dependences classically assumptions failure identifying where numerically corrections channel short grounding.

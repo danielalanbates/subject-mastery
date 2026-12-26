@@ -30,6 +30,12 @@ Students should also keep a transport models log for this module. Entries should
 
 Students should then re-read drift diffusion derivation passage in seminar. Slow reading exposes continuity reasoning summaries flatten. Discussion debates equilibrium assumptions directly. Primary transport theory corrects device folklore here.
 
+Students should also log transport models from assigned readings. Logged models become seminar regime material.
+
+Students should also present transport briefings in seminar rotation. Spoken calibration defense sharpens validity claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving validity judgment.
+
 ## Key ideas
 - Carrier transport phenomena electrons holes motion fields gradients under drift diffusion equations governing baseline device simulation semiconductors.
 - Drift electric fields under transport mobility field velocity drift multiplying approximately profiles field doping sample currents computing equations continuity grounding concretely.

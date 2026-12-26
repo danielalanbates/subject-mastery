@@ -30,6 +30,12 @@ Students should also keep a heterostructures log for this module. Entries should
 
 Students should then re-read Kroemer heterostructure passage in seminar. Slow reading exposes invention reasoning summaries flatten. Discussion debates interface hypotheses directly. Primary heterostructure theory corrects alloy folklore here.
 
+Students should also log heterostructure designs from assigned readings. Logged designs become seminar epitaxy material.
+
+Students should also present heterostructure briefings in seminar rotation. Spoken strain defense sharpens growth claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving growth judgment.
+
 ## Key ideas
 - Compound semiconductors heterostructures dissimilar materials joining engineered gaps band mobilities elements group combining wells quantum gases dimensional two creating joining.
 - Alloy composition band gap engineering direct indirect transitions tuning bowing parameters interpolation models gaps band using composition beneficially optoelectronics.

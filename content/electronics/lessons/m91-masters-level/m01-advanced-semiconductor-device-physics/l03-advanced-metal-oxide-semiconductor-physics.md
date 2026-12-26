@@ -30,6 +30,12 @@ Students should also keep a MOS models log for this module. Entries should recor
 
 Students should then re-read MOS capacitor derivation passage in seminar. Slow reading exposes surface potential reasoning summaries flatten. Discussion debates inversion assumptions directly. Primary MOS theory corrects transistor folklore here.
 
+Students should also log MOS models from assigned readings. Logged models become seminar threshold material.
+
+Students should also present MOS briefings in seminar rotation. Spoken band defense sharpens prediction claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving prediction judgment.
+
 ## Key ideas
 - Advanced metal oxide semiconductor physics MOS capacitor transistor operation extending threshold voltage shifts charges work functions effects channel short.
 - Band diagrams MOS capacitor flat band accumulation depletion inversion regimes sketches bending band each regime carefully voltage gate sweeps tracing.

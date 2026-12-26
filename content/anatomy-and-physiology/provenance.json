@@ -1734,7 +1734,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 785
+      "words": 785,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m01-cellular-signaling-and-membrane-biophysics/l02-calcium-microdomains-and-oscillatory": {
       "date": "2026-12-25",
@@ -1745,7 +1752,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 736
+      "words": 736,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m01-cellular-signaling-and-membrane-biophysics/l03-g-protein-coupled-receptor-biased-signaling": {
       "date": "2026-12-25",
@@ -1756,7 +1770,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 744
+      "words": 744,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m01-cellular-signaling-and-membrane-biophysics/l04-mechanotransduction-and-cytoskeletal-tension": {
       "date": "2026-12-25",
@@ -1767,7 +1788,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 722
+      "words": 722,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m01-cellular-signaling-and-membrane-biophysics/l05-epithelial-polarity-and-tight-junction": {
       "date": "2026-12-25",
@@ -1778,7 +1806,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 741
+      "words": 741,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m02-systems-neuroscience-and-neural-circuits/l01-cortical-microcircuits-and-canonical": {
       "date": "2026-12-25",
@@ -1789,7 +1824,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 712
+      "words": 712,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m02-systems-neuroscience-and-neural-circuits/l02-neural-oscillations-and-cross-frequency": {
       "date": "2026-12-25",
@@ -1800,7 +1842,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 687
+      "words": 687,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m02-systems-neuroscience-and-neural-circuits/l03-circadian-clocks-and-sleep-architecture": {
       "date": "2026-12-25",
@@ -1811,7 +1860,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 727
+      "words": 727,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m02-systems-neuroscience-and-neural-circuits/l04-descending-pain-modulation-and-central": {
       "date": "2026-12-25",
@@ -1822,7 +1878,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 709
+      "words": 709,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m02-systems-neuroscience-and-neural-circuits/l05-central-autonomic-network-integration": {
       "date": "2026-12-25",
@@ -1833,7 +1896,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 700
+      "words": 700,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m03-cardiopulmonary-and-vascular-mechanobiology/l01-ventricular-arterial-coupling-and-pressure": {
       "date": "2026-12-25",
@@ -1844,7 +1914,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 728
+      "words": 728,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m03-cardiopulmonary-and-vascular-mechanobiology/l02-endothelial-shear-stress-and-vascular-tone": {
       "date": "2026-12-25",
@@ -1855,7 +1932,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 712
+      "words": 712,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m03-cardiopulmonary-and-vascular-mechanobiology/l03-pulmonary-vascular-remodeling-and-hypoxic": {
       "date": "2026-12-25",
@@ -1866,7 +1950,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 727
+      "words": 727,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m03-cardiopulmonary-and-vascular-mechanobiology/l04-coronary-microcirculation-and-myocardial": {
       "date": "2026-12-25",
@@ -1877,7 +1968,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 711
+      "words": 711,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m03-cardiopulmonary-and-vascular-mechanobiology/l05-lymphatic-pumping-and-interstitial-fluid": {
       "date": "2026-12-25",
@@ -1888,7 +1986,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 726
+      "words": 726,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m04-renal-electrolyte-and-endocrine-systems/l01-tubuloglomerular-feedback-and-macula-densa": {
       "date": "2026-12-25",
@@ -1899,7 +2004,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 743
+      "words": 743,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m04-renal-electrolyte-and-endocrine-systems/l02-renin-angiotensin-aldosterone-axis": {
       "date": "2026-12-25",
@@ -1910,7 +2022,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 742
+      "words": 742,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m04-renal-electrolyte-and-endocrine-systems/l03-integrative-bone-remodeling-and-mineral-axes": {
       "date": "2026-12-25",
@@ -1921,7 +2040,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 744
+      "words": 744,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m04-renal-electrolyte-and-endocrine-systems/l04-adipose-tissue-as-an-endocrine-organ": {
       "date": "2026-12-25",
@@ -1932,7 +2058,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 760
+      "words": 760,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m04-renal-electrolyte-and-endocrine-systems/l05-hypothalamic-pituitary-gonadal-pulsatility": {
       "date": "2026-12-25",
@@ -1943,7 +2076,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 766
+      "words": 766,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m05-mucosal-immunology-and-microbiome-physiology/l01-gut-barrier-architecture-and-enteric-nervous": {
       "date": "2026-12-25",
@@ -1954,7 +2094,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 770
+      "words": 770,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m05-mucosal-immunology-and-microbiome-physiology/l02-microbial-metabolites-and-host-physiology": {
       "date": "2026-12-25",
@@ -1965,7 +2112,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 773
+      "words": 773,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m05-mucosal-immunology-and-microbiome-physiology/l03-immune-tolerance-and-autoimmune-breakdown": {
       "date": "2026-12-25",
@@ -1976,7 +2130,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 802
+      "words": 802,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m05-mucosal-immunology-and-microbiome-physiology/l04-inflammaging-and-cellular-senescence": {
       "date": "2026-12-25",
@@ -1987,7 +2148,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 777
+      "words": 777,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m05-mucosal-immunology-and-microbiome-physiology/l05-neuro-immune-reflexes-and-sickness-behavior": {
       "date": "2026-12-25",
@@ -1998,7 +2166,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 773
+      "words": 773,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m06-translational-human-physiology-and-extreme/l01-microgravity-deconditioning-and-spaceflight": {
       "date": "2026-12-25",
@@ -2009,7 +2184,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 783
+      "words": 783,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m06-translational-human-physiology-and-extreme/l02-hyperbaric-physiology-and-decompression": {
       "date": "2026-12-25",
@@ -2020,7 +2202,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 797
+      "words": 797,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m06-translational-human-physiology-and-extreme/l03-molecular-mechanisms-of-skeletal-muscle": {
       "date": "2026-12-25",
@@ -2031,7 +2220,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 776
+      "words": 776,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m06-translational-human-physiology-and-extreme/l04-physiology-of-human-aging-and-frailty": {
       "date": "2026-12-25",
@@ -2042,7 +2238,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 750
+      "words": 750,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "anatomy-and-physiology/m91-masters-level/m06-translational-human-physiology-and-extreme/l05-quantitative-physiological-modeling": {
       "date": "2026-12-25",
@@ -2053,7 +2256,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 830
+      "words": 830,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

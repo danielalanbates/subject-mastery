@@ -29,7 +29,7 @@ Modal particles na please cohorts students parse volitive politeness emphases pr
  Particle nuances volitives separate polite requests commands translations flattening English words lose.
 
 Volitive forms prayers psalms students collect jussives precatives cohortatives speech acts. Prayer imperfects petitions wishes commands divine addresses. Students should map volitive distributions Psalms. Modal imperfect advanced level is prayer volitive grammar. Jussives assign. Precatives petition God.
- Prayer distributions volitives reveal speech acts psalmists perform God toward. Distributions psalms collected students map speech acts performed verses. Verses collected psalms students analyze speech acts.
+ Prayer distributions volitives reveal speech acts psalmists perform God toward. Distributions psalms collected students map speech acts performed verses. Verses collected psalms students analyze speech acts. Speech acts mapped verses show psalmists intentions clearly.
 
 ## Key ideas
 - Imperfect yiqtol futures obligations permissions possibilities generic habits modal continuum contexts span.

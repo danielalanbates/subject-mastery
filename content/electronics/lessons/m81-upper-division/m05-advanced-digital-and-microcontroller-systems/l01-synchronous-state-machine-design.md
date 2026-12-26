@@ -19,6 +19,9 @@ Students should conclude by comparing one-hot and binary encodings for the traff
 Students should also analyze reset strategies for synchronous machines during seminar discussion. Asynchronous assert with synchronous deassert prevents recovery timing violations. Students should synchronize reset release into each clock domain separately. Unsynchronized resets cause metastability that simulation rarely reveals. Reset-tree design is reliability design. FPGA initialisation and ASIC power-on circuits deserve explicit comparison.
 
 
+Students should also verify FSM safety invariants with assertions in simulation. The traffic example should assert never both greens simultaneously. Students should force illegal input combinations in the testbench and confirm safe recovery. Randomized input sequences discover corner cases directed tests miss. Verification effort should scale with safety consequence. Controllers for vehicles deserve proof-grade attention.
+
+
 ## Key ideas
 - Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.
 - State diagrams transition tables equations next state outputs encodings FSM specifications design formalize.

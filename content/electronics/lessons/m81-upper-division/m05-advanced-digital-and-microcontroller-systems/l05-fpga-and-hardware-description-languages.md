@@ -19,6 +19,9 @@ Students should conclude by closing timing on the laboratory transmitter design.
 Students should also write assertions for protocol handshakes in their testbenches during laboratory work. A ready-valid assertion should check that data stays stable while waiting. Students should enable assertions in simulation and formally where tools allow. Invalid handshake behaviour is a leading source of integration bugs. Assertions turn informal timing expectations into checked contracts. Contract checking scales better than waveform eyeballing.
 
 
+Students should also partition a design between fabric logic and embedded blocks during planning. Multipliers, memories, and processors often belong in hardened blocks. Fabric LUTs should handle glue logic and custom interfaces. Students should justify partition choices by timing and resource reports. Blind fabric implementations waste power and area. Heterogeneous awareness improves FPGA designs measurably.
+
+
 ## Key ideas
 - Verilog VHDL RTL behavioral structural synthesizable subsets always blocks assignments modeling languages describe hardware.
 - Blocking nonblocking semantics procedural sequential schedules registers inferences sensitivity lists races simulation synthesis mismatches hazards.

@@ -19,6 +19,9 @@ Students should conclude by selecting a fieldbus for a factory sensor network sp
 Students should also implement flow control and ring-buffer management for a UART console in firmware. Hardware RTS-CTS lines pause transmission before receiver buffers overflow. Software XON-XOFF works over ideal links but fails through transparent binary data. Students should choose based on cable and peer capabilities explicitly. Ring-buffer overrun counters belong in production diagnostics. Serial programming is buffer management under timing pressure.
 
 
+Students should also decode an I2C transaction with a logic analyzer in a laboratory exercise. They identify start, address, acknowledge, and repeated-start conditions on the trace. Clock stretching by a slow slave should be located and explained. Students should then measure rise times against pull-up values chosen. Bus capacitance budgets stop being abstract after such captures. Protocol analyzers turn waveforms into checkable events.
+
+
 ## Key ideas
 - UART asynchronous start stop framing baud oversampling parity errors buffers interrupts serial links implement.
 - RS232 RS485 single ended differential levels distances multidrop terminations noise immunities physical layers compare.

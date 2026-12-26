@@ -19,6 +19,9 @@ Students should conclude by estimating average memory access time from hit ratio
 Students should also study cache coherence basics for multicore systems in seminar discussion. Hardware protocols keep per-core copies consistent through invalidations and snoops. Students should distinguish MESI states and ownership transfers at a conceptual level. Memory consistency models then formalize which reorderings programmers may assume. This unit previews computer architecture topics beyond embedded systems. Coherence failures produce heisenbugs that timing changes hide and reveal.
 
 
+Students should also compare DRAM refresh overheads against SRAM leakage in embedded power budgets. Refresh cycles consume energy periodically even at idle. SRAM leakage grows with array size and temperature in advanced processes. Students should estimate standby power for two candidate memories in a battery node design. Retention mode choices often dominate sleep-current specifications. Memory technology selection is power architecture.
+
+
 ## Key ideas
 - Hierarchies registers caches RAM disks latencies capacities costs locality temporal spatial exploit levels bridge.
 - Direct mapped set associative fully caches tags indexes blocks valid dirty lines organizations hit.

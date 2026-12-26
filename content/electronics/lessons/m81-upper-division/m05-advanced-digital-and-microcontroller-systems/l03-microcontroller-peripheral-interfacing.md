@@ -19,6 +19,9 @@ Students should conclude by designing a sensor node that samples an ADC channel 
 Students should also configure interrupt priorities and nesting for competing peripherals in a laboratory exercise. A timer overflow that must never be missed outranks a UART byte handler. Students should measure worst-case latency with a GPIO toggle and oscilloscope. Priority inversion under long handlers is a classic embedded failure. Latency budgets should be written before coding begins. Interrupt architecture is real-time architecture.
 
 
+Students should also calibrate an ADC channel against a precision reference in the laboratory session. They sweep input voltages and fit offset and gain errors. Correction coefficients then live in firmware calibration tables. Students should verify residual error after correction across temperature. Uncalibrated converters waste resolution on systematic errors. Calibration converts datasheet accuracy into system accuracy.
+
+
 ## Key ideas
 - GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.
 - Timers counters captures compares PWM duties dead times encoders overflows interrupts motor measurements applications.

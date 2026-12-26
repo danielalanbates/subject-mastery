@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade truncation honesty in peer briefings. Graded honesty prevents chart misuse beyond validity ranges.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving truncation honesty.
+
 ## Key ideas
 - Analytical transient conduction separation variables heat equation solving eigenfunction expansions slabs cylinders spheres temperature histories.
 - Heisler charts lumped capacitance Biot limits exact series testing against design estimates approximating practically charts usage grounding.

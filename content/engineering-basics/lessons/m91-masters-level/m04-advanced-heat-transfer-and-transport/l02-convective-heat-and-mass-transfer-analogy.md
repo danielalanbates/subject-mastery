@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade assumption honesty in peer briefings. Graded honesty prevents analogy overextension beyond ranges.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving assumption honesty.
+
 ## Key ideas
 - Convective heat mass transfer analogy momentum heat species coefficients linking Reynolds analogy turbulent boundary layers friction heat relation.
 - Stanton skin friction coefficient assumptions stating precisely data testing against limits analogy grounding empirical.

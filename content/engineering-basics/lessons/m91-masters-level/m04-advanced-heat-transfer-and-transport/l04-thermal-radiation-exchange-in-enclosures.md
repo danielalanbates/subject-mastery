@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade completeness checks in peer briefings. Graded checks prevent view factor guessing in furnace design.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving completeness honesty.
+
 ## Key ideas
 - Thermal radiation exchange enclosures surfaces among transfer radiative view factors via gray diffuse assumptions simplifying properties surface tractably.
 - Blackbody Planck Stefan Boltzmann laws emissive power total distribution anchoring theory sample temperatures computing magnitudes radiation grounding viscerally.

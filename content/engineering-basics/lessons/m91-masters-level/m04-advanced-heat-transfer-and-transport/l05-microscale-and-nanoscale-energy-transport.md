@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade regime justification in peer briefings. Graded justification prevents Fourier extrapolation to nanodevices.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving regime honesty.
+
 ## Key ideas
 - Microscale nanoscale energy transport Fourier conduction continuum assumptions departing phonon ballistic effects conductivity size dependent nanostructures dominating.
 - Phonon lattice vibrations heat dielectrics carry charge without movement mean free paths scattering mechanisms explaining dependence size conductivity grounding.

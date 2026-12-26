@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade latent accounting completeness in peer briefings. Graded completeness prevents enthalpy errors in casting models.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving accounting honesty.
+
 ## Key ideas
 - Phase change thermodynamics melting freezing boiling condensation equilibria kinetics nucleation interface motion rates governing transformations.
 - Clausius Clapeyron saturation vapor pressure temperature slopes latent heat volume change deriving computation curves saturation accurate.

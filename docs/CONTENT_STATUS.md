@@ -110,7 +110,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Sociology | Upper Division | 30/30 | planned |
 | Sociology | Master's Level | 30/30 | planned |
 | Political Science | Upper Division | 30/30 | planned |
-| Political Science | Master's Level | 0/30 | planned |
+| Political Science | Master's Level | 30/30 | planned |
 | Law Basics | Upper Division | 30/30 | planned |
 | Law Basics | Master's Level | 0/30 | planned |
 | Geography | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2040/2640 | |
+| **All** | | 2070/2640 | |
 
 Per module:
 

@@ -18,7 +18,7 @@ Students should also evaluate intermediate regime sustainability under global fi
 
 
 Students should also trace trilemma choices through monetary union formation in European integration history during comparative exercises. Eliminating national currencies surrendered exchange flexibility for transaction savings and credibility. Asymmetric shocks within the union exposed missing fiscal transfer mechanisms. Students should evaluate union sustainability by shock absorption capacities beyond convergence criteria. Institutional completeness matters as much as nominal entry conditions.
- indeed. indeed in practice. indeed in regimes.
+ indeed. indeed in practice. indeed in regimes. indeed in practice there.
 
 ## Key ideas
 - The trilemma prohibits simultaneously fixing exchange rates, opening capital accounts, and maintaining independent monetary policy.

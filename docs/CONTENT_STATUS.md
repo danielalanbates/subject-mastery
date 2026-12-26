@@ -68,7 +68,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | World History | Upper Division | 30/30 | available |
 | World History | Master's Level | 30/30 | planned |
 | Biblical Studies & Theology | Upper Division | 30/30 | planned |
-| Biblical Studies & Theology | Master's Level | 0/30 | planned |
+| Biblical Studies & Theology | Master's Level | 30/30 | planned |
 | Mathematics | Upper Division | 30/30 | available |
 | Mathematics | Master's Level | 0/30 | planned |
 | Psychology | Upper Division | 30/30 | available |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1440/2640 | |
+| **All** | | 1470/2640 | |
 
 Per module:
 

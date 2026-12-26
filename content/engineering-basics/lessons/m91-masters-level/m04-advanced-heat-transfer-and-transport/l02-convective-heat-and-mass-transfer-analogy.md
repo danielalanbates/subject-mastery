@@ -30,6 +30,12 @@ Students should also keep a transfer analogy log for this module. Entries should
 
 Students should then re-read Reynolds analogy passage in seminar. Slow reading exposes assumptions summaries flatten. Discussion debates assumption adequacy directly. Primary analogy theory corrects correlation habits here.
 
+Students should also log transfer analogies from assigned readings. Logged analogies become seminar assumption material.
+
+Students should also present analogy briefings in seminar rotation. Spoken derivation defense sharpens range claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving range judgment.
+
 ## Key ideas
 - Convective heat mass transfer analogy momentum heat species coefficients linking Reynolds analogy turbulent boundary layers friction heat relation.
 - Stanton skin friction coefficient assumptions stating precisely data testing against limits analogy grounding empirical.

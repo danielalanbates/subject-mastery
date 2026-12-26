@@ -30,6 +30,12 @@ Students should also keep an analytical solutions log for this module. Entries s
 
 Students should then re-read Carslaw Jaeger passage in seminar. Slow reading exposes separation reasoning summaries flatten. Discussion debates eigenfunction completeness directly. Primary conduction texts correct chart habits here.
 
+Students should also log analytical solutions from assigned readings. Logged solutions become seminar derivation material.
+
+Students should also present analytical briefings in seminar rotation. Spoken series defense sharpens truncation claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving truncation judgment.
+
 ## Key ideas
 - Analytical transient conduction separation variables heat equation solving eigenfunction expansions slabs cylinders spheres temperature histories.
 - Heisler charts lumped capacitance Biot limits exact series testing against design estimates approximating practically charts usage grounding.

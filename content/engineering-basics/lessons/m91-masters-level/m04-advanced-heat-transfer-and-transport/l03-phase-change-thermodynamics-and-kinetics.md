@@ -30,6 +30,12 @@ Students should also keep a phase change cases log for this module. Entries shou
 
 Students should then re-read Stefan derivation passage in seminar. Slow reading exposes moving boundary reasoning summaries flatten. Discussion debates similarity assumptions directly. Primary phase change theory corrects exchanger folklore here.
 
+Students should also log phase change cases from assigned readings. Logged cases become seminar regime material.
+
+Students should also present Stefan briefings in seminar rotation. Spoken interface defense sharpens accounting claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving accounting judgment.
+
 ## Key ideas
 - Phase change thermodynamics melting freezing boiling condensation equilibria kinetics nucleation interface motion rates governing transformations.
 - Clausius Clapeyron saturation vapor pressure temperature slopes latent heat volume change deriving computation curves saturation accurate.

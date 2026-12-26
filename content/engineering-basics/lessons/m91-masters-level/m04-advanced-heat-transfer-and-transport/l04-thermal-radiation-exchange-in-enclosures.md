@@ -30,6 +30,12 @@ Students should also keep a radiation enclosures log for this module. Entries sh
 
 Students should then re-read radiosity derivation passage in seminar. Slow reading exposes network reasoning summaries flatten. Discussion debates gray adequacy directly. Primary radiation theory corrects furnace folklore here.
 
+Students should also log enclosure models from assigned readings. Logged models become seminar assumption material.
+
+Students should also present enclosure briefings in seminar rotation. Spoken view factor defense sharpens geometry claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving geometry judgment.
+
 ## Key ideas
 - Thermal radiation exchange enclosures surfaces among transfer radiative view factors via gray diffuse assumptions simplifying properties surface tractably.
 - Blackbody Planck Stefan Boltzmann laws emissive power total distribution anchoring theory sample temperatures computing magnitudes radiation grounding viscerally.

@@ -44,6 +44,8 @@ Students should also plot colon lengths graphically for one oracle. Visual spike
 
 Students should also compare oracle symmetry with psalm symmetry. Shared balance habits unite liturgical and prophetic poetry.
 
+Students should also keep a symmetry evidence log with graded claims. Graded logs prevent enthusiasm from hardening into structure.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

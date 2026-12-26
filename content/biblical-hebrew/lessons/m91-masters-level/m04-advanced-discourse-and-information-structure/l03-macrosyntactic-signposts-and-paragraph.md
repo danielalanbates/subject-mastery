@@ -44,6 +44,8 @@ Students should also contrast episode boundaries in narrative with list boundari
 
 Students should also study genealogy lists as structural separators. Lists often hinge narrative blocks to one another.
 
+Students should also rehearse segmenting aloud by pause placement. Breath groups often confirm written paragraph cues.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

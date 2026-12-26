@@ -44,6 +44,8 @@ Students should also revisit ambiguous references after reading whole stories. W
 
 Students should also diagram speaker changes in rapid dialogue exchanges. Turn diagrams prevent misattributed quotations in notes.
 
+Students should also rehearse tracking aloud with finger marking participants. Embodied marking exposes lost references immediately.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

@@ -10,10 +10,10 @@ Rebirth without transmigrating souls: students examine karma continuities flames
 
 For practice diagram aggregates twelve nidanas emptiness rebirth stream models soul comparisons. Buddhist Metaphysics and the Soul at advanced level is anatta dependent origination emptiness rebirth metaphysics. Students steelmanning no self arguments engage Buddhist persons worldviews respectfully. Aggregates impermanent streams. Emptiness interdependence all dharmas.
 
-Nagarjuna emptiness arguments students formalize tetralemma neither exists nonexists both neither form emptiness views. Emptiness own nature emptied Madhyamaka dialectics provisional ultimate truths. Students should read Mulamadhyamakakarika twenty seven verses world views paradoxes. Buddhist metaphysics soul advanced level is Nagarjuna dialectical emptiness. Views emptied emptiness. Truths two levels conventional ultimate.
+Nagarjuna emptiness arguments students formalize tetralemma neither exists nonexists both neither form emptiness views. Emptiness own nature emptied Madhyamaka dialectics provisional ultimate truths. Students should read the Mulamadhyamakakarika's twenty-seven chapters on world views and paradoxes. Buddhist metaphysics soul advanced level is Nagarjuna dialectical emptiness. Views emptied emptiness. Truths two levels conventional ultimate.
 
 
-Yogacara consciousness only students glimpse Vijanavada mind only stores alaya seeds appearances idealisms Buddhist. Alaya vijnana storehouse consciousness seeds karmas transformation basis idealist metaphysics. Students should compare Yogacara emptiness Madhyamaka Buddhist metaphysics schools. Soul Buddhist metaphysics advanced level is Yogacara consciousness theories. Minds only appearances. Seeds store karmas.
+Yogacara consciousness-only: students glimpse Vijnanavada, mind-only stores (alaya) seeds, appearances, and Buddhist idealisms. Alaya vijnana storehouse consciousness seeds karmas transformation basis idealist metaphysics. Students should compare Yogacara emptiness Madhyamaka Buddhist metaphysics schools. Soul Buddhist metaphysics advanced level is Yogacara consciousness theories. Minds only appearances. Seeds store karmas.
 
 
 Students should diagram twelve nidanas meditation seminars links ignorance craving clinging becoming. Dependent origination visualizations wheels life twelve spokes conditions. Buddhist metaphysics soul advanced level is nidana diagramming meditation. Links condition birth suffering. Cessations liberate nirvana.

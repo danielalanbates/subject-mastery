@@ -15,7 +15,7 @@ Darwin predation wilderness theodicies students examine natural selection wastef
 Animal consciousness moral status students survey sentience capacities pains pleasures interests Singer Regan rights views. Sentience criteria moral considerabilities animals sufferings weights persons duties. Students should compare animal ethics systems wilderness intervention obligations. Theodicy advanced level is animal moral philosophy theologies. Sentiences feel pain. Duties respond sufferings.
 
 
-Scriptural creature theologies students exegete Genesis dominions Romans groanings Revelation peaceable kingdoms. Creature care sabbath beasts Balaam ass Proverbs righteous regard animals texts. Students should build biblical animal theologies suffering eschatologies. Animal suffering advanced level is scriptural creature theology. Groanings creation awaits liberation Romans liberation.
+Scriptural creature theologies students exegete Genesis dominions Romans groanings Revelation peaceable kingdoms. Creature care sabbath beasts Balaam ass Proverbs righteous regard animals texts. Students should build biblical animal theologies suffering eschatologies. Animal suffering advanced level is scriptural creature theology. Groanings of creation await liberation (Romans eight).
 
 
 Murray animal afterlife arguments students study compensations deserved rewards animal heavens capacities. Michael Murray animal resurrection arguments justice sufferings beasts. Students should assess Murray compensation criteria animal persons. Animal suffering advanced level is Murray eschatology animals. Beasts compensated. Justice heavens restores.

@@ -31,7 +31,7 @@ Students should present Adams defeat framework seminars horrendous cases partici
  Argued integrations Adams presentations participation metaphysics students must defend.
 
 Students should conclude horrendous evils seminars pastoral presence eschatological defeats hope reverently. Hopeful reverence trauma theologies students sustain. Horrendous evils advanced level is hopeful presence conclusions. Defeats hoped finally. Presence abides sufferings now.
- Sufferings abides presence students horrendous theologies conclude hopefully. Hopefully sustained students trauma theologies seminar discussions conclude. reverently. indeed in pastoral contexts.
+ Students conclude horrendous-evils theologies hopefully, sustaining hopeful trauma theologies in seminar discussions, reverently, indeed in pastoral contexts.
 
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.

@@ -28,7 +28,7 @@ Students should compare temple cleansing placements Johannine Synoptic chronolog
  Placement debates cleansing scenes teach students harmonization limits Fourth Gospel theologies.
 
 Students should write Johannine authorship evaluations essays patristic internal evidences identities weighed. Apostle elder beloved disciple hypotheses cases cumulative. Johannine question advanced level is authorship comparative essays. Testimonies weigh. Internals constrain.
- Comparative authorship essays force students weigh cumulative evidences rather than single testimonies. Single testimonies relied alone collapse seminar scrutiny cumulative cases survive. Cumulative cases survive scrutiny seminars actually conduct authorship debates. Debates conducted seminars reward cumulative authorship arguments students build. indeed in advanced seminars.
+ Comparative authorship essays force students weigh cumulative evidences rather than single testimonies. Single testimonies relied alone collapse seminar scrutiny cumulative cases survive. Cumulative cases survive scrutiny seminars actually conduct authorship debates. Debates conducted in seminars reward the cumulative authorship arguments students build, indeed in advanced seminars.
 
 ## Key ideas
 - Johannine question Fourth Gospel authorship beloved disciple eyewitness apostle elder identities traditions debate.

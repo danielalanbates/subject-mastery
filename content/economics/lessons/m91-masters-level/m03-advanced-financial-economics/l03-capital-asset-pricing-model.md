@@ -1,0 +1,25 @@
+# Capital Asset Pricing Model
+
+The capital asset pricing model extends portfolio theory to market equilibrium pricing of risk. Sharpe, Lintner, and Mossin independently derived the model in the nineteen sixties from mean-variance optimizing investors facing a risk-free asset. Equilibrium requires all investors hold combinations of the market portfolio and risk-free asset. Expected excess returns are therefore proportional to beta, covariance with the market portfolio scaled by market variance. Only systematic risk earns premium because idiosyncratic risk diversifies away in large portfolios. Students should derive security market lines from tangency conditions rather than memorizing beta pricing.
+
+Beta measures sensitivity of asset returns to market returns through regression or covariance ratios. Market portfolio theoretically includes all risky assets weighted by value, an abstraction no index fully replicates. Proxy errors in beta estimation bias tests toward accepting the model, as Roll argued forcefully. Portfolio betas estimate more precisely than individual security betas through diversification of estimation noise. Students should report beta standard errors and index choices in every CAPM application.
+
+Empirical tests from Black-Jensen-Scholes through Fama-MacBeth cross-sectional regressions shaped decades of evidence. Low-beta assets historically earned higher risk-adjusted returns than CAPM predicts, forming the low volatility anomaly. Size and value factors documented by Fama and French extended pricing beyond market beta alone. Momentum effects further challenged single-factor sufficiency. Consumption-based CAPM variants tied premia to covariance with consumption growth rather than market returns. Each extension retained CAPM logic while enriching systematic risk measurement.
+
+Intertemporal CAPM generalizations incorporate shifting investment opportunities through hedging demands for state variables. Conditional CAPM allows betas and premia to vary with business cycle instruments. Downside beta variants price covariance with negative market realizations separately. Liquidity-adjusted CAPM adds trading friction exposures to pricing kernels. Students should recognize these as CAPM descendants preserving covariance pricing intuition. The core insight survives: expected returns pay for covariance with marginal utility, not total variance.
+
+Practical applications include cost of capital estimation for firms and regulated utilities. Beta relevering adjusts equity betas for target capital structures in valuation exercises. Dividend discount models embed CAPM discount rates for individual projects. Performance evaluation uses Jensen alpha relative to security market lines. Misestimated betas distort hurdle rates measurably for evaluating divisional investments. Students should sensitivity-test valuation conclusions across beta estimation methods routinely.
+
+For practice, students should estimate betas for a portfolio of stocks against two different market proxies. They should run Fama-MacBeth cross-sectional regressions and test intercept significance. They should then examine whether low-beta portfolios earn abnormal returns in their sample. Discussion should address Roll critique implications for their index choice. Replicating a classic CAPM test on modern data teaches both method and skepticism.
+
+Students should also study the equity premium puzzle arising from CAPM calibration with smooth consumption. Mehra and Prescott showed observed premia imply implausibly high risk aversion under representative-agent assumptions. Habit formation, rare disasters, and long-run risk models each attempted resolutions. Heterogeneous agent models with limited participation offer alternative explanations. The puzzle remains instructive because it exposes calibration tensions between asset prices and consumption data. Students should present competing resolutions with their empirical costs stated honestly.
+
+Students should also study international CAPM variants with currency risk factors in advanced reading. Global market portfolios price assets across segmented and integrated capital markets differently. Exchange rate exposures earn premia when markets remain segmented by barriers. Purchasing power parity deviations identify currency factor relevance empirically. Students should state market integration assumptions explicitly in global pricing tests.
+
+
+## Key ideas
+- CAPM equilibrium prices assets by beta covariance with the market portfolio, paying only systematic risk premiums.
+- Beta estimation faces index proxy problems identified by Roll, with portfolio betas proving more reliable than single securities.
+- Cross-sectional tests revealed low-beta, size, value, and momentum patterns extending single-factor pricing empirically.
+- Intertemporal, conditional, downside, and liquidity variants preserve covariance pricing while enriching state-variable measurement.
+- Cost of capital, performance evaluation, and the equity premium puzzle keep CAPM logic central despite empirical anomalies.

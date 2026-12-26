@@ -16,8 +16,8 @@ Students should also study civil rights legal mobilization through impact litiga
 
 Students should also examine disability rights internationalism through independent living movements and UN convention campaigning during social movement study. Disability activists reframed medical charity models toward rights-based barrier removal globally. Students should trace convention drafting participation by disabled people's organizations transnationally. Intersectional movements expanding rights subjects challenge earlier civil rights boundaries instructively. Transnational advocacy effectiveness varies by organizational infrastructure capacities nationally.
 
-Students should also analyze Indigenous rights internationalism through treaty diplomacy networks and UN declaration campaigning during settler-colonial studies. Indigenous delegates built transnational forums transforming domestic sovereignty claims into global norms. Students should trace declaration language negotiations by region and organization representativeness. Free prior informed consent emerged through transnational advocacy accumulation gradually normalized. Indigenous internationalism exemplifies subaltern cosmopolitanism institutionally realized.
- Institutionally realized subaltern cosmopolitanism is exemplified by Indigenous internationalism advocacy networks. indeed.
+Students should also analyze Indigenous rights internationalism through treaty diplomacy networks and UN declaration campaigning during settler-colonial studies. Indigenous delegates built transnational forums transforming domestic sovereignty claims into global norms. Students should trace declaration language negotiations by region and organization representativeness. Free prior informed consent emerged through transnational advocacy accumulation gradually normalized. Indigenous internationalism exemplifies subaltern cosmopolitanism institutionally realized. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Civil rights movements combined litigation, direct action, and electoral organizing leveraging Cold War and federal structures.

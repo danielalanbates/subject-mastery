@@ -16,8 +16,8 @@ Students should also study slave ship archives through Digitized Middle Passage 
 
 Students should also examine emancipation apprenticeships and post-slavery labor experiments following abolition legislation during transition studies. British Caribbean apprenticeship 1834-1838 attempted coerced labor continuity disguised transitional tutelage. United States sharecropping and convict leasing reconstructed labor controls post-emancipation systems. Students should compare freedom's material realizations across emancipation settlements comparatively. Legal abolition initiated labor regime renegotiations protractedly contested. Freedom historiography extends beyond emancipation moments into decades following.
 
-Students should also analyze shipboard resistance through captives' African military experience brought into Middle Passage revolts during maritime history study. Igbo and Kongo captives' coordinated uprisings exploited crew vulnerabilities at water stations opportunistically. Students should map revolt geographies against coastal embarkation regions of origin. African political traditions persisted through Middle Passage resistance practices documented. Maritime rebellion historiography centers captive agency under extreme constraint.
- indeed. indeed in practice. indeed.
+Students should also analyze shipboard resistance through captives' African military experience brought into Middle Passage revolts during maritime history study. Igbo and Kongo captives' coordinated uprisings exploited crew vulnerabilities at water stations opportunistically. Students should map revolt geographies against coastal embarkation regions of origin. African political traditions persisted through Middle Passage resistance practices documented. Maritime rebellion historiography centers captive agency under extreme constraint. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Enslaved resistance spanned everyday infrapolitics through marronage and revolt as continuous repertoires calibrated to surveillance.

@@ -16,8 +16,8 @@ Students should also study revolutionary syndicalism through Rosa Luxemburg mass
 
 Students should also examine labor radicalism in colonial ports through seamen's unions and dock strikes disrupting imperial logistics during connected history study. Lascar and West African seamen networks carried radical literatures across oceanic circuits port-to-port. Students should follow sailors as vectors of syndicalist ideas transnationally. Maritime labor radicalism exploited chokepoint leverage shipping systems strategically. Port-city historiography recovers oceangoing activists archives understate.
 
-Students should also study syndicalist cultural productions through newspapers, songs, and theater sustaining radical identities across defeats during cultural history study. Joe Hill ballads and IWW little magazines transmitted repertoires generationally via print. Students should analyze songbooks as organizing technologies binding migratory workers emotionally. Cultural infrastructures preserved movement memory through repression periods latent. Radical traditions survive organizationally through expressive artifacts demonstrably.
- Demonstrably through expressive artifacts but lost organizationally radical traditions survive repression periods.
+Students should also study syndicalist cultural productions through newspapers, songs, and theater sustaining radical identities across defeats during cultural history study. Joe Hill ballads and IWW little magazines transmitted repertoires generationally via print. Students should analyze songbooks as organizing technologies binding migratory workers emotionally. Cultural infrastructures preserved movement memory through repression periods latent. Radical traditions survive organizationally through expressive artifacts demonstrably. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Syndicalism envisioned revolutionary unions abolishing wage labor through general strike direct action doctrines anti-parliamentary.

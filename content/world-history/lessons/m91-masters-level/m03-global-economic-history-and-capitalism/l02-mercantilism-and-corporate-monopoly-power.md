@@ -16,8 +16,8 @@ Students should also study mercantilist knowledge production through political a
 
 Students should also examine free trade critiques dismantling mercantilist orders through Smithian and Ricardian argumentation during ideology study. Wealth of Nations attacked monopoly privileges as consumer exploitation systemically. Students should connect free trade rhetoric to British industrial interests competitively advantageous. Anti-mercantilist universalism functioned also as hegemonic commercial strategy. Ideology critique applies symmetrically to liberal as protectionist doctrines appropriately.
 
-Students should also analyze asiento contracts and slave-trading monopolies as corporate finance objects during Atlantic history study. Slave trading privileges bundled racial violence into investment securities marketed to metropolitan subscribers. Students should trace insurance and credit instruments underwriting human cargo voyages. Company archives document commodification mechanisms with bureaucratic precision chillingly. Financial abstraction obscured corporeal violence in ledgers systematically.
- Systematically in ledgers corporeal violence was obscured by financial abstraction mechanisms. indeed. indeed in practice. indeed there. indeed there too. indeed. indeed there.
+Students should also analyze asiento contracts and slave-trading monopolies as corporate finance objects during Atlantic history study. Slave trading privileges bundled racial violence into investment securities marketed to metropolitan subscribers. Students should trace insurance and credit instruments underwriting human cargo voyages. Company archives document commodification mechanisms with bureaucratic precision chillingly. Financial abstraction obscured corporeal violence in ledgers systematically. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Mercantilist policy fused trade surpluses, navigation regulation, and bullion accumulation into fiscal-military statecraft systems.

@@ -40,6 +40,8 @@ Students should also grade safeguard quality in peer readings. Graded safeguards
 
 Students should also archive graded readings with dated revisions. Versioned grades show improving safeguard honesty.
 
+Students should also share graded readings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

@@ -40,6 +40,8 @@ Students should also grade constraint respect in peer briefings. Graded respect 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving constraint honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Reader response meaning event text reader between affective poetics emotions aroused interpretation shaping study.
 - Fish interpretive communities strategies communal socially learned meaning production disagreement sample testing demonstration.

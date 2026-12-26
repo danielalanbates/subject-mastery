@@ -40,6 +40,8 @@ Students should also grade residue honesty in peer briefings. Graded honesty pre
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving residue honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Deconstruction Derrida differance meaning differs defers sign chains final presence absence unstable oppositions.
 - Binary reversal speech writing nature culture presence absence hierarchies inverting analysis procedures practice.

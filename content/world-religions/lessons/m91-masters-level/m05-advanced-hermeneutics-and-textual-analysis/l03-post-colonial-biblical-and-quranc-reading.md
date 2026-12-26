@@ -40,6 +40,8 @@ Students should also grade method honesty in peer briefings. Graded honesty prev
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving method honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Postcolonial reading empire resistance hybrid identity biblical Quranic rereading colonial missions liberation movements interrogation.
 - Said Bhabha Spivak orientalism hybridity subaltern voice foundations theory plain restatement jargon shielding prevention.

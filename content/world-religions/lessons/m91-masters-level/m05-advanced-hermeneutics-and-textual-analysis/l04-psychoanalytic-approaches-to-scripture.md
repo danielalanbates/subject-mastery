@@ -40,6 +40,8 @@ Students should also grade fit honesty in peer briefings. Graded honesty prevent
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fit honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Psychoanalytic scripture desire repression family dynamics unconscious symbolism Freud Jung Lacan frameworks rival.
 - Freud illusion obsessional neurosis religion critique fair restatement theological replies before major interlocutor honoring.

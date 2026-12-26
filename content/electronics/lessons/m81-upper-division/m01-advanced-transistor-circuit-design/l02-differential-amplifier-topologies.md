@@ -13,6 +13,9 @@ For practice design diff pairs bias gains loads mirrors common mode ranges offse
 Students should measure common-mode rejection for a discrete diff pair in the laboratory session. They drive both inputs together and record output drift, then drive differentially and record gain. The ratio gives CMRR in decibels for the built circuit. Students should then swap transistors and observe offset changes from mismatch. That swap exercise makes Pelgrom matching concrete. Layout lessons stick once students have held mismatched devices.
 
 
+Students should conclude by designing a MOS diff pair input stage for an op-amp specification exercise. They choose tail current and device dimensions from gain, common-mode range, and offset requirements. Layout planning uses common-centroid placement and dummy edge devices. Students should estimate offset from Pelgrom coefficients and process data. Specifications drive every one of those choices explicitly. Input-stage design is where op-amp quality is decided.
+
+
 ## Key ideas
 - BJT diff pairs long tailed half circuits differential common mode signals tail currents constrain pairs.
 - MOS diff pairs square law overdrives headrooms common ranges matching Pelgrom layout gradients offsets.

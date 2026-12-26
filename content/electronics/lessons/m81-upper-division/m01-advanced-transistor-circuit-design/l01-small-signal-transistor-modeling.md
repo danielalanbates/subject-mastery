@@ -13,6 +13,9 @@ For practice compute hybrid pi MOSFET parameters bias points gains impedances ca
 Students should extract hybrid-pi parameters from a measured bias point in a laboratory exercise. They measure collector current and transconductance from curve-tracer incremental slopes. From those values they compute emitter resistance and intrinsic input resistance. Comparing extracted values with datasheet ranges teaches process and temperature spread. Students should repeat the extraction at two bias currents and observe parameter scaling. Transconductance proportional to collector current is the signature check.
 
 
+Students should conclude by fitting a complete small-signal model to one transistor type across bias conditions. They tabulate transconductance, output resistance, and capacitances at three collector currents. Students should check whether unity-gain frequency stays roughly constant across those biases. That constancy validates the fT concept they will use in amplifier bandwidth estimates. A model that cannot reproduce measured fT is not yet usable for design.
+
+
 ## Key ideas
 - Hybrid pi BJT base emitter resistances transconductance output Early capacitances incremental model parameters.
 - Intrinsic capacitances diffusion junction charges transit poles zeros fT gain bandwidth frequency effects model.

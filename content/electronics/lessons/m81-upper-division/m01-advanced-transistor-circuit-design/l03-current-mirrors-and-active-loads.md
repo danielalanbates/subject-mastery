@@ -13,6 +13,9 @@ For practice design mirrors ratios errors headrooms cascodes impedances active l
 Students should measure mirror accuracy versus compliance voltage in a bench exercise. They sweep the output branch voltage while holding the reference current constant. Deviation from ideal copying shows Early and channel-length effects directly. Students should mark the saturation knee where copying fails. That knee voltage budgets directly against amplifier output swing. Supply headroom planning starts from such measured knees, not ideal formulas.
 
 
+Students should conclude by comparing simple, Wilson, and cascode mirrors in one accuracy table. Columns should list output resistance, compliance voltage, systematic error, and area cost. Students should recommend a topology for a low-voltage battery-powered stage explicitly. That recommendation must sacrifice either accuracy or headroom knowingly. Mirror selection is headroom budgeting under uncertainty. Tables like this belong in design notebooks.
+
+
 ## Key ideas
 - Simple mirrors diode connected copies ratios dimensions areas Early length errors compliance saturations headrooms limit.
 - Wilson cascodes regulated wide swing low voltage shields drains impedances outputs multiply accuracies improve while stacking headroom voltage.

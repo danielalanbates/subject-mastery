@@ -13,6 +13,9 @@ For practice cascade stages gains loadings Miller poles Friis noises couplings b
 Students should cascade two common-emitter stages in a laboratory build and measure overall gain and bandwidth. They should compare measured Miller poles with predictions from input capacitance calculations. Adding a cascode device then shows pole improvement in practice. Students should record noise floor changes as stage order swaps. First-stage noise dominance stops being abstract once measured. Laboratory cascading integrates nearly every transistor topic so far.
 
 
+Students should conclude by architecting a three-stage discrete amplifier on paper. They should justify stage order from noise, gain, and output-drive requirements. Coupling choices and level shifts should appear on the schematic sketch. Students should predict overall gain, input impedance, and dominant pole before building. Laboratory verification then tests the cascade reasoning end to end. Architecture first, soldering second is the professional order.
+
+
 ## Key ideas
 - Stage cascades gains multiply loadings input output impedances interstage interactions overall responses determine.
 - Miller capacitances feedback stages input poles multiply gains splittings dominant bandwidths bottlenecks poles.

@@ -13,6 +13,9 @@ For practice calculate class efficiencies bias conduction distortions heatsink t
 Students should measure efficiency versus output power for a commercial class-AB audio amplifier in a bench test. They compute delivered load power and supply power from rail voltage and current. The efficiency curve rises from near zero at idle to roughly sixty percent at rated output. Students should also observe crossover distortion on an oscilloscope at low output levels. Bias adjustment trades idle dissipation against that visible crossover notch. Thermal imaging of the heatsink completes the lesson.
 
 
+Students should conclude by selecting an amplifier class for three applications in a decision exercise. Battery portables favor class D efficiency, hi-fi receivers favor class AB fidelity, and RF transmitters often use class C or switched modes. Students should justify each selection by efficiency, distortion, and filtering costs. No class wins universally; application constraints decide. That conditional judgment is the lesson's practical endpoint. Examiners probe exactly that conditionality in viva questions.
+
+
 ## Key ideas
 - Class A full conduction quiescent bias efficiencies theoretical quarter half transformer crossovers none distortions heats idle.
 - Class B half conduction push pull theoretical seventy eight percent crossover dead zones AB bias fills.

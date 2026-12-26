@@ -32,6 +32,8 @@ Students should also narrate network readings in prose accompanying. Graphs need
 
 Students should also preserve network drafts versioned dated. Analytic evolution reveals decision making. Archives aid teaching transparency.
 
+Students should also teach isography through favorite scores. Personal repertory motivates graph construction. Engagement precedes abstraction pedagogically.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

@@ -32,6 +32,8 @@ Students should also interview composers about process intentions. Creator testi
 
 Students should also chart process pieces parametric timelines. Density and register arcs become visible. Multidimensional form emerges graphically.
 
+Students should also perform process pieces with trajectory awareness. Embodied timing realizes formal arcs. Playing completes analysis.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

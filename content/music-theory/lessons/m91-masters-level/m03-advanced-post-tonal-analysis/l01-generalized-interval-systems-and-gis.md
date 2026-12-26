@@ -32,6 +32,8 @@ Students should also test GIS embeddings by singing intervals. Vocal realization
 
 Students should also archive GIS constructions with workings shown. Derivations support replication by readers. Transparency strengthens formal claims.
 
+Students should also compare GIS models across repertories. Generality claims need diverse test cases. Scope honesty improves theory credibility.
+
 ## Key ideas
 - Lewin generalized interval systems interval functions embeddings generators cycles.
 - Pitch class modulo arithmetic integer spaces chromatic whole tone interval cycles.

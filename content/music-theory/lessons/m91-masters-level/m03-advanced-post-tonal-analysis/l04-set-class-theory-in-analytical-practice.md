@@ -32,6 +32,8 @@ Students should also audition set segmentations at piano. Realization tests labe
 
 Students should also publish set segmentations with audio examples. Sound evidence accompanies symbolic labels properly. Listeners can verify analyses.
 
+Students should also maintain prime form reference tables handy. Lookup fluency speeds segment analysis. Tools support hearing efficiently.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

@@ -32,6 +32,8 @@ Students should also segment serial pieces by texture audibly. Row counting alon
 
 Students should also memorize aggregate partitions by ear. Hexachord recognition becomes intuitive through listening. Saturation identities train attention.
 
+Students should also design derived rows compositionally experimentally. Inventing rows teaches combinatorial resources. Creation deepens analytical understanding.
+
 ## Key ideas
 - Twelve tone rows P I R RI forms matrices Babbitt Schoenberg Webern operations.
 - Hexachordal combinatoriality aggregates partitions invariants derived rows sources.

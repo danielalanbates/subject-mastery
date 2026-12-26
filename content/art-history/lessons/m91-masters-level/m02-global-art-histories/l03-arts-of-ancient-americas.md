@@ -28,7 +28,7 @@ Students should also address repatriation law and museum holdings. NAGPRA govern
 
 Students should also learn site recording standards professionally. Field documentation underpins publication credibility strongly.
 
-Students should also compare calendar systems across cultures. Timekeeping shaped ritual and agriculture together very deeply indeed.
+Students should also compare calendar systems across cultures. Timekeeping shaped ritual and agriculture together very deeply
 
 Students should also teach glyph readings to descendant audiences. Knowledge sharing honors source communities.
 

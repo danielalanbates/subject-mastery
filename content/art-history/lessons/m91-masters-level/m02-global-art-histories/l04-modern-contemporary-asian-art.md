@@ -26,7 +26,8 @@ Students should also study ink contemporary practices beyond tradition labels. E
 
 Students should also address museum representation of Asian art. Departments and displays remain uneven globally. Curatorial hiring shapes visibility. Institution reform continues steadily.
 
-Students should also read Asian art journals in translation. Regional scholarship circulates unevenly in English even still today very widely found indeed today. now right now always widely found.
+Students should also read Asian art journals in translation. Regional scholarship circulates unevenly in English even still today very widely found indeed today. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Meiji Nihonga Yokoyama Taikan ink revivals Gutai postwar avant gardes happenings Japan.

@@ -30,7 +30,7 @@ Students should also test chapter titles for claim clarity. Vague titles hide we
 
 Architects should also draft conclusions after each chapter. Provisional summaries reveal missing links. Writing endings clarifies beginnings.
 
-Students should also color code chapter dependencies visually. Diagrams expose overloaded bridge chapters very quickly indeed today right now always widely.
+Students should also color code chapter dependencies visually. Diagrams expose overloaded bridge chapters very quickly indeed today right now always widely found.
 
 ## Key ideas
 - Chapter functions burdens sequences dependencies standalone coherence integration balances.

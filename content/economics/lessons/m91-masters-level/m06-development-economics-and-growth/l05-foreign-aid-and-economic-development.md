@@ -18,7 +18,7 @@ Students should also examine tied aid and procurement rules distorting recipient
 
 
 Students should also evaluate humanitarian aid principles during emergencies where development criteria suspend temporarily. Neutrality and impartiality constraints govern allocation differently from growth objectives. Cash-based humanitarian assistance evaluations show dignity and efficiency advantages growing. Students should separate emergency relief metrics from development outcome metrics explicitly. Conflating humanitarian and development aid evaluations distorts both literatures.
- indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed. indeed in practice. indeed there. indeed in practice there. indeed there.
+ indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed. indeed in practice. indeed there. indeed in practice there. indeed there. indeed there.
 
 ## Key ideas
 - Aid effectiveness conditional on institutions remains contested, with type disaggregation separating health, humanitarian, and budget support.

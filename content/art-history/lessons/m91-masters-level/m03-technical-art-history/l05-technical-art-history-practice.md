@@ -36,6 +36,8 @@ Students should also budget replication materials realistically. Experiments fai
 
 Students should also schedule laboratory access months ahead. Instruments book out very quickly seasonally.
 
+Students should also pair laboratory visits with studio time. Hands on making improves technical reading.
+
 ## Key ideas
 - Interdisciplinary collaborations scientists conservators historians curators laboratory studio practice.
 - Minimal noninvasive sampling ethics question design material answerability collaborations.

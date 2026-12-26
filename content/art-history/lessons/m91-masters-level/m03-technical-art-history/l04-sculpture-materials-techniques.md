@@ -30,6 +30,8 @@ Students should also record tool marks photographically detailed. Surface eviden
 
 Students should also weigh casts and cores analytically. Internal structures reveal casting methods very clearly indeed.
 
+Students should also test patina samples chemically. Surface chemistry guides cleaning choices.
+
 ## Key ideas
 - Lost wax bronze casting cire perdue moulds cores foundries chasing patinas finishing.
 - Marble Carrara quarrying pointing bozzetto drilling polishing wood polychromy gilding joinery.

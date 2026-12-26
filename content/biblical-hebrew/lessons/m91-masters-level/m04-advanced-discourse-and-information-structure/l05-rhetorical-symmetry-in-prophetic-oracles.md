@@ -36,6 +36,10 @@ Students should also map refrain placement across a whole prophetic book. Refrai
 
 Students should also read a symmetrical oracle aloud at performance pace. Breath patterns confirm colon balance aurally.
 
+Students should also diagram blessing and curse lists for balance. Covenant sanction lists mirror structural expectations.
+
+Students should also test inclusio claims by exact phrase matching. Exact repetition earns bracket arguments; loose resemblance does not.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

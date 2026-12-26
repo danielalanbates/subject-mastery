@@ -36,6 +36,10 @@ Students should also analyze oath frames introducing sworn speech. Oaths intensi
 
 Students should also trace whisper and shout manner frames. Volume verbs color quoted emotion for hearers.
 
+Students should also analyze sarcastic speech frames in prophetic taunts. Taunt frames signal mocked voices within oracles.
+
+Students should also trace quotation frames around embedded prayers. Prayer frames segment petition units within narratives.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

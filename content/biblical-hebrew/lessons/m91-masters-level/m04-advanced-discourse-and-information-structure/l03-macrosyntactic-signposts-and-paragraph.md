@@ -36,6 +36,10 @@ Students should also examine vocative openings in prophetic addresses. Address s
 
 Students should also study summary clauses that close legal sections. Summaries bracket case collections macro structurally.
 
+Students should also study paragraphing in Judges episode transitions. Rescuers cycles segment the book macro syntactically.
+
+Students should also examine heading formulas in wisdom discourses. Headed collections segment instruction units clearly.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

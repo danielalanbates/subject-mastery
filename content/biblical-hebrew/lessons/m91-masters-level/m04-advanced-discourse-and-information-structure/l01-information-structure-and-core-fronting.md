@@ -36,6 +36,8 @@ Students should also study delayed subjects after verbs in poetic lines. Delay c
 
 Students should also annotate one fronted clause per page in reading journals. Journal accumulation builds pattern recognition over weeks.
 
+Students should also study right dislocation afterthoughts in spoken style passages. Afterthoughts repair tracking when speakers anticipate confusion.
+
 ## Key ideas
 - Information structure given new focal Biblical Hebrew word order discourse signals fronting.
 - Wayyiqtol default narrative pattern deviations explanation clause initial elements marking method.

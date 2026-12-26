@@ -36,6 +36,10 @@ Students should also follow tracking through embedded narratives within narrativ
 
 Students should also chart zero anaphora stretches in battle accounts. Long silent stretches test continuity assumptions rigorously.
 
+Students should also examine participant tracking in courtroom narratives. Litigation scenes load reference tracking with legal stakes.
+
+Students should also drill pronoun antecedent resolution timed exercises. Speed drills consolidate tracking instincts for examinations.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

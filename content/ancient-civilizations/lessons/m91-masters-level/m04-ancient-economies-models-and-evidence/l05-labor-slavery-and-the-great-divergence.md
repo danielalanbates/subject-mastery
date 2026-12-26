@@ -28,6 +28,8 @@ Researchers should also compare ancient and modern slavery carefully. Difference
 
 Students should also study manumission records and freedperson careers. Former slaves appear as artisans and traders widely.
 
+Students should also compare mine mortality evidence across sites. Harsh regimes leave distinctive skeletal signatures.
+
 ## Key ideas
 - Finley slave societies societies with slaves mine latifundia plantation household slavery systems.
 - Free tenant wage artisan slave labor statuses organizations households workshops estates regimes.

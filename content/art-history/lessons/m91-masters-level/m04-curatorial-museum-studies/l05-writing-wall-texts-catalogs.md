@@ -34,6 +34,8 @@ Students should also schedule label proofing before printing deadlines. Late cha
 
 Students should also collect visitor misconceptions systematically. Label revisions should answer real confusions.
 
+Students should also archive superseded label drafts. Editorial history documents interpretation changes.
+
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.
 - Concise evocative label prose reading levels sight distances visitor comprehension timings.

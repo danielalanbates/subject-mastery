@@ -36,6 +36,8 @@ Students should also present convergence briefings in seminar rotation. Spoken e
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving convergence judgment.
 
+Students should also grade asymptotic claims in peer briefings. Graded claims prevent single mesh publication habits here.
+
 ## Key ideas
 - Error estimation discretization mesh refinement convergence systematic studies quantities interest asymptotic tracking values.
 - Richardson extrapolation observed orders exact values estimating refinement sequences intervals uncertainty false precision prevention publication.

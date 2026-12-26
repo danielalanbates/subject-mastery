@@ -36,6 +36,8 @@ Students should also present variation briefings in seminar rotation. Spoken der
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving derivation judgment.
 
+Students should also grade boundary term completeness in peer derivations. Graded completeness prevents neglected natural conditions here.
+
 ## Key ideas
 - Calculus variations functionals extremizing potential energy virtual work principles finite element underpinning formulations structural.
 - Euler Lagrange equations stationarity conditions first variation perturbed paths neighboring functional values comparison derivation.

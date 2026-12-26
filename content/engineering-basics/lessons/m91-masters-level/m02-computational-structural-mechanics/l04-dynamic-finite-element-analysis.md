@@ -36,6 +36,8 @@ Students should also present transient briefings in seminar rotation. Spoken tim
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving dynamics judgment.
 
+Students should also grade timestep justification in peer briefings. Graded justification prevents default integrator dependence here.
+
 ## Key ideas
 - Dynamic finite element time dependent response structures loads mass matrices damping models integrators time governing accuracy.
 - Consistent lumped mass matrices shape functions deriving energetically frequencies predictions comparing formulations effects modeling.

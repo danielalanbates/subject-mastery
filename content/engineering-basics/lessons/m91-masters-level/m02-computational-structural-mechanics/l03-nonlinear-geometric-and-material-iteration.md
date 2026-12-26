@@ -36,6 +36,8 @@ Students should also present nonlinear briefings in seminar rotation. Spoken res
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving solver judgment.
 
+Students should also grade convergence honesty in peer briefings. Graded honesty prevents premature termination in nonlinear runs.
+
 ## Key ideas
 - Nonlinear finite element equilibrium iterative correction cycles geometric material nonlinearity iteration theory governing.
 - Newton Raphson tangent stiffness residuals corrections repeatedly matrices convergence behavior manual iteration revealing viscerally.

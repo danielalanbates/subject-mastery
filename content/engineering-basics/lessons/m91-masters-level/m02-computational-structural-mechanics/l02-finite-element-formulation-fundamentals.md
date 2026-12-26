@@ -36,6 +36,8 @@ Students should also present stiffness derivations in seminar rotation. Spoken a
 
 Students should also archive presented derivations with dated revisions. Versioned derivations show evolving formulation judgment.
 
+Students should also grade element selection reasoning in peer derivations. Graded reasoning prevents library default misuse here.
+
 ## Key ideas
 - Finite element formulation continua discretizing elements nodal unknowns shape functions displacements interpolating values nodal.
 - Bar elements one dimensional linear shape functions axial stiffness matrices elementwise manually assembling systems.

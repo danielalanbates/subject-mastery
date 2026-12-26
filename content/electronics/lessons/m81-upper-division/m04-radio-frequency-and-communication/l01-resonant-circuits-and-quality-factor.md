@@ -16,6 +16,9 @@ Students should measure Q of a laboratory tank circuit from its half-power bandw
 Students should conclude by designing a double-tuned bandpass filter for a receiver preselector exercise. They choose coupling coefficient and loaded Q values for a flat-top passband. Students should simulate the coupled-resonator response and inspect ripple. Adjusting coupling then shows critical versus overcoupled behaviour directly. The exercise connects Q theory to filter shape decisions. Preselector design is where resonant literacy pays rent.
 
 
+Students should also compare air-core, ferrite, and ceramic resonator losses across radio frequencies. Air coils lose mainly through skin effect and proximity effect in windings. Ferrites lose through hysteresis and eddy currents rising with frequency. Ceramic resonators offer stability at modest Q for oscillator references. Students should select resonator technology from frequency, Q, and temperature requirements. Material choice is resonator design, not procurement detail.
+
+
 ## Key ideas
 - Series resonance reactances cancel impedance minima currents maxima voltages magnify Q times elements.
 - Parallel resonance susceptances cancel tank impedances maxima circulating currents dynamic resistances parallel losses.

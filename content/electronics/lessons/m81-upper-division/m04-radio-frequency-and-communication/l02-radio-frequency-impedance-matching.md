@@ -16,6 +16,9 @@ Students should navigate a Smith chart to match a complex antenna load at a desi
 Students should conclude by comparing conjugate power matching with noise matching for a low-noise amplifier stage. Conjugate matching maximizes delivered power but not necessarily noise figure. Optimum noise impedance from the datasheet often differs from conjugate impedance. Students should plot noise circles and select a compromise input network. That compromise is everyday receiver front-end practice. Maximum power and minimum noise are different design targets.
 
 
+Students should also study broadband matching limits imposed by Bode-Fano criteria during seminar work. Reactive loads cannot be matched perfectly over arbitrary bandwidths with passive networks. Students should estimate achievable reflection envelopes for parallel RC loads. That estimate disciplines expectations for wideband antenna matching. Physics, not component cleverness, sets those bounds. Professional matching design starts by respecting them.
+
+
 ## Key ideas
 - Conjugate matches source load impedances complex maximum power transfers available powers sources deliver.
 - Reflection coefficients return losses VSWR standing waves mismatches lines ratios powers reflect measure.

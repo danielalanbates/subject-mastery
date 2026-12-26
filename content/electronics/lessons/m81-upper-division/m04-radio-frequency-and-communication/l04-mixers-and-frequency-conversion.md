@@ -16,6 +16,9 @@ Students should compute image frequencies for a superheterodyne receiver with a 
 Students should conclude by predicting third-order intermodulation products from two blockers in a receiver exercise. Products land at twice one frequency minus the other, and at twice the second minus the first. Students should compute their frequencies and distances from the desired channel. Input-referred intercept points then estimate product levels. Mixer linearity specifications become tangible through such predictions. Spurious-response planning precedes hardware purchase decisions.
 
 
+Students should also measure conversion loss and port isolation for a diode-ring mixer in the laboratory. They drive the local oscillator at specified levels and record IF output. Isolation between LO and RF ports is measured with the signal source off. Those bench numbers anchor the mixer specifications students read in catalogues. Conversion loss varies strongly with LO drive on diode mixers. Drive planning is part of mixer selection.
+
+
 ## Key ideas
 - Heterodyne mixing local oscillator signals sum difference products intermediate frequencies translations spectra convert.
 - Superheterodyne preselectors mixers IF filters amplifiers detectors chains images selectivity sensitivities architectures.

@@ -16,6 +16,9 @@ Students should compute AM sideband power and efficiency for a broadcast transmi
 Students should conclude by computing FM bandwidth with Carson's rule for an FM broadcast channel. Frequency deviation of seventy-five kilohertz with fifteen kilohertz audio gives roughly two hundred kilohertz occupancy. Students should compare that with the allocated two-hundred-kilohertz channel raster. They should also locate significant Bessel sidebands for the deviation ratio. Regulatory channel plans stop being arbitrary after such arithmetic. Spectrum occupancy is modulation mathematics made law.
 
 
+Students should also demodulate FM with a slope detector and measure its linearity limits. The slope detector converts frequency variation to amplitude variation on a tuned skirt. Its output distorts when deviation pushes beyond the linear skirt region. Students should plot detector output against input deviation. Comparison with a phase-locked demodulator shows why modern receivers avoid slope detection. Demodulator choice follows deviation and fidelity requirements.
+
+
 ## Key ideas
 - AM carrier sidebands powers amplitudes envelopes modulation depths overmodulation synchronous envelope detectors information carry.
 - DSB SC SSB suppressed single sideband generations filtering phasing Hilbert spectra powers efficiency save.

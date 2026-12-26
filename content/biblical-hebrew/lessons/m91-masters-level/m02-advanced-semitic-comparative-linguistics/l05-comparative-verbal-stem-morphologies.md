@@ -24,6 +24,10 @@ Students should also practice generating rare stem forms from roots in each lang
 
 Students should finally present a family stem chart with inheritance, innovation, and uncertainty marked separately. The chart should distinguish secure reconstruction from plausible guess. Students conclude by defending one stem function's history. Calibrated charts are the discipline's product.
 
+Students should also examine stem vowel melodies as carriers of function across templates. Melody changes often signal voice distinctions that consonantal roots cannot.
+
+Students should also compare passive stem productivity across Hebrew, Arabic, and Akkadian. Productivity differences reveal each language's preferred voice strategies.
+
 ## Key ideas
 - Semitic stems voice causation reflexivity templates Hebrew binyanim Arabic awzan Akkadian comparison.
 - Causative Hiphil Form IV S-stem prefixes common source daughter phonology functions mapping.

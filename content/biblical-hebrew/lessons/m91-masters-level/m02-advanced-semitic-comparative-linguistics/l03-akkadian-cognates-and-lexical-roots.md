@@ -24,6 +24,10 @@ Students should also study numbers, kinship, and body-part vocabularies as stabl
 
 Students should finally write a lexical note defending one new cognate proposal for a rare Hebrew word. The note must present correspondences, attestations, and rival explanations. Rare words are where cognate work earns its keep. Students conclude with confidence ratings.
 
+Students should also check cognate proposals against Hebrew-Aramaic differentiation carefully. Aramaic mediation sometimes explains forms that direct Akkadian descent cannot.
+
+Students should also record textual attestations with dates for every cognate cited. Undated dictionary forms hide semantic change that arguments need to see.
+
 ## Key ideas
 - Akkadian cuneiform cognates Hebrew roots correspondences sound regular dictionary evidence critical.
 - Semantic divergence narrowing broadening specialization daughter careers cognation not synonymy.

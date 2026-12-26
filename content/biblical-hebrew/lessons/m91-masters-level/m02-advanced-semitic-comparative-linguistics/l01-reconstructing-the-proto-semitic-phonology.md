@@ -24,6 +24,10 @@ Students should also study conditioned mergers, where environment decides outcom
 
 Students should finally present a reconstructed root set for a semantic field, such as body parts or kinship terms. Fields provide dense cognate evidence across daughters. Students conclude by ranking their reconstructions by confidence. Calibrated uncertainty is a research virtue.
 
+Students should also test their proto inventory against newly published cognate sets each term. New evidence should revise reconstructions promptly when correspondences demand it.
+
+Students should also keep confidence ratings attached to every reconstructed segment. High confidence segments earn different weight in arguments than provisional ones.
+
 ## Key ideas
 - Proto-Semitic consonant correspondences Hebrew Arabic Akkadian Ugaritic Ethiopic regularity reconstruction.
 - Emphatic pharyngeal guttural series mergers shifts daughter reflex tables systematic comparison.

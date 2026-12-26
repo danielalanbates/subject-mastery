@@ -24,6 +24,10 @@ Students should also practice reading Ugaritic in transliteration with grammatic
 
 Students should finally present a parallelism analysis pairing one Ugaritic poem with one Hebrew poem. The presentation should argue inheritance, convention, or independence for each feature. Students conclude by stating methodological limits honestly. Comparison ends in calibrated claims.
 
+Students should also compare lament structures in Ugaritic funerary texts with Hebrew psalms of complaint. Shared complaint movements reveal genre conventions across the region.
+
+Students should also catalogue divine council scenes in both literatures. Council imagery frames prophetic visions and psalmic throne songs similarly.
+
 ## Key ideas
 - Ugaritic Ras Shamra poetry parallelism cola pairs Hebrew Psalter shared Canaanite inheritance.
 - Divine epithets El Baal rider clouds bull imagery Hebrew transformation theological adaptation.

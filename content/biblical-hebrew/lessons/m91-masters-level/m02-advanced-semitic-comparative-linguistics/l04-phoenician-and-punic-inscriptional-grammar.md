@@ -24,6 +24,10 @@ Students should also study onomastics, personal names formed with divine element
 
 Students should finally write a grammar sketch of Phoenician based on one corpus of their selection. The sketch must state evidence limits where the corpus is formulaic. Honest scope is scholarly maturity. Students conclude by listing what new inscriptions could change.
 
+Students should also study Phoenician spelling of divine names in votive formulas. Theophoric spelling variation tracks pronunciation change over centuries.
+
+Students should also translate a tomb curse formula and parse its syntax completely. Curse syntax protects the dead with legal threats in durable stone.
+
 ## Key ideas
 - Phoenician Punic consonantal alphabet defective spelling matres lectionis vowel supplementation caution.
 - Funerary votive building formulas tomb curse bless son glossary high frequency core dialect.

@@ -36,6 +36,8 @@ Students should also invite unions and staff into reform planning. Labor voices 
 
 Students should also map decision rights in governance documents. Formal charts reveal where authority actually sits.
 
+Students should also publish acquisition rationales when contested. Explanation demonstrates accountability under pressure.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

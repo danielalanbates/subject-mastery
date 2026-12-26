@@ -36,6 +36,8 @@ Students should also attach sample chapter excerpts to prospectuses. Writing sam
 
 Students should also confirm library and archive access letters. Permissions evidence belongs proposal appendices.
 
+Students should also meet librarians about interlibrary resources. Collections support feasibility claims concretely.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

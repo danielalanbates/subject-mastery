@@ -36,6 +36,8 @@ Students should also plan project endings and handovers carefully. Relationships
 
 Students should also evaluate facilitation skills specifically trained. Hosting is artistic labor requiring preparation.
 
+Students should also debrief facilitators after public sessions. Reflection improves relational practice iteratively.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

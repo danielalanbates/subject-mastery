@@ -16,6 +16,9 @@ Students should formalize Plantinga warrant Plantinga warrant model properly bas
 Alston track record arguments students evaluate doxastic practices reliability circularities mixed systems Christian mystical perceptions. Alston epistemic circularity practices social established overrider systems reliability internal external. Students should compare Alston Plantinga evidentialist justification models. Religious belief epistemology advanced level is Alston track reliability arguments. Practices established socially. Circularities epistemic unavoidable maybe.
 
 
+Students should write justification case analyses beliefs evidentialist Reformed Alstonian models defeaters. Cases God beliefs mystical perceptions testimonies arguments epistemic statuses. Epistemology religious belief advanced level is case based justification essays writing. Models applied beliefs. Defeaters weighed statuses.
+
+
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.
 - Reformed Plantinga proper basicality sensus divinitatis warrant circumstances defeaters Christian beliefs model.

@@ -16,6 +16,9 @@ Students should formalize arguments validity trees premises conclusions seminars
 Swinburne analytic theism students study Bayesian arguments God existence simplicity priors likelihoods cumulative cases. Richard Swinburne Existence God Bayesian natural theologies probability arguments methodologies. Students should reconstruct Swinburne priors premises criticisms philosophers debates. Analytic religion advanced level is Swinburne Bayesian theistic method. Simplicity priors God. Likelihood evidences update beliefs.
 
 
+Students should write argument evaluation essays premises validities soundnesses objections replies theisms atheisms. Essays analytic arguments formalizations scholars debates cumulative. Analytic philosophy religion advanced level is comparative argument essays writing. Validities checked. Soundnesses argued.
+
+
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
 - Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.

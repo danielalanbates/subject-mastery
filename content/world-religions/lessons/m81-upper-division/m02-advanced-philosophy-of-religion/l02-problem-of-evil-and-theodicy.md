@@ -16,6 +16,9 @@ Students should formalize Plantinga FWD modal arguments three premises worlds fe
 Adams horrendous evils students examine defeats integrations identities God presence cruciform participations theodicies. Marilyn Adams Horrendous Evils Life Meanings God intimacy defeats person relative goods. Students should compare Adams Hick Plantinga Rowe arguments frameworks. Evil theodicy advanced level is Adams horrendous defeats theodicy. Balances global insufficient persons. Integrations defeat evils meaningfully eschatologically.
 
 
+Students should write evidential evil evaluations Rowe Plantinga Hick Adams frameworks cases weighed. Comparative evil essays fawns horrors freedoms soul makings. Problem evil theodicy advanced level is comparative evil essays writing. Frameworks weighed. Cases judged sufferings.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

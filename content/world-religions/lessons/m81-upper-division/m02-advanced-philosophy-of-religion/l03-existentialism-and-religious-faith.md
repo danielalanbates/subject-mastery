@@ -16,6 +16,9 @@ Students should read Kierkegaard Concluding Unscientific Postscript subjective t
 Sartre Sartre bad faith students analyze waiter roles self deceptions freedoms facts transcendences projects. Pour soi pour autrui consciousness projects others gazes. Students should diagnose bad faith cases existential freedoms responsibilities. Existentialism faith advanced level is Sartrean bad faith analyses. Selves flee freedoms roles. Projects authentic responsibilities ownership require.
 
 
+Students should write inwardness analyses Kierkegaard Sartre Camus Marcel commitments freedoms absurd cases. Existential essays leaps projects revolts hopes fidelities theologies. Existentialism faith advanced level is comparative existential essays writing. Commitments characterized. Absurds faced projects.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

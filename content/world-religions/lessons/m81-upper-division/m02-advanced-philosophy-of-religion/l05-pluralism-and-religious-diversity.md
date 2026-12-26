@@ -16,6 +16,9 @@ Students should diagram Hick noumena phenomena responses salvations seminars Rea
 Religious diversity demographic arguments students survey world religions adherents plurality beliefs incompatible salvations epistemic peer disagreements. Diversity evidences pluralism exclusivisms peer disagreement epistemologies philosophers. Students should weigh disagreement arguments exclusivist inclusivist responses. Pluralism diversity advanced level is disagreement rationality religious beliefs epistemologies. Peers disagree salvations. Rationalities persist diverse traditions.
 
 
+Students should write salvific diversity evaluations Hick inclusivist exclusivist models truth claims cases. Comparative soteriology essays Real incarnations anonymous graces contradictions. Pluralism diversity advanced level is comparative salvific essays writing. Models weighed. Contradictions confronted honestly.
+
+
 ## Key ideas
 - Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
 - Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.

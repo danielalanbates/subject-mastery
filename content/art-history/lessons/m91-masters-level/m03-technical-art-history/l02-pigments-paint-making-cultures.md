@@ -26,7 +26,7 @@ Students should also address modern synthetic pigment industries. Industrial che
 
 Students should also preserve historic pigment samples responsibly. Reference collections support identification research. Toxic specimens need safe storage. Stewardship balances access hazards carefully.
 
-Students should also grind pigments historically with supervision. Embodied recipes teach tacit workshop knowledge.
+Students should also grind pigments historically with supervision. Embodied recipes teach tacit workshop knowledge well.
 
 ## Key ideas
 - Ultramarine lapis lazuli Afghanistan routes prices gold substitution adulteration trades.

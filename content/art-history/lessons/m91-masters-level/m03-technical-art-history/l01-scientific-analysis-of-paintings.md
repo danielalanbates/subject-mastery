@@ -26,7 +26,7 @@ Students should also archive raw imaging data with metadata. Future reanalysis d
 
 Students should also publish methods appendices fully. Other scholars must replicate findings. Opaque science persuades nobody. Transparency is technical ethics always.
 
-Students should also photograph samples before and after extraction. Visual records document intervention extents permanently.
+Students should also photograph samples before and after extraction. Visual records document intervention extents permanently well.
 
 ## Key ideas
 - Infrared reflectography underdrawings X radiography pentimenti macro XRF elemental maps.

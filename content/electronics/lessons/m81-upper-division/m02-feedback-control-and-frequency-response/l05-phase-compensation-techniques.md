@@ -17,7 +17,7 @@ Students should conclude by comparing lead, lag, and PID compensation for the sa
 
 
 Students should also design lag compensation for a type-one servo with steady-state error limits. They place the lag pole a decade below crossover to limit phase erosion. Integral gain then rises independently through the lag ratio. Students should verify steady-state error against the original specification. They should also confirm that crossover phase margin survives the lag network. Lag design succeeds when accuracy improves without spending margin.
- Accuracy improvements without spending phase margin mark successful lag compensation design outcomes.
+ Accuracy improvements without spending phase margin mark successful lag compensation design outcomes. Successful lag designs improve accuracy without spending the phase margin reserved for robustness.
 
 ## Key ideas
 - Lead compensators phase boosts crossovers zero pole pairs alpha ratios geometric centers derivative noise filtered.

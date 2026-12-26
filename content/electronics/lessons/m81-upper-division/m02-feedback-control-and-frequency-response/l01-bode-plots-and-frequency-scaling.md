@@ -17,7 +17,7 @@ Students should conclude by scaling a normalized low-pass prototype to a kiloher
 
 
 Students should also practice reading phase margins directly from Bode sketches of measured loops. They mark unity-gain crossover and subtract phase from one hundred eighty degrees. That reading predicts ringing severity in step responses. Students should confirm the prediction on an oscilloscope trace. Margin literacy connects frequency plots to time-domain behaviour immediately. It also previews compensation work later in this module.
- Margin literacy connects frequency plots to time-domain ringing behaviour immediately in laboratory work.
+ Margin literacy connects frequency plots to time-domain ringing behaviour immediately in laboratory work. Time-domain ringing predictions follow directly from phase margin readings on Bode sketches.
 
 ## Key ideas
 - Bode magnitude decibel asymptotes break frequencies pole zero slopes twenty decibels decade orders change.

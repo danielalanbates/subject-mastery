@@ -17,7 +17,7 @@ Students should conclude by choosing a feedback topology for a photodiode transi
 
 
 Students should also derive input and output impedances using Blackman's formula in a guided exercise. They null the independent source, measure impedance-driven loop gain, and apply series or shunt limits. Comparing Blackman results with two-port feedback theory checks the algebra. Students should note which configurations raise and which lower each port impedance. Impedance transformation by feedback is a design resource, not a curiosity. Sensor and load matching often dictates topology choice.
- Impedance transformation through feedback is a design resource students should exploit deliberately.
+ Impedance transformation through feedback is a design resource students should exploit deliberately. Deliberate topology selection transforms impedances toward source and load requirements in amplifiers.
 
 ## Key ideas
 - Series shunt voltage sampling current mixing four topologies classified output inputs feedback configurations define.

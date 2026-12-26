@@ -17,7 +17,7 @@ Students should conclude by estimating slew rate limits from compensation capaci
 
 
 Students should also examine nondominant pole locations in Miller-compensated op-amps from datasheet plots. The second pole typically sits a decade above unity-gain frequency in well-designed parts. Students should estimate phase margin loss from that second pole at crossover. They should then explain why capacitive loads erode margin by lowering the output pole. Load-pulled poles explain many breadboard oscillations. Compensation design must therefore include load specifications.
- Load specifications belong inside compensation design because output poles move with capacitive loads.
+ Load specifications belong inside compensation design because output poles move with capacitive loads. Output pole movement with capacitive loads must enter every compensation design specification.
 
 ## Key ideas
 - Miller effect bridging capacitances input output inverting gains apparent input capacitance multiplied one plus gain.

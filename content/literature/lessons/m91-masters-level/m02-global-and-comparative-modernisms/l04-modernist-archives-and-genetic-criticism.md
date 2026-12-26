@@ -32,6 +32,8 @@ Editors should also cite shelfmarks precisely in genetic work. Archive reference
 
 Students should also photograph paper, ink, and binding details. Material features date layers and hands. Physical description belongs in transcription notes.
 
+Students should also compare typewriter and hand revisions. Typing domesticated some drafts visibly. Tools shape genetic layers materially.
+
 ## Key ideas
 - Genetic criticism critique genetique avant textes dossiers manuscripts notebooks drafts revisions.
 - Archival fonds provenance arrangement original order digitization surrogates cataloging standards.

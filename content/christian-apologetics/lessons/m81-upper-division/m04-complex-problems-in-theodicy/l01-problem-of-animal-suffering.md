@@ -31,7 +31,7 @@ Students should present wilderness theodicy defenses seminars laws processes cre
  Articulated goods wilderness defenses examiners evaluate process theodicies fairly.
 
 Students should conclude animal suffering seminars pastoral creature care theodicies humility wilderness goods limits acknowledged. Creaturely humility theodicy limits students profess. Problem animal suffering advanced level is humble creature theodicy conclusions. Goods unknown possibly. Compensations hoped beasts.
-
+ Beasts hoped compensations students creature theodicies present humbly.
 
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.

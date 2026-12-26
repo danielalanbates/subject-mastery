@@ -20,7 +20,7 @@ Students should apply a modern steel column curve to a worked design example in 
 
 
 Students should conclude by writing a stability review checklist for a braced frame design. The checklist should cover effective lengths, bracing points, slenderness limits, and imperfection allowances. It should require a second engineer to verify bracing connections actually exist. Hyatt Regency and Quebec Bridge lessons belong in the checklist's preamble. Such checklists convert theory into inspection practice.
-
+ Inspection practice converts stability theory into habitual bracing verification on real projects.
 
 ## Key ideas
 - Euler critical loads pinned sine modes differential equations inertia lengths end conditions effective factors derive.

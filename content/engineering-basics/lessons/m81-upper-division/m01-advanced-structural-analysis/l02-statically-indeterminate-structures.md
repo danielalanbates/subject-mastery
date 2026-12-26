@@ -20,7 +20,7 @@ Students should present slope-deflection solutions for a portal frame in seminar
 
 
 Students should conclude by comparing force-method and stiffness-method workflows for the same frame. The force method keeps unknowns few but demands compatibility bookkeeping. The stiffness method systematizes unknowns for computer solution. Both rest on compatibility of deformations with equilibrium. Students who can translate between flexibility and stiffness thinking understand indeterminate analysis deeply. Seminar discussion should return to that translation repeatedly.
-
+ Compatibility reasoning deepens when students translate repeatedly between flexibility and stiffness formulations in seminar work.
 
 ## Key ideas
 - Indeterminate reactions exceed equilibrium redundants compatibility deformations stiffnesses unknowns additional equations require.

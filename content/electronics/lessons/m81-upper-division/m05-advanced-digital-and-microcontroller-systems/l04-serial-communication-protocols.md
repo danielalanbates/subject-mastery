@@ -16,6 +16,9 @@ Students should bring up a CAN link between two microcontroller nodes in a labor
 Students should conclude by selecting a fieldbus for a factory sensor network specification. Criteria should include node count, cable length, noise environment, and update rate. CAN suits distributed control with arbitration, while RS-485 suits simple multidrop data. Students should justify termination and grounding from the physical layer chosen. Protocol selection divorced from electrical reality fails in plants. Examiners expect both layers addressed together.
 
 
+Students should also implement flow control and ring-buffer management for a UART console in firmware. Hardware RTS-CTS lines pause transmission before receiver buffers overflow. Software XON-XOFF works over ideal links but fails through transparent binary data. Students should choose based on cable and peer capabilities explicitly. Ring-buffer overrun counters belong in production diagnostics. Serial programming is buffer management under timing pressure.
+
+
 ## Key ideas
 - UART asynchronous start stop framing baud oversampling parity errors buffers interrupts serial links implement.
 - RS232 RS485 single ended differential levels distances multidrop terminations noise immunities physical layers compare.

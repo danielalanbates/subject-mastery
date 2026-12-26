@@ -16,6 +16,9 @@ Students should simulate a small cache trace by hand in a seminar exercise. They
 Students should conclude by estimating average memory access time from hit ratio and miss penalty. A ninety-five percent hit rate with twenty-cycle miss penalty yields roughly two cycles average. Students should then show how miss rate improvements dominate small hit-time optimizations. That arithmetic explains cache research priorities. They should also distinguish compulsory misses no organization can avoid. Trace-driven miss classification belongs in every cache design report.
 
 
+Students should also study cache coherence basics for multicore systems in seminar discussion. Hardware protocols keep per-core copies consistent through invalidations and snoops. Students should distinguish MESI states and ownership transfers at a conceptual level. Memory consistency models then formalize which reorderings programmers may assume. This unit previews computer architecture topics beyond embedded systems. Coherence failures produce heisenbugs that timing changes hide and reveal.
+
+
 ## Key ideas
 - Hierarchies registers caches RAM disks latencies capacities costs locality temporal spatial exploit levels bridge.
 - Direct mapped set associative fully caches tags indexes blocks valid dirty lines organizations hit.

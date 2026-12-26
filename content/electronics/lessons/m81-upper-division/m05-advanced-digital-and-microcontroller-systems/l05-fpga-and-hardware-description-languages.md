@@ -16,6 +16,9 @@ Students should write a synthesizable serial transmitter FSM in Verilog during a
 Students should conclude by closing timing on the laboratory transmitter design. They apply clock constraints and read post-route timing reports. Any negative slack paths should be pipelined or simplified before submission. Students should report utilization percentages for LUTs and flip-flops. Timing closure is a deliverable, not an aspiration. Designs that route once rarely meet specifications.
 
 
+Students should also write assertions for protocol handshakes in their testbenches during laboratory work. A ready-valid assertion should check that data stays stable while waiting. Students should enable assertions in simulation and formally where tools allow. Invalid handshake behaviour is a leading source of integration bugs. Assertions turn informal timing expectations into checked contracts. Contract checking scales better than waveform eyeballing.
+
+
 ## Key ideas
 - Verilog VHDL RTL behavioral structural synthesizable subsets always blocks assignments modeling languages describe hardware.
 - Blocking nonblocking semantics procedural sequential schedules registers inferences sensitivity lists races simulation synthesis mismatches hazards.

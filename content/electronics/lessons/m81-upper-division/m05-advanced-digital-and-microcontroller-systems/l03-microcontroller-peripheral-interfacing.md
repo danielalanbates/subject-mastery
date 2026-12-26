@@ -16,6 +16,9 @@ Students should generate PWM with a timer peripheral and measure duty cycle on a
 Students should conclude by designing a sensor node that samples an ADC channel by DMA into a circular buffer. Timer-triggered conversions should run without CPU intervention each sample. The main loop processes blocks while DMA refills the alternate half. Students should verify no buffer overruns at the sampling rate chosen. Peripheral autonomy like this is the essence of modern microcontroller use. Polling loops belong in early bring-up only.
 
 
+Students should also configure interrupt priorities and nesting for competing peripherals in a laboratory exercise. A timer overflow that must never be missed outranks a UART byte handler. Students should measure worst-case latency with a GPIO toggle and oscilloscope. Priority inversion under long handlers is a classic embedded failure. Latency budgets should be written before coding begins. Interrupt architecture is real-time architecture.
+
+
 ## Key ideas
 - GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.
 - Timers counters captures compares PWM duties dead times encoders overflows interrupts motor measurements applications.

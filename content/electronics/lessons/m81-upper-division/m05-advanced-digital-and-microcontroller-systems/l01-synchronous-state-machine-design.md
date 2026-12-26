@@ -16,6 +16,9 @@ Students should design a traffic-light controller FSM in a seminar exercise. Sta
 Students should conclude by comparing one-hot and binary encodings for the traffic controller. One-hot uses more flops but decodes outputs simply and runs fast. Binary encoding saves registers yet adds decode logic to output paths. Students should state selection criteria tied to their target device. FPGA fabrics favour one-hot, while ASIC flops make binary attractive. Encoding choice is technology-dependent engineering, not dogma.
 
 
+Students should also analyze reset strategies for synchronous machines during seminar discussion. Asynchronous assert with synchronous deassert prevents recovery timing violations. Students should synchronize reset release into each clock domain separately. Unsynchronized resets cause metastability that simulation rarely reveals. Reset-tree design is reliability design. FPGA initialisation and ASIC power-on circuits deserve explicit comparison.
+
+
 ## Key ideas
 - Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.
 - State diagrams transition tables equations next state outputs encodings FSM specifications design formalize.

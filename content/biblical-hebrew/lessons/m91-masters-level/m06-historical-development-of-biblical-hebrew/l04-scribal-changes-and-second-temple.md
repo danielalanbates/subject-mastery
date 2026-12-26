@@ -42,6 +42,8 @@ Students should also log correction hands distinct from main scribes. Second han
 
 Students should also present intervention dossiers in seminar rotation. Spoken motive defense sharpens editorial judgment quickly.
 
+Students should also archive intervention analyses with dated revisions. Versioned analyses show evidence driven editorial change.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

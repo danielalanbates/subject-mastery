@@ -42,6 +42,8 @@ Students should also log analytic constructions by book. Book logs reveal uneven
 
 Students should also present late profiles in seminar rotation. Spoken defense sharpens dating judgment quickly.
 
+Students should also archive late analyses with dated revisions. Versioned analyses show evidence driven dating change.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

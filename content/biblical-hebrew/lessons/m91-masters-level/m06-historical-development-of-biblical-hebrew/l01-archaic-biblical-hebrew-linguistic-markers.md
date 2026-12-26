@@ -42,6 +42,8 @@ Students should also log uncertainty grades beside every marker claimed. Graded 
 
 Students should also present marker dossiers in seminar rotation. Spoken grading sharpens diagnostic judgment quickly.
 
+Students should also archive archaic analyses with dated revisions. Versioned analyses show evidence driven dating change.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

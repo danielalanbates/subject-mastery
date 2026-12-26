@@ -42,6 +42,8 @@ Students should also log feature counts with denominators stated. Stated denomin
 
 Students should also present dating ranges in seminar rotation. Spoken probability defense sharpens methodological judgment quickly.
 
+Students should also archive dating analyses with dated revisions. Versioned analyses show evidence driven range change.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

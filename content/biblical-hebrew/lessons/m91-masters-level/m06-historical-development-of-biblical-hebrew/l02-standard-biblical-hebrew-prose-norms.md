@@ -42,6 +42,8 @@ Students should also log deviation examples found in extensive reading. Logged d
 
 Students should also present deviation catalogues in seminar rotation. Spoken classification sharpens diachronic judgment quickly.
 
+Students should also archive prose analyses with dated revisions. Versioned analyses show evidence driven norm refinement.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

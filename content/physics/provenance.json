@@ -1701,7 +1701,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 764
+      "words": 764,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m01-quantum-field-theory-foundations/l02-path-integrals-in-quantum-mechanics": {
       "date": "2026-12-25",
@@ -1712,7 +1719,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 765
+      "words": 765,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m01-quantum-field-theory-foundations/l03-perturbation-theory-and-feynman-diagrams": {
       "date": "2026-12-25",
@@ -1723,7 +1737,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 960
+      "words": 960,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m01-quantum-field-theory-foundations/l04-regularization-and-the-renormalization-group": {
       "date": "2026-12-25",
@@ -1734,7 +1755,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 849
+      "words": 849,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m01-quantum-field-theory-foundations/l05-spontaneous-symmetry-breaking-and-higgs": {
       "date": "2026-12-25",
@@ -1745,7 +1773,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 803
+      "words": 803,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m02-general-relativity-and-gravitation/l01-equivalence-principle-and-curved-manifolds": {
       "date": "2026-12-25",
@@ -1756,7 +1791,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 772
+      "words": 772,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m02-general-relativity-and-gravitation/l02-geodesics-curvature-and-einstein-equations": {
       "date": "2026-12-25",
@@ -1767,7 +1809,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 811
+      "words": 811,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m02-general-relativity-and-gravitation/l03-schwarzschild-and-kerr-black-holes": {
       "date": "2026-12-25",
@@ -1778,7 +1827,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 1055
+      "words": 1055,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m02-general-relativity-and-gravitation/l04-gravitational-waves-and-binary-inspirals": {
       "date": "2026-12-25",
@@ -1789,7 +1845,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 1088
+      "words": 1088,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m02-general-relativity-and-gravitation/l05-black-hole-thermodynamics-and-hawking": {
       "date": "2026-12-25",
@@ -1800,7 +1863,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 836
+      "words": 836,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l01-fermi-liquid-theory-and-quasiparticles": {
       "date": "2026-12-25",
@@ -1811,7 +1881,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 818
+      "words": 818,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l02-broken-symmetry-and-landau-ginzburg-theory": {
       "date": "2026-12-25",
@@ -1822,7 +1899,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 916
+      "words": 916,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l03-berry-phase-and-topological-insulators": {
       "date": "2026-12-25",
@@ -1833,7 +1917,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 859
+      "words": 859,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l04-quantum-hall-effects-and-anyons": {
       "date": "2026-12-25",
@@ -1844,7 +1935,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 1046
+      "words": 1046,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l05-strongly-correlated-systems-and-mott": {
       "date": "2026-12-25",
@@ -1855,7 +1953,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 928
+      "words": 928,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l01-phase-space-stability-and-bifurcations": {
       "date": "2026-12-25",
@@ -1866,7 +1971,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 741
+      "words": 741,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l02-strange-attractors-and-lyapunov-exponents": {
       "date": "2026-12-25",
@@ -1877,7 +1989,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 858
+      "words": 858,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l03-routes-to-chaos-and-universality": {
       "date": "2026-12-25",
@@ -1888,7 +2007,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 769
+      "words": 769,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l04-hamiltonian-chaos-and-kam-theory": {
       "date": "2026-12-25",
@@ -1899,7 +2025,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 864
+      "words": 864,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l05-solitons-turbulence-and-pattern-formation": {
       "date": "2026-12-25",
@@ -1910,7 +2043,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 718
+      "words": 718,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m05-quantum-information-and-open-systems/l01-density-matrices-and-quantum-entanglement": {
       "date": "2026-12-25",
@@ -1921,7 +2061,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 706
+      "words": 706,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m05-quantum-information-and-open-systems/l02-decoherence-and-master-equations": {
       "date": "2026-12-25",
@@ -1932,7 +2079,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 825
+      "words": 825,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m05-quantum-information-and-open-systems/l03-quantum-algorithms-and-computational": {
       "date": "2026-12-25",
@@ -1943,7 +2097,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 768
+      "words": 768,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m05-quantum-information-and-open-systems/l04-quantum-error-correction-and-fault-tolerance": {
       "date": "2026-12-25",
@@ -1954,7 +2115,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 934
+      "words": 934,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m05-quantum-information-and-open-systems/l05-physical-realizations-of-qubits": {
       "date": "2026-12-25",
@@ -1965,7 +2133,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 825
+      "words": 825,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l01-non-abelian-gauge-theories-and-qcd": {
       "date": "2026-12-25",
@@ -1976,7 +2151,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 856
+      "words": 856,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l02-electroweak-unification-and-flavor-mixing": {
       "date": "2026-12-25",
@@ -1987,7 +2169,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 1003
+      "words": 1003,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l03-neutrino-oscillations-and-mass-mechanisms": {
       "date": "2026-12-25",
@@ -1998,7 +2187,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 734
+      "words": 734,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l04-dark-matter-candidates-and-detection": {
       "date": "2026-12-25",
@@ -2009,7 +2205,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 785
+      "words": 785,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l05-early-universe-baryogenesis-and-inflation": {
       "date": "2026-12-25",
@@ -2020,7 +2223,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 812
+      "words": 812,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

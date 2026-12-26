@@ -40,6 +40,8 @@ Students should also grade seed reporting completeness in peer briefings. Graded
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving reporting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Metaheuristic global search optimization rugged landscapes gradients without genetic annealing simulated swarm particle algorithms stochastic exploring.
 - Simulated annealing temperature acceptance minima local escaping probabilistically cooling schedules varying test function rugged annealing practice dynamics acceptance revealing.

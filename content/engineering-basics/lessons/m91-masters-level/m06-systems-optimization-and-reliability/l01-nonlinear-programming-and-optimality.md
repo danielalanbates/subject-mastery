@@ -40,6 +40,8 @@ Students should also grade scaling treatment in peer formulations. Graded treatm
 
 Students should also archive graded formulations with dated revisions. Versioned grades show improving scaling honesty.
 
+Students should also share graded formulations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Nonlinear programming conditions optimality Kuhn Tucker Karush characterizing constraints inequality equality under qualifications constraint theory.
 - Convex optimization foundations feasible convex sets global minima guaranteeing local conditions sufficient problems design sample testing convexity.

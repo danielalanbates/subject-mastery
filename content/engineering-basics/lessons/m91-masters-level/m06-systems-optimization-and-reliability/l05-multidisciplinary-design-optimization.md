@@ -40,6 +40,8 @@ Students should also grade coupling definition clarity in peer formulations. Gra
 
 Students should also archive graded formulations with dated revisions. Versioned grades show improving coupling honesty.
 
+Students should also share graded formulations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Multidisciplinary design optimization frameworks disciplines coupled coordinating system optima toward thermal controls structures aerodynamics trades variables shared through.
 - MDO formulations problem disciplinary analyses variables exchanging constraints coupling formally graph coupling diagramming sizing aircraft one pathways iteration revealing.

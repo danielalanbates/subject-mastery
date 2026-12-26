@@ -40,6 +40,8 @@ Students should also grade distribution justification in peer analyses. Graded j
 
 Students should also archive graded analyses with dated revisions. Versioned grades show improving justification honesty.
 
+Students should also share graded analyses in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Probabilistic methods structural reliability uncertain loads strengths quantifying limit state functions failure surfaces variable random space defining.
 - Reliability index beta standardized distance failure surface measuring probabilistically problems bar simple computing indices margins safety grounding probabilistically.

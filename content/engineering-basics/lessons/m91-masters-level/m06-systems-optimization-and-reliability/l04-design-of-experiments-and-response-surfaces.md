@@ -40,6 +40,8 @@ Students should also grade aliasing awareness in peer campaign plans. Graded awa
 
 Students should also archive graded plans with dated revisions. Versioned grades show improving aliasing honesty.
 
+Students should also share graded plans in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Design experiments factor spaces simulations efficiently planning response surfaces surrogate models fitting runs planned predictions responses.
 - Factorial designs two level main effects interactions estimating fractional matrices constructing manually aliasing risks teaching small cases.

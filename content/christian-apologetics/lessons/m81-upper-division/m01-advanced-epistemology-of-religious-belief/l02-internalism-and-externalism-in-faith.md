@@ -20,6 +20,9 @@ Reflective equilibrium internal external models students integrate accessible re
 Social epistemology faiths students examine communities testimonies institutions warrant beliefs corporately. Church traditions communal memories beliefs justifications socially distributed. Students should analyze communal externalist models scripture communities. Internalism externalism advanced level is social religious epistemology. Communities warrant beliefs. Individuals trust traditions.
 
 
+Students analyzing faith beliefs should classify internal accessible reasons external reliable processes warrant defeaters cases separately. Hybrid justifications most religious beliefs persons actually hold descriptions fit. Internalism externalism advanced level is case classification discipline. Accesses differ beliefs. Processes warrant differently.
+
+
 ## Key ideas
 - Internalism justified beliefs accessible reflective reasons subjects possess evidence responsibly hold demand.
 - Externalism reliabilist proper function warrant processes reliable faculties environments truth aptness grant.

@@ -20,6 +20,9 @@ Testimonial injustice epistemology students study credibility excess deficits id
 Anonymous testimonies scriptures students evaluate authorial identities testimonial warrants communities traditions. Gospel anonymity apostolic attributions testimonial chains debates. Students should argue gospel testimonial epistemology reductionist standards. Knowledge testimony advanced level is gospel witness anonymity epistemology. Authors unnamed. Communities transmit testimonies.
 
 
+Students evaluating gospel testimonies should apply reductionist anti reductionist standards cases explicitly arguments. Witness chains defeaters credibility conditions testimonial warrants. Testimony advanced level is gospel testimonial epistemology applications. Standards applied. Defeaters weighed.
+
+
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.
 - Reductionist hearer positive reasons reliability sincerity competence evaluations trust require.

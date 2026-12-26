@@ -20,6 +20,9 @@ Natural theology sensus models students compare five proofs creation evidences s
 Idolatry sensus corruptions students trace religious diversity suppressions exchanges worships sacrifices. Universal religion sins Calvin seeds corruptions forms traditions. Students should explain religious plurality sensus fall models without contempt persons. Natural knowledge advanced level is sensus corruption plurality theologies. Seeds corrupt universally. Exchanges idolize creations.
 
 
+Students exegeting Romans one two should trace sensus evidences suppressions conscience judgments sequences arguments. Pauline natural knowledge mechanisms idolatry wrath contexts. Sensus advanced level is Romans epistemology exegesis. Evidences clear. Suppressions exchange glory.
+
+
 ## Key ideas
 - Sensus divinitatis Calvin innate seed religion awareness God implanted humanity universal disposition.
 - Corruptions idolatry superstition fall sensus expressions distortions suppressions seed produces.

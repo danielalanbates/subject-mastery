@@ -20,6 +20,9 @@ Sensitivity analyses students perform varying priors likelihood ranges conclusio
 Independence evidence strands students test overlapping sources Gospels testimonies miracles evidences double counts. Correlated evidences likelihood multiplications inflate confirmations safeguards. Students should map sources dependencies cumulative strands. Cumulative cases advanced level is source independence audits. Strands overlap. Multiplications caution.
 
 
+Students presenting Bayesian cases should state priors likelihoods sources sensitivities appendices arguments inspectable. Transparent toy models examiners credit conclusions proportioned assumptions actually support. Bayesian cumulative advanced level is transparent probabilistic apologetics. Assumptions stated. Posteriors graded.
+
+
 ## Key ideas
 - Bayes theorem priors likelihoods posteriors Bayes factors evidence confirmations update beliefs quantitatively.
 - Cumulative cases independent evidence strands consilience webs weak alone collectively strong arguments form.

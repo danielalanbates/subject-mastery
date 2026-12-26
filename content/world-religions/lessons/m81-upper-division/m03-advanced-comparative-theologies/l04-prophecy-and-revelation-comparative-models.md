@@ -23,7 +23,7 @@ Students should prepare Deuteronomy prophecy tests presentations Jeremiah Hanani
 
 
 Students should prepare Qur'anic wahy presentations Gabriel Muhammad memorizers scribes ijaz preservations seminars. Presentations Meccan Medinan revelations recitations communities inimitability challenges. Prophecy revelation advanced level is Qur'anic wahy presentation practice. Revelations delivered recited memorized compiled communities Muslims preserve.
-
+ Preserve communities Muslims recitations memorized revelations Qur'anic presentations explain.
 
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.

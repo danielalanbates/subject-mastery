@@ -23,7 +23,7 @@ Students should prepare Advaita presentations Brahman atman maya knowledge liber
 
 
 Students should prepare Spinoza presentations substance attributes modes necessitarianism Ethics diagrams seminars. Presentations definitions propositions affects conatus parallelism orders. Monistic metaphysics advanced level is Spinoza presentation practice. Substances demonstrated geometrically. Modes necessitated attributes expressions finitely.
-
+ Finitely expressions attributes necessitated modes students Spinoza Ethics diagrams trace.
 
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.

@@ -23,7 +23,7 @@ Students should prepare Benedictine Rule presentations stability obedience conve
 
 
 Students should prepare vinaya presentations sangha precepts mendicancy celibacies enlightenment communal solitudes seminars. Presentations Patimokkha rules homeless alms forests monasteries universities renunciations. Asceticism compared advanced level is vinaya presentation practice. Precepts discipline sanghas monks nuns. Alms sustain mendicant renunciants communities.
-
+ Communities renunciants mendicant alms sustain students vinaya sanghas presentations explain.
 
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.

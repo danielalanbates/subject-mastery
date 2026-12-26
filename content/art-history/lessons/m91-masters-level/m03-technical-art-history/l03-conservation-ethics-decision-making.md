@@ -24,7 +24,7 @@ Students should also examine sculpture materials techniques next lesson followin
 
 Students should also address repatriation and care responsibilities. Source communities may claim stewardship authority. Conservation ethics extend beyond laboratory walls. Governance is ethical conservation.
 
-Students should also train publics in handling and environment basics. Museum visitors affect light and humidity levels. Education is preventive conservation. Stewardship is shared labor.
+Students should also train publics in handling and environment basics. Museum visitors affect light and humidity levels. Education is preventive conservation. Stewardship is shared labor broadly.
 
 ## Key ideas
 - Brandi restoration theory reversibility recognizability minimal intervention original material respect.

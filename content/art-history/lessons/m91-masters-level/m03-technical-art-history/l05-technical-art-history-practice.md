@@ -26,6 +26,10 @@ Students should also address open data in technical studies. Shared imaging corp
 
 Students should also mentor studio technicians historically. Makers teach scholars tacit knowledge. Reciprocal learning improves reconstructions. Respect flows both directions.
 
+Students should also keep laboratory notebooks meticulously dated. Contemporaneous records support replication claims later because notebooks stay dated.
+
+Practitioners should also share failed reconstructions honestly. Null results guide future experiments valuably. Publication should include dead ends.
+
 ## Key ideas
 - Interdisciplinary collaborations scientists conservators historians curators laboratory studio practice.
 - Minimal noninvasive sampling ethics question design material answerability collaborations.

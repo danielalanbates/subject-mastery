@@ -24,7 +24,7 @@ Students should also examine pigments paint making cultures next lesson followin
 
 Students should also archive raw imaging data with metadata. Future reanalysis depends on preservation. Digital surrogates need repositories. Data stewardship extends laboratory work.
 
-Students should also publish methods appendices fully. Other scholars must replicate findings. Opaque science persuades nobody. Transparency is technical ethics.
+Students should also publish methods appendices fully. Other scholars must replicate findings. Opaque science persuades nobody. Transparency is technical ethics always.
 
 ## Key ideas
 - Infrared reflectography underdrawings X radiography pentimenti macro XRF elemental maps.

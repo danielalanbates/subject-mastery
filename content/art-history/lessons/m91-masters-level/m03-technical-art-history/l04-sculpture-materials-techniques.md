@@ -24,7 +24,7 @@ Students should also examine technical art history practice final lesson followi
 
 Students should also address stone sustainability and quarry histories. Marble extraction landscapes carry environmental costs. Material sourcing is historical geography. Studios depend on extractive worlds.
 
-Students should also document contemporary fabrication technologies. CNC milling and three dimensional printing reshape sculpture now. Digital fabrication extends additive traditions. New tools need art historical study.
+Students should also document contemporary fabrication technologies. CNC milling and three dimensional printing reshape sculpture now. Digital fabrication extends additive traditions. New tools need art historical study urgently.
 
 ## Key ideas
 - Lost wax bronze casting cire perdue moulds cores foundries chasing patinas finishing.

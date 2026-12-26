@@ -24,7 +24,7 @@ Students should also examine conservation ethics decision making next lesson fol
 
 Students should also address modern synthetic pigment industries. Industrial chemistry transformed palettes democratically. New hues enabled new painting movements. Material innovation drives aesthetic change.
 
-Students should also preserve historic pigment samples responsibly. Reference collections support identification research. Toxic specimens need safe storage. Stewardship balances access hazards.
+Students should also preserve historic pigment samples responsibly. Reference collections support identification research. Toxic specimens need safe storage. Stewardship balances access hazards carefully.
 
 ## Key ideas
 - Ultramarine lapis lazuli Afghanistan routes prices gold substitution adulteration trades.

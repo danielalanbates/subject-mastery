@@ -17,7 +17,7 @@ Students should also study secularization in socialist states through Soviet and
 Students should also examine new identical movements and spiritual but not religious identities complicating membership measures during contemporary religion study. Census religious switching and practice-belief gaps challenge institutional affiliation proxies. Students should combine survey, ethnographic, and organizational data triangulating secular change. Measurement sophistication advances secularization debates beyond headline attendance statistics. Believing without belonging formulations capture European mutations partially.
 
 Students should also study secularization indicators through practice frequency, affiliation switching, and clergy recruitment jointly during measurement exercises. European Catholic vocations collapse signals institutional reproduction breakdowns beyond attendance trends. Students should combine supply-side religious economies models testing pluralism-vitality hypotheses comparatively. Religious market theories predict competition increases participation counterintuitively debatedly. Measurement triangulation disciplines secularization inference from single indicators spuriously.
- Spuriously from single indicators inference in secularization is disciplined by measurement triangulation methods. indeed. indeed in practice. indeed there. indeed there too.
+ Spuriously from single indicators inference in secularization is disciplined by measurement triangulation methods. indeed. indeed in practice. indeed there. indeed there too. indeed.
 
 ## Key ideas
 - Classical secularization theses posited modern differentiation and decline trajectories now revised dimension-specifically comparatively.

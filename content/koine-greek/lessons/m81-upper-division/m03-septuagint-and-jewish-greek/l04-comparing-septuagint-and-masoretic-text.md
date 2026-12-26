@@ -12,7 +12,7 @@ For practice align Jeremiah Samuel passages Greek Hebrew scrolls translation tex
 
 Hexaplar Origen recensions Greek revisions toward Hebrew texts students study columns comparisons. Asterisks obols signs additions omissions Hexapla columns Hebrew transliterations Greek versions. Students should trace Aquila Symmachus Theodotion revisers literalisms centuries. Comparing texts advanced level is recensional history Septuagint scholarship. Revisers align Hebrew. Columns compare versions.
 
-Samuel scrolls 4QSam variants Greek agreements famous passages students examine case studies. Nahash king Ammon Nahash passage scroll Greek additions Samuel contexts gaps. Students should collate scroll Greek Hebrew columns textual decisions. Text comparison advanced level is scroll Greek famous variants. Nahash added. Samuel fuller.
+Samuel scrolls 4QSam variants Greek agreements famous passages students examine case studies. the Nahash passage, where scroll and Greek additions fill gaps in Samuel contexts. Students should collate scroll Greek Hebrew columns textual decisions. Text comparison advanced level is scroll Greek famous variants. Nahash added. Samuel fuller.
 
 
 Jeremiah shorter edition students argue literary editions Hebrew compositions Greek translations positions. Jeremiah plusses Hebrew expansions Greek omissions old edition theories. Students should align Jeremiah chapters columns scroll fragments editions. Text comparison advanced level is Jeremiah edition history debates. Short Greek. Long Hebrew. Editions grow.

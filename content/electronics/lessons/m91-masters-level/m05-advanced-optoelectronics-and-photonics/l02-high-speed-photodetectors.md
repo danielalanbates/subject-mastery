@@ -40,6 +40,8 @@ Students should also grade sensitivity claim evidence in peer selections. Graded
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - High speed photodetectors signals electrical to light converting toward terahertz limited bandwidth avalanche PIN photodiodes gain responsivity noise speed trading.
 - PIN operation intrinsic layers carriers drifting sweeping quickly fields electric transit times estimating thickness layer absorber wise calculations ceiling bandwidth grounding estimation.

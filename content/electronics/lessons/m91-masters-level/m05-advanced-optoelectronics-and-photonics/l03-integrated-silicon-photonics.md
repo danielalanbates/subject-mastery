@@ -40,6 +40,8 @@ Students should also grade loss budget completeness in peer briefings. Graded co
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving completeness honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Integrated silicon photonics chips sharing detectors modulators waveguides optical placing circuits photonic scalable enabling compatibility fabrication CMOS economically photonics.
 - Slab waveguide theory mode effective indices core cladding confinement interfaces between modes indices effective computing geometries sample wise silicon intuition design photonic grounding computation.

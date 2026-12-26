@@ -23,7 +23,7 @@ Modern Latin prose styles Neo Latin humanist revivals Ciceronianism debates Eras
 Silver Age poetic diction epic Lucan Statius students contrast prose brevity families. Poetic archaisms neologisms Graecisms syntax licenses epic styles Silver innovations. Students should map Silver Latin literatures prose poetry style systems. Brevity copiousness advanced level is Silver literary system wide. Epics compress violence. Epigrams point.
 
 Ciceronianism later Latin prose standards Renaissance Jesuit schools curricula centuries. Students should trace Cicero model education Latin composition traditions Europe. Brevity copiousness advanced level is reception canon style education. Schools imitate Cicero. Styles ossify revivals.
-
+ Genre comparisons prevent students mistaking epigram brevity norms for universal Silver prose rules.
 
 ## Key ideas
 - Ciceronian copiousness periodic abundance amplifications synonyms exempla republican oratory fullness characterizes.

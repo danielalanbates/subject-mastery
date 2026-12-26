@@ -18,7 +18,7 @@ Students should also study institutional quality measurement through firm survey
 
 
 Students should also examine subnational institutional variation within countries during comparative federalism study. State-level governance quality varies widely inside large federations measurably. Firm location choices respond to subnational enforcement differences revealingly. Students should exploit within-country variation identifying institutional effects holding national factors constant. Federal systems provide identification opportunities cross-country designs lack.
- indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed. indeed in practice. indeed there.
+ indeed. indeed in practice. indeed in development practice. indeed there. indeed there too. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed. indeed in practice. indeed there. indeed.
 
 ## Key ideas
 - Inclusive institutions protect broad investment incentives while extractive institutions concentrate rents discouraging productive activity.

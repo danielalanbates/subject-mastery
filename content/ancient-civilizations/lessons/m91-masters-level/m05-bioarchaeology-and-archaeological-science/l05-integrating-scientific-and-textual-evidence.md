@@ -28,6 +28,10 @@ Analysts should also separate measurement error from model uncertainty. Laborato
 
 Teams should also archive samples for reanalysis. Future methods will ask new questions of old material. Curation preserves interdisciplinary options.
 
+Students should also align laboratory and textual teams early. Joint sampling designs prevent incompatible datasets. Integration planning belongs at project start.
+
+Editors should also require conflict tables in syntheses. Explicit disagreements show readers where uncertainty lives. Hidden tensions undermine integrated histories.
+
 ## Key ideas
 - Tablets papyri inscriptions texts genres rhetoric propaganda corroboration textual criticism biases.
 - Radiocarbon calibration IntCal dendrochronology wiggle matching TL OSL dating methods chronologies.

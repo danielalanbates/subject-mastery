@@ -23,6 +23,9 @@ Social epistemology faiths students examine communities testimonies institutions
 Students analyzing faith beliefs should classify internal accessible reasons external reliable processes warrant defeaters cases separately. Hybrid justifications most religious beliefs persons actually hold descriptions fit. Internalism externalism advanced level is case classification discipline. Accesses differ beliefs. Processes warrant differently.
  Case classifications separate justifications kinds students arguments actually invoke worship contexts.
 
+Students should examine memory testimony perception externalist spiritual parallels religious beliefs formation processes. Social testimonial chains church beliefs external warrant transmissions generations. Internalism externalism faith advanced level is social process warrant. Memories warrant externally. Traditions transmit beliefs.
+
+
 ## Key ideas
 - Internalism justified beliefs accessible reflective reasons subjects possess evidence responsibly hold demand.
 - Externalism reliabilist proper function warrant processes reliable faculties environments truth aptness grant.

@@ -23,6 +23,9 @@ Idolatry sensus corruptions students trace religious diversity suppressions exch
 Students exegeting Romans one two should trace sensus evidences suppressions conscience judgments sequences arguments. Pauline natural knowledge mechanisms idolatry wrath contexts. Sensus advanced level is Romans epistemology exegesis. Evidences clear. Suppressions exchange glory.
  Romans sequences traced carefully prevent sensus slogans replacing Pauline argument steps.
 
+Students should compare sensus models Calvin Plantinga Alston perception faculty mechanisms cases. Experiential overwhelming presence beliefs guilt longings triggers circumstantial awakenings. Sensus divinitatis advanced level is faculty mechanism comparisons. Triggers awaken sensus. Beliefs form basically.
+
+
 ## Key ideas
 - Sensus divinitatis Calvin innate seed religion awareness God implanted humanity universal disposition.
 - Corruptions idolatry superstition fall sensus expressions distortions suppressions seed produces.

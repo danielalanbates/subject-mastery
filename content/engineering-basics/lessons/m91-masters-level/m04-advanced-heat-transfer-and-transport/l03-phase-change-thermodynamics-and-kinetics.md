@@ -40,6 +40,8 @@ Students should also grade latent accounting completeness in peer briefings. Gra
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving accounting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Phase change thermodynamics melting freezing boiling condensation equilibria kinetics nucleation interface motion rates governing transformations.
 - Clausius Clapeyron saturation vapor pressure temperature slopes latent heat volume change deriving computation curves saturation accurate.

@@ -40,6 +40,8 @@ Students should also grade completeness checks in peer briefings. Graded checks 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving completeness honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Thermal radiation exchange enclosures surfaces among transfer radiative view factors via gray diffuse assumptions simplifying properties surface tractably.
 - Blackbody Planck Stefan Boltzmann laws emissive power total distribution anchoring theory sample temperatures computing magnitudes radiation grounding viscerally.

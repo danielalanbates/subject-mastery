@@ -40,6 +40,8 @@ Students should also grade truncation honesty in peer briefings. Graded honesty 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving truncation honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Analytical transient conduction separation variables heat equation solving eigenfunction expansions slabs cylinders spheres temperature histories.
 - Heisler charts lumped capacitance Biot limits exact series testing against design estimates approximating practically charts usage grounding.

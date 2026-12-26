@@ -1,1679 +1,2009 @@
 {
- "lessons": {
-  "ethics/m01-nature-of-ethics/l01-defining-the-moral-domain": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 15,
-   "words": 736
-  },
-  "ethics/m01-nature-of-ethics/l02-descriptive-versus-normative-inquiry": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 13,
-   "words": 797
-  },
-  "ethics/m01-nature-of-ethics/l03-role-of-moral-intuitions": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.1-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 9,
-   "words": 746
-  },
-  "ethics/m01-nature-of-ethics/l04-constructing-a-moral-argument": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 14,
-   "words": 897
-  },
-  "ethics/m01-nature-of-ethics/l05-objectivity-and-moral-truth": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 827
-  },
-  "ethics/m02-relativism-and-universalism/l01-case-for-cultural-relativism": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 56,
-   "words": 847
-  },
-  "ethics/m02-relativism-and-universalism/l02-challenges-to-moral-relativism": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 68,
-   "words": 727
-  },
-  "ethics/m02-relativism-and-universalism/l03-subjectivism-and-individual-opinion": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 111,
-   "words": 687
-  },
-  "ethics/m02-relativism-and-universalism/l04-seeking-universal-moral-claims": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 61,
-   "words": 783
-  },
-  "ethics/m02-relativism-and-universalism/l05-pluralism-and-moral-tolerance": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 46,
-   "words": 736
-  },
-  "ethics/m03-divine-command-and-natural-law/l01-divine-command-theory": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 77,
-   "words": 834
-  },
-  "ethics/m03-divine-command-and-natural-law/l02-euthyphro-dilemma": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "clarity"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 37,
-   "words": 835
-  },
-  "ethics/m03-divine-command-and-natural-law/l03-foundations-of-natural-law": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 95,
-   "words": 834
-  },
-  "ethics/m03-divine-command-and-natural-law/l04-doctrine-of-double-effect": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 32,
-   "words": 843
-  },
-  "ethics/m03-divine-command-and-natural-law/l05-secular-and-sacred-intersections": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 70,
-   "words": 849
-  },
-  "ethics/m04-kantian-ethics-and-deontology/l01-duty-and-the-good-will": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 35,
-   "words": 831
-  },
-  "ethics/m04-kantian-ethics-and-deontology/l02-categorical-imperative": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 1567,
-   "words": 788
-  },
-  "ethics/m04-kantian-ethics-and-deontology/l03-respect-for-persons": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 27,
-   "words": 845
-  },
-  "ethics/m04-kantian-ethics-and-deontology/l04-autonomy-and-moral-agency": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 21,
-   "words": 937
-  },
-  "ethics/m04-kantian-ethics-and-deontology/l05-criticisms-of-rigid-deontology": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 92,
-   "words": 886
-  },
-  "ethics/m05-consequentialism-and-utilitarianism/l01-principle-of-utility": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 60,
-   "words": 753
-  },
-  "ethics/m05-consequentialism-and-utilitarianism/l02-bentham-and-quantitative-hedonism": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 1040,
-   "words": 893
-  },
-  "ethics/m05-consequentialism-and-utilitarianism/l03-mill-and-higher-pleasures": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "quotation"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 10,
-   "words": 780
-  },
-  "ethics/m05-consequentialism-and-utilitarianism/l04-act-versus-rule-utilitarianism": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 27,
-   "words": 809
-  },
-  "ethics/m05-consequentialism-and-utilitarianism/l05-demandingness-objection": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 779
-  },
-  "ethics/m06-virtue-ethics/l01-aristotle-and-eudaimonia": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 115,
-   "words": 958
-  },
-  "ethics/m06-virtue-ethics/l02-doctrine-of-the-mean": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 44,
-   "words": 799
-  },
-  "ethics/m06-virtue-ethics/l03-developing-moral-character": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 69,
-   "words": 904
-  },
-  "ethics/m06-virtue-ethics/l04-practical-wisdom-and-phronesis": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 80,
-   "words": 874
-  },
-  "ethics/m06-virtue-ethics/l05-modern-virtue-ethics": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 112,
-   "words": 838
-  },
-  "ethics/m07-contractualism-and-fairness/l01-social-contract-tradition": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 74,
-   "words": 943
-  },
-  "ethics/m07-contractualism-and-fairness/l02-hobbes-and-the-state-of-nature": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "quotation"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 79,
-   "words": 762
-  },
-  "ethics/m07-contractualism-and-fairness/l03-rawls-and-the-original-position": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 69,
-   "words": 887
-  },
-  "ethics/m07-contractualism-and-fairness/l04-scanlon-and-justifiable-rules": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 92,
-   "words": 954
-  },
-  "ethics/m07-contractualism-and-fairness/l05-critiques-of-contract-theory": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 10,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 56,
-   "words": 791
-  },
-  "ethics/m08-applied-ethics-of-life/l01-moral-status-of-fetuses": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 104,
-   "words": 875
-  },
-  "ethics/m08-applied-ethics-of-life/l02-bodily-autonomy-and-rights": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 48,
-   "words": 882
-  },
-  "ethics/m08-applied-ethics-of-life/l03-euthanasia-and-assisted-dying": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "tts"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 63,
-   "words": 890
-  },
-  "ethics/m08-applied-ethics-of-life/l04-sanctity-of-life": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 52,
-   "words": 905
-  },
-  "ethics/m08-applied-ethics-of-life/l05-quality-of-life-assessments": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 53,
-   "words": 846
-  },
-  "ethics/m09-animals-and-the-environment/l01-moral-status-of-animals": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 726
-  },
-  "ethics/m09-animals-and-the-environment/l02-speciesism-and-equal-consideration": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 863
-  },
-  "ethics/m09-animals-and-the-environment/l03-anthropocentrism-versus-ecocentrism": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual",
-     "quotation"
-    ],
-    "date": "2026-12-18",
-    "edits": 2
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 807
-  },
-  "ethics/m09-animals-and-the-environment/l04-obligations-to-future-generations": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 10,
-   "words": 785
-  },
-  "ethics/m09-animals-and-the-environment/l05-climate-change-and-responsibility": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 732
-  },
-  "ethics/m10-justice-and-global-poverty/l01-theories-of-distributive-justice": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 700
-  },
-  "ethics/m10-justice-and-global-poverty/l02-libertarianism-and-property-rights": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 10,
-   "words": 725
-  },
-  "ethics/m10-justice-and-global-poverty/l03-duty-to-aid": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 882
-  },
-  "ethics/m10-justice-and-global-poverty/l04-cosmopolitanism-versus-nationalism": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 827
-  },
-  "ethics/m10-justice-and-global-poverty/l05-structural-injustice-and-responsibility": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 719
-  },
-  "ethics/m11-ethics-of-emerging-technology/l01-privacy-in-the-digital-age": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "coherence"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 799
-  },
-  "ethics/m11-ethics-of-emerging-technology/l02-algorithmic-bias-and-fairness": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 805
-  },
-  "ethics/m11-ethics-of-emerging-technology/l03-responsibility-for-autonomous-systems": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [
-     "factual"
-    ],
-    "date": "2026-12-18",
-    "edits": 1
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 803
-  },
-  "ethics/m11-ethics-of-emerging-technology/l04-human-enhancement-and-bioethics": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 703
-  },
-  "ethics/m11-ethics-of-emerging-technology/l05-persuasive-technology-and-autonomy": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 781
-  },
-  "ethics/m12-capstone-in-moral-reasoning/l01-identifying-moral-conflict": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 787
-  },
-  "ethics/m12-capstone-in-moral-reasoning/l02-applying-multiple-frameworks": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 715
-  },
-  "ethics/m12-capstone-in-moral-reasoning/l03-art-of-moral-persuasion": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 5,
-   "words": 794
-  },
-  "ethics/m12-capstone-in-moral-reasoning/l04-navigating-deep-disagreement": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 830
-  },
-  "ethics/m12-capstone-in-moral-reasoning/l05-final-case-study-analysis": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
-    "categories": [],
-    "date": "2026-12-18",
-    "edits": 0
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite",
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "gemini:gemini-3.5-flash-lite",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 24,
-   "words": 774
-  },
-  "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l01-non-cognitivism-and-emotivism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 802
-  },
-  "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l02-moral-error-theory-and-nihilism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 5,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 766
-  },
-  "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l03-cornell-realism-and-moral-naturalism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 733
-  },
-  "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l04-robust-non-naturalist-realism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 3,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 778
-  },
-  "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l05-quasi-realism-and-expressivism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 760
-  },
-  "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l01-wide-reflective-equilibrium": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 861
-  },
-  "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l02-evolutionary-debunking-arguments": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 831
-  },
-  "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l03-moral-disagreement-and-conciliationism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 793
-  },
-  "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l04-epistemology-of-moral-testimony": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 3,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 815
-  },
-  "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l05-moral-perception-and-intuitionism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 701
-  },
-  "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l01-internalism-and-externalism-about-reasons": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 758
-  },
-  "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l02-humean-theory-of-motivation": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 835
-  },
-  "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l03-akrasia-and-weakness-of-will": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 830
-  },
-  "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l04-reactive-attitudes-and-moral-responsibility": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 821
-  },
-  "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l05-moral-luck-and-evaluative-vulnerability": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 890
-  },
-  "ethics/m81-upper-division/m04-advanced-normative-frameworks/l01-moral-particularism-and-holism": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 812
-  },
-  "ethics/m81-upper-division/m04-advanced-normative-frameworks/l02-aggregation-problem": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 845
-  },
-  "ethics/m81-upper-division/m04-advanced-normative-frameworks/l03-agent-relative-and-agent-neutral-reasons": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 841
-  },
-  "ethics/m81-upper-division/m04-advanced-normative-frameworks/l04-supererogation-and-moral-saints": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 3,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 868
-  },
-  "ethics/m81-upper-division/m04-advanced-normative-frameworks/l05-exemplarist-moral-theory": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 842
-  },
-  "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l01-ethics-of-care": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 866
-  },
-  "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l02-relational-autonomy-and-situated-agency": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 811
-  },
-  "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l03-epistemic-injustice-in-moral-life": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 4,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 810
-  },
-  "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l04-non-ideal-theory-and-structural-power": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 855
-  },
-  "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l05-oppression-and-collective-responsibility": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 854
-  },
-  "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l01-classical-just-war-tradition": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 875
-  },
-  "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l02-proportionality-and-noncombatant-immunity": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 1,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 821
-  },
-  "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l03-revisionist-just-war-theory": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [
-    "independent verification: corrected defect(s) found on skeptical re-read"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 2,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 846
-  },
-  "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l04-political-resistance-and-uncivil": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 840
-  },
-  "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l05-transitional-justice-and-reparations": {
-   "date": "2026-12-25",
-   "draft": "muse:muse-ember-1.1",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "muse:muse-ember-1.1 (self-review)",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "written by hand and self-reviewed; independent verification still required before narration",
-   "words": 842
+  "lessons": {
+    "ethics/m01-nature-of-ethics/l01-defining-the-moral-domain": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 15,
+      "words": 736
+    },
+    "ethics/m01-nature-of-ethics/l02-descriptive-versus-normative-inquiry": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 13,
+      "words": 797
+    },
+    "ethics/m01-nature-of-ethics/l03-role-of-moral-intuitions": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.1-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 9,
+      "words": 746
+    },
+    "ethics/m01-nature-of-ethics/l04-constructing-a-moral-argument": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 14,
+      "words": 897
+    },
+    "ethics/m01-nature-of-ethics/l05-objectivity-and-moral-truth": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 827
+    },
+    "ethics/m02-relativism-and-universalism/l01-case-for-cultural-relativism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 56,
+      "words": 847
+    },
+    "ethics/m02-relativism-and-universalism/l02-challenges-to-moral-relativism": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 68,
+      "words": 727
+    },
+    "ethics/m02-relativism-and-universalism/l03-subjectivism-and-individual-opinion": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 111,
+      "words": 687
+    },
+    "ethics/m02-relativism-and-universalism/l04-seeking-universal-moral-claims": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 783
+    },
+    "ethics/m02-relativism-and-universalism/l05-pluralism-and-moral-tolerance": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 46,
+      "words": 736
+    },
+    "ethics/m03-divine-command-and-natural-law/l01-divine-command-theory": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 77,
+      "words": 834
+    },
+    "ethics/m03-divine-command-and-natural-law/l02-euthyphro-dilemma": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "clarity"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 835
+    },
+    "ethics/m03-divine-command-and-natural-law/l03-foundations-of-natural-law": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 95,
+      "words": 834
+    },
+    "ethics/m03-divine-command-and-natural-law/l04-doctrine-of-double-effect": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 32,
+      "words": 843
+    },
+    "ethics/m03-divine-command-and-natural-law/l05-secular-and-sacred-intersections": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 70,
+      "words": 849
+    },
+    "ethics/m04-kantian-ethics-and-deontology/l01-duty-and-the-good-will": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 35,
+      "words": 831
+    },
+    "ethics/m04-kantian-ethics-and-deontology/l02-categorical-imperative": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 1567,
+      "words": 788
+    },
+    "ethics/m04-kantian-ethics-and-deontology/l03-respect-for-persons": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 27,
+      "words": 845
+    },
+    "ethics/m04-kantian-ethics-and-deontology/l04-autonomy-and-moral-agency": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 21,
+      "words": 937
+    },
+    "ethics/m04-kantian-ethics-and-deontology/l05-criticisms-of-rigid-deontology": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 92,
+      "words": 886
+    },
+    "ethics/m05-consequentialism-and-utilitarianism/l01-principle-of-utility": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 60,
+      "words": 753
+    },
+    "ethics/m05-consequentialism-and-utilitarianism/l02-bentham-and-quantitative-hedonism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 1040,
+      "words": 893
+    },
+    "ethics/m05-consequentialism-and-utilitarianism/l03-mill-and-higher-pleasures": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 780
+    },
+    "ethics/m05-consequentialism-and-utilitarianism/l04-act-versus-rule-utilitarianism": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 27,
+      "words": 809
+    },
+    "ethics/m05-consequentialism-and-utilitarianism/l05-demandingness-objection": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 779
+    },
+    "ethics/m06-virtue-ethics/l01-aristotle-and-eudaimonia": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 115,
+      "words": 958
+    },
+    "ethics/m06-virtue-ethics/l02-doctrine-of-the-mean": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 44,
+      "words": 799
+    },
+    "ethics/m06-virtue-ethics/l03-developing-moral-character": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 69,
+      "words": 904
+    },
+    "ethics/m06-virtue-ethics/l04-practical-wisdom-and-phronesis": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 80,
+      "words": 874
+    },
+    "ethics/m06-virtue-ethics/l05-modern-virtue-ethics": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 112,
+      "words": 838
+    },
+    "ethics/m07-contractualism-and-fairness/l01-social-contract-tradition": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 74,
+      "words": 943
+    },
+    "ethics/m07-contractualism-and-fairness/l02-hobbes-and-the-state-of-nature": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 79,
+      "words": 762
+    },
+    "ethics/m07-contractualism-and-fairness/l03-rawls-and-the-original-position": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 69,
+      "words": 887
+    },
+    "ethics/m07-contractualism-and-fairness/l04-scanlon-and-justifiable-rules": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 92,
+      "words": 954
+    },
+    "ethics/m07-contractualism-and-fairness/l05-critiques-of-contract-theory": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 56,
+      "words": 791
+    },
+    "ethics/m08-applied-ethics-of-life/l01-moral-status-of-fetuses": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 104,
+      "words": 875
+    },
+    "ethics/m08-applied-ethics-of-life/l02-bodily-autonomy-and-rights": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 48,
+      "words": 882
+    },
+    "ethics/m08-applied-ethics-of-life/l03-euthanasia-and-assisted-dying": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "tts"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 63,
+      "words": 890
+    },
+    "ethics/m08-applied-ethics-of-life/l04-sanctity-of-life": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 52,
+      "words": 905
+    },
+    "ethics/m08-applied-ethics-of-life/l05-quality-of-life-assessments": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 53,
+      "words": 846
+    },
+    "ethics/m09-animals-and-the-environment/l01-moral-status-of-animals": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 726
+    },
+    "ethics/m09-animals-and-the-environment/l02-speciesism-and-equal-consideration": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 863
+    },
+    "ethics/m09-animals-and-the-environment/l03-anthropocentrism-versus-ecocentrism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual",
+          "quotation"
+        ],
+        "date": "2026-12-18",
+        "edits": 2
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 807
+    },
+    "ethics/m09-animals-and-the-environment/l04-obligations-to-future-generations": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 785
+    },
+    "ethics/m09-animals-and-the-environment/l05-climate-change-and-responsibility": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 732
+    },
+    "ethics/m10-justice-and-global-poverty/l01-theories-of-distributive-justice": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 700
+    },
+    "ethics/m10-justice-and-global-poverty/l02-libertarianism-and-property-rights": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 10,
+      "words": 725
+    },
+    "ethics/m10-justice-and-global-poverty/l03-duty-to-aid": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 882
+    },
+    "ethics/m10-justice-and-global-poverty/l04-cosmopolitanism-versus-nationalism": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 827
+    },
+    "ethics/m10-justice-and-global-poverty/l05-structural-injustice-and-responsibility": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 719
+    },
+    "ethics/m11-ethics-of-emerging-technology/l01-privacy-in-the-digital-age": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "coherence"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 799
+    },
+    "ethics/m11-ethics-of-emerging-technology/l02-algorithmic-bias-and-fairness": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 805
+    },
+    "ethics/m11-ethics-of-emerging-technology/l03-responsibility-for-autonomous-systems": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [
+          "factual"
+        ],
+        "date": "2026-12-18",
+        "edits": 1
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 803
+    },
+    "ethics/m11-ethics-of-emerging-technology/l04-human-enhancement-and-bioethics": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 703
+    },
+    "ethics/m11-ethics-of-emerging-technology/l05-persuasive-technology-and-autonomy": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 781
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l01-identifying-moral-conflict": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 787
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l02-applying-multiple-frameworks": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 715
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l03-art-of-moral-persuasion": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 5,
+      "words": 794
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l04-navigating-deep-disagreement": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 830
+    },
+    "ethics/m12-capstone-in-moral-reasoning/l05-final-case-study-analysis": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "by": "Claude (Opus 5.5) strong-read reviewer + independent verifier, cloud redo",
+        "categories": [],
+        "date": "2026-12-18",
+        "edits": 0
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "gemini:gemini-3.5-flash-lite",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 24,
+      "words": 774
+    },
+    "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l01-non-cognitivism-and-emotivism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 802
+    },
+    "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l02-moral-error-theory-and-nihilism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 5,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 5 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 766
+    },
+    "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l03-cornell-realism-and-moral-naturalism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 733
+    },
+    "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l04-robust-non-naturalist-realism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 3,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 778
+    },
+    "ethics/m81-upper-division/m01-metaethics-meaning-and-moral-ontology/l05-quasi-realism-and-expressivism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 760
+    },
+    "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l01-wide-reflective-equilibrium": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 861
+    },
+    "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l02-evolutionary-debunking-arguments": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 831
+    },
+    "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l03-moral-disagreement-and-conciliationism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 793
+    },
+    "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l04-epistemology-of-moral-testimony": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 3,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 815
+    },
+    "ethics/m81-upper-division/m02-moral-epistemology-and-methodology/l05-moral-perception-and-intuitionism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 701
+    },
+    "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l01-internalism-and-externalism-about-reasons": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 758
+    },
+    "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l02-humean-theory-of-motivation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 835
+    },
+    "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l03-akrasia-and-weakness-of-will": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 830
+    },
+    "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l04-reactive-attitudes-and-moral-responsibility": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 821
+    },
+    "ethics/m81-upper-division/m03-moral-psychology-and-human-agency/l05-moral-luck-and-evaluative-vulnerability": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 890
+    },
+    "ethics/m81-upper-division/m04-advanced-normative-frameworks/l01-moral-particularism-and-holism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 812
+    },
+    "ethics/m81-upper-division/m04-advanced-normative-frameworks/l02-aggregation-problem": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 845
+    },
+    "ethics/m81-upper-division/m04-advanced-normative-frameworks/l03-agent-relative-and-agent-neutral-reasons": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 841
+    },
+    "ethics/m81-upper-division/m04-advanced-normative-frameworks/l04-supererogation-and-moral-saints": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 3,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 3 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 868
+    },
+    "ethics/m81-upper-division/m04-advanced-normative-frameworks/l05-exemplarist-moral-theory": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 842
+    },
+    "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l01-ethics-of-care": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 866
+    },
+    "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l02-relational-autonomy-and-situated-agency": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 811
+    },
+    "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l03-epistemic-injustice-in-moral-life": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 4,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 4 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 810
+    },
+    "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l04-non-ideal-theory-and-structural-power": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 855
+    },
+    "ethics/m81-upper-division/m05-feminist-ethics-and-social-critique/l05-oppression-and-collective-responsibility": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 854
+    },
+    "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l01-classical-just-war-tradition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 875
+    },
+    "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l02-proportionality-and-noncombatant-immunity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 821
+    },
+    "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l03-revisionist-just-war-theory": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 846
+    },
+    "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l04-political-resistance-and-uncivil": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 840
+    },
+    "ethics/m81-upper-division/m06-ethics-of-war-and-political-violence/l05-transitional-justice-and-reparations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 842
+    },
+    "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l01-formulating-research-questions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 652
+    },
+    "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l02-navigating-philosophical-literature": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 651
+    },
+    "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l03-structuring-extended-arguments": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 649
+    },
+    "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l04-interdisciplinary-engagement-methods": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 652
+    },
+    "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l05-peer-review-and-conference-presentation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 654
+    },
+    "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l01-metaphysical-quietism-and-normativity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 652
+    },
+    "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l02-contemporary-expressivist-semantics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 699
+    },
+    "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l03-epistemology-of-moral-disagreement": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 652
+    },
+    "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l04-experimental-philosophy-and-intuitions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 653
+    },
+    "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l05-normative-naturalism-and-reduction": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655
+    },
+    "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l01-clinical-ethics-consultation-practice": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655
+    },
+    "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l02-research-ethics-and-irb-governance": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 653
+    },
+    "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l03-public-health-ethics-and-policy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 666
+    },
+    "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l04-reproductive-technologies-and-genetics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l05-end-of-life-law-and-medical-futility": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 677
+    },
+    "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l01-alignment-theory-and-value-loading": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655
+    },
+    "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l02-algorithmic-accountability-and-transparency": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 659
+    },
+    "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l03-generative-ai-copyright-and-epistemic-trust": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 663
+    },
+    "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l04-autonomous-weapons-and-security-governance": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 656
+    },
+    "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l05-global-ai-governance-and-justice": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 668
+    },
+    "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l01-political-legitimacy-and-authority": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 653
+    },
+    "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l02-global-justice-and-institutional-design": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 661
+    },
+    "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l03-democracy-epistocracy-and-competence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 657
+    },
+    "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l04-historical-injustice-and-reparations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 656
+    },
+    "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l05-non-ideal-theory-and-feasibility-constraints": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655
+    },
+    "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l01-mapping-the-contemporary-dialectic": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 652
+    },
+    "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l02-identifying-a-research-gap": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 653
+    },
+    "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l03-developing-a-prospectus-argument": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 651
+    },
+    "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l04-methodological-self-consciousness": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 649
+    },
+    "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l05-workshopping-the-thesis-proposal": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 658
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-ethics-20261210-074809.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3.8-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-ethics-20261210-074809.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3.8-flash"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
- }
 }

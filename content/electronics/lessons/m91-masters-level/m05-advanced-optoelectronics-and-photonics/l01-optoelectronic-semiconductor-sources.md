@@ -36,6 +36,8 @@ Students should also present source briefings in seminar rotation. Spoken cohere
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving procurement judgment.
 
+Students should also grade coherence justification in peer selections. Graded justification prevents brightness folklore in procurements.
+
 ## Key ideas
 - Optoelectronic semiconductor sources junctions in recombination carrier from light emitting diodes laser diodes threshold coherence differing emitting physics recombination.
 - LED spontaneous emission radiative carrier injection incoherently photons emitting efficiency quantum internal estimating wise devices sample discussions efficacy grounding LED estimation concretely here.

@@ -36,6 +36,8 @@ Students should also present photonics briefings in seminar rotation. Spoken los
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
 
+Students should also grade loss budget completeness in peer briefings. Graded completeness prevents layout guessing in photonics designs.
+
 ## Key ideas
 - Integrated silicon photonics chips sharing detectors modulators waveguides optical placing circuits photonic scalable enabling compatibility fabrication CMOS economically photonics.
 - Slab waveguide theory mode effective indices core cladding confinement interfaces between modes indices effective computing geometries sample wise silicon intuition design photonic grounding computation.

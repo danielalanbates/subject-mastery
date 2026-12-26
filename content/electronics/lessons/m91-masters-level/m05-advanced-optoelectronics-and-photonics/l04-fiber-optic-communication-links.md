@@ -36,6 +36,8 @@ Students should also present link briefings in seminar rotation. Spoken margin d
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
 
+Students should also grade margin justification in peer budgets. Graded justification prevents capacity folklore in deployments.
+
 ## Key ideas
 - Fiber optic links communication waveguides silica through light modulated carrying capacity reach limiting jointly noise nonlinearity dispersion systems folklore capacity preventing budgets link mastering before deployment students first.
 - Step index multimode fiber profiles index core cladding reflection internal total rays guiding wise theory fiber multimode index step apertures numerical computing counts modes fibers sample wise choices selection fiber grounding computation concretely.

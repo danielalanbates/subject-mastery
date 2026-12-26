@@ -26,7 +26,7 @@ Inscriptional Hebrew dialects Israel Judah northern southern scripts languages s
 
 
 Comparative dictionaries Semitic roots students use cognates across languages families lexemes histories. Root comparisons Akkadian Arabic Hebrew cognates sound correspondences laws. Students should build cognate sets roots. Northwest Semitic advanced level is comparative root method. Cognates correspond regularly. Laws validate families.
-
+ Cognate sets built students themselves stick memory far better than printed root lists.
 
 ## Key ideas
 - Northwest Semitic Hebrew Phoenician Ugaritic Moabite Ammonite Canaanite family branches classify.

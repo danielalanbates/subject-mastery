@@ -1748,7 +1748,7 @@
       "seconds": 77,
       "words": 730
     },
-    "statistics/m91-masters-level/l01-measure-spaces-and-probability-measures.md/l01-measure-spaces-and-probability-measures": {
+    "statistics/m91-masters-level/m01-advanced-probability-theory/l01-measure-spaces-and-probability-measures": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1759,7 +1759,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 740
     },
-    "statistics/m91-masters-level/l02-advanced-conditional-expectation.md/l02-advanced-conditional-expectation": {
+    "statistics/m91-masters-level/m01-advanced-probability-theory/l02-advanced-conditional-expectation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1770,7 +1770,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 774
     },
-    "statistics/m91-masters-level/l03-martingales-in-discrete-time.md/l03-martingales-in-discrete-time": {
+    "statistics/m91-masters-level/m01-advanced-probability-theory/l03-martingales-in-discrete-time": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1781,7 +1781,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 725
     },
-    "statistics/m91-masters-level/l04-optional-stopping-theorems.md/l04-optional-stopping-theorems": {
+    "statistics/m91-masters-level/m01-advanced-probability-theory/l04-optional-stopping-theorems": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1792,7 +1792,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 754
     },
-    "statistics/m91-masters-level/l05-advanced-convergence-concepts.md/l05-advanced-convergence-concepts": {
+    "statistics/m91-masters-level/m01-advanced-probability-theory/l05-advanced-convergence-concepts": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1803,7 +1803,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 821
     },
-    "statistics/m91-masters-level/l01-decision-theory-and-loss-functions.md/l01-decision-theory-and-loss-functions": {
+    "statistics/m91-masters-level/m02-advanced-statistical-inference/l01-decision-theory-and-loss-functions": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1814,7 +1814,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 746
     },
-    "statistics/m91-masters-level/l02-admissibility-and-stein-paradox.md/l02-admissibility-and-stein-paradox": {
+    "statistics/m91-masters-level/m02-advanced-statistical-inference/l02-admissibility-and-stein-paradox": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1825,7 +1825,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 814
     },
-    "statistics/m91-masters-level/l03-asymptotic-efficiency-and-fisher-information.md/l03-asymptotic-efficiency-and-fisher-information": {
+    "statistics/m91-masters-level/m02-advanced-statistical-inference/l03-asymptotic-efficiency-and-fisher-information": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1836,7 +1836,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 761
     },
-    "statistics/m91-masters-level/l04-likelihood-ratio-tests-and-wilks-theorem.md/l04-likelihood-ratio-tests-and-wilks-theorem": {
+    "statistics/m91-masters-level/m02-advanced-statistical-inference/l04-likelihood-ratio-tests-and-wilks-theorem": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1847,7 +1847,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 776
     },
-    "statistics/m91-masters-level/l05-nonparametric-estimation-and-kernel-density.md/l05-nonparametric-estimation-and-kernel-density": {
+    "statistics/m91-masters-level/m02-advanced-statistical-inference/l05-nonparametric-estimation-and-kernel-density": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1858,7 +1858,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 805
     },
-    "statistics/m91-masters-level/l01-matrix-formulation-of-linear-models.md/l01-matrix-formulation-of-linear-models": {
+    "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l01-matrix-formulation-of-linear-models": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1869,7 +1869,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 760
     },
-    "statistics/m91-masters-level/l02-multicollinearity-and-ridge-regression.md/l02-multicollinearity-and-ridge-regression": {
+    "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l02-multicollinearity-and-ridge-regression": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1880,7 +1880,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 766
     },
-    "statistics/m91-masters-level/l03-lasso-and-variable-selection.md/l03-lasso-and-variable-selection": {
+    "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l03-lasso-and-variable-selection": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1891,7 +1891,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 825
     },
-    "statistics/m91-masters-level/l04-linear-mixed-effects-models.md/l04-linear-mixed-effects-models": {
+    "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l04-linear-mixed-effects-models": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1902,7 +1902,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 843
     },
-    "statistics/m91-masters-level/l05-response-surface-methodology.md/l05-response-surface-methodology": {
+    "statistics/m91-masters-level/m03-advanced-linear-models-and-design/l05-response-surface-methodology": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1913,7 +1913,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 818
     },
-    "statistics/m91-masters-level/l01-conjugate-priors-and-exponential-families.md/l01-conjugate-priors-and-exponential-families": {
+    "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l01-conjugate-priors-and-exponential-families": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1924,7 +1924,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 814
     },
-    "statistics/m91-masters-level/l02-metropolis-hastings-algorithms-in-practice.md/l02-metropolis-hastings-algorithms-in-practice": {
+    "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l02-metropolis-hastings-algorithms-in-practice": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1935,7 +1935,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 826
     },
-    "statistics/m91-masters-level/l03-gibbs-sampling-and-data-augmentation.md/l03-gibbs-sampling-and-data-augmentation": {
+    "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l03-gibbs-sampling-and-data-augmentation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1946,7 +1946,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 837
     },
-    "statistics/m91-masters-level/l04-hierarchical-bayesian-modeling.md/l04-hierarchical-bayesian-modeling": {
+    "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l04-hierarchical-bayesian-modeling": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1957,7 +1957,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 857
     },
-    "statistics/m91-masters-level/l05-bayesian-model-selection-and-dic.md/l05-bayesian-model-selection-and-dic": {
+    "statistics/m91-masters-level/m04-advanced-bayesian-computation-and-modeling/l05-bayesian-model-selection-and-dic": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1968,7 +1968,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 934
     },
-    "statistics/m91-masters-level/l01-bias-variance-tradeoff-in-prediction.md/l01-bias-variance-tradeoff-in-prediction": {
+    "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l01-bias-variance-tradeoff-in-prediction": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1979,7 +1979,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 830
     },
-    "statistics/m91-masters-level/l02-splines-and-additive-models.md/l02-splines-and-additive-models": {
+    "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l02-splines-and-additive-models": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1990,7 +1990,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 861
     },
-    "statistics/m91-masters-level/l03-tree-ensembles-and-random-forests.md/l03-tree-ensembles-and-random-forests": {
+    "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l03-tree-ensembles-and-random-forests": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2001,7 +2001,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 932
     },
-    "statistics/m91-masters-level/l04-support-vector-machines-and-kernels.md/l04-support-vector-machines-and-kernels": {
+    "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l04-support-vector-machines-and-kernels": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2012,7 +2012,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 904
     },
-    "statistics/m91-masters-level/l05-clustering-and-dimensionality-reduction.md/l05-clustering-and-dimensionality-reduction": {
+    "statistics/m91-masters-level/m05-statistical-learning-and-high-dimensional/l05-clustering-and-dimensionality-reduction": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2023,7 +2023,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 873
     },
-    "statistics/m91-masters-level/l01-potential-outcomes-and-causal-inference.md/l01-potential-outcomes-and-causal-inference": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l01-potential-outcomes-and-causal-inference": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2034,7 +2034,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 877
     },
-    "statistics/m91-masters-level/l02-instrumental-variables-and-regression-discontinuity.md/l02-instrumental-variables-and-regression-discontinuity": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l02-instrumental-variables-and-regression-discontinuity": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2045,7 +2045,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 932
     },
-    "statistics/m91-masters-level/l03-survival-analysis-and-censored-data.md/l03-survival-analysis-and-censored-data": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l03-survival-analysis-and-censored-data": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2056,7 +2056,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 915
     },
-    "statistics/m91-masters-level/l04-spatial-statistics-and-point-processes.md/l04-spatial-statistics-and-point-processes": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l04-spatial-statistics-and-point-processes": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2067,7 +2067,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 962
     },
-    "statistics/m91-masters-level/l05-missing-data-mechanisms-and-imputation.md/l05-missing-data-mechanisms-and-imputation": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l05-missing-data-mechanisms-and-imputation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],

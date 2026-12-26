@@ -1692,7 +1692,7 @@
       "seconds": 226,
       "words": 998
     },
-    "physics/m91-masters-level/l01-second-quantization-and-free-fields.md/l01-second-quantization-and-free-fields": {
+    "physics/m91-masters-level/m01-quantum-field-theory-foundations/l01-second-quantization-and-free-fields": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1703,7 +1703,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 764
     },
-    "physics/m91-masters-level/l02-path-integrals-in-quantum-mechanics.md/l02-path-integrals-in-quantum-mechanics": {
+    "physics/m91-masters-level/m01-quantum-field-theory-foundations/l02-path-integrals-in-quantum-mechanics": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1714,7 +1714,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 765
     },
-    "physics/m91-masters-level/l03-perturbation-theory-and-feynman-diagrams.md/l03-perturbation-theory-and-feynman-diagrams": {
+    "physics/m91-masters-level/m01-quantum-field-theory-foundations/l03-perturbation-theory-and-feynman-diagrams": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1725,7 +1725,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 960
     },
-    "physics/m91-masters-level/l04-regularization-and-the-renormalization-group.md/l04-regularization-and-the-renormalization-group": {
+    "physics/m91-masters-level/m01-quantum-field-theory-foundations/l04-regularization-and-the-renormalization-group": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1736,7 +1736,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 849
     },
-    "physics/m91-masters-level/l05-spontaneous-symmetry-breaking-and-higgs.md/l05-spontaneous-symmetry-breaking-and-higgs": {
+    "physics/m91-masters-level/m01-quantum-field-theory-foundations/l05-spontaneous-symmetry-breaking-and-higgs": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1747,7 +1747,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 803
     },
-    "physics/m91-masters-level/l01-equivalence-principle-and-curved-manifolds.md/l01-equivalence-principle-and-curved-manifolds": {
+    "physics/m91-masters-level/m02-general-relativity-and-gravitation/l01-equivalence-principle-and-curved-manifolds": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1758,7 +1758,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 772
     },
-    "physics/m91-masters-level/l02-geodesics-curvature-and-einstein-equations.md/l02-geodesics-curvature-and-einstein-equations": {
+    "physics/m91-masters-level/m02-general-relativity-and-gravitation/l02-geodesics-curvature-and-einstein-equations": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1769,7 +1769,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 811
     },
-    "physics/m91-masters-level/l03-schwarzschild-and-kerr-black-holes.md/l03-schwarzschild-and-kerr-black-holes": {
+    "physics/m91-masters-level/m02-general-relativity-and-gravitation/l03-schwarzschild-and-kerr-black-holes": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1780,7 +1780,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1055
     },
-    "physics/m91-masters-level/l04-gravitational-waves-and-binary-inspirals.md/l04-gravitational-waves-and-binary-inspirals": {
+    "physics/m91-masters-level/m02-general-relativity-and-gravitation/l04-gravitational-waves-and-binary-inspirals": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1791,7 +1791,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1088
     },
-    "physics/m91-masters-level/l05-black-hole-thermodynamics-and-hawking.md/l05-black-hole-thermodynamics-and-hawking": {
+    "physics/m91-masters-level/m02-general-relativity-and-gravitation/l05-black-hole-thermodynamics-and-hawking": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1802,7 +1802,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 836
     },
-    "physics/m91-masters-level/l01-fermi-liquid-theory-and-quasiparticles.md/l01-fermi-liquid-theory-and-quasiparticles": {
+    "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l01-fermi-liquid-theory-and-quasiparticles": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1813,7 +1813,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 818
     },
-    "physics/m91-masters-level/l02-broken-symmetry-and-landau-ginzburg-theory.md/l02-broken-symmetry-and-landau-ginzburg-theory": {
+    "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l02-broken-symmetry-and-landau-ginzburg-theory": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1824,7 +1824,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 916
     },
-    "physics/m91-masters-level/l03-berry-phase-and-topological-insulators.md/l03-berry-phase-and-topological-insulators": {
+    "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l03-berry-phase-and-topological-insulators": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1835,7 +1835,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 859
     },
-    "physics/m91-masters-level/l04-quantum-hall-effects-and-anyons.md/l04-quantum-hall-effects-and-anyons": {
+    "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l04-quantum-hall-effects-and-anyons": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1846,7 +1846,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1046
     },
-    "physics/m91-masters-level/l05-strongly-correlated-systems-and-mott.md/l05-strongly-correlated-systems-and-mott": {
+    "physics/m91-masters-level/m03-advanced-condensed-matter-physics/l05-strongly-correlated-systems-and-mott": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1857,7 +1857,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 928
     },
-    "physics/m91-masters-level/l01-phase-space-stability-and-bifurcations.md/l01-phase-space-stability-and-bifurcations": {
+    "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l01-phase-space-stability-and-bifurcations": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1868,7 +1868,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 741
     },
-    "physics/m91-masters-level/l02-strange-attractors-and-lyapunov-exponents.md/l02-strange-attractors-and-lyapunov-exponents": {
+    "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l02-strange-attractors-and-lyapunov-exponents": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1879,7 +1879,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 858
     },
-    "physics/m91-masters-level/l03-routes-to-chaos-and-universality.md/l03-routes-to-chaos-and-universality": {
+    "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l03-routes-to-chaos-and-universality": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1890,7 +1890,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 769
     },
-    "physics/m91-masters-level/l04-hamiltonian-chaos-and-kam-theory.md/l04-hamiltonian-chaos-and-kam-theory": {
+    "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l04-hamiltonian-chaos-and-kam-theory": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1901,7 +1901,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 864
     },
-    "physics/m91-masters-level/l05-solitons-turbulence-and-pattern-formation.md/l05-solitons-turbulence-and-pattern-formation": {
+    "physics/m91-masters-level/m04-nonlinear-dynamics-and-chaos/l05-solitons-turbulence-and-pattern-formation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1912,7 +1912,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 718
     },
-    "physics/m91-masters-level/l01-density-matrices-and-quantum-entanglement.md/l01-density-matrices-and-quantum-entanglement": {
+    "physics/m91-masters-level/m05-quantum-information-and-open-systems/l01-density-matrices-and-quantum-entanglement": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1923,7 +1923,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 706
     },
-    "physics/m91-masters-level/l02-decoherence-and-master-equations.md/l02-decoherence-and-master-equations": {
+    "physics/m91-masters-level/m05-quantum-information-and-open-systems/l02-decoherence-and-master-equations": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1934,7 +1934,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 825
     },
-    "physics/m91-masters-level/l03-quantum-algorithms-and-computational.md/l03-quantum-algorithms-and-computational": {
+    "physics/m91-masters-level/m05-quantum-information-and-open-systems/l03-quantum-algorithms-and-computational": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1945,7 +1945,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 768
     },
-    "physics/m91-masters-level/l04-quantum-error-correction-and-fault-tolerance.md/l04-quantum-error-correction-and-fault-tolerance": {
+    "physics/m91-masters-level/m05-quantum-information-and-open-systems/l04-quantum-error-correction-and-fault-tolerance": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1956,7 +1956,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 934
     },
-    "physics/m91-masters-level/l05-physical-realizations-of-qubits.md/l05-physical-realizations-of-qubits": {
+    "physics/m91-masters-level/m05-quantum-information-and-open-systems/l05-physical-realizations-of-qubits": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1967,7 +1967,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 825
     },
-    "physics/m91-masters-level/l01-non-abelian-gauge-theories-and-qcd.md/l01-non-abelian-gauge-theories-and-qcd": {
+    "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l01-non-abelian-gauge-theories-and-qcd": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1978,7 +1978,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 856
     },
-    "physics/m91-masters-level/l02-electroweak-unification-and-flavor-mixing.md/l02-electroweak-unification-and-flavor-mixing": {
+    "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l02-electroweak-unification-and-flavor-mixing": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1989,7 +1989,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1003
     },
-    "physics/m91-masters-level/l03-neutrino-oscillations-and-mass-mechanisms.md/l03-neutrino-oscillations-and-mass-mechanisms": {
+    "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l03-neutrino-oscillations-and-mass-mechanisms": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2000,7 +2000,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 734
     },
-    "physics/m91-masters-level/l04-dark-matter-candidates-and-detection.md/l04-dark-matter-candidates-and-detection": {
+    "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l04-dark-matter-candidates-and-detection": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2011,7 +2011,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 785
     },
-    "physics/m91-masters-level/l05-early-universe-baryogenesis-and-inflation.md/l05-early-universe-baryogenesis-and-inflation": {
+    "physics/m91-masters-level/m06-particle-physics-and-modern-cosmology/l05-early-universe-baryogenesis-and-inflation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],

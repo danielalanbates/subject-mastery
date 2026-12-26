@@ -6,7 +6,7 @@ Students should begin with archaic morphology. Old verb endings, pronominal form
 
 Vocabulary archaisms include rare and obsolete words. Early texts preserve terms later Hebrew replaced or narrowed. Students should trace selected archaic words through cognate dialects. Cognates confirm antiquity beyond guesswork.
 
-Syntax also betrays age. Word order freedom, enclitic particles, and asyndetic clauses cluster in early poetry. Students should compare archaic syntax with standard prose syntax in parallel passages. Differences mark strata clearly.
+Syntax also betrays age. Word order freedom, enclitic particles, and asyndetic clauses cluster in early poetry. Students should compare archaic syntax with standard prose syntax in parallel passages. Differences mark strata
 
 Teachers should also warn that archaic style can be cultivated late. Poets imitate old diction for solemnity centuries after the fact. Students should distinguish genuine early strata from learned archaism. Criteria include clustering and consistency.
 
@@ -26,7 +26,7 @@ Students should finally present an archaic marker dossier for one poem. The doss
 
 Students should also study archaic suffix forms on nouns. Old endings survive fossilized in blessings and titles.
 
-Students should also examine archaic conjunction use in early poems. Asyndetic joining marks ancient poetic syntax clearly.
+Students should also examine archaic conjunction use in early poems. Asyndetic joining marks ancient poetic syntax
 
 Students should also compare archaic vocabulary with inscriptional Hebrew. Inscriptions confirm which poetic words lived in speech.
 

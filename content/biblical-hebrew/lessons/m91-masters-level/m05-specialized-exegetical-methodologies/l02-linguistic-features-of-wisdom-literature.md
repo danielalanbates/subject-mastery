@@ -48,7 +48,7 @@ Students should also file couplet relation logs with examples. Filed logs suppor
 
 Students should also present their feature logs in seminar rotation. Spoken defense sharpens analytical claims quickly.
 
-Students should also archive feature analyses with dated revisions. Versioned analyses show evidence driven change clearly.
+Students should also archive feature analyses with dated revisions. Versioned analyses show evidence driven change
 
 Students should also grade each feature claim by corpus support. Graded claims prevent thin evidence from hardening.
 

@@ -10,7 +10,7 @@ Fronted adverbials and prepositional phrases also carry weight. Temporal and loc
 
 Students should also study left dislocation with resumptive pronouns. A topic is named, then resumed by a pronoun inside the clause. Students should parse examples in prophetic and legal prose. Dislocation marks topical prominence explicitly.
 
-Teachers should also contrast Hebrew fronting with English word order habits. English readers expect subject first and may miss Hebrew emphasis entirely. Students should translate one fronted clause three ways and discuss losses. Translation reveals information structure most clearly.
+Teachers should also contrast Hebrew fronting with English word order habits. English readers expect subject first and may miss Hebrew emphasis entirely. Students should translate one fronted clause three ways and discuss losses. Translation reveals information structure most
 
 Students should then annotate a narrative chapter for given, new, and focal elements. Annotation must cite position, pronoun use, and repetition as evidence. Seminar peers challenge classifications. Graduate discourse analysis shows its criteria.
 

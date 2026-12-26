@@ -26,7 +26,7 @@ Students should also address statutes of limitations carefully. Legal bars may c
 
 Students should also fund provenance staff permanently. Ad hoc projects miss collection wide gaps. Departments need researchers ongoing. Infrastructure sustains justice work well.
 
-Students should also search dealer stock books systematically. Commercial archives preserve ownership traces.
+Students should also search dealer stock books systematically. Commercial archives preserve ownership traces well.
 
 ## Key ideas
 - Ownership chains object biographies transfers sales gaps red flags forced sales.

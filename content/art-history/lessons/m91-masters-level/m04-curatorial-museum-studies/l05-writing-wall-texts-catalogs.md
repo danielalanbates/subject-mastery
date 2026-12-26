@@ -26,7 +26,7 @@ Students should also include provenance lines on labels. Ownership histories bel
 
 Students should also invite visitor responses interactively. Comment stations and digital replies extend texts. Dialogue complements authoritative panels. Participation improves exhibitions greatly.
 
-Students should also proof labels at final mounting scale. Errors visible at viewing distance matter.
+Students should also proof labels at final mounting scale. Errors visible at viewing distance matter greatly.
 
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.

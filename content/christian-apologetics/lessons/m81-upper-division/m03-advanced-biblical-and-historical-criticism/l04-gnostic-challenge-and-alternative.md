@@ -27,6 +27,9 @@ Students should compare Gospel Thomas sayings Synoptics overlaps secrets kingdom
 Students should summarize Marcion biography Pontus teacher synod expulsions communities scriptures fortunes Marcionite churches centuries persist. Marcionite missionaries churches letters fathers attestations. Gnostic challenge advanced level is Marcionite movement histories. Marcion teaches dualism. Churches persist centuries.
  Movement histories Marcionite churches show alternative Christianities institutional persistence centuries included.
 
+Students should summarize Irenaeus heresiology accuracies Gnostic texts Nag Hammadi comparisons primary. Fathers descriptions systems texts verify distortions. Gnostic challenge advanced level is heresiology source criticism. Descriptions check texts. Polemics distort sometimes.
+
+
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.
 - Valentinian aeons Sophia pleroma salvation classes spiritual psychics hylics material escapes systems.

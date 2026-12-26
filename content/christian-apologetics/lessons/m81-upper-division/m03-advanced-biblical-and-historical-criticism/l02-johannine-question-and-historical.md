@@ -27,6 +27,9 @@ Students should exegete John one fourteen Word flesh dwelt glory tabernacled the
 Students should compare temple cleansing placements Johannine Synoptic chronological theologies literary designs scenes. Cleansing early late ministry locations explanations harmonizers. Johannine question advanced level is cleansing placement debates. Temples cleansed twice maybe. Authors rearrange theologically scholars propose.
  Placement debates cleansing scenes teach students harmonization limits Fourth Gospel theologies.
 
+Students should write Johannine authorship evaluations essays patristic internal evidences identities weighed. Apostle elder beloved disciple hypotheses cases cumulative. Johannine question advanced level is authorship comparative essays. Testimonies weigh. Internals constrain.
+
+
 ## Key ideas
 - Johannine question Fourth Gospel authorship beloved disciple eyewitness apostle elder identities traditions debate.
 - Synoptic differences temple cleansing chronology passovers discourses signs sayings Fourth Gospel presents.

@@ -27,6 +27,9 @@ Students should chart Eusebius canon categories books acknowledged disputed reje
 Students should trace deuterocanonical books Tobit Judith Maccabees Greek collections canon disputes traditions. Alexandrian Septuagint inclusions Jerome Hebrew boundaries Trent closures. Canonization advanced level is deuterocanon histories disputes. Greek books circulate. Canons diverge traditions.
  Canon disputes deuterocanonical books remind students list histories vary traditions legitimately.
 
+Students should compile canon lists chart fathers books centuries regions recognitions comparative tables. Tables Muratorian Eusebius Athanasius lists books statuses. Canonization advanced level is comparative canon charts. Lists align. Centuries close canons gradually.
+
+
 ## Key ideas
 - Canonization Muratorian Athanasius lists fathers testimonies Scripture collections churches recognize books history.
 - Old Testament tripartite Torah Prophets Writings Josephus twenty four Septuagint deuterocanonical disputes.

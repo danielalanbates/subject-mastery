@@ -23,7 +23,7 @@ Agent causal libertarianism Chisholm O'Connor agents basic causal powers actions
 
 Students should case analyze responsibility actions physicalist compatibilist libertarian judgments persons choices. Case studies manipulations Frankfurt scenarios deterministic histories. Agency advanced level is case based freedom intuitions theories. Cases test models. Intuitions guide metaphysics.
 
-Students should connect agency providence grace theologies determinisms libertarianisms synergisms doctrines freedom. Calvinist Armenian compatibilist libertarian grace models philosophical freedoms. Physicalism agency advanced level is theological freedom metaphysics. Grace moves agents. Freedoms respond.
+Students should connect agency providence grace theologies determinisms libertarianisms synergisms doctrines freedom. Calvinist and Arminian compatibilist and libertarian grace models of philosophical freedom. Physicalism agency advanced level is theological freedom metaphysics. Grace moves agents. Freedoms respond.
 
 
 Quantum indeterminacy libertarian freedoms students examine randomness gaps agent control luck problems. Indeterministic events choices responsibilities luck objections. Agency advanced level is quantum freedom debates. Random breaks determinism. Control lacks luckily.

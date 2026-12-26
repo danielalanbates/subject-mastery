@@ -18,7 +18,7 @@ Logical realism universals arguments students examine validity truth relations a
 Reason reliability evolutionary arguments students formalize Plantinga EAAN defeaters naturalism evolution belief forming processes. Evolutionary pressures survival truths tracking adaptive false beliefs reliability probabilities. Students should compute Plantinga defeater argument premises criticisms. Argument reason advanced level is evolutionary epistemology defeaters theism. Survival selects beliefs. Truth reliability uncertain naturalistically.
 
 
-Logical inference validity universals students connect argument reason mathematical truth minds access abstracta. Gödel? Mathematical realism minds brains contacts truths arguments. Students should compare logical mathematical realism reason arguments. Argument reason advanced level is abstracta epistemology minds. Truths exist relations. Brains grasp universals physical causal contact problems.
+Logical inference validity universals students connect argument reason mathematical truth minds access abstracta. Gödel's mathematical realism raises minds-brains contact problems for truths. Students should compare logical mathematical realism reason arguments. Argument reason advanced level is abstracta epistemology minds. Truths exist relations. Brains grasp universals physical causal contact problems.
 
 
 Students should diagram Lewis argument premises conclusions pictorial logical relations objections functionalist replies. Formalization naturalism self defeat variants Plantinga comforts. Argument reason advanced level is formal anti naturalist reconstruction. Premises pictorial spatial oppositions. Replies functional realize inferences.

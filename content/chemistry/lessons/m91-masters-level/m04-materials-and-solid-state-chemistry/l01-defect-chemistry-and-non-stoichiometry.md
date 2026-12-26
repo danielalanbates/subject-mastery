@@ -20,7 +20,7 @@ Students should also probe defect concentrations through spectroscopic signature
 
 
 Students should also examine oxygen nonstoichiometry in ferrites governing magnetic and catalytic properties during functional oxide study. Oxygen vacancy ordering creates superstructures modifying electronic exchange interactions. Students should relate δ values to magnetization changes quantitatively. Redox cycling exploits vacancy formation energies catalytically for oxidation reactions. Nonstoichiometry functions as compositional degree of freedom in oxides.
- indeed. indeed in oxides.
+ indeed. indeed in oxides. indeed there.
 
 ## Key ideas
 - Schottky and Frenkel disorder create vacancies and interstitials whose concentrations obey mass action equilibria.

@@ -19,6 +19,11 @@ Embodied cognition hylomorphism students connect perception action organisms env
 Plant embodiment resurrection theologies students examine body soul spirit scriptures hylomorphic readings. Pauline spiritual body soma pneumatikon transformed matter forms persons. Students should exegete resurrection anthropologies hylomorphic frameworks. Integrated self advanced level is Pauline resurrection anthropology. Bodies pneumatic. Forms transform matter resurrectedly.
 
 
+Students should diagram form matter substances organisms faculties powers persons metaphysical anatomies. Substance diagrams Aristotle Aquinas levels acts potencies. Hylomorphism advanced level is metaphysical diagramming persons. Forms actualize matters. Powers faculties hierarchize.
+
+Students should compare resurrection identities Locke memory soul form body criteria persons persistence. Resurrection numerical identity students theologians philosophers debates. Integrated self advanced level is person persistence after death. Forms persist souls. Matters rejoin persons resurrected.
+
+
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.
 - Aristotle soul faculties nutrition perception thought hierarchy organisms living substances organize.

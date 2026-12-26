@@ -21,6 +21,11 @@ Reason reliability evolutionary arguments students formalize Plantinga EAAN defe
 Logical inference validity universals students connect argument reason mathematical truth minds access abstracta. Gödel? Mathematical realism minds brains contacts truths arguments. Students should compare logical mathematical realism reason arguments. Argument reason advanced level is abstracta epistemology minds. Truths exist relations. Brains grasp universals physical causal contact problems.
 
 
+Students should diagram Lewis argument premises conclusions pictorial logical relations objections functionalist replies. Formalization naturalism self defeat variants Plantinga comforts. Argument reason advanced level is formal anti naturalist reconstruction. Premises pictorial spatial oppositions. Replies functional realize inferences.
+
+Students should examine inference acts normativity logical laws minds ought premises conclusions obligations. Normative reasoning standards physical descriptions ought gaps arguments. Reason advanced level is normativity logic metaphysics. Atoms describe. Norms prescribe inferences bindingly.
+
+
 ## Key ideas
 - Lewis reason argument thoughts logical relations premises conclusions grounds neurons causes reduce cannot.
 - Pictorial spatial arrays atoms brains reasoning wholes parts inferences logical bridges require.

@@ -21,6 +21,11 @@ Interaction dualism mechanisms students propose psychophysical laws God coordina
 Swinburne dualist arguments souls bodies identities separability reflexive awareness persons properties souls. Students should study Swinburne soul arguments simplicity criteria personal identity. Dualism advanced level is contemporary soul philosophy. Souls property bundles. Persons persist separably.
 
 
+Students should diagram Descartes real distinction arguments premises objections interactions solutions seminars. Formalization cogito separability God veracity steps critics target. Substance dualism advanced level is Cartesian argument reconstruction. Premises enumerated. Objections answer interactions.
+
+Students should compare dualist physicalist emergent person theories cases split brain NDE resurrection survivals. Case studies persons metaphysics evidences integrate philosophies theologies. Human person advanced level is case based anthropology. Cases test theories. Persons unify evidences.
+
+
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.
 - Cogito clear distinct separability God veracity arguments Cartesian metaphysical foundations build.

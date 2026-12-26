@@ -21,6 +21,11 @@ Panpsychism consciousness fundamentals students examine Strawson Goff ubiquity m
 Access consciousness Block distinction phenomenal access Block states students clarify terminology debates. Phenomenal consciousness experiential feels access consciousness information availability reports discriminations. Students should separate concepts hard problem arguments. Consciousness advanced level is access phenomenal distinctions. Access reports. Phenomenal feels.
 
 
+Students should write qualia descriptions colors pains sounds first person arguments seminars assess. Phenomenal descriptions subjects experiences intrinsic characters philosophical analyses ground. Hard problem advanced level is qualia first person philosophy. Descriptions ostend experiences. Arguments begin feels.
+
+Students should evaluate integrated information theory claims consciousness quantities scientific tests falsifiability. IIT axioms postulates predictions neuroscience tests critics. Consciousness advanced level is scientific consciousness theories assessments. Quantities measure phi. Feelings remain gaps.
+
+
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
 - Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.

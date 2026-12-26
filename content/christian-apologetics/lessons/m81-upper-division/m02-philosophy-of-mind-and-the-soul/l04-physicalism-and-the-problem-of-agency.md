@@ -21,6 +21,11 @@ Reasons responsiveness compatibilism Fischer Ravizza responsible agency guidance
 Agent causal libertarianism Chisholm O'Connor agents basic causal powers actions originate persons. Agent causation theories irreducible agent powers events reasons pairings. Students should formalize agent causal primitives criticisms objections. Agency advanced level is agent causation metaphysics. Agents cause basically. Events explain derivatively.
 
 
+Students should case analyze responsibility actions physicalist compatibilist libertarian judgments persons choices. Case studies manipulations Frankfurt scenarios deterministic histories. Agency advanced level is case based freedom intuitions theories. Cases test models. Intuitions guide metaphysics.
+
+Students should connect agency providence grace theologies determinisms libertarianisms synergisms doctrines freedom. Calvinist Armenian compatibilist libertarian grace models philosophical freedoms. Physicalism agency advanced level is theological freedom metaphysics. Grace moves agents. Freedoms respond.
+
+
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.
 - Causal closure physical completeness conservation laws mental causation exclusion overdetermination problems raise.

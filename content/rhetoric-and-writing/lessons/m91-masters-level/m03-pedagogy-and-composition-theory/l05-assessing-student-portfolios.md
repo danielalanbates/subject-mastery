@@ -34,7 +34,7 @@ Students should also calibrate rubrics examples annotated student wise. Anchor p
 
 Students should also require selection rationales item by item. Justifications evidence reflective judgment growth.
 
-Students should also schedule grading sessions fresh mornings. Fatigue degrades rater consistency very measurably indeed today.
+Students should also schedule grading sessions fresh mornings. Fatigue degrades rater consistency very measurably indeed today now.
 
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.

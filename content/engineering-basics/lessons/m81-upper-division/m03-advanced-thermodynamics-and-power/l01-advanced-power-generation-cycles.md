@@ -17,7 +17,7 @@ Students should compare a combined-cycle gas turbine plant with separate gas and
 
 
 Students should examine why turbine inlet temperature, not pressure ratio alone, limits Brayton efficiency in practice. Higher firing temperatures raise cycle efficiency but demand blade cooling and exotic alloys. Thermal barrier coatings and internal serpentine passages protect blades at enormous gas temperatures. Students should identify the metallurgical bottleneck in any proposed gas-turbine improvement. Thermodynamics proposes; materials dispose. That aphorism organizes much advanced power-cycle study.
- Students should identify the metallurgical bottleneck in any proposed gas-turbine improvement before claiming gains. Thermodynamics proposes improvements on paper, but materials testing ultimately decides which cycles reach commercial plants. Commercial plant decisions therefore reward students who check metallurgical limits before celebrating cycle gains.
+ Students should identify the metallurgical bottleneck in any proposed gas-turbine improvement before claiming gains. Thermodynamics proposes improvements on paper, but materials testing ultimately decides which cycles reach commercial plants. Commercial plant decisions therefore reward students who check metallurgical limits before celebrating cycle gains. Students who check metallurgical limits before celebrating gains make better commercial plant decisions.
 
 ## Key ideas
 - Rankine steam ideal regenerative reheat superheat cycles pump turbine boiler condenser efficiencies compute.

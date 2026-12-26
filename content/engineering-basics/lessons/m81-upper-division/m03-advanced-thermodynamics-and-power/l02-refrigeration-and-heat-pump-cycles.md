@@ -17,7 +17,7 @@ Students should compare refrigerants on capacity, COP, safety, and environmental
 
 
 Students should analyze absorption refrigeration driven by waste heat in an industrial case study. A lithium bromide-water system uses heat instead of compressor electricity to make chilled water. Its COP is lower than vapor compression, yet waste heat may be nearly free. Students should compare total energy cost rather than COP alone. They should also note crystallization risks and vacuum maintenance demands. Absorption thus wins in niches where heat is stranded.
- Students should compare total energy cost, not COP alone, when waste heat drives absorption systems. Stranded heat streams often make absorption cooling economical despite its lower coefficient of performance. Refrigerant regulation now shapes equipment design as strongly as thermodynamic performance in many markets.
+ Students should compare total energy cost, not COP alone, when waste heat drives absorption systems. Stranded heat streams often make absorption cooling economical despite its lower coefficient of performance. Refrigerant regulation now shapes equipment design as strongly as thermodynamic performance in many markets. Refrigerant regulation shapes equipment design strongly in many markets today.
 
 ## Key ideas
 - Vapor compression compressor condenser throttle evaporator refrigerant cycles state points enthalpies pressures temperatures analyses.

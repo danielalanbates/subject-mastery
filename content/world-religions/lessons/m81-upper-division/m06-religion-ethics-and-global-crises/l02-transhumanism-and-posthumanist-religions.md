@@ -20,7 +20,7 @@ Students should read Haraway's cyborg manifesto alongside Bostrom's transhumanis
 
 
 Students should conclude by writing an anthropology statement that locates enhancement within creaturely limits. The statement should affirm human dignity without denying that medicine legitimately heals and extends capacity. It should distinguish therapy from open-ended redesign and say where its own line falls. It should also address death honestly, since transhumanist promises often evade mortality. A clear statement earns more credit than general enthusiasm or alarm.
- Alarm or enthusiasm alone earns little credit seminar discussions enhancement ethics. Seminar discussions of enhancement ethics reward careful distinctions between therapy, enhancement, and radical redesign.
+ Alarm or enthusiasm alone earns little credit seminar discussions enhancement ethics. Seminar discussions of enhancement ethics reward careful distinctions between therapy, enhancement, and radical redesign. Careful distinctions among these enhancement levels improve every seminar discussion that follows.
 
 ## Key ideas
 - Bostrom transhumanist enhancements morphological freedoms longevity cognition uploads singularites principles wellbeing posthuman futures propose.

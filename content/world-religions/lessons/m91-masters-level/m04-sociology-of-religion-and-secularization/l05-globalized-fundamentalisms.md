@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Globalized fundamentalisms secular modernity reaction scripturalist movements traditions across media networks transnational transmission.
 - Marty Appleby project family resemblance criteria global movements comparative mapping summary criteria fair statement first.

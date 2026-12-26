@@ -36,6 +36,8 @@ Students should also present reader response briefings in seminar rotation. Spok
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving safeguard judgment.
 
+Students should also grade constraint respect in peer briefings. Graded respect prevents diary impressionism in response papers.
+
 ## Key ideas
 - Reader response meaning event text reader between affective poetics emotions aroused interpretation shaping study.
 - Fish interpretive communities strategies communal socially learned meaning production disagreement sample testing demonstration.

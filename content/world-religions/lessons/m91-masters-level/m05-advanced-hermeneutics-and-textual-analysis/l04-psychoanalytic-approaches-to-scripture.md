@@ -36,6 +36,8 @@ Students should also present psychoanalytic briefings in seminar rotation. Spoke
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving fit judgment.
 
+Students should also grade fit honesty in peer briefings. Graded honesty prevents allegorical certainty in psychoanalytic papers.
+
 ## Key ideas
 - Psychoanalytic scripture desire repression family dynamics unconscious symbolism Freud Jung Lacan frameworks rival.
 - Freud illusion obsessional neurosis religion critique fair restatement theological replies before major interlocutor honoring.

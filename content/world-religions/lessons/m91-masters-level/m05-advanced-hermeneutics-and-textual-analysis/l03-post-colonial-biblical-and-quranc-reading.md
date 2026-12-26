@@ -36,6 +36,8 @@ Students should also present postcolonial briefings in seminar rotation. Spoken 
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving method judgment.
 
+Students should also grade method honesty in peer briefings. Graded honesty prevents empire slogans without exegesis here.
+
 ## Key ideas
 - Postcolonial reading empire resistance hybrid identity biblical Quranic rereading colonial missions liberation movements interrogation.
 - Said Bhabha Spivak orientalism hybridity subaltern voice foundations theory plain restatement jargon shielding prevention.

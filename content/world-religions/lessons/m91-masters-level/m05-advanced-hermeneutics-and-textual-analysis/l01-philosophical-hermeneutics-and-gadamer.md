@@ -36,6 +36,8 @@ Students should also present Gadamerian readings in seminar rotation. Spoken fus
 
 Students should also archive presented readings with dated revisions. Versioned readings show evolving safeguard judgment.
 
+Students should also grade safeguard quality in peer readings. Graded safeguards prevent relativist drift in hermeneutic papers.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

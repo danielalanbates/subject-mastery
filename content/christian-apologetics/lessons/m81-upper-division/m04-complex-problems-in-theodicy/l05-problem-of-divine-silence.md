@@ -31,7 +31,7 @@ Students should present Schellenberg hiddenness arguments seminars nonresistant 
  Answered replies hiddenness presentations seeker cases students handle pastorally.
 
 Students should conclude hiddenness seminars pastoral seeker care relational epistemology humility. Seeker care silences students practice honestly graciously. Problem divine silence advanced level is pastoral hiddenness conclusions. Seekers welcomed. Silences acknowledged truthfully.
- Truthfully acknowledged silences students hiddenness pastoral responses handle. Honestly handled students seeker seminars silences discuss pastorally. Pastoral discussions silences should honor seekers experiences without minimizing theological questions honestly raised.
+ Truthfully acknowledged silences students hiddenness pastoral responses handle. Honestly handled students seeker seminars silences discuss pastorally. Pastoral discussions silences should honor seekers experiences without minimizing theological questions honestly raised. raised honestly in classrooms.
 
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.

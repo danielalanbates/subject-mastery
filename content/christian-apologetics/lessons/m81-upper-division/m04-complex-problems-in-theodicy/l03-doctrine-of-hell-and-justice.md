@@ -31,7 +31,7 @@ Students should present annihilationist proportionality defenses seminars condit
  Claimed texts annihilationist defenses proportionality arguments examiners test exegetically.
 
 Students should conclude hell justice seminars proportionality restorations traditions humility eschatologies. Eschatological humility judgment matters students handle carefully. Doctrine hell advanced level is humble hell conclusions discussions. Justice affirmed. Details disputed interpreters.
- Interpreters disputed details students hell doctrines discuss humbly. Humbly handled students hell seminars doctrines present examiners. indeed.
+ Interpreters disputed details students hell doctrines discuss humbly. Humbly handled students hell seminars doctrines present examiners. indeed. indeed in seminars.
 
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.

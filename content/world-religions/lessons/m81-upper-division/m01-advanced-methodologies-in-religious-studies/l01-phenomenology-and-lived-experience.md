@@ -1,6 +1,6 @@
 # Phenomenology and Lived Experience
 
-Phenomenology lived experience religious studies Husserl intentionality epoché bracketing essences consciousness phenomena appearances horizons lifeworlds. Religious phenomenology Otto numinous Eliade hierophanies sacred manifestations Van der Leeuw empathic understanding phenomenons meaning structures to protect. Students must learn phenomenological methods epoché intentional analyses empathy Verstehen understanding lived religions practices embodied experiences. Phenomenology lived advanced level is descriptive consciousness methods religious experiences structures. Bracketing suspends existence judgments. Descriptions reveal intended objects essences experiences.
+Phenomenology lived experience religious studies Husserl intentionality epoché bracketing essences consciousness phenomena appearances horizons lifeworlds. Religious phenomenology Otto numinous Eliade hierophanies sacred manifestations Van der Leeuw's empathic understanding of phenomena's meaning structures to protect. Students must learn phenomenological methods epoché intentional analyses empathy Verstehen understanding lived religions practices embodied experiences. Phenomenology lived advanced level is descriptive consciousness methods religious experiences structures. Bracketing suspends existence judgments. Descriptions reveal intended objects essences experiences.
 
 Husserlian method students apply epoché reductions noesis noema intentional correlations acts objects horizons fulfillments frustrations consciousness structures invariant essences. Students should perform epoché exercises prayer meditation pilgrimage experiences bracketing Gods existences descriptions first. Phenomenology lived experience advanced level is intentional analysis religious consciousness acts. Acts intend objects. Horizons contextualize meanings experiences.
 
@@ -28,10 +28,10 @@ Students should conclude phenomenology seminars lived religion bodies practices 
  Disciplined descriptions interpretations follow experiences students phenomenology seminars produce.
 
 Students should read Husserl Cartesian Meditations intentionality noesis noema primary passages seminars. Primary Husserl texts phenomenological reductions consciousness analyses students engage. Phenomenology lived advanced level is Husserl primary reductions study. Meditations reduce prejudices. Intentionalities correlate acts objects.
- Acts objects correlated intentionalities students Husserl meditations reductions practice. Reductions practiced meditations students intentional analyses seminars perform. Supervised epoché exercises help students describe prayer experiences without rushing existence judgments. Judgment suspensions practiced exercises students descriptions phenomenology seminars improve. indeed. seminars there.
+ Acts objects correlated intentionalities students Husserl meditations reductions practice. Reductions practiced meditations students intentional analyses seminars perform. Supervised epoché exercises help students describe prayer experiences without rushing existence judgments. Judgment suspensions practiced in exercises improve students' descriptions in phenomenology seminars, indeed, in seminars there.
 
 ## Key ideas
-- Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.
+- Husserlian epoché brackets natural attitudes, describing essences through intentional noesis-noema correlations with existence judgments suspended.
 - Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.
 - Otto numinous mysterium tremendum fascinans holy affective structures experiences religious categorize.
 - Eliade hierophanies sacred profane manifestations centers axes orientations kozmos patterns comparative reveal.

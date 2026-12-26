@@ -26,7 +26,7 @@ Students should conclude holistic milieu seminars seekers bricolages marketplace
 
 
 Students should read Roof Spiritual Marketplace seeker generations chapters primary seminars boomers journeys. Primary Roof texts spiritual marketplace generations seekers students profile bricolages. New Age holistic advanced level is Roof primary marketplace study. Marketplaces supply seekers generations boomer spiritual journeys assemble faiths eclectically personally.
- Eclectically personally faiths assemble students marketplace seekers Roof generations profile journeys. Seeker profiles built cases help students understand eclectic faith assembly consumer choices. Consumer choices assembly eclectic students seeker profiles cases understand better. Consumer assembly patterns become clearer in documented seeker case profiles. in fieldwork exercises.
+ Eclectically personally faiths assemble students marketplace seekers Roof generations profile journeys. Seeker profiles built cases help students understand eclectic faith assembly consumer choices. Consumer choices assembly eclectic students seeker profiles cases understand better. Consumer assembly patterns become clearer in documented seeker case profiles in fieldwork exercises.
 
 ## Key ideas
 - New Age monisms energies auras chakras channelings reincarnations crystals ascensions beliefs practices survey.

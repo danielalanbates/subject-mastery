@@ -1,6 +1,6 @@
 # Reader Response and Affective Poetics
 
-Reader response affective poetics Iser implied readers gaps blanks Fish interpretive communities affective falls affective stylistics Holland psyches texts readers completions. Reader theories Fish communities strategies texts constrain interpretations, Iser repertoire negations vacancies readers concretize works literary meanings events happen reading. Students must learn reader response Fish Iser Holland affective poetics emotions rhetorics scriptural readers communities. Reader response advanced level is reader completions interpretive communities affective effects texts. Readers fill gaps blanks. Communities constrain interpretations strategies Fish argues.
+Reader response affective poetics Iser's implied readers, gaps, and blanks; Fish's interpretive communities; affective fallacy and affective stylistics; Holland's psyches texts readers completions. Reader theories Fish communities strategies texts constrain interpretations, Iser repertoire negations vacancies readers concretize works literary meanings events happen reading. Students must learn reader response Fish Iser Holland affective poetics emotions rhetorics scriptural readers communities. Reader response advanced level is reader completions interpretive communities affective effects texts. Readers fill gaps blanks. Communities constrain interpretations strategies Fish argues.
 
 Iser implied reader students study gaps blanks Appellstruktur appeal structures repertoire negations wandering viewpoints readers concretizations wandering perspectives. Iser Act of Reading literary works virtual texts readers imaginations assemble blanks consistency building gestalts. Students should map gaps biblical narratives parables predictability surprises readers fill. Affective poetics advanced level is Iserian gap filling reader theories. Blanks productive readings invite. Negations cancel familiar repertoire repertoires.
 
@@ -26,5 +26,5 @@ Students should conclude by defending one interpretive claim with explicit reade
 - Iser implied readers gaps blanks negations repertoire wandering viewpoints concretizations literary works readers assemble.
 - Fish interpretive communities strategies produce meanings texts readings persuasions academic church communities constitute.
 - Holland reader psychopoetics identity themes defenses expectations satisfactions texts personalize readers psychically.
-- Affective stylistics emotions falls rhetorics bodies readers effects scriptural poetics heightened produce.
+- Affective stylistics: emotions and fallacies, rhetorics of bodies, and reader effects heightened in scriptural poetics.
 - Author text reader triads meanings events reading occur completions controversies reader theories debate.

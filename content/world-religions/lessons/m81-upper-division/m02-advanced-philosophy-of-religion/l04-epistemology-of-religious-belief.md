@@ -10,7 +10,7 @@ Mystical perception epistemology students study Alston Perceiving God doxastic p
 
 For practice analyze belief cases evidentialist Reformed Alstonian justifications defeaters warrant conditions. Epistemology of Religious Belief at advanced level is accessible evidences reliable processes perceptual practices justifications. Students distinguishing justification kinds argue religious epistemic status precisely. Arguments evidence some beliefs. Processes warrant others basically perception.
 
-Students should formalize Plantinga warrant Plantinga warrant model properly basic beliefs defeaters seminars diagrams. Warrant models sensus triggers circumstances environments designers plans. Epistemology religious belief advanced level is Plantinga model formalization practice. Basics warranted design plans. Defeaters override warrant beliefs potentially.
+Students should formalize Plantinga's warrant model of properly basic beliefs and defeaters in seminar diagrams. Warrant models sensus triggers circumstances environments designers plans. Epistemology religious belief advanced level is Plantinga model formalization practice. Basics warranted design plans. Defeaters override warrant beliefs potentially.
 
 
 Alston track record arguments students evaluate doxastic practices reliability circularities mixed systems Christian mystical perceptions. Alston epistemic circularity practices social established overrider systems reliability internal external. Students should compare Alston Plantinga evidentialist justification models. Religious belief epistemology advanced level is Alston track reliability arguments. Practices established socially. Circularities epistemic unavoidable maybe.
@@ -29,7 +29,7 @@ Students should read Plantinga Warrant Christian Belief model chapters primary s
  Replies pumpkin objections students Plantinga warrant models seminar defend.
 
 Students should compare evidentialist Alstonian Plantinga justifications accessible reasons practices processes reliability models. Comparative epistemology essays evidences perceptions basics warrant defeaters. Religious belief epistemology advanced level is comparative epistemology essays writing. Evidences accessible internalist helps. Processes reliable externalist warrant grants.
- Externalist processes warrant grants students reliability models beliefs religious epistemic compare. Statuses epistemic beliefs students models comparative essays argue religiously. Comparative justification essays help students avoid conflating access and reliability conditions. Conditions distinguished reliability access students justification models compare accurately. indeed. indeed in essays.
+ Externalist processes warrant grants students reliability models beliefs religious epistemic compare. Statuses epistemic beliefs students models comparative essays argue religiously. Comparative justification essays help students avoid conflating access and reliability conditions. Students compare reliability and access conditions accurately in justification models, indeed in essays.
 
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.

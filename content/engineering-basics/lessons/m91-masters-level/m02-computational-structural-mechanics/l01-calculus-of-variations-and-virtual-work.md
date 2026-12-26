@@ -42,6 +42,8 @@ Students should also archive graded derivations with dated revisions. Versioned 
 
 Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded derivations with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Calculus variations functionals extremizing potential energy virtual work principles finite element underpinning formulations structural.
 - Euler Lagrange equations stationarity conditions first variation perturbed paths neighboring functional values comparison derivation.

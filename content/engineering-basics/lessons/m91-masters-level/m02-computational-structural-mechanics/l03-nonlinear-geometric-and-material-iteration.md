@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Nonlinear finite element equilibrium iterative correction cycles geometric material nonlinearity iteration theory governing.
 - Newton Raphson tangent stiffness residuals corrections repeatedly matrices convergence behavior manual iteration revealing viscerally.

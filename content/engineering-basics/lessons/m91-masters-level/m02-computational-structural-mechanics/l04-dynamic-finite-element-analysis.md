@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Dynamic finite element time dependent response structures loads mass matrices damping models integrators time governing accuracy.
 - Consistent lumped mass matrices shape functions deriving energetically frequencies predictions comparing formulations effects modeling.

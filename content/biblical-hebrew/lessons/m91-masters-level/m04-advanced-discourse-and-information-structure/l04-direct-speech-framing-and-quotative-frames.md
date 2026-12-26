@@ -46,6 +46,8 @@ Students should also examine whispered speech frames in conspiracy narratives. V
 
 Students should also stage a dialogue reading with frame emphasis. Performed frames reveal authority distribution audibly.
 
+Students should also file dialogue maps with attribution confidence ratings. Filed maps support later commentary writing efficiently.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

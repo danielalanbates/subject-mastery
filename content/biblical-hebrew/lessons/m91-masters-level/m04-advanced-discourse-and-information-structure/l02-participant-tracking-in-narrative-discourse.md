@@ -46,6 +46,8 @@ Students should also diagram speaker changes in rapid dialogue exchanges. Turn d
 
 Students should also rehearse tracking aloud with finger marking participants. Embodied marking exposes lost references immediately.
 
+Students should also file tracking charts for future reference in research. Archived charts accelerate later exegesis projects.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

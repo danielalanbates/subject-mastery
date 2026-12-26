@@ -46,6 +46,8 @@ Students should also compare oracle symmetry with psalm symmetry. Shared balance
 
 Students should also keep a symmetry evidence log with graded claims. Graded logs prevent enthusiasm from hardening into structure.
 
+Students should also file structural diagrams with evidence grades attached. Filed diagrams let peers audit symmetry claims quickly.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

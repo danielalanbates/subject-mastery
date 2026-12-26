@@ -46,6 +46,8 @@ Students should also study genealogy lists as structural separators. Lists often
 
 Students should also rehearse segmenting aloud by pause placement. Breath groups often confirm written paragraph cues.
 
+Students should also file segmentation outlines with cue citations. Filed outlines become reusable teaching resources later.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

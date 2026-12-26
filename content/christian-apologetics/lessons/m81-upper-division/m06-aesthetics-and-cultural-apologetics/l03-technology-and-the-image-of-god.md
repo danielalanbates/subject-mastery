@@ -1,0 +1,26 @@
+# Technology and the Image of God
+
+Technology image God AI transhumanism enhancements artificial persons machine minds embodied creations dominion tools humans extend. Technology theologies Ellul technique autonomous systems Heidegger enframing standing reserve instrumental reason critiques. Students must learn technology ethics imago Dei creativity dominion sabbath limits enhancement posthuman futures. Technology image advanced level is theological anthropology machines persons futures. Humans create tools. Tools reshape humans.
+
+AI machine persons students examine intelligence consciousness moral statuses artificial agents rights responsibilities simulacra persons images. Machine minds Turing tests Chinese rooms Searle intentionality behaviors understandings debates. Students should assess AI personhood criteria imago relational rational embodied marks. Technology God advanced level is artificial agency personhood theologies. Machines simulate intelligence. Persons image God distinctively.
+
+Transhuman enhancements students evaluate radical longevity cognitive prostheses morphologies liberties dignities natures limits. Transhumanist technologies death overcoming enhancement equalities species futures Habermas nature ethics. Students should test enhancement compatibilities creaturely limits imago dominions. Image God advanced level is transhuman enhancement theological anthropologies. Enhancements extend persons. Limits bound creatures wisely.
+
+Technology critique theologies students study Ellul autonomous technique Heidegger enframing revealing challenging forth dominion stewardship sabbaths. Technique systems values ends instrumentalities humans serve machines idolatries dangers. Students should develop Christian technology ethics dominion limits refusal tools. Technology image advanced level is technique idolatry stewardship theologies. Technics autonomous systems threaten. Sabbaths limit instruments restfully.
+
+For practice analyze AI enhancement technique cases imago criteria dominion limits technology ethics. Technology and the Image of God at advanced level is machine persons enhancements technique creaturely limits. Students distinguishing tools persons images argue technology theologically. Humans image creators. Machines mimic persons functionally.
+
+Habermas nature ethics enhancements students study liberal eugenics human nature instrumentalizations embryonic freedoms. Habermas Future Human Nature liberal eugenics prenatal design ethical self understandings species. Students should assess Habermas enhancement critiques imago creature liberties. Technology image advanced level is Habermas enhancement ethics. Designs instrumentalize embryos. Species self understands ethically.
+
+Searle Chinese room AI students formalize syntax semantics understanding mind arguments machines behaviors. Chinese Room thought experiment manuals symbols understandings rule following mental intentionalities. Students should evaluate strong AI claims imago persons functions. Technology God advanced level is Searle intentionality AI debates. Rooms manipulate symbols. Persons understand intentions semantically.
+
+
+Students should write AI personhood evaluations arguments consciousness relations rights machines criteria. AI cases robots assistants persons duties statuses. Technology image advanced level is AI moral status evaluations essays. Machines act agentively. Persons image relationally perhaps.
+
+
+## Key ideas
+- AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
+- Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.
+- Transhuman enhancements longevity prostheses morphologies freedoms creaturely limits imago compatibilities evaluate.
+- Ellul autonomous technique Heidegger enframing standing reserve instrumental systems idolatries critique.
+- Dominion stewardship creative tools creature limits sabbath refusals technology ethics Christian theologies build.

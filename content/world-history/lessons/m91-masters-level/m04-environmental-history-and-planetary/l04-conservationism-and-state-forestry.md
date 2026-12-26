@@ -16,8 +16,8 @@ Students should also study naval timber anxieties driving forest preservation pr
 
 Students should also examine urban forestry and shade tree movements reforming industrial cities' environments during environmental reform study. Tree planting campaigns addressed smoke, heat, and moral improvement objectives Progressive-era urbanism. Students should trace canopy distributions against neighborhood wealth inequalities historically persistent. Urban forest inequities originate in period planting disparities documented. Environmental justice histories find precedents in shade access geographies.
 
-Students should also examine sacred groves and community woodlands preserved through religious sanctions during comparative conservation study. Kodagu and Japanese shrine forests demonstrate non-state conservation effectiveness documented. Students should compare biodiversity outcomes between sacred protection and state reservation regimes empirically. Traditional conservation institutions persisted alongside colonial forestry devaluations. Plural conservation histories complicate state-centric narratives valuably.
- Valuably state-centric narratives are complicated by plural conservation histories of sacred protection. indeed. indeed in practice. indeed there. indeed. indeed there.
+Students should also examine sacred groves and community woodlands preserved through religious sanctions during comparative conservation study. Kodagu and Japanese shrine forests demonstrate non-state conservation effectiveness documented. Students should compare biodiversity outcomes between sacred protection and state reservation regimes empirically. Traditional conservation institutions persisted alongside colonial forestry devaluations. Plural conservation histories complicate state-centric narratives valuably. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Scientific forestry rendered woodlands legible as sustained-yield timber factories serving fiscal-military state demands.

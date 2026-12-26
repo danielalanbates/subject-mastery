@@ -32,7 +32,7 @@ Practitioners should also share failed reconstructions honestly. Null results gu
 
 Students should also archive reconstruction videos with notes. Moving processes teach much better than stills.
 
-Students should also budget replication materials realistically. Experiments fail without supplies planning.
+Students should also budget replication materials realistically. Experiments fail without careful supplies planning.
 
 ## Key ideas
 - Interdisciplinary collaborations scientists conservators historians curators laboratory studio practice.

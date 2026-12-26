@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade condition audit completeness in peer briefings. Graded completeness prevents datasheet cherry picking in procurement.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving audit honesty.
+
 ## Key ideas
 - Data converter metrics performance quantifying power speed resolution jointly distortion noise to signal ratio bits effective accuracy summarizing.
 - Quantization noise theory steps bit significant least limits noise signal theoretical establishing resolution wise values SNR ideal computing expectations metric grounding concretely.

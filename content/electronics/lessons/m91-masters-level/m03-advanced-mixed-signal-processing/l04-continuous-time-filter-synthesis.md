@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade tolerance sensitivity analysis in peer designs. Graded analysis prevents fragile realizations in manufactured filters.
 
+Students should also archive graded designs with dated revisions. Versioned grades show improving sensitivity honesty.
+
 ## Key ideas
 - Continuous time synthesis filter analog networks specifications frequency meeting designs families rolloff ripple phase trading elliptic Chebyshev Butterworth.
 - Butterworth responses flat maximally pole placements circle unit passband smooth wise responses frequency mapping poles coefficients Butterworth computing order wise sample literacy prototype grounding computation.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade budget allocation completeness in peer briefings. Graded completeness prevents dominant source neglect in clock designs.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving allocation honesty.
+
 ## Key ideas
 - Jitter phase noise mixed signal systems performance communication converter limiting uncertainty timing amplitude noise converting proportionally wise frequency experts.
 - Jitter definitions period RMS cycle to cycle edges timing measuring variation domain time computations jitter RMS from integrations noise phase connecting views domain spectral time computation.

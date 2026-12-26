@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade tradeoff justification in peer selections. Graded justification prevents architecture fashion adoption here.
 
+Students should also archive graded selections with dated revisions. Versioned grades show improving justification honesty.
+
 ## Key ideas
 - Nyquist rate architectures converter bandwidth signal rates at sampling families pipelined approximation successive flash resolution speed power trading.
 - Flash parallel comparators counts single cycle bits resolving speed extremely hungry power architecture comparators scaling power estimating resolution wise limits application grounding flash estimation.

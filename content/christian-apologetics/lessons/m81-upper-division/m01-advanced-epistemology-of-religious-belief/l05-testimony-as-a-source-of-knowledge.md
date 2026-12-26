@@ -30,7 +30,7 @@ Students should audit testimonial chains scripture manuscripts translations trad
  Chain audits transmissions show students exactly where testimonial warrant strengthens weakens.
 
 Students should trace miracle testimonial chains depositions investigations church recognitions hearers standards. Lourdes-type investigations medical testimonies commissions assessments. Testimony advanced level is religious miracle testimonial scrutiny. Medical experts testify. Churches evaluate claims.
- Students should audit one miracle testimonial chain from deposition to ecclesial judgment step by step. Step by step audits show students where warrant accumulates or breaks down in chains.
+ Students should audit one miracle testimonial chain from deposition to ecclesial judgment step by step. Step by step audits show students where warrant accumulates or breaks down in chains. Such audits also teach students humility about inherited beliefs they rarely examine critically.
 
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.

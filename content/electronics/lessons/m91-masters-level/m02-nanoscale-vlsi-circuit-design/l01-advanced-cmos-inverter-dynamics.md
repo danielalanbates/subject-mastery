@@ -30,6 +30,12 @@ Students should also keep an inverter dynamics log for this module. Entries shou
 
 Students should then re-read Sutherland logical effort passage in seminar. Slow reading exposes delay reasoning summaries flatten. Discussion debates model adequacy directly. Primary inverter theory corrects timing folklore here.
 
+Students should also log inverter measurements from assigned readings. Logged measurements become seminar characterization material.
+
+Students should also present transient briefings in seminar rotation. Spoken tradeoff defense sharpens library claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving library judgment.
+
 ## Key ideas
 - Advanced CMOS inverter dynamics static curves beyond switching transients analyzing loading capacitive currents channel short governing power delay.
 - NMOS PMOS phases pull up down alternate output slewing operation inverter transitions input stepwise tracing voltages node mechanisms delay grounding.

@@ -30,6 +30,12 @@ Students should also keep a low power techniques log for this module. Entries sh
 
 Students should then re-read a classic low power survey passage in seminar. Slow reading exposes technique reasoning summaries flatten. Discussion debates savings claims directly. Primary low power literature corrects vendor folklore here.
 
+Students should also log power techniques from assigned readings. Logged techniques become seminar savings material.
+
+Students should also present power briefings in seminar rotation. Spoken credibility defense sharpens roadmap claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving roadmap judgment.
+
 ## Key ideas
 - Low power methodologies operation per energy reducing styles architecture voltage frequency scaling dynamic gating power dominating techniques practice modern.
 - Dynamic leakage components power capacitance activity frequency voltage governing quadratically dynamic power voltagewise budgets component computing blocks processor sample priorities optimization grounding concretely.

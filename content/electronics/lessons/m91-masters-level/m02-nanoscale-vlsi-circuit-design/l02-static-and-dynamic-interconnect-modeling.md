@@ -30,6 +30,12 @@ Students should also keep an interconnect models log for this module. Entries sh
 
 Students should then re-read Elmore delay passage in seminar. Slow reading exposes moment reasoning summaries flatten. Discussion debates approximation adequacy directly. Primary interconnect theory corrects routing folklore here.
 
+Students should also log interconnect models from assigned readings. Logged models become seminar extraction material.
+
+Students should also present signoff briefings in seminar rotation. Spoken margin defense sharpens constraint claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving constraint judgment.
+
 ## Key ideas
 - Static dynamic interconnect modeling wires chip on integrity signal predicting ringing crosstalk delay governing inductance capacitance resistance.
 - Lumped distributed RC models pi T networks segments wire discretizing parasitics representing accuracy distributed against approximations lumped comparing models suffice when showing.

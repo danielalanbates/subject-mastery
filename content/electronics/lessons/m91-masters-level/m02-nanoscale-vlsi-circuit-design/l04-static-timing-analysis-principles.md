@@ -30,6 +30,12 @@ Students should also keep a timing constraints log for this module. Entries shou
 
 Students should then re-read timing graph theory passage in seminar. Slow reading exposes slack reasoning summaries flatten. Discussion debates graph assumptions directly. Primary STA literature corrects waveform habits here.
 
+Students should also log timing constraints from assigned readings. Logged constraints become seminar closure material.
+
+Students should also present closure briefings in seminar rotation. Spoken slack defense sharpens signoff claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving signoff judgment.
+
 ## Key ideas
 - Static timing analysis clock periods across operation circuit guaranteeing simulation without slack determining algorithms graph times required arrival.
 - Timing graph construction networks timing defining paths critically edges nodes delays arcs cells circuits datapath sample graphs building timing construction computation slack grounding concretely.

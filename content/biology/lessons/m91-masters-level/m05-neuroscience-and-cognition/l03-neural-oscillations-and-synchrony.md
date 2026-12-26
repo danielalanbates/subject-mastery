@@ -20,7 +20,7 @@ Students should also analyze oscillatory entrainment through rhythmic stimulatio
 
 
 Students should also quantify oscillatory bursts as discrete events rather than continuous power during single-trial analysis exercises. Burst rate and duration often encode information better than averaged spectra. Students should detect bursts with threshold methods validated against surrogates. Trial-averaged spectra conceal transient rhythmic organization mechanistically. Event-based oscillation analysis reveals coding structure power analyses miss.
- Event-based analyses reveal transient rhythmic coding structure that averaged spectra conceal. indeed.
+ Event-based analyses reveal transient rhythmic coding structure that averaged spectra conceal. indeed. indeed in practice.
 
 ## Key ideas
 - Frequency-band oscillations coordinate processing through excitatory-inhibitory circuit generators with synaptic delay-set rhythms.

@@ -24,6 +24,8 @@ Students should also revisit gaps after pilot reading literature. Early maps mis
 
 Students should also recruit outsider readers clarity tests. Non specialists expose jargon assumptions hidden. Clear gap statements persuad committees broadly. Clarity is fieldwork too.
 
+Students should also map subfields neighboring debates anticipations. Adjacent literatures offer tools cautions. Boundary awareness enriches gap positioning.
+
 ## Key ideas
 - Literature reviews syntheses fields debates schools gaps niches territories conversations.
 - Swales create niche establish occupy moves research article introductions territory.

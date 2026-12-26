@@ -24,6 +24,8 @@ Students should also plan archive submissions after approvals. Institutional rep
 
 Students should also celebrate milestones progress thesis wise. Defenses mark transitions projects research active. Morale sustains long writing labor. Acknowledgment fuels persistence candidates.
 
+Students should also sleep eat defense days before properly. Fatigue degrades oral performance measurably candidates. Rest is preparation strategy wise.
+
 ## Key ideas
 - Prospectus defense timed pitches presentation structures contributions feasibility summaries.
 - Question handling clarifications challenges graceful concessions firm defenses performances.

@@ -24,6 +24,8 @@ Students should also bring printed prospectus copies defense meetings. Examiners
 
 Students should also thank committees warmly close defense at. Collegial endings matter professionally careers future. Gratitude is examination conduct part. Tone shapes assessment validity.
 
+Students should also debrief mock examiners immediately after sessions. Fresh notes capture traps examiner accurately. Debriefs improve subsequent rehearsals.
+
 ## Key ideas
 - Committee objection types methods literatures feasibility scope significance probes questions.
 - Anticipated clarifications challenges methodological probes responses concessions defenses evidences.

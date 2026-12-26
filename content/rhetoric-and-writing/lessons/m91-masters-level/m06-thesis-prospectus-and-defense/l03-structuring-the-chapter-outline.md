@@ -24,6 +24,8 @@ Students should also conclude chapters burden summaries explicit. Readers track 
 
 Students should also workshop chapter orders mock readings through. Sequence confusion reveals order effects persuasion. Readers following arcs diagnose architecture. Testing improves outlines substantially.
 
+Students should also color code chapter dependencies visual wise. Diagrams expose overloaded bridge chapters quickly. Visual planning improves architecture.
+
 ## Key ideas
 - Chapter functions sequences dependencies burdens standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

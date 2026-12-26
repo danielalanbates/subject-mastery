@@ -26,6 +26,8 @@ Students should also connect elegiac couplets English heroic couplets traditions
 
 Students should also write elegiac couplets love themes classical wise. Distich composition teaches pointe crafting. Creation illuminates Alexandrian refinements.
 
+Students should also trace pentameter word counts patterns statistical. Brevity constraints shape pointe formulations elegiac. Counting reveals craft tendencies authors.
+
 ## Key ideas
 - Elegiac couplet distich alternating hexameter pentameter lines pairs structures.
 - Callimachus Alexandrian refinements brevity Aetia fragments poetics elegiac origins.

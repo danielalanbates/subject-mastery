@@ -26,6 +26,8 @@ Students should also connect Plautine meter modern farce rhythms. Rapid exchange
 
 Students should also stage Plautus scenes student actors lively. Performance timing comic rhythms emerges rehearsal. Embodiment recovers dramatic meter.
 
+Students should also mark cantica boundaries scores performance wise. Song entrances punctuate dialogue scenes dramatically. Musical cues guide staging decisions.
+
 ## Key ideas
 - Plautine iambic senarii trochaic septenarii dramatic meters lines cantica songs.
 - Polymetric cantica musical interludes song passages theatrical variety numbers.

@@ -26,6 +26,8 @@ Students should also connect hexameter to English imitation attempts. Longfellow
 
 Students should also compose hexameter lines original Latin wise. Writing dactyls spondees internalizes substitution rules. Composition tests scansion knowledge actively.
 
+Students should also analyze Vergil enjambment effects lines across. Syntax overflows feet expressive enjambment creates. Reading aloud reveals tensions metrical syntactic.
+
 ## Key ideas
 - Hexameter six feet dactyl spondee substitutions fifth foot exceptions patterns rules.
 - Caesurae third fourth half line bridges breaks phrasing perception structures.

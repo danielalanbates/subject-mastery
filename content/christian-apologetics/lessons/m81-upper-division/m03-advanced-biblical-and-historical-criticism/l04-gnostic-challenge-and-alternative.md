@@ -28,7 +28,7 @@ Students should summarize Marcion biography Pontus teacher synod expulsions comm
  Movement histories Marcionite churches show alternative Christianities institutional persistence centuries included.
 
 Students should summarize Irenaeus heresiology accuracies Gnostic texts Nag Hammadi comparisons primary. Fathers descriptions systems texts verify distortions. Gnostic challenge advanced level is heresiology source criticism. Descriptions check texts. Polemics distort sometimes.
- Primary text comparisons heresiology descriptions teach students check fathers claims source texts.
+ Primary text comparisons heresiology descriptions teach students check fathers claims source texts. Source texts checked fathers polemic students distinguish description distortion cases.
 
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.

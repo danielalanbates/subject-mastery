@@ -30,6 +30,8 @@ Students should also time reading delays disruption experiments. Eye tracking qu
 
 Students should also teach deviation spotting undergraduate workshops. Students practice foregrounding identification actively. Exercises build stylistic sensitivity.
 
+Students should also practice syntactic imitation exercises deliberate wise. Copying masters sentence architecture internalizes patterns. Imitation precedes innovation stylistically.
+
 ## Key ideas
 - Mukarovsky foregrounding Prague school deviation standard language norms background.
 - Shklovsky ostranenie defamiliarization estrangement device perception automatization habits.

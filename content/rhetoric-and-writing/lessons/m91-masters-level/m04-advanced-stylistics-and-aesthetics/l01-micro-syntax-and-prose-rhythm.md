@@ -30,6 +30,8 @@ Students should also rewrite paragraphs Williams principles applied. Clarity dri
 
 Students should also collect cadence examples beloved speeches. Memorized periods teach periodic architecture. Anthologies train rhythmic ears.
 
+Students should also analyze endings beloved novels cadentially. Closures reveal rhythmic signatures authorial fingerprints. Comparative endings train stylistic recognition.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

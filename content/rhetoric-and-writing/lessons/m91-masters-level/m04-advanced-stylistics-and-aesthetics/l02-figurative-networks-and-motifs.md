@@ -30,6 +30,8 @@ Students should also diagram source target mappings visual wise. Domain arrows c
 
 Students should also interview political speechwriters metaphor wise. Practitioners reveal intentional framing choices. Testimony enriches Burkean analysis.
 
+Students should also map dead metaphors everyday professional jargon. Frozen phrases structure institutional reasoning invisibly. Excavation reveals conceptual fossils.
+
 ## Key ideas
 - Lakoff cognitive metaphor conceptual mappings source target domains systems networks.
 - Burke dramatistic pentad act scene agent agency purpose terministic screens ratios.

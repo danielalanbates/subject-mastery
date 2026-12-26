@@ -34,6 +34,8 @@ Students should also study nominalist alternatives to simplicity. Medieval disse
 
 Students should also test simplicity language in pastoral counseling. Comforting presence language must survive metaphysical refinement.
 
+Students should also log simplicity objections encountered in reading. Logged objections become seminar discussion capital.
+
 ## Key ideas
 - Simplicity no parts attributes identical essence aseity perfection composite dependence arguments.
 - Aquinas composition essence existence cause joining subsistent existence exclusion reconstruction premises.

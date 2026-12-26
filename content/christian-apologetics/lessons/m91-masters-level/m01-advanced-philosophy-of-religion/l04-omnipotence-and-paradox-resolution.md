@@ -34,6 +34,8 @@ Students should also examine omnipotence and resurrection hope together. Raising
 
 Students should also test definitions against creation ex nihilo claims. Absolute origination stretches coherent task language instructively.
 
+Students should also log paradox formulations encountered in reading. Logged paradoxes become seminar tournament material.
+
 ## Key ideas
 - Omnipotence paradox stone too heavy lift formalization horns coherent tasks definition power.
 - Aquinas impossible objects contradictions non-things power over nothing limitation no argument.

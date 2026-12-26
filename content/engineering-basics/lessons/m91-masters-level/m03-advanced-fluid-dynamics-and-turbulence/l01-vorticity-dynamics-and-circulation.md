@@ -36,6 +36,8 @@ Students should also present transport briefings in seminar rotation. Spoken der
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving diagnostic judgment.
 
+Students should also grade assumption statement quality in peer briefings. Graded statements prevent circulation misuse in lift calculations.
+
 ## Key ideas
 - Vorticity dynamics curl velocity rotation fluid motion circulation line integral loops strength measuring.
 - Kelvin circulation theorem material loops conservation baroclinic torques absent viscosity deriving assumptions barotropic inviscid.

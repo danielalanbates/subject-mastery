@@ -36,6 +36,8 @@ Students should also present stability briefings in seminar rotation. Spoken cur
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
 
+Students should also grade confidence band honesty in peer briefings. Graded honesty prevents critical Reynolds slogan misuse here.
+
 ## Key ideas
 - Stability theory laminar disturbance amplification turbulence transition predicting linear infinitesimal perturbations eigenvalue problems tracking analysis.
 - Orr Sommerfeld normal modes spatial temporal growth rates ansatz separation profiles shear sample deriving expressions.

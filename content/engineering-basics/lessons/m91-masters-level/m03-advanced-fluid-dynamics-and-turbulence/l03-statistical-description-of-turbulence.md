@@ -36,6 +36,8 @@ Students should also present statistics briefings in seminar rotation. Spoken fi
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving universality judgment.
 
+Students should also grade convergence reporting in peer briefings. Graded reporting prevents under sampled spectra publication here.
+
 ## Key ideas
 - Statistical description turbulence averages correlations instantaneous fields replacing Reynolds decomposition mean fluctuations separating.
 - Reynolds stress closure problem momentum equations deriving averaging operations time ensemble budgets emerging terms.

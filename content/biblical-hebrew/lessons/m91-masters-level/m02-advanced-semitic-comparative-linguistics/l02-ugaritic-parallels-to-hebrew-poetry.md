@@ -32,6 +32,8 @@ Students should also read one Ugaritic epic episode in transliteration parse by 
 
 Students should also grade every proposed parallel in their notes by strength. Weak parallels should be retained in notes but excluded from conclusions.
 
+Students should also compare feast and banquet imagery in both poetries. Banquet scenes carry kingship and divine provision themes regionally.
+
 ## Key ideas
 - Ugaritic Ras Shamra poetry parallelism cola pairs Hebrew Psalter shared Canaanite inheritance.
 - Divine epithets El Baal rider clouds bull imagery Hebrew transformation theological adaptation.

@@ -32,6 +32,8 @@ Students should also verify each cognate in the Chicago Assyrian Dictionary arti
 
 Students should also distinguish semantic loans from formal loans in their dossiers. Meaning borrowing without form borrowing leaves different historical traces.
 
+Students should also trace one administrative loanword through Hebrew exilic texts. Loanword adoption dates cultural contact precisely for historians.
+
 ## Key ideas
 - Akkadian cuneiform cognates Hebrew roots correspondences sound regular dictionary evidence critical.
 - Semantic divergence narrowing broadening specialization daughter careers cognation not synonymy.

@@ -32,6 +32,8 @@ Students should also parse every verb in a building inscription against Hebrew p
 
 Students should also map inscription findspots across the Mediterranean world. Distribution maps the Phoenician diaspora better than any single text can.
 
+Students should also examine numeral systems in Phoenician tribute lists. Numerals reveal accounting conventions shared across the Levant.
+
 ## Key ideas
 - Phoenician Punic consonantal alphabet defective spelling matres lectionis vowel supplementation caution.
 - Funerary votive building formulas tomb curse bless son glossary high frequency core dialect.

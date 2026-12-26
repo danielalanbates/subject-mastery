@@ -32,6 +32,8 @@ Students should also chart stem functions for verbs of speaking across all three
 
 Students should also test rare stem generation against dictionary attestations. Generated forms that no text attests reveal template overgeneralization quickly.
 
+Students should also compare reflexive stem meanings for grooming and motion verbs. Reflexive semantics specialize differently in each daughter language.
+
 ## Key ideas
 - Semitic stems voice causation reflexivity templates Hebrew binyanim Arabic awzan Akkadian comparison.
 - Causative Hiphil Form IV S-stem prefixes common source daughter phonology functions mapping.

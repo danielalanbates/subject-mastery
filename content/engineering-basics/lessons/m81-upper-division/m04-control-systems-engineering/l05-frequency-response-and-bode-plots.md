@@ -17,7 +17,7 @@ Students should interpret phase margin physically in seminar discussion. A phase
 
 
 Students should conclude by designing a lead compensator from Bode specifications in a worked exercise. They choose phase boost at crossover to reach the required phase margin. They then size the lead network time constants to place that boost correctly. Students should check the resulting gain margin and high-frequency noise amplification. Lead design trades noise against phase recovery explicitly. That tradeoff is the practical heart of frequency-domain design.
- Frequency-domain design trades phase recovery against noise amplification explicitly in every lead network.
+ Frequency-domain design trades phase recovery against noise amplification explicitly in every lead network. Lead networks recover phase at crossover while amplifying high-frequency sensor noise unavoidably.
 
 ## Key ideas
 - Bode magnitude decibels log frequencies asymptotes break slopes poles zeros corners phase curves plot.

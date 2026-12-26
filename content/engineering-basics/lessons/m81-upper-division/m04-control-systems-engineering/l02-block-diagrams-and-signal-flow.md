@@ -17,7 +17,7 @@ Students should analyze sensitivity functions for a feedback loop with controlle
 
 
 Students should conclude by diagramming a two-axis positioning system with nested position and velocity loops. Inner velocity feedback dampens the outer position loop in a cascade structure. Students should reduce the whole diagram to one closed-loop transfer function. They should then identify where sensor noise enters and how filtering affects it. Cascade diagrams like this appear in machine tools and robotics everywhere. Fluency with them is a core employment skill.
- Nested-loop fluency is a core employment skill in machine tools and robotics applications.
+ Nested-loop fluency is a core employment skill in machine tools and robotics applications. Cascade structures appear in machine tools and robotics throughout modern automation practice.
 
 ## Key ideas
 - Series cascade products parallel summing feedback closed loop denominators block algebra rules reductions govern.

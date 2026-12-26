@@ -15,6 +15,9 @@ For practice, students should estimate log-wage equations at quantiles from the 
 Students should also examine quantile regression for grouped and panel data with fixed effects in advanced reading. Incidental parameters complicate many-quantile fixed effects estimation when panels are short. Penalized quantile regression and correlated random effects approaches offer practical compromises. Clustered bootstrap inference accounts for within-group dependence across quantile estimates. Panel quantile methods extend distributional analysis to longitudinal earnings and health trajectories.
 
 
+Students should also compare quantile regression with distributional regression through distribution functions in methodological reading. Modeling entire conditional distributions permits deriving any quantile or tail probability consistently. Quantile-specific estimation remains simpler and more robust for targeted quantiles. Choosing between them depends on whether the research question concerns specific quantiles or whole distributions. Stating that choice explicitly prevents estimand confusion in empirical reports.
+
+
 ## Key ideas
 - Quantile regression minimizes asymmetric check loss to estimate conditional quantiles, with median regression as the absolute-deviation special case.
 - Linear programming and interior point algorithms solve quantile problems efficiently, while bootstrap inference handles finite-sample uncertainty.

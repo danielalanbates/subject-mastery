@@ -15,6 +15,9 @@ For practice, students should estimate probit, Tobit, Poisson, and hazard models
 Students should also study ordered choice models for outcomes with natural rankings such as credit ratings or pain scales. Ordered probit and logit models posit latent indices cut by estimated thresholds into observed categories. Generalized ordered models relax parallel-lines restrictions when covariate effects differ across thresholds. Multinomial models handle unordered alternatives through alternative-specific utilities. Category collapsing decisions deserve justification because they alter threshold estimates materially.
 
 
+Students should also address incidental parameters problems in nonlinear panel models during methodological study. Fixed effects probit estimates remain biased when time periods are few, even as individuals multiply. Conditional logit and bias-corrected estimators solve special cases of this difficulty. Researchers should state panel dimensions alongside estimator choice routinely. Short panels demand corrections that cross-sectional habits do not supply.
+
+
 ## Key ideas
 - Binary choice probit and logit models arise from latent thresholds, with marginal effects translating index coefficients into probability changes.
 - Tobit censoring, Heckman selection correction, and truncation each require distinct estimators matched to the observation mechanism.

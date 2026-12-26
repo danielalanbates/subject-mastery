@@ -15,6 +15,9 @@ For practice, students should apply synthetic control to a state-level policy ch
 Students should also consider donor pool sensitivity analysis as a routine robustness obligation. Dropping the highest-weight donor and rebuilding the synthetic control tests whether conclusions hinge on one unit. Expanding or restricting donor eligibility by institutional criteria probes specification discretion. Reporting results across donor pools prevents selective pool construction from masquerading as evidence. Sensitivity displays belong beside the headline gap plot in every application.
 
 
+Students should also study spillover detection when treated units influence nearby donors in seminar discussion. Synthetic controls assume donors remain untreated, an assumption violated when policies diffuse geographically. Buffer exclusions around treated regions and contamination tests address such threats partially. Spatial spillover modeling extends synthetic logic to interconnected units. Acknowledging interference honestly strengthens rather than weakens case study credibility.
+
+
 ## Key ideas
 - Synthetic controls construct counterfactuals as constrained weighted combinations of untreated donor units matching pretreatment outcomes and predictors.
 - Nonnegative weights summing to one prevent extrapolation, while lagged outcomes implicitly balance persistent unobserved determinants.

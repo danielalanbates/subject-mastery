@@ -17,7 +17,7 @@ Students should also study climate denial historiography tracing organized doubt
 Students should also examine solar geoengineering proposals through historical precedents including wartime weather modification programs during technology governance study. Stratospheric aerosol proposals revive volcanic analogies with governance deficits unresolved. Students should historicize technological fixes promising continuation without emission reductions structurally. Geoengineering debates recapitulate energy transition pattern repetitions instructively. Historical reflexivity disciplines present solutionist enthusiasms valuably.
 
 Students should also analyze climate refugees historiography tracing displacement categories emerging legally contested during migration study. Environmental migration framings risk depoliticizing displacement drivers structured by development policies. Students should distinguish hazard exposure from vulnerability production in displacement accounts. Slow-onset salinization and sudden flood displacements require differentiated analytical treatments. Climate mobility histories integrate adaptation and forced migration literatures.
- Literatures on adaptation and forced migration are integrated by climate mobility histories. indeed in climate history. indeed in practice. indeed there. indeed in practice there.
+ Literatures on adaptation and forced migration are integrated by climate mobility histories. indeed in climate history. indeed in practice. indeed there. indeed in practice there. indeed there.
 
 ## Key ideas
 - Capitalocene framings attribute planetary change to capital's cheap nature appropriations rather than undifferentiated humanity.

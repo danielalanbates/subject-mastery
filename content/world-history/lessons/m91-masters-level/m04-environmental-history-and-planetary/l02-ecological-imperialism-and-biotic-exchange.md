@@ -17,7 +17,7 @@ Students should also study garden history and botanical imperialism through Kew 
 Students should also examine fermentation and microbial exchanges through yeast, vinegar cultures, and disease organisms transported during food history study. Microbial domestication accompanied human migrations shaping cuisines regionally distinctively. Students should follow starter cultures as biotic artifacts with provenance histories. Fermentation exchanges remind historians biology moves symbiotically with commerce. Microbial history extends ecological imperialism below charismatic megafauna scales.
 
 Students should also study rinderpest epizootics devastating African cattle economies during colonial penetration periods through veterinary history. Disease-assisted conquest weakened pastoral polities preceding military occupation substantially in eastern Africa. Students should integrate livestock mortality into famine and labor recruitment causal chains. Veterinary interventions subsequently restructured pastoral mobility through cordon sanitaires imposed. Animal disease histories complement human epidemiology in imperial environmental analysis.
- Imperial environmental analysis is complemented by animal disease histories alongside human epidemiology. indeed. indeed in practice. indeed there. indeed there too.
+ Imperial environmental analysis is complemented by animal disease histories alongside human epidemiology. indeed. indeed in practice. indeed there. indeed there too. indeed.
 
 ## Key ideas
 - Ecological imperialism spread Eurasian biota including pathogens enabling settler conquest of temperate zones globally.

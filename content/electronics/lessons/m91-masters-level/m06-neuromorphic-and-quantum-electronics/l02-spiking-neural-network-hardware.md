@@ -36,6 +36,8 @@ Students should also present spiking briefings in seminar rotation. Spoken energ
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
 
+Students should also grade benchmark fairness evidence in peer briefings. Graded evidence prevents spike folklore adoption here.
+
 ## Key ideas
 - Spiking neural network hardware timing spike wise driven event information processing networks efficiencies energy asynchronously spikes sparse communicating neurons fire integrate leaky models neuron mastering before design architecture hardware students first folklore spike preventing models.
 - Leaky integrate fire dynamics neuron potentials membrane leak integrate inputs threshold reaching spikes emitting responses neuron simulating wise injection current sample intuition computation spiking grounding simulation.

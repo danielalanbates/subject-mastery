@@ -36,6 +36,8 @@ Students should also present accelerator briefings in seminar rotation. Spoken a
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
 
+Students should also grade variation evidence completeness in peer briefings. Graded completeness prevents analog hype adoption in accelerators.
+
 ## Key ideas
 - Memristive devices resistance state storing histories charge by modulated arrays crossbar products vector matrix computing memory in analog wise physics device mastering before design accelerator neural students first hype computing analog preventing.
 - Memristor characteristics voltage current pinched hysteresis loops relationships flux charge signature behavior memristive defining signatures memristive identifying wise data sample claims device grounding critically identification.

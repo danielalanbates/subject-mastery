@@ -44,6 +44,8 @@ Students should also share graded models in seminar rotation. Spoken review acce
 
 Students should also file graded models with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Multibody kinematics rigid bodies interconnected joints mechanical constraint equations joint types freedoms relative eliminating modeling mechanism errors prevention constraints first.
 - Position orientation rigid body parameterization translation rotation matrices pose systems describing completely chains kinematic open loop through computing poses.

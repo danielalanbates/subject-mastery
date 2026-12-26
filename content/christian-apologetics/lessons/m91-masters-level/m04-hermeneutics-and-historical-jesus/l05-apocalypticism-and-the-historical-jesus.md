@@ -42,6 +42,8 @@ Students should also archive graded fits with dated revisions. Versioned grades 
 
 Students should also share graded fits in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded fits with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

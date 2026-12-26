@@ -42,6 +42,8 @@ Students should also archive graded defenses with dated revisions. Versioned gra
 
 Students should also share graded defenses in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded defenses with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Pre-Pauline creeds First Corinthians fifteen received delivered tradition death resurrection summaries earliest.
 - Identification criteria non-Pauline vocabulary parallelism Aramaic remnants fragments testing convergence.

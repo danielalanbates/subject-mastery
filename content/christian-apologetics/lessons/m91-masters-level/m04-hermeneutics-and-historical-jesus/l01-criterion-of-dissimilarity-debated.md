@@ -42,6 +42,8 @@ Students should also archive graded verdicts with dated revisions. Versioned gra
 
 Students should also share graded verdicts in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded verdicts with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Dissimilarity criterion Judaism church double difference authenticity kernel form criticism origins logic.
 - Bultmann school community transmission reconstruction step reasoning fair presentation before demolition.

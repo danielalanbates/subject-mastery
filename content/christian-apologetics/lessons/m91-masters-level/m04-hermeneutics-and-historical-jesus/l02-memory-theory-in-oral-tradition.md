@@ -42,6 +42,8 @@ Students should also archive graded models with dated revisions. Versioned grade
 
 Students should also share graded models in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded models with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

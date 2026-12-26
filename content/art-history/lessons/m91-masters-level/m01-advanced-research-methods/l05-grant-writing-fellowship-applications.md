@@ -34,7 +34,7 @@ Students should also draft budgets before narratives fully. Numbers discipline s
 
 Students should also rehearse panel questions about feasibility. Reviewers probe budgets and timelines very skeptically.
 
-Students should also proof budgets against narrative activities. Arithmetic errors undermine reviewer confidence instantly always shown very clearly indeed today right now always.
+Students should also proof budgets against narrative activities. Arithmetic errors undermine reviewer confidence instantly always shown very clearly indeed today right now always widely.
 
 ## Key ideas
 - NEH NSF ACLS Guggenheim Mellon funders missions priorities guidelines deadlines eligibilities.

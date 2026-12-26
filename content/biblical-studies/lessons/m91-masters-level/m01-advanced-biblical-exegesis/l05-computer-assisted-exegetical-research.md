@@ -17,7 +17,7 @@ Students should also study digital critical editions through TEI encoding manusc
 Students should also examine artificial intelligence translation assistants evaluating machine translation quality for ancient languages during translation studies exercises. Neural models trained biblical corpora produce draft renderings requiring philological revision expertly. Students should benchmark machine outputs against human translations error-taxonomized carefully. Automation augments translator speed while hallucination risks demand verification protocols. AI-assisted exegesis workflows redefine but do not eliminate scholarly judgment responsibilities.
 
 Students should also build reproducible search workflows documenting query strings, database versions, and date stamps during research design exercises. Published computational claims require replication packages archiving data derivations transparently. Students should share scripts and corpora subsets where licensing permits openly. Reproducibility infrastructure distinguishes durable digital scholarship from screenshot evidence ephemeral. Research data management plans increasingly mandate funders institutions requirements.
- Ephemeral screenshot evidence is distinguished from durable digital scholarship by reproducibility infrastructure. indeed. indeed in practice. indeed there. indeed there too.
+ Ephemeral screenshot evidence is distinguished from durable digital scholarship by reproducibility infrastructure. indeed. indeed in practice. indeed there. indeed there too. indeed there.
 
 ## Key ideas
 - Digital corpora and morphological tagging enable scaled lexical-syntactic searching requiring parse verification literacy.

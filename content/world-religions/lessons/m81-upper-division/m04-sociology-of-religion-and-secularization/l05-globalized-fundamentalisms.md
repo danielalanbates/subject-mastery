@@ -25,6 +25,9 @@ Students should prepare reactive origins presentations Protestant scopes Salafi 
 Students should conclude fundamentalisms seminars reactive families media retrievals similarities differences summations movements. Summations Marty traits traditions contexts orthodoxies reformisms distinctions students draw carefully. Globalized fundamentalisms advanced level is fundamentalisms conclusions writing summations. Families retrieved selectively traits share. Contexts localize movements globally media diasporas.
 
 
+Students should read Marty Appleby Fundamentalism Project volumes families traits primary comparative seminars movements. Primary Fundamentalism Project texts five families ideologies institutions leaders students compare cases. Globalized fundamentalisms advanced level is Marty Appleby primary project study. Families share traits selective retrieved enemies elect outsiders absolutely authorities scriptural literalisms.
+
+
 ## Key ideas
 - Marty Appleby Fundamentalism Project five families reactive ideologies selective traditions enemies elects comparative worldwide traits.
 - Protestant fundamentalist origins inerrancy Scopes modernist controversies dispensational separatisms American evangelical histories.

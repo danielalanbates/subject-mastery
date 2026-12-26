@@ -25,6 +25,9 @@ Students should prepare Iannaccone strictness presentations club goods sacrifice
 Students should conclude religious economies seminars supply compensators strictness preferences critiques summations balanced. Balanced summations market explanations limits gifts identities emotions students weigh. Rational choice advanced level is religious economies conclusions writing summations. Markets explain vitality supplies. Preferences form socializations gifts exceed exchanges.
 
 
+Students should read Stark Finke Acts Faith supply side American religion primary chapters seminars markets. Primary Stark Finke texts churching competitions deregulations students test datasets historical. Religious economies advanced level is Stark Finke primary supply study. Markets deregulate vitalize American religion supplies competitively. Monopolies established churches enervate participation historically.
+
+
 ## Key ideas
 - Stark Bainbridge compensators unverifiable rewards sacrifices commitments religious explanations rational exchanges theory.
 - Supply side Stark Finke American religion vitality pluralism competitions disestablishments markets claims.

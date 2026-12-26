@@ -25,6 +25,9 @@ Students should prepare Ferguson conspiracy presentations Aquarian holistic para
 Students should conclude holistic milieu seminars seekers bricolages marketplaces networks wellness summations. Summations New Age monisms Roof generations Ferguson paradigms students map milieus. Holistic milieus advanced level is New Age conclusions writing summations. Seekers assemble faiths marketplaces personally. Healings commodities networks circulate holistically providers consumers.
 
 
+Students should read Roof Spiritual Marketplace seeker generations chapters primary seminars boomers journeys. Primary Roof texts spiritual marketplace generations seekers students profile bricolages. New Age holistic advanced level is Roof primary marketplace study. Marketplaces supply seekers generations boomer spiritual journeys assemble faiths eclectically personally.
+
+
 ## Key ideas
 - New Age monisms energies auras chakras channelings reincarnations crystals ascensions beliefs practices survey.
 - Ferguson Aquarian Conspiracy holistic paradigms counterculture 1970s movements networks intellectuals practitioners convene histories.

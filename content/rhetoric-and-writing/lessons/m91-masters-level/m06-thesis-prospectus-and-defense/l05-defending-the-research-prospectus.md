@@ -28,6 +28,8 @@ Students should also sleep eat defense days before properly. Fatigue degrades or
 
 Students should also archive defense feedback letters filed. Examiner comments guide revision work postdefense. Records document scholarly development trajectories.
 
+Students should also calendar revision deadlines defense day immediately. Momentum decays quickly without schedules. Prompt follow through completes approvals.
+
 ## Key ideas
 - Prospectus defense timed pitches presentation structures contributions feasibility summaries.
 - Question handling clarifications challenges graceful concessions firm defenses performances.

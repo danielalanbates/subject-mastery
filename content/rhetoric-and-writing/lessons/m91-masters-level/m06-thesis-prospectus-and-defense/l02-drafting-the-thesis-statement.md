@@ -28,6 +28,8 @@ Students should also align thesis variants chapter claims matrix wise. Coherence
 
 Students should also workshop thesis statements peer readers diverse. Fresh eyes catch assumed knowledge gaps. Community improves claim clarity.
 
+Students should also read thesis statements aloud rhythm wise. Awkward cadence signals tangled claims clearly. Ear checks improve formulations precision.
+
 ## Key ideas
 - Thesis statements arguable contestable claims precision scope formulations assertions.
 - Topic to question to thesis conversions claims arguments topics statements.

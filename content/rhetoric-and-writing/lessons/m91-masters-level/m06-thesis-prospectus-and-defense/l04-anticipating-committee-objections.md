@@ -28,6 +28,8 @@ Students should also debrief mock examiners immediately after sessions. Fresh no
 
 Students should also prepare one page evidence exhibits committees. Concise handouts support answers oral questions. Exhibits signal preparation thoroughness candidates.
 
+Students should also anticipate methods objections literature specific wise. Committee probes vary subfields disciplines. Tailored preparation addresses likely critiques.
+
 ## Key ideas
 - Committee objection types methods literatures feasibility scope significance probes questions.
 - Anticipated clarifications challenges methodological probes responses concessions defenses evidences.

@@ -28,6 +28,8 @@ Students should also color code chapter dependencies visual wise. Diagrams expos
 
 Students should also test chapter titles claim clarity signaling. Vague titles hide weak architectures outlines. Assertive titles guide readers honestly.
 
+Students should also draft chapter conclusions provisional summaries early. Endings written clarifies beginnings chapters. Provisional closes reveal missing links.
+
 ## Key ideas
 - Chapter functions sequences dependencies burdens standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

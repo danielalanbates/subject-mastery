@@ -28,6 +28,8 @@ Students should also map subfields neighboring debates anticipations. Adjacent l
 
 Students should also record dead ends scopings failed honestly. Logs prevent repeated wanderings field mapping wise. Failures teach terrain scholars.
 
+Students should also date gap map versions explicitly iterations. Intellectual movement visible becomes over time. Versioning shows methodological maturity scholars.
+
 ## Key ideas
 - Literature reviews syntheses fields debates schools gaps niches territories conversations.
 - Swales create niche establish occupy moves research article introductions territory.

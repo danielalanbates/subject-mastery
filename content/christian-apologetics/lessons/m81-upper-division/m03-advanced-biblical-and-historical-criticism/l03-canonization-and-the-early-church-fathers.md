@@ -28,7 +28,7 @@ Students should trace deuterocanonical books Tobit Judith Maccabees Greek collec
  Canon disputes deuterocanonical books remind students list histories vary traditions legitimately.
 
 Students should compile canon lists chart fathers books centuries regions recognitions comparative tables. Tables Muratorian Eusebius Athanasius lists books statuses. Canonization advanced level is comparative canon charts. Lists align. Centuries close canons gradually.
- Comparative canon charts make gradual recognitions visible students lists centuries assemble. Assembled lists centuries students present examiners recognition histories convincingly. Convincing presentations examiners value assembled recognition evidence tables students supply.
+ Comparative canon charts make gradual recognitions visible students lists centuries assemble. Assembled lists centuries students present examiners recognition histories convincingly. Convincing presentations examiners value assembled recognition evidence tables students supply. Tables supplied students examiners credit recognition histories presented clearly.
 
 ## Key ideas
 - Canonization Muratorian Athanasius lists fathers testimonies Scripture collections churches recognize books history.

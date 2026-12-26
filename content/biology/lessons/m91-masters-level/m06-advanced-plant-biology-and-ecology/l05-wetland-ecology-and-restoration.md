@@ -20,7 +20,7 @@ Students should also monitor restoration trajectories through functional indicat
 
 
 Students should also design living shoreline protections combining marsh vegetation with structural elements during coastal adaptation exercises. Hybrid defenses dissipate wave energy while maintaining habitat functions. Marsh migration space determines longevity under sea-level rise trajectories. Students should site living shorelines by sediment supply and accommodation space. Engineered-natural hybrids outperform purely structural defenses ecologically.
- indeed. indeed there. indeed there.
+ indeed. indeed there. indeed there. indeed in practice.
 
 ## Key ideas
 - Inundation regimes define hydric soils, hydrophyte zonation, denitrification, and methane dynamics characteristic of wetlands.

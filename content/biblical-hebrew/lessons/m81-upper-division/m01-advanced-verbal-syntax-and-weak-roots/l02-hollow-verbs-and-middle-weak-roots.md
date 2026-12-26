@@ -23,7 +23,7 @@ Proper names hollow roots students identify names qum names theophoric qam Yahwe
 Hollow verb dictionaries notation gimel waw gimel students decode entries roots. Lexicons hollow classes symbols middle weak verbs lookup methods. Students should practice entry searches qum forms paradigms. Middle weak advanced level is lexicon hollow navigation. Symbols encode middles. Entries paradigm verbs.
 
 Hollow verb infinitives students parse qum arise infinitive construct forms. Infinitive hollow forms qum infinitive vowels lengthenings. Students should distinguish infinitive construct absolute hollow forms. Verbs advanced level is infinitive hollow morphology. Infinitives rise. Vowels lengthen.
-
+ Lexicon symbol drills hollow roots turn dictionary searches into quick confident lookups.
 
 ## Key ideas
 - Hollow verbs middle radical waw yod gimel weak roots qum shuv muth exemplify.

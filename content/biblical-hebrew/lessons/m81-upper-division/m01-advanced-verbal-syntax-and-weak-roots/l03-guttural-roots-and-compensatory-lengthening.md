@@ -23,7 +23,7 @@ Guttural verbs niphal piel stems students parse derived forms guttural roots. Ni
 Ayin verbs students paradigm raah see guttural hollow interactions. Raah middle ayin forms vowels lowerings participle raah seer nouns. Students should conjugate raah across stems. Guttural roots advanced level is ayin medial verb paradigms. Raah sees. Ayin lowers vowels.
 
 Ugaritic cognates guttural phonology students preview comparative Semitic histories. Proto Semitic laryngeals pharyngeals Hebrew outcomes comparative reconstructions. Students should connect guttural lengthenings diachronic phonology. Lengthening advanced level is comparative Semitic evidence. Ancestors gutturals. Hebrew outcomes vowels.
-
+ Comparative previews motivate students vowel lengthenings sound histories behind paradigms.
 
 ## Key ideas
 - Guttural consonants aleph he het ayin laryngeal pharyngeal radicals vowel qualities lower.

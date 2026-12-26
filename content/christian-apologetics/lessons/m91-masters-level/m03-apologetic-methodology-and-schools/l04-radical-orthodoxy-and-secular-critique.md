@@ -38,6 +38,8 @@ Students should also archive presented audits with dated revisions. Versioned au
 
 Students should also grade genealogy discipline in peer audits. Graded discipline prevents genetic fallacies in secular critique.
 
+Students should also archive graded audits with dated revisions. Versioned grades show improving genealogical discipline.
+
 ## Key ideas
 - Radical Orthodoxy Milbank secular modernity rival theology genealogy neutrality unmasking argument critique.
 - Participation metaphysics created things divine being pantheistic collapse avoidance retrieval ancient resources.

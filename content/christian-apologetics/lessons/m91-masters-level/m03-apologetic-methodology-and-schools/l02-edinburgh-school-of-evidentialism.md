@@ -38,6 +38,8 @@ Students should also archive presented cases with dated revisions. Versioned cas
 
 Students should also grade probability honesty in peer cases. Graded honesty prevents weight inflation in cumulative arguments.
 
+Students should also archive graded cases with dated revisions. Versioned grades show improving probability honesty.
+
 ## Key ideas
 - Edinburgh evidentialism cumulative case probabilities converging lines shared evidence historical logical accumulation.
 - Scottish common sense Reid perceptual judgments starting data realism apologetic foundations reasoning.

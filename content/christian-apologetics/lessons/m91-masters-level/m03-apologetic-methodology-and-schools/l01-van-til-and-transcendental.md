@@ -38,6 +38,8 @@ Students should also archive presented arguments with dated revisions. Versioned
 
 Students should also grade circularity exposure in peer arguments. Graded exposure prevents slogan theology in seminar papers.
 
+Students should also archive graded arguments with dated revisions. Versioned grades show improving dialectical honesty.
+
 ## Key ideas
 - Van Til presuppositionalism incompatible presuppositions God knowledge transcendental method must presuppose question.
 - Revelation axiom starting point neutral ground refusal principled argument system internal structure.

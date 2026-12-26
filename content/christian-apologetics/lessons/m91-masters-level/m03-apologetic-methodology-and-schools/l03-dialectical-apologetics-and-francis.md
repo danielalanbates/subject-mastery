@@ -38,6 +38,8 @@ Students should also archive presented dialogues with dated revisions. Versioned
 
 Students should also grade listening quality in peer dialogues. Graded listening prevents monologue habits in apologetic practice.
 
+Students should also archive graded dialogues with dated revisions. Versioned grades show improving listening discipline.
+
 ## Key ideas
 - Schaeffer dialectical apologetics L Abri conversation long listening existential answers community credibility.
 - Presupposition analysis modern movements existentialism naturalism theology internal critique lectures fair summary.

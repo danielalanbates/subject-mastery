@@ -38,6 +38,8 @@ Students should also archive presented matrices with dated revisions. Versioned 
 
 Students should also grade matrix honesty in peer syntheses. Graded honesty prevents caricature cells in school comparisons.
 
+Students should also archive graded matrices with dated revisions. Versioned grades show improving comparative honesty.
+
 ## Key ideas
 - Comparative synthesis starting point authority audience goal schools mapping matrices caricature prevention.
 - Van Til revelation evidential shared evidence Schaeffer modern presuppositions Milbank genealogy starting points.

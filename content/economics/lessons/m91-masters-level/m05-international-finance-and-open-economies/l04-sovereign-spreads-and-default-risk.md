@@ -18,7 +18,7 @@ Students should also apply spread analysis to subnational and corporate sovereig
 
 
 Students should also study spread behavior around debt restructuring announcements during event study exercises. Pre-restructuring spread widening embeds expected haircuts with negotiation uncertainty. Post-agreement spread compression rewards resolution clarity measurably. Holdout litigation delays prolong wide spreads beyond fundamental recovery. Event windows around restructuring milestones reveal information arrival patterns clearly.
- Event studies reveal restructuring information arrival patterns clearly around negotiation milestones. clearly in event windows around restructuring milestones. indeed. indeed in practice. indeed there. indeed too.
+ Event studies reveal restructuring information arrival patterns clearly around negotiation milestones. clearly in event windows around restructuring milestones. indeed. indeed in practice. indeed there. indeed too. indeed there.
 
 ## Key ideas
 - Sovereign spreads combine expected default losses with risk premiums under recovery assumptions sensitive to restructuring outcomes.

@@ -20,7 +20,7 @@ Students should also align methodology chapters with ethics applications and dat
  Simultaneously intellectual and regulatory rhetorics are integrated by proposal packages assembled coherently.
 
 Students should also compare paradigm statements across successful theses in their program during framework learning exercises. Exemplar methods chapters reveal local expectations sophistication markers committees reward. Students should emulate structural moves while adapting content questions distinctively. Program-specific genre knowledge accelerates framework drafting processes novice researchers. Library thesis collections again serve pedagogical resources underused currently.
- indeed.
+ indeed. indeed in practice.
 
 ## Key ideas
 - Paradigm articulation makes epistemological commitments explicit warranting method choices against alternatives defensibly.

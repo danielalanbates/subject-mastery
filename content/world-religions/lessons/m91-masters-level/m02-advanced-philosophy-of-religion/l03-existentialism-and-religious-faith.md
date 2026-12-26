@@ -30,6 +30,12 @@ Students should also keep an existential categories log for this module. Entries
 
 Students should then re-read one Kierkegaard passage in seminar. Slow reading exposes indirect communication techniques summaries flatten. Discussion debates technique effects directly. Primary existential voice corrects textbook caricatures here.
 
+Students should also log existential categories from assigned readings. Logged categories become seminar appropriation material.
+
+Students should also present existential briefings in seminar rotation. Spoken dialogue defense sharpens engagement claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving appropriation judgment.
+
 ## Key ideas
 - Existentialism freedom responsibility meaning absurdity Kierkegaard Jaspers Sartre traditions diverse shaping.
 - Kierkegaard absurd leap subjective truth pseudonym positions accurate summary attribution confusion prevention.

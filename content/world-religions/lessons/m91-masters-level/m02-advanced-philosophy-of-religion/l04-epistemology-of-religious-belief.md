@@ -30,6 +30,12 @@ Students should also keep a justification models log for this module. Entries sh
 
 Students should then re-read Plantinga passage in seminar. Slow reading exposes warrant machinery summaries flatten. Discussion debates machinery adequacy directly. Primary epistemology corrects popular distortions here.
 
+Students should also log justification models from assigned readings. Logged models become seminar comparison material.
+
+Students should also present epistemology briefings in seminar rotation. Spoken model defense sharpens warrant claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving warrant judgment.
+
 ## Key ideas
 - Epistemology religious belief justification rational faith claims evidentialism Reformed epistemology Clifford ethics.
 - Clifford insufficient evidence wrong universally principle assessment ordinary practices plausibility empirical testing.

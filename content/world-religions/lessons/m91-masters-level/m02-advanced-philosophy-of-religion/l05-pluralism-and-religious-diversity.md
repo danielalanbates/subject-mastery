@@ -30,6 +30,12 @@ Students should also keep a diversity models log for this module. Entries should
 
 Students should then re-read Hick passage in seminar. Slow reading exposes argumentative moves summaries flatten. Discussion debates moves directly. Primary pluralism deserves primary engagement here.
 
+Students should also log diversity models from assigned readings. Logged models become seminar matrix material.
+
+Students should also present pluralism briefings in seminar rotation. Spoken fit defense sharpens scriptural claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
+
 ## Key ideas
 - Religious diversity sincere contradictions ultimate matters pluralism exclusivism inclusivism rival accounts models.
 - Hick Real ineffable exceeds conceptions personal nonpersonal culturally conditioned hypothesis summary restatement.

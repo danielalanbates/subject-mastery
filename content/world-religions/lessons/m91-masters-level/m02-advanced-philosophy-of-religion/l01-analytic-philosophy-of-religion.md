@@ -30,6 +30,12 @@ Students should also keep an argument forms log for this module. Entries should 
 
 Students should then re-read one Swinburne passage in seminar. Slow reading exposes probability moves summaries flatten. Discussion debates prior choices directly. Primary analytic texts calibrate student formalism here.
 
+Students should also log argument forms from assigned readings. Logged forms become seminar reconstruction material.
+
+Students should also present analytic briefings in seminar rotation. Spoken premise defense sharpens formalism claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving analytic judgment.
+
 ## Key ideas
 - Analytic philosophy religion linguistic analysis logic argument evaluation Swinburne Plantinga Craig positions.
 - Swinburne probabilistic Bayesian confirmation evidence accumulation priors diagramming commitments stated honestly.

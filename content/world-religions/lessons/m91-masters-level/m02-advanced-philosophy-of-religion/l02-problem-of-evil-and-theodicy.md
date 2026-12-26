@@ -30,6 +30,12 @@ Students should also keep a theodicy types log for this module. Entries should r
 
 Students should then re-read Rowe passage in seminar. Slow reading exposes evidential reasoning summaries soften. Discussion debates probability judgments directly. Primary protest texts correct secondary comfort here.
 
+Students should also log theodicy types from assigned readings. Logged types become seminar classification material.
+
+Students should also present theodicy briefings in seminar rotation. Spoken pastoral defense sharpens response claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving pastoral judgment.
+
 ## Key ideas
 - Problem evil logical evidential versions good powerful God suffering permission tension formulation precise.
 - Mackie trilemma willing able alternatives Plantinga free will defense reply formalization dilemma.

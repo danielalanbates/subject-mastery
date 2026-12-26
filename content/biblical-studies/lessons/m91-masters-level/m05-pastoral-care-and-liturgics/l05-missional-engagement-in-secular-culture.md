@@ -17,7 +17,7 @@ Students should also study missional ecclesiology through Gospel and Our Culture
 Students should also examine secular engagement through common grace theologies grounding cooperation nonbelievers public goods aspirationally during public theology study. Kuyperian sphere sovereignty and Catholic social traditions resource civic collaborations pluralistically. Students should analyze joint initiatives' theological rationales articulated participants distinctly. Common grace doctrines enable mission without Christendom coercion presuppositions. Public theologies guide Christians' secular vocations faithful presences contexts.
 
 Students should also study secular spirituality dialogues through mindfulness and wellness cultures churches encounter seekers within during cultural theology study. "Spiritual but not religious" identities create engagement openings institutional distrusts present paradoxically. Students should analyze contemplative practices' migration secular contexts theological negotiations involved. Missional listening discovers spiritual longings secular vocabularies express searchingly. Engagement begins recognizing God's prior presence cultures theologies affirm.
- Theologies affirm God's prior presence in cultures when engagement recognizes spiritual longings expressed.
+ Theologies affirm God's prior presence in cultures when engagement recognizes spiritual longings expressed. indeed.
 
 ## Key ideas
 - Missio Dei grounding positions churches participating God's mission amid secular contexts rather than conducting attractional programs.

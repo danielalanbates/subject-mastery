@@ -24,6 +24,8 @@ Students should also study metric modulation gradual rate changes. Tempo drift t
 
 Students should also connect dissonance to bodily entrainment research. Listeners synchronize to pulses variably. Science of tapping informs conflict perception. Embodiment grounds taxonomy.
 
+Students should also rehearse Krebs layers with metronomes layered. Dual pulse training internalizes conflict types. Practice precedes taxonomy mastery.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

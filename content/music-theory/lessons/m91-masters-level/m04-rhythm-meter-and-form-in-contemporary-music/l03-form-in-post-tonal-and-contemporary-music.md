@@ -24,6 +24,8 @@ Students should also address installation and ambient forms. Gallery music unfol
 
 Students should also study improvisation ensembles as form generators. Real time interaction creates architectures emergently. Analysis tracks decisions temporally. Collective form needs new methods.
 
+Students should also map moment form boundaries by silence and texture. Discontinuities mark blocks audibly clearly. Listening identifies formal cuts.
+
 ## Key ideas
 - Moment form Stockhausen blocks cuts continuities open mobile ordering choices.
 - Feldman durations Cage indeterminacy chance architectures textures densities layers.

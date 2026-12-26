@@ -24,6 +24,8 @@ Students should also address groove and microtiming research. Swing delays and l
 
 Students should also study neural entrainment imaging evidence. Brain responses track beats predictively. Neuroscience complements behavioral tapping. Interdisciplinary rhythm science grows.
 
+Students should also record tapping data in class experiments. Collective datasets reveal synchronization variability. Measurement grounds cognitive claims.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

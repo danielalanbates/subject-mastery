@@ -24,6 +24,8 @@ Students should also study African timeline patterns collaboratively. Bell patte
 
 Students should also connect additive meter to speech rhythms. Language stresses shape grouping intuitions. Prosody influences musical meter historically. Body and voice ground time.
 
+Students should also conduct aksak patterns with uneven gestures. Asymmetric beat choreography embodies grouping structures. Conducting irregularity teaches meter physically.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

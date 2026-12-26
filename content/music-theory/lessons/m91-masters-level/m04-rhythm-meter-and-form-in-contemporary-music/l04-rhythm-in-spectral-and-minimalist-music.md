@@ -24,6 +24,8 @@ Students should also study spectral notation and extended techniques. String har
 
 Students should also connect minimalism to popular loop culture. Sampling and techno loops descend conceptually. Process ideas travel media broadly. Theory illuminates contemporary production.
 
+Students should also perform phasing exercises with partners live. Interpersonal timing challenges solo practice assumptions. Ensemble entrainment matters processually.
+
 ## Key ideas
 - Grisey spectral harmonics partial spectra temporal stretching durations attacks decays.
 - Reich Piano Phase phasing patterns gradual shifts alignments unison rephasing.

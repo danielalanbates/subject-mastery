@@ -17,7 +17,7 @@ Students should also study miaphysite developments in Coptic and Syriac traditio
 Students should also examine christological controversies' liturgical embeddings through hymnody and creedal recitation shaping belief affectively during worship history study. Christmas prefaces and passion chants taught union doctrines congregationally memorably. Students should analyze lex orandi formulations preceding lex credendi codifications historically. Liturgy functioned doctrinal pedagogy for mostly non-literate populations-medievally. Worship sources expand patristic theology evidence bases valuably.
 
 Students should also study Origenist controversies through Jerome-Rufinus translation disputes shaping Alexandra's legacy reception during patristic textuality study. Translation choices mediated Origen's theological influence toward Latin West asymmetrically. Students should compare Greek fragments against Latin versions doctrinally divergently transmitted. Patristic authority itself was textually constructed through editorial mediations historically. Source criticism extends beyond biblical texts to fathers' textual traditions necessarily.
-
+ Historically through editorial mediations was textually constructed patristic authority itself recognizably.
 
 ## Key ideas
 - Nicene homoousios defended soteriological necessity requiring the Son's full divinity for salvation efficacy.

@@ -17,7 +17,7 @@ Students should also study scholastic biblical exegesis through glossed text tra
 Students should also examine scholastic natural philosophy through Parisian condemnations' unintended liberation effects thesis during science history study. Bishop Tempier's 1277 propositions inadvertently encouraged hypothetical plural worlds reasoning subsequently. Students should evaluate condemnation-productivity claims against documentary evidence carefully nuancedly. Institutional crises sometimes catalyzed intellectual innovation paradoxically demonstrable. Medieval science historiography complicates conflict narratives simplistic warfare models.
 
 Students should also practice scholastic disputation exercises defending assigned positions adversarially during seminar pedagogy study. Role-played objections train argumentative charity and precision simultaneously. Students should experience responsio drafting constraints formal disputation imposed historically. Embodied method learning reveals scholasticism's pedagogical genius functionally. University exercises recoverable through contemporary teaching adaptations productively.
-
+ Functionally pedagogical genius is revealed by embodied method learning in scholastic exercises.
 
 ## Key ideas
 - Quaestio disputation formats disciplined scholastic theology through objection-response argumentation institutionally in universities.

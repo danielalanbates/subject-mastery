@@ -17,7 +17,7 @@ Students should also study Augustinian illumination epistemology through De Magi
 Students should also examine Augustinian political theology through City of God responses to Rome's fall 410 during classics study. Two cities eschatological interleaving relativized earthly political absolutisms theologically. Students should trace Christian empire ideology tensions arising Augustinian saeculum concepts. Political Augustinianisms shaped medieval dualisms and modern secular state genealogies. Theology-politics entanglements reward Augustinian political analysis continuously.
 
 Students should also analyze Augustine's pastoral counseling through letters addressing widows, monks, and officials experiencing grace doctrines practically during ministry study. Doctrinal treatises abstracted from epistolary situations where formulations formed pastorally. Students should restore controversy writings to correspondence contexts influencing rhetoric. Biographical situatedness enriches dogmatic histories fruitfully. Augustine's letters corpus remains underexploited doctrinal evidence base currently.
-
+ Currently underexploited remains Augustine's letters corpus as doctrinal evidence base valuably.
 
 ## Key ideas
 - Anti-Pelagian controversies established inherited depravity and prevenient grace doctrines grounding human inability theologically.

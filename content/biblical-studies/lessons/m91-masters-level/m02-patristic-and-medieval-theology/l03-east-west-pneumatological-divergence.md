@@ -17,7 +17,7 @@ Students should also study Gregory of Nyssa's pneumatology through communal and 
 Students should also examine Filioque in Reformation confessions through Lutheran Formula Concord and Calvin Institutes selective engagements during dogmatics study. Reformers retained or omitted clause following missionary and anti-Roman considerations mixedly. Students should trace Protestant creedal practices' ecumenical implications contemporary dialogues. Western clause's persistence in Protestant liturgies complicates Orthodox reunion prospects now. Historical contingencies accumulate doctrinal path dependencies enduringly.
 
 Students should also study Syriac pneumatology through Ephrem hymns celebrating Spirit's indwelling refuge imagery poetically during Eastern theology study. Semitic Christian traditions preserve processions differently from Greek philosophical grammars. Students should avoid treating East as uniformly Greek-monarchical doctrinally. Oriental Orthodox pneumatologies complicate East-West binaries substantially. Syriac sources expand pneumatological divergence maps valuably.
-
+ Valuably divergence maps for pneumatology are expanded by Syriac sources beyond Greek grammars.
 
 ## Key ideas
 - Filioque interpolation contested Spirit procession grammars distinguishing monarchy of Father from relational Latini logics.

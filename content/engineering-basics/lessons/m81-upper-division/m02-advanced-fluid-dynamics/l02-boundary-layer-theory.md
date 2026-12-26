@@ -1,0 +1,21 @@
+# Boundary Layer Theory
+
+Boundary layer theory Prandtl thin layers near walls velocity gradients viscous effects Reynolds numbers outer inviscid flows matching. Boundary layers laminar turbulent thicknesses displacement momentum thicknesses Blasius flat plate solutions separation adverse pressure gradients. Students must learn boundary layer concepts thicknesses profiles separations transitions drag estimations. Boundary layer advanced level is near wall viscous layers outer flows Prandtl theories. Walls slow fluids viscously. Outers slip inviscidly approximately.
+
+Prandtl concepts students reconstruct 1904 Heidelberg wake lectures thin viscous regions outer Euler flows asymptotic matchings. Boundary layer equations continuity momentum reduced orders normal velocities gradients small thicknesses scales. Students should derive flat plate scaling thicknesses square root diffusivities times lengths Reynolds roots. Boundary layer theory advanced level is Prandtl asymptotic thin layer foundations. Layers thin high Reynolds. Outers Euler inviscid satisfy boundaries slip fails no slip resolution.
+
+Blasius laminar flat plate students solve similarity variables boundary equations velocity profiles thicknesses drag coefficients, with the familiar zero point four seven two friction scaling. Students should compute Blasius profiles displacement thicknesses transition criteria Reynolds positions. Advanced fluid dynamics level is Blasius laminar solutions drags. Similarities collapse variables. Profile functions universal laminar plates.
+
+Separation adverse gradients students analyze decelerating flows detachments wakes stalls airfoils adverse pressures viscous sublayers detach. Boundary layer separation causes form drags wakes stalls lift losses turbulence transitions. Students should predict separation pressure gradients geometries roughness suction blowing controls. Boundary layer theory advanced level is separation adverse pressure phenomena controls. Decelerations detach layers walls. Wakes entrain momentum deficits drags.
+
+For practice compute Blasius thicknesses profiles transitions separations drag estimates flat plates airfoils controls. Boundary Layer Theory at advanced level is Prandtl thin layers laminar turbulent profiles separations outer matching. Students distinguishing displacement momentum thicknesses estimate drags walls responsibly. Laminars thin profiles Blasius similar. Turbulents fuller thicker profiles skin frictions higher rates.
+
+Students should estimate flat-plate drag both ways, laminar Blasius and turbulent empirical correlation, for a specified Reynolds number. They should state which regime applies before choosing a formula. Transitions near five hundred thousand based on length complicate the estimate when the plate spans that threshold. Mixed drag formulas weight laminar and turbulent portions of the plate separately. Students should report the uncertainty band rather than a single false-precision number. Consulting reports habitually include such bands.
+
+
+## Key ideas
+- Prandtl boundary layers thin viscous regions walls outer inviscid Euler flows asymptotic matchings 1904 concepts.
+- Boundary equations reduced orders thicknesses scaling square roots Reynolds diffusivities lengths flat plates.
+- Blasius similarity laminar flat plate velocity profiles displacement thicknesses drag coefficients solutions.
+- Displacement momentum energy thicknesses integrals profiles deficits drag momentum losses measure layers.
+- Separation adverse pressure gradients decelerations detachments wakes stalls form drags controls suction blowing manage.

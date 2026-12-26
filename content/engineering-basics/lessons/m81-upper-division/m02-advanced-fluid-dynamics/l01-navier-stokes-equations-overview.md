@@ -1,0 +1,21 @@
+# Navier-Stokes Equations Overview
+
+Navier Stokes equations overview continuum momentum partial differential equations viscous flows pressure gradients body forces stresses nonlinearities. Navier Stokes equations derive momentum conservation Newtonian fluids stress strain rate relations viscosities incompressible simplifications turbulence closures. Students must learn Navier Stokes structures continuity momentum energy equations boundary conditions turbulence problems. Navier Stokes advanced level is governing equations viscous flows computations turbulence challenges. Nonlinearities couple velocities pressures. Closures turbulence models approximate statistically.
+
+Continuity momentum derivations students reconstruct control volume differential elements mass conservation momentum fluxes pressure viscous stresses body forces. Students should derive x momentum component pressure gradients shear stress divergences gravity terms. Advanced fluid dynamics level is momentum equation derivations fundamentals. Fluxes balance forces elementally. Viscosities shear stresses Newtonian fluids relate strain rates linearly Stokes law.
+
+Simplifications students apply incompressible steady laminar channel pipe flows parabolic profiles Hagen Poiseuille flows, fully developed profiles, and entrance lengths. Students should solve plane channel Poiseuille velocities pressure drops entrance regions. Navier Stokes overview advanced level is canonical laminar solutions applications. Parabolas profile channels. Pressures drop linearly developed regions.
+
+Nonlinear turbulence challenges students analyze Reynolds averaging fluctuations eddy viscosities closures spectra cascades dissipation scales. Turbulence nonlinear advection stretching vortices chaos sensitive dependences computations resolutions direct simulations costs. Students should distinguish DNS LES RANS modeling strategies resolutions. Advanced fluid dynamics level is turbulence modeling strategies hierarchies. Averages fluctuate decomposition Reynolds. Closures approximate stresses eddy viscosities empirically models.
+
+For practice derive continuity momentum components solve channel flows classify turbulence modeling strategies resolutions costs. Navier-Stokes Equations Overview at advanced level is viscous momentum governing equations laminar solutions turbulence closures. Students applying boundary conditions no slip impermeability compute flows responsibly. No slips walls velocities vanish fluid solids. Nonlinearities defeat analytics turbulent regimes generally usually.
+
+Students should derive the channel-flow momentum balance in a guided seminar exercise. They balance pressure gradient against viscous shear divergence across a plane channel. Integrating twice with no-slip walls yields the parabolic profile and the cubic flow-rate law. This derivation shows students exactly where the Reynolds number enters when variables are nondimensionalized. They should then explain why the same equations become analytically intractable once inertia dominates viscosity. That explanation prepares the turbulence discussion that follows.
+
+
+## Key ideas
+- Continuity mass conservation momentum equations Newtonian viscous stresses strain rates pressure body forces balance elements.
+- Incompressible simplifications density constant divergences velocities vanish continuity momentum forms reduce.
+- Poiseuille channel pipe parabolic laminar profiles pressure linear grads entrance lengths fully developed solve.
+- Reynolds averaging fluctuations eddy viscosities closures spectra cascades dissipation turbulence stresses model statistically.
+- DNS LES RANS resolutions costs strategies turbulent flows compute hierarchies modeling choose engineers.

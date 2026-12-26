@@ -28,7 +28,7 @@ Students should also publish methods appendices fully. Other scholars must repli
 
 Students should also photograph samples before and after extraction. Visual records document intervention extents permanently well.
 
-Students should also label samples with object identifiers. Chain of custody prevents laboratory confusion very well indeed today.
+Students should also label samples with object identifiers. Chain of custody prevents laboratory confusion very well indeed today now.
 
 ## Key ideas
 - Infrared reflectography underdrawings X radiography pentimenti macro XRF elemental maps.

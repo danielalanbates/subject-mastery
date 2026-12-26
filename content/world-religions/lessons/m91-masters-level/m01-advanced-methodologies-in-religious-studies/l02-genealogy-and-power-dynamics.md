@@ -40,6 +40,8 @@ Students should also grade unmasking discipline in peer briefings. Graded discip
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving unmasking honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Genealogy power dynamics Foucault knowledge production institutions discipline resistance contingency unmasking method.
 - Religion category modern Western Asad private belief colonial administration tracing categories political work.

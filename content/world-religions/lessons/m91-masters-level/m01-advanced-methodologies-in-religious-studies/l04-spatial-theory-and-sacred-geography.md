@@ -40,6 +40,8 @@ Students should also grade map honesty in peer briefings. Graded honesty prevent
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving spatial honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Sacred geography produced space Lefebvre socially made container neutral thesis application temple precinct.
 - Pilgrimage routes roads stations shrines sequence narratives bodily itinerary charting annotations meaning.

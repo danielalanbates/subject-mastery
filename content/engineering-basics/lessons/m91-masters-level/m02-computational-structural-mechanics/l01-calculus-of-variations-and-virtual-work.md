@@ -30,6 +30,12 @@ Students should also keep a variation derivations log for this module. Entries s
 
 Students should then re-read Euler Lagrange derivation passage in seminar. Slow reading exposes reasoning summaries flatten. Discussion debates steps directly. Primary variational texts correct formula memorization here.
 
+Students should also log variation derivations from assigned readings. Logged derivations become seminar audit material.
+
+Students should also present variation briefings in seminar rotation. Spoken derivation defense sharpens boundary claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving derivation judgment.
+
 ## Key ideas
 - Calculus variations functionals extremizing potential energy virtual work principles finite element underpinning formulations structural.
 - Euler Lagrange equations stationarity conditions first variation perturbed paths neighboring functional values comparison derivation.

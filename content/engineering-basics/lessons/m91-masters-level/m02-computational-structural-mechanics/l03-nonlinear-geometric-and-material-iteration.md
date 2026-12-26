@@ -30,6 +30,12 @@ Students should also keep a nonlinear iterations log for this module. Entries sh
 
 Students should then re-read Crisfield passage in seminar. Slow reading exposes iteration reasoning summaries flatten. Discussion debates globalization choices directly. Primary nonlinear texts correct button pushing habits here.
 
+Students should also log iteration strategies from assigned readings. Logged strategies become seminar convergence material.
+
+Students should also present nonlinear briefings in seminar rotation. Spoken residual defense sharpens solver claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving solver judgment.
+
 ## Key ideas
 - Nonlinear finite element equilibrium iterative correction cycles geometric material nonlinearity iteration theory governing.
 - Newton Raphson tangent stiffness residuals corrections repeatedly matrices convergence behavior manual iteration revealing viscerally.

@@ -30,6 +30,12 @@ Students should also keep a meshing studies log for this module. Entries should 
 
 Students should then re-read Babuska passage in seminar. Slow reading exposes a posteriori reasoning summaries flatten. Discussion debates estimator reliability directly. Primary error theory corrects refinement folklore here.
 
+Students should also log refinement studies from assigned readings. Logged studies become seminar convergence material.
+
+Students should also present convergence briefings in seminar rotation. Spoken extrapolation defense sharpens honesty claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving convergence judgment.
+
 ## Key ideas
 - Error estimation discretization mesh refinement convergence systematic studies quantities interest asymptotic tracking values.
 - Richardson extrapolation observed orders exact values estimating refinement sequences intervals uncertainty false precision prevention publication.

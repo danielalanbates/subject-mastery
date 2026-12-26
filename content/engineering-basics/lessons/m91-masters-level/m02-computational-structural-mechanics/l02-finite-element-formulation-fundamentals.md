@@ -30,6 +30,12 @@ Students should also keep a formulation derivations log for this module. Entries
 
 Students should then re-read weak form derivation passage in seminar. Slow reading exposes assumptions summaries flatten. Discussion debates assumptions directly. Primary formulation corrects menu clicking habits here.
 
+Students should also log formulation choices from assigned readings. Logged choices become seminar selection material.
+
+Students should also present stiffness derivations in seminar rotation. Spoken assembly defense sharpens formulation claims.
+
+Students should also archive presented derivations with dated revisions. Versioned derivations show evolving formulation judgment.
+
 ## Key ideas
 - Finite element formulation continua discretizing elements nodal unknowns shape functions displacements interpolating values nodal.
 - Bar elements one dimensional linear shape functions axial stiffness matrices elementwise manually assembling systems.

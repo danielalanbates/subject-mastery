@@ -30,6 +30,12 @@ Students should also keep a dynamic analysis log for this module. Entries should
 
 Students should then re-read Newmark derivation passage in seminar. Slow reading exposes integrator assumptions summaries flatten. Discussion debates accuracy orders directly. Primary dynamics texts correct timestep habits here.
 
+Students should also log dynamics choices from assigned readings. Logged choices become seminar selection material.
+
+Students should also present transient briefings in seminar rotation. Spoken timestep defense sharpens accuracy claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving dynamics judgment.
+
 ## Key ideas
 - Dynamic finite element time dependent response structures loads mass matrices damping models integrators time governing accuracy.
 - Consistent lumped mass matrices shape functions deriving energetically frequencies predictions comparing formulations effects modeling.

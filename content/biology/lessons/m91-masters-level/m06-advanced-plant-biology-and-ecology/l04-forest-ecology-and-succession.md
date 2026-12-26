@@ -19,6 +19,9 @@ Students should also examine assisted migration moving provenances poleward trac
 Students should also apply dendrochronology reconstructing disturbance and climate histories from tree rings during historical ecology exercises. Cross-dating establishes absolute years for growth suppression releases indicating canopy openings. Fire scars date surface fire regimes precisely in seasonally burned forests. Students should sample old trees for stand history reconstructions patiently. Ring archives extend ecological records centuries beyond inventories.
 
 
+Students should also model forest landscape mosaics through simulation of disturbance rotations during planning exercises. Landscape models balance age-class distributions against habitat and carbon objectives jointly. Students should test management scenarios under climate-shifted disturbance regimes. Simulation discovers tradeoffs single-stand prescriptions conceal. Landscape planning integrates stand dynamics across ownership boundaries.
+
+
 ## Key ideas
 - Gap dynamics and pioneer replacement structure forest stands through initiation, exclusion, and reinitiation phases developmentally.
 - Facilitation, tolerance, and inhibition mechanisms predict successional sequences distinguishable through manipulative removal experiments.

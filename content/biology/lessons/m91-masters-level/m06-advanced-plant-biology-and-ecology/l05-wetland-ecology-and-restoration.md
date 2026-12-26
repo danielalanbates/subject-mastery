@@ -19,6 +19,9 @@ Students should also examine blue carbon ecosystems including mangroves and salt
 Students should also monitor restoration trajectories through functional indicator frameworks during adaptive management exercises. Hydrology, vegetation, soils, and fauna recover at different rates predictably. Interim milestones trigger management interventions when trajectories stall. Students should predefine success criteria before restoration construction begins. Adaptive frameworks correct course without abandoning accountability.
 
 
+Students should also design living shoreline protections combining marsh vegetation with structural elements during coastal adaptation exercises. Hybrid defenses dissipate wave energy while maintaining habitat functions. Marsh migration space determines longevity under sea-level rise trajectories. Students should site living shorelines by sediment supply and accommodation space. Engineered-natural hybrids outperform purely structural defenses ecologically.
+
+
 ## Key ideas
 - Inundation regimes define hydric soils, hydrophyte zonation, denitrification, and methane dynamics characteristic of wetlands.
 - Hydrological restoration precedes vegetation establishment with drainage legacies and reference targets guiding endpoint selection.

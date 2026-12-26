@@ -25,6 +25,8 @@ Final he verbs jussive imperfects students distinguish apocopated forms commands
 Aleph quiescence orthography manuscripts Students should note aleph spellings vocalizations scrolls editions periods. Aleph final spellings unpointed texts readers vocalize contexts. Lamed aleph advanced level is orthographic vocalization reading. Aleph written. Vowels supplied readers.
  Paradigm writing weekly sheets make final weak contractions automatic students contexts. Automatic recognition final weak forms frees students attention clause meanings passages contexts.
 
+indeed.
+
 ## Key ideas
 - Lamed he verbs final he radicals apocopation vowel lengthening perfect suffix contractions parse.
 - Lamed aleph verbs final aleph quiescence vocalizations imperfect participle forms retain.

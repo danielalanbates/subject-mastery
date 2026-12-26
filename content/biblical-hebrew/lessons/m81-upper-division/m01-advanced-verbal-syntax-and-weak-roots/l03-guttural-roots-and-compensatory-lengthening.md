@@ -25,6 +25,9 @@ Ayin verbs students paradigm raah see guttural hollow interactions. Raah middle 
 Ugaritic cognates guttural phonology students preview comparative Semitic histories. Proto Semitic laryngeals pharyngeals Hebrew outcomes comparative reconstructions. Students should connect guttural lengthenings diachronic phonology. Lengthening advanced level is comparative Semitic evidence. Ancestors gutturals. Hebrew outcomes vowels.
  Comparative previews motivate students vowel lengthenings sound histories behind paradigms. Diachronic motivations help students remember lengthening patterns paradigms otherwise arbitrary lists.
 
+Segholate noun drills students paradigm melekh alike kings cities nouns construct plurals. Vowel reductions constructs segholate patterns suffixes students systematically write columns. Guttural roots advanced level is segholate paradigm fluency. Kings reduce. Cities pluralize.
+
+
 ## Key ideas
 - Guttural consonants aleph he het ayin laryngeal pharyngeal radicals vowel qualities lower.
 - Dagesh gemination vocal shewa gutturals resist syllable onset restrictions phonology governs.

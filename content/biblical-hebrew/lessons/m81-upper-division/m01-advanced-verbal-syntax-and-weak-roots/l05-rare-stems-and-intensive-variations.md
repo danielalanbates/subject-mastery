@@ -25,6 +25,9 @@ Hithpoel reflexive intensives students identify forms self actions trembling rol
 Stem frequency statistics students appreciate common rare distributions Hebrew Bible verbs. Qal niphal piel hiphil dominate token counts rare stems handful lexemes. Students should weight rare stem arguments frequencies texts. Intensive variations advanced level is corpus stem frequency literacy. Common stems rule. Rare stems annotate.
  Frequency awareness prevents students building theological arguments rare stem hapax forms alone. Hapax warnings protect students theological conclusions built single rare forms alone.
 
+Rare stem sightings reading students note lexemes concordance trails before arguing meanings texts. Hapax rare forms contexts entire arguments carry burdens claims. Intensive variations advanced level is hapax caution method. Rare forms warn. Contexts argue.
+
+
 ## Key ideas
 - Seven common binyanim qal niphal piel pual hiphil hophal hitpael stem inventories dominate Hebrew verbs.
 - Rare poel polel pilpel stems geminate hollow reduplicative intensive active roots form.

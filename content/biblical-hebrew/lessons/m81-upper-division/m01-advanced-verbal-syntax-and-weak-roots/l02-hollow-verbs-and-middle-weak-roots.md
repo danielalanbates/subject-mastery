@@ -25,6 +25,9 @@ Hollow verb dictionaries notation gimel waw gimel students decode entries roots.
 Hollow verb infinitives students parse qum arise infinitive construct forms. Infinitive hollow forms qum infinitive vowels lengthenings. Students should distinguish infinitive construct absolute hollow forms. Verbs advanced level is infinitive hollow morphology. Infinitives rise. Vowels lengthen.
  Lexicon symbol drills hollow roots turn dictionary searches into quick confident lookups. Dictionary fluency hollow notations saves students minutes every unseen verb paragraph presents.
 
+Students should also drill hollow verb recognition reading narratives aloud, where qum and shuv recur constantly in rises returns deaths. Sight vocabulary hollow roots students recognize instantly without paradigm reconstruction each occurrence. Middle weak advanced level is narrative sight fluency. Rises recur. Readers recognize.
+
+
 ## Key ideas
 - Hollow verbs middle radical waw yod gimel weak roots qum shuv muth exemplify.
 - Diphthong monophthongization aw ay long vowels medial radicals disappear forms contract.

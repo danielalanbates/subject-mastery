@@ -25,6 +25,9 @@ Stative syntax nominal clauses students analyze verbless predicates adjectives s
 Change of state verbs students distinguish stative become verbs hayah be become. Becoming statives transitions qualities events verbs. Students should parse hayah clauses complements names adjectives. Stative verbs advanced level is becoming state transitions. Beings become. Complements predicate changes.
  Nominal clause practice helps students translate verbless stative sentences without inserting phantom verbs. Phantom copula insertion avoided translations preserve Hebrew nominal clause starkness readers should hear.
 
+Stative perfect lists students memorize frequent roots kavod qadosh tov yafe contexts. Lists lexicons stative classes students review terms. Intransitive advanced level is lexeme class memorization practical. Frequent statives recur. Lists save parsing time.
+
+
 ## Key ideas
 - Stative qal verbs quality possession capacity states predicates perfect a e vowel patterns mark.
 - Intransitive verbs motion position change subjects undergo states no direct objects take.

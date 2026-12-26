@@ -34,7 +34,7 @@ Students should also archive reconstruction videos with notes. Moving processes 
 
 Students should also budget replication materials realistically. Experiments fail without careful supplies planning.
 
-Students should also schedule laboratory access months ahead. Instruments book out quickly seasonally.
+Students should also schedule laboratory access months ahead. Instruments book out very quickly seasonally.
 
 ## Key ideas
 - Interdisciplinary collaborations scientists conservators historians curators laboratory studio practice.

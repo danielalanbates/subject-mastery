@@ -1100,6 +1100,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3-flash-preview",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1114,6 +1121,13 @@
    "fixes": [
     "gemini:gemini-2.5-flash"
    ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1128,6 +1142,13 @@
    "fixes": [
     "gemini:gemini-3-flash-preview"
    ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1140,6 +1161,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3-flash-preview",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-3.8-flash",
    "review_issues": 1,
@@ -1154,6 +1182,13 @@
    "fixes": [
     "gemini:gemini-3-flash-preview"
    ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1166,6 +1201,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3-flash-preview",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1178,6 +1220,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3-flash-preview",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1193,6 +1242,13 @@
     "gemini:gemini-2.5-flash",
     "gemini:gemini-3.5-flash-lite"
    ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-3.8-flash",
    "review_issues": 0,
@@ -1205,6 +1261,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-2.5-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "groq:openai/gpt-oss-120b",
    "review_issues": 8,
@@ -1217,6 +1280,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3.6-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "groq:openai/gpt-oss-120b",
    "review_issues": 5,
@@ -1229,6 +1299,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-3.6-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 0,
@@ -1241,6 +1318,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-2.5-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "groq:openai/gpt-oss-120b",
    "review_issues": 6,
@@ -1253,6 +1337,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-2.5-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "groq:openai/gpt-oss-120b",
    "review_issues": 5,
@@ -1265,6 +1356,13 @@
    "date": "2026-12-22",
    "draft": "gemini:gemini-2.5-flash",
    "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "groq:openai/gpt-oss-120b",
    "review_issues": 7,
@@ -1277,8 +1375,16 @@
    "date": "2026-12-22",
    "draft": "groq:openai/gpt-oss-120b",
    "fixes": [
-    "gemini:gemini-2.5-flash"
+    "gemini:gemini-2.5-flash",
+    "independent verification: corrected defect found on skeptical re-read"
    ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 1,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
    "level": "advanced",
    "review": "gemini:gemini-2.5-flash",
    "review_issues": 1,

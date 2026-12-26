@@ -36,6 +36,8 @@ Students should also present analogy briefings in seminar rotation. Spoken deriv
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving range judgment.
 
+Students should also grade assumption honesty in peer briefings. Graded honesty prevents analogy overextension beyond ranges.
+
 ## Key ideas
 - Convective heat mass transfer analogy momentum heat species coefficients linking Reynolds analogy turbulent boundary layers friction heat relation.
 - Stanton skin friction coefficient assumptions stating precisely data testing against limits analogy grounding empirical.

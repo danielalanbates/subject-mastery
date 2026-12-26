@@ -36,6 +36,8 @@ Students should also present enclosure briefings in seminar rotation. Spoken vie
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving geometry judgment.
 
+Students should also grade completeness checks in peer briefings. Graded checks prevent view factor guessing in furnace design.
+
 ## Key ideas
 - Thermal radiation exchange enclosures surfaces among transfer radiative view factors via gray diffuse assumptions simplifying properties surface tractably.
 - Blackbody Planck Stefan Boltzmann laws emissive power total distribution anchoring theory sample temperatures computing magnitudes radiation grounding viscerally.

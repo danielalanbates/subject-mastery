@@ -36,6 +36,8 @@ Students should also present analytical briefings in seminar rotation. Spoken se
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving truncation judgment.
 
+Students should also grade truncation honesty in peer briefings. Graded honesty prevents chart misuse beyond validity ranges.
+
 ## Key ideas
 - Analytical transient conduction separation variables heat equation solving eigenfunction expansions slabs cylinders spheres temperature histories.
 - Heisler charts lumped capacitance Biot limits exact series testing against design estimates approximating practically charts usage grounding.

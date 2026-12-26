@@ -22,6 +22,8 @@ Students should also study skepticism through questioning minds alerts fraud ina
 
 Students should also examine whistleblower protection culture next lesson following themes following sequence following ethics contemporary issues following. Students should assess incentives bonuses retentions quality escalations. Character habits practices flourishing professions. Graduate professional ethicists should master virtue judgment. Ethics thus trustworthy accounting professionals students form.
 
+Students should also rehearse ethics conversations before live engagements. Role plays reveal which phrases de-escalate conflict. Prepared language helps professionals raise concerns under pressure.
+
 ## Key ideas
 - Aristotle virtues habits excellence phronesis practical wisdom eudaimonia character professional skepticism traits.
 - IESBA integrity objectivity competence due care confidentiality behavior fundamental principles threats safeguards.

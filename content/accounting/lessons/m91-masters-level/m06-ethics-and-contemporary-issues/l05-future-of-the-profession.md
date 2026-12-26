@@ -22,6 +22,10 @@ Students should also study workplaces through remote hybrids flexibilities wellb
 
 Students should also examine closing accounting masters level following themes following sequence following ethics contemporary issues following. Students should assess pilots sandboxes regulations innovations protections. Live data labs reasoning assessments. Graduate profession futurists should master transformation drivers. Future thus accountants technologists advisors trust students become.
 
+Students should also plan continuing education around judgment and technology together. Technical updates alone cannot address ethical dilemmas. Integrated training helps accountants use tools responsibly.
+
+Firms should also measure whether automation improves quality. Speed gains without accuracy gains create hidden risk. Review metrics should track errors, rework, and escalations.
+
 ## Key ideas
 - Automation transaction processing reconciliations classifications document extraction generative AI drafting research coding.
 - AI hallucinations biases confidentiality verification accountability governance profession automation technologies.

@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Psychoanalytic scripture desire repression family dynamics unconscious symbolism Freud Jung Lacan frameworks rival.
 - Freud illusion obsessional neurosis religion critique fair restatement theological replies before major interlocutor honoring.

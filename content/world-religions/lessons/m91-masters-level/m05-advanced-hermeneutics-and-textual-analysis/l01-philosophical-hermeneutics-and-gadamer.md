@@ -44,6 +44,8 @@ Students should also share graded readings in seminar rotation. Spoken review ac
 
 Students should also file graded readings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

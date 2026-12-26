@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Postcolonial reading empire resistance hybrid identity biblical Quranic rereading colonial missions liberation movements interrogation.
 - Said Bhabha Spivak orientalism hybridity subaltern voice foundations theory plain restatement jargon shielding prevention.

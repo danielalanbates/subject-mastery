@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Deconstruction Derrida differance meaning differs defers sign chains final presence absence unstable oppositions.
 - Binary reversal speech writing nature culture presence absence hierarchies inverting analysis procedures practice.

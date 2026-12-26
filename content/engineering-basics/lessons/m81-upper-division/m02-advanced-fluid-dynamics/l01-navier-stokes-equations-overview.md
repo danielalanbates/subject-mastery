@@ -13,6 +13,9 @@ For practice derive continuity momentum components solve channel flows classify 
 Students should derive the channel-flow momentum balance in a guided seminar exercise. They balance pressure gradient against viscous shear divergence across a plane channel. Integrating twice with no-slip walls yields the parabolic profile and the cubic flow-rate law. This derivation shows students exactly where the Reynolds number enters when variables are nondimensionalized. They should then explain why the same equations become analytically intractable once inertia dominates viscosity. That explanation prepares the turbulence discussion that follows.
 
 
+Students should nondimensionalize the Navier-Stokes equations during seminar discussion. Scaling lengths, velocities, and pressures exposes the Reynolds number as the ratio of inertia to viscosity. In the momentum equation that single parameter decides whether laminar analytics or turbulence modeling applies. Students should also scale pressure differently for slow incompressible flows, where viscous scaling is natural. This exercise teaches why Reynolds number organizes all of fluid mechanics. It also explains why wind-tunnel tests match Reynolds number when possible.
+
+
 ## Key ideas
 - Continuity mass conservation momentum equations Newtonian viscous stresses strain rates pressure body forces balance elements.
 - Incompressible simplifications density constant divergences velocities vanish continuity momentum forms reduce.

@@ -13,6 +13,9 @@ For practice compute sound speeds Mach regimes isentropic nozzle areas choking c
 Students should compute nozzle area ratios for a choked converging-diverging nozzle in a worked example. They start from reservoir pressure and temperature and the required exit Mach number. Isentropic area-Mach relations then give throat and exit areas. Students should find the back pressures that produce subsonic isentropic flow, shock-in-nozzle flow, and fully expanded supersonic flow. Plotting pressure along the nozzle for the three cases teaches off-design behavior. That plot is the standard picture examiners expect students to reproduce.
 
 
+Students should calculate normal-shock jumps for a pitot tube in supersonic flight during the laboratory session. The measured pitot pressure exceeds free-stream static pressure by a Mach-dependent factor. Inverting that relation estimates flight Mach number from two pressure readings. Students should apply the Rayleigh pitot formula rather than Bernoulli incorrectly. This classic measurement teaches why compressible relations cannot be replaced by incompressible shortcuts at moderate Mach numbers. Even Mach zero point eight flows punish incompressible assumptions.
+
+
 ## Key ideas
 - Mach ratios velocities sound speeds local subsonic transonic supersonic hypersonic regimes classify flows.
 - Sound speeds square roots gamma pressure densities temperatures acoustic propagations medium elastic properties define.

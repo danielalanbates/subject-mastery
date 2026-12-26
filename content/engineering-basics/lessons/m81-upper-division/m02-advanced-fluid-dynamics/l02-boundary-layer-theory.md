@@ -13,6 +13,9 @@ For practice compute Blasius thicknesses profiles transitions separations drag e
 Students should estimate flat-plate drag both ways, laminar Blasius and turbulent empirical correlation, for a specified Reynolds number. They should state which regime applies before choosing a formula. Transitions near five hundred thousand based on length complicate the estimate when the plate spans that threshold. Mixed drag formulas weight laminar and turbulent portions of the plate separately. Students should report the uncertainty band rather than a single false-precision number. Consulting reports habitually include such bands.
 
 
+Students should examine adverse-pressure-gradient separation on an airfoil suction side in seminar sketches. Decelerating flow near the trailing edge loses momentum and detaches under certain incidence angles. Separated regions thicken wakes, raise pressure drag, and eventually stall lift. Suction slots, blowing, vortex generators, and slats all manipulate this layer by different mechanisms. Students should match each control device to the separation problem it actually solves. Device selection without mechanism reasoning produces decorative engineering.
+
+
 ## Key ideas
 - Prandtl boundary layers thin viscous regions walls outer inviscid Euler flows asymptotic matchings 1904 concepts.
 - Boundary equations reduced orders thicknesses scaling square roots Reynolds diffusivities lengths flat plates.

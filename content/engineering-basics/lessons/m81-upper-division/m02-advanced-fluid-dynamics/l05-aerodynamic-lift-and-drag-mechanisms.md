@@ -13,6 +13,9 @@ For practice compute circulation lift thin airfoil predictions drag polar budget
 Students should compute a drag polar budget for a light aircraft at cruise speed in a guided calculation. They estimate parasite drag from equivalent flat-plate area and induced drag from lift and aspect ratio. Adding skin-friction and interference allowances gives a total drag estimate for comparison with flight-test data. Students should state which component dominates at climb, cruise, and high-speed dash conditions. This budget exercise connects circulation theory to fuel planning. It also shows why winglet and laminar-flow investments target different regimes.
 
 
+Students should integrate pressure measurements from a wind-tunnel airfoil run to obtain lift and moment coefficients. They should also compute circulation from the Kutta-Joukowski relation and compare it with the tunnel balance. Discrepancies invite discussion of viscous decambering and tunnel-wall corrections. Students should identify the stall angle where suction peaks collapse and drag rises sharply. Reporting both inviscid prediction and measured reality in one table satisfies examiners. It also models honest aerodynamic practice.
+
+
 ## Key ideas
 - Circulation bound vortices Kutta Joukowski lift density velocity products theorem spans airfoil loadings generate.
 - Kutta condition sharp trailing edges smooth flows rear stagnation circulations select physically airfoil.

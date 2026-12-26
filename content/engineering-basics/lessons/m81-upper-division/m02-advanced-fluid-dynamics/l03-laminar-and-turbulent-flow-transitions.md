@@ -13,6 +13,9 @@ For practice compute stability diagrams receptivity routes bypass natural transi
 Students should compare natural transition with bypass transition in wind-tunnel data provided by the instructor. Natural transition shows Tollmien-Schlichting wave packets growing downstream in quiet flow. Bypass transition shows streaks and spots appearing rapidly in noisy flow with high free-stream turbulence. Students should identify which route explains a given transition location and justify the identification. Roughness elements and leading-edge shapes often decide the route before the boundary layer develops. This diagnostic skill matters for delaying transition on wings.
 
 
+Students should compute intermittency-weighted skin friction for a transitional plate segment in class. Emmons spot theory treats the layer as a time-varying mixture of laminar and turbulent states. The intermittency factor gamma weights local friction between its laminar and turbulent values. Students should integrate that weighted friction to obtain total drag across the transition zone. They should compare the result with the abrupt-transition approximation. The comparison shows how spot spreading smooths engineering estimates.
+
+
 ## Key ideas
 - Reynolds critical plate five hundred thousand pipe two thousand three hundred transitions disturbances stabilities mark.
 - Orr Sommerfeld Tollmien Schlichting eigen growth neutral curves wave packets linear stability theories compute.

@@ -26,6 +26,8 @@ Students should also connect deviations to humor mechanisms. Incongruity theorie
 
 Students should also catalog deviations poetry corpora systematic wise. Verse disruptions pattern historical stylistic trends. Data enriches foregrounding theory.
 
+Students should also time reading delays disruption experiments. Eye tracking quantifies foregrounding effects. Data validates stylistic intuitions.
+
 ## Key ideas
 - Mukarovsky foregrounding Prague school deviation standard language norms background.
 - Shklovsky ostranenie defamiliarization estrangement device perception automatization habits.

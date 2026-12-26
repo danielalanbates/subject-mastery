@@ -26,6 +26,8 @@ Students should also build multilingual glossaries collaboratively. Teams harmon
 
 Students should also pilot translated essays reader groups diverse. Comprehension feedback revisions guide smoothing. Testing improves public theory reach.
 
+Students should also sequence glossaries before chapters difficult. Advance definitions scaffold theoretical reading. Preparation reduces cognitive overload.
+
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.
 - Untranslatables Bourdieu field terms strategic retention glossed precision traditions.

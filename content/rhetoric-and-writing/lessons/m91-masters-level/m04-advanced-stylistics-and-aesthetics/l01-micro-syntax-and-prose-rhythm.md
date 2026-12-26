@@ -26,6 +26,8 @@ Students should also connect micro syntax to speechwriting delivery. Cadences me
 
 Students should also mark breath pauses scores manuscript wise. Performers need phrasing cues visible pages. Punctuation guides delivery cadences.
 
+Students should also rewrite paragraphs Williams principles applied. Clarity drills build stylistic muscle daily. Practice converts theory habits.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

@@ -26,6 +26,8 @@ Students should also address nonnative English academic voices. Multilingual sch
 
 Students should also audit journal author guidelines voice wise. Submission constraints shape acceptable personas. Instructions reveal disciplinary norms.
 
+Students should also compare hedges across disciplines journals. Corpus samples reveal field stance norms. Quantification guides calibration choices.
+
 ## Key ideas
 - Hyland hedging stance engagement boosters self mention metadiscourse academic voice.
 - Swales research article moves territory niche occupying announcing findings structure.

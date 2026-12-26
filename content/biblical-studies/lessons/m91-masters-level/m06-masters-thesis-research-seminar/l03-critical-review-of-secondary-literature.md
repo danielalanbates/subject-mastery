@@ -17,7 +17,7 @@ Students should also study review articles as genre exemplars through Annual Rev
 Students should also examine systematic review protocols adapted theology through PRISMA-inspired transparency borrowings during evidence synthesis study. Flow diagrams documenting screening exclusions improve reproducibility narrative reviews traditionally lacked. Students should consider systematic approaches empirical theology liturgies topics suited. Humanities reviews resist full systematization interpretive judgments require irreducible. Methodological hybridity proposals balance transparency interpretive synthesis needs field-specifically.
 
 Students should also maintain annotated bibliographies living documents updated throughout thesis journeys during research diary practices. Early annotations mature through rereading later lenses questions sharpened provide. Students should date annotations recording evolving judgments sources over time. Bibliographic tools supporting note versioning preserve intellectual development traces valuably. Living bibliographies become review chapters' drafts organically accumulated.
-
+ Organically accumulated living bibliographies become review chapters drafts over thesis journeys.
 
 ## Key ideas
 - Literature reviews synthesize debates thematically establishing thesis territories within field conversations analytically.

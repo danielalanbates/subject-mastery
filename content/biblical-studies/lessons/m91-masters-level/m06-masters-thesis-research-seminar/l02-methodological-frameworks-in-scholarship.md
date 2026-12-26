@@ -17,7 +17,7 @@ Students should also study methodology classics through Gadamer philosophical he
 Students should also examine research ethics frameworks through Belmont principles and theological relational ethics consultations during human subjects training study. Principles beneficence, respect, justice adapt religious contexts community accountability additionally. Students should design consent processes culturally appropriate participant populations religiously. Ethics frameworks operationalize values committees evaluate proposals against concretely. Research integrity training belongs methods curricula mandatorily.
 
 Students should also align methodology chapters with ethics applications and data management plans required institutions during proposal assembly exercises. Regulatory documents presuppose methods frameworks committees evaluate holistically. Students should ensure consent procedures match declared methodologies precisely consistently. Administrative alignment prevents approval delays methodological incoherencies cause. Proposal packages integrate intellectual and regulatory rhetorics simultaneously.
-
+ Simultaneously intellectual and regulatory rhetorics are integrated by proposal packages assembled coherently.
 
 ## Key ideas
 - Paradigm articulation makes epistemological commitments explicit warranting method choices against alternatives defensibly.

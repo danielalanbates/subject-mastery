@@ -17,7 +17,7 @@ Students should also study Dedekind cuts in ordered fields applications through 
 Students should also examine decimal expansions representing reals through digit sequences convergence issues terminating ambiguity. Binary expansions analogues prove uncountability through Cantor diagonal equally effectively. Students should handle dual expansions dyadic rationals care intervals endpoints. Representation systems illuminate completeness through series convergence real values assign. Series theory in later lessons formalizes expansion convergence claims rigorously.
 
 Students should also study completeness in order topology through connectedness characterizations distinguishing reals from disconnected rational orderings during foundations exercises. Connected order topologies completeness equivalent theorems establish deeply. Students should prove rational order disconnectedness zero cut separations explicit. Topological completeness viewpoints complement supremum algebraic characterizations enrichingly. Foundations concepts interlock across order topology algebra perspectives illuminating.
- Enrichingly algebraic characterizations are complemented by topological completeness viewpoints perspectives interlocking. indeed.
+ Enrichingly algebraic characterizations are complemented by topological completeness viewpoints perspectives interlocking. indeed. indeed in practice.
 
 ## Key ideas
 - Dedekind completeness via suprema uniquely characterizes real ordered field up to isomorphism theorematically.

@@ -26,7 +26,7 @@ Stem frequency statistics students appreciate common rare distributions Hebrew B
  Frequency awareness prevents students building theological arguments rare stem hapax forms alone. Hapax warnings protect students theological conclusions built single rare forms alone.
 
 Rare stem sightings reading students note lexemes concordance trails before arguing meanings texts. Hapax rare forms contexts entire arguments carry burdens claims. Intensive variations advanced level is hapax caution method. Rare forms warn. Contexts argue.
- Concordance trails rare lexemes show students contexts entire semantic arguments must rest upon. upon in student essays and examinations.
+ Concordance trails rare lexemes show students contexts entire semantic arguments must rest upon. upon in student essays and examinations. Contextual burdens rare forms carry require explicit argument students must supply.
 
 ## Key ideas
 - Seven common binyanim qal niphal piel pual hiphil hophal hitpael stem inventories dominate Hebrew verbs.

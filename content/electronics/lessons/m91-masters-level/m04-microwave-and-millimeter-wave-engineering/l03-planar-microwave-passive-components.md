@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Planar microwave passives components filters couplers dividers substrates on implementing lithographically networks selective frequency creating lines coupled resonators distributed.
 - Coupled lines transmission even odd modes constants propagation split coupling quantifying coefficients coupling computing wise width gap coupler directional design grounding computation.

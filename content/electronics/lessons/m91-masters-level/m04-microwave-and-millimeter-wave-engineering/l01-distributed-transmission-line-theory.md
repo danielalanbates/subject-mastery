@@ -42,6 +42,8 @@ Students should also archive graded designs with dated revisions. Versioned grad
 
 Students should also share graded designs in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded designs with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Distributed transmission line guided waves parameters length per unit through modeling propagation current voltage equations telegrapher governing lines along.
 - Telegrapher equations series inductance shunt capacitance length per propagation wave defining expressions impedance characteristic constant propagation deriving derivation theory line grounding concretely.

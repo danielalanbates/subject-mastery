@@ -26,6 +26,10 @@ Students should also learn discipline specific citation expectations. Art histor
 
 Students should also revise with distance and readers. Fresh eyes catch assumed knowledge gaps. Peer workshops accelerate improvement. Writing communities sustain scholarship.
 
+Students should also revise paragraphs by function labels. Each paragraph should declare its job visibly. Labels expose drift and redundancy.
+
+Writers should also end paragraphs with analytic payoffs. Summaries without analysis waste space. Every unit should advance theses.
+
 ## Key ideas
 - Claims warrants evidence conclusions argument anatomy paragraph topic evidence analysis.
 - Counterarguments steelmanning objections replies concessions structures dialectical handling.

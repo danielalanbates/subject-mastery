@@ -26,6 +26,10 @@ Students should also share libraries with collaborators carefully. Group collect
 
 Students should also backup libraries and attachments redundantly. Software migrations lose data historically. Export formats preserve options. Preservation planning belongs early.
 
+Students should also merge duplicates across team libraries. Shared conventions prevent version chaos. Bibliographic governance is collaborative method.
+
+Mappers should also date literature maps explicitly because fields shift over time.
+
 ## Key ideas
 - Zotero Mendeley reference managers collections tags metadata deduplication notes attachments.
 - Citation styles bibliographies generation accuracy consistency title page verification.

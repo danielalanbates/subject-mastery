@@ -26,6 +26,10 @@ Students should also budget digitization and travel costs explicitly. Repository
 
 Students should also preserve research notes with citations contemporaneously. Memory of box contents fades rapidly. Logs support later writing. Documentation is preservation.
 
+Students should also scan collection policies before requesting. Restrictions on photography and copying vary. Rights planning prevents wasted visits.
+
+Researchers should also keep citation logs contemporaneously. Box and folder references fade from memory. Logs support writing years later.
+
 ## Key ideas
 - Finding aids inventories primary sources repositories national museum library estate archives.
 - Research questions objects artists periods regions designs permissions reproductions citations.

@@ -24,7 +24,7 @@ Students should also examine academic writing argumentation next lesson followin
 
 Students should also address sustainability of digital projects. Grant funded tools vanish after awards end. Maintenance budgets deserve planning. Preservation is scholarly responsibility.
 
-Students should also negotiate image rights carefully for reuse. Museum licenses vary widely. Students should check rights statements per object. Legal literacy protects projects.
+Students should also negotiate image rights carefully for reuse. Museum licenses vary widely. Students should check rights statements per object. Legal literacy protects projects well.
 
 ## Key ideas
 - IIIF canvases manifests viewers interoperable image APIs open access aggregation annotations.

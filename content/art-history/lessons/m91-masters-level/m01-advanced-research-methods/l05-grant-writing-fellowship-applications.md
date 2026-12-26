@@ -26,6 +26,10 @@ Students should also address data management and archiving outputs. Funders requ
 
 Students should also cultivate funder relationships through reports. Completion reports open future doors. Acknowledgments and results visibility matter. Grant cycles are relational.
 
+Students should also track deadlines across funders centrally. Missed cycles waste years of preparation. Calendars are grant infrastructure.
+
+Applicants should also request letters early with packets. Recommenders need drafts and deadlines clearly. Lead time improves letter quality.
+
 ## Key ideas
 - NEH NSF ACLS Guggenheim Mellon funders missions priorities guidelines deadlines eligibilities.
 - Proposal significance methods workplans budgets travel archives imaging publication dissemination.

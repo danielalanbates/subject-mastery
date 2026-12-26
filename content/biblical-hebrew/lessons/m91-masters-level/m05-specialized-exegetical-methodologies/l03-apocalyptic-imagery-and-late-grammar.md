@@ -1,0 +1,32 @@
+# Apocalyptic Imagery and Late Grammar
+
+Apocalyptic literature uses symbolic imagery, periodized history, and deterministic revelation in late Hebrew and Aramaic. Daniel mixes languages across its visions, marking genre and period. Students should read apocalyptic imagery as coded communication for communities under empire. Symbols carry political theology under pressure.
+
+Students should begin with Daniel's bilingual structure. Hebrew chapters give way to Aramaic visions and back. Students should map language switches against narrative content. Code switching itself signals genre shifts.
+
+Late grammar features cluster in such texts. Aramaisms, Persian loanwords, and Greek terms date compositions linguistically. Students should catalogue late features in Daniel and assess dating weight. Lexical strata are chronological evidence.
+
+Students should also study symbolic imagery systems. Beasts, horns, statues, and metals encode kingdoms and sequences. Students should decode a vision's symbolism with ancient parallels beside it. Decoding requires comparative symbol dictionaries.
+
+Teachers should also introduce periodization schemes. Seventy weeks and successive kingdoms structure apocalyptic time. Students should outline one period scheme and its anchor events. Periods are theology of history in numerals.
+
+Students should then analyze a vision report's framing syntax. Seer formulas, angel interpretations, and fear reactions mark vision genre. Students should label each vision unit's components. Form criticism maps revelation mechanics.
+
+Students should also examine deterministic language in apocalyptic prose. Written in a book formulas claim heavenly records of history. Students should collect determinism expressions and their theology. Scripture becomes a heavenly archive there.
+
+Students should also compare apocalyptic imagery across Daniel, Enochic texts, and Qumran sectarian works. Shared symbol pools show a movement's visual language. Students should build a symbol glossary with attestations. Glossaries prevent fanciful decoding.
+
+Students should then write an imagery commentary on one vision passage. The commentary must decode symbols with parallels and state confidence levels. Students conclude by relating symbols to community crisis. Decoding serves historical empathy.
+
+Students should also study late Hebrew syntax in Esther and Chronicles beside Daniel. Shared late features outline the language's final biblical stage. Students should build a late features checklist. Checklists discipline dating arguments.
+
+Students should also examine pseudonymity signals in apocalyptic attribution. Ancient seers author future history as prophecy. Students should analyze attribution functions without modern moralizing. Genre conventions differ from forgery categories.
+
+Students should finally present a late grammar and imagery analysis of one Daniel vision. The presentation should integrate lexical dating with symbolic decoding. Students conclude by ranking datable features. Integrated method is the lesson's aim.
+
+## Key ideas
+- Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
+- Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.
+- Symbolic beasts horns statues metals kingdoms sequences decoding comparative symbol dictionaries.
+- Periodization seventy weeks kingdoms successive theology history numerals schemes outline.
+- Vision framing seer formulas angel interpretations fear reactions revelation mechanics form.

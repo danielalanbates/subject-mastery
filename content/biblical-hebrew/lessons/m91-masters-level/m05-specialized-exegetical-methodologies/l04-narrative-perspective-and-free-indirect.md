@@ -1,0 +1,32 @@
+# Narrative Perspective and Free Indirect Style
+
+Biblical narrative controls perspective through narrator voice, character focalization, and information withholding. Free indirect style blends narrator speech with character thought without quotation marks. Students should learn to detect whose eyes a passage sees through. Perspective governs sympathy and judgment in stories.
+
+Students should begin with narrator omniscience patterns. The biblical narrator knows interiors, futures, and motives beyond character knowledge. Students should collect omniscient intrusions in Genesis narratives. Narrator privilege shapes story authority.
+
+Focalization shifts deserve close tracking. Some scenes present events through a character's perception with limited information. Students should mark focalizer changes in a Genesis episode. Shifts explain knowledge gaps that confuse readers.
+
+Free indirect discourse appears in dialogue adjacent narration. Thought colored narration reports consciousness without direct quote formulas. Students should find candidates in Jacob and Joseph stories. Detection criteria must be stated rigorously.
+
+Students should also study speech representation degrees. Direct, indirect, and free indirect forms create a spectrum. Students should classify passages along the spectrum with reasons. Spectrum mapping replaces binary thinking.
+
+Teachers should also compare Hebrew narrative perspective with modern novelistic free indirect style. Similar effects arise by different grammatical means. Students should articulate the differences precisely. Comparison prevents anachronistic labeling.
+
+Students should then analyze a scene's information distribution. Who knows what, when, forms dramatic irony and suspense. Students should chart knowledge per character per scene. Knowledge charts expose narrative design.
+
+Students should also examine withholding and delayed disclosure. Narrators conceal identities and motives across episodes deliberately. Students should trace a concealment arc in Joseph's story. Delay is perspective management.
+
+Students should also study evaluative narration in Deuteronomy. The narrator lectures, pleads, and judges beyond neutral reporting. Students should collect evaluative intrusions and classify their functions. Voice breaks the omniscient neutral mask there.
+
+Students should then write a perspective commentary on one ambiguity crux. The commentary must argue focalizer assignment from grammar and context. Students conclude by stating interpretive stakes. Perspective choices change theology of stories.
+
+Students should also examine perspective in parables and allegories. Parable narrators frame imaginary worlds with real stakes. Students should compare parable teller stance across examples. Imaginary narration still tracks perspectives.
+
+Students should finally present a perspective analysis of a chapter with a knowledge chart. The presentation should defend focalization assignments. Students conclude by ranking perspective claims. Calibrated perspective work is graduate skill.
+
+## Key ideas
+- Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
+- Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.
+- Free indirect discourse thought colored narration quotation absence detection criteria rigorous.
+- Speech representation spectrum direct indirect free forms classification reasons mapping.
+- Knowledge distribution charts dramatic irony suspense character information scene design.

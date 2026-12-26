@@ -20,6 +20,10 @@ Students should also study reading methods through self paced windows eye fixati
 
 Students should also examine closing linguistics masters level following themes following sequence following cognitive linguistics following. Students should assess replications languages populations modalities tasks. Open materials preregistered analyses powers. Graduate cognitive researchers should master experimental rigor. Methods thus minds languages bodies experiments students design.
 
+Students should also include filler items that hide the critical contrast. Fillers reduce strategic responding and expectancy effects. Debriefings can reveal whether participants guessed the hypothesis.
+
+Teams should also share trial level data when ethics permit. Reanalysis can test alternative exclusion rules and models. Open workflows speed replication across laboratories and languages.
+
 ## Key ideas
 - Structural lexical semantic priming constructions alternations associations pictures simulations reaction times accuracies.
 - Self paced reading eye tracking fixations regressions ERP N four hundred P six hundred components anomalies.

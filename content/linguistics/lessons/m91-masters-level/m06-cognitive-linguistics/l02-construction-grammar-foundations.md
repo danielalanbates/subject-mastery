@@ -20,6 +20,8 @@ Students should also study learning through token type frequencies repetitions c
 
 Students should also examine embodied cognition language structure next lesson following themes following sequence following cognitive linguistics following. Students should evaluate priming acquisition concrete item patterns schemas. Storage derivation rules patterns hybrid analyses. Graduate cognitive linguists should master constructions learning. Grammar thus usage built pairings students acquire analyze.
 
+Students should also compare partial productivity across constructions. Some patterns accept many verbs, while others remain frozen idioms. Productivity gradients reveal how schemas generalize gradually.
+
 ## Key ideas
 - Form meaning pairings morpheme word idiom schematic constructions phonology syntax semantics pragmatics conventional patterns.
 - Fillmore Kay Berkeley inheritance networks unification feature structures default mothers daughters idioms constructions.

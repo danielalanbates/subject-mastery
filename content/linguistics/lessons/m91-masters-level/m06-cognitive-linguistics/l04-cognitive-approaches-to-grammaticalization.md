@@ -20,6 +20,12 @@ Students should also study evidence through historical corpora attestations brid
 
 Students should also examine experimental methods cognitive linguistics final lesson following themes following sequence following cognitive linguistics following. Students should assess frequency grammatical status diagnostics obligatoriness contrasts. Chronology genres texts bridging examples. Graduate historical linguists should master diachronic cognition. Grammaticalization thus words becoming grammar minds students explain.
 
+Students should also track phonetic erosion alongside semantic change. Shortened forms often lose stress and segmental detail. Parallel erosion supports claims about routinization in repeated contexts.
+
+Historians should also consider competing sources for one grammatical form. Renewal can layer new expressions over older ones. Careful dating prevents false single pathway stories.
+
+Grammaticalization researchers should also sample related languages comparatively. Cognate constructions reveal shared innovations and independent developments. Family trees help separate inheritance from parallel drift.
+
 ## Key ideas
 - Lexical verbs nouns auxiliaries adpositions cases affixes pronouns determiners pathways Heine clines motion possession.
 - Decategorialization attrition obligatorification extension fixation erosion paradigmaticization grammaticalization parameters processes.

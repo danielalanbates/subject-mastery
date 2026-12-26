@@ -20,6 +20,8 @@ Students should also study spatial language through adpositions orientations tra
 
 Students should also examine grammaticalization cognitive approaches next lesson following themes following sequence following cognitive linguistics following. Students should assess concrete abstract concept controls familiarity imagery. Hybrid amodal embodied symbolic representations models. Graduate cognitive theorists should master embodiment evidence. Structure thus bodily minds language students experience.
 
+Students should also test whether rotation tasks align with language frames. Participants who use absolute frames should preserve compass directions under rotation. Converging tasks strengthen claims about habitual spatial thought.
+
 ## Key ideas
 - Barsalou perceptual symbols simulators grounded cognition sensorimotor simulations perceptions actions situations concepts.
 - Johnson image schemas containers paths forces balance centers supports links cycles preconceptual bodily structures.

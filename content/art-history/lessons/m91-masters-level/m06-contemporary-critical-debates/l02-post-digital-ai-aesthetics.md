@@ -24,6 +24,8 @@ Students should also address labor of data annotators globally. Ghost workers la
 
 Students should also study non Western AI art traditions. Regional aesthetics resist homogenized outputs diversely. Plural machine cultures emerge globally. Globalization of models needs critique.
 
+Students should also test generated images against dataset sources. Provenance audits reveal appropriation patterns clearly. Technical inspection supports ethical criticism.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

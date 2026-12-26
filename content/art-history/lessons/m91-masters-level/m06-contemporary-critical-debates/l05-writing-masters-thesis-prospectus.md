@@ -24,6 +24,8 @@ Students should also recruit committee expertise matching problems. Advisors and
 
 Students should also schedule writing milestones monthly accounted. Chapters need dated deliverables accountability. Timelines without tracking drift. Management sustains scholarship.
 
+Students should also circulate prospectus drafts to peer readers. External critique exposes vague questions mercilessly early. Revision cycles improve fundability substantially.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

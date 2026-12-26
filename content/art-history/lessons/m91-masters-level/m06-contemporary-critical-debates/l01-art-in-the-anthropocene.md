@@ -24,6 +24,8 @@ Students should also include adaptation and survival arts. Resilience practices 
 
 Students should also collaborate with climate scientists directly. Interdisciplinary teams strengthen visual arguments. Data literacy improves curatorial credibility. Science partnerships matter artistically.
 
+Students should also collaborate with geologists on deep time narratives. Scientific formations require accuracy in artistic claims regularly. Interdisciplinary literacy prevents epoch misuse.
+
 ## Key ideas
 - Anthropocene geological debates golden spikes plastics stratigraphies epoch markers.
 - Mining sacrifice zones oil pipelines refineries extraction landscapes infrastructures photography.

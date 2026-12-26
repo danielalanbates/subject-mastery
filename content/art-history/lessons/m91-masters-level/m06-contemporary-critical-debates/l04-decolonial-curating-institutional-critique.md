@@ -24,6 +24,8 @@ Students should also address labor equity in museums. Low wages and precarity un
 
 Students should also publish reform metrics annually. Hiring acquisitions restitution progress measured publicly. Accountability dashboards build trust. Transparency sustains transformation.
 
+Students should also audit museum partnerships and land acknowledgments. Symbolic gestures require material follow through consistently. Rhetoric without resources fails decolonial tests.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

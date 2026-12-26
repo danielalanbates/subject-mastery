@@ -24,6 +24,8 @@ Students should also address funding instrumentalization of participation. Funde
 
 Students should also study Indigenous relational protocols and care. Ceremonial accountability exceeds Western participation models. Reciprocity frameworks enrich practice theory. Decolonial collaboration is methodological correction.
 
+Students should also interview participants after projects conclude. Retrospective accounts correct artist centered narratives usefully. Voices should outlive opening events.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

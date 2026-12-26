@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade priority reasoning in peer briefings. Graded reasoning prevents panic without data here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving priority honesty.
+
 ## Key ideas
 - Rise nones unaffiliation surveys Pew generational cohort replacement mechanisms demographic accuracy.
 - Secularization Berger pluralism taken granted faith undermining theory revisions evidence accumulated humility.

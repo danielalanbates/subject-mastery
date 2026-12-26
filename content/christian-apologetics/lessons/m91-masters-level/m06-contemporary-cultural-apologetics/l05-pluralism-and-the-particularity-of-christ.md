@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade fit reasoning in peer briefings. Graded reasoning prevents labels without exegesis here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving fit honesty.
+
 ## Key ideas
 - Pluralism Hick ineffable Real personal nonpersonal images absolutely proposals fairly summarized before evaluation.
 - Exclusivism John Acts particularity claims incarnate crucified risen doctrinal grounding defenses assessment.

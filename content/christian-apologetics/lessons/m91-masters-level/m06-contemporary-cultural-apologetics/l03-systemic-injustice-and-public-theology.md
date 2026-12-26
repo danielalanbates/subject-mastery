@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade confidence reasoning in peer briefings. Graded reasoning prevents slogans without data here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving confidence honesty.
+
 ## Key ideas
 - Systemic injustice institutions patterned harms prejudice beyond housing policing wealth health explanation models.
 - Amos Isaiah Micah court corruption exploitation prophetic indictment close exegesis textual grounding.

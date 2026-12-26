@@ -26,6 +26,8 @@ Students should also consider legitimacy in international institutions. Bodies w
 
 Students should also examine private governance authority in platforms. Companies rule speech and markets transnationally. Legitimacy standards developed for states apply imperfectly. New authority forms need theory.
 
+Students should also examine legitimacy perception empirically. Public beliefs about authority shape compliance. Sociology and philosophy must converse here.
+
 ## Key ideas
 - Weber traditional charismatic legal rational authority consent Locke tacit express hypothetical.
 - Raz service conception normal justification preemption escape directives replace reasons authority.

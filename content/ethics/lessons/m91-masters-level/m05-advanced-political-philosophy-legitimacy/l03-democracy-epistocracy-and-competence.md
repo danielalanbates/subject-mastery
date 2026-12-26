@@ -26,6 +26,8 @@ Students should also examine competence in jury and administrative decisions. La
 
 Students should also address algorithmic voter guidance ethically. Apps recommending votes shape competence opaquely. Transparency of weighting criteria is essential. Digital epistocracy needs democratic oversight.
 
+Students should also study competence variation by issue domain. Voters know local issues better than foreign policy. Domain sensitivity complicates uniform epistocracy.
+
 ## Key ideas
 - Brennan Against Democracy epistocracy restricted franchise competence examinations plural weighted voting.
 - Ignorance irrationality bias low information rationality voter objections competence arguments.

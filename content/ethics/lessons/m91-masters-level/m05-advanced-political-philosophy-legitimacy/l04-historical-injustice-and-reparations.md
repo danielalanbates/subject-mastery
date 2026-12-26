@@ -26,6 +26,8 @@ Students should also examine land back movements specifically. Territorial resti
 
 Students should also address apology sincerity and material follow through. Words without transfers breed cynicism. Apologies should accompany structural change. Symbolic and material reparations reinforce.
 
+Students should also quantify legacy mechanisms longitudinally. Cohort studies trace slavery through generations. Mechanism evidence strengthens reparative claims.
+
 ## Key ideas
 - Nozick entitlement rectification Boxill slavery debts Waldron supersession historical injustice claims.
 - Continuing legacies slavery Jim Crow redlining colonial wealth health education incarceration mechanisms.

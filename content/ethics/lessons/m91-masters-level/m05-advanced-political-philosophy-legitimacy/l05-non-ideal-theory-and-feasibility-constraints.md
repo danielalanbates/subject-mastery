@@ -26,6 +26,8 @@ Students should also guard against feasibility pessimism bias. Underestimating c
 
 Students should also define success metrics for transitions. Checkpoints without measures become slogans. Intermediate justice gains should be trackable. Evaluation disciplines reform rhetoric.
 
+Students should also compare reform velocities across polities. Some systems learn and adapt faster. Institutional learning rates are feasibility variables.
+
 ## Key ideas
 - Rawls ideal theory full compliance non ideal partial compliance transitional justice assumptions.
 - Cohen ought implies can logical technological motivational economic feasibility distinctions.

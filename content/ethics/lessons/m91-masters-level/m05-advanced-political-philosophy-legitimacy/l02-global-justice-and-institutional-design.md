@@ -26,6 +26,8 @@ Students should also address global health justice specifically. Pandemics expos
 
 Students should also consider future generations globally. Climate and debt decisions bind unborn peoples. Representation mechanisms for descendants are contested. Intergenerational justice needs institutional voice.
 
+Students should also assess treaty compliance mechanisms realistically. Unenforced declarations still shape expectations. Soft law can harden over time.
+
 ## Key ideas
 - Beitz Pogge cosmopolitanism Walzer nationalism associativism Rawls Law Peoples plural toleration.
 - Singer drowning child preventable deaths positive duties Pogge negative harmful order duties.

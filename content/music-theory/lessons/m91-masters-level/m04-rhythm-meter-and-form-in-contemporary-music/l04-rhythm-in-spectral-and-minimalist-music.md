@@ -26,6 +26,8 @@ Students should also connect minimalism to popular loop culture. Sampling and te
 
 Students should also perform phasing exercises with partners live. Interpersonal timing challenges solo practice assumptions. Ensemble entrainment matters processually.
 
+Students should also analyze spectral attacks spectrographically. Visual spectra confirm harmonic derivations quantitatively. Imaging supplements listening attentively.
+
 ## Key ideas
 - Grisey spectral harmonics partial spectra temporal stretching durations attacks decays.
 - Reich Piano Phase phasing patterns gradual shifts alignments unison rephasing.

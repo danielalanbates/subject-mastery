@@ -26,6 +26,8 @@ Students should also study improvisation ensembles as form generators. Real time
 
 Students should also map moment form boundaries by silence and texture. Discontinuities mark blocks audibly clearly. Listening identifies formal cuts.
 
+Students should also timeline open form choices made performers. Orderings become analyzable decisions documented. Agency leaves formal traces.
+
 ## Key ideas
 - Moment form Stockhausen blocks cuts continuities open mobile ordering choices.
 - Feldman durations Cage indeterminacy chance architectures textures densities layers.

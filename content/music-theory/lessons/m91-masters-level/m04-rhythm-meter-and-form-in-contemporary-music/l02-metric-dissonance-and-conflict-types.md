@@ -26,6 +26,8 @@ Students should also connect dissonance to bodily entrainment research. Listener
 
 Students should also rehearse Krebs layers with metronomes layered. Dual pulse training internalizes conflict types. Practice precedes taxonomy mastery.
 
+Students should also label displacement offsets in scores rehearsed. Markings guide accent realization practically. Notation supports performance decisions.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

@@ -26,6 +26,8 @@ Students should also connect additive meter to speech rhythms. Language stresses
 
 Students should also conduct aksak patterns with uneven gestures. Asymmetric beat choreography embodies grouping structures. Conducting irregularity teaches meter physically.
 
+Students should also notate additive meters with beaming explicit. Grouping notation communicates aksak structures clearly. Beams are analytical claims visually.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

@@ -26,6 +26,8 @@ Students should also study neural entrainment imaging evidence. Brain responses 
 
 Students should also record tapping data in class experiments. Collective datasets reveal synchronization variability. Measurement grounds cognitive claims.
 
+Students should also model swing timing ratios computationally. Groove parameters become measurable experimentally. Popular feel rewards scientific attention.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

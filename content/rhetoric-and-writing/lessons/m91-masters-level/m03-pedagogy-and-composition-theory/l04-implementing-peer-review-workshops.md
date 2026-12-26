@@ -28,6 +28,8 @@ Students should also rotate workshop roles every session new. Rotation prevents 
 
 Students should also debrief authors after workshops uptake wise. Writers report decisions taken reasons. Reflection closes peer learning loops.
 
+Students should also record workshop protocols handouts permanent. Templates support new instructors onboarding. Documents preserve effective practices.
+
 ## Key ideas
 - Peer workshops groups protocols roles facilitators timekeepers summarizers authors.
 - Bruffee collaborative knowledge Elbow teacherless writing nonjudgmental feedback models.

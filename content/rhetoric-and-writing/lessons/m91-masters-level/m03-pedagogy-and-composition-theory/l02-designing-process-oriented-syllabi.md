@@ -28,6 +28,8 @@ Students should also pilot syllabi workloads with colleagues feedback. Peer revi
 
 Students should also schedule conferences before deadlines major wise. Early meetings prevent end term bottlenecks. Timing manages instructor labor.
 
+Students should also embed reflection checkpoints drafts throughout. Metacognitive pauses improve process awareness. Milestones make thinking visible.
+
 ## Key ideas
 - Process syllabi backward outcomes sequences staged assignments calendars milestones.
 - Invention prewriting drafting conferences peer instructor feedback revision cycles.

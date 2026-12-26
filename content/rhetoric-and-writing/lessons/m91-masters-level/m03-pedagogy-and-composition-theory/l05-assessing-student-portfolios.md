@@ -28,6 +28,8 @@ Students should also archive norming papers anonymized examples. Calibration set
 
 Students should also double score borderline portfolios blind wise. Second readers check judgment consistency. Moderation improves fairness outcomes.
 
+Students should also publish portfolio prompts students transparently. Task transparency improves reflection quality. Clear prompts guide selection rationales.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

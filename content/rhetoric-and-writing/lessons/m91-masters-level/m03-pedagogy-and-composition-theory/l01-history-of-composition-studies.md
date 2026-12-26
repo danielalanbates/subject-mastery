@@ -28,6 +28,8 @@ Students should also interview retired composition teachers historically. Instit
 
 Students should also trace WAC program foundings campus wise. Institutional histories reveal composition authority negotiations. Archives document disciplinary expansion.
 
+Students should also study digital writing programs foundings. Online composition reshapes pedagogy access. Media histories continue field evolution.
+
 ## Key ideas
 - Berlin current traditional rhetoric paradigms epistemologies expression histories scholarship.
 - Murray process expressivism invention prewriting drafting revising movements pedagogy.

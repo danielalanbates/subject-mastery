@@ -28,6 +28,8 @@ Students should also audit own comments students patterns annually. Response hab
 
 Students should also confer students conferences brief structured wise. Short focused dialogues target revision priorities. Efficiency preserves relationships learning.
 
+Students should also train tutors response methods writing center wise. Peer tutors mirror instructor feedback principles. Consistency benefits students writers.
+
 ## Key ideas
 - Marginal comments conferences praise correction directive modes student writing feedback.
 - Sommers Nancy revision commentaries Straub effectiveness typologies audit studies.

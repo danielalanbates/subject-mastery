@@ -40,6 +40,8 @@ Students should also grade assumption statement quality in peer briefings. Grade
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving assumption honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Vorticity dynamics curl velocity rotation fluid motion circulation line integral loops strength measuring.
 - Kelvin circulation theorem material loops conservation baroclinic torques absent viscosity deriving assumptions barotropic inviscid.

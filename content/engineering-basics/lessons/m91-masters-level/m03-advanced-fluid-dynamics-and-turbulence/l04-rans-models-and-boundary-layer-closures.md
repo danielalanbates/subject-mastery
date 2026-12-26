@@ -40,6 +40,8 @@ Students should also grade validation honesty in peer briefings. Graded honesty 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving validation honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - RANS Reynolds averaged Navier Stokes turbulence closure modeled stresses boundary layer eddy viscosity near wall relations.
 - Boussinesq hypothesis turbulent stress mean strain rate proportional analogy isotropy assumptions deriving definitions eddy viscosity.

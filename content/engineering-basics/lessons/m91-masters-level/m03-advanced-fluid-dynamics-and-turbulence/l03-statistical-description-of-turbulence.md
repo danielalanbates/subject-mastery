@@ -40,6 +40,8 @@ Students should also grade convergence reporting in peer briefings. Graded repor
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving reporting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Statistical description turbulence averages correlations instantaneous fields replacing Reynolds decomposition mean fluctuations separating.
 - Reynolds stress closure problem momentum equations deriving averaging operations time ensemble budgets emerging terms.

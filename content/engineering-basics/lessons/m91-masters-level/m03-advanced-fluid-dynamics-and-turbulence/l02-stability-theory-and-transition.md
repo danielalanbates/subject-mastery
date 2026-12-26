@@ -40,6 +40,8 @@ Students should also grade confidence band honesty in peer briefings. Graded hon
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving band honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Stability theory laminar disturbance amplification turbulence transition predicting linear infinitesimal perturbations eigenvalue problems tracking analysis.
 - Orr Sommerfeld normal modes spatial temporal growth rates ansatz separation profiles shear sample deriving expressions.

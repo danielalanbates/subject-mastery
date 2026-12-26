@@ -29,7 +29,7 @@ Apodosis forms conditional sentences students classify imperfect perfect partici
  Apodosis inventories laws prophecies show conditional consequences forms vary systematically texts.
 
 Conditional sentences translations students compare English if when since renderings Hebrew particles contexts ambiguities. Im ki waw conditional translations choices arguments. Students should defend particle renderings clauses. Clauses hypothetical advanced level is conditional translation method. Ifs stipulate. Whens temporalize.
- Particle defenses translations show students conditional readings argued rather than assumed.
+ Particle defenses translations show students conditional readings argued rather than assumed. Assumed readings avoided defended particle choices translations examiners credit.
 
 ## Key ideas
 - Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.

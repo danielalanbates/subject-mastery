@@ -36,6 +36,8 @@ Students should also collaborate with neuroscientists on beat studies. Imaging p
 
 Students should also publish tapping datasets open access fully. Shared corpora accelerate model testing.
 
+Students should also validate oscillator models cross culturally. Synchronization norms vary by musical enculturation.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

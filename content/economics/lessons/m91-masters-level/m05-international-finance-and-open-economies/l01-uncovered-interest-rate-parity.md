@@ -18,7 +18,7 @@ Students should also examine parity conditions in emerging markets with capital 
 
 
 Students should also practice decomposing carry trade returns into crash and normal-period components during portfolio exercises. Skewness measures reveal crash asymmetry invisible in mean-variance statistics. Funding liquidity shocks trigger carry unwinds correlating across currency pairs. Risk management for carry positions requires tail hedging budgets explicitly. Calm-period Sharpe ratios overstate carry attractiveness dangerously for leveraged implementations.
- indeed. indeed in practice. indeed in markets. indeed in practice there. indeed there.
+ indeed. indeed in practice. indeed in markets. indeed in practice there. indeed there. indeed.
 
 ## Key ideas
 - Uncovered parity equates expected appreciation with interest differentials under risk neutrality, distinct from covered arbitrage parity.

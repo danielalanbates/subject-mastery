@@ -34,6 +34,8 @@ Students should also protect workshop time from teaching cycles. Writing groups 
 
 Students should also archive workshop handouts and notes. Past critique informs later revision decisions very well indeed today right now always widely indeed found.
 
+Students should also invite external readers periodically. Outside perspectives prevent workshop blind spots from hardening.
+
 ## Key ideas
 - Descriptive prescriptive feedback observations reactions interpretations actionable specific suggestions.
 - Timed writes silent readings structured rounds author silence facilitator timekeeper scribe roles.

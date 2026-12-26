@@ -30,6 +30,8 @@ Students should also describe Greek synchronically system states snapshots stage
 
 Students should also map phonemic inventories oppositions Greek structural phonology. Distributional tests establish meaningful units sound language.
 
+Students should also contrast Chomsky competence performance structural foundations successor theories. Paradigm succession linguistics history shapes Greek descriptions later.
+
 ## Key ideas
 - Saussure sign signifier signified arbitrariness langue parole collective system distinctions.
 - Paradigmatic syntagmatic axes selections combinations structural axes Greek morphology tables.

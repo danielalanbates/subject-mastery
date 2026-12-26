@@ -17,7 +17,7 @@ Students should also study bifactor models general specific factors hierarchical
 Students should also examine formative measurement models indicators causing constructs directionality reversed causal indicator specifications identification conditions impose. Students should distinguish reflective formative specifications jokes criteria construct definitions. Misspecified measurement directionality biases structural estimates validations literature warns. Formative constructs socioeconomic status indices examples causal indicators compose. Measurement specification decisions theory-driven must be justified measurement model chapters explicitly. SEM training emphasizes specification conceptual clarity before software estimation proceeds.
 
 Students should also fit exploratory structural equation models ESEM target rotations cross-loadings flexibility factor structures allow during measurement development study. Students should compare CFA ESEM solutions overfit freedoms parameter counts balance. ESEM bifactor representations personality psychopathology structures increasingly model literatures adopting. Measurement model flexibility debates SEM methodologists active controversies sustain training programs. Model choice justifications theoretical fit tradeoffs reports should address explicitly.
-
+ Reports should explicitly address theoretical fit tradeoffs justifying model choices amid methodologist controversies.
 
 ## Key ideas
 - Latent measurement structural simultaneous estimation corrects attenuation global local fit diagnostics evaluate confirmatorily.

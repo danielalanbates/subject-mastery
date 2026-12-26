@@ -17,7 +17,7 @@ Students should also study ecological momentary assessment intensive longitudina
 Students should also examine power analysis multilevel designs through simulation-based sample size planning cluster numbers level units determine. Students should simulate varying intraclass correlations cluster sizes power curves map. Simulation-based power planning multilevel studies funders reviewers expect increasingly. Analytic power formulas limited designs simulations flexible scenarios accommodate realistically. Design planning computational methods graduate quantitative training now includes routinely. Prospective power simulations prevent underpowered cluster trials wastefully resources consume.
 
 Students should also study time-varying covariate effects longitudinal models within-between decompositions hybrid specifications estimate. Students should separate stable trait confounds within-person fluctuations dynamic processes identify. Hybrid models Mundlak devices fixed effects multilevel accommodations combine advantages. Longitudinal causal interpretations within-person effects strengthen designs observational time varying confounding controls require. Within-between distinctions longitudinal training emphasizes repeatedly graduate curricula.
-
+ Graduate longitudinal training repeatedly emphasizes within-between distinctions when identifying dynamic processes.
 
 ## Key ideas
 - Multilevel random effects partition nested variance correcting independence violations standard errors underestimate clustering produce.

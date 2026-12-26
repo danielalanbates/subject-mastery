@@ -26,7 +26,7 @@ Divine epithets archaic poems students trace El Elyon Shaddai names titles Ugari
 
 
 Dating poems linguistic features students combine archaeology traditions histories arguments convergences. Deborah song dating debates early monarchy tribal confederacy contexts. Students should weigh linguistic archaeological literary evidences cumulative. Archaic features advanced level is dating method triangulation. Features converge dates. Genres caution claims.
- Triangulated dating arguments impress examiners more than single feature assertions students offer.
+ Triangulated dating arguments impress examiners more than single feature assertions students offer. Cumulative evidence arguments dating poems survive skeptical questioning seminars present.
 
 ## Key ideas
 - Archaic Hebrew early poems blessings songs old endings suffix pronouns fossil morphology features.

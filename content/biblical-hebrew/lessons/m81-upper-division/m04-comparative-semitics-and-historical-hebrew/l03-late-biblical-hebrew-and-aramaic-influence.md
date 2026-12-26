@@ -26,7 +26,7 @@ Aramaic loanwords Hebrew late books students catalogue offices edicts treasuries
 
 
 Persian period Yehud province students context late books governors Zerubbabel Nehemiah administrations. Yehud coins seals Aramaic Hebrew bilingual province documents. Students should correlate late Hebrew books provincial histories. Late Biblical Hebrew advanced level is Yehud province linguistics. Governors seal Yehud. Books late date.
- Provincial Yehud contexts anchor late book linguistic claims in documented administrations.
+ Provincial Yehud contexts anchor late book linguistic claims in documented administrations. Documented administrations give late linguistic claims institutional grounding students can cite.
 
 ## Key ideas
 - Late Biblical Hebrew Chronicles Ezra Nehemiah Esther Daniel Persian period post exilic syntaxes vocabularies.

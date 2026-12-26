@@ -20,7 +20,7 @@ Students should also characterize polymer dynamics through dielectric spectrosco
 
 
 Students should also design bottlebrush polymers with densely grafted side chains during advanced architecture study. Steric crowding stretches backbones creating wormlike conformations distinctively. Bottlebrush elastomers achieve ultrasoft moduli through entanglement dilution mechanisms. Students should predict backbone persistence lengths from grafting densities theoretically. Architectural extremes reveal scaling principles linear chains obscure.
- indeed. indeed in polymers. indeed there.
+ indeed. indeed in polymers. indeed there. indeed too.
 
 ## Key ideas
 - Chain statistics, entanglement, glass transitions, and crystallization connect molecular architecture to material properties.

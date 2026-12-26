@@ -26,6 +26,10 @@ Students should also interview field experts about neglected questions. Practiti
 
 Students should also revisit gaps after empirical pilots. Data may dissolve assumed gaps. Early tests prevent year long chases. Iteration keeps gap claims honest.
 
+Students should also keep null gap logs honestly. Searches finding saturation are valuable knowledge. Documented fullness prevents redundant projects.
+
+Problematizers should also test assumptions with practitioners. Field assumptions differ from seminar assumptions. Grounded problematization earns relevance.
+
 ## Key ideas
 - Gap spotting Sandberg Alvesson problematization assumptions literatures fields grounded unquestioned.
 - Six approaches voids paradoxes labels schools ideologies dichotomies root metaphors challenges.

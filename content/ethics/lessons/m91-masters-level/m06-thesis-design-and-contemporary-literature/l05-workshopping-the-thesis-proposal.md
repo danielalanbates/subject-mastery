@@ -26,6 +26,10 @@ Students should also recruit readers outside the specialty. Naive readers expose
 
 Students should also schedule workshop cycles into thesis timelines. End loaded critique arrives too late. Regular workshops pace writing. Rhythm sustains momentum.
 
+Students should also rotate facilitation among members regularly. Shared ownership sustains groups beyond founders. Rotation builds facilitation skills collectively.
+
+Writers should also end workshops with written next steps. Verbal intentions evaporate quickly. Action lists convert critique into progress.
+
 ## Key ideas
 - Descriptive prescriptive feedback observations reactions interpretations actionable specific suggestions.
 - Timed writes silent readings structured rounds author silence facilitator timekeeper scribe roles.

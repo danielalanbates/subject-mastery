@@ -26,6 +26,10 @@ Students should also include data and access plans concretely. Field sites, arch
 
 Students should also state limitations candidly in prospectuses. Acknowledged bounds build credibility. Perfect projects sound fictional. Honesty about scope strengthens approval.
 
+Students should also rehearse prospectus defenses with peers. Mock questions expose vague sections early. Rehearsal converts anxiety into preparation.
+
+Writers should also version prospectus drafts with dates. Committees should see the current text clearly. Version discipline prevents contradictory copies circulating.
+
 ## Key ideas
 - Prospectus abstract introduction questions thesis literature chapters methods workplan timelines.
 - Committee criteria significance originality feasibility clarity expertise sources access.

@@ -26,6 +26,10 @@ Students should also archive map versions with dates. Debate positions shift acr
 
 Students should also invite interlocutors to validate maps. Partisans correct misreadings of their views. External checks improve fairness. Validation strengthens positioning chapters.
 
+Students should also annotate maps with confidence levels. Settled points and live disputes need visual distinction. Uncertainty coding prevents false consensus.
+
+Mappers should also share maps with seminar peers. Criticism of cartography improves thesis positioning. Collaborative mapping builds field literacy.
+
 ## Key ideas
 - Dialectic thesis antithesis synthesis objection reply chains debate trees argument maps.
 - Kuhn paradigms revolutions Lakatos research programmes hard cores protective belts histories.

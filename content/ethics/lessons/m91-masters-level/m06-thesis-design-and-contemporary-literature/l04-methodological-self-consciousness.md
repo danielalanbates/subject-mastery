@@ -26,6 +26,10 @@ Students should also revisit positionality as projects evolve. Roles change with
 
 Students should also share methodological doubts with supervisors early. Hidden uncertainties become thesis crises. Early disclosure invites help. Supervision thrives on candor.
 
+Students should also invite external auditors for methods chapters. Fresh eyes catch blind spots insiders normalize. Audit invitations signal scholarly maturity.
+
+Writers should also state when methods changed mid project. Evolving designs are normal and defensible. Concealing pivots undermines credibility.
+
 ## Key ideas
 - Harding strong objectivity feminist standpoints reflexivity positionality insider outsider identities.
 - Bracketing epoché phenomenological assumption suspension presupposition management methods.

@@ -17,7 +17,7 @@ Students should also study electrification transitions reorganizing factories an
 Students should also examine renewable energy precedents through wind pumping, solar heating experiments, and hydroelectric booms during anticipatory history study. Early twentieth-century solar engineering promised desert power futures unrealized then. Students should historicize renewable hype cycles against infrastructure lock-ins fossil sustained. Energy transitions research benefits from failed alternatives recovery archival excavations. Present transitions learn from past promissory patterns instructively.
 
 Students should also reconstruct organizational energy budgets for factories comparing water, steam, and electricity adoption economics during business history exercises. Power costs per horsepower-hour influenced industry location decisions regionally measurably. Students should explain persistent water power use alongside steam availability without technological determinism. Multiple energy coexistence characterized transitions for decades historically. Energy pluralism persisted well beyond textbook succession narratives.
-
+ Historically for decades well beyond textbook succession narratives persisted multiple energy coexistence.
 
 ## Key ideas
 - Organic energy regimes constrained growth through land productivity ceilings on photosynthetic food and fuel supplies.

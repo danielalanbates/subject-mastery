@@ -50,6 +50,8 @@ Students should also present their feature logs in seminar rotation. Spoken defe
 
 Students should also archive feature analyses with dated revisions. Versioned analyses show evidence driven change clearly.
 
+Students should also grade each feature claim by corpus support. Graded claims prevent thin evidence from hardening.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

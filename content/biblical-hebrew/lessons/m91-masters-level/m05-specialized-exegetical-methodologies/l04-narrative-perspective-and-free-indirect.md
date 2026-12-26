@@ -50,6 +50,8 @@ Students should also present knowledge charts in seminar rotation. Spoken defens
 
 Students should also archive perspective analyses with dated revisions. Versioned analyses show evidence driven change clearly.
 
+Students should also grade each focalization claim by textual support. Graded claims prevent thin evidence from hardening.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

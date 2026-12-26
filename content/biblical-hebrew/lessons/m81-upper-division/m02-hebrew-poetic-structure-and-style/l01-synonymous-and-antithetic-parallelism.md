@@ -23,7 +23,7 @@ Parallelism studies modern meters students survey accentual counts Wilfred Watso
 Antithetic pairs Proverbs chapters students collect sequences wise foolish contrasts wisdom education. Proverb antithetical cola single sayings collections readers contrasts internalize. Students should table antithetic terms reversals evaluations. Parallelism advanced level is proverbial contrast pedagogy. Terms oppose. Characters judge lines.
 
 Synonymous expansions Psalm lines students trace ground purpose second cola additions. Synonymous lines not pure repetitions expansions nuances senses add. Students should argue second cola contributions passages always. Semantically advanced level is expansion careful analysis. Lines repeat-plus. Meanings grow second cola.
-
+ Second cola contributions argued explicitly separate careful parallelism analysis from label spotting exercises.
 
 ## Key ideas
 - Synonymous parallelism bicola second lines restate first synonyms repetitions intensifications senses.

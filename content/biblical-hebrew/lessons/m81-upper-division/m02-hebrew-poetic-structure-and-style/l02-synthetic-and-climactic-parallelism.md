@@ -23,7 +23,7 @@ Enjambment cola sentences students track syntax across lines verses. Clauses ove
 Climactic creation Genesis one sequences students map days repeated formulas staircases creations culminations. Formula phrases light firmament luminaries culminating humans seventh rest tops creation week. Students should trace climactic refrains Genesis structures. Synthetic climactic advanced level is creation staircase repetitions. Days climb creations. Sabbath tops week.
 
 Synthetic purpose result bicola students classify purpose result relations lines. Second cola purposes results first clauses completions relations. Students should label synthetic subtypes passages not catchall. Parallelism advanced level is bicola relational taxonomy precise. Purposes aim. Results follow clauses.
-
+ Relational subtypes named completions prevent synthetic labels becoming residual wastebaskets arguments hide.
 
 ## Key ideas
 - Synthetic parallelism second cola complete first incomplete sentences thoughts bicola syntaxes combine.

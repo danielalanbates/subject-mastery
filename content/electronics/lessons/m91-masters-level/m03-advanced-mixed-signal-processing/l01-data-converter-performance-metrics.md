@@ -36,6 +36,8 @@ Students should also present metrics briefings in seminar rotation. Spoken condi
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving procurement judgment.
 
+Students should also grade condition audit completeness in peer briefings. Graded completeness prevents datasheet cherry picking in procurement.
+
 ## Key ideas
 - Data converter metrics performance quantifying power speed resolution jointly distortion noise to signal ratio bits effective accuracy summarizing.
 - Quantization noise theory steps bit significant least limits noise signal theoretical establishing resolution wise values SNR ideal computing expectations metric grounding concretely.

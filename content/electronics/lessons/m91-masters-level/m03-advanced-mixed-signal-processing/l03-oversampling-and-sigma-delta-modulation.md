@@ -36,6 +36,8 @@ Students should also present modulator briefings in seminar rotation. Spoken spe
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
 
+Students should also grade stability margin reporting in peer designs. Graded reporting prevents modulator instability in precision deployments.
+
 ## Key ideas
 - Oversampling sigma delta modulation resolution for rate sample trading noise shaping bands signal out pushing quantization noise theory loop filter mastering before design audio converter shaping first.
 - Oversampling gain foundations bandwidth noise quantization spreading SNR band in improving predictably cases sample ratio oversampling benefits computing expectations enhancement resolution grounding computation.

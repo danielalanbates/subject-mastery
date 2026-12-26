@@ -36,6 +36,8 @@ Students should also present architecture briefings in seminar rotation. Spoken 
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
 
+Students should also grade tradeoff justification in peer selections. Graded justification prevents architecture fashion adoption here.
+
 ## Key ideas
 - Nyquist rate architectures converter bandwidth signal rates at sampling families pipelined approximation successive flash resolution speed power trading.
 - Flash parallel comparators counts single cycle bits resolving speed extremely hungry power architecture comparators scaling power estimating resolution wise limits application grounding flash estimation.

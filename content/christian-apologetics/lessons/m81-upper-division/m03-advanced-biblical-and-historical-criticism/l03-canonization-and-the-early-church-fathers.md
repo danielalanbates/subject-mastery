@@ -18,6 +18,9 @@ Shepherds Hermas texts canon boundaries students examine apostolic fathers writi
 Athanasius Festal Letter students read thirty nine books canon closed churches lists exactly. Easter festal letters canon lists fourth century Alexandria churches. Students should quote Athanasius canon recognition arguments book lists. Canonization advanced level is Athanasian canon testimony. Letters list books. Churches recognize thirty nine scriptures.
 
 
+Muratorian fragment readings students translate canon lists apostolic churches books received rejected heretical writings. Fragment dating second third centuries canon boundaries Shepherds absent. Students should reconstruct Muratorian list gaps entries. Canonization advanced level is Muratorian canon scholarship. Lists receive books. Heresies exclude writings.
+
+
 ## Key ideas
 - Canonization Muratorian Athanasius lists fathers testimonies Scripture collections churches recognize books history.
 - Old Testament tripartite Torah Prophets Writings Josephus twenty four Septuagint deuterocanonical disputes.

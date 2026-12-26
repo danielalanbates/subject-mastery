@@ -18,6 +18,9 @@ Marcion canon students reconstruct Luke gospel Paul letters editions apostolikon
 Secret Book James Apocryphon John students compare revealer speeches heavenly journeys savior descents knowledge. Apocryphon John protological fall Sophia creator ignorance texts. Students should summarize Gnostic cosmogonies savior descents systems. Gnostic challenge advanced level is revelatory Gnostic texts theologies. Secrets revealed heavenly. Saviours descend redeem sparks.
 
 
+Sophia fall narratives students trace aeon passions errors matter creations savior descents Gnostic myths. Sophia desire limits pleroma expulsion ignorance demiurge progenies. Students should map Valentinian cosmogony salvation sequences. Gnostic challenge advanced level is Sophia myth theologies. Fall creates matter. Saviours redeem sparks.
+
+
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.
 - Valentinian aeons Sophia pleroma salvation classes spiritual psychics hylics material escapes systems.

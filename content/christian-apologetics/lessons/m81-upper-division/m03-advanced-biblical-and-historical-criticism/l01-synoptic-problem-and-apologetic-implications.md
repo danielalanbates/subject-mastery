@@ -18,6 +18,11 @@ Editorial fatigue cases students examine Luke hastiness Matthew details omission
 Luke Acts authorial unity students examine prefaces Theophilus literary claims historical historiography conventions. Luke preface eyewitness traditions orderly accounts catechesis claims. Students should compare Luke Acts historiographical methods Josephus Thucydides ancient histories. Synoptic problem advanced level is Lukan historiography claims. Prefaces assert order. Eyewitnesses transmit traditions author.
 
 
+Q hypothesis evidences students assess sayings double tradition agreements Matthew Luke order words statistics. Q existence reconstructions International Q Project critical editions sayings source. Students should evaluate Q prayers orders agreements scholars support. Synoptic problem advanced level is Q source evidences reconstructions. Sayings align. Orders vary.
+
+Matthew Luke special materials students survey M L traditions sources independent materials infancy passion. Special Matthean Luke stories parables genealogies infancy Acts continuities. Students should inventory single traditions source hypotheses. Apologetic implications advanced level is special materials independence. Single traditions attest uniquely. Sources may oral written.
+
+
 ## Key ideas
 - Synoptic problem Matthew Mark Luke agreements triple double single traditions source relationships pose.
 - Two source Farrer Griesbach hypotheses order agreements editorial fatigue phenomena test sources models.

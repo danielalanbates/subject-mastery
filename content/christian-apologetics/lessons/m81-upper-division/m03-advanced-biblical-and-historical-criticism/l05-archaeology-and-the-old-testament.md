@@ -18,6 +18,9 @@ Iron Age houses households students survey domestic artifacts pillared houses co
 Bullae Jerusalem administrations students read seal impressions officials names titles Hezekiah king Judah gem seals. City David bullae archives burnt rooms Babylonian destruction layers. Students should date bullae scripts destruction contexts. Archaeology advanced level is Judahite administration sealings. Officials seal documents. Burns destroy archives.
 
 
+Samaria ostraca Israel administration students read receipts wine oil palace deliveries eighth century sherds. Samaria ostraca clan names deliveries dates deliveries northern kingdom bureaucracy. Archaeology Old Testament advanced level is northern administration writings. Sherds record wine. Bureaucracies function Israel.
+
+
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.
 - Tel Dan Stele House David Ketef Hinnom blessings Mesha Moab inscriptional corroborations supply.

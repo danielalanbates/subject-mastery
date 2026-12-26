@@ -18,6 +18,9 @@ Beloved disciple appendix students exegete John twenty one chapter twenty one ad
 Signs source Johannine students identify miracle signs narratives discourses theological interpretations editorial layers. Signs water wine healing multiplication walking sight raising miracles Fourth Gospel selections. Students should map signs numbers walking bread blindman Lazarus sequence. Johannine question advanced level is signs theology editorial. Signs reveal glory. Discourses interpret signs theologically.
 
 
+Johannine chronology passovers students count four Passovers Jesus ministry years dating crucifixion Nisan. Passover chronology Synoptic one meal discrepancies calendrical explanations. Students should argue Johannine chronology historical theological designs. Question historical reliability advanced level is Johannine calendrical narratives. Passovers four. Calendars diverge Synoptics.
+
+
 ## Key ideas
 - Johannine question Fourth Gospel authorship beloved disciple eyewitness apostle elder identities traditions debate.
 - Synoptic differences temple cleansing chronology passovers discourses signs sayings Fourth Gospel presents.

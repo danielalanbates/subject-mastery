@@ -16,6 +16,8 @@ Students should also study prevention through root causes quality safety product
 
 Students should also examine international arbitration enforcement next lesson following themes following sequence following alternative dispute resolution following. Students should assess procedural justice legitimacy voice neutrality respect trust outcomes systems. Dispute prevention feedback data complaints analyses improvements cultures. Graduate policy designers should use evaluation frameworks systems. Policy thus institutional dispute resolution designs students build.
 
+Students should also review system evaluations each year. Reviews compare settlement quality, timeliness, costs, and party trust across programs. Findings guide retraining, intake changes, and new prevention measures for recurring disputes.
+
 ## Key ideas
 - Ury Brett Goldberg interests rights power reconciliation diagnoses DSD three approaches dispute systems designs prevention.
 - Ombudspersons grievance systems hotlines appeals investigations confidentiality independence informality charters standards organizational.

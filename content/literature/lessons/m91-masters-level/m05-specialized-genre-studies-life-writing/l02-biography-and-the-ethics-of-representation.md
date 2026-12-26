@@ -24,7 +24,7 @@ Students should also examine science fiction cognitive estrangement next lesson 
 
 Students should also address posthumous reputation interests legally. Defamation law varies for dead subjects. Estate control shapes archives access. Law and ethics overlap imperfectly.
 
-Students should also include subjects self representations critically. Diaries and letters are performances too. Biographer voice should not erase subject voice. Polyphony improves biography.
+Students should also include subjects self representations critically. Diaries and letters are performances too. Biographer voice should not erase subject voice. Polyphony improves biography greatly.
 
 ## Key ideas
 - Hermione Lee biographical freedoms subjects selves archives interviews letters diaries evidence.

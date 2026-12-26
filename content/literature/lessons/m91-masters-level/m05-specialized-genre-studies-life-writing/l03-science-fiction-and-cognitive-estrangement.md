@@ -24,6 +24,10 @@ Students should also address Afrofuturism and Indigenous futurisms. Alternative 
 
 Students should also study hard SF and soft SF debates. Engineering rigor versus social extrapolation divides tastes. Both modes estrange cognitively variably. Genre labels remain arguments.
 
+Students should also map novum consequences chapter by chapter. Ripples should be traceable through societies depicted. Consequence chains test extrapolation rigor.
+
+Critics should also distinguish estrangement from mere novelty. Strange settings without cognitive work are decoration. Suvin demands validated alternatives. Cognition disciplines wonder.
+
 ## Key ideas
 - Suvin cognitive estrangement novum validation cognition science fiction poetics definition.
 - Pulp magazines fan letters fanzines media franchising genre history editors markets.

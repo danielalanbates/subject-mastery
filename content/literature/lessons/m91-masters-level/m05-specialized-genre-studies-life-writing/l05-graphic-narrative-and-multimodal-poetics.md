@@ -24,6 +24,10 @@ Students should also address lettering and color as narrative systems. Typograph
 
 Students should also study webcomics infinite canvas scrolling. Vertical scroll changes panel rhythm fundamentally. Platform affordances shape storytelling. Digital comics need new poetics.
 
+Students should also sketch panel thumbnails before drawing finals. Sequence experiments reveal pacing problems early. Storyboarding is narrative thinking visually.
+
+Artists should also vary panel sizes purposefully. Uniform grids flatten rhythm often. Size shifts emphasize beats and shocks. Layout is narration.
+
 ## Key ideas
 - Eisner sequential art panels tiers gutters McCloud closure Understanding Comics inference.
 - Groensteen arthrology spatio topical systems panel networks relations classifications.

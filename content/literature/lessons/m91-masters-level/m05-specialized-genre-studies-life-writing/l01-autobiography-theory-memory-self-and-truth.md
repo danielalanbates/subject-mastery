@@ -24,7 +24,7 @@ Students should also examine biography ethics representation next lesson followi
 
 Students should also consider fabricated memoirs and fraud debates. False autobiographies damage trust in testimony. Verification matters when stakes are public. Scandal cases teach pact fragility.
 
-Students should also study trauma testimony and witnessing ethics. Survivors narrate under conditions of harm. Listening norms differ from ordinary criticism. Careful reading is ethical practice.
+Students should also study trauma testimony and witnessing ethics. Survivors narrate under conditions of harm. Listening norms differ from ordinary criticism. Careful reading is ethical practice always.
 
 ## Key ideas
 - Olney metabiography Gusdorf conditions Couser vulnerable subjects Smith Watson relational selves.

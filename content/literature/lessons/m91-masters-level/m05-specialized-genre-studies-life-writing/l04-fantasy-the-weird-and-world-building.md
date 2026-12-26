@@ -24,7 +24,7 @@ Students should also examine graphic narrative multimodal poetics final lesson f
 
 Students should also address Tolkien appendices and franchise world building. Transmedia worlds exceed single texts now. Consistency becomes collaborative labor. Fans police canons actively.
 
-Students should also study wonder as aesthetic category seriously. Awe and terror organize fantasy affect. Eucatastrophe promises grace structurally. Emotional architecture matters.
+Students should also study wonder as aesthetic category seriously. Awe and terror organize fantasy affect. Eucatastrophe promises grace structurally. Emotional architecture matters greatly.
 
 ## Key ideas
 - Mendlesohn portal quest intrusion immersive rhetorics Todorov hesitation uncanny marvelous.

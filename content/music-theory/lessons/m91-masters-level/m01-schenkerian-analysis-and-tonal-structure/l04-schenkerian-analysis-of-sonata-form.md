@@ -34,7 +34,7 @@ Students should also diagram development cores with models labeled. Sequences be
 
 Students should also rehearse recapitulation returns at keyboard. Tonal arrival should be felt bodily.
 
-Students should also compare sonata graphs across composers. Classical spans reveal shared and divergent practices. Repertory comparison prevents single piece fetishism effectively.
+Students should also compare sonata graphs across composers. Classical spans reveal shared and divergent practices. Repertory comparison prevents single piece fetishism very effectively.
 
 ## Key ideas
 - Exposition primary secondary medial caesura essential expositional closure cadences.

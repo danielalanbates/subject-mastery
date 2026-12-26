@@ -36,7 +36,7 @@ Students should also sing orbifold paths before naming. Embodied routes precede 
 
 Students should also calculate tessellation crossings on paper. Manual boundary work builds geometric intuition.
 
-Students should also compare geometric distances across keys. Transposition invariance emerges from models
+Students should also compare geometric distances across keys. Transposition invariance emerges from models clearly.
 
 Students should also name configuration types before measuring. Taxonomy precedes metric calculation usefully.
 

@@ -12,7 +12,7 @@ ELAN annotation software Max Planck Institute tiers dependent independent time a
 
 Students should also train multiple annotators with shared examples. Calibration sessions reveal disagreements about boundaries and categories. Adjudication rules should be documented for future editors. Consistent annotation matters more than annotator speed.
 
-Researchers should also version corpora as corrections accumulate. Speakers may revise translations and spellings later. Change logs preserve provenance and prevent silent contradictions. Releases should identify obsolete files
+Researchers should also version corpora as corrections accumulate. Speakers may revise translations and spellings later. Change logs preserve provenance and prevent silent contradictions. Releases should identify obsolete files clearly.
 
 For practice, students should design corpora genres narratives conversations rituals songs procedures elicitations wordlists sentences recordings. They should transcribe orthographies practical phonemic phonetic IPA tones lengths nasalizations symbols diacritics conventions. They should then gloss Leipzig morpheme boundaries clitics abbreviations categories morphemic free translations. Discussion should address ELAN tiers time alignments media synchronizations exports EAF searchable databases. That exercise teaches building annotated corpora understudied languages analysis hands-on.
 

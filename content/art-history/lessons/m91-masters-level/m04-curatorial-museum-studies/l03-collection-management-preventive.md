@@ -28,7 +28,7 @@ Students should also digitize inventories for disaster recovery. Offsite copies 
 
 Students should also quarantine incoming objects initially. New acquisitions bring pests and pollutants regularly.
 
-Students should also log environment readings daily. Trends reveal building failures very early
+Students should also log environment readings daily. Trends reveal building failures very early indeed today.
 
 Students should also chart collection strengths geographically. Lending patterns follow curatorial networks visibly.
 

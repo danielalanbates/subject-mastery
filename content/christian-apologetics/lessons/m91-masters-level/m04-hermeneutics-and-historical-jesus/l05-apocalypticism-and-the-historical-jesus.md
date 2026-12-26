@@ -22,7 +22,7 @@ Students should also study Allison's millenarian Jesus arguments closely. Dale A
 
 Students should then write an apocalyptic Jesus evaluation essay. The essay must weigh imminence texts against wisdom materials balancedly. Students conclude by defending a moderated apocalyptic reading. Moderation argued beats frameworks asserted.
 
-Students should also examine kingdom parables under apocalyptic readings. Growth parables suggest delay and hiddenness themes. Students should interpret one parable both ways comparatively. Comparative reading exposes framework effects
+Students should also examine kingdom parables under apocalyptic readings. Growth parables suggest delay and hiddenness themes. Students should interpret one parable both ways comparatively. Comparative reading exposes framework effects clearly.
 
 Students should finally present an apocalyptic Jesus case defense in seminar. The presentation should integrate Schweitzer, Allison, and critics. Students conclude by ranking framework fits. Ranked fits are historical judgments proper.
 

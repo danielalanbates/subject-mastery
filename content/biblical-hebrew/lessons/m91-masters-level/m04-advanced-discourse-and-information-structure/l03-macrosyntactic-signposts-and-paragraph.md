@@ -38,7 +38,7 @@ Students should also study summary clauses that close legal sections. Summaries 
 
 Students should also study paragraphing in Judges episode transitions. Rescuers cycles segment the book macro syntactically.
 
-Students should also examine heading formulas in wisdom discourses. Headed collections segment instruction units
+Students should also examine heading formulas in wisdom discourses. Headed collections segment instruction units clearly.
 
 Students should also contrast episode boundaries in narrative with list boundaries in law. Narrative scenes and legal cases segment differently.
 

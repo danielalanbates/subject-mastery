@@ -28,7 +28,7 @@ Students should also document contemporary fabrication technologies. CNC milling
 
 Students should also record tool marks photographically detailed. Surface evidence supports workshop attributions strongly.
 
-Students should also weigh casts and cores analytically. Internal structures reveal casting methods very
+Students should also weigh casts and cores analytically. Internal structures reveal casting methods very clearly indeed.
 
 Students should also test patina samples chemically. Surface chemistry guides cleaning choices. Students should keep this checklist beside them when drafting seminar papers throughout the module.
 

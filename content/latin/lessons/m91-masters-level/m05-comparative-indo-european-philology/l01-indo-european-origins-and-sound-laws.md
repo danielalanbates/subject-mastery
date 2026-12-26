@@ -24,7 +24,7 @@ Students should also study Tocharian centum eastern surprises. Far east branch c
 
 Students should also connect sound laws computer phylogenetics. Algorithms build trees cognate sets automatically now. Computation assists reconstruction hypotheses. Methods evolve digitally philology.
 
-Students should also align cognate sets tables correspondence wise. Systematic layouts reveal sound law regularity
+Students should also align cognate sets tables correspondence wise. Systematic layouts reveal sound law regularity clearly.
 
 Students should also test reconstructions daughters languages against. Independent branches validate proto hypotheses comparatively.
 

@@ -14,7 +14,7 @@ Students should also audit museum collections and archives. Provenance research 
 
 Researchers should also negotiate research agreements before fieldwork. Consent, ownership, and publication terms need writing. Benefits should include training and local archives. Agreements protect trust after grants end.
 
-Universities should also credit community knowledge properly. Indigenous scholars and elders are intellectual partners. Authorship and compensation should reflect contributions. Citation practices must change
+Universities should also credit community knowledge properly. Indigenous scholars and elders are intellectual partners. Authorship and compensation should reflect contributions. Citation practices must change accordingly.
 
 For practice, students should trace Said Orientalisms colonial representations lootings classifications museums. They should apply Tuhiwai Smith decolonizings methodologies imperialisms knowledges agendas protocols. They should then enforce NAGPRA repatriations UNDRIP rights FPIC consents returns. Discussion should address community archaeologies collaborations excavations stewardships trainings leaderships. That exercise teaches post colonial indigenous archaeologies analysis hands-on.
 

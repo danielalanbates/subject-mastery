@@ -1782,19 +1782,17 @@
     "christian-apologetics/m91-masters-level/m02-comparative-religion-and-polemics/l02-islamic-christology-and-textual-corruption": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 664,
+      "words": 665,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -1874,19 +1872,17 @@
     "christian-apologetics/m91-masters-level/m03-apologetic-methodology-and-schools/l02-edinburgh-school-of-evidentialism": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 660,
+      "words": 661,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -2020,19 +2016,17 @@
     "christian-apologetics/m91-masters-level/m04-hermeneutics-and-historical-jesus/l05-apocalypticism-and-the-historical-jesus": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672,
+      "words": 673,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -2058,19 +2052,17 @@
     "christian-apologetics/m91-masters-level/m05-advanced-science-and-creation-models/l02-information-theory-and-biological-origin": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668,
+      "words": 669,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }

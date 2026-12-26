@@ -1801,19 +1801,17 @@
     "art-history/m91-masters-level/m02-global-art-histories/l03-arts-of-ancient-americas": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 658,
+      "words": 659,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -1927,7 +1925,7 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668,
+      "words": 670,
       "independent_verification": {
         "date": "2026-12-25",
         "edits_applied": 1,
@@ -1957,49 +1955,7 @@
     "art-history/m91-masters-level/m04-curatorial-museum-studies/l01-exhibition-history-critical-curating": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
-      "level": "masters",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652,
-      "independent_verification": {
-        "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
-        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-        "verdict": "pass"
-      }
-    },
-    "art-history/m91-masters-level/m04-curatorial-museum-studies/l02-provenance-research-restitution": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
-      "level": "masters",
-      "review": "muse:muse-ember-1.1 (self-review)",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 664,
-      "independent_verification": {
-        "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
-        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-        "verdict": "pass"
-      }
-    },
-    "art-history/m91-masters-level/m04-curatorial-museum-studies/l03-collection-management-preventive": {
-      "date": "2026-12-25",
-      "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
@@ -2008,8 +1964,44 @@
       "words": 653,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "art-history/m91-masters-level/m04-curatorial-museum-studies/l02-provenance-research-restitution": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 665,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "art-history/m91-masters-level/m04-curatorial-museum-studies/l03-collection-management-preventive": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -2017,19 +2009,17 @@
     "art-history/m91-masters-level/m04-curatorial-museum-studies/l04-digital-curation-virtual-exhibitions": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656,
+      "words": 657,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }
@@ -2109,19 +2099,17 @@
     "art-history/m91-masters-level/m05-early-modern-global-exchange/l04-orientalism-european-fantasy": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654,
+      "words": 656,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }

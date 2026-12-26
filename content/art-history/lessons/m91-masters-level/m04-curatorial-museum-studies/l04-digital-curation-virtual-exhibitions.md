@@ -28,7 +28,7 @@ Students should also plan platform exit strategies. Vendors fold and formats exp
 
 Students should also caption videos and transcribe audio fully. Accessibility is curatorial quality itself.
 
-Students should also test virtual tours screen reader wise. Assistive navigation defines inclusion quality
+Students should also test virtual tours screen reader wise. Assistive navigation defines inclusion quality clearly.
 
 Students should also mirror content across devices tested. Responsive layouts survive varied screens much better.
 

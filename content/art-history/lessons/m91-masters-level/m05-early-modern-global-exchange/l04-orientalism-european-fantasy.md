@@ -24,7 +24,7 @@ Students should also study photography studios in Cairo. Local portraitists serv
 
 Students should also address museum labels for Orientalist paintings. Wall texts should contextualize fantasies responsibly. Rehanging debates continue institutionally. Critical framing educates publics.
 
-Students should also examine Orientalist paintings provenance histories. Dealer records reveal market construction of fantasy tastes. Reception histories expose collecting ideologies
+Students should also examine Orientalist paintings provenance histories. Dealer records reveal market construction of fantasy tastes. Reception histories expose collecting ideologies clearly.
 
 Students should also collect tourist ephemera and postcards systematically. Popular imagery disseminated Orientalist tropes mass scale. Ephemera archives reception beyond painting.
 
@@ -34,7 +34,7 @@ Students should also trace harem imagery into advertising presently. Commercial 
 
 Students should also review museum shop merchandise critically. Souvenirs recycle fantasies commercially daily.
 
-Students should also annotate fantasy motifs with source citations. Tracing tropes exposes transmission routes
+Students should also annotate fantasy motifs with source citations. Tracing tropes exposes transmission routes clearly.
 
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.

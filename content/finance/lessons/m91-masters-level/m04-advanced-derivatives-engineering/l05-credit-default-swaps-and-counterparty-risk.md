@@ -12,7 +12,7 @@ Counterparty risk CVA adjustments collateral agreements margin calls CSA credit 
 
 Students should also distinguish protection from insurance legally. CDS contracts follow ISDA definitions, not insurance law. Credit events include restructuring and failure to pay. Auction settlement determines recoveries.
 
-Risk managers should also monitor wrong way exposures continuously. Protection sellers correlated with reference entities fail jointly. Sovereign bank loops amplify losses. Collateral thresholds should tighten
+Risk managers should also monitor wrong way exposures continuously. Protection sellers correlated with reference entities fail jointly. Sovereign bank loops amplify losses. Collateral thresholds should tighten accordingly.
 
 Traders should also hedge basis between CDS and bonds. Cash bond spreads diverge during stress. Funding and liquidity drive basis trades. Hedge reports should separate credit and liquidity factors.
 

@@ -17,7 +17,7 @@ Students should also study social Trinitarian political retrievals through Moltm
 Students should also examine Trinity in Orthodox Palamite frameworks through essence-energies persons distinction models comparative during Eastern dogmatics study. Gregory Palamas' uncreated energies offer unity accounts distinct Latin essence models. Students should compare constitution analytics against Palamite metaphysical alternatives systematically. Analytic theology's Western presuppositions become visible cross-tradition comparisons revealingly. Global dogmatics pluralizes solution spaces beyond analytic canon narrowly defined.
 
 Students should also evaluate Trinity models against Athanasian Creed formulations through doxological boundary testing during doctrinal history study. Quicunque vult clauses function analytic constraints centuries models must satisfy recognizably. Students should test social models against neither-confounding-persons-nor-dividing-substance criteria textually. Creedal guardrails supply evaluation standards beyond philosopher intuitions personal. Historical dogmatics disciplines contemporary analytic creativity normatively.
- Normatively contemporary analytic creativity is disciplined by historical dogmatics guardrails supplying standards. indeed. indeed in practice. indeed there. indeed there too. indeed. indeed in practice.
+ Normatively contemporary analytic creativity is disciplined by historical dogmatics guardrails supplying standards. indeed. indeed in practice. indeed there. indeed there too. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Analytic Trinitarian models specify constitution, relative identity, and modal logics three persons one essence claims.

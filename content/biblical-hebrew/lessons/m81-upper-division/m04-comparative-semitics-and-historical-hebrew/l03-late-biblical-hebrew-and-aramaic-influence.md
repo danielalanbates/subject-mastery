@@ -22,7 +22,7 @@ Aramaic Daniel Hebrew chapters students distinguish Aramaic sections Hebrew fram
 
 Late syntax nominal sentences students measure frequencies Chronicles Ezra prose shifts. Participle nominal clauses relative asher expansions stats late books. Students should quantify syntax features books dating arguments. Late Biblical Hebrew advanced level is syntactic diachrony statistics. Nominal sentences increase. Participles expand late prose.
 
-Aramaic loanwords Hebrew late books students catalogue offices edicts treasuries satraps? Persian officials Aramaic terms. Students should trace administrative Aramaisms post exilic books. Aramaic influence advanced level is imperial administrative vocabulary borrowings. Satraps govern Aramaically. Treasuries register empire.
+Aramaic loanwords in late Hebrew books: students catalogue offices, edicts, treasuries, and satraps—Persian officials' Aramaic terms. Students should trace administrative Aramaisms post exilic books. Aramaic influence advanced level is imperial administrative vocabulary borrowings. Satraps govern Aramaically. Treasuries register empire.
 
 
 Persian period Yehud province students context late books governors Zerubbabel Nehemiah administrations. Yehud coins seals Aramaic Hebrew bilingual province documents. Students should correlate late Hebrew books provincial histories. Late Biblical Hebrew advanced level is Yehud province linguistics. Governors seal Yehud. Books late date.

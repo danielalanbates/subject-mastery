@@ -12,7 +12,7 @@ For practice outline Daniel Zechariah vision interpretation sequences symbols ti
 
 Daniel court tales students distinguish tales chapters visions genres bilingual structures. Court tales wise youth diet lions furnace writing hand Bel feasts narratives. Students should contrast tales visions syntaxes functions books. Apocalyptic Hebrew advanced level is Daniel genre bilingualism. Tales exalt God kings. Visions timetable kingdoms.
 
-Zechariah oracles burdens students parse word burdenmassa burdens prophecies nations sword blessings. Burden oracles Burden literal loads prophetic messages. Students should map Zechariah second part oracles burdens blessings temple. Hebrew apocalyptic advanced level is Zechariah burden oracles. Burdens load nations. Blessings restore temple.
+Zechariah's oracles and burdens: students parse the word burden (massa), burdens of prophetic messages on nations. Burden oracles are literal loads of prophetic messages. Students should map Zechariah second part oracles burdens blessings temple. Hebrew apocalyptic advanced level is Zechariah burden oracles. Burdens load nations. Blessings restore temple.
 
 
 Daniel seventy weeks chronology students calculate apocalyptic timetables years decrees anointings desecrations. Seventy weeks years reinterpretations Jeremiah seventy years prophecies exile returns. Students should diagram Daniel timetable proposals historical identifications. Apocalyptic Hebrew advanced level is chronology symbolic calculations debates. Weeks year-symbolize. Decrees anchor dates disputedly.

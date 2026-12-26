@@ -15,7 +15,7 @@ Acrostic poetry cultures ancient Near East students compare Ugaritic alphabetic 
 Psalm one hundred nineteen Torah synonyms students list terms law word statutes testimonies precepts commands judgments ordinances ways paths. Synonym stanzas variations meditations Torah theologies letters. Students should map synonym distributions stanzas themes. Acrostics advanced level is Torah meditation alphabetic architecture. Words vary. Letters order meditations.
 
 
-Lamentations chapter three acrostic lines students map triplets letters 22? Twenty two lines each letter tripled intensities grief hope middle. Chapter three central hope acrostic lines memory affliction wormwood hope returns verses twenty one onward. Students should chart chapter three structures theologies griefs. Acrostics advanced level is triple alphabetic lament hope. Letters triple griefs. Hope interrupts alphabets middle.
+In Lamentations chapter three, students map triplets: twenty-two lines, each letter tripled, intensifying grief with hope in the middle. Chapter three central hope acrostic lines memory affliction wormwood hope returns verses twenty one onward. Students should chart chapter three structures theologies griefs. Acrostics advanced level is triple alphabetic lament hope. Letters triple griefs. Hope interrupts alphabets middle.
 
 Ugaritic alphabetic cuneiform abecedaries students glimpse scribal alphabet exercises orders ancient cultures. Alphabet lists pedagogies scribal schools tablets orders mnemonics. Students should contextualize Hebrew acrostics scribal alphabet traditions. Formal constraints advanced level is ancient alphabet scribal cultures. Lists teach letters. Poems weaponize orders.
 

@@ -20,7 +20,7 @@ Job poetic accents students parse dialogue speeches chanting systems verse bound
 Accent learning students practice chanting verses teachers recordings communities synagogues. Taamim learned melodies rules children Torah chanting bar mitzvah trainings. Students should train accents oral traditions recordings. Accents advanced level is embodied cantillation pedagogy. Voices learn marks. Melodies memorize syntax.
 
 
-Accent Accent spacing rules conjunctive chains words groups students parse. Mercha groups words phrases spaces accents visual clues. Students should trace conjunctive groupings words verses. Cantillation marks advanced level is accent spacing syntax. Groups cluster visually. Pauses break lines.
+Accent spacing rules for conjunctive chains of words and groups students parse. Mercha groups words phrases spaces accents visual clues. Students should trace conjunctive groupings words verses. Cantillation marks advanced level is accent spacing syntax. Groups cluster visually. Pauses break lines.
 
 Silluq etnachta verse halves students diagram mid verse major pauses second halves. Hebrew verse colon halves accents mirror syntax thought units. Students should map etnachta silluq domains verses. Accents advanced level is verse colon punctuation. Mid pauses half verses. Ends seal wholes.
  Spacing groupings accents give visual syntax students silent reading often overlook entirely.

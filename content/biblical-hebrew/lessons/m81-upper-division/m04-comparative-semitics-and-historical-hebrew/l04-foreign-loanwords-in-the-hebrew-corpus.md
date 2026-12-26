@@ -1,6 +1,6 @@
 # Foreign Loanwords in the Hebrew Corpus
 
-Foreign loanwords Hebrew corpus Egyptian Akkadian Persian Greek Aramaic borrowings trade diplomacy warfare culture contacts vocabularies. Egyptian loans yam sea is an Egyptian borrowing. Papyrus reeds linen chariots pharaoh terms are Nile contacts vocabulary. Akkadian loans diplomacy administration kudurru boundary stones treaty vocabularies Mesopotamian scribal cultures. Students must learn loanword etymologies dating texts cultural histories contact linguistics. Loanwords advanced level is Hebrew vocabulary external histories. Words travel. Cultures borrow.
+Foreign loanwords Hebrew corpus Egyptian Akkadian Persian Greek Aramaic borrowings trade diplomacy warfare culture contacts vocabularies. Egyptian loans include papyrus, reeds, linen, and chariot terms, vocabulary from Nile contacts. Akkadian loans diplomacy administration kudurru boundary stones treaty vocabularies Mesopotamian scribal cultures. Students must learn loanword etymologies dating texts cultural histories contact linguistics. Loanwords advanced level is Hebrew vocabulary external histories. Words travel. Cultures borrow.
 
 Egyptian loanwords students identify biblical vocabularies. Papyrus reeds marshes, linen byssus garments, merkavah chariot military technologies, yeqeb winepress viticulture terms. Students should trace etymologies Egyptian phonology adaptations Hebrew spellings dates. Loanwords Hebrew corpus advanced level is Egyptian contact lexicon history. Pharaohs lend words. Nile goods travel vocabularies.
 
@@ -25,7 +25,7 @@ Egyptian etymologies debated words students assess evidence phonologies contexts
 Cultural borrowings objects practices students trace vessels garments foods technologies names travel things. Material culture words archaeology artifacts contexts. Students should correlate loanwords artifact histories trade routes. Foreign loanwords advanced level is material culture philology. Objects travel. Words follow goods.
 
 
-False etymologies folk loanwords students guard homophones chance resemblances languages. Yam sea loan claims native derivations counterarguments evaluations. Students should demand donor attestations phonological correspondences semantic plausibilities. Corpus advanced level is etymology evidence standards. Resemblances deceive. correspondences convince.
+False etymologies folk loanwords students guard homophones chance resemblances languages. Yam sea loan claims native derivations counterarguments evaluations. Students should demand donor attestations phonological correspondences semantic plausibilities. Corpus advanced level is etymology evidence standards. Resemblances deceive. Correspondences convince.
  Donor attestations demanded loanword claims separate scholarship from resemblance hunting exercises. Resemblance hunting entertains students scholarship standards actually require correspondences prove.
 
 Loanword databases etymological dictionaries students consult HALOT BDB entries donor languages. Lexicon loanword notes etymologies debates references students verify. Corpus advanced level is etymological reference scholarship. Dictionaries argue. Entries cite evidence.

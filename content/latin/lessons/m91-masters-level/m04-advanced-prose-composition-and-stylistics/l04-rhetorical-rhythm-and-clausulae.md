@@ -28,6 +28,8 @@ Students should also compose clausulae endings exercises timed practice. Cadence
 
 Students should also mark medieval cursus letters chancery examples. Formulaic endings institutionalize rhythmic authority bureaucratically.
 
+Students should also vary clausulae types speeches compositions practice. Repetition fatigue listeners cadence identical audiences.
+
 ## Key ideas
 - Clausulae rhythmic period endings cadences cretic trochee patterns Cicero prose.
 - Cursus planus tardus velox medieval Latin rhythmic prose chancery standards.

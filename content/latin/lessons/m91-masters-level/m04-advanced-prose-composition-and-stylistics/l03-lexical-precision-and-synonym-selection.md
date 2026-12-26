@@ -28,6 +28,8 @@ Students should also build personal synonym notebooks discrimination wise. Lexic
 
 Students should also test verba propria substitutions corpus examples. Collocation evidence discriminates near synonyms usage.
 
+Students should also profile Cicero Vergil lexical preferences individually. Authorial habits guide imitation diction choices.
+
 ## Key ideas
 - Verba propria proper words lexical precision distinctions nuances registers synonyms.
 - Thesaurus Linguae Latinae TLL entries usages attestations dictionary historical lexicography.

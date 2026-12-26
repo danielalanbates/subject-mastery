@@ -28,6 +28,8 @@ Students should also coin terms technology concepts modern daily. Neologism work
 
 Students should also argue coinage choices seminars living Latin. Peer ratification legitimizes neologisms emerging usage.
 
+Students should also publish coinages living Latin journals communities. Usage circulation ratifies vocabulary emerging.
+
 ## Key ideas
 - Neologisms coinages circumlocutions periphrases modern concepts Latin translation strategies.
 - Vatican Lexicon Recentis Latinitatis recent words lists vocabularies authorities coinages.

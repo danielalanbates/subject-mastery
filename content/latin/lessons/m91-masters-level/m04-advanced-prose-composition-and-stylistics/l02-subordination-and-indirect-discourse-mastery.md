@@ -28,6 +28,8 @@ Students should also convert Cicero speeches indirect discourse drills. Reportin
 
 Students should also transform Tacitus obliqua passages direct speech exercises. Brevity conversions expose elliptical subordination Tacitean.
 
+Students should also practice consecutive final clause distinctions drills. Ut quin variations subjunctive nuance logic Latin.
+
 ## Key ideas
 - Hypotaxis subordination clause dependencies complex sentence architectures nesting depths.
 - Accusativus cum infinitivo indirect statements oratio obliqua reported discourse conversion.

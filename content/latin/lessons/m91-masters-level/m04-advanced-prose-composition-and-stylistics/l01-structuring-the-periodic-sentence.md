@@ -28,6 +28,8 @@ Students should also compose periodic sentences topics modern daily. Application
 
 Students should also diagram Philippics periods invective structures. Aggressive balances reveal periodic weaponization oratory.
 
+Students should also imitate Cicero periods Philippics invective wise. Aggressive periodic balances weaponize contempt elegantly.
+
 ## Key ideas
 - Periodic sentence periods cola commata members suspensions resolutions architectures.
 - Cicero balanced symmetries cadential endings Philippics invective periodic weaponry.

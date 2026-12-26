@@ -22,6 +22,10 @@ Students should also study validations through datas interviews observations exp
 
 Students should also examine cross functional strategy formulation next lesson following themes following sequence following integrated strategic capstone following. Students should assess convergences conflicts evidences tables. Focus choices attentions leaderships. Graduate strategy leaders should master diagnosis framing. Diagnosis thus situation definitions worthy problems students clarify.
 
+Students should also separate diagnosis from solution advocacy. Teams attached to pet answers frame evidence selectively. Neutral diagnosis phases protect later choices.
+
+Facilitators should also record dissenting diagnoses. Minority views often contain early warnings. Decision logs should preserve them for review.
+
 ## Key ideas
 - Internal resources capabilities external industries markets SWOT strengths weaknesses opportunities threats diagnosis.
 - McKinsey seven S strategy structure systems shared values style staff skills hard soft alignments.

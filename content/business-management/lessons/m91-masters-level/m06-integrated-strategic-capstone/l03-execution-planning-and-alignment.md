@@ -22,6 +22,10 @@ Students should also study Hoshin through catchballs breakthroughs dailies X mat
 
 Students should also examine performance monitoring adaptive control next lesson following themes following sequence following integrated strategic capstone following. Students should assess promises parallels dependencies paths criticals. Slippages reallocations blames cultures. Graduate execution leaders should master planning alignment. Alignment thus strategies initiatives owners students connect.
 
+Students should also protect slack for emergent work. Fully loaded plans collapse at first surprise. Reserves keep execution humane and realistic.
+
+Owners should also publish dependency risks early. Hidden blockers surface too late in reviews. Transparency lets leaders reallocate help quickly.
+
 ## Key ideas
 - Roadmaps initiatives phases milestones deliverables dependencies owners RACI allocations budgets capacities.
 - Kaplan Norton strategy maps hypotheses cause effects balanced scorecards perspectives linkages targets.

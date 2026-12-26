@@ -22,6 +22,10 @@ Students should also study transfers through applications experiments concepts c
 
 Students should also examine closing business management masters level following themes following sequence following integrated strategic capstone following. Students should assess journals longitudinal revisits meanings growths. Experiences theories practices integration. Graduate capstone leaders should master synthesis impact. Impact thus learned reflections embodied leadership students live.
 
+Students should also translate syntheses into next role commitments. Reflections without commitments fade quickly. Concrete experiments should follow each capstone insight.
+
+Mentors should also challenge flattering identity narratives. Supportive honesty accelerates growth more than praise. Feedback loops should continue after formal programs end.
+
 ## Key ideas
 - Kolb concrete experience reflective observation abstract conceptualization active experimentation learning cycle styles.
 - Schön reflection in action on action tacit knowing framing reflective practitioner practice.

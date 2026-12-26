@@ -22,6 +22,10 @@ Students should also study adaptations through pivots reallocations experiments 
 
 Students should also examine synthesizing learning leadership impact final lesson following themes following sequence following integrated strategic capstone following. Students should assess gamings measures narrow distortions audits. Owners actions follow ups verifications. Graduate adaptive controllers should master performance steering. Control thus feedback learning strategies students adjust.
 
+Students should also review whether metrics still match strategy. Old indicators can anchor obsolete behavior. Periodic metric reviews keep control systems honest.
+
+Teams should also document lessons from variance investigations. Repeating the same correction wastes learning. Action logs should become organizational memory.
+
 ## Key ideas
 - KPI dashboards scorecards targets thresholds variances actuals budgets forecasts monitoring systems.
 - Variance investigations causes actions corrections escalations flexibilities controller analyses.

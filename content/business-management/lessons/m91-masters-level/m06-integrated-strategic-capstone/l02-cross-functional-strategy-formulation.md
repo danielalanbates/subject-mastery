@@ -22,6 +22,10 @@ Students should also study integrations through shared metrics reviews joints te
 
 Students should also examine execution planning alignment next lesson following themes following sequence following integrated strategic capstone following. Students should assess local incentives conflicts plans enterprises. Aspirations assets slogans gaps capabilities. Graduate strategy formulators should master cross functions. Formulation thus coherent choices enterprise leaders students design.
 
+Students should also scenario test formulated strategies. Plans that only work in favorable futures are fragile. Robust choices survive several plausible worlds.
+
+Teams should also assign integration owners explicitly. Cross functional work without owners drifts. Named integrators resolve conflicts daily.
+
 ## Key ideas
 - Corporate scope portfolios diversification vertical integration parenting advantages headquarters value creation.
 - Porter cost leadership differentiation focus five forces industry positioning value propositions segments.

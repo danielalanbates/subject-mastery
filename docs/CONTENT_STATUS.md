@@ -104,7 +104,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Medicine Basics | Upper Division | 30/30 | planned |
 | Medicine Basics | Master's Level | 30/30 | planned |
 | Nutrition | Upper Division | 30/30 | planned |
-| Nutrition | Master's Level | 0/30 | planned |
+| Nutrition | Master's Level | 30/30 | planned |
 | Public Health | Upper Division | 30/30 | planned |
 | Public Health | Master's Level | 0/30 | planned |
 | Sociology | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1950/2640 | |
+| **All** | | 1980/2640 | |
 
 Per module:
 

@@ -17,7 +17,7 @@ Students should also study divergence within Europe itself explaining northweste
 Students should also examine divergence reversals through twentieth-century Asian growth resuming convergence dynamics during modern economic history study. Japan, Korea, and China closing gaps challenge permanent divergence implications historically. Students should analyze convergence mechanisms including technology absorption and state coordination capabilities. Two-century divergence appears as episode within longer global inequality fluctuations perhaps. Great convergence literatures recast nineteenth-century patterns as contingent interruptions.
 
 Students should also study biological living standards through stature data complementing wage series during divergence exercises. Heights reflect net nutrition and disease burdens across populations comprehensively. Students should compare stature trends against real wage movements for welfare triangulation. Divergent signals between wages and heights complicate simple divergence narratives usefully. Anthropometric history adds bodily evidence to income reconstructions.
- Income reconstructions are complemented by bodily evidence added through anthropometric history methods.
+ Income reconstructions are complemented by bodily evidence added through anthropometric history methods. indeed.
 
 ## Key ideas
 - Pomeranz ecological contingency emphasized coal and New World ghost acres relieving European land constraints.

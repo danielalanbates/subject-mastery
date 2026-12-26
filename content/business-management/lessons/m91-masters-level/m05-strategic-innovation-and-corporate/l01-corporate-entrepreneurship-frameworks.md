@@ -24,7 +24,7 @@ Students should also examine intrapreneurship internal venturing next lesson fol
 
 Students should also compare internal ventures with acquisitions. Building preserves learning, while buying purchases speed. Portfolio choices should weigh capability gaps honestly.
 
-Boards should also review venture mortality causes. Repeated kills from politics reveal governance flaws. Learning reviews should improve selection, not merely blame teams.
+Boards should also review venture mortality causes. Repeated kills from politics reveal governance flaws. Learning reviews should improve selection, not merely blame venture teams.
 
 ## Key ideas
 - New business creation product process renewal corporate venturing intrapreneurship entrepreneurship activities forms.

@@ -26,6 +26,8 @@ Students should also rotate leaders between explore and exploit units. Rotation 
 
 Senior teams should also resolve resource conflicts visibly. Hidden compromises breed resentment. Transparent choices reinforce common fate.
 
+Students should also audit how tensions are discussed. Teams that name paradoxes explicitly manage them better.
+
 ## Key ideas
 - March exploration exploitation experimentation refinement variance certainty learning traps balances.
 - O Reilly Tushman structural ambidexterity separate targeted units senior team integration common fate.

@@ -28,6 +28,8 @@ Scales should also standardize only after learning stabilizes. Premature process
 
 Teams should also monitor unit economics by segment. Aggregate growth can hide losing beachheads. Segment margins guide expansion choices.
 
+Students should also plan support capacity before launch. Early adopters need responsive help and documentation.
+
 ## Key ideas
 - Rogers relative advantage compatibility complexity trialability observability diffusion attributes adopters.
 - Innovators early adopters majorities laggards Moore chasm whole product beachhead segments.

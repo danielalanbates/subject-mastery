@@ -26,6 +26,8 @@ Students should also measure partner contribution over time. Ecosystems decay wh
 
 Platforms should also document APIs and standards clearly. Complementors invest more when interfaces are stable. Versioning policies protect partner planning.
 
+Students should also review ecosystem health quarterly. Partner churn and API usage reveal stress early.
+
 ## Key ideas
 - Chesbrough open innovation inbound outbound licenses acquisitions collaborations spin offs knowledge flows.
 - Ecosystems actors universities governments startups investors intermediaries networks clusters hubs orchestrations.

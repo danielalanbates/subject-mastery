@@ -30,6 +30,8 @@ Students should also workshop thesis statements peer readers diverse. Fresh eyes
 
 Students should also read thesis statements aloud rhythm wise. Awkward cadence signals tangled claims clearly. Ear checks improve formulations precision.
 
+Students should also compress thesis statements one sentence drills. Brevity exposes vagueness mercilessly candidates.
+
 ## Key ideas
 - Thesis statements arguable contestable claims precision scope formulations assertions.
 - Topic to question to thesis conversions claims arguments topics statements.

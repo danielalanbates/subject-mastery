@@ -30,6 +30,8 @@ Students should also test chapter titles claim clarity signaling. Vague titles h
 
 Students should also draft chapter conclusions provisional summaries early. Endings written clarifies beginnings chapters. Provisional closes reveal missing links.
 
+Students should also workshop outlines mock readers through. Sequence feedback reveals confusion architecture.
+
 ## Key ideas
 - Chapter functions sequences dependencies burdens standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

@@ -30,6 +30,8 @@ Students should also archive defense feedback letters filed. Examiner comments g
 
 Students should also calendar revision deadlines defense day immediately. Momentum decays quickly without schedules. Prompt follow through completes approvals.
 
+Students should also rehearse closing gratitude committees warmly. Collegial endings matter professional memories.
+
 ## Key ideas
 - Prospectus defense timed pitches presentation structures contributions feasibility summaries.
 - Question handling clarifications challenges graceful concessions firm defenses performances.

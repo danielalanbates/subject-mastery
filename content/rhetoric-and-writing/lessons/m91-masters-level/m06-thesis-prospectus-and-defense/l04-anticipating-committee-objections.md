@@ -30,6 +30,8 @@ Students should also prepare one page evidence exhibits committees. Concise hand
 
 Students should also anticipate methods objections literature specific wise. Committee probes vary subfields disciplines. Tailored preparation addresses likely critiques.
 
+Students should also log anticipated questions categories tally wise. Patterns focus rehearsal efforts candidates.
+
 ## Key ideas
 - Committee objection types methods literatures feasibility scope significance probes questions.
 - Anticipated clarifications challenges methodological probes responses concessions defenses evidences.

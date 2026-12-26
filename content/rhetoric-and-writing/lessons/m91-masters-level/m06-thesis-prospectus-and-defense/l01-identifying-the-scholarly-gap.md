@@ -30,6 +30,8 @@ Students should also record dead ends scopings failed honestly. Logs prevent rep
 
 Students should also date gap map versions explicitly iterations. Intellectual movement visible becomes over time. Versioning shows methodological maturity scholars.
 
+Students should also recruit committee expertise matching problems early. Advisors shape viable scopes projects.
+
 ## Key ideas
 - Literature reviews syntheses fields debates schools gaps niches territories conversations.
 - Swales create niche establish occupy moves research article introductions territory.

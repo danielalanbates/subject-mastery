@@ -1,0 +1,27 @@
+# X-ray Crystallography and Molecular Structure
+
+X-ray crystallography determines macromolecular structures from diffraction of X-rays by periodic crystal lattices. Crystallizing purified proteins into ordered arrays enables coherent scattering amplifying weak signals. Bragg diffraction relates scattering angles to lattice spacings through path differences across planes. Electron density maps reconstructed by Fourier synthesis reveal atomic positions after phase determination. Resolution limits detail from whole-fold tracing at low resolution to individual atom placement at high resolution. Students should connect resolution statistics to model reliability when interpreting structural claims.
+
+Crystallization screening searches precipitant, pH, and temperature space for nucleation conditions. Vapor diffusion methods equilibrate drops against reservoirs concentrating protein gradually. Microseeding and additives rescue difficult targets through controlled nucleation. Membrane proteins require detergents, lipids, or nanodiscs preserving folded states outside bilayer. Crystal contacts stabilize conformations potentially distorting flexible regions artifactually. Students should examine crystal packing environments before generalizing conformations to solution behavior.
+
+Phase problems arise because detectors record intensities losing phase information needed for inversion. Multiple isomorphous replacement introduces heavy atom derivatives differing phases measurably. Anomalous dispersion exploits wavelength-dependent scattering near absorption edges for single-wavelength phasing. Molecular replacement borrows phases from homologous structures when available. Direct methods succeed for small molecules with atomic resolution data. Students should recognize phasing method determines initial map bias risks in refinement.
+
+Model building and refinement fit atomic models against diffraction data iteratively. R factors and free R factors monitor overfitting against withheld reflections. B factors describe atomic displacement combining thermal motion and static disorder. Occupancy refinement handles partial ligand binding and alternate conformations carefully. Ramachandran validation checks backbone geometry against allowed torsion regions. Students should validate models against geometry distributions independent of fit statistics.
+
+Applications transformed drug discovery through structure-guided inhibitor design targeting defined pockets. Fragment screening by crystallography identifies weak binders growing into leads efficiently. Time-resolved crystallography captures transient intermediates at synchrotrons and free-electron lasers. Serial femtosecond crystallography circumvents radiation damage for fragile crystals. Students should match crystallographic method to dynamic questions appropriately. Static averages always obscure conformational ensembles worth resolving separately.
+
+For practice, students should interpret a deposited structure examining resolution, R factors, and validation reports. They should locate active site residues and crystal contacts influencing observed conformation. They should then predict mutation effects on binding pocket geometry qualitatively. Discussion should address radiation damage and cryo-cooling artifacts in their example. That exercise teaches critical structure reading beyond coordinate downloads.
+
+Students should also study room-temperature crystallography preserving physiological dynamics versus cryo-cooled artifacts during advanced reading. Cryo-cooling traps conformations altering side-chain rotamer distributions measurably. Serial crystallography at ambient temperatures captures functional states more faithfully. Radiation damage accumulates faster without cryoprotection requiring dose management. Students should interpret temperature-dependent structural claims with methods awareness. Conditions shape observed ensembles in every technique.
+
+Students should also examine in-cell crystallography emerging through intracellular crystal formation in insect cells. Viral polyhedrin systems crystallize proteins inside living cells achieving native crowding contexts. Diffraction from intracellular microcrystals now yields structures at serial facilities. Delivery and disorder challenges limit generality currently. Students should track in-cell methods as frontier extensions of classical crystallography.
+
+Students should also validate ligand poses against omit maps before claiming binding modes in drug discovery exercises. Omit-map calculations remove ligand atoms from phasing preventing model bias toward assumed poses. Difference density peaks guide placement of water molecules and alternate conformations credibly. Students should report ligand occupancy and B factors alongside poses routinely. Pose errors propagate directly into structure-activity relationship errors downstream.
+
+
+## Key ideas
+- Crystallography reconstructs electron density from lattice diffraction after solving phases lost in intensity-only measurements.
+- Screening, seeding, and membrane protein stabilization determine crystallizability before diffraction quality emerges.
+- Isomorphous replacement, anomalous dispersion, and molecular replacement solve phase problems with distinct bias risks.
+- Refinement against R factors and geometry validation guards models against overfitting diffraction data.
+- Drug design, time-resolved, and serial methods extend static structures toward dynamics and fragile targets.

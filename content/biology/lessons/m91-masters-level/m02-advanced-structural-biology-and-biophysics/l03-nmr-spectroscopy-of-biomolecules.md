@@ -1,0 +1,27 @@
+# NMR Spectroscopy of Biomolecules
+
+Nuclear magnetic resonance spectroscopy determines protein structures and dynamics in solution through nuclear spin interactions. Chemical shifts report local electronic environments encoding secondary structure propensities. Scalar couplings through bonds reveal connectivities assigning resonances to residues. Nuclear Overhauser effects through space identify proximities under five angstroms constraining folds. Relaxation measurements characterize picosecond to millisecond motions invisible to static methods. Students should connect spectrum features to structural restraints systematically.
+
+Isotope labeling with nitrogen-15 and carbon-13 enables multidimensional experiments resolving crowded spectra. Triple-resonance experiments walk backbone connectivities residue by residue for structure calculation. TROSY methods preserve signals for large proteins mitigating relaxation losses. Methyl labeling strategies probe high-molecular-weight complexes through sparse sensitive probes. Students should match labeling schemes to molecular size and questions specifically. Unlabeled small peptides permit direct homonuclear assignment approaches.
+
+Structure calculation converts distance restraints into three-dimensional ensembles through simulated annealing. Ensemble spread reflects restraint density and molecular flexibility rather than single-answer certainty. Hydrogen bonding patterns emerge from characteristic NOE networks and exchange protection. Residual dipolar couplings orient domains relative to alignment media adding long-range information. Students should report restraint violations and ensemble precision honestly. Converged bundles with systematic violations indicate restraint contradictions requiring resolution.
+
+Dynamics applications distinguish NMR from crystallographic snapshot methods uniquely. Order parameters quantify backbone rigidity per residue from relaxation rates. Relaxation dispersion detects microsecond-millisecond exchange invisible to chemical shift averages. Paramagnetic relaxation enhancement maps transient contacts in disordered proteins powerfully. Disordered protein ensembles characterized by NMR challenge single-structure paradigms fundamentally. Students should model disordered states as distributions rather than singular conformations.
+
+Ligand binding studies map interfaces through chemical shift perturbations across titrations. Saturation transfer difference experiments screen weak fragment binders efficiently. STD and WaterLOGSY methods detect binding without isotope labeling requirements. Affinity measurements through titration curves quantify interactions weak to strong. Students should validate binding sites by mutagenesis and competition experiments orthogonally. Perturbation patterns alone can mislocalize binding pockets.
+
+For practice, students should assign a small peptide spectrum identifying spin systems and sequential connectivities. They should derive distance restraints from NOE intensities calibrating against known distances. They should then calculate an ensemble and examine violations and precision. Discussion should address dynamics invisible to averaged restraint interpretations. That exercise teaches NMR structure logic hands-on.
+
+Students should also study in-cell NMR observing proteins inside living bacteria during advanced applications reading. Cytosolic crowding shifts spectra and dynamics relative to dilute solutions measurably. Delivery of labeled proteins into cells enables native environment measurements. Sensitivity limits restrict in-cell studies to abundant targets currently. Students should interpret in-cell chemical shifts against crowded-environment baselines carefully. Native context effects challenge extrapolation from purified samples.
+
+Students should also examine NMR crystallography and solid-state methods for fibrils and membrane assemblies during materials study. Magic angle spinning averages anisotropic interactions resolving disordered solids. Fibril structures from solid-state NMR reveal amyloid polymorph folds atomically. Students should compare solid-state restraint types against solution methods for aggregation questions. Polymorphism awareness governs amyloid targeting strategies therapeutically.
+
+Students should also apply NMR to intrinsically disordered protein ensembles during advanced dynamics study. Chemical shift averaging and paramagnetic effects characterize fleeting contacts in disordered states. Single-molecule FRET complements NMR ensembles through distance distributions independently. Students should integrate methods describing heterogeneous conformational landscapes jointly. Disorder quantification requires ensemble formalisms beyond single-structure reporting.
+
+
+## Key ideas
+- Chemical shifts, couplings, NOE distances, and relaxation rates encode structure and dynamics of biomolecules in solution.
+- Isotope labeling and triple-resonance experiments assign crowded spectra enabling restraint-based ensemble calculation.
+- Distance geometry converts NOE restraints into conformational ensembles whose spread reflects flexibility and data density.
+- Relaxation dispersion and paramagnetic methods characterize transient states and disordered ensembles beyond static snapshots.
+- Ligand mapping through perturbations and saturation transfer screens binding efficiently with orthogonal validation requirements.

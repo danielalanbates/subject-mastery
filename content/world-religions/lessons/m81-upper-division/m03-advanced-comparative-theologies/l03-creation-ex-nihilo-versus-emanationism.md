@@ -22,6 +22,9 @@ Students should write cosmogony evaluation essays ex nihilo Plotinian Avicennan 
 Students should prepare Plotinus emanation presentations One Nous Soul processions reversions seminars hypostases. Presentations processions contemplations matter privations ascensions souls. Creation emanation advanced level is Plotinian presentation practice. Overflows contemplated eternally. Returns ascended souls hypostatically processional metaphysics.
 
 
+Students should prepare ex nihilo patristic presentations Theophilus Irenaeus anti Gnostic matter creations seminars. Presentations second century omnipotence goodness creator distinctions eternalisms refutations. Creation emanation advanced level is patristic ex nihilo presentation practice. Matters created good Christians confess. Demiurge evils Gnostics rejected.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

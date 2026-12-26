@@ -22,6 +22,9 @@ Students should write comparative soteriology essays diagnoses remedies Brahman 
 Students should prepare atonement theosis presentations Christian salvation models Eastern Western theories seminars. Presentations Victor satisfaction influence deification participations scriptures traditions. Comparative soteriology advanced level is Christian models presentation practice. Theories distinguished historically. Participations theosis Eastern emphases.
 
 
+Students should prepare moksha nirvana presentations diagnoses remedies selves emptiness liberations seminars comparisons. Presentations atman Brahman identity anatta cessation craving awakenings. Comparative soteriology advanced level is moksha nirvana presentation practice. Ends distinguished traditions. Selves argued metaphysically soteriologically.
+
+
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.

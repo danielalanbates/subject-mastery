@@ -22,6 +22,9 @@ Students should write revelation model essays prophets wahy sruti buddhas mediat
 Students should prepare Deuteronomy prophecy tests presentations Jeremiah Hananiah conflicts predictive covenantal authentications seminars. Presentations true false prophets signs fulfillments covenant lawsuits criteria. Prophecy revelation advanced level is Deuteronomy tests presentation practice. Fulfillments test predictions. Covenantal loyalties test prophets messages.
 
 
+Students should prepare Qur'anic wahy presentations Gabriel Muhammad memorizers scribes ijaz preservations seminars. Presentations Meccan Medinan revelations recitations communities inimitability challenges. Prophecy revelation advanced level is Qur'anic wahy presentation practice. Revelations delivered recited memorized compiled communities Muslims preserve.
+
+
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
 - Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.

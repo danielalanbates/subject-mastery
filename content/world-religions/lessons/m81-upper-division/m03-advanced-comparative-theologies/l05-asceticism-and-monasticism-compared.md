@@ -22,6 +22,9 @@ Students should write asceticism comparison essays desert vinaya sannyasa zuhd m
 Students should prepare Benedictine Rule presentations stability obedience conversion cenobitic communities daily offices seminars. Presentations Benedict rules flexibility communal disciplines Western monasticisms. Asceticism compared advanced level is Benedict presentation practice. Obediences stabilize communities. Conversions manners Lenten disciplines progressive.
 
 
+Students should prepare vinaya presentations sangha precepts mendicancy celibacies enlightenment communal solitudes seminars. Presentations Patimokkha rules homeless alms forests monasteries universities renunciations. Asceticism compared advanced level is vinaya presentation practice. Precepts discipline sanghas monks nuns. Alms sustain mendicant renunciants communities.
+
+
 ## Key ideas
 - Christian desert Antony Pachomius Basil Benedict cenobitic anchoritic rules obedience stability conversions monasticisms trace.
 - Buddhist vinaya sangha mendicancy celibacy precepts homeless renunciations nirvana paths communal discipline.

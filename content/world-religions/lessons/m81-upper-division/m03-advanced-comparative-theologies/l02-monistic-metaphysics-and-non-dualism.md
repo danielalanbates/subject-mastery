@@ -22,6 +22,9 @@ Students should write monism evaluation essays Advaita Spinoza Tao Shaivism iden
 Students should prepare Advaita presentations Brahman atman maya knowledge liberations Shankara arguments seminars. Presentations superimpositions avidya sruti authorities realizations identities. Monistic metaphysics advanced level is Advaita presentation practice. Ignorances diagnosed superimposed. Knowledges liberate identities realizing Brahman atman.
 
 
+Students should prepare Spinoza presentations substance attributes modes necessitarianism Ethics diagrams seminars. Presentations definitions propositions affects conatus parallelism orders. Monistic metaphysics advanced level is Spinoza presentation practice. Substances demonstrated geometrically. Modes necessitated attributes expressions finitely.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

@@ -42,6 +42,8 @@ Students should also trace sympathy shifts across a whole novelistic narrative. 
 
 Students should also log focalizer shifts chapter by chapter. Shift logs expose narrative design across long stories.
 
+Students should also rehearse knowledge charts aloud scene by scene. Spoken charts expose perspective gaps clearly.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

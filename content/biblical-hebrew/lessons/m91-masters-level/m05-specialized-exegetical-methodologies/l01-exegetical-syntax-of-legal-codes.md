@@ -42,6 +42,8 @@ Students should also parse slave release provisions for temporal clauses. Releas
 
 Students should also keep a legal syntax clause log by statute. Logged clauses accelerate comparative law research later.
 
+Students should also rehearse parsing aloud with clause brackets drawn. Spoken bracketing fixes legal architecture aurally.
+
 ## Key ideas
 - Legal casuistic syntax ki protasis apodosis rulings conditional case architecture biblical law.
 - Weqatal apodosis versus wayyiqtol narrative function verb form distinction careful parsing.

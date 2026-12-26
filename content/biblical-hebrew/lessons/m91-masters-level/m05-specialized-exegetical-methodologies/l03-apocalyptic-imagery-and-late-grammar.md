@@ -42,6 +42,8 @@ Students should also catalogue throne scene formulas in visions. Heavenly court 
 
 Students should also log vision symbols with dated attestations. Dated symbol logs prevent anachronistic decoding.
 
+Students should also rehearse vision summaries aloud in sequence. Spoken sequence fixes symbolic narratives coherently.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

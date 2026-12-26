@@ -42,6 +42,8 @@ Students should also study remnant terminology across judgment fields. Survivor 
 
 Students should also log field membership disputes in dictionary reviews. Logged disputes teach lexicographic humility productively.
 
+Students should also rehearse field maps aloud term by term. Spoken maps fix conceptual neighborhoods durably.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

@@ -42,6 +42,8 @@ Students should also examine personified Wisdom speeches syntactically. Lady Wis
 
 Students should also log wisdom couplets by relation type. Relation logs reveal argument habits across collections.
 
+Students should also rehearse proverbs aloud in couplet rhythm. Spoken balance fixes wisdom argument forms memorably.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

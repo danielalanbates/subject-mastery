@@ -32,7 +32,7 @@ Students should also read Spinoza Ethics propositions substance attributes modes
  geometrical order Ethics students Spinoza demonstrations trace propositions sequentially.
 
 Students should summarize distinction typologies essays Spinoza panentheism Advaita theism relations. Essays God world identities inclusions separations metaphysics. Pantheism distinction advanced level is comparative distinction essays. Models classified. Arguments evaluated.
- Classified models seminars students distinguish pantheist identities panentheist inclusions theist separations. Separations theist models students typologies seminars map God world relations.
+ Classified models seminars students distinguish pantheist identities panentheist inclusions theist separations. Separations theist models students typologies seminars map God world relations. Relations mapped typologies help students avoid conflating position in seminar discussions.
 
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.

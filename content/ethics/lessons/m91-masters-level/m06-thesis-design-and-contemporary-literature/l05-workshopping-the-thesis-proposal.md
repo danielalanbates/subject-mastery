@@ -32,9 +32,10 @@ Writers should also end workshops with written next steps. Verbal intentions eva
 
 Students should also protect workshop time from teaching cycles. Writing groups die when semesters intensify. Calendar commitments sustain momentum.
 
-Students should also archive workshop handouts and notes. Past critique informs later revision decisions very well indeed today right now always widely indeed found.
+Students should also archive workshop handouts and notes. Past critique informs later revision decisions very well
 
-Students should also invite external readers periodically. Outside perspectives prevent workshop blind spots from hardening.
+Students should also invite external readers periodically. Outside perspectives prevent workshop blind spots from hardening. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Descriptive prescriptive feedback observations reactions interpretations actionable specific suggestions.

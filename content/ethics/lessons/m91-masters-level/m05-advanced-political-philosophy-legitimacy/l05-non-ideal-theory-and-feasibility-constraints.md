@@ -28,7 +28,8 @@ Students should also define success metrics for transitions. Checkpoints without
 
 Students should also compare reform velocities across polities. Some systems learn and adapt faster. Institutional learning rates are feasibility variables.
 
-Students should also stress test transitions against backlash scenarios. Reforms provoke counter mobilization predictably. Resilience planning belongs in theory very clearly indeed today right now always widely.
+Students should also stress test transitions against backlash scenarios. Reforms provoke counter mobilization predictably. Resilience planning belongs in theory very Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Rawls ideal theory full compliance non ideal partial compliance transitional justice assumptions.

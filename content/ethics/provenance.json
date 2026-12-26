@@ -1662,57 +1662,102 @@
     "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l01-formulating-research-questions": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l02-navigating-philosophical-literature": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l03-structuring-extended-arguments": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l04-interdisciplinary-engagement-methods": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m01-graduate-research-methods-in-ethics/l05-peer-review-and-conference-presentation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 654
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l01-metaphysical-quietism-and-normativity": {
       "date": "2026-12-25",
@@ -1723,7 +1768,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 652,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l02-contemporary-expressivist-semantics": {
       "date": "2026-12-25",
@@ -1734,18 +1786,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 699
+      "words": 699,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l03-epistemology-of-moral-disagreement": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l04-experimental-philosophy-and-intuitions": {
       "date": "2026-12-25",
@@ -1756,7 +1824,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m02-advanced-metaethics-current-debates/l05-normative-naturalism-and-reduction": {
       "date": "2026-12-25",
@@ -1767,7 +1842,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l01-clinical-ethics-consultation-practice": {
       "date": "2026-12-25",
@@ -1778,7 +1860,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l02-research-ethics-and-irb-governance": {
       "date": "2026-12-25",
@@ -1789,7 +1878,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l03-public-health-ethics-and-policy": {
       "date": "2026-12-25",
@@ -1800,7 +1896,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 666
+      "words": 666,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l04-reproductive-technologies-and-genetics": {
       "date": "2026-12-25",
@@ -1811,7 +1914,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 676
+      "words": 676,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m03-professional-bioethics-and-clinical-ethics/l05-end-of-life-law-and-medical-futility": {
       "date": "2026-12-25",
@@ -1822,7 +1932,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 677
+      "words": 677,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l01-alignment-theory-and-value-loading": {
       "date": "2026-12-25",
@@ -1833,7 +1950,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 655,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l02-algorithmic-accountability-and-transparency": {
       "date": "2026-12-25",
@@ -1844,7 +1968,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 659
+      "words": 659,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l03-generative-ai-copyright-and-epistemic-trust": {
       "date": "2026-12-25",
@@ -1855,7 +1986,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 663
+      "words": 663,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l04-autonomous-weapons-and-security-governance": {
       "date": "2026-12-25",
@@ -1866,7 +2004,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m04-governance-and-ethics-of-artificial/l05-global-ai-governance-and-justice": {
       "date": "2026-12-25",
@@ -1877,7 +2022,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668
+      "words": 668,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l01-political-legitimacy-and-authority": {
       "date": "2026-12-25",
@@ -1888,7 +2040,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l02-global-justice-and-institutional-design": {
       "date": "2026-12-25",
@@ -1899,7 +2058,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 661
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l03-democracy-epistocracy-and-competence": {
       "date": "2026-12-25",
@@ -1910,51 +2076,94 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 657
+      "words": 657,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l04-historical-injustice-and-reparations": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m05-advanced-political-philosophy-legitimacy/l05-non-ideal-theory-and-feasibility-constraints": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 655
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l01-mapping-the-contemporary-dialectic": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 652
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l02-identifying-a-research-gap": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 665,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l03-developing-a-prospectus-argument": {
       "date": "2026-12-25",
@@ -1965,29 +2174,54 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l04-methodological-self-consciousness": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "ethics/m91-masters-level/m06-thesis-design-and-contemporary-literature/l05-workshopping-the-thesis-proposal": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 658
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

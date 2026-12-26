@@ -28,7 +28,8 @@ Students should also invite interlocutors to validate maps. Partisans correct mi
 
 Students should also annotate maps with confidence levels. Settled points and live disputes need visual distinction. Uncertainty coding prevents false consensus.
 
-Mappers should also share maps with seminar peers. Criticism of cartography improves thesis positioning. Collaborative mapping builds field literacy very greatly indeed today right now always.
+Mappers should also share maps with seminar peers. Criticism of cartography improves thesis positioning. Collaborative mapping builds field literacy very greatly Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Dialectic thesis antithesis synthesis objection reply chains debate trees argument maps.

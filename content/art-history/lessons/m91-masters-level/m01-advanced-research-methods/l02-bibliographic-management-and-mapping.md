@@ -30,6 +30,8 @@ Students should also merge duplicates across team libraries. Shared conventions 
 
 Mappers should also date literature maps explicitly because fields shift over time.
 
+Students should also export libraries before software changes. Formats lock data unexpectedly often. Portability preserves research investments.
+
 ## Key ideas
 - Zotero Mendeley reference managers collections tags metadata deduplication notes attachments.
 - Citation styles bibliographies generation accuracy consistency title page verification.

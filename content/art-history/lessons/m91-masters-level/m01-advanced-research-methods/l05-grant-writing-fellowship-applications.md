@@ -30,6 +30,8 @@ Students should also track deadlines across funders centrally. Missed cycles was
 
 Applicants should also request letters early with packets. Recommenders need drafts and deadlines clearly. Lead time improves letter quality.
 
+Students should also draft budgets before narratives fully. Numbers discipline scope ambitions realistically. Early costing prevents fantasy proposals.
+
 ## Key ideas
 - NEH NSF ACLS Guggenheim Mellon funders missions priorities guidelines deadlines eligibilities.
 - Proposal significance methods workplans budgets travel archives imaging publication dissemination.

@@ -19,6 +19,9 @@ Students should also examine theological research integrity through authorship, 
 Students should also prepare defense appendices documenting data instruments and source inventories examiners may query during preparation exercises. Appendices evidence diligence methods chapters summarize compressedly. Students should organize supporting materials retrieval rapid under questioning time pressures. Preparation diligence signals scholarly thoroughness committees reward perceptibly. Backup documentation strategies reduce anxiety unexpected probes addressing effectively.
  Perceptibly thoroughness scholarly is signaled by preparation diligence committees reward under questioning.
 
+Students should also rehearse opening statements through committee feedback iterations finalizing contributions framing during preparation cycles. Opening summaries set cooperative tones examinations can sustain productively. Students should time openings strictly respecting-format allocations programs specify. First impressions shape examiner questioning trajectories defenses proceed along. Presentation craft constitutes professional socialization rite components assessed.
+
+
 ## Key ideas
 - Oral defenses certify mastery, argument, and contribution through examiner questioning rituals institutionally varied.
 - Committee probes test methodological warrant and scope calibration rewarding candid limitation acknowledgment over defensiveness.

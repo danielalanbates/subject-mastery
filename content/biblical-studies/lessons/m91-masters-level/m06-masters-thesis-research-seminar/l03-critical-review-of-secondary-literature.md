@@ -19,6 +19,9 @@ Students should also examine systematic review protocols adapted theology throug
 Students should also maintain annotated bibliographies living documents updated throughout thesis journeys during research diary practices. Early annotations mature through rereading later lenses questions sharpened provide. Students should date annotations recording evolving judgments sources over time. Bibliographic tools supporting note versioning preserve intellectual development traces valuably. Living bibliographies become review chapters' drafts organically accumulated.
  Organically accumulated living bibliographies become review chapters drafts over thesis journeys.
 
+Students should also execute citation chasing backward and forward from seed articles during search expansion exercises. Backward chasing references ancestors; forward chasing citing descendants map conversations temporally. Students should balance chase directions preventing foundational or recent bias compositions. Citation network traversals discover literatures keyword searches miss terminologically. Search triangulation strengthens comprehensiveness claims reviews assert responsibly.
+
+
 ## Key ideas
 - Literature reviews synthesize debates thematically establishing thesis territories within field conversations analytically.
 - Documented database searching with multilingual coverage supports reproducibility and comprehensiveness claims transparently.

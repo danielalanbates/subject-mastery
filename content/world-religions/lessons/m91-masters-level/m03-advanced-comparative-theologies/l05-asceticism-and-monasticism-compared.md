@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Asceticism monasticism renunciation institutionalized communal rules offices motives practices functions social comparison.
 - Benedict Rule prayer labor obedience rhythms communal primary reading romantic monasticism prevention summary.

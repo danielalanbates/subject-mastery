@@ -28,6 +28,8 @@ Students should also drill meneo collocations phrases abiding recurrent exercise
 
 Students should also chart hina clauses purpose syntactic roles epistles. Teleological mapping reveals theology Johannine instruction structures.
 
+Students should also parse ean conditionals protases apodosis constructions. Conditional diagnostics test abiding genuineness claims community.
+
 ## Key ideas
 - First John antitheses dualisms light darkness truth lie love hate pairs theology.
 - Meneo abiding indwelling collocations commands love community conditions vocabulary.

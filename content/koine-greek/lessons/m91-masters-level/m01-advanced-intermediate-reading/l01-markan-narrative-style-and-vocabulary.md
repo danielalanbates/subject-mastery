@@ -28,6 +28,8 @@ Students should also count euthus chapters distribution Gospel Mark. Formula geo
 
 Students should also read Mark continuous aloud sitting one. Breathless momentum episodes rapid audible performance enacts.
 
+Students should also compare pacing Matthew Mark contrasts synoptic. Redactional expansions alter brevity episodes narratively.
+
 ## Key ideas
 - Mark euthus immediacy adverbs rapid episode transitions narrative pace urgency.
 - Paratactic kai clause chains Koine simplicity vocabulary frequencies vivid presents.

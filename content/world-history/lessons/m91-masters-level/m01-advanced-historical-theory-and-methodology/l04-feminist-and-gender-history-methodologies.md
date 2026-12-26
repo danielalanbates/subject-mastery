@@ -19,6 +19,9 @@ Students should also examine transnational feminist historiographies tracing suf
 Students should also integrate disability history into gender analysis examining bodies regulated through medical and welfare institutions during intersectional study. Students should interrogate rehabilitation and institutionalization regimes shaping gendered dependency expectations. Bodily normativity standards encoded femininity and masculinity differentially by impairment status. Intersectional expansion prevents gender analysis defaulting to able-bodied subjects implicitly. Body history bridges feminist and disability historiographies productively.
  Productively these approaches bridge disability and feminist historiographies through shared body analysis.
 
+Students should also apply feminist methods to diplomatic and military history archives traditionally coded masculine during research design exercises. Diplomatic households and camp followers rendered women's labor sustaining expeditions invisible in official narratives. Students should recover logistical and reproductive work enabling celebrated operations historically. War-making infrastructures depended on gendered labor erased from operational histories. Feminist rereading transforms even canonical military narratives substantially.
+
+
 ## Key ideas
 - Women's history recovery expanded into gender analysis interrogating relational power systems constructing sexual difference historically.
 - Reading hostile records against the grain recovers subaltern voices with intersectional attention to compounded subordinations.

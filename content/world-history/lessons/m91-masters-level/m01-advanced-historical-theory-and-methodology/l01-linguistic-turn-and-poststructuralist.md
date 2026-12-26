@@ -19,6 +19,9 @@ Students should also examine conceptual history (Begriffsgeschichte) tracking se
 Students should also study Derridean deconstruction applications to colonial archives during postcolonial method seminars. Binary oppositions structuring civilizing discourse reveal hierarchies beneath ostensibly universal vocabularies. Students should trace signifier chains destabilizing essentialist identity claims in texts. Deconstructive reading complements genealogical critique productively when anchored in documents. Textual instability arguments require demonstration rather than assertion alone.
  Textual instability arguments require demonstration in documents rather than assertion alone.
 
+Students should also evaluate the reflexivity problem confronting poststructuralist historiography during epistemology seminars. If all texts impose form, linguistic theory texts themselves face identical suspicion recursively. Students should distinguish methodological humility from self-canceling relativism in their own arguments. Reflexive consistency demands applying critique symmetrically to favored interpretations. Epistemological coherence distinguishes critical sophistication from rhetorical evasion.
+
+
 ## Key ideas
 - The linguistic turn treats language as constitutive of historical meaning through tropes, genres, and discourse rules.
 - White's emplotment theory and Foucauldian genealogy redirected analysis toward narrative form and power-knowledge regimes.

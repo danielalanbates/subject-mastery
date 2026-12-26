@@ -19,6 +19,9 @@ Students should also examine microhistory of objects tracing things through comm
 Students should also compare microhistorical findings against aggregate datasets testing scalability of mechanisms proposed during synthesis exercises. Village-level patronage patterns may invert at regional aggregation levels through composition effects. Students should model scale transitions explicitly rather than assuming linear extrapolation. Ecological fallacy warnings apply symmetrically upward and downward across scales. Scalar reflexivity distinguishes mature microhistory from anecdotal evocation.
  Anecdotal evocation is distinguished from mature microhistory by scalar reflexivity in design.
 
+Students should also study microhistory of reading practices through marginalia, borrowing registers, and probate inventories during cultural history exercises. Book ownership patterns reveal intellectual geographies invisible in publication histories alone. Students should connect individual reading traces to communication circuits regionally. Reception microhistories balance production-centered book history approaches valuably. Reading practices evidence mentalities aggregate edition counts cannot supply.
+
+
 ## Key ideas
 - Microhistory reduces scale experimentally revealing mechanisms macro narratives and aggregate series obscure structurally.
 - Exceptional cases illuminate norms while nominalist discipline decomposes collective categories into situated actors empirically.

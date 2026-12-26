@@ -19,6 +19,9 @@ Students should also examine forensic memory practices exhuming mass graves reco
 Students should also apply memory frameworks evaluating museum exhibitions as narrative arguments spatially arranged during public history study. Object sequencing and label rhetoric emplot national stories through visitor pathways curated. Students should audit exhibition silences against scholarly consensus and community consultations. Museums function as memory institutions competing with textbooks and media representations. Exhibition critique reveals commemorative politics materially embodied in galleries.
  Materially embodied in galleries reveals exhibition critique commemorative politics in museums.
 
+Students should also study generations of memory transmission through family stories altering across retellings during life-history research. Grandparental narratives compress, omit, and heroize through domestic rehearsal cycles predictably. Students should compare sibling versions revealing divergent family memory investments. Familial memory strata underlie public commemorative receptivity nationally. Household transmission bridges oral history and memory studies productively.
+
+
 ## Key ideas
 - Collective memory frameworks analyze socially situated reconstruction through sites, rituals, and generational transmission mechanisms.
 - Oral history treats testimony as co-produced performance where narrative errors reveal symbolic meanings valuably.

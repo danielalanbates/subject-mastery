@@ -19,6 +19,9 @@ Students should also examine uncertainty representation in historical datasets t
 Students should also apply GIS mapping to historical phenomena during spatial history exercises. Geocoding addresses, diffuse boundaries, and changing jurisdictions through time require careful handling. Students should document georeferencing decisions transparently for reproducibility assessments. Spatial patterns including segregation and diffusion become visible at analytical scales hand tables hide. Mapping choices themselves encode interpretive commitments requiring justification.
  Justification is required for mapping choices encoding interpretive commitments in spatial history.
 
+Students should also reconstruct historical populations through census manuscripts linking household composition to labor markets during demographic exercises. Enumerator instructions shaped category assignments classifying occupations and relationships rigidly. Students should audit census categories against manuscript marginalia revealing classification frictions. Occupational coding decisions drive mobility findings more than raw enumerations sometimes. Category archaeology precedes quantitative exploitation of census data responsibly.
+
+
 ## Key ideas
 - Serial aggregation of archival traces reveals long-run patterns invisible to event-focused narrative histories alone.
 - Sampling corrections and missing-data sensitivity analyses govern inference from fragmentary survivals toward populations.

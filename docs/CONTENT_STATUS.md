@@ -116,7 +116,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Geography | Upper Division | 30/30 | planned |
 | Geography | Master's Level | 30/30 | planned |
 | Linguistics | Upper Division | 30/30 | planned |
-| Linguistics | Master's Level | 0/30 | planned |
+| Linguistics | Master's Level | 30/30 | planned |
 | Accounting | Upper Division | 30/30 | planned |
 | Accounting | Master's Level | 0/30 | planned |
 | Finance | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2130/2640 | |
+| **All** | | 2160/2640 | |
 
 Per module:
 

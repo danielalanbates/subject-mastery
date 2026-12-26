@@ -36,6 +36,8 @@ Students should also perform process pieces with trajectory awareness. Embodied 
 
 Students should also write process narratives descriptive prose wise. Words capture temporal experience graphs miss.
 
+Students should also rehearsal-time process pieces attentively. Durational stamina shapes interpretation decisions.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

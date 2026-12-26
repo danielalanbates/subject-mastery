@@ -36,6 +36,8 @@ Students should also teach isography through favorite scores. Personal repertory
 
 Students should also sing network intervals between nodes. Vocal traversal internalizes relational distances.
 
+Students should also preserve isography proofs written out. Derivations invite verification by skeptics.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

@@ -32,7 +32,7 @@ Students should also review color palettes across chapters. Recurring hues carry
 
 Students should also test black and white thumbnails for clarity. Value structure should survive without color.
 
-Students should also archive layered source files. Print production needs separated artwork channels very properly handled.
+Students should also archive layered source files. Print production needs separated artwork channels very properly handled carefully.
 
 ## Key ideas
 - Eisner sequential art panels tiers gutters McCloud closure Understanding Comics inference.

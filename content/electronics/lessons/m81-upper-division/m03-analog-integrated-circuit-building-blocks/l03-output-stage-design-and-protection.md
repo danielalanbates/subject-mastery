@@ -16,6 +16,9 @@ Students should measure crossover distortion in a class-AB amplifier as quiescen
 Students should test foldback current limiting into a short circuit in a supervised laboratory exercise. Supply power dissipation collapses under foldback instead of staying maximal. Students should compare foldback with constant-current limiting thermally. They should also observe hiccup-mode recovery after the fault clears. Protection behaviour during faults matters as much as nominal output performance. Bench fault testing is therefore mandatory before release.
 
 
+Students should conclude by writing a protection review checklist for a power amplifier release. Items should cover quiescent bias stability, heatsink margins, foldback thresholds, and fault recovery. Each item should name the test that verifies it. Checklists convert scattered design rules into release discipline. Qualification engineers appreciate that conversion. Students should keep the checklist format for later design work.
+
+
 ## Key ideas
 - Class AB push pull followers bias quiescent crossovers Vbe multipliers servos temperatures thermal couplings stabilize.
 - Emitter source followers low output impedances drive loads currents complements NPN PNP MOS pairs.

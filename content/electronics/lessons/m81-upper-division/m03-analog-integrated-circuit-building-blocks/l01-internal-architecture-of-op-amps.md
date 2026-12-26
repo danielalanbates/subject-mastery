@@ -16,6 +16,9 @@ Students should trace signal flow through a 741-style schematic during seminar w
 Students should compare folded-cascode and two-stage op-amp architectures in a specification table. Columns should list supply range, slew rate, noise, offset, and output swing. Folded cascodes win bandwidth and low-voltage operation, while two-stage designs win simplicity and slew current economy. Students should recommend an architecture for a battery-powered sensor front end explicitly. That recommendation must defend headroom choices at low supplies. Architecture selection is specification negotiation.
 
 
+Students should conclude by reading one classic op-amp datasheet as an architecture document. They should locate input stage type, compensation style, output stage class, and supply limits from the features list. They should then predict slew, bandwidth, and load behaviour before reading measurements. Prediction-then-verification builds datasheet intuition. Architecture knowledge converts marketing specifications into circuit understanding. That conversion is the professional skill this lesson targets.
+
+
 ## Key ideas
 - Differential input stages pairs mirrors loads tail currents offsets common modes first opamp blocks.
 - Second gain stages CE CS cascodes Miller compensation poles slews gains stages set.

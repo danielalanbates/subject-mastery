@@ -16,6 +16,9 @@ Students should estimate input offset from Pelgrom coefficients for a MOS pair i
 Students should compare chopper, auto-zero, and trimmed architectures for a precision DC amplifier specification. Choppers modulate continuously and leave ripple that filtering must remove. Auto-zero samples offsets periodically and injects switching charge each correction. Trimming is permanent but cannot correct later drift or stress shifts. Students should recommend one approach from the signal-frequency content. DC sensor signals usually justify chopping despite ripple management costs.
 
 
+Students should conclude by drafting an offset error budget for a bridge sensor interface. Terms should include initial offset, drift over temperature, supply sensitivity, and ageing allowance. Students should root-sum-square independent terms where appropriate. The budget should then be compared with the ADC resolution being paired. Offsets exceeding one LSB deserve architecture changes, not hope. Error budgeting is the quantitative conscience of precision analog design.
+
+
 ## Key ideas
 - Input offsets differential mismatches thresholds betas mobilities systematic random Pelgrom area laws mismatch physics.
 - Layout common centroid interdigitation dummy edge devices gradients stresses orientations matching offsets reduce techniques.

@@ -21,6 +21,9 @@ Students should write Adams defeat analyses horrendous case genocide child abuse
 Cruciform presence theologies students exegete Jesus suffering abandonment cross horrors God solidarity. Psalm twenty two cry forsakenness Golgotha Adams participation theologies. Students should develop cruciform presence pastoral metaphysics. Horrendous evils advanced level is cross solidarity theodicy. Jesus suffers horror. God participates sufferings intimately.
 
 
+Students should distinguish defeats balancings global goods person relative integrations Adams Hicks cases. Case analyses horrendous evils soul making defeats comparisons. Horrendous evils advanced level is comparative theodicy frameworks. Goods balance impersonally. Defeats integrate persons participatorily.
+
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

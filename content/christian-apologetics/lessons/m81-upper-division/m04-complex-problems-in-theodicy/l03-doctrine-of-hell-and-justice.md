@@ -21,6 +21,9 @@ Students should exegete lake fire second death gehenna aionios texts annihilatio
 Universalist Origen Gregory histories students trace apokatastasis restorations church fathers later condemnations. Origen restoration souls devils universal hopes Gregory Nyssa purgatorial universals. Students should trace universalist patristic theologies reactions. Hell justice advanced level is patristic universalism histories. Origins hope all. Councils condemn universals later.
 
 
+Students should evaluate proportionality intuitions finite crimes eternal punishments dignity desert frameworks moral philosophy. Proportionality retributivism biblical justice theologies hells moral arguments. Doctrine hell advanced level is punishment proportionality philosophy. Finites deserve proportionately critics insist. Infinites dignity offenders traditionally reply.
+
+
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.
 - Annihilationism conditional immortality perish destruction souls second death finite proportionalities punish ends.

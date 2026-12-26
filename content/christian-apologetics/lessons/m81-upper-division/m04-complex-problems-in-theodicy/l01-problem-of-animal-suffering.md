@@ -21,6 +21,9 @@ Scriptural creature theologies students exegete Genesis dominions Romans groanin
 Murray animal afterlife arguments students study compensations deserved rewards animal heavens capacities. Michael Murray animal resurrection arguments justice sufferings beasts. Students should assess Murray compensation criteria animal persons. Animal suffering advanced level is Murray eschatology animals. Beasts compensated. Justice heavens restores.
 
 
+Students should analyze wild animal suffering cases predation parasitism starvation theodicy replies wilderness goods. Case studies fawns wasps deer starvations arguments. Problem animal suffering advanced level is wilderness case theodicies. Cases suffer horrendously often. Goods process laws enable.
+
+
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.
 - Noseeum inferences gratuitous evils apparent no greater goods animal human sufferings probabilities formulate.

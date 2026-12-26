@@ -21,6 +21,9 @@ Students should formalize meticulous providence arguments decrees permissions co
 Molinist grounding objections students examine counterfactual truth makers God middle knowledge feasibility. Grounding objection worlds counterfactuals before God wills truths bases. Students should evaluate Molinist replies grounding approaches. Human freedom advanced level is middle knowledge grounding debates. Counterfactuals grounded how. Molina answers disputedly.
 
 
+Students should compare libertarian compatibilist responsibility judgments providence deterministic libertarian cases seminars. Cases Joseph brothers sold God meant Genesis fifty compatibilist libertarian readings. Sovereignty freedom advanced level is scriptural providence cases. Brothers sell Joseph. God intends good compatibly.
+
+
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
 - Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.

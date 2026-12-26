@@ -21,6 +21,9 @@ Students should interview testimonies seekers nonresistant beliefs arguments exp
 Students should formalize Rowe evidential hiddenness premises noseeum inferences fawn silences seeker absences. Rowe probabilistic evil arguments silences goods unseen inferences. Divine silence advanced level is Rowe hiddenness evidential logic. Absences apparent. Goods maybe unseen theists reply probabilistically.
 
 
+Students should assess soul making hiddenness distances epistemic humility seekers freedoms goods arguments replies. Hick soul making distances God epistemic gaps seekers developments. Problem divine silence advanced level is Hick distances soul making theodicies. Distances develop selves. Seekers grow faiths possibly.
+
+
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
 - Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.

@@ -20,7 +20,7 @@ Students should also study cache coherence basics for multicore systems in semin
 
 
 Students should also compare DRAM refresh overheads against SRAM leakage in embedded power budgets. Refresh cycles consume energy periodically even at idle. SRAM leakage grows with array size and temperature in advanced processes. Students should estimate standby power for two candidate memories in a battery node design. Retention mode choices often dominate sleep-current specifications. Memory technology selection is power architecture.
- indeed. Memory technology selection shapes sleep-current specifications in battery-powered embedded designs. indeed.
+ indeed. Memory technology selection shapes sleep-current specifications in battery-powered embedded designs. indeed. indeed in nodes.
 
 ## Key ideas
 - Hierarchies registers caches RAM disks latencies capacities costs locality temporal spatial exploit levels bridge.

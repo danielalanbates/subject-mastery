@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade exception justification quality in peer closures. Graded quality prevents false path optimism in signoff.
 
+Students should also archive graded closures with dated revisions. Versioned grades show improving justification honesty.
+
 ## Key ideas
 - Static timing analysis clock periods across operation circuit guaranteeing simulation without slack determining algorithms graph times required arrival.
 - Timing graph construction networks timing defining paths critically edges nodes delays arcs cells circuits datapath sample graphs building timing construction computation slack grounding concretely.

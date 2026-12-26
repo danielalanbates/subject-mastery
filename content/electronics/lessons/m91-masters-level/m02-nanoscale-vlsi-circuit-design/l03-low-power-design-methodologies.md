@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade savings evidence quality in peer briefings. Graded quality prevents claim inflation in power roadmaps.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
+
 ## Key ideas
 - Low power methodologies operation per energy reducing styles architecture voltage frequency scaling dynamic gating power dominating techniques practice modern.
 - Dynamic leakage components power capacitance activity frequency voltage governing quadratically dynamic power voltagewise budgets component computing blocks processor sample priorities optimization grounding concretely.

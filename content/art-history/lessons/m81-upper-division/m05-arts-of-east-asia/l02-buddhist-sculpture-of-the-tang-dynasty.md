@@ -14,7 +14,7 @@ For practice identify one Tang Buddha or bodhisattva by mudra, attribute, draper
 
 ## Key ideas
 - Gandhara hybrids through Central Asian oasis workshops transmit Buddhist iconography into Chinese cave temple programs.
-- Northern Wei Longmen Yungang patronage builds cliff congregations that Tang imperial scale brings to cosmopolitan refinement.
+- Northern Wei Longmen and Yungang patronage builds cliff congregations that Tang imperial scale brings to cosmopolitan refinement.
 - Mudra, attribute, and drapery systems identify figures whose sinicized bodies register court fashion and doctrine together.
 - Fengxian Vairocana monumental dedication under Wu patronage exemplifies Tang imperial devotion before eight forty five suppression.
 - Head removals, polychromy loss, and digital reunification extend sculpture biographies into dispersal and restitution debates.

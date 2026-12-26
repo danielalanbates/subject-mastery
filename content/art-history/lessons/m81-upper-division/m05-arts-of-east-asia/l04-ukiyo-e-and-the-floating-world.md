@@ -13,7 +13,7 @@ Technique aesthetics beyond reception include flat color zones, black key block 
 For practice collate one print series issue states, identify block registration, censor seal, publisher, designer signature, and series sequence logic, then trace one impression provenance from Edo to a western collection. Ukiyo e floating world at advanced level is commercial image system, woodblock division labor, censorship, fashion, and global reception making pictures townspeople bought by the sheet. Students who can read a censor seal beside a wave foam pattern have integrated political and formal analysis this module requires. The Great Wave still crests over boats modern viewers recognize instantly, Edo subscribers recognizing Fuji, fashion, and publisher brand in the same purchase, multiplicity the message the waves carry into every museum print room.
 
 ## Key ideas
-- Moronobu line origins through Harunobu color registration invent commercial woodblock systems for Edo townspeople.
+- Moronobu's line origins through Harunobu's color registration invent commercial woodblock systems for Edo townspeople.
 - Publisher, designer, carver, and printer division with censor seals governs production, dating, and subject limits.
 - Utamaro luxury effects and Hokusai Hiroshige series monetize fame within cheap multiple media.
 - Japonisme collection transforms packing paper exports into modernist formal resources and museum holdings.

@@ -40,6 +40,8 @@ Students should also present logged paradoxes in seminar rotation. Spoken tourna
 
 Students should also archive presented paradoxes with dated revisions. Versioned tournaments show evolving judgment over the term.
 
+Students should also grade each logged paradox by residual difficulty. Graded logs prevent solved paradoxes from reopening endlessly.
+
 ## Key ideas
 - Omnipotence paradox stone too heavy lift formalization horns coherent tasks definition power.
 - Aquinas impossible objects contradictions non-things power over nothing limitation no argument.

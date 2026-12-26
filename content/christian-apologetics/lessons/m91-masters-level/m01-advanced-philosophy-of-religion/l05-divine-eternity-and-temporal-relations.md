@@ -40,6 +40,8 @@ Students should also present logged models in seminar rotation. Spoken compariso
 
 Students should also archive presented comparisons with dated revisions. Versioned comparisons show evolving judgment over the term.
 
+Students should also grade each logged model by pastoral cost. Graded logs prevent abstract scoring from ignoring practice.
+
 ## Key ideas
 - Eternity timeless everlasting models Boethius whole simultaneous possession unending life definition.
 - Augustine created time priority without earlier paradox preposition careful creation temporal language.

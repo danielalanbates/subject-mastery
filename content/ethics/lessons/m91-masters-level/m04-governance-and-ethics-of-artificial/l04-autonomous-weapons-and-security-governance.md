@@ -26,7 +26,7 @@ Students should also address lowering thresholds for using force. Machines that 
 
 Students should also examine accountability for unlawful strikes. Commanders, programmers, and states share responsibility unevenly. Legal gaps invite impunity. Governance must assign answerability beforehand.
 
-Students should also require testing in realistic cluttered environments. Laboratory demonstrations overstate field reliability. Operational testing earns deployment confidence.
+Students should also require testing in realistic cluttered environments. Laboratory demonstrations overstate field reliability. Operational testing earns deployment confidence always.
 
 ## Key ideas
 - LAWS target selection engagement meaningful human control predictability operator commander designer.

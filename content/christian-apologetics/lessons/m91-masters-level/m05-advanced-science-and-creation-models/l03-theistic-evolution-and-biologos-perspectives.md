@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Theistic evolution God creates evolutionary processes deep time BioLogos Collins evangelical integration.
 - Evolutionary consensus common descent selection drift speciation textbook literacy apologetic prerequisite scientific.

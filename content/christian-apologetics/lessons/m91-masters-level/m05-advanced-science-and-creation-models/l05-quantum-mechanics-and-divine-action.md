@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
 - NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.

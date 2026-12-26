@@ -26,6 +26,8 @@ Students should also study ink contemporary practices beyond tradition labels. E
 
 Students should also address museum representation of Asian art. Departments and displays remain uneven globally. Curatorial hiring shapes visibility. Institution reform continues steadily.
 
+Students should also read Asian art journals in translation. Regional scholarship circulates unevenly in English.
+
 ## Key ideas
 - Meiji Nihonga Yokoyama Taikan ink revivals Gutai postwar avant gardes happenings Japan.
 - Chinese avant gardes Stars Cultural Revolution scars installations cynical realism Pop.

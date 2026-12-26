@@ -26,6 +26,8 @@ Students should also address restitution claims for Benin objects. Museums holdi
 
 Students should also study contemporary African artists directly. Living makers confound ethnographic past tense framing. Contemporary art histories remain African responsibilities. Present tense scholarship matters greatly.
 
+Students should also handle bronzes photography with provenance context. Images without histories mislead viewers. Context captions improve scholarship.
+
 ## Key ideas
 - Benin bronzes Edo brass plaques castings court histories Ife heads lost wax alloys.
 - Yoruba Gelede masquerade personas festivals Kongo minkisi power figures medicines.

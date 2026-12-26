@@ -28,7 +28,7 @@ Students should also address digital restitution and access. High resolution sur
 
 Students should also audit syllabi for geographic representation. Reading lists reveal centering habits clearly. Curriculum audits support reform arguments.
 
-Reformers should also publish restitution progress transparently. Annual reports build public trust measurably. Opacity sustains suspicion rightly.
+Reformers should also publish restitution progress transparently. Annual reports build public trust measurably. Opacity sustains suspicion rightly often.
 
 ## Key ideas
 - Canon Eurocentrism survey textbooks genius primitivism provincializing Europe timelines.

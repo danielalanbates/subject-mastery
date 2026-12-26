@@ -30,6 +30,8 @@ Students should also compare successive biennial themes critically. Curatorial f
 
 Historians should also interview pavilion commissioners and artists. Oral histories capture decision making absent from catalogs.
 
+Students should also map pavilion locations spatially. Geography encodes diplomatic hierarchies visibly.
+
 ## Key ideas
 - Venice national pavilions Golden Lions Documenta Kassel Sao Paulo biennial histories.
 - Curatorial thematics artistic directors selections nation branding soft power diplomacy.

@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Cognitive science religion agency detection theory mind memory biases god concepts cross cultural formation.
 - Hyperactive agency detection ambiguous events intention attribution adaptive overreach experiments design thresholds.

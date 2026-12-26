@@ -23,7 +23,7 @@ Papyri.info Duke databases students query advanced searches words phrases dates 
 Magic papyri spells curses defixiones students read Greek religious documentary practices. Magical handbooks voces magicae characters symbols invocations love spells protections. Students should contextualize magical papyri religion everyday lives Fayyum. Discovery papyri advanced level is religion documentary fragments. Spells curse enemies. Prayers protect households.
 
 School papyri exercises students examine alphabets syllables Homer lines moral maxims teachers models. Education papyri literacy hands progressions village schools. Students should classify school texts hands levels. Oxyrhynchus advanced level is documentary education finds. Children copy Homer. Teachers correct syllables.
- Manuscript fragments dated centuries earlier than codices reshaped biblical textual criticism permanently fields.
+ Manuscript fragments dated centuries earlier than codices reshaped biblical textual criticism permanently fields. Students querying databases with facsimile images learn readings editions sometimes silently normalize.
 
 ## Key ideas
 - Oxyrhynchus rubbish mound excavations Grenfell Hunt papyri thousands town fragments recover.

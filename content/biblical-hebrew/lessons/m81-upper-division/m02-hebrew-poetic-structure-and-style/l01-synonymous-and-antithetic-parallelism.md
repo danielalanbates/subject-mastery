@@ -25,6 +25,9 @@ Antithetic pairs Proverbs chapters students collect sequences wise foolish contr
 Synonymous expansions Psalm lines students trace ground purpose second cola additions. Synonymous lines not pure repetitions expansions nuances senses add. Students should argue second cola contributions passages always. Semantically advanced level is expansion careful analysis. Lines repeat-plus. Meanings grow second cola.
  Second cola contributions argued explicitly separate careful parallelism analysis from label spotting exercises.
 
+Students should practice aligning Psalms proverbs cola columns notebook lines relations labels arguments. Synonymous expansions antithetic reversals labels second cola contributions argued sentences. Parallelism advanced level is alignment analysis habit. Columns reveal relations. Labels follow evidence.
+
+
 ## Key ideas
 - Synonymous parallelism bicola second lines restate first synonyms repetitions intensifications senses.
 - Antithetic parallelism opposite cola contrasts righteousness wickedness wisdom proverbs moral evaluations teach.

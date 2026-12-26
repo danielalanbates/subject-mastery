@@ -25,6 +25,9 @@ Climactic creation Genesis one sequences students map days repeated formulas sta
 Synthetic purpose result bicola students classify purpose result relations lines. Second cola purposes results first clauses completions relations. Students should label synthetic subtypes passages not catchall. Parallelism advanced level is bicola relational taxonomy precise. Purposes aim. Results follow clauses.
  Relational subtypes named completions prevent synthetic labels becoming residual wastebaskets arguments hide.
 
+Genesis creation staircase repetitions students map days formulas tops seventh rest culmination week. Climactic parallelism creation narrative readings titles later module preview. Students should chart repeated phrases day structures. Synthetic climactic advanced level is creation gradatio analysis. Formulas repeat. Days ascend.
+
+
 ## Key ideas
 - Synthetic parallelism second cola complete first incomplete sentences thoughts bicola syntaxes combine.
 - Climactic parallelism staircase repetitions step advances phrases bases culminations climb.

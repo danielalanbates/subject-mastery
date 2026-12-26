@@ -25,6 +25,11 @@ Ellipsis copula nominal lines students supply be brackets translations contexts 
 Comparative gapping English Hebrew syntax students contrast verb sharing typologies languages parallels. Hebrew bicola gapping English parallelism verse translations verbs repeated omitted choices. Students should compare translations gaps supplied. Ellipsis advanced level is cross linguistic poetic syntax. English repeats verbs. Hebrew gaps them poetically.
  Bracketed restorations translations make supplied verbs visible readers can challenge interpretations based upon.
 
+Participle gapping restorations students practice bracketed translations passages Psalms prayers. Participial predicates shared cola lines supply second lines participial phrases. Students should restore participles agreements parallels. Ellipsis gapping advanced level is participial parallel syntax. Participles predicate doubly. Lines share structures.
+
+Object subject gapping drills students complete cola pairs restorations arguments. Gapped constituents brackets translations visibility interpretations readers can contest supplied words. Gapping verse advanced level is restoration transparency method. Brackets show supplements. Arguments own supplies.
+
+
 ## Key ideas
 - Gapping second cola verbs omitted shared first line parallel predicate structures supply.
 - Nominal ellipsis verbless lines implied copula subjects predicates verses omit.

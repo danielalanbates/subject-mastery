@@ -25,6 +25,9 @@ Divine warrior metaphors students map battle domains theophanies enemies victori
 Shepherd metaphor Psalm twenty three students exegete line by line mappings. Shepherd rod staff paths valleys tables oil cups domains provisions. Students should annotate metaphor transfers verse by verse. Anthropomorphism advanced level is psalm metaphor exegesis. Sheep follow. Shepherd leads analogically.
  Verse by verse metaphor mapping keeps psalm exegesis analogical theology disciplined rather than literalistic.
 
+Translations metaphors anthropomorphisms students compare renderings literal analogical choices English Bibles. Modern translations smoothing human imagery God bodies emotions softenings. Students should audit translations metaphor preservation losses. Anthropomorphism advanced level is translation figurative language fidelity. Images smoothed. Meanings shift translations.
+
+
 ## Key ideas
 - Anthropomorphisms God body parts emotions actions human analogies descriptions poetic modes classify.
 - Metaphors rock shield shepherd king father source domains target theologies map entailments.

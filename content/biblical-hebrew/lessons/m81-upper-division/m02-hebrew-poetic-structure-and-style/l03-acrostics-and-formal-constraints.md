@@ -25,6 +25,9 @@ Alphabet completeness symbolism students interpret aleph tav whole ranges griefs
 Broken acrostics manuscripts damages students reconstruct missing lines letters orders. Lamentations chapter five alphabetic verses lines without initial letters apparent acrostic absence debates forms. Students should analyze broken alphabetic patterns manuscripts. Acrostics advanced level is damaged alphabetic poems reconstructions. Letters missing. Orders inferable.
  Damaged alphabetic patterns reconstructed cautiously letters orders manuscripts actually preserve evidence above speculation.
 
+Acrostic mnemonic functions students historicize alphabet poems teaching scribal students letters orders. Scribal schools alphabets abecedaries poems exercises. Students should connect acrostic forms scribal education ancient schools. Formal constraints advanced level is scribal alphabetic pedagogy. Letters learned ordering poems. Mnemonics order griefs.
+
+
 ## Key ideas
 - Alphabetic acrostics Psalm one hundred nineteen stanzas verses letters sequences poems order.
 - Lamentations alphabetic griefs chapters acrostic stanzas triple chapter three hope turns.

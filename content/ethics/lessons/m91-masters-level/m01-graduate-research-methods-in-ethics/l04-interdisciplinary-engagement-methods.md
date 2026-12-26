@@ -30,7 +30,7 @@ Students should also publish glossaries for interdisciplinary readers. Defined t
 
 Students should also budget translation time in project plans. Cross field learning is real work, not overhead. Timelines should include joint training.
 
-Students should also credit technicians and coordinators properly. Invisible labor sustains interdisciplinary projects entirely.
+Students should also credit technicians and coordinators properly. Invisible labor sustains interdisciplinary projects entirely well.
 
 ## Key ideas
 - Disciplinary teams questions methods coauthorship credit translations vocabularies standards collaborations.

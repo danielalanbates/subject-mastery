@@ -28,7 +28,7 @@ Committees should also ask students to defend scope choices about cases, agents,
 
 Students should also test questions against rival framings. Alternative problem statements reveal hidden presuppositions. Comparative framing sharpens research design.
 
-Students should also share question drafts with peers outside ethics. Outsiders reveal jargon dependent formulations very quickly.
+Students should also share question drafts with peers outside ethics. Outsiders reveal jargon dependent formulations very quickly indeed.
 
 ## Key ideas
 - Descriptive explanatory normative conceptual research question types how why ought investigations.

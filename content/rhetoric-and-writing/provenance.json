@@ -1670,7 +1670,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 658
+      "words": 658,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m01-classical-and-contemporary-theory/l02-habermas-and-the-public-sphere": {
       "date": "2026-12-25",
@@ -1681,7 +1688,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m01-classical-and-contemporary-theory/l03-perelman-and-the-new-rhetoric": {
       "date": "2026-12-25",
@@ -1692,7 +1706,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 660
+      "words": 660,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m01-classical-and-contemporary-theory/l04-foucault-and-discourse-power": {
       "date": "2026-12-25",
@@ -1703,18 +1724,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 650
+      "words": 650,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m01-classical-and-contemporary-theory/l05-bourdieu-and-linguistic-capital": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 663,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m02-empirical-research-methodologies/l01-designing-empirical-writing-studies": {
       "date": "2026-12-25",
@@ -1725,7 +1762,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 648
+      "words": 648,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m02-empirical-research-methodologies/l02-conducting-qualitative-case-studies": {
       "date": "2026-12-25",
@@ -1736,7 +1780,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 657
+      "words": 657,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m02-empirical-research-methodologies/l03-coding-textual-data-thematically": {
       "date": "2026-12-25",
@@ -1747,7 +1798,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m02-empirical-research-methodologies/l04-administering-writing-center-surveys": {
       "date": "2026-12-25",
@@ -1758,7 +1816,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 656
+      "words": 656,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m02-empirical-research-methodologies/l05-synthesizing-mixed-methods-findings": {
       "date": "2026-12-25",
@@ -1769,7 +1834,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m03-pedagogy-and-composition-theory/l01-history-of-composition-studies": {
       "date": "2026-12-25",
@@ -1780,7 +1852,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 647
+      "words": 647,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m03-pedagogy-and-composition-theory/l02-designing-process-oriented-syllabi": {
       "date": "2026-12-25",
@@ -1791,7 +1870,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m03-pedagogy-and-composition-theory/l03-responding-to-student-writing": {
       "date": "2026-12-25",
@@ -1802,7 +1888,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m03-pedagogy-and-composition-theory/l04-implementing-peer-review-workshops": {
       "date": "2026-12-25",
@@ -1813,18 +1906,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m03-pedagogy-and-composition-theory/l05-assessing-student-portfolios": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m04-advanced-stylistics-and-aesthetics/l01-micro-syntax-and-prose-rhythm": {
       "date": "2026-12-25",
@@ -1835,7 +1944,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 659
+      "words": 659,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m04-advanced-stylistics-and-aesthetics/l02-figurative-networks-and-motifs": {
       "date": "2026-12-25",
@@ -1846,7 +1962,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 658
+      "words": 658,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m04-advanced-stylistics-and-aesthetics/l03-subverting-syntactic-expectations": {
       "date": "2026-12-25",
@@ -1857,7 +1980,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 658
+      "words": 658,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m04-advanced-stylistics-and-aesthetics/l04-voice-of-academic-authority": {
       "date": "2026-12-25",
@@ -1868,18 +1998,34 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m04-advanced-stylistics-and-aesthetics/l05-translating-complex-theory-smoothly": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [],
+      "fixes": [
+        "independent verification: corrected defect found on skeptical re-read"
+      ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m05-global-and-translingual-practices/l01-challenging-standard-english-ideology": {
       "date": "2026-12-25",
@@ -1890,7 +2036,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 653
+      "words": 653,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m05-global-and-translingual-practices/l02-translating-rhetorical-strategies": {
       "date": "2026-12-25",
@@ -1901,7 +2054,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 659
+      "words": 659,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m05-global-and-translingual-practices/l03-localizing-technical-documentation": {
       "date": "2026-12-25",
@@ -1912,7 +2072,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 657
+      "words": 657,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m05-global-and-translingual-practices/l04-post-colonial-discourse-analysis": {
       "date": "2026-12-25",
@@ -1923,7 +2090,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 662
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m05-global-and-translingual-practices/l05-designing-cross-cultural-dialogues": {
       "date": "2026-12-25",
@@ -1934,7 +2108,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 649
+      "words": 649,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m06-thesis-prospectus-and-defense/l01-identifying-the-scholarly-gap": {
       "date": "2026-12-25",
@@ -1945,7 +2126,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 664
+      "words": 664,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m06-thesis-prospectus-and-defense/l02-drafting-the-thesis-statement": {
       "date": "2026-12-25",
@@ -1956,7 +2144,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 651
+      "words": 651,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m06-thesis-prospectus-and-defense/l03-structuring-the-chapter-outline": {
       "date": "2026-12-25",
@@ -1967,7 +2162,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 662
+      "words": 662,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m06-thesis-prospectus-and-defense/l04-anticipating-committee-objections": {
       "date": "2026-12-25",
@@ -1978,7 +2180,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 661
+      "words": 661,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "rhetoric-and-writing/m91-masters-level/m06-thesis-prospectus-and-defense/l05-defending-the-research-prospectus": {
       "date": "2026-12-25",
@@ -1989,7 +2198,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 650
+      "words": 650,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

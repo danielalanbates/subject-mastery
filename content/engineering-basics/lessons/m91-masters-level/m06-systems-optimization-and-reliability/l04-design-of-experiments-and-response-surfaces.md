@@ -42,6 +42,8 @@ Students should also archive graded plans with dated revisions. Versioned grades
 
 Students should also share graded plans in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded plans with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Design experiments factor spaces simulations efficiently planning response surfaces surrogate models fitting runs planned predictions responses.
 - Factorial designs two level main effects interactions estimating fractional matrices constructing manually aliasing risks teaching small cases.

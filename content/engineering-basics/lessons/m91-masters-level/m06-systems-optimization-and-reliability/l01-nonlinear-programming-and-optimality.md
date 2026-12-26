@@ -42,6 +42,8 @@ Students should also archive graded formulations with dated revisions. Versioned
 
 Students should also share graded formulations in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded formulations with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Nonlinear programming conditions optimality Kuhn Tucker Karush characterizing constraints inequality equality under qualifications constraint theory.
 - Convex optimization foundations feasible convex sets global minima guaranteeing local conditions sufficient problems design sample testing convexity.

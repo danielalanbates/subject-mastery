@@ -42,6 +42,8 @@ Students should also archive graded formulations with dated revisions. Versioned
 
 Students should also share graded formulations in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded formulations with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Multidisciplinary design optimization frameworks disciplines coupled coordinating system optima toward thermal controls structures aerodynamics trades variables shared through.
 - MDO formulations problem disciplinary analyses variables exchanging constraints coupling formally graph coupling diagramming sizing aircraft one pathways iteration revealing.

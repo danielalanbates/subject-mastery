@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Metaheuristic global search optimization rugged landscapes gradients without genetic annealing simulated swarm particle algorithms stochastic exploring.
 - Simulated annealing temperature acceptance minima local escaping probabilistically cooling schedules varying test function rugged annealing practice dynamics acceptance revealing.

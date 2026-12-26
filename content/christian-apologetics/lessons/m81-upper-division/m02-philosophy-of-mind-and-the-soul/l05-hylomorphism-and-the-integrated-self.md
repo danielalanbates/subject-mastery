@@ -31,7 +31,7 @@ Students should also examine soul faculties vegetative sensitive intellectual hi
  Faculty hierarchies diagrammed students see organism powers souls actually organize.
 
 Students should note rational soul operations intellection willing separable subsistence Aquinas arguments. Operations powers souls subsist intellect acts. Integrated self advanced level is Thomistic subsistence arguments. Intellect operates immaterially. Souls subsist persons incompletely.
-
+ Subsistence arguments Thomistic texts rewarding close student reading habits build.
 
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.

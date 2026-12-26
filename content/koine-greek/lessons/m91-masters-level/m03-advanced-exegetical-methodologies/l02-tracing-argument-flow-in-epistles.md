@@ -26,6 +26,8 @@ Students should also connect discourse markers modern discourse grammar analyses
 
 Students should also map gar oun markers cumulative epistle outlines arguments. Connector chains structure Romans reasoning inferential joints.
 
+Students should also diagram Romans flow hierarchical propositions visually students. Thesis developments outlines visual expose reasoning Pauline epistle.
+
 ## Key ideas
 - Gar inferential reasons grounds Paul epistolary argument connectors discourse markers.
 - Oun inferential consecutive transitions therefore conclusions particle functions epistles.

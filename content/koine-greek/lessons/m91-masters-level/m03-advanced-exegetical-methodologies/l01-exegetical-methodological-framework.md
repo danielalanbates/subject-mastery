@@ -26,6 +26,8 @@ Students should also connect framework to preaching exposition demands. Exposito
 
 Students should also separate observation interpretation stages explicitly written procedures. Discipline stage prevents eisegesis agendas contemporary importing texts.
 
+Students should also cathologize Carson fallacies checklists exegetical systematic students. Recognition inoculates vigilance hermeneutical interpretations biblical errors.
+
 ## Key ideas
 - Hirsch validity authorial intent genre observation interpretation application stages framework.
 - Thiselton hermeneutics fusion horizons reader author text understandings historical consciousness.

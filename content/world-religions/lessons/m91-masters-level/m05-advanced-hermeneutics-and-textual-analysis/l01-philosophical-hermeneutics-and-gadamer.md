@@ -30,6 +30,12 @@ Students should also keep a hermeneutic concepts log for this module. Entries sh
 
 Students should then re-read Gadamer passage in seminar. Slow reading exposes dialectical moves summaries flatten. Discussion debates moves directly. Primary hermeneutics corrects application slogans here.
 
+Students should also log hermeneutic concepts from assigned readings. Logged concepts become seminar application material.
+
+Students should also present Gadamerian readings in seminar rotation. Spoken fusion defense sharpens safeguard claims.
+
+Students should also archive presented readings with dated revisions. Versioned readings show evolving safeguard judgment.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

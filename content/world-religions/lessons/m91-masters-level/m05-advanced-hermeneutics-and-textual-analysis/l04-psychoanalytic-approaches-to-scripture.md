@@ -30,6 +30,12 @@ Students should also keep a psychoanalytic readings log for this module. Entries
 
 Students should then re-read Freud passage in seminar. Slow reading exposes argumentative force summaries soften. Discussion debates force versus evidence directly. Primary psychoanalysis corrects dismissive caricatures here.
 
+Students should also log psychoanalytic readings from assigned texts. Logged readings become seminar fit material.
+
+Students should also present psychoanalytic briefings in seminar rotation. Spoken fit defense sharpens framework claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving fit judgment.
+
 ## Key ideas
 - Psychoanalytic scripture desire repression family dynamics unconscious symbolism Freud Jung Lacan frameworks rival.
 - Freud illusion obsessional neurosis religion critique fair restatement theological replies before major interlocutor honoring.

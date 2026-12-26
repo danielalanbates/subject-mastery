@@ -30,6 +30,12 @@ Students should also keep a postcolonial readings log for this module. Entries s
 
 Students should then re-read Sugirtharajah passage in seminar. Slow reading exposes postcolonial moves summaries flatten. Discussion debates moves directly. Primary postcolonial work corrects Western defaults here.
 
+Students should also log postcolonial readings from assigned texts. Logged readings become seminar method material.
+
+Students should also present postcolonial briefings in seminar rotation. Spoken empire defense sharpens method claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving method judgment.
+
 ## Key ideas
 - Postcolonial reading empire resistance hybrid identity biblical Quranic rereading colonial missions liberation movements interrogation.
 - Said Bhabha Spivak orientalism hybridity subaltern voice foundations theory plain restatement jargon shielding prevention.

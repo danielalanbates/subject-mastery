@@ -30,6 +30,12 @@ Students should also keep a deconstruction moves log for this module. Entries sh
 
 Students should then re-read Derrida passage in seminar. Slow reading exposes textual moves summaries flatten. Discussion debates moves directly. Primary deconstruction corrects popular distortions here.
 
+Students should also log deconstructive moves from assigned readings. Logged moves become seminar residue material.
+
+Students should also present deconstructive briefings in seminar rotation. Spoken reversal defense sharpens residue claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving residue judgment.
+
 ## Key ideas
 - Deconstruction Derrida differance meaning differs defers sign chains final presence absence unstable oppositions.
 - Binary reversal speech writing nature culture presence absence hierarchies inverting analysis procedures practice.

@@ -30,6 +30,12 @@ Students should also keep a reader responses log for this module. Entries should
 
 Students should then re-read Iser passage in seminar. Slow reading exposes gap theory moves summaries flatten. Discussion debates moves directly. Primary reader theory corrects relativist slogans here.
 
+Students should also log reader responses from assigned readings. Logged responses become seminar constraint material.
+
+Students should also present reader response briefings in seminar rotation. Spoken gap defense sharpens safeguard claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving safeguard judgment.
+
 ## Key ideas
 - Reader response meaning event text reader between affective poetics emotions aroused interpretation shaping study.
 - Fish interpretive communities strategies communal socially learned meaning production disagreement sample testing demonstration.

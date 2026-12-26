@@ -26,6 +26,8 @@ Students should also address forgery detection inscription wise. Fakes often bet
 
 Students should also photograph stones raking light conditions. Oblique illumination reveals cut depths letter grooves. Imaging conditions should recorded metadata wise.
 
+Students should also record squeezes provenances stones find contexts. Paper archives preserve readings lost originals damaged. Documentation outlives stones.
+
 ## Key ideas
 - Early Roman archaic alphabets lapidary scripts boustrophedon letter forms directions.
 - Lapis Niger Forum Duenos vase Praeneste fibula inscriptions rituals prayers curses.

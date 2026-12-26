@@ -26,6 +26,8 @@ Students should also address digital palaeography imaging multispectral. Ultravi
 
 Students should also date hands comparative tables feature wise. Anchored samples reduce uncertainty attributions manuscript. Systems outperform impressions solitary.
 
+Students should also visit scriptoria reconstructions museum exhibits. Tangible writing environments illuminate scribal labor. Material contexts deepen palaeography.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

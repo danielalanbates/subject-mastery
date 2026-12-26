@@ -26,6 +26,8 @@ Students should also connect emendation to translation choices. Interpreters mus
 
 Students should also test conjectures meter sense grammar against. Triple constraints validate restorations proposed. Plausibility requires convergence criteria multiple.
 
+Students should also print conjectures apparatus discussion accompanying. Readers evaluate plausibility evidence presented transparently. Argumentation should accompany emendations bold.
+
 ## Key ideas
 - Emendatio ope ingenii conjectures corruptions divination ingenuity Housman Bentley.
 - Madvig critical principles necessity plausibility recensio examinatio diagnosis steps.

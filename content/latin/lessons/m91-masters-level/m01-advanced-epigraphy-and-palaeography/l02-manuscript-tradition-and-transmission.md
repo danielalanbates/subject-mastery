@@ -26,6 +26,8 @@ Students should also address digital stemmatics computational phylogenetics. Alg
 
 Students should also collate manuscripts multiple witnesses fully before stemmata. Partial collations mislead genealogical arguments stemmatic. Completeness is recensio foundation methodological.
 
+Students should also identify codices descripti eliminations before stemmata. Copied copies add no independent evidence witnesses. Eliminatio prevents false genealogies.
+
 ## Key ideas
 - Manuscript witnesses scribal copies families classifications codices archetypes stemmata.
 - Lachmann recensio examinatio emendatio eliminatio codices descripti editorial method.

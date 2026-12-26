@@ -26,6 +26,8 @@ Students should also address digital abbreviation expansion tools. Databases sug
 
 Students should also transcribe abbreviations diplomatic editions scholarly wise. Original signs remain visible readers scholarly. Expansion conventions should stated prefatory.
 
+Students should also expand common suspensions drills timed practice. Speed matters reading archival manuscripts daily. Fluency emerges repetition drills systematic.
+
 ## Key ideas
 - Suspensions contractions macrons bars curls lines medieval abbreviation systems signs.
 - Nomina sacra sacred names divine special Christian manuscript symbols conventions.

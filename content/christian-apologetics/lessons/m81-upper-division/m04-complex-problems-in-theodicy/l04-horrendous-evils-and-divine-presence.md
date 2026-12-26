@@ -1,0 +1,26 @@
+# Horrendous Evils and Divine Presence
+
+Horrendous evils divine presence Marilyn McCord Adams horrendous evils incommensurate defeats lives participations meaning God closeness cruciform presence. Horrendous evils murders rapes tortures children genocides lives ruined prima facie never good can balances. Students must learn Adams meaning making evils integration identities God intimate presence sufferings eschatologies defeats. Horrendous evils advanced level is Adams defeat participation theodicy theology handles horrendous evils through meaning integrations.
+
+Adams horrendous evils definition students formalize. Evils participation prima facie makes lives not worth living horrendous categories children abuse wars genocides dehumanizations. Students should distinguish global greater goods soul making comparisons defeats person relative. Divine presence advanced level is participant defeat framework theodicy. Goods outweigh globally abstract. Defeats integrate personally meaningfully.
+
+Divine presence intimacy students examine Adams cruciform God suffers proximity horror participations. God intimate closeness sufferings Jesus cross identification horrors consolation solidarity theologies. Students should test presence claims trauma sufferers pastoral theologies. Horrendous evils advanced level is divine solidarity suffering theologies. God close suffers. Cross participates horror identification.
+
+Defeat eschatologies students analyze compensations integrations identities healed memories lives worthwhile finally. Adams defeats integrated identities retrospective meanings confrontations God face worthwhileness. Students should assess eschatological defeats participation requirements resurrection healing. Divine presence advanced level is eschatological meaning theodicy. Evils defeated eschatologically. Lives become worth living retrospectively.
+
+For practice analyze horrendous evil case Adams defeat presence eschatology greater goods comparisons. Horrendous Evils and Divine Presence at advanced level is horrendous defeats participatory meanings cruciform theologies. Students distinguishing global person relative goods argue evil theodicy pastorally precisely. Horrors participated personally. God presence defeats meanings.
+
+Adams anti greater goods arguments students study soul making criticisms global balances persons faces. Marilyn Adams against Hick soul making insufficient horrendous evils persons. Students should compare Adams defeats Hick constructions theodicies. Horrendous evils advanced level is Adams Hick debates theodicy. Balances abstract persons. Defeats integrate individually.
+
+Trauma participation theologies students examine survivors meanings testimonies horrors God closeness presence silences. Trauma literature theologies sufferings participations pastoral psychologies. Students should handle horrendous cases pastorally philosophically integratedly. Divine presence advanced level is trauma theology pastoral care. Survivors participate horrors. Presence comforts sufferings intimately.
+
+
+Students should write Adams defeat analyses horrendous case genocide child abuse integration eschatology. Case studies participation defeats God presence pastoral responses. Horrendous evils advanced level is Adams case theodicy applications. Cases horror participations. Defeats require integrations eschatological.
+
+
+## Key ideas
+- Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
+- Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.
+- Divine intimacy cruciform solidarity sufferings Jesus cross horror identifications presence theologies offer.
+- Eschatological healings resurrections memories confrontations integrations lives worthwhileness finally defeats.
+- Pastoral trauma participation requirements horrendous theodicies meanings sufferers persons directly meet must.

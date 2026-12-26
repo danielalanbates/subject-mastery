@@ -1,0 +1,26 @@
+# Divine Sovereignty and Human Freedom
+
+Divine sovereignty human freedom providence determinisms libertarian freedoms compatibilities Arminian Calvinist models God controls creatures choose. Sovereignty meticulous providence exhaustive definite foreknowledge middle knowledge open futures models God knowledge freedom openness. Students must learn providence freedom systems theological determinisms libertarianisms open theism Molinism Boethian eternity. Sovereignty freedom advanced level is providence metaphysics theologies liberties. God sovereign. Humans responsible nevertheless.
+
+Meticulous providence Calvinist models students reconstruct. Exhaustive sovereignty foreordination whatsoever comes pass means ends evil permissions decrees. Students should formalize Reformed providence compatibilist freedoms responsibility cases. Divine sovereignty advanced level is meticulous providence theology arguments. Decrees ordain whatsoever. Agents act voluntarily compatibly.
+
+Molinist middle knowledge students examine. God knows counterfactuals creaturely freedoms worlds feasible inserts providence sovereign libertarian freedoms preserved. Students should assess grounding objections counterfactual truths God middle knowledge models. Human freedom advanced level is Molinist providence counterfactuals systems. Counterfactuals true prevolitionally. God selects worlds freely creatures act.
+
+Open theism libertarian futures students evaluate. God dynamic knowledge future freedom genuine risks open futures settledness providence models. Students should test open future epistemologies exhaustive definite foreknowledge texts arguments. Sovereignty freedom advanced level is open future theology debates. Futures open God. Knowledge dynamic relationally.
+
+For practice model providence freedom systems counterfactuals decrees compatibilities libertarianisms theological texts cases. Divine Sovereignty and Human Freedom at advanced level is meticulous middle open providence metaphysics theologies. Students formalizing controls choices argue sovereignty freedom precisely. God ordains wills. Creatures choose freely models vary.
+
+Boethian timeless eternity models students examine God eternal present futures foreknowledge freedoms compatibilities. Boethius Consolation eternity timeless perspectives temporal events freedoms preserved. Students should compare timeless open middle knowledge providence systems. Sovereignty freedom advanced level is eternity providence metaphysics. God timeless sees. Futures present eternally.
+
+Process God open futures students examine relational dynamic God knowledge worlds risks freedoms love. Open theism process philosophies God futures unsettled relationships. Students should test openness texts exhaustive foreknowledge Isaiah prophecies. Human freedom advanced level is open process theologies. Gods risk futures. Prophecies settle texts contextually.
+
+
+Students should formalize meticulous providence arguments decrees permissions compatibilities texts cases. Reformed confessions providence sovereignty freedoms voluntary actions. Divine sovereignty advanced level is confessional providence systems. Decrees ordain whatsoever come to pass Westminster language.
+
+
+## Key ideas
+- Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
+- Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.
+- Molinist middle knowledge counterfactuals feasible worlds libertarian freedoms sovereignty preserve God.
+- Open theism dynamic futures genuine liberties exhaustive foreknowledge denies God risks relationships.
+- Boethian eternity timeless knowledge futures present God providence freedom compatibilities models alternative.

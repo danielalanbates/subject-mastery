@@ -1,0 +1,26 @@
+# The Problem of Divine Silence
+
+Problem divine silence hiddenness God apparent absence nonresistant nonbelievers relationships love epistemic arguments Schellenberg hidden God. Hiddenness arguments God perfect love relationships conscious reciprocal awareness persons seek nonresistant unbelief evidences. Students must learn divine hiddenness arguments theistic replies voluntary unbelief cognitive diversities relational epistemologies. Divine silence advanced level is hidden God philosophy arguments replies. God hidden apparently. Nonresistant lack beliefs apparently.
+
+Schellenberg hiddenness argument students formalize. Perfectly loving God existent relationships conscious reciprocity access believers nonresistant nonbelievers existence defeats. Students should reconstruct premises objections cognitive disability cultural upbringings freedom defenses. Problem divine silence advanced level is Schellenberg relational argument theodicies. Love seeks relationships. Absence defeats love apparently.
+
+Nonresistant nonbelief cases students examine persons honestly seeking God no belief experiences arguments cultures. Seekers examine evidences prayers relationships no conscious God awareness. Students should distinguish resistant culpable unbelief nonresistant cases epistemic conditions. Divine silence advanced level is nonresistance unbelief epistemology. Seekers lack beliefs. Resistances absent culpably.
+
+Theistic replies hiddenness students assess voluntary unbelief suppression Romans freedoms relationships goods soul making epistemic distances. Hiddenness goods autonomy seekers search values cognitive limitations fallen conditions defenses. Students should test replies nonresistant cases love relationships expectable accesses. Problem silence advanced level is hiddenness replies evaluations. Suppressors resist God. Searchers seek distances lovingly maybe.
+
+For practice formalize Schellenberg argument nonresistant cases theistic replies love expectations evaluations. The Problem of Divine Silence at advanced level is hidden God relational epistemology nonbelief arguments. Students distinguishing resistant nonresistant unbelief argue hiddenness responsibly pastorally. Seekers search sincerely. Silence apparently absents God.
+
+Religious experience evidences hiddenness students assess prayers answered feelings absences arguments testimonies. Experiences divine presences absences seeker reports hiddenness evidences. Students should weigh testimonies conscious God awareness relations. Problem divine silence advanced level is experiential hiddenness evidences. Presences felt sometimes. Absences felt others sought.
+
+Cognitive science religion hiddenness students survey agency detection hyperactive minds gods beliefs cultural transmissions explanations. CSR god beliefs byproducts faculties environments hiddenness explanations. Students should test cognitive explanations theistic sensus competing models. Divine silence advanced level is CSR hiddenness debates epistemologies. Minds hyperdetect agents. Cultures transmit gods.
+
+
+Students should interview testimonies seekers nonresistant beliefs arguments experiences hiddenness cases attitudes. Seeker narratives prayers studies searches unbelief conditions. Problem divine silence advanced level is seeker testimonial epistemology. Seekers report absences. Resistances vary persons.
+
+
+## Key ideas
+- Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
+- Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.
+- Resistant unbelief suppression culpable voluntary blindness Romans one truth suppressions contrast distinction.
+- Theistic replies freedoms soul making distances cognitive limitations hiddenness goods autonomy defend.
+- Perfect love relationships expectable awareness reciprocity hiddenness objections theists answer love conditions.

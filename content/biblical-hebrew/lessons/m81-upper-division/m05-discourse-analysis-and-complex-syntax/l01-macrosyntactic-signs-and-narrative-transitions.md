@@ -29,7 +29,7 @@ Students should outline narrative pericopes waw chains backgrounds boundaries he
  Outlines built waw chains make narrative structures students assignments can actually defend.
 
 Narrative outline assignments students complete Genesis episodes wayyiqtol chains backgrounds summaries headings. Outlines pericopes evidence arguments structures examiners can inspect. Macrosyntactic advanced level is outlineable narrative grammar. Outlines defend segmentations. Headings argue episodes.
- Segmentations defended outlines survive examiners questions wayyiqtol chains actually support. Chains examined closely support segmentations students defend outlines submitted. Submitted outlines examiners inspect chains students marked. Outlines submitted examinations should show chains marked clause by clause.
+ Segmentations defended outlines survive examiners questions wayyiqtol chains actually support. Chains examined closely support segmentations students defend outlines submitted. Submitted outlines examiners inspect chains students marked. Outlines submitted examinations should show chains marked clause by clause. Clause by clause marking makes segmentation arguments examinable by peers.
 
 ## Key ideas
 - Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.

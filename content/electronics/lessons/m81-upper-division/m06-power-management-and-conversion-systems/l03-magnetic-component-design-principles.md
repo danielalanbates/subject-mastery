@@ -20,7 +20,7 @@ Students should also account for proximity-effect losses in multi-layer windings
 
 
 Students should also select core materials by frequency and flux density in a comparison exercise. Ferrites serve high frequencies at modest flux densities. Powdered iron handles higher flux with distributed gaps and softer saturation. Amorphous and nanocrystalline cores serve specialised low-loss niches. Students should justify material choice from loss curves at operating temperature. Core material is a frequency-and-flux decision, not a default.
-
+ Students should justify core material choice from loss curves at operating temperature and flux density.
 
 ## Key ideas
 - Area products core windows inductances currents flux densities frequencies Steinmetz losses selections core size method design.

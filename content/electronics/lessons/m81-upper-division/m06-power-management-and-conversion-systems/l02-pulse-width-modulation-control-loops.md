@@ -20,7 +20,7 @@ Students should also examine subharmonic oscillations in peak current-mode contr
 
 
 Students should also measure loop Bode responses with a network analyzer in the laboratory session. They inject a small perturbation through a coupling network and sweep frequency. Measured crossover and margins should be compared with simulated compensator predictions. Discrepancies usually reveal layout inductance or sense-resistor parasitics. Loop measurement closes the design-verify cycle honestly. Simulation alone never proves a shipped regulator stable.
-
+ indeed.
 
 ## Key ideas
 - Voltage mode error amplifiers compensators type II III output ESR poles zeros crossover phase margins placements.

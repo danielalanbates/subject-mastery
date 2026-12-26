@@ -1,0 +1,21 @@
+# Nyquist Stability Criterion
+
+Nyquist stability criterion encirclements critical point minus one open loop poles right half plane closed loop poles counts mapping argument principle. Nyquist plots students draw frequency responses s contours mappings clockwise counterclockwise encirclements unstable open poles. Students must learn Nyquist criterion derivations argument principle gain phase margins encirclement counts closed stabilities. Nyquist advanced level is contour mapping encirclement stability theorem. Open poles unstable P encirclements N closed poles Z equals P plus N relation counts.
+
+Argument principle students apply contour integrals logarithmic derivatives zeros poles enclosed mappings winding numbers origins images curves. Students should map imaginary axis frequency responses right half contours clockwise encirclements minus one point closed instabilies. Advanced electronics level is Nyquist mapping argument principle foundations. Contours map onto curves images. Winding counts zeros poles differences enclosed region.
+
+Gain phase margins students read Nyquist crossings unity circles minus one eighty phases distances stability robustness gain margins phase margins encirclement proximities. Students should relate Bode margins Nyquist distances critical point robustness delays unmodeled poles zeros. Nyquist stability advanced level is critical point distance margins encirclements. Unity crossings phases hundred eighty margins phase. Minus one eighty crossings magnitudes margins gain below unity stable encirclements absent.
+
+Conditionally stable systems students examine multiple crossings encirclements gains ranges open poles rights Nyquist pathologies Bode misleading margins. Conditional stabilities gain intervals stable bands encirclements disappear reappear magnitude crossings systems. Students should diagnose conditional gains Nyquist plots Bode gain phase margins ambiguities. Advanced electronics level is conditional stability Nyquist encirclements. Crossings multiple critical point encircle gains ranges conditionally stable bands systems.
+
+For practice draw Nyquist plots count encirclements open poles closed stabilities margins conditionally crossings gains ranges. Nyquist Stability Criterion at advanced level is argument principle contour mappings critical point encirclements. Students determining Z P N relations predict closed loop poles stabilities feedback systems gains delays dynamics unmodeled orders Nyquist plots measured frequency responses experimentally controllers plants servos opamp feedback loops oscillations margins.
+
+Students should draw Nyquist plots for a third-order servo loop at three gain settings in a laboratory exercise. At low gain the plot avoids encircling minus one and the closed loop is stable. Raising gain eventually encircles the critical point once and oscillation begins. Students should record the gain at encirclement onset and compare it with Bode gain margin predictions. Agreement between graphical criteria builds trust in both methods. Disagreement usually traces to a sign error in the loop transmission.
+
+
+## Key ideas
+- Argument principle contour mappings logarithmic zeros poles winding numbers images curves enclosed count theorem.
+- Nyquist plots frequency responses imaginary axis contours critical point minus one encirclements map.
+- Open unstable poles P right half closed unstable Z equals P plus N encirclements clockwise count.
+- Gain phase margins unity minus one eighty crossings distances critical point robustness measures margins.
+- Conditionally stable multiple crossings encirclements gain bands disappear reappear Nyquist pathologies Bode margins mislead.

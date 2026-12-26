@@ -19,6 +19,9 @@ Students should also examine nomadic maritime confederations among sea peoples, 
 Students should also study climate variability effects on steppe carrying capacities during environmental history exercises. Drought sequences triggered migrations and raiding surges observable in ice core correlations. Students should correlate paleoclimate proxies against political event chronologies cautiously without determinism. Climate stress mediated through pasture competition and herd mortality mechanisms. Environmental shocks amplify confederation cohesion or fragmentation depending succession states.
  Succession states determine outcomes when climate stress amplifies confederation dynamics steppe-wide. indeed in steppe history.
 
+Students should also study Yamnaya and other ancient wagon cultures during archaeology-linked history exercises. Kurgan burial complexes materialize hierarchy and mobility ideologies steppe-wide. Students should connect archaeological correlates to later confederation descriptions cautiously. Deep-time steppe formations precede textual empires by millennia. Archaeological literacy prevents text-bound nomadism origins errors.
+
+
 ## Key ideas
 - Nomadic confederations mobilized through kinship and charisma enabling conquest yet fragmenting across succession crises.
 - Diplomacy encoded hierarchy bargaining through marriage alliances, gift rituals, and border market protocols ceremonially.

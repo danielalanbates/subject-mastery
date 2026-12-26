@@ -19,6 +19,9 @@ Students should also examine postcolonial military interventions in domestic pol
 Students should also analyze liberation movement party-states transforming guerrilla structures into ruling apparatuses during comparative study. Cadre networks, mass organizations, and security organs persisted from struggle organizations into governments. Students should trace institutional continuities between bush administrations and postcolonial ministries. Revolutionary legitimacy sustained ruling parties decades beyond independence events sometimes. Movement-to-state conversions shape democratic transition prospects significantly.
  Significantly prospects for democratic transition are shaped by movement-to-state conversions historically. indeed.
 
+Students should also study capital city building as postcolonial state symbolism during urban history study. Brasilia, Abuja, and Dodoma projects projected developmental futures through monumental planning. Students should evaluate capital relocations by accessibility, cost, and legitimacy functions performed. New capitals materialize sovereignty claims against inherited colonial geographies deliberately. Urban form encodes postcolonial state aspirations visibly.
+
+
 ## Key ideas
 - Postcolonial states inherited colonial boundaries and bureaucracies constraining sovereign institution-building after independence.
 - Developmental states disciplined capital through pilot agencies while import-substitution regimes faltered comparatively across regions.

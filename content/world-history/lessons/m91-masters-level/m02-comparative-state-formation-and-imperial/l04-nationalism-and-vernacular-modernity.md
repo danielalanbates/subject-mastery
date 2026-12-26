@@ -19,6 +19,9 @@ Students should also examine vernacular modernities in popular culture through c
 Students should also study failed nationalisms and regional movements resisting central standardization during comparative study. Quebec, Catalonia, and Kurdish language movements expose nation-state congruence assumptions incomplete. Students should analyze minority vernacular publishing as counterpublic nationalism infrastructurally. Stateless nationalisms replicate forms while contesting territorial sovereignty claims simultaneously. Vernacular modernity operates multiscalarly against centralizing projects.
  Against centralizing projects multiscalarly operates vernacular modernity through counterpublic infrastructures. indeed.
 
+Students should also examine sports nationalism through Olympic and football spectacles performing sovereignty rituals globally during cultural study. Medal tables and hosting bids convert athletic outcomes into prestige currencies nationally. Students should analyze broadcasting commentary vernacularizing global events into national narratives locally. Sporting nationalism supplements textual and educational nation-building channels. Mega-events reveal soft power competitions materially.
+
+
 ## Key ideas
 - Print capitalism, schooling, and state projects conjuncturally produce national consciousness against monocausal theories singly.
 - Vernacular modernity theories divide material adoption from spiritual autonomy in anticolonial nationalist thought distinguishingly.

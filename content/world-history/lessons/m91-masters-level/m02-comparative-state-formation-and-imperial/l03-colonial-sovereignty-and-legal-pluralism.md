@@ -19,6 +19,9 @@ Students should also examine treaty regimes governing indigenous sovereignty in 
 Students should also examine Islamic legal pluralism under colonial rule in Malaya and northern Nigeria during comparative study. British courts subordinated sharia jurisdictions to repugnancy clauses filtering Islamic norms selectively. Students should trace accommodation outcomes for family and commercial law domains separately. Religious legal autonomy survived partially within indirect rule architectures designedly. Pluralism outcomes vary by domain sensitivity to imperial interests.
  Imperial interests sensitivity by domain determines pluralism outcomes within indirect rule architectures. indeed.
 
+Students should also analyze colonial censuses classifying religious and caste identities governing personal law jurisdictions during enumeration study. Categories enumerated became claimable rights-bearing identities through legal mobilization subsequently. Students should trace how census schedules froze fluid affiliations administratively. Enumeration and jurisdiction co-produced communal legal subjects effectively. Demographic governance thus shaped plural legal orders foundationally.
+
+
 ## Key ideas
 - Colonial legal pluralism layered metropolitan courts over customary jurisdictions allocating forums by person and place.
 - Codification froze fluid customs through selective elder voices while litigants exploited forum choices strategically.

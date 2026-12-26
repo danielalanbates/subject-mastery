@@ -19,6 +19,9 @@ Students should also examine agrarian bureaucratic literacy through scribal trai
 Students should also analyze price inflation effects on salaried bureaucracies during monetary history study. Silver inflows from Americas disrupted Ottoman and Ming fiscal balances through price revolutions. Students should trace salary erosion consequences for official corruption incentives quantitatively. Monetary shocks destabilized agrarian bureaucracies independent of harvest failures. Fiscal crises patterns cross imperial contexts comparably instructively.
  Instructively comparably across imperial contexts patterns of fiscal crisis emerge from monetary shocks. indeed.
 
+Students should also compare crop-lien systems and hacienda debt peonage tying labor to estates during agrarian labor study. Commercialization intensified extraction through credit-default mechanisms despite abolition chemistries. Students should trace how cash cropping restructured bargaining between landlords and tenants. Agrarian bureaucracy studies must include labor coercion beyond tax levies formally. Fiscal extraction and labor control interlocked historically.
+
+
 ## Key ideas
 - Tributary indirect rule extracted resources while preserving local governance balancing fiscal reach against legitimacy costs.
 - Cadastral surveys and revenue assignments bureaucratically mediated extraction from cultivators through intermediary chains.

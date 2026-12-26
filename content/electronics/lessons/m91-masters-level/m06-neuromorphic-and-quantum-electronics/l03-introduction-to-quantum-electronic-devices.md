@@ -30,6 +30,12 @@ Students should also keep a quantum devices log for this module. Entries should 
 
 Students should then re-read qubit tutorial passage in seminar. Slow reading exposes two level reasoning summaries flatten. Discussion debates platform assumptions directly. Primary quantum device texts correct hype habits here.
 
+Students should also log qubit platforms from assigned readings. Logged platforms become seminar coherence material.
+
+Students should also present platform briefings in seminar rotation. Spoken confidence defense sharpens investment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
+
 ## Key ideas
 - Introduction quantum electronic devices platforms qubit superconducting semiconductor fabricated covering devices quantum charge illustrating boxes pair Cooper transistors electron single systems level two mastering before studies fabrication device students first confusion hype quantum preventing qubits.
 - Two level systems quantum superposition states bases qubit defining sphere Bloch using states qubit representing carefully geometry sphere Bloch using states qubit representing geometry careful intuition control quantum grounding.

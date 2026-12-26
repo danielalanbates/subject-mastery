@@ -30,6 +30,12 @@ Students should also keep a spiking hardware log for this module. Entries should
 
 Students should then re-read Mead neuromorphic passage in seminar. Slow reading exposes founding vision reasoning summaries flatten. Discussion debates vision adequacy directly. Primary neuromorphic texts correct hardware folklore here.
 
+Students should also log spiking architectures from assigned readings. Logged architectures become seminar benchmark material.
+
+Students should also present spiking briefings in seminar rotation. Spoken energy defense sharpens investment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving investment judgment.
+
 ## Key ideas
 - Spiking neural network hardware timing spike wise driven event information processing networks efficiencies energy asynchronously spikes sparse communicating neurons fire integrate leaky models neuron mastering before design architecture hardware students first folklore spike preventing models.
 - Leaky integrate fire dynamics neuron potentials membrane leak integrate inputs threshold reaching spikes emitting responses neuron simulating wise injection current sample intuition computation spiking grounding simulation.

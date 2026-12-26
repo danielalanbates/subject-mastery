@@ -30,6 +30,12 @@ Students should also keep a cryogenic electronics log for this module. Entries s
 
 Students should then re-read cryogenic CMOS review passage in seminar. Slow reading exposes low temperature reasoning summaries flatten. Discussion debates model adequacy directly. Primary cryogenic texts correct extrapolation habits here.
 
+Students should also log cryogenic electronics from assigned readings. Logged electronics become seminar budget material.
+
+Students should also present control briefings in seminar rotation. Spoken scaling defense sharpens commitment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving commitment judgment.
+
 ## Key ideas
 - Cryogenic CMOS control electronics temperatures cold deep at transistors conventional operating toward millikelvin processors quantum nearby control requiring electronics wiring load heat reducing physics device temperature low mastering before integration cryogenic students first errors extrapolation model temperature room preventing physics.
 - MOSFET cryogenic operation temperatures voltages threshold mobility freeze carrier out behaviors shifting wise devices sample shifts threshold cryogenic measuring modeling compact low temperature grounding measurement.

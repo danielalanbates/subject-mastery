@@ -26,7 +26,7 @@ Synonymous expansions Psalm lines students trace ground purpose second cola addi
  Second cola contributions argued explicitly separate careful parallelism analysis from label spotting exercises.
 
 Students should practice aligning Psalms proverbs cola columns notebook lines relations labels arguments. Synonymous expansions antithetic reversals labels second cola contributions argued sentences. Parallelism advanced level is alignment analysis habit. Columns reveal relations. Labels follow evidence.
- Alignment notebooks over a term turn Lowth labels into argued literary analyses.
+ Alignment notebooks over a term turn Lowth labels into argued literary analyses. Analyses labels second cola contributions argued explicitly examinations reward.
 
 ## Key ideas
 - Synonymous parallelism bicola second lines restate first synonyms repetitions intensifications senses.

@@ -28,7 +28,7 @@ Comparative gapping English Hebrew syntax students contrast verb sharing typolog
 Participle gapping restorations students practice bracketed translations passages Psalms prayers. Participial predicates shared cola lines supply second lines participial phrases. Students should restore participles agreements parallels. Ellipsis gapping advanced level is participial parallel syntax. Participles predicate doubly. Lines share structures.
 
 Object subject gapping drills students complete cola pairs restorations arguments. Gapped constituents brackets translations visibility interpretations readers can contest supplied words. Gapping verse advanced level is restoration transparency method. Brackets show supplements. Arguments own supplies.
- Visible brackets supplied words let peers contest restorations students propose passages.
+ Visible brackets supplied words let peers contest restorations students propose passages. Contested restorations visible brackets invite peers challenge supplements students supply.
 
 ## Key ideas
 - Gapping second cola verbs omitted shared first line parallel predicate structures supply.

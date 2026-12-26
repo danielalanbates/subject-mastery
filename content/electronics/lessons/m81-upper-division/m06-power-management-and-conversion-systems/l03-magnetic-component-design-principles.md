@@ -13,6 +13,9 @@ For practice design inductors transformers area products gaps wires losses therm
 Students should design a flyback transformer from an area-product calculation in a guided exercise. They specify primary inductance, peak current, turns ratio, and switching frequency. Flux swing limits then set turns, and window area sets wire sizes. Students should check leakage inductance and interwinding capacitance estimates. Those parasitics later dominate snubber and EMI design. Magnetics design therefore precedes circuit refinement, not follows it.
 
 
+Students should conclude by winding a small gapped inductor and measuring its inductance and saturation current. They sweep current and record inductance roll-off near saturation. Comparing measured roll-off with core datasheet curves validates the design turns. Students should also measure temperature rise at rated ripple current. Thermal verification completes magnetic design credibility. Paper designs that never meet copper and ferrite remain speculative.
+
+
 ## Key ideas
 - Area products core windows inductances currents flux densities frequencies Steinmetz losses selections core size method design.
 - Saturation flux peaks volt second duties temperatures curie materials ferrites powdered amorphous limits margins.

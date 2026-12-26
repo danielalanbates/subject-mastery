@@ -13,6 +13,9 @@ For practice budget thermal resistances select heatsinks airflow interfaces dera
 Students should budget junction-to-ambient resistance for a power transistor on a chassis-mounted heatsink. They allocate rises across junction-to-case, insulator, sink-to-air, and enclosure ambient heating. Students should compare the total against the datasheet absolute maximum junction temperature. A margin of at least twenty-five degrees is prudent design practice. They should also verify the budget at maximum ambient, not room temperature. Thermal budgets written for laboratory air fail in summer enclosures.
 
 
+Students should conclude by auditing an existing enclosure for thermal bottlenecks. They map component temperatures with an infrared camera under load. The hottest device rarely sits where the designer expected. Students should trace its heat path to ambient and find the largest resistance. Fixing that single resistance usually buys more margin than any other change. Thermal audits follow paths, not habits.
+
+
 ## Key ideas
 - Thermal resistances junction case interface sink ambient series temperature rises power dissipations budgets sum.
 - Heatsink fins surfaces extrusions natural forced airflow velocities pressure profiles orientations convection enhance.

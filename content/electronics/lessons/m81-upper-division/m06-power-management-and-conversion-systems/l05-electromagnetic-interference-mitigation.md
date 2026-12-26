@@ -13,6 +13,9 @@ For practice design mains filters shields gaskets grounding partitions layout lo
 Students should hunt a radiated emission source with a near-field probe in a laboratory exercise. They scan cables, apertures, and switching nodes while watching analyzer peaks. The largest loop area or unfiltered cable usually dominates the signature. Students should correlate probe findings with the failing frequency band. That correlation step separates luck from diagnosis. Near-field probing turns EMI debugging from folklore into method.
 
 
+Students should conclude by running a pre-compliance conducted-emissions scan on a laboratory supply. They compare quasi-peak readings against the applicable limit line. Students should identify whether failures sit at switching harmonics or broadband noise. Filter changes should then be justified by mode analysis, not trial and error. Pre-compliance data prevents certification surprises months later. EMI literacy is schedule insurance.
+
+
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
 - Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.

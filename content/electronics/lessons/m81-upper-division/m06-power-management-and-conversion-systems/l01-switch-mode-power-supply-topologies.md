@@ -13,6 +13,9 @@ For practice derive buck boost duties ripples flyback designs forward resets bri
 Students should size a buck converter inductor and output capacitor from a ripple specification in a design exercise. They choose switching frequency, allowable current ripple, and output voltage ripple. Inductance follows from volt-second balance during the on interval. Capacitance follows from charge delivered during the off interval. Students should then check discontinuous conduction at light load. That boundary check decides whether simple CCM formulas remain valid.
 
 
+Students should conclude by comparing buck, boost, and flyback topologies for three supplied applications. A laptop rail wants nonisolated buck efficiency, an LED driver wants isolated flyback safety, and a vehicle bus wants boost headroom. Students should justify each choice by isolation, ratio range, and control complexity. Topology selection is application matching, not component preference. Examiners probe that matching logic in design reviews. Application constraints should headline every converter proposal.
+
+
 ## Key ideas
 - Buck converters duties voltage ratios inductors CCM DCM boundaries ripples capacitors synchronous rectifiers design.
 - Boost converters energy pump inductors off intervals output charges voltages steps up inputs inductively.

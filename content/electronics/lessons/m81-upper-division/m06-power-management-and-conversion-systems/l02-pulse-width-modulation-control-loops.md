@@ -13,6 +13,9 @@ For practice design voltage current compensators pole zero placements slope comp
 Students should plot control-to-output Bode responses for a buck converter in a seminar exercise. They mark the output LC double pole and capacitor ESR zero. Phase falls steeply after resonance, so crossover must sit well below switching frequency. Students should choose compensator poles and zeros to recover phase at crossover. The resulting loop should show at least forty-five degrees margin. Bode iteration here directly sets transient ringing.
 
 
+Students should conclude by simulating load-step transients for voltage-mode and current-mode buck regulators. Current-mode loops respond within a cycle because inductor current is sensed directly. Voltage-mode loops wait for output deviation to accumulate before correcting. Students should compare recovery times and output deviation magnitudes. Slope compensation must be documented for duty cycles above fifty percent. Simulation waveforms should accompany every compensator claim this term.
+
+
 ## Key ideas
 - Voltage mode error amplifiers compensators type II III output ESR poles zeros crossover phase margins placements.
 - Current mode senses cycle limitations slope compensations subharmonic duties half oscillations peak controls inherent protections.

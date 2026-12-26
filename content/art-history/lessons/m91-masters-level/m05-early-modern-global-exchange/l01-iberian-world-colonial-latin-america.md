@@ -26,6 +26,8 @@ Students should also address slavery in mining and plantations. African labor po
 
 Students should also compare viceregal capitals architecturally. Urban plans encoded imperial hierarchies visibly across continents. Grid cities expressed sovereignty spatially in stone and plaza.
 
+Students should also interview descendant makers about baroque revivals. Living workshops interpret colonial forms presently and creatively. Contemporary practice extends historical arguments beyond archives.
+
 ## Key ideas
 - Viceroyalties New Spain Peru Lima Mexico administrations missions reductions frontiers.
 - Cuzco School baroque churches angelic arquebusiers syncretic Virgins saints iconographies.

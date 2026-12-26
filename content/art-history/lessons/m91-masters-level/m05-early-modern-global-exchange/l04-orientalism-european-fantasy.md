@@ -26,6 +26,8 @@ Students should also address museum labels for Orientalist paintings. Wall texts
 
 Students should also examine Orientalist paintings provenance histories. Dealer records reveal market construction of fantasy tastes. Reception histories expose collecting ideologies clearly.
 
+Students should also collect tourist ephemera and postcards systematically. Popular imagery disseminated Orientalist tropes mass scale. Ephemera archives reception beyond painting.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

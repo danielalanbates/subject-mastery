@@ -26,6 +26,8 @@ Students should also study Korean and Vietnamese missions comparatively. Northea
 
 Students should also study Jesuit print shops in Asia comparatively. Typography and images circulated doctrines efficiently across ports. Mission presses were communication infrastructures fundamentally.
 
+Students should also read mission letters in original languages. Translation choices shaped accommodation theologies historically. Philology underpins visual culture arguments.
+
 ## Key ideas
 - Ricci Matteo Confucian accommodation literati maps Kunyu Wanguo clocks instruments gifts.
 - Nanban screens Kirishitan Japan Goa Malacca Macao hubs Indian Christian architectures.

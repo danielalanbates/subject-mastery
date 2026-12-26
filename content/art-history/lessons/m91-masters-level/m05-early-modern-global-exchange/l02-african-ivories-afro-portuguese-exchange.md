@@ -26,6 +26,8 @@ Students should also address museum holdings from slave trade forts. Provenance 
 
 Students should also trace ivory carvers guilds and apprenticeships. Workshop organization shaped stylistic transmission across generations. Maker biographies restore human agency to coastal objects.
 
+Students should also consult Kongo and Benin scholars directly. Regional expertise corrects metropolitan exhibition narratives routinely. Collaboration improves provenance and display decisions.
+
 ## Key ideas
 - Sapi saltcellars Sierra Leone ivories Portuguese ships horses motifs coastal commissions.
 - Benin ivory plaques queen mothers Edo brass lost wax court castings.

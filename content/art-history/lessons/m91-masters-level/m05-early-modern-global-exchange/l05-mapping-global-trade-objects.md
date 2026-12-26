@@ -26,6 +26,8 @@ Students should also negotiate ownership of recovered cargoes. Treasure hunting 
 
 Students should also map textile dye sources geographically. Indigo and madder landscapes anchored cotton trades materially. Color chemistry belonged to global commodity chains.
 
+Students should also plot shipwreck recovery dates on timelines. Excavation histories correlate with salvage law changes. Legal chronology explains archaeological knowledge gaps.
+
 ## Key ideas
 - Jingdezhen blue white porcelain export routes Indian cotton chintz calico textiles.
 - Spices nutmeg cloves pepper monopolies islands shipwreck cargoes manifests inventories.

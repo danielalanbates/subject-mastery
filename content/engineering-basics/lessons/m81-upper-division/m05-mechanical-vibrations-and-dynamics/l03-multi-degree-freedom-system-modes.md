@@ -20,7 +20,7 @@ Students should conclude by checking modal mass participation totals in a seismi
  Modal mass participation accounting is the audit trail of every credible response calculation.
 
 Students should also examine rigid-body modes in unconstrained MDOF models during seminar work. Free-free structures possess zero-frequency modes corresponding to translation and rotation. Eigenvalue routines return those modes first, which novices sometimes mistake for flexibility problems. Students should recognize rigid-body modes by their uniform or linear shape patterns. Constrained models remove them through supports. This recognition prevents misreading software modal output.
-
+ Students should recognize those rigid patterns before trusting software modal lists.
 
 ## Key ideas
 - MDOF matrix equations mass stiffness damping generalized coordinates lumped masses springs couplings assemble systems.

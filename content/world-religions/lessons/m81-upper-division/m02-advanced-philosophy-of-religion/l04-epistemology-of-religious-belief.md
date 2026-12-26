@@ -22,6 +22,9 @@ Students should write justification case analyses beliefs evidentialist Reformed
 Students should prepare Plantinga warrant presentations proper basicality defeaters sensus triggers seminars models. Presentations great pumpkin objections circularities basic beliefs warrants. Religious belief epistemology advanced level is Plantinga presentation practice. Objections steelmanned. Replies warrant models.
 
 
+Students should conclude epistemology seminars justification kinds warrant defeaters religious beliefs statuses summarily. Summaries models evidential Reformed Alstonian strengths limits cases. Epistemology religious belief advanced level is epistemic summary conclusions writing. Justifications differentiated. Statuses argued models.
+
+
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.
 - Reformed Plantinga proper basicality sensus divinitatis warrant circumstances defeaters Christian beliefs model.

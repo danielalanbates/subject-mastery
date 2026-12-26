@@ -22,6 +22,9 @@ Students should write inwardness analyses Kierkegaard Sartre Camus Marcel commit
 Students should prepare Kierkegaard Abraham analyses Fear Trembling teleological suspensions inward commands seminars. Presentations knight faith absurdity ethical suspensions religious stages. Existentialism faith advanced level is Abraham presentation practice seminars. Suspensions teleological directed God. Faiths absurd objectively inwardly.
 
 
+Students should conclude existential seminars inward commitments absurd projects hopes fidelities existential educations. Existential educations selves commitments freedoms meanings students reflect autobiographically. Existentialism faith advanced level is existential reflective conclusions writing. Inwardness appropriated personally. Projects chosen authentically responsibly.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

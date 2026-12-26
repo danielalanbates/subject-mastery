@@ -22,6 +22,9 @@ Students should write argument evaluation essays premises validities soundnesses
 Students should prepare modal argument presentations ontological Plantinga possibles maximal greatness premises vulnerabilities. Presentations modal formalizations possibility assumptions critics examiners questions. Analytic religion advanced level is modal presentation practice seminars. Possibilities assumed explicitly. Validities modal logics check systems.
 
 
+Students should conclude analytic seminars argument maps validity soundness distinctions theistic atheistic dialectics summaries. Summaries arguments premises conclusions objections replies essays foundations. Analytic philosophy religion advanced level is argument map conclusions writing. Dialectics mapped. Soundnesses argued premises.
+
+
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
 - Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.

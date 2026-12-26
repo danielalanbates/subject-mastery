@@ -22,6 +22,9 @@ Students should write evidential evil evaluations Rowe Plantinga Hick Adams fram
 Students should prepare Plantinga defense presentations feasible worlds transworld depravities modal diagrams seminars. Presentations distinction defenses theodicies modal successes limits. Evil theodicy advanced level is modal defense presentation practice. Worlds mapped feasible. Depravities defined transworldly.
 
 
+Students should conclude evil seminars defenses theodicies distinctions logical evidential horrendous cases pastoral humility. Humble conclusions sufferings frameworks students profess limits. Problem evil theodicy advanced level is humble evil conclusions writing. Defenses succeed logically maybe. Evidentials persist probabilities sufferings pastorally care.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

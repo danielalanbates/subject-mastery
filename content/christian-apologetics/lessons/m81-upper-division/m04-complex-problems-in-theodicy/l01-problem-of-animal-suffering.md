@@ -18,6 +18,9 @@ Animal consciousness moral status students survey sentience capacities pains ple
 Scriptural creature theologies students exegete Genesis dominions Romans groanings Revelation peaceable kingdoms. Creature care sabbath beasts Balaam ass Proverbs righteous regard animals texts. Students should build biblical animal theologies suffering eschatologies. Animal suffering advanced level is scriptural creature theology. Groanings creation awaits liberation Romans liberation.
 
 
+Murray animal afterlife arguments students study compensations deserved rewards animal heavens capacities. Michael Murray animal resurrection arguments justice sufferings beasts. Students should assess Murray compensation criteria animal persons. Animal suffering advanced level is Murray eschatology animals. Beasts compensated. Justice heavens restores.
+
+
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.
 - Noseeum inferences gratuitous evils apparent no greater goods animal human sufferings probabilities formulate.

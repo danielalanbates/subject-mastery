@@ -18,6 +18,9 @@ Process God open futures students examine relational dynamic God knowledge world
 Students should formalize meticulous providence arguments decrees permissions compatibilities texts cases. Reformed confessions providence sovereignty freedoms voluntary actions. Divine sovereignty advanced level is confessional providence systems. Decrees ordain whatsoever come to pass Westminster language.
 
 
+Molinist grounding objections students examine counterfactual truth makers God middle knowledge feasibility. Grounding objection worlds counterfactuals before God wills truths bases. Students should evaluate Molinist replies grounding approaches. Human freedom advanced level is middle knowledge grounding debates. Counterfactuals grounded how. Molina answers disputedly.
+
+
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
 - Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.

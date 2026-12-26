@@ -18,6 +18,9 @@ Restorative justice hell models students examine punishments remedial rehabilita
 Students should exegete lake fire second death gehenna aionios texts annihilation universalist readings. Matthew twenty five eternal punishment life texts John perish destruction arguments. Doctrine hell advanced level is eschatological texts exegesis. Lives eternal. Punishments parallel texts say traditionally.
 
 
+Universalist Origen Gregory histories students trace apokatastasis restorations church fathers later condemnations. Origen restoration souls devils universal hopes Gregory Nyssa purgatorial universals. Students should trace universalist patristic theologies reactions. Hell justice advanced level is patristic universalism histories. Origins hope all. Councils condemn universals later.
+
+
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.
 - Annihilationism conditional immortality perish destruction souls second death finite proportionalities punish ends.

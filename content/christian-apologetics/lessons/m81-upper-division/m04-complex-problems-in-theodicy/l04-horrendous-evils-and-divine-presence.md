@@ -18,6 +18,9 @@ Trauma participation theologies students examine survivors meanings testimonies 
 Students should write Adams defeat analyses horrendous case genocide child abuse integration eschatology. Case studies participation defeats God presence pastoral responses. Horrendous evils advanced level is Adams case theodicy applications. Cases horror participations. Defeats require integrations eschatological.
 
 
+Cruciform presence theologies students exegete Jesus suffering abandonment cross horrors God solidarity. Psalm twenty two cry forsakenness Golgotha Adams participation theologies. Students should develop cruciform presence pastoral metaphysics. Horrendous evils advanced level is cross solidarity theodicy. Jesus suffers horror. God participates sufferings intimately.
+
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

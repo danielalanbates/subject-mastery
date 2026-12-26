@@ -18,6 +18,9 @@ Cognitive science religion hiddenness students survey agency detection hyperacti
 Students should interview testimonies seekers nonresistant beliefs arguments experiences hiddenness cases attitudes. Seeker narratives prayers studies searches unbelief conditions. Problem divine silence advanced level is seeker testimonial epistemology. Seekers report absences. Resistances vary persons.
 
 
+Students should formalize Rowe evidential hiddenness premises noseeum inferences fawn silences seeker absences. Rowe probabilistic evil arguments silences goods unseen inferences. Divine silence advanced level is Rowe hiddenness evidential logic. Absences apparent. Goods maybe unseen theists reply probabilistically.
+
+
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
 - Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.

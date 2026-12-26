@@ -24,6 +24,14 @@ Students should also track topic continuity across a paragraph. Fronted topics o
 
 Students should finally present an information structure analysis of a short passage with a marked text. The presentation should defend every fronting classification. Students conclude by ranking their confidence per clause. Calibrated discourse claims are the goal.
 
+Students should also study fronted subjects in nominal clauses. Subject fronting in verbless clauses often asserts defined topics.
+
+Students should also compare fronting rates in narrative and legal prose. Genre differences in fronting frequency reveal discourse norms.
+
+Students should also mark given information that Hebrew repeats with pronouns. Repetition with pronouns signals continuity that English often drops.
+
+Students should also test their fronting analysis on a legal passage. Legal fronting frequently marks contrastive conditions and exceptions.
+
 ## Key ideas
 - Information structure given new focal Biblical Hebrew word order discourse signals fronting.
 - Wayyiqtol default narrative pattern deviations explanation clause initial elements marking method.

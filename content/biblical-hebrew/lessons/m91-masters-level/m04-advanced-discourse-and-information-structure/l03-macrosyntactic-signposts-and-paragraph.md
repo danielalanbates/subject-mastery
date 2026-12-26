@@ -24,6 +24,14 @@ Students should also trace inclusio frames around episodes. Repeated phrases at 
 
 Students should finally present a macrosyntactic outline of an assigned passage. The outline should label each unit by function and cue. Students conclude by comparing their outline with a published commentary's. Divergence discussion is the seminar's fruit.
 
+Students should also study asyndetic openings that lack conjunctions. Missing waw at episode starts often marks fresh units.
+
+Students should also examine repetitive openings in law collections. Formulaic case introductions segment casuistic law visibly.
+
+Students should also graph paragraph cues across a whole book outline. Cue density peaks reveal major structural joints.
+
+Students should also test boundaries with inclusio evidence independently. Convergent brackets confirm signpost judgments reliably.
+
 ## Key ideas
 - Macrosyntactic signposts paragraph boundaries discourse cues wayyiqtol launches time resets participant renewal.
 - Resumptive repetition inclusio frames episode brackets legal narrative prophetic unit marking.

@@ -24,6 +24,14 @@ Students should also trace quotative frames in epistles and letters within narra
 
 Students should finally present a quotative frame analysis of an assigned dialogue. The presentation should defend speaker attributions at ambiguous turns. Students conclude by ranking attribution confidence. Voice assignment is exegetical responsibility.
 
+Students should also study messenger speech frames with send formulas. Mediated speech layers authority between sender and speaker.
+
+Students should also analyze divine speech frames in prophetic books. Thus says formulas claim authority beyond narration.
+
+Students should also trace frame variation in repeated dialogues. Variation exposes redactional seams between parallel accounts.
+
+Students should also mark speech interruptions inside quotations. Interruptions dramatize conflict through framing breaks.
+
 ## Key ideas
 - Quotative frames wayyomer saying answering calling speaker assignment attitude discourse segmentation.
 - Expanded frames addressees setting manner additions lean default frequency counting deviations method.

@@ -24,6 +24,14 @@ Students should also compare Hebrew symmetry with modern claims of chiasm in tra
 
 Students should finally present a structural diagram of an assigned oracle with defense. The defense should rank symmetry evidences by strength. Students conclude by relating form to theological claim. Form is never neutral in prophecy.
 
+Students should also study numerical patterns in oracle accumulations. Counting structures intensify indictment rhythms prophetically.
+
+Students should also diagram messenger formulas within oracle sequences. Commissioning frames bracket judgment speeches symmetrically.
+
+Students should also test chiasm proposals with word distribution counts. Counted evidence separates design from reader imagination.
+
+Students should also compare symmetry in lament psalms with oracle symmetry. Shared balance conventions cross genres instructively.
+
 ## Key ideas
 - Prophetic symmetry cola balance inclusios patterned repetition argument architecture form force.
 - Colon balance expectation resolution disruption climax turning point line weight marking.

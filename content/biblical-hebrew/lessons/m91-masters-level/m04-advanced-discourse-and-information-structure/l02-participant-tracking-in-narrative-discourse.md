@@ -24,6 +24,14 @@ Students should also trace tracking across episode boundaries. New scenes reacti
 
 Students should finally present a participant tracking analysis with a reference chart. The presentation should flag every ambiguous mention. Students conclude by stating translation consequences. Tracking mastery serves exegesis daily.
 
+Students should also trace tracking in first person narration. Speaker as participant complicates reference resolution instructively.
+
+Students should also study tracking breakdowns that produce deliberate ambiguity. Narrators sometimes hide subjects for suspense or surprise effects.
+
+Students should also chart pronoun clusters in dialogue chapters. Clusters peak where speakers compete for the floor.
+
+Students should also compare tracking in poetry with prose norms. Poetic parallelism licenses looser reference chains.
+
 ## Key ideas
 - Participant tracking names pronouns zero anaphora verb agreement Hebrew narrative reference.
 - Introduction indefinite named phrases cast mapping reactivations distance discourse signals.

@@ -28,7 +28,7 @@ Students should formalize providence models essays meticulous Molinist open case
  Formalized frameworks providence essays let examiners compare models texts systematically.
 
 Students should present Molinist middle knowledge defenses seminars counterfactuals feasible worlds grounding replies. Molinist presentations grounding objections possible world selections. Divine sovereignty advanced level is Molinist providence presentations. Counterfactuals defended. Selections explained.
-
+ Explained selections Molinist presentations show sovereignty choices philosophers debate.
 
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.

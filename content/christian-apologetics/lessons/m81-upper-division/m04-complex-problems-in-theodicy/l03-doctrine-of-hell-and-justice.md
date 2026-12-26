@@ -28,7 +28,7 @@ Students should write proportionality evaluations essays traditional annihilatio
  Weighed justice models essays proportionality biblical texts students exegete comparatively.
 
 Students should present annihilationist proportionality defenses seminars conditional immortality texts justice fits. Annihilationist presentations perish texts mortal souls. Doctrine hell advanced level is annihilationist defense presentations. Proportionalities argued. Texts claimed.
-
+ Claimed texts annihilationist defenses proportionality arguments examiners test exegetically.
 
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.

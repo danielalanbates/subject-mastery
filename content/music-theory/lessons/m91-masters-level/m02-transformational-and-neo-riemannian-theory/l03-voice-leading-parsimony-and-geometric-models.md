@@ -36,6 +36,8 @@ Students should also sing orbifold paths before naming. Embodied routes precede 
 
 Students should also calculate tessellation crossings on paper. Manual boundary work builds geometric intuition.
 
+Students should also compare geometric distances across keys. Transposition invariance emerges from models clearly.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

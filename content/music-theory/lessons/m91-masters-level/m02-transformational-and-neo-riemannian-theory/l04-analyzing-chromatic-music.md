@@ -36,6 +36,8 @@ Students should also notate Tristan cells with transformations labeled. Cell ide
 
 Students should also audiate hexatonic poles without piano. Silent hearing tests collection internalization.
 
+Students should also preserve chromatic tour maps dated. Analytic revisions document hearing development.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

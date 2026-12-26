@@ -36,6 +36,8 @@ Students should also compare quartal and tertian hearings. Stack ambiguity chang
 
 Students should also voice clusters pianistically exploratory. Hand shapes reveal sonority affordances quickly.
 
+Students should also test cluster operations by ear first. Sound judgments precede algebraic naming safely.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

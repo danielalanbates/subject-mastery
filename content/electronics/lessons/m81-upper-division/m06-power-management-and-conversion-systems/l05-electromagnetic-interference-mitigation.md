@@ -16,6 +16,9 @@ Students should hunt a radiated emission source with a near-field probe in a lab
 Students should conclude by running a pre-compliance conducted-emissions scan on a laboratory supply. They compare quasi-peak readings against the applicable limit line. Students should identify whether failures sit at switching harmonics or broadband noise. Filter changes should then be justified by mode analysis, not trial and error. Pre-compliance data prevents certification surprises months later. EMI literacy is schedule insurance.
 
 
+Students should also separate common-mode from differential-mode noise in conducted measurements. A LISN with mode-separation networks identifies which mode dominates each frequency. Filter choices differ sharply between modes, so diagnosis precedes component selection. Students should record mode spectra before and after one filter change. That evidence discipline prevents shotgun filter loading. Mode-aware EMI work converges; mode-blind work wanders.
+
+
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
 - Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.

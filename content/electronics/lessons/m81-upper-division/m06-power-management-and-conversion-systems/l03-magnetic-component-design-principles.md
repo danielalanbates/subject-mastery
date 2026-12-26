@@ -16,6 +16,9 @@ Students should design a flyback transformer from an area-product calculation in
 Students should conclude by winding a small gapped inductor and measuring its inductance and saturation current. They sweep current and record inductance roll-off near saturation. Comparing measured roll-off with core datasheet curves validates the design turns. Students should also measure temperature rise at rated ripple current. Thermal verification completes magnetic design credibility. Paper designs that never meet copper and ferrite remain speculative.
 
 
+Students should also account for proximity-effect losses in multi-layer windings during design exercises. Alternating fields from neighbouring layers crowd current into thin conductor regions. Interleaving primary and secondary windings reduces proximity loss and leakage simultaneously. Students should compare interleaved and non-interleaved transformer hot-spot temperatures. Winding arrangement is a thermal decision as much as an electrical one. Layout sketches should show layer order explicitly.
+
+
 ## Key ideas
 - Area products core windows inductances currents flux densities frequencies Steinmetz losses selections core size method design.
 - Saturation flux peaks volt second duties temperatures curie materials ferrites powdered amorphous limits margins.

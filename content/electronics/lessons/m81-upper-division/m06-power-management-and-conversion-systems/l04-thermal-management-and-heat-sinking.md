@@ -16,6 +16,9 @@ Students should budget junction-to-ambient resistance for a power transistor on 
 Students should conclude by auditing an existing enclosure for thermal bottlenecks. They map component temperatures with an infrared camera under load. The hottest device rarely sits where the designer expected. Students should trace its heat path to ambient and find the largest resistance. Fixing that single resistance usually buys more margin than any other change. Thermal audits follow paths, not habits.
 
 
+Students should also apply Arrhenius acceleration thinking to electrolytic capacitor selection. Capacitor life roughly halves for every ten degree rise in core temperature. Ripple current self-heating therefore belongs in the lifetime budget. Students should estimate hot-spot temperature from ripple and ambient data. Replacing long-life capacitors is planned maintenance, not failure surprise. Thermal-electrical co-design extends service intervals measurably.
+
+
 ## Key ideas
 - Thermal resistances junction case interface sink ambient series temperature rises power dissipations budgets sum.
 - Heatsink fins surfaces extrusions natural forced airflow velocities pressure profiles orientations convection enhance.

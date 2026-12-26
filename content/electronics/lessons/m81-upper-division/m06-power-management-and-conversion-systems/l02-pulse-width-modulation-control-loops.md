@@ -16,6 +16,9 @@ Students should plot control-to-output Bode responses for a buck converter in a 
 Students should conclude by simulating load-step transients for voltage-mode and current-mode buck regulators. Current-mode loops respond within a cycle because inductor current is sensed directly. Voltage-mode loops wait for output deviation to accumulate before correcting. Students should compare recovery times and output deviation magnitudes. Slope compensation must be documented for duty cycles above fifty percent. Simulation waveforms should accompany every compensator claim this term.
 
 
+Students should also examine subharmonic oscillations in peak current-mode control during laboratory simulation. When duty exceeds one half without slope compensation, alternating wide and narrow pulses appear. Students should trigger on the switching waveform and observe period-two behaviour. Adding slope compensation removes the oscillation predictably. This pathology teaches that sampling effects are real circuit effects. Control courses that skip it produce surprised designers.
+
+
 ## Key ideas
 - Voltage mode error amplifiers compensators type II III output ESR poles zeros crossover phase margins placements.
 - Current mode senses cycle limitations slope compensations subharmonic duties half oscillations peak controls inherent protections.

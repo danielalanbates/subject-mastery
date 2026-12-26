@@ -16,6 +16,9 @@ Students should size a buck converter inductor and output capacitor from a rippl
 Students should conclude by comparing buck, boost, and flyback topologies for three supplied applications. A laptop rail wants nonisolated buck efficiency, an LED driver wants isolated flyback safety, and a vehicle bus wants boost headroom. Students should justify each choice by isolation, ratio range, and control complexity. Topology selection is application matching, not component preference. Examiners probe that matching logic in design reviews. Application constraints should headline every converter proposal.
 
 
+Students should also analyze discontinuous conduction mode small-signal behavior during seminar work. In DCM the inductor current returns to zero each cycle, changing converter order. Control gains then vary with load current in ways CCM models miss. Students should derive DCM voltage ratios and compare load regulation. Light-load efficiency characteristically sags in DCM unless burst modes intervene. Mode boundaries deserve explicit calculation in every converter design.
+
+
 ## Key ideas
 - Buck converters duties voltage ratios inductors CCM DCM boundaries ripples capacitors synchronous rectifiers design.
 - Boost converters energy pump inductors off intervals output charges voltages steps up inputs inductively.

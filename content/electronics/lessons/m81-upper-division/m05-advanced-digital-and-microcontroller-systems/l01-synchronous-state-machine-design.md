@@ -1,0 +1,21 @@
+# Synchronous State Machine Design
+
+Synchronous state machine design finite state machines Mealy Moore encodings state reductions assignments hazards races clocking synchronizers metastability. State machines students model traffic controllers protocol sequencers data path controllers state diagrams transition tables output equations. Students must learn FSM design Moore Mealy timing outputs state encodings one hot binary gray minimizations. Synchronous state advanced level is clocked state transition output systems. Clocks sequence states synchronously. Outputs depend states inputs Mealy combinationally Moore registered solely.
+
+Mealy Moore comparisons students analyze output timings input responsiveness states counts hazard glitches combinational paths Moore latencies synchronous outputs. Students should convert Mealy to Moore equivalent states and reverse output timing diagrams cycles. Advanced digital level is FSM model conversions timing analyses. Mealy reacts inputs within cycles same. Moores register outputs cycle delayed registered signals outputs cleanly.
+
+State assignment minimization students apply equivalence reductions unreachable states don't cares one hot sparse binary compact encodings power area speed tradeoffs. Students should minimize state tables Quine McCluskey combinational logic next state functions. Synchronous state machine advanced level is state minimization assignment optimizations. Equivalents merge indistinguishable states. Encodings trade decoders flops speeds power dissipations implementations FPGA.
+
+Synchronizers metastability students design clock domain crossings two flop synchronizers MTBF resolution times async inputs resets debounces. Students should analyze synchronizer failure probabilities setup hold windows metastable resolutions vendors reliability calculations. Advanced digital systems level is asynchronous interface synchronizer reliability designs. Samples straddle edges metastably resolve eventually probabilities minute. Synchronizers contain propagation failures downstream two flops standard practice async inputs.
+
+For practice design FSM traffic protocol controllers encodings minimizations synchronizer crossings clock domains resets. Synchronous State Machine Design at advanced level is clocked transitions outputs encodings metastability systems. Students distinguishing Moore Mealy timings implement controllers sequencers interfaces processors datapaths control units finite machines everywhere digital systems command operations sequences events inputs.
+
+Students should design a traffic-light controller FSM in a seminar exercise. States represent green, yellow, and red phases for two crossing streets. Inputs from vehicle sensors and pedestrian buttons advance the sequence safely. Students should choose Moore outputs for lamp signals so lights change only on clock edges. They should also prove that conflicting greens can never occur. Safety invariants stated as assertions belong in the design report.
+
+
+## Key ideas
+- Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.
+- State diagrams transition tables equations next state outputs encodings FSM specifications design formalize.
+- Minimization equivalences unreachable merging don't cares states tables logic functions simplify assignments.
+- Encodings binary one hot gray sparse compact speeds areas powers decoders flops tradeoffs implementations.
+- Synchronizers two flop CDC metastability MTBF resolutions async inputs crossings reliability designs standard practice.

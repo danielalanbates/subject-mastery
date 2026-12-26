@@ -1,0 +1,21 @@
+# Microcontroller Peripheral Interfacing
+
+Microcontroller peripheral interfacing GPIOs timers PWM ADC DAC interrupts DMA buses SPI I2C UART CAN registers drivers. Peripherals students configure clock trees pin muxes alternate functions directions pullups open drain analog modes interrupts priorities. Students must learn microcontroller interfacing registers drivers polling interrupt driven DMA transfers peripheral buses protocols electrical levels. Microcontroller peripheral advanced level is embedded registers buses timers converters interfaces. Pins multiplex functions. Peripherals attach cores buses clocks interrupts coordinate events asynchronously peripherals.
+
+Timer PWM systems students program timers counters input captures output compares PWM duty resolutions dead times complementary outputs motor drives power converters. Students should generate PWM signals measure duties frequencies encoder captures periods interrupts overflows. Advanced digital level is timer peripheral applications motor control measurements. Counters count clocks events. Compares trigger actions outputs interrupts handlers service events.
+
+ADC DAC interfacing students configure channels sampling times references resolutions sequencers triggers DMA buffers conversions scanning continuous modes. Students should calibrate offsets gains input impedances source settling sample hold errors acquisitions. Microcontroller peripheral interfacing advanced level is converter peripheral configurations calibrations. Samples convert voltages codes. References bound accuracies resolutions bits.
+
+Bus peripherals students implement SPI shifts CS lines modes CPOL CPHA, I2C addressing ACK NACK multi master arbitration repeated starts clock stretching, UART baud framing parity. Students should debug oscilloscope waveforms timing setup hold skews signal integrity pullups terminations. Advanced digital systems level is serial peripheral bus interfacing protocols. Shifts SPI bytes clocks chip selects synchronize devices. Addresses I2C acknowledge clock stretches buses arbitration masters.
+
+For practice configure GPIO timers PWM ADC DMA SPI I2C UART interrupts oscilloscope timings debugs. Microcontroller Peripheral Interfacing at advanced level is pin mux clocks registers interrupts buses converters DMA. Students distinguishing polling interrupt DMA strategies design embedded drivers sensors displays actuators communications systems reliably latencies jitter priorities electrical interfacing levels thresholds noise margins.
+
+Students should generate PWM with a timer peripheral and measure duty cycle on an oscilloscope in the laboratory. They set prescaler and auto-reload values for a twenty kilohertz carrier. Duty steps of ten percent increments should appear cleanly on the trace. Students should then capture an external pulse width with input capture mode. Timer interfacing combines register configuration with measurement verification. That pairing is embedded practice in miniature.
+
+
+## Key ideas
+- GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.
+- Timers counters captures compares PWM duties dead times encoders overflows interrupts motor measurements applications.
+- ADC channels sequencers triggers references sampling settling calibrations DMA conversions scans continuous modes acquisitions.
+- SPI CPOL CPHA chip selects shifts modes I2C addresses ACK arbitration clock stretching buses protocols.
+- UART baud generators framing parity oversampling errors synchronization serial peripherals microcontroller interfaces implement.

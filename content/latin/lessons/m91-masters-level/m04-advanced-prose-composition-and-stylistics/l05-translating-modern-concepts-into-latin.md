@@ -26,6 +26,8 @@ Students should also study Finnish and other living Latin pedagogies. Finland ra
 
 Students should also coin terms technology concepts modern daily. Neologism workshops test transparency intelligibility. Creation sustains living Latin lexicon.
 
+Students should also argue coinage choices seminars living Latin. Peer ratification legitimizes neologisms emerging usage.
+
 ## Key ideas
 - Neologisms coinages circumlocutions periphrases modern concepts Latin translation strategies.
 - Vatican Lexicon Recentis Latinitatis recent words lists vocabularies authorities coinages.

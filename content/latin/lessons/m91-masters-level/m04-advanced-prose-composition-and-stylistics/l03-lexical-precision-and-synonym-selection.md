@@ -26,6 +26,8 @@ Students should also connect lexical precision translation ethics. Translators m
 
 Students should also build personal synonym notebooks discrimination wise. Lexical collections grow reading Latin authors attentive. Notebooks support precision compositions.
 
+Students should also test verba propria substitutions corpus examples. Collocation evidence discriminates near synonyms usage.
+
 ## Key ideas
 - Verba propria proper words lexical precision distinctions nuances registers synonyms.
 - Thesaurus Linguae Latinae TLL entries usages attestations dictionary historical lexicography.

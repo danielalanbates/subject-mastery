@@ -26,6 +26,8 @@ Students should also study loose sentences against periodic norms. Parataxis bre
 
 Students should also compose periodic sentences topics modern daily. Application transfers classical architectures contemporary prose. Practice builds stylistic muscles Latin.
 
+Students should also diagram Philippics periods invective structures. Aggressive balances reveal periodic weaponization oratory.
+
 ## Key ideas
 - Periodic sentence periods cola commata members suspensions resolutions architectures.
 - Cicero balanced symmetries cadential endings Philippics invective periodic weaponry.

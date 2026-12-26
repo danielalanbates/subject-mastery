@@ -31,7 +31,7 @@ Students should conclude beauty seminars art worship nature appreciations God ev
 
 
 Students should read Aquinas beauty definitions pulchrum integritas consonantia claritas primary texts seminars. Thomistic aesthetics primary readings beauty properties theologies. Argument beauty advanced level is Aquinas primary aesthetics study. Pulchrum pleases apprehended. Forms radiate claritas.
-
+ Forms radiate claritas pulchrum readings students Thomistic beauties understand.
 
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.

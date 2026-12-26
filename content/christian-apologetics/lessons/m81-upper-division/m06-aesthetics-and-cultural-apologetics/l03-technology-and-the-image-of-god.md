@@ -31,7 +31,7 @@ Students should conclude technology seminars dominion limits sabbath tools perso
 
 
 Students should read Ellul technological system Heidegger enframing primary essays seminars technology critiques. Primary technique texts autonomous systems revealing frameworks students study. Technology image advanced level is Ellul Heidegger primary critique study. Systems enframe beings. Risks idolatries technique presents.
-
+ Technique idolatries risks students Ellul Heidegger texts frameworks analyze.
 
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.

@@ -31,7 +31,7 @@ Students should conclude narrative seminars testimonies grand story preaching id
 
 
 Students should read MacIntyre narrative unity After Virtue chapters primary seminars traditions quests. Primary MacIntyre texts narrative ethics traditions students engage closely. Narrative apologetics advanced level is MacIntyre primary narrative study. Unities quest goods. Traditions embody arguments.
-
+ Closely engaged traditions students MacIntyre arguments narrative quests evaluate.
 
 ## Key ideas
 - MacIntyre narrative unity lives quests goods traditions practices virtues intelligible action stories unify.

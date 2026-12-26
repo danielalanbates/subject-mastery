@@ -29,7 +29,7 @@ Students should conclude liturgy seminars counter practices loves kingdom commun
 
 
 Students should read Smith Desiring Kingdom cultural liturgies chapters primary seminars rival loves. Primary Smith texts mall liturgies loves visions students analyze practices. Secular desires advanced level is Smith primary liturgy study. Malls liturgize loves. Kingdoms inhabit visions.
-
+ Practically inhabit visions students Smith mall liturgies analyze desires.
 
 ## Key ideas
 - Smith cultural liturgies homo liturgicus practices loves kingdoms malls stadiums screens rival formations anthropology.

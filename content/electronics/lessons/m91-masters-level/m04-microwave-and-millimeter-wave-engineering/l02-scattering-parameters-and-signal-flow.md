@@ -40,6 +40,8 @@ Students should also grade calibration residual reporting in peer briefings. Gra
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving reporting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Scattering parameters signal flow graphs microwave networks describing wise impedance reference relationships power port defining waves reflected incident normalized wave power.
 - Wave definitions normalization impedances reference incident reflected waves power real defined typically parameters S to measurements current voltage converting conversion language network microwave grounding concretely.

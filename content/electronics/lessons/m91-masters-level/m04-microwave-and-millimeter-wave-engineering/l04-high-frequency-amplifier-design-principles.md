@@ -40,6 +40,8 @@ Students should also grade stability margin evidence in peer designs. Graded evi
 
 Students should also archive graded designs with dated revisions. Versioned grades show improving margin honesty.
 
+Students should also share graded designs in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - High frequency amplifier principles design power stability noise gain balancing together devices parameters S bias networks matching circuits interacting systemically.
 - Unilateral approximations merit of figure cascadability isolation direction signal one way assuming bounds error unilateral computing wise sample gain necessity design bilateral grounding computation.

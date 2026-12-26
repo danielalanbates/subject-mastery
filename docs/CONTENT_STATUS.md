@@ -74,7 +74,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Psychology | Upper Division | 30/30 | available |
 | Psychology | Master's Level | 30/30 | planned |
 | US History | Upper Division | 30/30 | planned |
-| US History | Master's Level | 0/30 | planned |
+| US History | Master's Level | 30/30 | planned |
 | Chemistry | Upper Division | 30/30 | available |
 | Chemistry | Master's Level | 30/30 | planned |
 | Computer Science | Upper Division | 30/30 | available |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1530/2640 | |
+| **All** | | 1560/2640 | |
 
 Per module:
 

@@ -34,6 +34,8 @@ Students should also grade every proposed parallel in their notes by strength. W
 
 Students should also compare feast and banquet imagery in both poetries. Banquet scenes carry kingship and divine provision themes regionally.
 
+Students should also note where Hebrew poets transform inherited imagery theologically. Transformation itself is evidence of living tradition, not passive copying.
+
 ## Key ideas
 - Ugaritic Ras Shamra poetry parallelism cola pairs Hebrew Psalter shared Canaanite inheritance.
 - Divine epithets El Baal rider clouds bull imagery Hebrew transformation theological adaptation.

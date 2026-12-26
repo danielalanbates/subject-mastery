@@ -34,6 +34,8 @@ Students should also distinguish semantic loans from formal loans in their dossi
 
 Students should also trace one administrative loanword through Hebrew exilic texts. Loanword adoption dates cultural contact precisely for historians.
 
+Students should also keep a false-friend log for the whole term of study. Reviewed errors crystallize correspondence rules better than successes do.
+
 ## Key ideas
 - Akkadian cuneiform cognates Hebrew roots correspondences sound regular dictionary evidence critical.
 - Semantic divergence narrowing broadening specialization daughter careers cognation not synonymy.

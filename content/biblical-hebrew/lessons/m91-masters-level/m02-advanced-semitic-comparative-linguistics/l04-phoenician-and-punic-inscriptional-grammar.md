@@ -34,6 +34,8 @@ Students should also map inscription findspots across the Mediterranean world. D
 
 Students should also examine numeral systems in Phoenician tribute lists. Numerals reveal accounting conventions shared across the Levant.
 
+Students should also read one long Punic inscription without a translation first. Independent parsing before consultation builds durable grammatical instincts.
+
 ## Key ideas
 - Phoenician Punic consonantal alphabet defective spelling matres lectionis vowel supplementation caution.
 - Funerary votive building formulas tomb curse bless son glossary high frequency core dialect.

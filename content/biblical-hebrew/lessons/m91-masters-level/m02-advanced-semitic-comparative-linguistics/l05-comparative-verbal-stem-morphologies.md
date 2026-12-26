@@ -34,6 +34,8 @@ Students should also test rare stem generation against dictionary attestations. 
 
 Students should also compare reflexive stem meanings for grooming and motion verbs. Reflexive semantics specialize differently in each daughter language.
 
+Students should also archive their stem matrices with dated revisions. Versioned matrices show how evidence changed morphological conclusions.
+
 ## Key ideas
 - Semitic stems voice causation reflexivity templates Hebrew binyanim Arabic awzan Akkadian comparison.
 - Causative Hiphil Form IV S-stem prefixes common source daughter phonology functions mapping.

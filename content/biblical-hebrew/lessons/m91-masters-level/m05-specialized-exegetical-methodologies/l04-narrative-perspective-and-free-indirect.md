@@ -48,6 +48,8 @@ Students should also file knowledge charts with scene citations. Filed charts su
 
 Students should also present knowledge charts in seminar rotation. Spoken defense sharpens focalization claims quickly.
 
+Students should also archive perspective analyses with dated revisions. Versioned analyses show evidence driven change clearly.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

@@ -26,6 +26,8 @@ Students should also address stone sustainability and quarry histories. Marble e
 
 Students should also document contemporary fabrication technologies. CNC milling and three dimensional printing reshape sculpture now. Digital fabrication extends additive traditions. New tools need art historical study urgently.
 
+Students should also record tool marks photographically detailed. Surface evidence supports workshop attributions.
+
 ## Key ideas
 - Lost wax bronze casting cire perdue moulds cores foundries chasing patinas finishing.
 - Marble Carrara quarrying pointing bozzetto drilling polishing wood polychromy gilding joinery.

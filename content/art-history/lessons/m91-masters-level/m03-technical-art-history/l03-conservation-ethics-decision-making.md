@@ -26,6 +26,8 @@ Students should also address repatriation and care responsibilities. Source comm
 
 Students should also train publics in handling and environment basics. Museum visitors affect light and humidity levels. Education is preventive conservation. Stewardship is shared labor broadly.
 
+Students should also mock cleanings on test panels first. Trials reveal solvent effects safely.
+
 ## Key ideas
 - Brandi restoration theory reversibility recognizability minimal intervention original material respect.
 - AIC codes standards documentation treatment proposals professional examinations ethics.

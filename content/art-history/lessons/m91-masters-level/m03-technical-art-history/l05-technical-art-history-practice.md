@@ -30,6 +30,8 @@ Students should also keep laboratory notebooks meticulously dated. Contemporaneo
 
 Practitioners should also share failed reconstructions honestly. Null results guide future experiments valuably. Publication should include dead ends.
 
+Students should also archive reconstruction videos with notes. Moving processes teach better than stills.
+
 ## Key ideas
 - Interdisciplinary collaborations scientists conservators historians curators laboratory studio practice.
 - Minimal noninvasive sampling ethics question design material answerability collaborations.

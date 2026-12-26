@@ -20,7 +20,7 @@ Students should also study developmental novelty through gene regulatory network
 
 
 Students should also probe developmental system drift through comparative perturbation phenotyping during functional exercises. Identical morphological outcomes under divergent gene knockdowns demonstrate drift mechanistically. Compensation through parallel pathways buffers network rewiring effects phenotypically. Students should map drift extent across homologous developmental processes comparatively. Drift quantification informs homology assessments in evo-devo studies.
- Drift quantification informs homology assessments across evo-devo comparative studies. indeed. indeed there.
+ Drift quantification informs homology assessments across evo-devo comparative studies. indeed. indeed there. indeed too.
 
 ## Key ideas
 - Conserved toolkit genes and regulatory networks pattern body plans with extensive downstream rewiring across phyla.

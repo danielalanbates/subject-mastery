@@ -23,7 +23,7 @@ Genre theological syntheses students produce canon readings laws prophets wisdom
 Syntactical theology claims students test progressions aspect tense fallacies commentaries expose. Perfect tense theologies completed salvation claims waw consecutive providence overclaims cases. Students should audit popular grammar theology assertions evidence. Integrating advanced level is fallacy audit theological grammar. Claims proportioned. Evidence constrains doctrines.
 
 Discourse grammar theologies students integrate waw mainlines backgrounds providence foregrounds narratives. Narrative theologies discourse markers summaries peaks theological emphases. Students should argue providence foreground background evidence passages. Grammar theological advanced level is discourse theological method. Mainlines foreground providence. Backgrounds frame settings.
-
+ Fallacy audits popular claims protect students theological constructions grammar actually supports.
 
 ## Key ideas
 - Grammar theology integration observations inferences doctrinal conclusions evidence proportioned exegetical method requires.

@@ -23,7 +23,7 @@ Zechariah temple rebuilding visions students contextualize Darius dates Zerubbab
 Daniel statue metals head gold silver bronze iron feet clay kingdoms successions students map. Statue kingdoms Babylon Media Persia Greece Rome identifications debates. Students should argue kingdom identifications historical evidence texts interpretations. Apocalyptic Hebrew advanced level is Daniel kingdom symbolism debates. Metals succeed empires. Stone smites kingdoms theologically.
 
 Zechariah horses night patrol students interpret earth rest oppressors ages temple judgments. Horses colored riders patrols reports rest after exile oppressions. Students should map Zechariah vision cycles historical contexts Darius. Hebrew apocalyptic advanced level is Zechariah patrol visions temple. Horses report earth. Riders rest judgments pending.
-
+ Kingdom identification arguments Daniel require historical evidence beyond symbol resemblance alone.
 
 ## Key ideas
 - Daniel visions beasts horns kingdoms interpreters angelic dialogues Aramaic Hebrew bilingual reports frame.

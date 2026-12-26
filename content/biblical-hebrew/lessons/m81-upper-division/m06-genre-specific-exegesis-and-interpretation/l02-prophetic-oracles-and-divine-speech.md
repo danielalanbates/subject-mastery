@@ -23,7 +23,7 @@ Divine speech first person switches students track prophet God voices quotations
 Rib lawsuits students map Isaiah Hosea warrants charges sentences covenant crimes. Rib speeches heavens earth witnesses divine prosecutors defendants Israel nations. Students should diagram lawsuit oracles elements. Prophetic oracles advanced level is covenant litigation rhetoric. Heavens testify. Prophets charge covenants breaking.
 
 Salvation remnant oracles students parse returns remainders holy seeds futures consolations. Remnant theologies purifications regatherings new hearts spirits promises. Students should trace remnant syntaxes prophets. Divine speech advanced level is remnant salvation grammar. Remnants return. Hearts renew prophetically.
-
+ Lawsuit diagrams rib oracles make covenant charges verdicts visible students analysis.
 
 ## Key ideas
 - Messenger formulas koh amar YHWH thus says LORD prophetic speech introductions frame oracles.

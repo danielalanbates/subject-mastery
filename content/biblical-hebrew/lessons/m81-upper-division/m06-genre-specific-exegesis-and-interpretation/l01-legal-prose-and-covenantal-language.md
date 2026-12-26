@@ -23,7 +23,7 @@ Law collections Exodus Leviticus Numbers students compare apodictic casuistic di
 Sanctions clauses law collections students compare penalties executions compensations fines deaths statutes. Apodictic sanctions implicit covenant curses explicit case penalties. Students should table sanction forms collections. Legal prose advanced level is sanction syntax comparisons. Cases penalize explicitly. Commands curse implicitly.
 
 Priestly laws Leviticus students parse purity holiness syntaxes ritual prescriptions. Holiness code chapters peoples priests offerings impurities clean unclean judgments. Students should outline Leviticus legal prose ritual theologies. Covenantal language advanced level is priestly legal rhetoric. Holiness separates. Purity regulates worship.
-
+ Sanction tables law collections let students compare covenant enforcement mechanisms systematically.
 
 ## Key ideas
 - Casuistic laws if protasis apodosis case penalties conditional legal syntax stipulate cases.

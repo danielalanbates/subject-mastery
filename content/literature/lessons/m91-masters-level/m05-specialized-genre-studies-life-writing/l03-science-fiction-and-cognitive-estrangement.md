@@ -32,7 +32,7 @@ Students should also read early SF magazines quantitatively. Publication pattern
 
 Students should also examine covers as SF arguments. Cover art promised futures commercially. Visual rhetoric framed reading expectations.
 
-Students should also compare film adaptations with pulp sources. Medium shifts reveal genre cores very clearly.
+Students should also compare film adaptations with pulp sources. Medium shifts reveal genre cores very clearly indeed.
 
 ## Key ideas
 - Suvin cognitive estrangement novum validation cognition science fiction poetics definition.

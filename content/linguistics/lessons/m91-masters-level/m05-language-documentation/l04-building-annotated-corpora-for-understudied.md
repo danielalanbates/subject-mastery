@@ -20,6 +20,10 @@ Students should also study annotation quality through calibrations disagreements
 
 Students should also examine collaborative analysis material return next lesson following themes following sequence following language documentation following. Students should assess speaker revisions translations spellings logs. Searchable lasting resources communities genres. Graduate documenters should master corpus stewardship. Languages thus annotated records futures students create.
 
+Students should also balance genre coverage when planning recording time. Natural conversations reveal interaction, while narratives reveal complex clauses. Elicitation fills paradigms that spontaneous speech rarely shows.
+
+Corpus teams should also protect annotator wellbeing. Long transcription work causes fatigue and inconsistency. Breaks, rotation, and reasonable quotas improve quality.
+
 ## Key ideas
 - Genres narratives conversations rituals songs procedures elicitations wordlists sentences corpus designs recordings texts.
 - Orthographies practical phonemic phonetic IPA conventions tones lengths nasalizations diacritics symbols transcriptions.

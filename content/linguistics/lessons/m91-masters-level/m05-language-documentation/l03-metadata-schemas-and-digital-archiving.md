@@ -18,6 +18,10 @@ Students should also study relationships through sessions files transcripts anno
 
 Students should also examine building annotated corpora understudied languages next lesson following themes following sequence following language documentation following. Students should assess format validation playback tests migrations normalizations. Persistent identifiers discoverability lasting collections. Graduate documentation archivists should master stewardship. Archiving thus records collections languages futures students preserve accessibly.
 
+Students should also audit records against media files regularly. Missing links and wrong speaker names undermine discovery quickly. Automated validators can flag incomplete required fields before deposit.
+
+Archivists should also plan succession for repositories. Grants end, staff change, and platforms age. Deposit agreements should specify custody transfers and persistent access commitments.
+
 ## Key ideas
 - Descriptive structural administrative technical rights metadata titles creators subjects languages dates formats relationships fixity.
 - Dublin Core elements OLAC language codes ISO CMDI components profiles CLARIN facets metadata schemas.

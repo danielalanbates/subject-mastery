@@ -20,6 +20,10 @@ Students should also study sustainability through trainings archivists transcrib
 
 Students should also examine cognitive linguistics next module following themes following sequence following cognitive linguistics following. Students should assess reviews corrections sensitivities accuracies trust qualities. Usable formats print audio offline copies users. Graduate documenters should master collaborative ethics. Analysis thus shared knowledge materials communities students return.
 
+Students should also invite community corrections after delivery. Speakers may find errors once materials circulate widely. Correction channels show that return is a relationship, not a shipment.
+
+Partners should also decide who maintains local copies. Schools, libraries, and families need named custodians. Clear custody prevents materials from disappearing after staff turnover.
+
 ## Key ideas
 - Co analysis recordings texts patterns categories workshops playbacks elders consultations speaker judgments validations.
 - Authorship credits roles contributions organizations negotiations community experts interpretive authority collaborative research.

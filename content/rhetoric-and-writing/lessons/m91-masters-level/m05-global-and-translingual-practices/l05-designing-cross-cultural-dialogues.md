@@ -28,6 +28,8 @@ Students should also pilot dialogues small groups before scaling. Trials reveal 
 
 Students should also budget interpretation services dialogue wise. Language access costs should planned upfront. Resources enable genuine participation.
 
+Students should also train facilitators suspension listening skills. Practicing restraint deepens dialogic quality.
+
 ## Key ideas
 - Bohm dialogue suspension assumptions listening facilitation protocols ground rules.
 - Freire dialogical pedagogy conscientization banking model problem posing education.

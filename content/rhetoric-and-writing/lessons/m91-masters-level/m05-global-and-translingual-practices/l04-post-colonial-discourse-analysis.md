@@ -28,6 +28,8 @@ Students should also consult indigenous language revitalization scholars. Commun
 
 Students should also read Fanon primary texts translation careful wise. Colonial psychology diagnoses require contextual reading careful. Sources deepen discourse analysis.
 
+Students should also archive counter narratives community collections. Oral histories preserve resistances official archives omit.
+
 ## Key ideas
 - Said Orientalism East West discourses representations Others colonial knowledge power.
 - Bhabha hybridity mimicry ambivalence third space negotiation colonial authority.

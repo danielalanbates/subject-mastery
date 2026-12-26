@@ -28,6 +28,8 @@ Students should also study accent bias hiring materials audibly. Voice discrimin
 
 Students should also teach World Englishes texts syllabi inclusive wise. Students read global English literatures diverse. Canon breadth models linguistic plurality.
 
+Students should also design code meshing assignments reflective wise. Students justify variety switches rhetorical awareness.
+
 ## Key ideas
 - Standard English ideology native speaker myth correctness intelligibility deficit discourses.
 - Matsuda Canagarajah translingual practices repertoires negotiations resources writers multilingual.

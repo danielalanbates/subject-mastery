@@ -28,6 +28,8 @@ Students should also interview diplomats speech adaptations practical. Practitio
 
 Students should also adapt directness norms audience relational wise. Politeness calibration prevents offense unintended. Sensitivity improves persuasion outcomes.
 
+Students should also foreignize key terms glossed strategically. Alterity preservation enriches target language cultures.
+
 ## Key ideas
 - Kaplan contrastive rhetoric thought patterns paragraph organization cultural discourse.
 - Connor intercultural rhetoric revisions contrastive studies variation individual groups.

@@ -17,7 +17,7 @@ Students should also study isoTOP-ABPP competitive profiling quantifying covalen
 Students should also examine activity-based sensing probes imaging enzyme activities in living animals during translational imaging study. Quenched fluorescent probes activate upon protease cleavage generating disease-localized signals. Surgical guidance applications highlight tumor margins through activity imaging intraoperatively. Students should validate probe activation specificity against genetic knockout controls. Imaging probe translation faces delivery and background signal challenges.
 
 Students should also integrate chemoproteomic occupancy data with pharmacokinetic modeling during translational dose selection exercises. Fractional target occupancy versus plasma exposure relationships guide dosing interval designs rationally. Students should model occupancy recovery kinetics for covalent inhibitors specifically. Exposure-occupancy-response chains translate proteomic measurements into clinical hypotheses. Translational modeling connects profiling data to trial design decisions.
-
+ Trial design decisions are connected translationally by exposure-occupancy-response modeling chains.
 
 ## Key ideas
 - Activity-based probes label functional enzyme fractions proteome-wide distinguishing catalytic competence from mere abundance.

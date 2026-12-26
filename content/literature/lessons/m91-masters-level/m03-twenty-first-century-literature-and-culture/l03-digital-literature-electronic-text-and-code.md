@@ -26,7 +26,7 @@ Students should also address accessibility in interactive works. Keyboard naviga
 
 Students should also compare print adaptations of digital works. Migration changes affordances and meanings. Preservation choices are interpretations. Versioning belongs in digital criticism properly.
 
-Students should also document traversal paths taken. Hypertext readings diverge by navigation choices. Path logs make ergodic claims testable.
+Students should also document traversal paths taken. Hypertext readings diverge by navigation choices. Path logs make ergodic claims testable well.
 
 ## Key ideas
 - ELO born digital electronic literature hypertext Afternoon Patchwork Girl Joyce Jackson.

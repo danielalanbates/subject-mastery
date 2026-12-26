@@ -34,6 +34,8 @@ Students should also sing analytical examples before writing. Vocal embodiment d
 
 Students should also revise analytical prose distance wise. Fresh readers catch assumed contexts missing. Time improves editorial judgment.
 
+Students should also label observation inference transitions text wise. Readers track epistemic status clearly.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

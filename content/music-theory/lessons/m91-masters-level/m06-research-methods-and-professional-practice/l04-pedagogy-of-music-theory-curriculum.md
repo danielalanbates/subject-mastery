@@ -32,6 +32,8 @@ Students should also align teaching loads with research expectations realistical
 
 Students should also design accessible slides and handouts teaching wise. Inclusive materials widen participation immediately. Design is pedagogy equity.
 
+Students should also review outcomes student work evidence wise. Attribution analysis reveals teaching gaps. Evidence loops improve curricula.
+
 ## Key ideas
 - Curriculum sequencing scaffolding spiraling outcomes learning maps gaps prevention.
 - Backward design Wiggins Grant desired results evidences performances understandings.

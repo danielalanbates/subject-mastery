@@ -32,6 +32,8 @@ Students should also thank reviewers and editors promptly always. Gratitude sust
 
 Students should also maintain ORCID and profile records updated. Digital identities aid discovery collaborators. Profiles are professional portals.
 
+Students should also prepare elevator summaries thirty seconds wise. Concise pitches open conversations opportunities. Brevity persuades busy readers.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

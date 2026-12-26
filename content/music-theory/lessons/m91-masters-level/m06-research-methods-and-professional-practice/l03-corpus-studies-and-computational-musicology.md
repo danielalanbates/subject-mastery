@@ -32,6 +32,8 @@ Students should also share encoding scripts openly repositories wise. Code trans
 
 Students should also test algorithms on held out corpora. Validation sets prevent overfitting illusions. Generalization claims need evidence.
 
+Students should also publish encoding guidelines for contributors. Shared conventions ensure corpora consistency. Guidelines scale collaborative projects.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

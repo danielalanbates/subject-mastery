@@ -34,6 +34,8 @@ Students should also learn database syntax per platform. Advanced operators impr
 
 Students should also cite datasets and software versions precisely. Computational reproducibility requires version specificity. Citations acknowledge infrastructure labor.
 
+Students should also bookmark permalink records stable wise. Durable links support citation longevity.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

@@ -19,6 +19,9 @@ Students should conclude by budgeting reference spurs for a fractional-N synthes
 Students should also analyze jitter transfer from reference to VCO output in PLL measurements. Close-in reference noise passes through within loop bandwidth. VCO noise dominates outside loop bandwidth where correction fades. Students should sketch the composite phase-noise plot and mark the crossover. Loop bandwidth choice balances those two noise contributors. Jitter budgets for serial links depend on exactly that balance.
 
 
+Students should also design loop filters for type-II PLL dynamics in a guided calculation. The charge-pump current, VCO gain, and divider ratio set loop gain constants. Students place filter poles and zero for desired natural frequency and damping. They then check phase margin against unmodeled delay. Type-II loops track frequency steps with zero steady-state phase error. That property explains their dominance in synthesizers and clock recovery.
+
+
 ## Key ideas
 - Phase detectors XOR multiplier charge pump tri state frequency phase compares edges pulses currents errors UP DN.
 - Voltage controlled oscillators tuning gains frequencies voltages dividers feedbacks loops divide outputs references compare.

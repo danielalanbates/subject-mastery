@@ -19,6 +19,9 @@ Students should conclude by computing FM bandwidth with Carson's rule for an FM 
 Students should also demodulate FM with a slope detector and measure its linearity limits. The slope detector converts frequency variation to amplitude variation on a tuned skirt. Its output distorts when deviation pushes beyond the linear skirt region. Students should plot detector output against input deviation. Comparison with a phase-locked demodulator shows why modern receivers avoid slope detection. Demodulator choice follows deviation and fidelity requirements.
 
 
+Students should also analyze overmodulation distortion in AM envelope detection. When modulation depth exceeds unity, envelopes clip and splatter adjacent channels. Students should view the distorted envelope on an oscilloscope and hear the resulting distortion. Limiter circuits and automatic gain control prevent such excursions in transmitters. The exercise connects spectral cleanliness to simple envelope pictures. Painted spectra and oscilloscope traces reinforce each other here.
+
+
 ## Key ideas
 - AM carrier sidebands powers amplitudes envelopes modulation depths overmodulation synchronous envelope detectors information carry.
 - DSB SC SSB suppressed single sideband generations filtering phasing Hilbert spectra powers efficiency save.

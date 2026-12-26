@@ -19,6 +19,9 @@ Students should conclude by designing a double-tuned bandpass filter for a recei
 Students should also compare air-core, ferrite, and ceramic resonator losses across radio frequencies. Air coils lose mainly through skin effect and proximity effect in windings. Ferrites lose through hysteresis and eddy currents rising with frequency. Ceramic resonators offer stability at modest Q for oscillator references. Students should select resonator technology from frequency, Q, and temperature requirements. Material choice is resonator design, not procurement detail.
 
 
+Students should also examine voltage magnification hazards in high-Q series tanks during laboratory safety discussion. Voltages across reactive elements can reach Q times the applied voltage at resonance. A modest input can therefore overvolt capacitors or probe equipment unexpectedly. Students should compute element voltages before energizing high-Q experiments. Series-resonance magnification is useful in filters and dangerous on benches. Safety calculations belong in every resonant-circuit lab protocol.
+
+
 ## Key ideas
 - Series resonance reactances cancel impedance minima currents maxima voltages magnify Q times elements.
 - Parallel resonance susceptances cancel tank impedances maxima circulating currents dynamic resistances parallel losses.

@@ -19,6 +19,9 @@ Students should conclude by comparing conjugate power matching with noise matchi
 Students should also study broadband matching limits imposed by Bode-Fano criteria during seminar work. Reactive loads cannot be matched perfectly over arbitrary bandwidths with passive networks. Students should estimate achievable reflection envelopes for parallel RC loads. That estimate disciplines expectations for wideband antenna matching. Physics, not component cleverness, sets those bounds. Professional matching design starts by respecting them.
 
 
+Students should also match a transistor amplifier input using noise parameters from the datasheet. They locate the optimum noise impedance on the chart and transform toward it. Gain and stability circles then check whether the chosen match remains permissible. Students should iterate between noise, gain, and stability constraints explicitly. Single-criterion matching is a student shortcut professionals cannot afford. Multi-constraint matching is the RF design norm.
+
+
 ## Key ideas
 - Conjugate matches source load impedances complex maximum power transfers available powers sources deliver.
 - Reflection coefficients return losses VSWR standing waves mismatches lines ratios powers reflect measure.

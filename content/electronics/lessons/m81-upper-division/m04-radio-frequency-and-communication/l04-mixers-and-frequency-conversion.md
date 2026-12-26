@@ -19,6 +19,9 @@ Students should conclude by predicting third-order intermodulation products from
 Students should also measure conversion loss and port isolation for a diode-ring mixer in the laboratory. They drive the local oscillator at specified levels and record IF output. Isolation between LO and RF ports is measured with the signal source off. Those bench numbers anchor the mixer specifications students read in catalogues. Conversion loss varies strongly with LO drive on diode mixers. Drive planning is part of mixer selection.
 
 
+Students should also study half-IF spurious responses in superheterodyne receivers during seminar work. Signals separated from the desired station by twice the IF can masquerade as true signals. Preselector filtering alone cannot always reject them because they lie near the desired band. Students should compute half-IF frequencies for a broadcast receiver case. Architecture choices such as upconversion exist largely to defeat such spurs. Spurious charts should accompany every receiver design review.
+
+
 ## Key ideas
 - Heterodyne mixing local oscillator signals sum difference products intermediate frequencies translations spectra convert.
 - Superheterodyne preselectors mixers IF filters amplifiers detectors chains images selectivity sensitivities architectures.

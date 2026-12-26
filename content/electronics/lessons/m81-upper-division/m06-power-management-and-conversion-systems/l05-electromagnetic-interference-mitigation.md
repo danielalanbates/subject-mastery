@@ -1,0 +1,21 @@
+# Electromagnetic Interference Mitigation
+
+Electromagnetic interference mitigation emissions susceptibilities conducted radiated noise filters shielding grounding layouts cable common mode differential noises. EMI sources students identify switching edges harmonics clocks motors relays ESD lightning conducted paths radiated fields antennas apertures seams. Students must learn EMI controls filters shields grounds layouts spread spectrum compliant testing standards. EMI mitigation advanced level is emissions susceptibilities pathways controls compliance. Switches emit harmonics. Loops radiate antennas apertures leak shields grounds conduct noises instruments.
+
+ conducted emissions students filter line input filters common mode chokes Y capacitors X capacitors differential inductances safety leakage currents. Students should design mains filters conducted standards CISPR FCC limits LISN measurements quasi peak average detectors. Advanced electronics level is conducted EMI filtering compliance testing. Chokes block commons. Capacitors shunt differentials harmonics lines mains networks test receivers measure peaks.
+
+Radiated emissions students shield enclosures conductive gaskets seams apertures honeycomb vents waveguide below cutoff frequencies cable shields terminations pigtails. Students should quantify shielding effectiveness apertures lengths wavelengths seams gaps slot antennas enclosures. EMI mitigation advanced level is radiated shielding aperture controls. Slots radiate antennas lengths comparable wavelengths. Gaskets seal seams contacts corrosion bonding impedances joints.
+
+Grounding layout students separate signal power chassis grounds currents loops areas partitions mixed analog digital pours star points planes splits. Students should route return currents minimize loop areas switches susceptibilities decoupling capacitors placements vias stitching. Advanced power level is grounding layout loop area EMI controls. Returns flow under traces planes naturally. Loops antenna areas magnetic emissions susceptibilities circuits.
+
+For practice design mains filters shields gaskets grounding partitions layout loops conducted radiated precompliance testing. Electromagnetic Interference Mitigation at advanced level is sources paths victims filters shields grounds layouts. Students distinguishing common differential modes emissions susceptibilities controls standards FCC CISPR automotive medical industrial limits margins design iterations labs debugging near field probes identify hot spots components cables.
+
+Students should hunt a radiated emission source with a near-field probe in a laboratory exercise. They scan cables, apertures, and switching nodes while watching analyzer peaks. The largest loop area or unfiltered cable usually dominates the signature. Students should correlate probe findings with the failing frequency band. That correlation step separates luck from diagnosis. Near-field probing turns EMI debugging from folklore into method.
+
+
+## Key ideas
+- Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
+- Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.
+- Cable shields terminations pigtails apertures slots antennas wavelengths lengths seams emission paths leakages.
+- Grounding partitions signal power chassis return currents loops switching areas star planes layout controls.
+- FCC CISPR automotive standards quasi peak average measurements LISN receivers precompliance limits margins testing.

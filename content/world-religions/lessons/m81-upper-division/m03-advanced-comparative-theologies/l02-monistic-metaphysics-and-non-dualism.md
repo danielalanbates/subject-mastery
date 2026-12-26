@@ -29,7 +29,7 @@ Students should conclude monism seminars unity appearances distinctions problems
  Theistically debated distinctions students monism seminars conclusions present.
 
 Students should read Shankara Brahma Sutra commentaries Advaita primary texts seminars maya knowledge. Primary Shankara passages superimpositions liberations students exegete carefully. Monistic metaphysics advanced level is Shankara primary Advaita study. Avidya superimposes names forms. Knowledges liberate Brahman atman identity realizations.
- Realizations identity students Shankara knowledges liberating passages exegete seminars.
+ Realizations identity students Shankara knowledges liberating passages exegete seminars. Passages exegete seminars students Shankara liberating knowledges commentaries read.
 
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.

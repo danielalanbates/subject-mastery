@@ -44,6 +44,8 @@ Students should also share graded models in seminar rotation. Spoken review acce
 
 Students should also file graded models with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

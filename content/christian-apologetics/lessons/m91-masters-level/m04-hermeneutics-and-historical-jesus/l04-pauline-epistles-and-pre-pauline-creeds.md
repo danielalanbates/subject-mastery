@@ -44,6 +44,8 @@ Students should also share graded defenses in seminar rotation. Spoken review ac
 
 Students should also file graded defenses with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Pre-Pauline creeds First Corinthians fifteen received delivered tradition death resurrection summaries earliest.
 - Identification criteria non-Pauline vocabulary parallelism Aramaic remnants fragments testing convergence.

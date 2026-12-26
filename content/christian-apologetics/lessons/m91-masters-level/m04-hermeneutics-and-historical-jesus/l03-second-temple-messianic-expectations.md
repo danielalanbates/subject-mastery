@@ -44,6 +44,8 @@ Students should also share graded maps in seminar rotation. Spoken review accele
 
 Students should also file graded maps with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Second Temple messianic diversity Davidic priestly prophetic heavenly expectations mapping consensus absence.
 - Psalms Solomon righteous king political purge Jerusalem features hope royal characterization summary.

@@ -20,6 +20,10 @@ Students should also study cumulation through judgments ERPs reading corpora con
 
 Students should also examine formal pragmatics next module following themes following sequence following formal pragmatics following. Students should assess observable inferred constructs trees features derivations. Memories grammars processing difficulties ontologies. Graduate theorists should master evidence theory synthesis. Evidence thus theories processing minds students bridge.
 
+Students should also distinguish absence of evidence from evidence of absence. Null processing effects can reflect insensitive measures or weak manipulations. Power analyses and manipulation checks should accompany theoretical claims.
+
+Programs should also archive stimuli, code, and preprocessing decisions. Reanalyses then test whether conclusions survive reasonable alternatives. Cumulative theory grows when rivals can inspect shared evidence.
+
 ## Key ideas
 - Linking hypotheses eye ERP judgment timing measures predictions grammars parsers time courses regions components.
 - Modular encapsulated interactive constraint architectures good enough shallow representations lingering misinterpretations processing.

@@ -20,6 +20,8 @@ Students should also study scale biases through participant normalization anchor
 
 Students should also examine eye tracking syntactic ambiguity next lesson following themes following sequence following experimental syntax following. Students should evaluate attention checks exclusions dialect variations preregistrations. Open materials normed items reuse replications. Graduate psycholinguists should master judgments methods. Magnitude thus graded syntactic intuitions students measure carefully.
 
+Students should also winsorize extreme magnitude estimates transparently. A few huge numbers can dominate geometric means. Preregistered trimming rules prevent outliers from driving conclusions.
+
 ## Key ideas
 - Acceptability grammaticality judgments competence performance minimal pairs contrasts frequency plausibility processing factors.
 - Stevens magnitude estimation modulus ratio numbers anchors logs geometric means participant normalization scales.

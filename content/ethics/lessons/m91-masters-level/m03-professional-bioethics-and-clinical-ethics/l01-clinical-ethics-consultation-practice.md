@@ -26,6 +26,8 @@ Students should also document consultations contemporaneously and legibly. Late 
 
 Students should also recognize moral distress in staff. Consultations often address team suffering, not only patient choices. Support and follow up matter. Distress signals system problems worth fixing.
 
+Students should also debrief teams after contested decisions. Emotional residues affect next patients. Structured reflection repairs moral injury.
+
 ## Key ideas
 - Four boxes Jonsen medical indications patient preferences quality life contextual features method.
 - ASBH core competencies assessment analysis management education consultation standards facilitation.

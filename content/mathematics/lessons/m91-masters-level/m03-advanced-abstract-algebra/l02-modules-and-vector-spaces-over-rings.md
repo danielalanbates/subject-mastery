@@ -17,7 +17,7 @@ Students should also study finitely generated modules over PID through invariant
 Students should also examine semisimple modules through Jacobson radical zero conditions Wedderburn-Artin structure matrix rings products divisions classify. Students should characterize semisimple modules completely reducible complements summon. Semisimple rings representation theory connections Maschke theorems recover. Jacobson theory noncommutative rings advanced structures students encounter graduate research. Module categories abstraction pays structural insights ring theory general. Semisimplicity concepts recur representation categories categorically.
 
 Students should also study presentation matrices modules through generators relations free resolutions beginning homological algebra sequences during study exercises. Resolutions exact complexes free modules syzygies relations relations among relations encode. Students should construct minimal free resolutions modules examples compute projective dimensions. Syzygy concepts commutative algebra homological methods interlock deeply students encounter advanced. Resolutions prepare Tor Ext derived functors computations later courses require fluency.
- Fluency computations functors derived require later courses resolutions free minimal constructing students. indeed in modules. indeed in practice.
+ Fluency computations functors derived require later courses resolutions free minimal constructing students. indeed in modules. indeed in practice. indeed there.
 
 ## Key ideas
 - Modules generalize vector spaces ring scalar actions submodules quotients homomorphisms parallel constructions.

@@ -20,6 +20,11 @@ Copper scroll treasure list students read inventory places caches gold silver Te
 Thanksgiving Hymns scrolls psalms sectarian hymns Teacher Righteousness community psalmists voices. Thanksgiving hymns individual community psalm forms Qumran liturgies. Students should compare Thanksgiving hymns canonical Psalms styles theologies. Dead Sea Scrolls advanced level is sectarian hymns psalm traditions. Hymns thank sectarianly. Psalms canonicalize differently.
 
 
+War Scroll eschatology students read sectarian war plans angels lots final battle sons light darkness. War scroll rule war columns tactical preparations eschatological dualism. Students should map war scroll structures sectarian dualisms. Scrolls Hebrew advanced level is sectarian eschatology documents. Sons light fight. Lots war angels.
+
+Pesharim commentaries students analyze Habakkuk pesher Teacher Wicked Priest historical allusions sectarian exegesis. Pesharim lemma comment forms contemporary events interpretations. Students should read pesher passages lemma interpretations. Dead Sea Scrolls advanced level is sectarian biblical commentaries. Texts lemma. Events decode prophecies sectarianly.
+
+
 ## Key ideas
 - Qumran cave scrolls jars fragments biblical books sectarian rules hymns parchment witnesses preserve.
 - Great Isaiah scroll complete ancient Hebrew Bible manuscript cave discoveries publication histories trace.

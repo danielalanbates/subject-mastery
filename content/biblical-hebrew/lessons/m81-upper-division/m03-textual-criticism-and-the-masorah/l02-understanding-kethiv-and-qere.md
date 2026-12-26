@@ -20,6 +20,11 @@ Qere perpetual Adonai vocalization dots tetragrammaticon students parse consonan
 Kethiv readings originality cases students decide scrolls versions evidence. Jeremiah kethiv qere words scrolls Greek readings. Students should evaluate qere corrections original spellings cases. Understanding advanced level is kethiv qere critical judgments. Written may err. Readings may correct.
 
 
+Qere statistics books students tabulate perpetual legitimate frequencies distributions Joshua Kings. Qere lists occurrences books chapters parallel Chronicles discrepancies. Students should compare qere traditions parallel histories passages. Kethiv qere advanced level is distribution statistics traditions. Lists classify readings. Margins accumulate centuries.
+
+Divine name Tetragrammaticon translations LORD capitals students explain English Bible conventions. YHWH Adonai perpetual qere LORD substitutions all caps traditions. Students should render divine name passages editions policies footnotes. Understanding advanced level is divine name translation conventions. Capitals signal substitutes. Vowels hybridize names.
+
+
 ## Key ideas
 - Kethiv written consonants spellings qere read pronunciations vowels traditions margins record discrepancies.
 - Orthographic plene defective spellings lexical euphemisms numerical readings categories pairs classify.

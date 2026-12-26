@@ -20,6 +20,11 @@ Samuel Nahash episode students collate Greek scroll Hebrew Josephus traditions. 
 Isaiah Greek translations students compare Hebrew readings prophecies renderings freedoms. Isaiah Greek translator interpretive renderings theological terms passages. Students should retrovert Isaiah Greek passages scrolls Masoretic alignments. Septuagint witness advanced level is Isaiah translation textual histories. Greek interprets. Hebrew scrolls align.
 
 
+Greek Pentateuch retroversions students practice legal cultic vocabulary equivalences ambiguities. Leviticus sacrificial terms Greek Hebrew consonants retroversions. Students should justify retroversions equivalences contexts. Translation witness advanced level is cultic retroversion philology. Priests Greekify. Consonants constrain.
+
+Recensional Greek texts kaige revisions students trace toward proto Masoretic standards corrections. Kaige group Greek revisions Hebrew alignments Second Temple periods. Students should identify revision layers Greek books. Septuagint witness advanced level is Greek recensional histories. Revisers Hebraize Greek. Standards converge Masoretic.
+
+
 ## Key ideas
 - Septuagint Greek renderings Hebrew Vorlagen retroversions textual histories witnesses reconstruct editions.
 - Jeremiah shorter Greek edition order omissions Hebrew expansions scrolls alignments famous divergence.

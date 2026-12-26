@@ -20,6 +20,11 @@ Ben Asher Aleppo codex readings students compare Leningrad BHS base texts editio
 Masoretic studies Yeivin traditions students read scholarship families schools Tiberian history. Aaron ben Asher family scribes generations Masoretes Tiberias traditions. Students should trace family scribal lineages Masoretic learning. History advanced level is Masoretic family scholarship. Families guard texts. Schools standardize readings.
 
 
+Pointing systems comparative students trace Babylonian Palestinian vowel signs supralinear dots dashes. Tiberian sublinear prestige ultimately print editions dominate readers learn. Students should recognize pointing systems manuscripts facsimiles. Masoretic history advanced level is vocalization systems plurality. Dots above consonants Babylonian. Tiberian below wins.
+
+Counts masorah mid letters words verses books students marvel scribal accuracies checks. Middle letter Torah vav counts words verses centers codices masoretic notes. Students should verify counts manuscripts editions examples. History advanced level is masoretic counting accuracies. Letters counted. Centers marked.
+
+
 ## Key ideas
 - Proto Masoretic scrolls Second Temple plurality consonantal traditions converge Masoretic standardization.
 - Masoretes guardians consonants vowels accents margins counts letters verses Tiberian schools standardize.

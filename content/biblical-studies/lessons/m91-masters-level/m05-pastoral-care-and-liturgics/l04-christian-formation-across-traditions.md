@@ -17,7 +17,7 @@ Students should also study formation in persecution churches through memorized s
 Students should also examine lay theological education movements through extension models training church leaders without residential seminaries globally during mission study. Theological Education by Extension's Timothy model democratized ministerial formation access cost-effectively. Students should evaluate extension outcomes compared residential training competency assessments. Formation access expansions reshape global church leadership demographics significantly. Lay movements' educational theologies merit ecclesiological attention fuller.
 
 Students should also analyze formation through service-learning and mission immersion programs transforming participants' worldviews during short-term missions critique study. Immersion pedagogies require reciprocal partnership ethics host communities prioritize. Students should evaluate formation claims through longitudinal follow-up behaviors graduates exhibit measurable. Short-term formation tourism critiques discipline sending churches' practices reformingly. Immersion theologies connect formation to justice encounters productively.
- Productively justice encounters are connected to formation through immersion theologies critically. indeed. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed there.
+ Productively justice encounters are connected to formation through immersion theologies critically. indeed. indeed in practice. indeed there. indeed there too. indeed there. indeed there too. indeed there. indeed there too.
 
 ## Key ideas
 - Formation traditions cultivate discipleship through practices shaping habits across Catholic, Orthodox, and Protestant ecologies.

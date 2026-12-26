@@ -1,0 +1,30 @@
+# Solvent Effects and Non-Covalent Catalysis
+
+Solvent effects modulate reaction rates and equilibria through solvation energies differing between reactants and transition states. Hughes-Ingold rules predict solvent polarity effects on charge development during reactions qualitatively. Polar solvents stabilize charge-separated transition states accelerating ionic reactions typically. Protic solvents hydrogen-bond stabilizing anions retarding nucleophilicity through solvation shells. Students should measure rates across solvent scales correlating with polarity parameters quantitatively.
+
+Empirical solvent polarity scales including Reichardt ET(30) and Kamlet-Taft parameters quantify solvation properties. Linear solvation energy relationships regress rates against hydrogen bonding, polarizability, and dipolarity descriptors. Continuum dielectric models approximate electrostatic solvation through cavity reaction fields computationally. Explicit solvent simulations capture specific hydrogen bonding effects continuum models miss. Students should match solvent models to interaction types dominating their transition states. Specific solvation often overturns dielectric-only predictions mechanistically.
+
+Hydrogen-bond donor catalysis accelerates reactions through non-covalent transition state stabilization organocatalytically. Thiourea catalysts bind anions and carbonyls organizing oxyanion holes synthetically. Squaramide and phosphoric acid catalysts achieve enantioselective accelerations through confined chiral pockets. Halogen bonding catalysis exploits sigma-hole interactions directional and tunable ly. Students should design non-covalent catalysts by transition state complementarity principles. Binding measurements validate catalyst-substrate association geometries assumed computationally.
+
+Phase-transfer catalysis shuttles ions across immiscible boundaries enabling biphasic reactivity efficiently. Crown ethers and quaternary ammonium salts solubilize anions enhancing nucleophilicity dramatically. Enantioselective phase-transfer catalysis now achieves asymmetric alkylations industrially relevantly. Micellar catalysis concentrates reactants in aqueous aggregates accelerating hydrophobic reactions sustainably. Students should evaluate phase-transfer efficiency by extraction constants and interfacial kinetics. Heterogeneous catalysis bridges homogeneous selectivity with practical separation.
+
+Deep eutectic solvents and ionic liquids offer tunable solvent environments from renewable components. Ionic liquid polarity and hydrogen bonding tune reactivity through structured liquid nanodomains. Recyclability and product separation advantages motivate green solvent adoption despite cost barriers. Solvent selection guides increasingly incorporate lifecycle and toxicity metrics formally. Students should apply solvent selection frameworks balancing performance, safety, and sustainability jointly. Solvent choice constitutes major process mass intensity driver pharmaceutically.
+
+For practice, students should measure a solvolysis reaction across solvents correlating rates with polarity scales. They should test Hughes-Ingold predictions against observed solvent orderings. They should then apply a hydrogen-bond catalyst accelerating their reaction enantioselectively. Discussion should address specific solvation deviations from continuum predictions. That exercise teaches solvent effect experimentation comprehensively.
+
+Students should also study solvent effects on selectivity governing regio- and stereochemical outcomes during synthetic planning exercises. Solvent polarity flips selectivity in ambident nucleophile reactions predictably. Coordinating solvents attenuate Lewis acid catalysis through competitive binding measurably. Students should screen solvents as selectivity variables alongside catalysts routinely. Optimization designs treating solvent as categorical factor discover such effects.
+
+Students should also examine supercritical fluids and gas-expanded liquids as tunable reaction media during green chemistry study. Carbon dioxide critical conditions dissolve gases eliminating gas-liquid transfer limits. Pressure tuning continuously varies solvent density and solvating power reversibly. Students should evaluate supercritical processes by capital costs against yield gains honestly. Tunable media benefit hydrogenations and extractions industrially establishedly.
+
+Students should also apply solvent parameter regressions to selectivity models during reaction optimization exercises. Multiparameter linear solvation relationships predict rate variations across solvent libraries. Students should validate predictions on held-out solvents before mechanistic claims. Outlier solvents flag specific solvation interactions continuum descriptors miss. Predictive solvent modeling accelerates green solvent substitution programs.
+ Held-out solvent validation precedes mechanistic claims from predictive solvation models credibly.
+
+Students should also design solvent screening experiments during reaction optimization campaigns in process chemistry. Parallel solvent arrays map polarity-selectivity landscapes efficiently at small scale. Students should include water and bio-derived solvents early in screens for sustainability. Solvent effects discovered at discovery scale constrain manufacturing choices downstream. Early solvent diversity prevents late-stage process redesigns.
+
+
+## Key ideas
+- Solvation energy differences between reactants and transition states govern solvent rate and selectivity effects predictably.
+- Empirical polarity scales and linear solvation relationships quantify hydrogen bonding and polarizability contributions regressions.
+- Hydrogen-bond, halogen-bond, and confined acid catalysts stabilize transition states non-covalently enantioselectively.
+- Phase-transfer and micellar catalysis bridge immiscible systems enhancing anion reactivity and sustainable processing.
+- Ionic liquids, deep eutectic solvents, and supercritical fluids tune reaction media balancing performance with sustainability.

@@ -1,0 +1,30 @@
+# Metal-Organic Frameworks and Reticular Design
+
+Metal-organic frameworks are crystalline porous materials built from metal nodes and organic linkers reticularly. Reticular chemistry designs frameworks from molecular building units with predictable topologies theoretically. Secondary building units define node geometries directing framework architectures systematically. Isoreticular series vary linker lengths preserving topology while tuning pore sizes precisely. UiO-66, MIL-101, and ZIF families exemplify stability and functionality landmarks respectively. Students should classify frameworks by node, linker, and topology jointly in design exercises.
+
+Synthesis through solvothermal crystallization assembles frameworks from metal salts and linkers in solvent media. Modulators compete with linkers controlling nucleation and crystal size defect densities. Defect engineering introduces missing-linker and missing-cluster vacancies tuning catalytic activity accessibly. Postsynthetic exchange replaces linkers or metals preserving frameworks while altering functionalities. Students should characterize defectivity quantitatively rather than assuming ideal formulas. Idealized formulae routinely misrepresent defect-laden real materials.
+
+Gas adsorption characterization measures surface areas and pore distributions through isotherm analysis. Brunauer-Emmett-Teller models estimate areas with micropore caveats requiring consistency criteria. Pore size distributions from density functional models resolve hierarchical porosity channels. Hydrogen and methane storage targets drove volumetric capacity optimization research historically. Carbon dioxide capture selectivity exploits open metal sites and amine functionalities chemically. Students should report working capacities between adsorption and desorption pressures practically. Total uptake values mislead storage applications at operating windows.
+
+Catalysis inside MOF pores exploits confined active sites with shape selectivity sizably. Metal-organic frameworks host nanoparticles, enzymes, and molecular catalysts compositely. Lewis acidic nodes activate substrates for transformations heterogeneously recoverably. Single-atom catalysts anchored at nodes mimic homogeneous sites recyclably. Students should test leaching and framework stability under reaction conditions rigorously. Apparent heterogeneity frequently masks leached homogeneous catalysis deceptively.
+
+Conductivity and optical properties extend frameworks beyond porosity toward electronics applications frontierly. Two-dimensional conductive MOFs delocalize pi systems through planar linkers conjugatedly. Photoredox active linkers harvest light for photocatalytic transformations integratedly. Membranes from MOF layers separate gases molecularly sieving kinetically. Students should evaluate device integrations by film quality and stability metrics. Powder properties rarely translate directly into functional devices automatically.
+
+For practice, students should synthesize a zirconium MOF with modulated crystallization controlling particle sizes. They should measure nitrogen isotherms computing surface areas with consistency criteria applied. They should then test postsynthetic linker exchange by digestion NMR quantification. Discussion should address defectivity estimates from thermogravimetric analysis. That exercise teaches MOF synthesis-characterization workflow comprehensively.
+
+Students should also study water stability mechanisms protecting frameworks against hydrolysis during aqueous applications research. High-valence metal carboxylates resist hydrolysis through strong bonds and hydrophobic shielding. Azolate frameworks achieve stability through strong metal-nitrogen coordination bonds. Students should screen stability across pH and humidity conditions systematically before deployment. Laboratory crystallinity retention does not guarantee operational durability.
+
+Students should also examine mechanochemical and electrochemical MOF syntheses reducing solvent waste during green manufacturing study. Liquid-assisted grinding accelerates framework assembly with minimal solvent quantities. Electrochemical synthesis generates metal ions anodically avoiding nitrate waste streams. Students should compare space-time yields across synthesis methods industrially. Scalable manufacturing constraints increasingly govern MOF commercialization trajectories.
+
+Students should also design MOF membranes separating gas mixtures through molecular sieving during separations exercises. Continuous polycrystalline films demand defect-free intergrowth challenging synthetically. Mixed-matrix membranes embed MOF fillers in polymers compromising selectivity-permeability tradeoffs. Students should measure mixed-gas separation factors rather than ideal single-gas ratios alone. Grain boundary defects dominate membrane leakage pathways practically.
+
+
+Students should also exploit MOF pores for atmospheric water harvesting through hydrophilic framework designs during climate technology study. Water uptake steps at low humidity enable arid-region water production potentially. Cycling stability through adsorption-desorption loops determines practical viability. Students should evaluate water harvesting by liters per kilogram per cycle metrics. Solar-driven desorption integrates harvesting with purification considerations.
+
+
+## Key ideas
+- Reticular design assembles metal nodes and organic linkers into predictable topologies with isoreticular pore tuning.
+- Modulated synthesis and defect engineering control crystallinity, vacancies, and catalytic accessibility in real frameworks.
+- Adsorption isotherms quantify areas and working capacities under operating pressures relevant to storage applications.
+- Pore-confined catalysis and composite guests exploit framework environments with leaching stability validation required.
+- Conductive, photoactive, and membrane frameworks extend MOFs from sorbents toward electronic and separation devices.

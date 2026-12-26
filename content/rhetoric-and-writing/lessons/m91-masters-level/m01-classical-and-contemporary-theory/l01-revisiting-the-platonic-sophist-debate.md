@@ -26,6 +26,8 @@ Students should also connect sophist fees to modern expertise markets. Paid pers
 
 Students should also compare Plato Isocrates educational programs. Rival rhetorics competed Athenian institutions publicly. Context clarifies philosophical stakes.
 
+Students should also stage Gorgias readings aloud seminar wise. Vocal performance reveals irony dialogic staging. Embodiment deepens classical comprehension.
+
 ## Key ideas
 - Plato Gorgias flattery cookery rhetoric justice soul care appearances critiques.
 - Protagoras man measure relativism sophistic technē fees virtue teaching fragments.

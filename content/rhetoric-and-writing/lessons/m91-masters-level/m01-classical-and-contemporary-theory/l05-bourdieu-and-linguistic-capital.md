@@ -26,6 +26,8 @@ Students should also address accent discrimination in hiring markets. Voice bias
 
 Students should also audit hiring language requirements critically. Job ads encode linguistic gatekeeping norms. Advertisement texts reveal capital demands.
 
+Students should also survey students linguistic repertoires assets first. Inventories recognize resources schools overlook. Asset mapping guides inclusive teaching.
+
 ## Key ideas
 - Bourdieu fields habitus capitals symbolic violence linguistic markets legitimacies.
 - Bernstein elaborated restricted codes education class reproduction linguistic schooling.

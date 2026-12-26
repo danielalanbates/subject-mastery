@@ -26,6 +26,8 @@ Students should also address Habermas Eurocentrism critiques importantly. Bourge
 
 Students should also map contemporary counterpublics digitally. Hashtags and forums create parallel publics visibly. Fraser theory tests platform eras.
 
+Students should also interview deliberative forum participants reflectively. Lived experiences test communicative ideals empirically. Qualitative data grounds sphere theory.
+
 ## Key ideas
 - Habermas Structural Transformation bourgeois public sphere salons coffeehouses press Öffentlichkeit.
 - Communicative action validity claims lifeworld systems colonization rationalization theory.

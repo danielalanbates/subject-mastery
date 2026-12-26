@@ -26,6 +26,8 @@ Students should also connect discourse analysis computational text mining. Large
 
 Students should also trace surveillance discourses archives present. Foucault analytics illuminate data governance debates. Genealogy informs technology criticism.
 
+Students should also code statements eligibility rules archives wise. Speaker permissions become visible patterns. Analysis quantifies discursive authority.
+
 ## Key ideas
 - Foucault Archaeology Knowledge statements archives diskursive formations epistemes orders.
 - Discipline Punish panopticism surveillance bodies productive power knowledge regimes.

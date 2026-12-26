@@ -26,6 +26,8 @@ Students should also connect Perelman to contemporary misinformation debates. Ad
 
 Students should also practice dissociation on policy debates. Splitting concepts reveals hidden premises operating. Technique analysis sharpens critique.
 
+Students should also diagram audience premises before unit debates. Mapping values prevents strawman arguments. Preparation improves persuasion ethics.
+
 ## Key ideas
 - Perelman Chaim Olbrechts Tyteca Treatise Argumentation new rhetoric schemes adherence.
 - Universal particular audiences constructions premises agreements values hierarchies loci.

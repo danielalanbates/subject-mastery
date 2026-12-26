@@ -16,7 +16,7 @@ Students should also learn conformal prediction methods for quantifying uncertai
 
 
 Students should also practice hyperparameter tuning protocols that prevent validation leakage in laboratory exercises. Nested cross-validation separates model selection from honest performance assessment. Data leakage through preprocessing on full samples inflates validation scores misleadingly. Pipelines bundling imputation, scaling, and estimation inside folds prevent such optimism. Reported performance without leakage discipline deserves skepticism from examiners.
-
+ Students should document tuning protocols fully so that reported performance can be replicated and audited by other researchers.
 
 ## Key ideas
 - Machine learning excels at flexible prediction through regularized regression, forests, boosting, and networks disciplined by cross-validation.

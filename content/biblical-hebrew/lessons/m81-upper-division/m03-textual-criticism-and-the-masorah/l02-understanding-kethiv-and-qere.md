@@ -26,7 +26,7 @@ Divine name Tetragrammaticon translations LORD capitals students explain English
  Distribution tables perpetual readings help students predict qere types passages encounter.
 
 Apparatuses BHS kethiv qere entries students read symbols qere notations margins. BHS apparatus qere perpetuum marks kethiv readings students decode. Kethiv qere advanced level is critical apparatus literacy. Symbols encode margins. Editions record traditions.
- Apparatus symbols learned once unlock kethiv qere data every BHS page offers. Data entries apparatuses become navigable students symbols master.
+ Apparatus symbols learned once unlock kethiv qere data every BHS page offers. Data entries apparatuses become navigable students symbols master. Symbol fluency turns every apparatus entry into usable textual evidence.
 
 ## Key ideas
 - Kethiv written consonants spellings qere read pronunciations vowels traditions margins record discrepancies.

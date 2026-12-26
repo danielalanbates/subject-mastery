@@ -26,7 +26,7 @@ Recensional Greek texts kaige revisions students trace toward proto Masoretic st
  Recensional layers Greek texts remind students retroversions must date translation stages.
 
 Greek Esther additions students retrovert prayers letters dreams plot expansions Masoretic alignments. Esther Greek additions court documents prayers religious vocabularies insertions. Students should align additions Hebrew Esther scrolls Greek. Translation witness advanced level is Esther Greek expansions criticism. Additions pray Greekly. Plots expand Hebrew.
- Esther additions aligned Hebrew scrolls Greek show expansion stages translators scribes added. Expansion stages aligned columns reveal translators additions scribes transmitted over generations.
+ Esther additions aligned Hebrew scrolls Greek show expansion stages translators scribes added. Expansion stages aligned columns reveal translators additions scribes transmitted over generations. Aligned columns Esther additions show students exactly where Greek translators expanded inherited Hebrew plots.
 
 ## Key ideas
 - Septuagint Greek renderings Hebrew Vorlagen retroversions textual histories witnesses reconstruct editions.

@@ -30,6 +30,12 @@ Students should also keep a presupposition log for this module. Entries should r
 
 Students should then re-read one Van Til excerpt in seminar. Slow reading exposes rhetorical moves summaries flatten. Discussion debates the moves. Primary voice prevents caricature formation.
 
+Students should also log presupposition inventories from assigned readings. Logged inventories become seminar comparison capital.
+
+Students should also present transcendental arguments in seminar rotation. Spoken construction exposes circularity quickly.
+
+Students should also archive presented arguments with dated revisions. Versioned arguments show evolving judgment over the term.
+
 ## Key ideas
 - Van Til presuppositionalism incompatible presuppositions God knowledge transcendental method must presuppose question.
 - Revelation axiom starting point neutral ground refusal principled argument system internal structure.

@@ -30,6 +30,12 @@ Students should also keep a school comparison log for this module. Entries shoul
 
 Students should then re-read one passage from each school in seminar rotation. Slow comparative reading exposes voice differences summaries flatten. Discussion debates fit. Primary voices keep synthesis honest.
 
+Students should also log school comparisons from assigned readings. Logged comparisons become synthesis essay foundations.
+
+Students should also present synthesis matrices in seminar rotation. Spoken cell defense exposes ranking assumptions quickly.
+
+Students should also archive presented matrices with dated revisions. Versioned matrices show evolving comparative judgment.
+
 ## Key ideas
 - Comparative synthesis starting point authority audience goal schools mapping matrices caricature prevention.
 - Van Til revelation evidential shared evidence Schaeffer modern presuppositions Milbank genealogy starting points.

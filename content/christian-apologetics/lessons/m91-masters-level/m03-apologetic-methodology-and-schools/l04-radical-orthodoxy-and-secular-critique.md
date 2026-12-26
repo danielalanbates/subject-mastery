@@ -30,6 +30,12 @@ Students should also keep a genealogy log for this module. Entries should record
 
 Students should then re-read one Milbank passage in seminar. Slow reading exposes rhetorical power summaries dull. Discussion debates persuasion versus proof. Primary rhetoric deserves analysis here.
 
+Students should also log genealogy claims from assigned readings. Logged claims become fallacy check material later.
+
+Students should also present genealogy audits in seminar rotation. Spoken audit defense exposes genetic fallacies quickly.
+
+Students should also archive presented audits with dated revisions. Versioned audits show evolving judgment over the term.
+
 ## Key ideas
 - Radical Orthodoxy Milbank secular modernity rival theology genealogy neutrality unmasking argument critique.
 - Participation metaphysics created things divine being pantheistic collapse avoidance retrieval ancient resources.

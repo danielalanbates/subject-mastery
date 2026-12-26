@@ -30,6 +30,12 @@ Students should also keep an evidence log for this module. Entries should record
 
 Students should then re-read one classic evidentialist argument in seminar. Slow reading exposes probability moves summaries flatten. Discussion tests the moves. Primary cases calibrate school claims.
 
+Students should also log evidence weights from assigned cases. Logged weights become seminar challenge capital.
+
+Students should also present cumulative cases in seminar rotation. Spoken weight defense exposes arithmetic assumptions quickly.
+
+Students should also archive presented cases with dated revisions. Versioned cases show evolving probability judgment.
+
 ## Key ideas
 - Edinburgh evidentialism cumulative case probabilities converging lines shared evidence historical logical accumulation.
 - Scottish common sense Reid perceptual judgments starting data realism apologetic foundations reasoning.

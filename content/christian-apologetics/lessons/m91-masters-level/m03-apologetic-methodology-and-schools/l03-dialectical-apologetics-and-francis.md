@@ -30,6 +30,12 @@ Students should also keep a dialogue log for this module. Entries should record 
 
 Students should then re-read one Schaeffer lecture excerpt in seminar. Slow reading exposes conversational moves print flattens. Discussion debates transferability. Primary voice calibrates method admiration.
 
+Students should also log dialogue moves from assigned Schaeffer readings. Logged moves become role play material later.
+
+Students should also present dialectical dialogues in seminar rotation. Spoken listening reveals technique transfer quickly.
+
+Students should also archive presented dialogues with dated revisions. Versioned dialogues show evolving listening skill.
+
 ## Key ideas
 - Schaeffer dialectical apologetics L Abri conversation long listening existential answers community credibility.
 - Presupposition analysis modern movements existentialism naturalism theology internal critique lectures fair summary.

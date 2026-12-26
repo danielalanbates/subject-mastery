@@ -38,6 +38,10 @@ Students should also study paleo-Hebrew scrolls among the Qumran finds. Archaic 
 
 Students should also profile the orthography of the Community Rule scroll. Sectarian rule texts display school spelling at its most systematic.
 
+Students should also examine the copper scroll's engraved lettering and metal medium. Unusual media test paleographic assumptions about ductus and tools.
+
+Students should also read a published fragment join argument in full. Joins argued from fibers and text teach reconstruction standards.
+
 ## Key ideas
 - Qumran scrolls millennium older codices orthography plene defective spelling pronunciation evidence.
 - Great Isaiah scroll closeness Masoretic text orthographic minor variants collation classification conservative.

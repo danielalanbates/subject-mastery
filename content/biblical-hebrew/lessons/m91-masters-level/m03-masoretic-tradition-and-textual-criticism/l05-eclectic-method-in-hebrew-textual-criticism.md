@@ -40,6 +40,8 @@ Students should also compare their eclectic choices with a published edition's. 
 
 Students should also study how printed apparatuses abbreviate witness evidence. Abbreviation literacy is required before any apparatus can be used well.
 
+Students should also rehearse presenting a variant decision to non-specialist readers. Clear explanation of uncertainty serves churches that use critical editions.
+
 ## Key ideas
 - Eclectic method variant by variant witnesses Masoretic Qumran versions disciplined judgment case.
 - Transcriptional probability scribal harmonization omission smoothing harder reading explains direction corruption.

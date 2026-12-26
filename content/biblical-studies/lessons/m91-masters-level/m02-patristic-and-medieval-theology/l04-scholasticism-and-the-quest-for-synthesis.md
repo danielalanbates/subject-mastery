@@ -19,6 +19,9 @@ Students should also examine scholastic natural philosophy through Parisian cond
 Students should also practice scholastic disputation exercises defending assigned positions adversarially during seminar pedagogy study. Role-played objections train argumentative charity and precision simultaneously. Students should experience responsio drafting constraints formal disputation imposed historically. Embodied method learning reveals scholasticism's pedagogical genius functionally. University exercises recoverable through contemporary teaching adaptations productively.
  Functionally pedagogical genius is revealed by embodied method learning in scholastic exercises.
 
+Students should also analyze scholastic commentaries on Lombard's Sentences as original theology contributions rather than mere glosses during medieval studies. Commentaries structured through questions adapted Lombard loci toward contemporary controversies productively. Students should identify genuine innovations within commentary constraints genre-imposed. Sentences commentary traditions reveal scholastic creativity within authoritative frameworks. Genre constraints stimulated rather than merely stifled theological invention historically.
+
+
 ## Key ideas
 - Quaestio disputation formats disciplined scholastic theology through objection-response argumentation institutionally in universities.
 - Aquinas synthesized Aristotelian metaphysics with Christian doctrine through analogy amid condemned-proposition contestations.

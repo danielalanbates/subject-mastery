@@ -19,6 +19,9 @@ Students should also examine Augustinian political theology through City of God 
 Students should also analyze Augustine's pastoral counseling through letters addressing widows, monks, and officials experiencing grace doctrines practically during ministry study. Doctrinal treatises abstracted from epistolary situations where formulations formed pastorally. Students should restore controversy writings to correspondence contexts influencing rhetoric. Biographical situatedness enriches dogmatic histories fruitfully. Augustine's letters corpus remains underexploited doctrinal evidence base currently.
  Currently underexploited remains Augustine's letters corpus as doctrinal evidence base valuably.
 
+Students should also trace Augustinianism through Jansenist controversies and Port-Royal theology during early modern Catholic history study. Jansenius' Augustinus revived efficacious grace doctrines provoking Roman condemnations repeatedly. Students should map second Augustinianism's political-theological stakes in Gallican contexts. Reception cycles demonstrate Augustine's enduring polemical availability across centuries. Augustinianisms pluralize through institutional appropriations competing legitimately.
+
+
 ## Key ideas
 - Anti-Pelagian controversies established inherited depravity and prevenient grace doctrines grounding human inability theologically.
 - Mature predestination rhetoric escalated polemically within anti-merit pastoral strategies against late Roman presumptions contextually.

@@ -19,6 +19,9 @@ Students should also examine Filioque in Reformation confessions through Luthera
 Students should also study Syriac pneumatology through Ephrem hymns celebrating Spirit's indwelling refuge imagery poetically during Eastern theology study. Semitic Christian traditions preserve processions differently from Greek philosophical grammars. Students should avoid treating East as uniformly Greek-monarchical doctrinally. Oriental Orthodox pneumatologies complicate East-West binaries substantially. Syriac sources expand pneumatological divergence maps valuably.
  Valuably divergence maps for pneumatology are expanded by Syriac sources beyond Greek grammars.
 
+Students should also study theophoric pneumatology in Orthodox liturgy through anaphora epiklesis invocations effecting consecration pneumatically during worship theology study. Epiclesis prominence in Eastern eucharistic prayer embodies Spirit agency doctrinally. Students should compare Western institution narratives' pneumatological emphases liturgically contrasted. Liturgical divergence reinforces dogmatic divergences congregationally embodied. Worship comparisons ground pneumatological disputes in practiced religion palpably.
+
+
 ## Key ideas
 - Filioque interpolation contested Spirit procession grammars distinguishing monarchy of Father from relational Latini logics.
 - Photian and Palamite theologies defended essence-energy distinctions against Western simplicity metaphysics divergently structured.

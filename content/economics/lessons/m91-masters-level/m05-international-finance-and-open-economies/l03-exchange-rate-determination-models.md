@@ -18,7 +18,7 @@ Students should also study exchange rates as predictors of macroeconomic variabl
 
 
 Students should also examine exchange rate forecasting with mixed-frequency and real-time data during empirical projects. Vintage data revisions distort pseudo-out-of-sample evaluations when final revised series replace real-time releases. News-based nowcasting models exploit timely indicators for exchange-relevant fundamentals. Students should reconstruct real-time information sets conscientiously in forecast exercises. Look-ahead bias from revised data flatters model performance spuriously.
-
+ indeed.
 
 ## Key ideas
 - Monetary, overshooting, portfolio balance, and news models explain exchange levels through distinct horizon mechanisms.

@@ -17,6 +17,9 @@ Students should also study matching in gig and platform labor markets during rec
 Students should also model search with liquidity constraints affecting reservation behavior during benefit design exercises. Hand-to-mouth unemployed accept offers faster as assets deplete under declining benefit profiles. Asset tests in insurance programs interact with search incentives measurably. Household borrowing access changes optimal benefit phase-out designs. Liquidity heterogeneity therefore belongs in empirical duration models.
  Empirical duration models should include liquidity heterogeneity explicitly for credible search estimates.
 
+Students should also examine wage posting dispersion in directed search models during theoretical exercises. Firms compete through posted terms attracting applicant pools of varying quality endogenously. Wage variance persists without productivity differences under posting frictions. Empirical posting data from vacancy platforms now test directed search predictions directly. Students should connect posting strategies to observed offer dispersion carefully.
+
+
 ## Key ideas
 - Sequential search models derive reservation wages from offer arrival, search costs, discounting, and outside options over time.
 - DMP equilibrium embeds vacancy creation and matching functions generating Beveridge curve unemployment-vacancy relationships.

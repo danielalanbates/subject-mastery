@@ -17,6 +17,9 @@ Students should also study compensating differentials for remote work arrangemen
 Students should also study equalizing differences in total compensation including employer benefit costs during compensation analysis. Health insurance and retirement contributions form large compensation shares varying by job. Benefit valuation differences distort cash wage comparisons across sectors systematically. Students should construct total compensation measures before estimating attribute premiums. Mandated benefit incidence reappears here through compensation composition choices.
  Mandate incidence reappears through compensation composition in benefit cost analysis.
 
+Students should also analyze compensating differentials through stated-preference choice experiments during survey design exercises. Job choice conjoint experiments estimate willingness to pay for flexibility, security, and mission attributes cleanly. Hypothetical bias threatens stated valuations when stakes are absent. Incentive-compatible designs linking choices to real applications improve credibility. Combining experimental valuations with market premiums triangulates attribute prices.
+
+
 ## Key ideas
 - Hedonic wage theory equalizes total compensation across job attributes through sorting by worker tastes and firm offers.
 - Fatality risk premiums convert into value of statistical life estimates sensitive to risk measurement and selection corrections.

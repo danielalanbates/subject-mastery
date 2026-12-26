@@ -17,6 +17,9 @@ Students should also study algorithmic discrimination in automated hiring and sc
 Students should also examine customer and coworker discrimination channels beyond employer tastes during advanced study. Customer prejudice sustains occupational segregation even when employers internalize no personal distaste. Coworker preferences affect team assignment and promotion dynamics measurably. Market structure mediates which discrimination sources survive competitive pressure. Students should identify the discriminating agent in every market outcome study.
  Market outcome studies should identify the discriminating agent explicitly before assigning mechanisms.
 
+Students should also study promotion and assignment discrimination inside firms during personnel economics exercises. Performance ratings and manager discretion create gaps beyond initial hiring barriers. Blind evaluation procedures in auditions and grading changed outcomes measurably in documented cases. Students should audit internal labor market transitions by group routinely. Career progression gaps compound initial hiring differences substantially over lifetimes.
+
+
 ## Key ideas
 - Taste-based, statistical, crowding, and monopsony mechanisms sustain labor market discrimination through distinct equilibrium logics.
 - Correspondence audits randomize group signals identifying employer discrimination at application margins by construction.

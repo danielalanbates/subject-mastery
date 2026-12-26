@@ -46,6 +46,8 @@ Students should also file graded briefings with dated revision notes. Filed grad
 
 Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
 
+Students should also share reviewed grades in seminar rotation. Spoken review accelerates final calibration here.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

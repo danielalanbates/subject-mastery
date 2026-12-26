@@ -17,7 +17,7 @@ Students should also study academic style through published thesis exemplars in 
 Students should also examine writing across languages through multilingual scholarship challenges translation publication pressures global researchers face during academic communication study. English-dominant publishing rewards penalizes scholars writing additional languages inequitably structurally. Students should consider translation strategies preserving theological vocabularies local contexts faithfully. Writing support programs address multilingual scholars' needs increasingly universities provide. Linguistic justice debates belong research training curricula broader. Scholarly communication infrastructures shape who argues publicly fields unavoidably.
 
 Students should also practice abstract writing through conference proposals compressing theses argument contributions 250 words formats require discipline. Abstracts force claim-evidence-significance clarity paragraphs sprawling drafts hide. Students should derive abstracts thesis conclusions after drafting chapters completed. Conference dissemination begins abstract craft graduate researchers learn early. Concision training transfers theses prose economy broadly.
- Broadly prose economy in theses is transferred by concision training abstract-writing provides. indeed. indeed in practice.
+ Broadly prose economy in theses is transferred by concision training abstract-writing provides. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Toulmin argument mapping exposes warrants, qualifiers, and rebuttals supporting thesis claims evidence-connectedly.

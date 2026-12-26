@@ -28,6 +28,9 @@ Students should conclude analytic seminars argument maps validity soundness dist
 Students should read Plantinga God Freedom Evil ontological modal arguments primary texts seminars. Primary Plantinga texts FWD ontological versions students formalize. Analytic religion advanced level is Plantinga primary modal study. Possibilities maximal greatness arguments. Freedoms defenses world actualizations.
  Actualizations worlds freedoms students Plantinga defenses formalize arguments modal.
 
+Students should compare Anselm Plantinga ontological arguments greatest conceivable maximal greatness possible worlds premises. Comparative ontological essays necessity existence great making properties. Analytic religion advanced level is comparative ontological essays writing. Anselm conceives greatly existing. Plantinga possibilizes maximal greatness modally.
+
+
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
 - Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.

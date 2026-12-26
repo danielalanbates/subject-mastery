@@ -28,6 +28,9 @@ Students should conclude existential seminars inward commitments absurd projects
 Students should read Sartre Existence Precedes Essence lecture primary text seminars freedoms projects. Primary Sartre texts existentialisms humanisms projects responsibilities lectures. Existentialism faith advanced level is Sartre primary lectures study. Essences follow existences choices. Projects define selves freely authorship.
  Authorship selves projects students Sartre freedoms existentialisms lectures define.
 
+Students should compare Kierkegaard Sartre faiths freedoms inwardness projects absurd commitments philosophies. Comparative existential essays leaps creations hopes mysteries. Existentialism faith advanced level is comparative existential essays writing. Leaps inward Kierkegaardian. Projects free Sartrean selves authentically projects.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

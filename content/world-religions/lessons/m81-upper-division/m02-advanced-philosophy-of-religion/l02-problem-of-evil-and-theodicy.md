@@ -28,6 +28,9 @@ Students should conclude evil seminars defenses theodicies distinctions logical 
 Students should read Rowe evidential evil articles fawn noseeum primary texts seminars probabilistic arguments. Primary Rowe texts gratuitous evils inductive atheisms students evaluate. Problem evil theodicy advanced level is Rowe primary evidential study. Fawns suffer apparently pointlessly. Inductions probabilify atheistically theists reply.
  Atheistically probabilify inductions students Rowe arguments theistic replies evaluate.
 
+Students should compare Hick Adams soul making horrendous defeats integrations persons frameworks. Comparative evil essays distances processes participations meanings. Problem evil advanced level is comparative Hick Adams essays writing. Souls made processes Hickian. Defeats integrated identities Adamsian theodicies.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

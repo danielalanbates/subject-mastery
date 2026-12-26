@@ -36,6 +36,8 @@ Students should also compare Weber functions across translations. Terminology dr
 
 Students should also sing functional progressions before labeling. Tendency hearing precedes symbol assignment.
 
+Students should also archive thoroughbass realizations recorded. Audio evidence supports analysis claims.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

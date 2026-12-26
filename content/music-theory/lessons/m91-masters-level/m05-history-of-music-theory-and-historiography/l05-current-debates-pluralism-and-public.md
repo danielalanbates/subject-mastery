@@ -36,6 +36,8 @@ Students should also write public essays on concert programs. Program notes are 
 
 Students should also curate concert talks community partner wise. Public formats need local collaboration genuinely.
 
+Students should also assess podcast reach qualitatively not vanity metrics only. Engagement depth matters public wise.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

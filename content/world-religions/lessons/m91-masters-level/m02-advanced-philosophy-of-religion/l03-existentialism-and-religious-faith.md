@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Existentialism freedom responsibility meaning absurdity Kierkegaard Jaspers Sartre traditions diverse shaping.
 - Kierkegaard absurd leap subjective truth pseudonym positions accurate summary attribution confusion prevention.

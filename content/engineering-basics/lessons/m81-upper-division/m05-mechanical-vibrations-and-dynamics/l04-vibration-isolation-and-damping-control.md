@@ -16,6 +16,9 @@ Students should select passive mounts for a sensitive optical bench in a design 
 Students should design a tuned absorber for a machine frame resonance in a worked exercise. They choose absorber mass ratio, tune its stiffness to the excitation frequency, and estimate residual amplitude. Den Hartog tuning equalizes the two split peaks bordering the antiresonance. Students should then check sensitivity when excitation frequency drifts with temperature. Detuning by a few percent can destroy absorber effectiveness. Robustness checks therefore belong beside every absorber calculation.
 
 
+Students should conclude by comparing passive, active, and semiactive isolation for a precision instrument in a decision essay. Passive mounts win on simplicity and fail-safe behaviour above resonance. Active systems win at very low frequencies where passive sags become impractical. Semiactive magnetorheological dampers adapt damping with modest power demands. Students should score each option on attenuation, stability, cost, and failure mode. Such scoring matrices mirror real procurement decisions.
+
+
 ## Key ideas
 - Passive isolators springs elastomeric air mounts stiffness static deflections natural frequencies transmissibilities frequency ratios above root two isolate.
 - Tuned dynamic absorbers secondary antiresonances Den Hartog mass ratios notch tuning primary resonances split designs.

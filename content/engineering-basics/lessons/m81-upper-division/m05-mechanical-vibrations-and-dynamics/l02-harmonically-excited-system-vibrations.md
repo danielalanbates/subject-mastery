@@ -16,6 +16,9 @@ Students should compute the magnification factor curve for damping ratios from z
 Students should analyze rotating unbalance response across a critical speed in a laboratory exercise. Below the first critical, the rotor follows the unbalance force in phase. Near critical speed, amplitude peaks and phase lags approach ninety degrees. Above critical speed, the rotor self-centres and phase approaches one hundred eighty degrees. Students should record amplitude and phase during slow run-up and coast-down. The phase flip is the clearest experimental signature of resonance passage.
 
 
+Students should conclude by specifying isolation requirements for a foundation-mounted compressor. They need the operating speed, unbalance spectrum, and allowable transmitted force. From those inputs they choose mount stiffness placing the ratio safely above root two. They must still traverse resonance at startup, so damping and run-up procedure matter. Students should state the startup passage plan explicitly. Isolation design without a passage plan fails in the first week of operation.
+
+
 ## Key ideas
 - Harmonic forcing sinusoidal steady particular amplitude phase frequency ratio damping magnification response functions derive.
 - Resonance natural frequency ratios unity undamped denominators vanish stiffness inertia cancellations damping peaks limit.

@@ -16,6 +16,9 @@ Students should measure damping from a free-decay trace in the laboratory sessio
 Students should distinguish viscous, Coulomb, and structural damping by their decay envelopes in analysis. Viscous damping gives exponential amplitude decay with constant logarithmic decrement. Coulomb friction gives linear amplitude decay because energy loss per cycle grows with amplitude. Structural or hysteretic damping gives frequency-dependent but amplitude-independent loss. Students should fit each model to measured decay data and compare residuals. Model selection from envelope shape is a basic experimental skill.
 
 
+Students should conclude by predicting free response for a vehicle suspension corner from measured parameters. They combine sprung mass, suspension stiffness, and damper coefficient into damping ratio. A pothole impulse response then shows whether occupants feel one smooth decay or repeated oscillation. Students should relate the chosen damping ratio to ride comfort and road holding tradeoffs. Suspension tuning is applied SDOF theory at production scale. The laboratory decay fitting directly informs that tuning judgment.
+
+
 ## Key ideas
 - SDOF mass spring damper Newton equations stiffness damping forces harmonic exponential solutions derive.
 - Natural frequencies square roots stiffness masses damped frequencies damping diminished critical ratios zeta classify.

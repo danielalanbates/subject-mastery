@@ -16,6 +16,9 @@ Students should sketch a Campbell diagram for a simple Jeffcott rotor during sem
 Students should diagnose subsynchronous vibration in a turbine case history during seminar discussion. Oil whirl appears near forty-two to forty-eight percent of running speed with a characteristic orbit. Oil whip locks onto a bearing natural frequency and grows violently. Students should distinguish those signatures from unbalance at running speed. Bearing clearance, oil viscosity, and preload all influence the stability margin. Correct diagnosis determines whether the remedy is alignment, clearance change, or bearing redesign.
 
 
+Students should conclude by analyzing a spacecraft reaction-wheel assembly as a gyroscopic system. Momentum wheels store angular momentum and exert gyroscopic torques during spacecraft slews. Control laws must account for coupling between wheel spin and vehicle rotation. Students should estimate the gyroscopic moment for a representative slew rate. This application shows that gyroscopic theory governs both turbines and satellites. The equations are identical; only the machinery changes.
+
+
 ## Key ideas
 - Angular momentum Euler equations inertia tensors torque free precessions nutations rigid bodies motions derive.
 - Gyroscopic couples spin precession moments axes changes torques gyroscopes tops vehicles rotors experience.

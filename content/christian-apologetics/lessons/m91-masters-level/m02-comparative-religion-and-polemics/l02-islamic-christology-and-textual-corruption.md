@@ -34,6 +34,8 @@ Students should also log Quranic Jesus passages with Christian contrasts. Logged
 
 Students should also study early Muslim-Christian debate translations. Medieval debate literature shows inherited argument patterns clearly.
 
+Students should also present Christology charts in seminar rotation. Spoken chart defense sharpens accuracy claims quickly.
+
 ## Key ideas
 - Islamic Christology Jesus prophet Messiah divinity denial crucifixion denial Quranic affirmations inventory.
 - Tahrif corruption doctrine meaning manuscript distinction developments charges early later formulations separation.

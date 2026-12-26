@@ -34,6 +34,8 @@ Students should also log Vedanta terms with insider definitions. Logged terms pr
 
 Students should also study modern Advaita teachers and their audiences. Reception packaging changes doctrine encounter quality noticeably.
 
+Students should also present Vedanta summaries in seminar rotation. Spoken accuracy checks sharpen comparative labels quickly.
+
 ## Key ideas
 - Advaita Vedanta atman brahman nonduality maya ignorance liberation knowledge Shankara claims.
 - Ramanuja qualified nondualism distinction self world unity schools contrast internal diversity.

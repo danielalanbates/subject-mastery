@@ -34,6 +34,8 @@ Students should also log doctrine formulations with insider wording first. Formu
 
 Students should also study ecumenical assessment differences among churches. Differing criteria explain differing verdicts instructively.
 
+Students should also present doctrine summaries in seminar rotation. Spoken accuracy checks sharpen critique fairness quickly.
+
 ## Key ideas
 - Mormonism Godhead three beings unity purpose Nicene essence contrast precise formulation.
 - Continuing revelation additional scripture Book Mormon canon claims insider sources summary.

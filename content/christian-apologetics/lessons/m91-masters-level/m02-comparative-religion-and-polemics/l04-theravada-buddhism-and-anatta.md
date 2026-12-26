@@ -34,6 +34,8 @@ Students should also log aggregate analyses with textual examples. Logged analys
 
 Students should also study Theravada commentaries on nibbana carefully. Commentarial precision guards against nihilist misreadings.
 
+Students should also present Theravada summaries in seminar rotation. Spoken accuracy checks sharpen comparative claims quickly.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

@@ -28,6 +28,9 @@ Students should prepare moksha nirvana presentations diagnoses remedies selves e
 Students should conclude soteriology seminars diagnoses remedies ends traditions charitable accurate summaries insiders recognize. Charitable summaries salvations Christians Hindus Buddhists Muslims recognize positions fairly. Comparative soteriology advanced level is charitable salvific conclusions writing. Problems diagnosed diversely. Remedies ends compared respectfully.
  Respectfully compared ends students salvific seminars conclusions traditions present.
 
+Students should read Aulen Christus Victor atonement histories primary seminars families theories. Primary Aulen texts ransom classic objective theories students compare. Comparative soteriology advanced level is Aulen primary atonement study. Victories classic themes recover. Satisfaction theories later Latin developments histories.
+
+
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.

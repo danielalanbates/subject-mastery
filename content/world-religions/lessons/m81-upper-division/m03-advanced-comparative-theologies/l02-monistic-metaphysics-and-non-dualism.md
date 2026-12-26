@@ -28,6 +28,9 @@ Students should prepare Spinoza presentations substance attributes modes necessi
 Students should conclude monism seminars unity appearances distinctions problems traditions charitable summaries. Charitable monism summaries Advaita Spinoza Tao Shaiva recognize systems fairly. Monistic metaphysics advanced level is charitable monism conclusions writing. Unities affirmed diversely. Distinctions questioned monistically theistically debated.
  Theistically debated distinctions students monism seminars conclusions present.
 
+Students should read Shankara Brahma Sutra commentaries Advaita primary texts seminars maya knowledge. Primary Shankara passages superimpositions liberations students exegete carefully. Monistic metaphysics advanced level is Shankara primary Advaita study. Avidya superimposes names forms. Knowledges liberate Brahman atman identity realizations.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

@@ -28,6 +28,9 @@ Students should prepare ex nihilo patristic presentations Theophilus Irenaeus an
 Students should conclude cosmogony seminars origins models creator distinctions contingencies goodness charitable summaries. Charitable cosmogony summaries Christians Neoplatonists Muslims Hindus Sufis recognize fairly. Creation emanation advanced level is charitable cosmogony conclusions writing. Beginnings debated models. Contingencies goodness argued metaphysically.
  Metaphysically argued contingencies students cosmogony seminars conclusions present.
 
+Students should read Plotinus Enneads emanation processions primary treatises seminars hypostases ascensions. Primary Plotinus texts One overflow contemplations souls returns students trace. Creation emanation advanced level is Plotinus primary emanation study. Ones overflow contemplatively necessary. Souls reascend contemplations hypostatically returning.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

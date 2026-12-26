@@ -28,6 +28,9 @@ Students should prepare Qur'anic wahy presentations Gabriel Muhammad memorizers 
 Students should conclude revelation seminars mediations authentications preservations traditions charitable summaries communities. Charitable revelation summaries prophets Muslims Hindus Buddhists recognize models fairly. Prophecy revelation advanced level is charitable revelation conclusions writing. Mediations distinguished persons authorless awakened sources. Authentications compared criteria traditions.
  Traditions criteria compared authentications students revelation seminars conclusions present.
 
+Students should read Deuteronomy thirteen eighteen prophet tests primary texts Jeremiah conflicts seminars authentications. Primary Deuteronomy criteria signs fulfillments covenant loyalties students apply cases. Prophecy revelation advanced level is Deuteronomy primary tests study. Signs test prophets covenantally. Fulfillments confirm words messenger loyalties.
+
+
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
 - Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.

@@ -20,6 +20,11 @@ Humanist printers Aldus Manutius Greek Latin editions scholars editors Venice ne
 Women humanists Latin literacy students recover Isotta Nogarola Cassandra Fedele Laura Cereta participants. Humanist education gender exclusions women scholars letters poems defenses. Students should include women Neo Latin voices recovery canons expand. Humanism advanced level is gendered republic letters exclusions inclusions. Women write Latin. Archives recover.
 
 
+Humanist Latin letters familiar letters collections Petrarch Erasmus More republic correspondences maps. Letters networks scholars printers patrons travels texts traffic data. Students should map correspondence networks Neo Latin literatures communications. Humanism advanced level is networked scholarship letters systems. Letters travel. Reputations circulate.
+
+Neo Latin drama school tragedies comedies performances students stages universities courts. Terence models school plays Latin spoken performances colleges. Students should survey Neo Latin theatres performances pedagogy. Renaissance humanism advanced level is performed Latin education literatures. Students act ancients. Latin speaks stages.
+
+
 ## Key ideas
 - Petrarch letters Africa epic laureate manuscript hunts classical revival self fashioning foundations lay.
 - Erasmus adages Praise Folly Ciceronianus satires More Utopia northern humanism networks print.

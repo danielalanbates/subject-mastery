@@ -22,6 +22,11 @@ Philosophical Transactions Royal Society Latin abstracts international communica
 Chemical nomenclature reforms French Lavoisier Méthode nomenclature chimique translations Latin terms elements systems. Students should compare Latin chemical names modern symbols element naming histories. Enlightenment Latin advanced level is nomenclature revolutions chemistry. Lavoisier reforms. Symbols retain Latin roots.
 
 
+Medical Latin pharmacopoeias dispensatories prescriptions students translate preparations ingredients doses. London Pharmacopoeia Latin formulas apothecaries compounds standards. Students should render prescription Latin abbreviations quantities modern equivalents. Scientific Latin advanced level is medical practical Latin systems. Recipes compound. Doses Latinize.
+
+Astronomy Latin tables ephemerides planetary motions calculations astronomers. Students should read astronomical tables headings epochs signs degrees Latin conventions. Enlightenment Latin advanced level is computational tables international astronomy. Tables calculate. Latin heads columns.
+
+
 ## Key ideas
 - Newton Principia definitions laws propositions Latin mathematical universal gravitation demonstrations present.
 - Linnaeus binomial nomenclature genera species diagnoses hierarchies taxonomic stability systems reform.

@@ -20,6 +20,11 @@ Confessions literary genre spiritual autobiography traditions students trace aft
 Memory philosophy modern receptions Augustine students survey cognitive literary theories memory spaces. Construed memory narrations identities selves stories psychology literatures apply. Students should distinguish Augustine transcendent memory God searches modern secular memory theories. Confessions advanced level is memory philosophy afterlives. Palaces persist metaphors. Selves search still.
 
 
+Confessions style periodic sentences prayer cadences students parse rhetoric introspective climaxes. Long periods memory searches God paradoxes syntactic suspensions resolutions faith experiences enact. Students should diagram Confessions periods doctrines voices. Augustine advanced level is periodic introspective prose mastery. Sentences search. Climaxes confess.
+
+Monica Augustine deaths narratives books nine students read emotional theologies death consolations. Ostia vision mother son dialogue eternity touch moments. Students should analyze death narratives grace presence eternity previews. Confessions advanced level is death memory eternity theologies lived. Monica dies saint. Son remembers eternity touches.
+
+
 ## Key ideas
 - Confessions conversion narrative childhood pear theft Manichaeism Ambrose garden tolle lege baptism stages trace.
 - Memory book palace fields images emotions self search God beyond images paradoxes analyze.

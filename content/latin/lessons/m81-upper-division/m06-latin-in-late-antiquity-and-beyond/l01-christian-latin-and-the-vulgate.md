@@ -20,6 +20,11 @@ Patristic biblical commentaries Jerome Augustine hexameral creations commentarie
 Vulgate print Clementine revisions students trace Tridentine canon decrees edition standardizations. Protestant vernacular Bibles Vulgate polemics Reformation scriptures translations controversies. Students should situate Vulgate authorities Catholic Protestant biblical cultures early modern. Vulgate advanced level is canon translation confessional histories. Trent decrees. Print standardizes Bibles.
 
 
+Students comparing Vulgate passages across editions learn textual criticism Bible traditions variants. Clementine Sixtine differences Gospel harmonies textual apparatus students inspect. Christian Latin advanced level is biblical textual criticism Latin witnesses. Variants matter. Editions choose readings.
+
+Liturgical Latin prayer collects orations variable prayers collects masses hours formularies. Students should read collects prefaces prayers Latin liturgical styles brevity density. Vulgate advanced level is worship language Latin prayers systems. Collects gather intentions. Prefaces thank creatures.
+
+
 ## Key ideas
 - Jerome Vulgate Hebrew Greek scriptures translations Old Latin revisions canonization processes culminate.
 - Christian Latin vocabularies Deus ecclesia gratia fides caritas semantic fields classical words resemanticize.

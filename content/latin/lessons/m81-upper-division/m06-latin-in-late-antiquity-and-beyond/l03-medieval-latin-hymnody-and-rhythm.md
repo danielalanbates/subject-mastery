@@ -20,6 +20,11 @@ Hymn melodies chant notation students read neumes staff notations manuscripts mu
 Secular Latin songs Carmina Burana students sample clerical tavern love spring poems manuscripts. Goliardic poets bishops students satires verses universities wanderings. Students should contrast sacred secular rhyme rhythms Latin song cultures medieval. Hymnody rhythm advanced level is sacred secular sung Latin verse whole. Chalices raise songs answer hymns. Registers coexist manuscripts.
 
 
+Sequence masters Adam of St Victor sequences Victorine Paris liturgical poems scholastic hymnody. Rhythms rhymes doctrines liturgical feasts sequences perfected arts. Students should scan Adam sequences Christmas Easter theological poems. Hymnody medieval Latin is Victorine poetic theology heights. Adam sequences. Doctrines sing.
+
+Troping practices notation manuscripts students inspect tropers books Kyrie tropes chant embellishments. Students should read troped Kyries Gloria chant texts interpolations layers. Hymnody rhythm advanced level is liturgical embellishment creativity systems. Tropes gloss chants. Singers compose insertions.
+
+
 ## Key ideas
 - Ambrose iambic dimeter hymns congregational offices doctrines calendars Latin chant texts foundations lay.
 - Sequences alleluia jubilus syllable prose poems Easter Pentecost liturgical expansions develop.

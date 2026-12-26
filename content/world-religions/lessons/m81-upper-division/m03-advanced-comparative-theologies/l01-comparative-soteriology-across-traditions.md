@@ -25,6 +25,9 @@ Students should prepare atonement theosis presentations Christian salvation mode
 Students should prepare moksha nirvana presentations diagnoses remedies selves emptiness liberations seminars comparisons. Presentations atman Brahman identity anatta cessation craving awakenings. Comparative soteriology advanced level is moksha nirvana presentation practice. Ends distinguished traditions. Selves argued metaphysically soteriologically.
  Soteriologically metaphysically argued selves students liberations comparisons seminars present.
 
+Students should conclude soteriology seminars diagnoses remedies ends traditions charitable accurate summaries insiders recognize. Charitable summaries salvations Christians Hindus Buddhists Muslims recognize positions fairly. Comparative soteriology advanced level is charitable salvific conclusions writing. Problems diagnosed diversely. Remedies ends compared respectfully.
+
+
 ## Key ideas
 - Christian atonement models Christus Victor Anselm satisfaction Abelard influence theosis deification participations salvage.
 - Hindu moksha samsara release atman Brahman identity ignorance bondage paths knowledge devotion action liberate.

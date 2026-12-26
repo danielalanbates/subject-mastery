@@ -25,6 +25,9 @@ Students should prepare Advaita presentations Brahman atman maya knowledge liber
 Students should prepare Spinoza presentations substance attributes modes necessitarianism Ethics diagrams seminars. Presentations definitions propositions affects conatus parallelism orders. Monistic metaphysics advanced level is Spinoza presentation practice. Substances demonstrated geometrically. Modes necessitated attributes expressions finitely.
  Finitely expressions attributes necessitated modes students Spinoza Ethics diagrams trace.
 
+Students should conclude monism seminars unity appearances distinctions problems traditions charitable summaries. Charitable monism summaries Advaita Spinoza Tao Shaiva recognize systems fairly. Monistic metaphysics advanced level is charitable monism conclusions writing. Unities affirmed diversely. Distinctions questioned monistically theistically debated.
+
+
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
 - Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.

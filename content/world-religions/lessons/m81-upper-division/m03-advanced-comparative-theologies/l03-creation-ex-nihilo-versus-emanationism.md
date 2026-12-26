@@ -25,6 +25,9 @@ Students should prepare Plotinus emanation presentations One Nous Soul processio
 Students should prepare ex nihilo patristic presentations Theophilus Irenaeus anti Gnostic matter creations seminars. Presentations second century omnipotence goodness creator distinctions eternalisms refutations. Creation emanation advanced level is patristic ex nihilo presentation practice. Matters created good Christians confess. Demiurge evils Gnostics rejected.
  Gnostics rejected demiurge evils students patristic creations anti eternalisms present.
 
+Students should conclude cosmogony seminars origins models creator distinctions contingencies goodness charitable summaries. Charitable cosmogony summaries Christians Neoplatonists Muslims Hindus Sufis recognize fairly. Creation emanation advanced level is charitable cosmogony conclusions writing. Beginnings debated models. Contingencies goodness argued metaphysically.
+
+
 ## Key ideas
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.

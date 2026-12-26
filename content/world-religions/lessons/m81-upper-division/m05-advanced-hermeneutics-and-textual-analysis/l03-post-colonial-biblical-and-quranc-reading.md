@@ -16,6 +16,9 @@ Students should reread a conquest or mission text twice, once for imperial legit
 Students should examine one colonial translation history, such as Bible translations into colonized languages or Orientalist Qur'an translations. Translation choices of key terms, such as land, law, or spirit, often carried imperial assumptions. Indigenous translators also sometimes subverted those assumptions through local idioms. Postcolonial reading therefore studies translation itself as a site of power and resistance. This approach keeps students from treating any English rendering as culturally neutral.
 
 
+Students should study Bhabha's mimicry carefully before applying it to scripture. Colonial mimicry produces subjects who are almost the same as the colonizer but not quite. That small difference can menace colonial authority because it exposes the original as a performance. Indigenous Bible readers and Qur'an readers often inhabit exactly such hybrid positions. Students should look for texts where imitation becomes quiet subversion rather than simple assimilation.
+
+
 ## Key ideas
 - Horsley empire criticism Roman hegemonies Biblical counter empire kingdom texts hidden imperial readings expose.
 - Dube Segovia postcolonial Biblical diasporas mestizaje colonial lenses readings John conquest texts reread.

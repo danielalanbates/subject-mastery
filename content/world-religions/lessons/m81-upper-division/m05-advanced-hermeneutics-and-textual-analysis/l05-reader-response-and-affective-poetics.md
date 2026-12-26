@@ -16,6 +16,9 @@ Students should map the blanks in a parable such as the Prodigal Son and list wh
 Students should keep a reading journal that records emotional responses to assigned texts before seminar discussion. Entries should note where sympathy shifts, where anger or boredom rises, and which blanks they filled instinctively. Comparing journals across the cohort reveals interpretive communities at work in miniature. Holland's framework then helps students connect those reactions to identity themes rather than treating them as purely private quirks. The journal becomes evidence for reader-response claims.
 
 
+Students should compare Iser and Fish on where textual meaning resides in a seminar paper. Iser locates meaning in the reader's concretization of blanks within a structured appeal. Fish locates meaning even earlier, in strategies that interpretive communities teach their members. A persuasive paper uses Fish to explain communal disagreement and Iser to explain individual reading suspense. Students should then test both accounts against a psalm read aloud in worship. The comparison prevents reader-response theory from becoming a license for arbitrary readings.
+
+
 ## Key ideas
 - Iser implied readers gaps blanks negations repertoire wandering viewpoints concretizations literary works readers assemble.
 - Fish interpretive communities strategies produce meanings texts readings persuasions academic church communities constitute.

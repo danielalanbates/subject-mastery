@@ -16,6 +16,9 @@ Students should analyze one biblical narrative case, such as Abraham's sacrifice
 Students should evaluate Freud's Moses hypothesis against archaeological and textual evidence in a seminar paper. Freud proposed that Moses was an Egyptian priest murdered by the Israelites, whose guilt returned in Mosaic religion. Most scholars reject the historical reconstruction, yet the essay remains important for understanding religion and guilt. Students should distinguish Freud's historical claims from his psychological interpretation of monotheism's emotional power. That distinction models responsible use of psychoanalytic theory.
 
 
+Students should apply Girard's scapegoat mechanism to a persecution text and then to the crucifixion accounts. In Girard's reading, unanimous violence against a victim founds sacred order and conceals its own arbitrariness. The Gospels, he argues, expose that mechanism by telling the story from the victim's side. Students should test that claim against the narrative details of trial and crowd scenes. This exercise shows how psychoanalytic theory can become a revelatory hermeneutic.
+
+
 ## Key ideas
 - Freud Moses Monotheism Egyptian Moses murder guilt totem fathers religions infantile wish illusions psychoanalytic theories.
 - Future Illusion helplessness projections exalted fathers obsessive neurosis collective religions Freud diagnoses.

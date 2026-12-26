@@ -16,6 +16,9 @@ Students should inventory their prejudices before interpreting a difficult bibli
 Students should compare Gadamer's rehabilitation of prejudice with Ricoeur's hermeneutics of suspicion toward ideology and illusion. Gadamer emphasizes belonging to tradition, while Ricoeur adds a critical detour through explanation and structural analysis. A strong seminar essay shows that both moments belong together: suspicion without belonging becomes sterile, and belonging without suspicion becomes naive. Students should apply that balance to preaching, legal interpretation, and interfaith reading alike.
 
 
+Students should read the opening chapters of Truth and Method where Gadamer rehabilitates prejudice, authority, and tradition. They should mark passages where Gadamer distinguishes enabling prejudgments from blind prejudices. Then they should summarize his account of historically effected consciousness in their own words. Finally they should apply the fusion of horizons to one short psalm or surah in a supervised exercise. Primary reading prevents Gadamer from becoming a slogan about bias.
+
+
 ## Key ideas
 - Gadamer prejudices fore understandings historically effected consciousness traditions authorities enabling prejudgments rehabilitate.
 - Wirkungsgeschichte effective histories temporal distances classical texts productive alienations understanding conditions form.

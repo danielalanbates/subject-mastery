@@ -16,6 +16,9 @@ Students should practice binary reversal exercises on theological texts, such as
 Students should compare Caputo's weak theology with traditional doctrines of divine omnipotence in seminar presentations. Caputo argues that God relates to the world as a weak force that insists rather than insists coercively. Critics ask whether such a God can still answer prayer, judge evil, or ground hope. Students should present both the attraction and the cost of weak-theology proposals honestly. This comparison teaches that deconstruction is not merely wordplay but a serious challenge to metaphysical consolation.
 
 
+Students should read Derrida on the gift and forgiveness where pure giving seems annulled by recognition or return. They should explain why a gift recognized as gift already enters an economy of exchange. Then they should ask whether unconditional forgiveness remains intelligible once every act is conditioned. Caputo's radical theology takes up Derrida's aporias to describe a God who loves without omnipotent control. Students should assess whether that move preserves faith or dissolves its object.
+
+
 ## Key ideas
 - Derrida différance difference deferral traces signs supplements metaphysics presence logocentrism decenter hierarchies.
 - Binary oppositions speech writing soul body inside outside reversals underminings deconstructive readings perform.

@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Optoelectronic semiconductor sources junctions in recombination carrier from light emitting diodes laser diodes threshold coherence differing emitting physics recombination.
 - LED spontaneous emission radiative carrier injection incoherently photons emitting efficiency quantum internal estimating wise devices sample discussions efficacy grounding LED estimation concretely here.

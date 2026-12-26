@@ -42,6 +42,8 @@ Students should also archive graded budgets with dated revisions. Versioned grad
 
 Students should also share graded budgets in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded budgets with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Fiber optic links communication waveguides silica through light modulated carrying capacity reach limiting jointly noise nonlinearity dispersion systems folklore capacity preventing budgets link mastering before deployment students first.
 - Step index multimode fiber profiles index core cladding reflection internal total rays guiding wise theory fiber multimode index step apertures numerical computing counts modes fibers sample wise choices selection fiber grounding computation concretely.

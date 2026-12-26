@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - High speed photodetectors signals electrical to light converting toward terahertz limited bandwidth avalanche PIN photodiodes gain responsivity noise speed trading.
 - PIN operation intrinsic layers carriers drifting sweeping quickly fields electric transit times estimating thickness layer absorber wise calculations ceiling bandwidth grounding estimation.

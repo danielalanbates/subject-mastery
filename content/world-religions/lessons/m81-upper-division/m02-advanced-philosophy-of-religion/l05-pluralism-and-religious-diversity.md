@@ -1,0 +1,21 @@
+# Pluralism and Religious Diversity
+
+Pluralism religious diversity Hick pluralistic hypothesis Real an sich experiences interpretations world religions salvations responses ineffable Real. Pluralist theories exclusivism inclusivism pluralism, inclusivism, Christ salvations anonymous Christians Rahner frameworks. Students must learn religious pluralism exclusivism inclusivism Hick noumenal Real phenomenal responses critiques. Pluralism diversity advanced level is salvific religions epistemologies comparative theologies. Real experienced diversely. Responses culturally conditioned pluralists claim.
+
+Hick pluralistic hypothesis students reconstruct Real an sich noumenal Kantian unknowable experiential phenomenal manifestations personal impersonal responses. John Hick God Has Many Names pluralistic Real experiences interpretations salvation liberation transformations self centered God centered. Students should test Hick Kantian noumena objections Christian incarnation particularities. Pluralism advanced level is Hickian Real hypothesis critiques. Real ineffable an sich. Manifestations phenomenal responses multiply religions.
+
+Exclusivism inclusivism students compare christological salvations explicit faiths anonymous Christians inclusivist Rahner seeds Word logos spermatikos. Exclusivist traditions salvation through Christ explicit confessions, inclusivist anonymous salvations implicit faiths graces. Students should exegete scriptural salvific universals particularities traditions theologies. Religious diversity pluralism advanced level is exclusivist inclusivist soteriologies. Christ mediation exclusivists emphasize. Graces universal inclusivists extend.
+
+Pluralist critiques objections students steelman. Contradictory truth claims incarnations crucifixions resurrections nirvana Brahman identifications pluralist phenomenal interpretations scholars critics. Students should assess pluralism coherence particularity other religions traditions themselves exclusivisms. Pluralism diversity advanced level is pluralist coherence criticisms traditions objections. Contradictions are phenomenal responses differing Real one pluralists explain.
+
+For practice compare Hick Real inclusivist exclusivist salvations truth claims incarnation particularities evaluations. Pluralism and Religious Diversity at advanced level is noumenal Real phenomenal responses salvific mediation theologies. Students distinguishing exclusivisms inclusivisms pluralisms argue diversity theologically philosophically. Real responded diversely phenomenally. Christ particular salvifically traditions claim.
+
+Students should diagram Hick noumena phenomena responses salvations seminars Real manifestations personal impersonal forms. Diagrams pluralistic hypothesis incarnations avatars nirvana Brahman responses. Pluralism diversity advanced level is Hick diagramming hypotheses practice. Real noumenally one. Phenomena responsively many salvific traditions.
+
+
+## Key ideas
+- Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
+- Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.
+- Exclusivism explicit Christ faith salvations particular mediations scriptural universals tensions theologies claim.
+- Rahner inclusivism anonymous Christians implicit faith graces logos seeds salvations universals extend.
+- Contradictory incarnation crucifixion nirvana Brahman claims pluralist phenomenal coherence objections critics raise.

@@ -1,0 +1,21 @@
+# Analytic Philosophy of Religion
+
+Analytic philosophy religion logical clarity arguments concepts God existence attributes arguments cosmological ontological teleological moral arguments premises conclusions validity soundness. Analytic methods philosophy God Plantinga Swinburne Craig Rowe Adams analytic theism atheism debates rigor concepts. Students must learn analytic philosophy religion arguments formalizations objections replies modal logics. Analytic philosophy advanced level is rigorous conceptual argumentation God concepts theism atheism. Premises clarified. Validities tested arguments.
+
+Ontological arguments students formalize Anselm perfect being existence essences necessary existences Plantinga modal ontological version maximal greatness possible worlds. Students should evaluate ontological syllogisms possibility premises great making properties critics Kant exists predicate objections. Analytic philosophy religion advanced level is Anselmian Plantingan ontological arguments modal logics. Greatness includes existence Plantinga argues. Possibility assumed controversially critics reply.
+
+Cosmological arguments students reconstruct kalam Leibniz contingency premises causes beginnings sufficient reasons necessary beings. Craig kalam universes began causes God conclusions, Leibniz contingency explanations ultimate necessary existences. Students should formalize premises objections infinite regresses quantum vacuums. Analytic advanced level is cosmological argument formalizations debates. Beginnings need causes Craig asserts. Contingencies need explanations Leibnizians argue.
+
+Atheistic analytic arguments students steelman Rowe evil Mackie inconsistencies divine attributes hiddenness nonbelief arguments. Students should compare argument structures theistic replies Plantinga Swinburne Adams philosophies. Religion analytic philosophy advanced level is theism atheism argumentative dialectics. Evils probabilify against God Rowe argues. Theodicies defend God Adams Plantinga sophisticatedly.
+
+For practice formalize ontological cosmological evil arguments premises validities objections replies soundness evaluations. Analytic Philosophy of Religion at advanced level is logical argumentation God concepts attributes theisms atheisms. Students distinguishing validity soundness argue philosophy religion rigorously precisely. Valid forms entail conclusions. Sound premises truth require additionally.
+
+Students should formalize arguments validity trees premises conclusions seminars soundness evaluations. Formalizations ontological cosmological teleological moral existence arguments logic diagrams. Analytic philosophy religion advanced level is argument formalization discipline practice. Trees display dependencies. Soundness judged premises truths.
+
+
+## Key ideas
+- Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
+- Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.
+- Analytic methods clarity validity soundness premises conclusions theism atheism arguments philosophy religion rigor.
+- Evil hiddenness inconsistency atheistic arguments Rowe Mackie Schellenberg analytic challenges theists answer.
+- Modal logics possible worlds great making properties and Kant existence as predicate objections ontological debates.

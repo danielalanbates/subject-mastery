@@ -1,0 +1,21 @@
+# Problem of Evil and Theodicy
+
+Problem evil theodicy logical evidential arguments God omnipotence omniscience benevolence evil existences Plantinga free will defenses Rowe noseeum inferences. Logical problem Mackie inconsistent triad God willing prevent evil omnipotent evils existences contradictions. Students must learn evil arguments logical evidential free will soul making greater goods skeptical theism responses. Evil theodicy advanced level is theistic atheistic probabilistic modal arguments sufferings. Evils exist apparently. Gods goodness questioned logically necessarily maybe.
+
+Plantinga free will defense students formalize. God omnipotent creates significant freedoms worlds transworld depravity feasible worlds God actualizes evils permission freedoms goods. Students should reconstruct FWD premises free will theodicy proper modal objections Leibnizian best worlds. Problem evil advanced level is Plantinga modal defense successes logical problem dissolves. Freedoms valuable significantly. Evils permitted freedom goods defense states.
+
+Evidential Rowe arguments students evaluate fawn suffering noseeum inferences gratuitous evils probabilities inductive atheism. Rowe nineteen seventy nine eighty fawn deer sufferings no apparent goods theistic likelihoods. Students should compare evidential logical arguments strengths inductive conclusions. Theodicy advanced level is Rowe probabilistic evil arguments replies. Sufferings apparently pointless. Goods unseen possibly theists reply.
+
+Soul making Hick theodicies students study worlds soul making epistemic distances freedoms self making persons gods finite challenges. Hick Evil Loving God soul making processes perfection afterlives universal salvations eschatologies. Students should test Hick theodicy Adams horrendous defeats critiques world religions pluralisms. Problem evil theodicy advanced level is Hick soul making theodicy universals. Souls made suffering distances epistemically. Horrends defeat processes Adams argues.
+
+For practice formalize logical evidential evil arguments free will soul making skeptical theist replies evaluations. Problem of Evil and Theodicy at advanced level is modal probabilistic existential arguments defenses sufferings. Students distinguishing defenses theodicies argue evils theistically atheistically precisely. Logical problems dissolve Plantinga maybe. Evidential problems persist probabilities disputedly.
+
+Students should formalize Plantinga FWD modal arguments three premises worlds feasible  conclusions seminars diagrams. Modal formalizations transworld depravity actualizations libertarian theodicies distinguish defenses theodicies. Evil theodicy advanced level is Plantinga modal formalization practice. Defenses consistent God evil shows possibility. Theodicies explain actual permission reasons.
+
+
+## Key ideas
+- Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
+- Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.
+- Free will defense transworld depravity feasible worlds significant freedoms God actualizes worlds permission.
+- Hick soul making epistemic distance self making afterlife universal theodicies processes develop persons suffering.
+- Skeptical theism noseeum replies goods unseen humans cognitive limits theodicies evidential inferences block.

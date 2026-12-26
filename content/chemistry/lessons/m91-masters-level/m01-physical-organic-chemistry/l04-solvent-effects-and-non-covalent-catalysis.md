@@ -17,7 +17,7 @@ Students should also study solvent effects on selectivity governing regio- and s
 Students should also examine supercritical fluids and gas-expanded liquids as tunable reaction media during green chemistry study. Carbon dioxide critical conditions dissolve gases eliminating gas-liquid transfer limits. Pressure tuning continuously varies solvent density and solvating power reversibly. Students should evaluate supercritical processes by capital costs against yield gains honestly. Tunable media benefit hydrogenations and extractions industrially establishedly.
 
 Students should also apply solvent parameter regressions to selectivity models during reaction optimization exercises. Multiparameter linear solvation relationships predict rate variations across solvent libraries. Students should validate predictions on held-out solvents before mechanistic claims. Outlier solvents flag specific solvation interactions continuum descriptors miss. Predictive solvent modeling accelerates green solvent substitution programs.
-
+ Held-out solvent validation precedes mechanistic claims from predictive solvation models credibly.
 
 ## Key ideas
 - Solvation energy differences between reactants and transition states govern solvent rate and selectivity effects predictably.

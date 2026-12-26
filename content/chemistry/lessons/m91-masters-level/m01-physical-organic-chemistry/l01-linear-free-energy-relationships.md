@@ -17,7 +17,7 @@ Students should also study Hammett correlations in catalysis informing ligand de
 Students should also examine machine learning extensions predicting rho values from molecular descriptors during computational study. Graph neural networks learn substituent effects across reaction classes data-drivenly. Interpretability of learned electronic representations remains under active investigation. Students should benchmark learned models against classical Hammett baselines honestly. Predictive gains without mechanistic insight still guide experimental prioritization usefully.
 
 Students should also apply LFER analysis to enzyme substrate series quantifying transition state electronic demands during biocatalysis study. Hammett correlations for para-substituted phenyl substrates reveal charge development in enzymatic steps. Deviations from linearity flag binding versus chemistry rate limitation changes. Students should combine LFER with isotope effects for mechanistic convergence. Multi-probe physical organic analysis strengthens enzymatic mechanism assignments.
-
+ Mechanistic assignments gain strength from multi-probe convergence combining LFER with isotope effects.
 
 ## Key ideas
 - Hammett constants quantify substituent electronic effects correlating rates through reaction sensitivity parameters rho.

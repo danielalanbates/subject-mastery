@@ -17,7 +17,7 @@ Students should also study carbene musk in biological systems through cofactor c
 Students should also examine carbene transfer to heteroatoms forming ylides for rearrangement cascades during synthetic study. Ammonium and sulfonium ylides undergo [2,3]-sigmatropic rearrangements stereospecifically. Carbonyl ylides participate in cycloadditions building complex heterocycles efficiently. Students should design ylide cascades planning pericyclic outcomes. Reactive intermediate cascades compress synthetic sequences dramatically.
 
 Students should also generate carbenes photochemically from diazirines for matrix isolation spectroscopy during physical study exercises. Cryogenic matrices trap carbenes permitting infrared characterization directly. Zero-field splitting parameters from EPR distinguish triplet ground states definitively. Students should correlate matrix spectra with computational predictions for assignments. Direct observation anchors inferred intermediate structures evidentially.
-
+ Direct observation anchors inferred intermediate structures evidentially through matrix spectroscopy.
 
 ## Key ideas
 - Carbene spin states determine concerted singlet insertion versus stepwise triplet diradical reactivity patterns.

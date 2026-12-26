@@ -17,7 +17,7 @@ Students should also study photoredox catalysis mechanisms through excited-state
 Students should also examine two-photon and upconversion photochemistry enabling near-infrared activation depths during advanced applications study. Simultaneous two-photon absorption confines excitation spatially three-dimensionally in microscopy and lithography. Triplet-triplet annihilation upconversion converts low-energy photons to reactive higher energies. Students should evaluate penetration gains against efficiency losses honestly. Nonlinear photochemistry expands biological and materials applications substantially.
 
 Students should also analyze photochemical quantum yields through actinometry calibrating photon fluxes during experimental design exercises. Ferrioxalate actinometers benchmark incident intensities across wavelengths reliably. Students should correct for incomplete absorption and product inner filtering meticulously. Quantum yield errors propagate into mechanism comparisons misleadingly. Actinometric rigor distinguishes credible photochemistry from anecdotal irradiation reports.
-
+ Anecdotal irradiation reports are distinguished from credible photochemistry by actinometric rigor.
 
 ## Key ideas
 - Electronic excitation creates reactive states with altered bond orders, redox potentials, and orbital symmetry rules.

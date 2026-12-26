@@ -22,6 +22,10 @@ Students should also study execution through program offices portfolios roadmaps
 
 Students should also examine leadership ethics ambiguous contexts final lesson following themes following sequence following strategic leadership complex systems following. Students should assess prunings kill criteria priorities resources reallocations. Anchoring cultures systems incentives. Graduate change leaders should master large scale transformations. Initiatives thus enterprise change momentum students sustain.
 
+Students should also staff program roles with respected operators. Transformations led only by consultants lack credibility. Line leaders must own outcomes visibly.
+
+Initiatives should also measure adoption, not only milestones. Training attendance does not prove behavior changed. Workflow data show whether new practices stick.
+
 ## Key ideas
 - Kotter urgency coalitions visions communication empowerment short wins consolidation anchoring steps.
 - Lewin unfreeze move refreeze stages beliefs patterns norms systems stabilizations.

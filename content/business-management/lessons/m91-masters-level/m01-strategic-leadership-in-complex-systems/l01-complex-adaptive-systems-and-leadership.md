@@ -22,6 +22,8 @@ Students should also study practices through sensings probings learnings scaling
 
 Students should also examine distributed shared leadership models next lesson following themes following sequence following strategic leadership complex systems following. Students should assess locks ins traps unlearns patterns. Safe fail experiments portfolios. Graduate systems leaders should master adaptation leadership. Systems thus emergent organizations learning leaders students guide.
 
+Students should also track fitness landscapes over time. Moves that once improved fit can degrade as environments shift. Periodic remapping keeps probes relevant.
+
 ## Key ideas
 - Agents interactions emergence self organization adaptation complex adaptive systems nonlinear fitness landscapes.
 - Cynefin simple complicated complex chaotic disorder Snowden sense making probing safe fail experiments.

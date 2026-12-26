@@ -22,6 +22,8 @@ Students should also study communications through narratives stories symbols dec
 
 Students should also examine digital transformation platform strategy next module following themes following sequence following digital transformation platform strategy following. Students should assess co creations workshops legitimate values. Daily works directions connections. Graduate purpose leaders should master strategic leadership. Purpose thus mission choices capabilities students align.
 
+Students should also revisit purpose after major acquisitions. Combined firms rarely share unchanged missions. Integration choices communicate real priorities quickly.
+
 ## Key ideas
 - Ireland Hitt anticipating envisioning flexibility strategic thinking acting leadership processes.
 - Collins Porras core values core purpose ideology preserving stimulating change built last.

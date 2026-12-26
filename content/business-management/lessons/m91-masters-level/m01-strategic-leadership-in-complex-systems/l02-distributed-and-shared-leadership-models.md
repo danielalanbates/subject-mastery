@@ -22,6 +22,10 @@ Students should also study accountabilities through decision rights owners outco
 
 Students should also examine strategic leadership organizational purpose next lesson following themes following sequence following strategic leadership complex systems following. Students should assess diffusions accountabilities paths. Influence practices networks organizations. Graduate leadership scholars should master shared models. Models thus collective leadership capacities students distribute.
 
+Students should also measure who actually influences decisions. Surveys can map perceived leadership separately from formal titles. Network data reveal hidden brokers and bottlenecks.
+
+Teams should also review whether rotation burdens some members unfairly. Shared work can become invisible labor. Credit systems should recognize facilitation and mentoring.
+
 ## Key ideas
 - Gronn conjoint agency Spillane distributed cognition practices tools routines situations leadership activities.
 - Pearce Conger shared team influence synergies densities centralizations dispersions performance configurations.

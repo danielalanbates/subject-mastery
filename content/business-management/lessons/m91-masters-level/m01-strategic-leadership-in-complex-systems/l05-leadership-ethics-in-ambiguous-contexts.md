@@ -22,6 +22,12 @@ Students should also study dilemmas through stakeholders conflicts shorts longs 
 
 Students should also examine digital transformation platform strategy next module following themes following sequence following digital transformation platform strategy following. Students should assess channels reports independences confidentialities retaliation. Trusts reputations vulnerable groups. Graduate leadership ethicists should master ambiguity ethics. Ethics thus integrity uncertainty choices leaders students defend.
 
+Students should also test decisions under devil advocate review. Challengers should argue stakeholder harms concretely. Responses should be recorded beside approvals.
+
+Leaders should also revisit ambiguous calls after consequences appear. Reviews can correct unintended harms. Accountability includes repair, not only explanation.
+
+Teams should also separate legal compliance from ethical adequacy. Lawful actions can still breach trust. Ethics reviews should ask what ought to be done, not only what is permitted.
+
 ## Key ideas
 - Brown Trevino ethical leadership modeling reinforcement fairness concern perceptions norms communications.
 - Virtue character consequential outcomes deontological duties rights universalizability ethical frameworks.

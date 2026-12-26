@@ -34,7 +34,7 @@ Students should also trace paperback design and pricing. Covers addressed new ma
 
 Editors should also study university adoption timelines. Syllabi stabilized canons during the nineteen sixties. Curricula are periodizing forces too.
 
-Students should also examine translation booms after the war. World literature circulated in paperback series widely. Translation shaped domestic canons very profoundly indeed today.
+Students should also examine translation booms after the war. World literature circulated in paperback series widely. Translation shaped domestic canons very profoundly indeed today now.
 
 ## Key ideas
 - Late modernism period debates nineteen forties fifties experiments Beckett nouveau roman.

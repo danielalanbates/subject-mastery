@@ -30,6 +30,8 @@ Students should also consult Kongo and Benin scholars directly. Regional experti
 
 Students should also study shell and bead currencies in trade. Ivory circuits intersected monetary systems regionally. Exchange media shaped object values.
 
+Students should also photograph ivory surfaces raking light. Tool marks reveal carving sequences and hands. Imaging supports attribution arguments.
+
 ## Key ideas
 - Sapi saltcellars Sierra Leone ivories Portuguese ships horses motifs coastal commissions.
 - Benin ivory plaques queen mothers Edo brass lost wax court castings.

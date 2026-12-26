@@ -30,6 +30,8 @@ Students should also read mission letters in original languages. Translation cho
 
 Students should also compare Jesuit residences architecturally across Asia. Compound plans adapted local building traditions creatively. Architecture negotiated cultural translation materially.
 
+Students should also catalog mission maps with translations facing. Bilingual editions serve historians and communities. Access multiplies research uses.
+
 ## Key ideas
 - Ricci Matteo Confucian accommodation literati maps Kunyu Wanguo clocks instruments gifts.
 - Nanban screens Kirishitan Japan Goa Malacca Macao hubs Indian Christian architectures.

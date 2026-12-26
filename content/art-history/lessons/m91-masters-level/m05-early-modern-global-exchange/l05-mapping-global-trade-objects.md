@@ -30,6 +30,8 @@ Students should also plot shipwreck recovery dates on timelines. Excavation hist
 
 Students should also document underwater site conditions photographically. Visibility and currents shape excavation possibilities. Marine environments constrain archaeological methods.
 
+Students should also train GIS skills on port datasets small. Mapping competence grows through applied trade projects. Spatial literacy is early modern method now.
+
 ## Key ideas
 - Jingdezhen blue white porcelain export routes Indian cotton chintz calico textiles.
 - Spices nutmeg cloves pepper monopolies islands shipwreck cargoes manifests inventories.

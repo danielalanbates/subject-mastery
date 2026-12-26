@@ -30,6 +30,8 @@ Students should also interview descendant makers about baroque revivals. Living 
 
 Students should also survey silver refining technologies comparatively. Metallurgy innovations transformed mining productivity dramatically. Technical histories explain imperial wealth accumulation.
 
+Students should also teach colonial urban history with site visits. Walking grids reveals hierarchy embodied in streets. Field learning anchors archival readings.
+
 ## Key ideas
 - Viceroyalties New Spain Peru Lima Mexico administrations missions reductions frontiers.
 - Cuzco School baroque churches angelic arquebusiers syncretic Virgins saints iconographies.

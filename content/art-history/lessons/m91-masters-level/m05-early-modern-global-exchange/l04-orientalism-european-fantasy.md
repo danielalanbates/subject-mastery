@@ -30,6 +30,8 @@ Students should also collect tourist ephemera and postcards systematically. Popu
 
 Students should also analyze Orientalist framing devices photographically. Cropped vistas and posed figures manufactured authenticity. Visual rhetoric deserves close formal reading.
 
+Students should also trace harem imagery into advertising presently. Commercial reuse perpetuates fantasy structures unconsciously. Critique must follow images into markets.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

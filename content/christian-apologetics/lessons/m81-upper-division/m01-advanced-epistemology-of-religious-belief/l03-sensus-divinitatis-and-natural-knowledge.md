@@ -30,7 +30,7 @@ Students should test sensus models religious diversity explanations idolatry sup
  Diversity explained suppressions students avoid contempt religious others traditions actually hold.
 
 Students should read Calvin Institutes one three four sensus seed corruptions idolatries texts primary. Primary texts ground sensus models summaries too easily flatten. Sensus divinitatis advanced level is Calvin primary scholarship. Seeds read directly. Corruptions trace Institutes.
-
+ Institutes directly in seminar work.
 
 ## Key ideas
 - Sensus divinitatis Calvin innate seed religion awareness God implanted humanity universal disposition.

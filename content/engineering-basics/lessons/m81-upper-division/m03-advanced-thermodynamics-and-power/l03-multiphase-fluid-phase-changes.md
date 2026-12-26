@@ -17,7 +17,7 @@ Students should estimate condensation heat transfer on a horizontal tube bank us
 
 
 Students should compute a cavitation margin for a centrifugal pump operating at suction lift. They subtract vapor pressure and suction-line losses from available atmospheric head. The result must exceed the required net positive suction head with margin. Students should explain why raising discharge pressure does not cure suction cavitation. They should also recognize cavitation noise and vibration symptoms in plant reports. Prevention by redesign beats tolerance by replacement wear parts.
- Prevention by redesign generally beats tolerance by replacement of eroded wear parts.
+ Prevention by redesign generally beats tolerance by replacement of eroded wear parts. Eroded impellers and pitted blades are expensive symptoms of cavitation margins that were too small.
 
 ## Key ideas
 - Pool boiling Nukiyama curves nucleate transition film regimes superheat fluxes natural convective mechanisms.

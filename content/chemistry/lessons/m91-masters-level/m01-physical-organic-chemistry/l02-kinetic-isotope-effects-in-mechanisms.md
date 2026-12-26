@@ -17,7 +17,7 @@ Students should also study kinetic isotope effects in enzyme catalysis distingui
 Students should also examine isotope effects in C-H activation catalysis guiding mechanism proposals during organometallic study. Large primary effects support rate-limiting C-H cleavage in many metal systems. Absent effects implicate substrate binding or reductive elimination as turnover-limiting instead. Students should measure effects under catalytic turnover conditions specifically. Stoichiometric effects may misrepresent catalytic rate limitation importantly.
 
 Students should also measure solvent isotope effects in general acid-base catalysis during aqueous mechanism exercises. Fractionation analysis distinguishes proton transfer stoichiometry in transition states. Gross-Butler models fit proton inventories testing single versus multiple proton flights. Students should control pD meter corrections scrupulously in such measurements. Solvent isotope rigor requires activity corrections often neglected casually.
- Meter corrections for pD require scrupulous attention in solvent isotope measurements. indeed. indeed in measurements. indeed there. indeed in practice.
+ Meter corrections for pD require scrupulous attention in solvent isotope measurements. indeed. indeed in measurements. indeed there. indeed in practice. indeed there.
 
 ## Key ideas
 - Primary isotope effects diagnose bond cleavage through zero-point energy differences between isotopologues.

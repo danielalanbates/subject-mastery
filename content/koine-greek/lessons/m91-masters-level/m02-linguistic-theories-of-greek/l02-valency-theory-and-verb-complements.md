@@ -24,6 +24,8 @@ Students should also study middle voice alternations valency effects Greek. Voic
 
 Students should also connect valency modern syntactic theories dependencies. Dependency grammar inherits Tesniere stemmata directly. Computational parsing uses valency frames productively. Theory lives parsing systems.
 
+Students should also list frames verbs New Testament lexicon entries. Subcategorization knowledge guide exegesis syntactic ambiguities Greek.
+
 ## Key ideas
 - Tesniere Lucien valency arguments adjuncts obligatory optional verb complements distinctions.
 - Structural syntax stemmata dependency trees verbs heads dependents hierarchical stemmata.

@@ -24,6 +24,8 @@ Students should also study prototype effects frame centrality variations. Centra
 
 Students should also connect frame semantics cognitive linguistics developments. Embodied cognition extends Fillmore frames experientially. Conceptual metaphor research complements frames lexically. Cognitive turn reshaped semantics vocabulary.
 
+Students should also sort vocabulary Louw Nida domains exercises fields. Semantic grouping accelerates retrieval lexemes thematic study.
+
 ## Key ideas
 - Fillmore frame semantics scenarios participants expectations background knowledge structured situations.
 - Buy sell commercial transaction frames merchant customer roles participant expectations exchanges.

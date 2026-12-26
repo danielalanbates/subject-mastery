@@ -24,6 +24,8 @@ Students should also study speech act theory epistolary openings greetings. Grac
 
 Students should also connect pragmatics discourse analysis contemporary developments. Relevance theory Sperber Wilson cognitive pragmatics alternatives. Theory pluralism enriches utterance interpretation. Pragmatics remains interdisciplinary vitally.
 
+Students should also classify imperatives Greek passages speech acts force. Mood functions illocutionary differ contexts discourse determines.
+
 ## Key ideas
 - Austin constative performative felicity conditions speech act founding distinctions utterances.
 - Searle taxonomy assertives directives commissives expressives declarations illocutionary forces.

@@ -24,6 +24,8 @@ Students should also study phonemic inventories Greek structural phonology. Phon
 
 Students should also connect structural linguistics discourse analysis developments. Textual structures extend sentence linguistics beyond. Later methods inherit structural habits analysis. Legacy persists current linguistics.
 
+Students should also build paradigmatic tables Greek morphology systematically drill. Oppositions paradigmatic contracts reveal systems morphological inventories.
+
 ## Key ideas
 - Saussure sign signifier signified arbitrariness langue parole collective system distinctions.
 - Paradigmatic syntagmatic axes selections combinations structural axes Greek morphology tables.

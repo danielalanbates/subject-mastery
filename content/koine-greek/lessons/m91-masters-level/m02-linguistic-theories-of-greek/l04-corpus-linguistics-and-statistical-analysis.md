@@ -24,6 +24,8 @@ Students should also study burstiness keyword analyses corpus texts. Keywords sa
 
 Students should also address corpus representativeness documentary literary biases. Surviving texts skew registers periods preservation accidents. Corpus frequencies reflect survival biases historically. Caution governs generalization corpus Greek.
 
+Students should also query TLG concordances lexical claims test before asserting. Corpus evidence precedes dictionary glosses summarised revisably.
+
 ## Key ideas
 - TLG Thesaurus Linguae Graecae corpus concordances searches New Testament Greek frequencies.
 - Hapax legomena once occurring words frequency counts lexical rarity statistical claims.

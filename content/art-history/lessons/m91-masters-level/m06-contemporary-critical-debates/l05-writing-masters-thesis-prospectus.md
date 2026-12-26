@@ -38,6 +38,8 @@ Students should also confirm library and archive access letters. Permissions evi
 
 Students should also meet librarians about interlibrary resources. Collections support feasibility claims concretely.
 
+Students should also draft defense questions anticipated systematically. Preparation answers reveal thesis vulnerabilities honestly.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

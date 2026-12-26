@@ -17,7 +17,7 @@ Students should also study pilgrimage liturgies through processional routes and 
 Students should also examine lament liturgies through funeral rites and grief congregational practices during pastoral liturgics study. Death rituals articulate resurrection hopes amid loss experiences congregationally enacted. Students should analyze funeral texts balancing grief permission and hope proclamation pastorally. Liturgies of lament provide communal scripts individual coping lacks resources. Worship theology at funerals tests doctrinal consolation credibility existentially. Pastoral liturgics integrate grief theology practiced adequacy.
 
 Students should also study embodied worship protests through kneel-ins and liturgical disruptions during civil rights history study. Worship spaces became contested civil rights arenas where segregation theologies were challenged bodily. Students should analyze sanctuary protests' theological dramaturgies meanings communicated. Liturgical protest traditions reveal worship's public contestability inherent always. Embodied dissent methods extend worship theology into political ethics valuably.
-
+ Valuably political ethics is extended into worship theology by embodied dissent methods.
 
 ## Key ideas
 - Lex orandi formation shapes belief through liturgical enactment embodied communally across traditions variably.

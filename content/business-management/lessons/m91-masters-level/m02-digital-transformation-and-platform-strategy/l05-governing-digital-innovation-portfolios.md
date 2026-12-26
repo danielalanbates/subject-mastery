@@ -26,6 +26,8 @@ Students should also track learning velocity beside financial returns. Fast expe
 
 Boards should also review portfolio concentration risks. Correlated bets can fail together. Diversification across technologies and customers matters.
 
+Students should also limit work in progress per team. Too many parallel bets dilute focus and learning. Smaller batches finish and inform faster.
+
 ## Key ideas
 - Incremental sustaining disruptive transformative innovation portfolio mixes horizons resources risks allocations.
 - Cooper stage gate go kill hold recycle criteria markets technologies capabilities evidences.

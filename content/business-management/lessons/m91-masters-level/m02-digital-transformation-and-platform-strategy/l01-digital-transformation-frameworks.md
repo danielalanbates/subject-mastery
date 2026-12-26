@@ -24,7 +24,7 @@ Students should also examine platform business model mechanics next lesson follo
 
 Students should also benchmark maturity against direct competitors. Internal progress can still lag market standards. External benchmarks prevent complacency.
 
-Transformation teams should also sequence data platform work before advanced analytics. Models built on fragmented data disappoint users. Foundations first, intelligence second.
+Transformation teams should also sequence data platform work before advanced analytics. Models built on fragmented data disappoint users. Foundations first, intelligence second in sequencing.
 
 ## Key ideas
 - Digitization analogue digitalization processes transformation reinvention distinctions frameworks scopes.

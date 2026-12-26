@@ -26,6 +26,8 @@ Students should also track complementor entry and exit rates. Healthy ecosystems
 
 Orchestrators should also publish ecosystem health dashboards. Partners need visibility into bottlenecks and demand. Transparency encourages coordinated investment.
 
+Students should also review partner contracts for exit rights. Clear exits reduce lock in fears. Balanced terms encourage long term complementor investment.
+
 ## Key ideas
 - Moore ecosystems keystone dominators hub landlords niche complementors suppliers customers competitors maps.
 - Adner structured collaboration initiatives alignments activities positions values milestones orchestrations.

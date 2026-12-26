@@ -17,7 +17,7 @@ Students should also study colonial policing and pass laws as legal technologies
 Students should also examine treaty regimes governing indigenous sovereignty in settler colonies through international legal history study. Treaty cessions interpreted bidirectionally through indigenous and imperial legal traditions divergently. Waitangi and North American treaty jurisprudence demonstrate interpretive pluralism enduringly. Students should reconstruct negotiation contexts including translation asymmetries materially. Treaty interpretation remains live sovereignty politics today actively. Legal history connects colonial pasts to contemporary claims directly.
 
 Students should also examine Islamic legal pluralism under colonial rule in Malaya and northern Nigeria during comparative study. British courts subordinated sharia jurisdictions to repugnancy clauses filtering Islamic norms selectively. Students should trace accommodation outcomes for family and commercial law domains separately. Religious legal autonomy survived partially within indirect rule architectures designedly. Pluralism outcomes vary by domain sensitivity to imperial interests.
- Imperial interests sensitivity by domain determines pluralism outcomes within indirect rule architectures.
+ Imperial interests sensitivity by domain determines pluralism outcomes within indirect rule architectures. indeed.
 
 ## Key ideas
 - Colonial legal pluralism layered metropolitan courts over customary jurisdictions allocating forums by person and place.

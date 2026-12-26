@@ -17,7 +17,7 @@ Students should also study hydraulic bureaucracies managing irrigation sustainin
 Students should also examine agrarian bureaucratic literacy through scribal training and examination systems reproducing administrative classes during social history study. Chinese examination meritocracy and Ottoman devshirme channels recruited talent rivalrously structured. Students should assess mobility openness through biographical prosopography of officials sampled. Bureaucratic recruitment openness shaped legitimation durability across dynasties considerably. Personnel systems constitute state formation mechanisms fundamentally.
 
 Students should also analyze price inflation effects on salaried bureaucracies during monetary history study. Silver inflows from Americas disrupted Ottoman and Ming fiscal balances through price revolutions. Students should trace salary erosion consequences for official corruption incentives quantitatively. Monetary shocks destabilized agrarian bureaucracies independent of harvest failures. Fiscal crises patterns cross imperial contexts comparably instructively.
- Instructively comparably across imperial contexts patterns of fiscal crisis emerge from monetary shocks.
+ Instructively comparably across imperial contexts patterns of fiscal crisis emerge from monetary shocks. indeed.
 
 ## Key ideas
 - Tributary indirect rule extracted resources while preserving local governance balancing fiscal reach against legitimacy costs.

@@ -17,7 +17,7 @@ Students should also study confederation political culture through kurultai asse
 Students should also examine nomadic maritime confederations among sea peoples, Vikings, and Malay thalassocracies comparatively during connected history study. Pelagic mobility networks controlled chokepoints and trade diasporas fluidly across seas. Students should adapt steppe models toward maritime environments analytically. Water as steppe analogies illuminate raiding-trading political economies comparably. Nomadism scholarship transcends terrestrial pastoral stereotypes productively.
 
 Students should also study climate variability effects on steppe carrying capacities during environmental history exercises. Drought sequences triggered migrations and raiding surges observable in ice core correlations. Students should correlate paleoclimate proxies against political event chronologies cautiously without determinism. Climate stress mediated through pasture competition and herd mortality mechanisms. Environmental shocks amplify confederation cohesion or fragmentation depending succession states.
- Succession states determine outcomes when climate stress amplifies confederation dynamics steppe-wide.
+ Succession states determine outcomes when climate stress amplifies confederation dynamics steppe-wide. indeed in steppe history.
 
 ## Key ideas
 - Nomadic confederations mobilized through kinship and charisma enabling conquest yet fragmenting across succession crises.

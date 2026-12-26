@@ -24,6 +24,8 @@ Students should also study More Latin epigrams translations Greek anthology. Hum
 
 Students should also connect Utopia modern dystopian literatures descendants. Genre founded More propagates centuries fictions. Ideal commonwealths invert nightmares later. Utopian tradition remains contested.
 
+Students should also debate Utopia abolition property proposals structured. Book One arguments test island designs critically.
+
 ## Key ideas
 - More Utopia island commonwealth property abolition institutions designs Hythlodaeus Raphael.
 - Lucian Menippean satire dialogues dead classical traditions formal antecedents Morean.

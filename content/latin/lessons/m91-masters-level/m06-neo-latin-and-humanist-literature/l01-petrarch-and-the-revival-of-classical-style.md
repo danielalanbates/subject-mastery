@@ -24,6 +24,8 @@ Students should also study Petrarch coronation Capitoline laureate ceremony. Poe
 
 Students should also connect Petrarch to modern classicizing revivals. Renaissance models recur education cultures periodic. Revival rhetoric repeats historically. Petrarch patterns contemporary classicisms.
 
+Students should also imitate Petrarch letters Ciceronian models epistolary wise. Aemulatio exercises transform rivalry ancient emulation creative.
+
 ## Key ideas
 - Petrarch Francesco humanism revival classical style Africa epic Scipio heroism.
 - Familiares epistles Ciceronian imitation models aemulatio emulation rivalry ancient.

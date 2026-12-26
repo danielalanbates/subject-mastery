@@ -24,6 +24,8 @@ Students should also study Royal Society Latin transactions communications. Lear
 
 Students should also connect Latin treatises modern scientific English dominance. Lingua francas shift scientific centers historically. Latin precedent illuminates English present. Language power recurs scholarship.
 
+Students should also reconstruct Newton propositions geometrically diagrams. Synthetic proofs reveal historical mathematical reasoning seventeenth.
+
 ## Key ideas
 - Newton Principia Mathematica gravitation laws motion universal synthetic geometry proofs.
 - Galileo Sidereus Nuncius Dialogo telescopes Jovian moons vernacular Italian dialogue.

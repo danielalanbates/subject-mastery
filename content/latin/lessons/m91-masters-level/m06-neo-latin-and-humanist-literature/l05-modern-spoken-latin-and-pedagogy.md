@@ -24,6 +24,8 @@ Students should also study Latin by immersion summer conventicula experiences. W
 
 Students should also address eclecticism method evaluations evidence based. Grammar translation comprehensible input each serve goals different. Teachers should blend methods purposefully learners. Dogma weakens pedagogy Latin.
 
+Students should also speak Latin greetings routines daily opens. Micro immersion habits accumulate fluency learners gradually.
+
 ## Key ideas
 - Ørberg Lingua Latina per se illustrata natural method graded readings narrative Latin.
 - Wheelock Latin grammar translation traditional drills exercises pedagogy heritage methods.

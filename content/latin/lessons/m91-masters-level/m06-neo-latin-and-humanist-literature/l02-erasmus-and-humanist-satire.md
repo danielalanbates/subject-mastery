@@ -24,6 +24,8 @@ Students should also study Erasmus Greek New Testament scholarship. Philology se
 
 Students should also connect Erasmian satire modern editorial cartoons. Persona ridicule targets institutions contemporary. Satiric traditions persist visual verbal. Brevity bite remains Erasmus legacy.
 
+Students should also perform Colloquies dialogues classroom staging wise. Conversational satire lands performance vocal timing.
+
 ## Key ideas
 - Erasmus Praise Folly Stultitiae Laus persona Folly self praise ironic satire voice.
 - Colloquies dialogues schoolboy courtier conversations educational satire humanist pedagogy.

@@ -4,7 +4,7 @@ Information theory arguments claim biological systems contain specified informat
 
 Students should begin with Shannon information basics. Shannon measures statistical uncertainty reduction without regard to meaning. Students should distinguish Shannon information from semantic information rigorously. Conflation fuels most popular confusion here.
 
-Students should also study specified complexity proposals from Dembski. Patterns both specified independently and improbable jointly allegedly mark design. Students should test specification independence criteria on examples. Criteria testing exposes circularity risks clearly.
+Students should also study specified complexity proposals from Dembski. Patterns both specified independently and improbable jointly allegedly mark design. Students should test specification independence criteria on examples. Criteria testing exposes circularity risks
 
 Teachers should also present naturalistic information generation research. Mutation, selection, and duplication generate functional sequences demonstrably. Students should study one documented origin of new function carefully. Documented cases discipline design inferences usefully.
 

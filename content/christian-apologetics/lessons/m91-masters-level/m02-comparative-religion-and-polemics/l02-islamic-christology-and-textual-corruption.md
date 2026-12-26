@@ -32,7 +32,7 @@ Students should then re-read one Quran passage and one Gospel passage in seminar
 
 Students should also log Quranic Jesus passages with Christian contrasts. Logged contrasts sustain accurate dialogue summaries here.
 
-Students should also study early Muslim-Christian debate translations. Medieval debate literature shows inherited argument patterns clearly.
+Students should also study early Muslim-Christian debate translations. Medieval debate literature shows inherited argument patterns
 
 Students should also present Christology charts in seminar rotation. Spoken chart defense sharpens accuracy claims quickly.
 

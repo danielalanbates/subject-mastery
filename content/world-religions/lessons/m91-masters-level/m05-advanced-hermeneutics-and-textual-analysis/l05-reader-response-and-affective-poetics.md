@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade constraint respect in peer briefings. Graded respect prevents diary impressionism in response papers.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving constraint honesty.
+
 ## Key ideas
 - Reader response meaning event text reader between affective poetics emotions aroused interpretation shaping study.
 - Fish interpretive communities strategies communal socially learned meaning production disagreement sample testing demonstration.

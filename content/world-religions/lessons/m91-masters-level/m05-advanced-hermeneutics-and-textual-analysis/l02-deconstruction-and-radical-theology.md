@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade residue honesty in peer briefings. Graded honesty prevents nihilism drift in deconstructive papers.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving residue honesty.
+
 ## Key ideas
 - Deconstruction Derrida differance meaning differs defers sign chains final presence absence unstable oppositions.
 - Binary reversal speech writing nature culture presence absence hierarchies inverting analysis procedures practice.

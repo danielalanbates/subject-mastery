@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade method honesty in peer briefings. Graded honesty prevents empire slogans without exegesis here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving method honesty.
+
 ## Key ideas
 - Postcolonial reading empire resistance hybrid identity biblical Quranic rereading colonial missions liberation movements interrogation.
 - Said Bhabha Spivak orientalism hybridity subaltern voice foundations theory plain restatement jargon shielding prevention.

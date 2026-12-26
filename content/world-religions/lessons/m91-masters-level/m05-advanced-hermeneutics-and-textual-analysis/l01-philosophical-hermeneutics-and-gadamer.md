@@ -38,6 +38,8 @@ Students should also archive presented readings with dated revisions. Versioned 
 
 Students should also grade safeguard quality in peer readings. Graded safeguards prevent relativist drift in hermeneutic papers.
 
+Students should also archive graded readings with dated revisions. Versioned grades show improving safeguard honesty.
+
 ## Key ideas
 - Philosophical hermeneutics Gadamer historically situated understanding prejudice enabling fore judgments interpretation possibility.
 - Fusion horizons reader text enlarged understanding historicity application reception history classic text analysis.

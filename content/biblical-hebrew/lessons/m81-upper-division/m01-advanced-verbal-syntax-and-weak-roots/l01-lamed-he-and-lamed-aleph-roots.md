@@ -23,7 +23,7 @@ Lexicon root symbols students decode gimel he aleph notation entries weak classe
 Final he verbs jussive imperfects students distinguish apocopated forms commands wishes. Jussive lamed he forms final he retained. Apocopation drops he jussive shortenings. Students should parse volitional lamed he forms contexts prayers laws. Weak roots advanced level is volitional final contraction syntax. Jussives shorten. Wishes drop he.
 
 Aleph quiescence orthography manuscripts Students should note aleph spellings vocalizations scrolls editions periods. Aleph final spellings unpointed texts readers vocalize contexts. Lamed aleph advanced level is orthographic vocalization reading. Aleph written. Vowels supplied readers.
- Paradigm writing weekly sheets make final weak contractions automatic students contexts.
+ Paradigm writing weekly sheets make final weak contractions automatic students contexts. Automatic recognition final weak forms frees students attention clause meanings passages contexts.
 
 ## Key ideas
 - Lamed he verbs final he radicals apocopation vowel lengthening perfect suffix contractions parse.

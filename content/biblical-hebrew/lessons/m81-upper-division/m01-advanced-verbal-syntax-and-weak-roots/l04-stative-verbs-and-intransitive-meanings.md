@@ -23,7 +23,7 @@ Intransitive daniel? Daniel Aramaic sections Hebrew books kings narratives intra
 Stative syntax nominal clauses students analyze verbless predicates adjectives subjects. Nominal clauses adjective predicates stative meanings clauses copulas implied. Students should translate nominal stative clauses contexts. Intransitive advanced level is nominal clause stativity. Adjectives predicate states. Copulas absent.
 
 Change of state verbs students distinguish stative become verbs hayah be become. Becoming statives transitions qualities events verbs. Students should parse hayah clauses complements names adjectives. Stative verbs advanced level is becoming state transitions. Beings become. Complements predicate changes.
- Nominal clause practice helps students translate verbless stative sentences without inserting phantom verbs.
+ Nominal clause practice helps students translate verbless stative sentences without inserting phantom verbs. Phantom copula insertion avoided translations preserve Hebrew nominal clause starkness readers should hear.
 
 ## Key ideas
 - Stative qal verbs quality possession capacity states predicates perfect a e vowel patterns mark.

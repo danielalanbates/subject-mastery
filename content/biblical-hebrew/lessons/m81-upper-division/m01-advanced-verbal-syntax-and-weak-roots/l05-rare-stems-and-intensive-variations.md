@@ -23,7 +23,7 @@ Poel nouns denominatives students trace noun derived intensive verbs. Poel verbs
 Hithpoel reflexive intensives students identify forms self actions trembling rolling. Hitpolel verbs roots poel reflexive stem prefixes hit assimilations. Students should paradigm hitpolel examples lexicons. Rare stems advanced level is reflexive intensive stem variants. Selves tremble. Roots roll reflexively.
 
 Stem frequency statistics students appreciate common rare distributions Hebrew Bible verbs. Qal niphal piel hiphil dominate token counts rare stems handful lexemes. Students should weight rare stem arguments frequencies texts. Intensive variations advanced level is corpus stem frequency literacy. Common stems rule. Rare stems annotate.
- Frequency awareness prevents students building theological arguments rare stem hapax forms alone.
+ Frequency awareness prevents students building theological arguments rare stem hapax forms alone. Hapax warnings protect students theological conclusions built single rare forms alone.
 
 ## Key ideas
 - Seven common binyanim qal niphal piel pual hiphil hophal hitpael stem inventories dominate Hebrew verbs.

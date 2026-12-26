@@ -16,6 +16,10 @@ Students should also study brief structures through executive summaries visuals 
 
 Students should also examine closing geography masters level following themes following sequence following global environmental governance political ecology following. Students should evaluate strategic interpersonal insights knowledge gaps misconceptions simulations. Evidence based concise decision documents sustainability negotiations. Graduate geographers should master experiential policy learning. Briefs thus translating geography knowledge action students communicate.
 
+Students should also test briefs with busy readers. Short interviews reveal whether headlines, charts, and recommendations are clear. Revisions should strengthen decisions without adding length.
+
+Facilitators should also vary roles across rounds. Playing opposing actors builds empathy and strategic flexibility. Repeated rounds show how information changes coalitions.
+
 ## Key ideas
 - Roles countries firms NGOs communities experts rules packs position papers interests red lines opening statements simulations.
 - Plenary caucuses bracketed texts packages trades linkages sequencing deadlines mediators chairs final agreements negotiations.

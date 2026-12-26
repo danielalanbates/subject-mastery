@@ -16,6 +16,8 @@ Students should also study minerals governance through consent benefits liabilit
 
 Students should also examine transnational environmental advocacy networks next lesson following themes following sequence following global environmental governance political ecology following. Students should assess unequal burdens benefits extraction renewables landscapes communities. Consent benefit sharing environmental liabilities just transitions. Graduate energy geographers should master political ecology transitions. Ecology thus power nature energy futures students transform justly.
 
+Students should also examine recycling systems for batteries and panels. Collection, repair, and materials recovery reduce new mining demands. They also create skilled jobs near repair facilities.
+
 ## Key ideas
 - Blaikie Cannon Watts political ecology access control marginalization silent violence moral economy environmental change power.
 - Geels MLP landscapes regimes niches substitution transformation reconfiguration realignment sociotechnical energy transitions pathways.

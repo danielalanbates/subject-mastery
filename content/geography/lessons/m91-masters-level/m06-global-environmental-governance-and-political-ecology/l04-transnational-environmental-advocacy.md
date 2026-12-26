@@ -16,6 +16,10 @@ Students should also study science interfaces through IPCC assessments expert ep
 
 Students should also examine sustainability simulations policy briefs next lesson following themes following sequence following global environmental governance political ecology following. Students should assess legitimacy representation funding accountability networks movements. Information leverage accountability environmental campaigns outcomes. Graduate environmental advocates should master networks tactics. Advocacy thus global civil society nature students mobilize.
 
+Students should also evaluate campaign targets and timing. Widely visible projects, court cases, and conferences create leverage points. Careful timing helps information reach decision makers and publics.
+
+Groups should also report results back to affected communities. Feedback shows whether campaigns improved rights, habitats, or livelihoods. It also builds trust for future mobilization.
+
 ## Key ideas
 - Keck Sikkink transnational advocacy networks principled discourse information symbolic leverage accountability politics tactics.
 - Boomerang blocked domestic groups international networks pressure governments IOs domestic environmental changes leverage.

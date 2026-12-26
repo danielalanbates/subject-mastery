@@ -28,7 +28,7 @@ Students should read Aquinas soul subsistence texts primary arguments intellecti
  Primary texts studied students Thomistic anthropology arguments seminars evaluate accurately.
 
 Students should also examine soul faculties vegetative sensitive intellectual hierarchies organisms Aristotelian texts. Faculty psychologies nutrition perception thought powers souls. Integrated self advanced level is faculty anthropology organisms. Plants vegetate souls. Animals perceive sensitively. Humans intellect rationally.
-
+ Faculty hierarchies diagrammed students see organism powers souls actually organize.
 
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.

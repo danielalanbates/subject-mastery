@@ -30,7 +30,7 @@ Students should assess illusionism claims experiences seemings realities theorie
  Illusionist challenges feel realities directly students qualia arguments must answer.
 
 Students should also study Nagel bat article arguments forms subjective character philosophical positions. Primary Nagel text consciousness perspectives seminars foundational readings require. Hard problem advanced level is Nagel primary philosophy. Bats imagine experiences. Humans limit knowledge objectively.
-
+ Primary Nagel reading seminars sets terms subjective experience debates subsequently.
 
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.

@@ -30,7 +30,7 @@ Quantum indeterminacy libertarian freedoms students examine randomness gaps agen
  Luck objections libertarian gaps indeterminacies students responsibility theories must confront.
 
 Students should also analyze Frankfurt cases diagrams actual sequences unused intervener mechanisms responsibilities. Frankfurt scenarios alternate possibilities bypass responsibility theories test. Agency advanced level is Frankfurt case formalization. Interveners idle actually. Agents responsible actually sequences.
-
+ Diagrammed scenarios Frankfurt cases make responsibility judgments visible students analyze.
 
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.

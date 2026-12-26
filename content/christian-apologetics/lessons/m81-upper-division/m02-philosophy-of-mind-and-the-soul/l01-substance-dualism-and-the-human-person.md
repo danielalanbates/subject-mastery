@@ -30,7 +30,7 @@ Students should critique Descartes God veracity foundations real distinction arg
  Cartesian circle criticisms students master before defending real distinction arguments seminars.
 
 Students should also read Descartes Meditations cogito arguments primary texts seminars historical contexts. Primary Descartes passages dualist foundations critics students engage directly. Substance dualism advanced level is Cartesian primary scholarship. Meditations doubt everything. Cogito survives doubt methodically.
-
+ Primary Descartes reading anchors seminar dualism debates historically texts.
 
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.

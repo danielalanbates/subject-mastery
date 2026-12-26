@@ -34,6 +34,8 @@ Students should also compare undertone series audibly synthesized. Hearing tests
 
 Students should also historicize Riemann school pedagogies. Function labels shaped generations of teaching.
 
+Students should also debate dualism merits seminar wise. Adversarial discussion clarifies evidence standards.
+
 ## Key ideas
 - Dualistic symmetry overtone undertone series major minor mirror constructions Hauptmann.
 - Riemann T D P functions tonics dominants parallels mediants variants networks.

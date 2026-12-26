@@ -34,6 +34,8 @@ Students should also catalog dominant seventh resolutions transformationally. Te
 
 Students should also compare quartal and tertian hearings. Stack ambiguity changes analytical priorities.
 
+Students should also voice clusters pianistically exploratory. Hand shapes reveal sonority affordances quickly.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

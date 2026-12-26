@@ -34,6 +34,8 @@ Students should also model jazz ii V I geometrically. Functional paths have meas
 
 Students should also sing orbifold paths before naming. Embodied routes precede topological vocabulary.
 
+Students should also calculate tessellation crossings on paper. Manual boundary work builds geometric intuition.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

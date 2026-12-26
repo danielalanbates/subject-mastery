@@ -34,6 +34,8 @@ Students should also graph Liszt cycles as circular tours. Closed loops visualiz
 
 Students should also notate Tristan cells with transformations labeled. Cell identity persists through variants recognizably.
 
+Students should also audiate hexatonic poles without piano. Silent hearing tests collection internalization.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

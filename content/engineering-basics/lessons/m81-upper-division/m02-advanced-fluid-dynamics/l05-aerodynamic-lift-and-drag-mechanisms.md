@@ -19,6 +19,9 @@ Students should integrate pressure measurements from a wind-tunnel airfoil run t
 Students should conclude by proposing one drag-reduction modification for a trainer aircraft and defending it quantitatively. Winglet, laminar-flow glove, fairing cleanup, and gap sealing are acceptable topics. The defense should estimate percentage drag saved and identify the cruise condition where it matters. It should also name maintenance penalties and certification risks. Quantitative humility distinguishes engineering proposals from brochure claims.
 
 
+Students should read the Kutta-Joukowski derivation slowly enough to state each assumption aloud. The theorem links lift per span to density, speed, and circulation around the airfoil. It needs circulation selected by the Kutta condition at sharp trailing edges. Viscosity, though absent from the theorem, creates that condition in real flow. Students who can narrate this chain understand why inviscid theory can predict lift so well. They also understand why it cannot predict stall.
+
+
 ## Key ideas
 - Circulation bound vortices Kutta Joukowski lift density velocity products theorem spans airfoil loadings generate.
 - Kutta condition sharp trailing edges smooth flows rear stagnation circulations select physically airfoil.

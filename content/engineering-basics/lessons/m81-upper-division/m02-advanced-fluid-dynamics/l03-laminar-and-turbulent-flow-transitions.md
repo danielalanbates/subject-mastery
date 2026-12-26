@@ -19,6 +19,9 @@ Students should compute intermittency-weighted skin friction for a transitional 
 Students should conclude by recommending transition-delay strategies for a small wind-turbine blade design. Options include leading-edge smoothness, favorable pressure gradients, and surface suction where feasible. Each option carries manufacturing cost and roughness-degradation risks in service. Students should weigh annual energy gain against maintenance reality outdoors. A recommendation unsupported by cost discussion fails the engineering brief. Examiners expect that balance.
 
 
+Students should read a stability-theory summary that distinguishes temporal from spatial amplification. Temporal theory asks whether disturbances grow in place over time. Spatial theory, usually more relevant in wind tunnels, asks whether waves grow downstream. Group velocity determines which framing matches an experiment. Students often confuse the two and misread neutral curves. A paragraph clarifying the distinction belongs in every transition paper this term.
+
+
 ## Key ideas
 - Reynolds critical plate five hundred thousand pipe two thousand three hundred transitions disturbances stabilities mark.
 - Orr Sommerfeld Tollmien Schlichting eigen growth neutral curves wave packets linear stability theories compute.

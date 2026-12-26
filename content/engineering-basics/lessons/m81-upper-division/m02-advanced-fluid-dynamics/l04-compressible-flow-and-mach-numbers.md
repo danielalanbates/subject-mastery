@@ -19,6 +19,9 @@ Students should calculate normal-shock jumps for a pitot tube in supersonic flig
 Students should conclude by classifying five flight regimes encountered from takeoff to hypersonic test flight. Subsonic cruise needs mainly incompressible-plus corrections. Transonic flight brings drag divergence and buffet concerns near Mach one. Supersonic cruise adds wave drag and inlet design problems. Hypersonic vehicles face dissociation and extreme heating. Students should match each regime to its dominant physical complication in a summary table.
 
 
+Students should read a short account of choked flow in carburetors and safety relief valves. In both devices a sonic throat caps mass flow regardless of downstream pressure. That cap forces engineers to size throats from upstream conditions alone. Students should compute choked mass flux for air at a specified reservoir state. The calculation connects classroom isentropic relations to plant safety hardware. It also explains compressor surge margins in gas turbines.
+
+
 ## Key ideas
 - Mach ratios velocities sound speeds local subsonic transonic supersonic hypersonic regimes classify flows.
 - Sound speeds square roots gamma pressure densities temperatures acoustic propagations medium elastic properties define.

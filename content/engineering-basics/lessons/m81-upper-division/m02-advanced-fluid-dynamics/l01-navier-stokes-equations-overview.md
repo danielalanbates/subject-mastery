@@ -19,6 +19,9 @@ Students should nondimensionalize the Navier-Stokes equations during seminar dis
 Students should conclude the governing-equations unit by writing boundary conditions for three canonical problems. Channel flow needs no-slip walls and periodic or specified inlet profiles. Flow past a cylinder needs far-field uniformity and a wake condition downstream. Pipe flow needs axis symmetry and a specified pressure gradient or flow rate. Stating conditions precisely prevents most student errors in later turbulence modeling. Equations without conditions are wishes, not problems.
 
 
+Students should read a short derivation of the Reynolds-averaged equations before the turbulence modeling unit. Averaging the nonlinear advection term produces the Reynolds stress term, which is the closure problem in one line. Students should state in words what that term represents physically. Molecular viscosity becomes supplemented by turbulent momentum transport from fluctuating velocities. Once students see that equation, modeling choices stop looking arbitrary. They become different answers to one well-posed missing-information problem.
+
+
 ## Key ideas
 - Continuity mass conservation momentum equations Newtonian viscous stresses strain rates pressure body forces balance elements.
 - Incompressible simplifications density constant divergences velocities vanish continuity momentum forms reduce.

@@ -19,6 +19,9 @@ Students should examine adverse-pressure-gradient separation on an airfoil sucti
 Students should conclude by comparing laminar and turbulent profiles at the same Reynolds number. The turbulent profile is fuller, with momentum concentrated nearer the wall. That fullness explains higher wall shear despite a thicker layer overall. Students should sketch both profiles with displacement and momentum thicknesses marked. The sketch should also show why integral methods using assumed profiles work at all. Integral methods trade profile detail for tractable ordinary differential equations.
 
 
+Students should read Prandtl's announced results in historical summaries before solving Blasius numerically. Prandtl's 1904 insight separated thin viscous wall layers from outer inviscid flow. That separation resolved the paradox of no-slip walls in supposedly frictionless Euler flow. Students should appreciate how an asymptotic idea reorganized a century of aerodynamics. History here is not decoration; it explains why boundary-layer thinking works. Examination questions often probe that conceptual point directly.
+
+
 ## Key ideas
 - Prandtl boundary layers thin viscous regions walls outer inviscid Euler flows asymptotic matchings 1904 concepts.
 - Boundary equations reduced orders thicknesses scaling square roots Reynolds diffusivities lengths flat plates.

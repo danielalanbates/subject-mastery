@@ -18,7 +18,7 @@ Students should also practice burden-aware circuit design quantifying growth cos
 
 
 Students should also design biosensors coupling analyte detection to interpretable outputs during application exercises. Whole-cell sensors report environmental chemicals through engineered promoters responding dose-dependently. Dynamic range and specificity characterize sensor performance quantitatively. Field deployment requires stability without laboratory cultivation support. Students should validate biosensors against chemical reference methods rigorously.
- Reference chemical methods provide rigorous biosensor validation standards for field deployment claims. Rigorous validation standards come from chemical reference methods for biosensor claims.
+ Reference chemical methods provide rigorous biosensor validation standards for field deployment claims. Rigorous validation standards come from chemical reference methods for biosensor claims. indeed.
 
 ## Key ideas
 - Standardized parts with measured transfer functions enable compositional genetic circuit design through abstraction hierarchies.

@@ -18,7 +18,7 @@ Students should also examine network controllability theory identifying driver n
 
 
 Students should also apply network alignment comparing interactomes across species during evolutionary systems exercises. Conserved modules reveal functional cores amid species-specific wiring variations. Alignment algorithms balance topological similarity against sequence homology evidence. Students should interpret conserved hubs as candidate essential functions cautiously. Alignment errors propagate into function transfer predictions measurably.
- Function transfer predictions inherit alignment errors measurably across species comparisons. Alignment errors propagate measurably into function transfer predictions across species.
+ Function transfer predictions inherit alignment errors measurably across species comparisons. Alignment errors propagate measurably into function transfer predictions across species. indeed.
 
 ## Key ideas
 - Interaction, regulatory, and metabolic networks encode distinct relation types with hub, module, and motif topologies.

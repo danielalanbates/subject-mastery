@@ -32,6 +32,8 @@ Students should also mirror layouts right left direction wise. Bidirectional eng
 
 Students should also caption videos locales languages wise. Accessibility localization converge inclusive products.
 
+Students should also version glossaries product releases wise. Terminology evolution tracked changes systematically.
+
 ## Key ideas
 - Internationalization strings externalization locale ready design software interfaces manuals.
 - Localization conventions dates numbers currencies formats culturally adapted documentation help.

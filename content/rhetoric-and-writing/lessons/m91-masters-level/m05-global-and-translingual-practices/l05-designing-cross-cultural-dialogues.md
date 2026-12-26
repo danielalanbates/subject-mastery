@@ -32,6 +32,8 @@ Students should also train facilitators suspension listening skills. Practicing 
 
 Students should also evaluate dialogue outcomes longitudinally follow up. Sustained effects matter beyond events.
 
+Students should also archive dialogue agreements outcomes documented. Records support accountability follow through.
+
 ## Key ideas
 - Bohm dialogue suspension assumptions listening facilitation protocols ground rules.
 - Freire dialogical pedagogy conscientization banking model problem posing education.

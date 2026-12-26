@@ -32,6 +32,8 @@ Students should also foreignize key terms glossed strategically. Alterity preser
 
 Students should also diagram politeness strategies speech acts. Face threats vary cultures measurably.
 
+Students should also rehearse adapted speeches native listeners feedback. Delivery adjustments improve intercultural reception.
+
 ## Key ideas
 - Kaplan contrastive rhetoric thought patterns paragraph organization cultural discourse.
 - Connor intercultural rhetoric revisions contrastive studies variation individual groups.

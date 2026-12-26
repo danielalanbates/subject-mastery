@@ -19,6 +19,9 @@ Students should compare Gandhi's satyagraha with King's Christian nonviolence in
 Students should examine double-effect reasoning in bombing campaigns with unusual care. The doctrine distinguishes intended civilian deaths from foreseen collateral deaths. Critics reply that foreseeable certainty collapses the intended-foreseen distinction in practice. Defenders require proportionality between military advantage and expected civilian harm. Seminar papers should state the expected harm numbers they assume rather than hiding behind doctrine. Precision here separates moral analysis from rationalization.
 
 
+Students should conclude by stating their own war ethic and the strongest objection they must answer. Just-war students should name the authority, cause, and proportionality judgments their position requires. Pacifist students should explain how communities remain protected without personal violence. Selective objectors should specify which wars they would refuse and why. Examiners reward students who steelman the opposing tradition before defending their own.
+
+
 ## Key ideas
 - Augustine Aquinas jus ad bellum authority cause intention last resort proportionality success criteria just war tradition.
 - Jus in bello discrimination noncombatant immunity double effect proportionality necessity prisoner mercies perfidy prohibitions govern.

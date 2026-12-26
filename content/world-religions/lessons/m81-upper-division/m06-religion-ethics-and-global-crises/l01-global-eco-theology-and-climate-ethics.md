@@ -19,6 +19,9 @@ Students should exegete Genesis dominion and stewardship texts word by word befo
 Students should weigh climate responsibilities using at least three principles in their essays. Contribution matters because historical emissions concentrated in industrialized nations. Capacity matters because wealthy actors can finance adaptation more easily. Vulnerability matters because low-emitting communities often face the severest harms. A strong essay shows how these principles pull apart in real negotiations, such as loss-and-damage funds. Religious traditions contribute motivational language for accepting costly duties.
 
 
+Students should conclude by drafting a congregation or community climate commitment grounded in their tradition's texts. The commitment should name one consumption practice, one advocacy action, and one act of solidarity with vulnerable neighbors. It should also state what the tradition forbids doing for the sake of emissions reduction. Such documents keep eco-theology from remaining purely academic. They also give examiners concrete evidence of applied ethics.
+
+
 ## Key ideas
 - Lynn White 1967 thesis Christian orthodoxies dominion Genesis roots ecological crisis science technology histories.
 - Dominion radah subdue earth Genesis interpretations exploitation stewardship servant models creation ethics distinguish.

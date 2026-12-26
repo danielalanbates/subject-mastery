@@ -19,6 +19,9 @@ Students should study Rawls's Law of Peoples against cosmopolitan alternatives i
 Students should evaluate effective altruism organizations by outcomes per dollar rather than by intentions. Singer's duty argument becomes practical only when charities demonstrably prevent deaths efficiently. Randomized evaluations and disease-specific metrics give students empirical material for judgments. Critics still object that demandingness swallows personal projects and relationships. A balanced essay grants the force of both the pond analogy and the demandingness objection.
 
 
+Students should conclude with a personal and institutional giving plan justified in global-justice terms. The plan should distinguish rescue duties, reform duties, and capacity-based assistance. It should name the evidence standard the student will use for charitable effectiveness. It should also acknowledge demandingness objections rather than pretending they vanish. A concrete plan demonstrates that economic ethics can govern budgets and careers.
+
+
 ## Key ideas
 - Singer pond drowning children affluence duties preventable bad comparable sacrifices Famine Affluence Morality arguments.
 - Effective altruism aid effectiveness charities organizations lives saved costs affluent obligations Singerians maximize.

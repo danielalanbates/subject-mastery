@@ -19,6 +19,9 @@ Students should examine Habermas's ethics of the species in relation to liberal 
 Students should read Haraway's cyborg manifesto alongside Bostrom's transhumanist principles in guided discussion. Haraway celebrates blurred boundaries between human, animal, and machine as resources for kinship. Bostrom celebrates rational self-direction toward greatly extended healthy capacities. Both projects reject a fixed human essence, though Haraway's rejection is relational and Bostrom's is liberal. Students should identify what each project preserves, such as justice or freedom, while dissolving old categories.
 
 
+Students should conclude by writing an anthropology statement that locates enhancement within creaturely limits. The statement should affirm human dignity without denying that medicine legitimately heals and extends capacity. It should distinguish therapy from open-ended redesign and say where its own line falls. It should also address death honestly, since transhumanist promises often evade mortality. A clear statement earns more credit than general enthusiasm or alarm.
+
+
 ## Key ideas
 - Bostrom transhumanist enhancements morphological freedoms longevity cognition uploads singularites principles wellbeing posthuman futures propose.
 - Kurzweil singularites intelligence explosions predictions enhancements technologies transcendences death technological futures forecast.

@@ -26,6 +26,8 @@ Students should also connect chant notation lessons modern pedagogy. Neumes teac
 
 Students should also tune monochords to ratios aurally. Embodied intervals teach Pythagorean divisions. Hearing mathematics precedes notation.
 
+Students should also sing Guidonian hexachords in liturgical contexts. Chant laboratories recover medieval hearing practically. Embodiment validates historical theory.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

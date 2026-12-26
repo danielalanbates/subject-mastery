@@ -26,6 +26,8 @@ Students should also connect functional harmony to jazz pedagogy. II V I progres
 
 Students should also realize thoroughbass in ensemble settings. Continuo parts teach harmony interactively. Collaboration clarifies figured bass.
 
+Students should also study Rameau reception in America. Transmission altered functional pedagogy significantly. Influence maps explain curricular lineages.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

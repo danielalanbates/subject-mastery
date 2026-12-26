@@ -26,6 +26,8 @@ Students should also build international theory networks collaboratively. Transl
 
 Students should also publish syllabi openly for peer review. Transparent curricula invite improvement suggestions. Openness builds public trust.
 
+Students should also mentor undergraduate public writers. Training expands scholarly publics generationally. Teaching outreach multiplies impact.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

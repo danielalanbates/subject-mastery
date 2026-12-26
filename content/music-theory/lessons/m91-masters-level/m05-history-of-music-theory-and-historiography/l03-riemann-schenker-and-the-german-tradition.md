@@ -26,6 +26,8 @@ Students should also connect German theory to conservatory teaching. Harmonieleh
 
 Students should also translate key German terms carefully. Ursatz and Funktion resist simple equivalents. Terminology choices carry theory.
 
+Students should also audit German theory translations critically. English renderings filter concepts selectively. Translation history shapes reception.
+
 ## Key ideas
 - Riemann functions dualism parallels mediants Harmonielehre German pedagogical systems.
 - Schenker Ursatz Urlinie organic wholes backgrounds Kurth energetic lines romantic.

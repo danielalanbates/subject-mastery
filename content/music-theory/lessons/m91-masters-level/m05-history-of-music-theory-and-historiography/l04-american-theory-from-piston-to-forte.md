@@ -26,6 +26,8 @@ Students should also connect American theory to popular music studies. Rock and 
 
 Students should also compare Piston editions example by example. Canon shifts appear in choices concrete. Editions document pedagogical history.
 
+Students should also interview retired theory teachers oral historically. Pedagogical memory preserves undocumented practices. Oral history complements archives.
+
 ## Key ideas
 - Piston Harmony textbooks counterpoint orchestration curricula editions revisions American pedagogy.
 - Forte set theory pitch classes prime forms Babbitt serialism Princeton universities.

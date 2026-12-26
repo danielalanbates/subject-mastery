@@ -17,7 +17,7 @@ Students should also study analytic continuation monodromy through logarithm squ
 Students should also examine Mittag-Leffler Weierstrass factorization theorems entire functions meromorphic prescribed poles zeros constructions during function theory study. Entire functions products linear factors elementary functions represent canonically multiple forms. Students should appreciate existence theorems prescribed singularity data analytic functions construct. Meromorphic function fields curves algebraic geometry foundations previewed. Function theory existence results contrast real rigidity absences strikingly. Complex methods construct objects real methods cannot reach.
 
 Students should also study binomial series expansions fractional powers generalized exponents through convergence radius one disk phenomena during series exercises. Binomial functions branches cuts handle multivaluedness definitional choices carefully requiring. Students should track branch selections expansions intervals sectors domains appropriately. Generalized fractional powers preview Riemann surface functions arising naturally. Series expansions transcendental algebraic functions unify computational techniques subject-wide.
- Subject-wide techniques computational unify expansions transcendental algebraic functions generalized fractional powers.
+ Subject-wide techniques computational unify expansions transcendental algebraic functions generalized fractional powers. indeed.
 
 ## Key ideas
 - Taylor disks radii nearest singularity distances analytic continuation overlapping expansions stitching identity guarantees.

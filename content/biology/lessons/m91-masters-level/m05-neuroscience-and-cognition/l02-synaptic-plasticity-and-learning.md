@@ -20,7 +20,7 @@ Students should also examine reward-modulated STDP rules linking timing with dop
 
 
 Students should also study heterosynaptic plasticity spreading changes beyond activated inputs during circuit learning research. Neighboring inactive synapses weaken compensatorily maintaining total strength budgets. Lateral competition sharpens receptive fields through heterosynaptic depression mechanisms. Students should measure activated and control pathways within same cells experimentally. Heterosynaptic rules complete learning dynamics beyond homosynaptic versions.
- indeed.
+ indeed. indeed in learning systems.
 
 ## Key ideas
 - Hebbian and spike-timing rules strengthen causally linked synapses through calcium-dependent potentiation and depression pathways.

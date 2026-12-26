@@ -138,7 +138,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Latin | Upper Division | 30/30 | planned |
 | Latin | Master's Level | 30/30 | planned |
 | Koine Greek | Upper Division | 30/30 | planned |
-| Koine Greek | Master's Level | 0/30 | planned |
+| Koine Greek | Master's Level | 30/30 | planned |
 | Biblical Hebrew | Upper Division | 30/30 | planned |
 | Biblical Hebrew | Master's Level | 0/30 | planned |
 | Christian Apologetics | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2460/2640 | |
+| **All** | | 2490/2640 | |
 
 Per module:
 

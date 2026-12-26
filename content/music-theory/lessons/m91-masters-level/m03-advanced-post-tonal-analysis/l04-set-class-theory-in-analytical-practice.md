@@ -28,6 +28,8 @@ Students should also segment film cues with set labels. Media repertories test p
 
 Students should also compute interval vectors for jazz voicings. Popular chords become set laboratories too. Repertory breadth strengthens theory.
 
+Students should also audition set segmentations at piano. Realization tests label plausibility experientially. Sound adjudicates computational proposals.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

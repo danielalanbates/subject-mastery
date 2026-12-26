@@ -28,6 +28,8 @@ Students should also draw isographies for home row collections. Familiar sets be
 
 Students should also compare networks across transpositions systematically. Invariance patterns emerge through repeated mapping. Comparison validates isography claims.
 
+Students should also narrate network readings in prose accompanying. Graphs need verbal interpretation for readers. Text guides visual argumentation.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

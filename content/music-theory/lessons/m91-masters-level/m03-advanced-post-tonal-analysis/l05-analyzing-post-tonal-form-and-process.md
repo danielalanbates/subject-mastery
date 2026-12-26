@@ -28,6 +28,8 @@ Students should also timeline process changes measure by measure. Micro tracking
 
 Students should also graph gesture contours using software timelines. Visual trajectories support process arguments persuasively. Tools extend analytical perception.
 
+Students should also interview composers about process intentions. Creator testimony enriches formal readings valuably. Collaboration clarifies analytical choices.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

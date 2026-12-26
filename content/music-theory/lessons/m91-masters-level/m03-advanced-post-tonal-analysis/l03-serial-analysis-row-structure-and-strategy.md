@@ -28,6 +28,8 @@ Students should also audiate aggregates as pitch fields. Saturation hearing supp
 
 Students should also construct matrices for favorite rows manually. Hand matrices teach invariance locations visibly. Paper construction precedes software use.
 
+Students should also segment serial pieces by texture audibly. Row counting alone produces false boundaries. Listening arbitrates segmentation disputes.
+
 ## Key ideas
 - Twelve tone rows P I R RI forms matrices Babbitt Schoenberg Webern operations.
 - Hexachordal combinatoriality aggregates partitions invariants derived rows sources.

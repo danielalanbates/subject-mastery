@@ -40,6 +40,8 @@ Students should also grade exception justification quality in peer closures. Gra
 
 Students should also archive graded closures with dated revisions. Versioned grades show improving justification honesty.
 
+Students should also share graded closures in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Static timing analysis clock periods across operation circuit guaranteeing simulation without slack determining algorithms graph times required arrival.
 - Timing graph construction networks timing defining paths critically edges nodes delays arcs cells circuits datapath sample graphs building timing construction computation slack grounding concretely.

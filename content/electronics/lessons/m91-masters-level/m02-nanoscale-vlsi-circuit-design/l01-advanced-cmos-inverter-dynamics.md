@@ -40,6 +40,8 @@ Students should also grade characterization completeness in peer briefings. Grad
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving completeness honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Advanced CMOS inverter dynamics static curves beyond switching transients analyzing loading capacitive currents channel short governing power delay.
 - NMOS PMOS phases pull up down alternate output slewing operation inverter transitions input stepwise tracing voltages node mechanisms delay grounding.

@@ -40,6 +40,8 @@ Students should also grade extraction fidelity justification in peer briefings. 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fidelity honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Static dynamic interconnect modeling wires chip on integrity signal predicting ringing crosstalk delay governing inductance capacitance resistance.
 - Lumped distributed RC models pi T networks segments wire discretizing parasitics representing accuracy distributed against approximations lumped comparing models suffice when showing.

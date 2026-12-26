@@ -40,6 +40,8 @@ Students should also grade roadmap evidence maturity in peer briefings. Graded m
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving maturity honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - FinFET transistor architectures emerging multi gate electrostatic control nanoscale dimensions at restoring slopes subthreshold dramatically improving geometries around all gate wrap.
 - FinFET structure fin channel device surrounded gates sides multiple electrostatically controlling cross sections sketching versus planar geometrically advantages geometry grounding visually.

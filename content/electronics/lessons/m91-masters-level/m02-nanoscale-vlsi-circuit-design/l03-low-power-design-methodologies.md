@@ -40,6 +40,8 @@ Students should also grade savings evidence quality in peer briefings. Graded qu
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Low power methodologies operation per energy reducing styles architecture voltage frequency scaling dynamic gating power dominating techniques practice modern.
 - Dynamic leakage components power capacitance activity frequency voltage governing quadratically dynamic power voltagewise budgets component computing blocks processor sample priorities optimization grounding concretely.

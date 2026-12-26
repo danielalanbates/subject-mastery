@@ -1,0 +1,30 @@
+# Controlled Foreign Corporations
+
+Controlled foreign corporations CFCs tax United States shareholders foreign subsidiaries currently Subpart F GILTI inclusions. Students should define controlled foreign corporations more than fifty percent vote value United States shareholders ten percent ownership. Graduate CFC tax should master Internal Revenue Code sections nine fifty one nine fifty seven Subpart F income categories. Corporations lessons should connect foreign base company sales services income related party transactions. CFC should be analyzed through GILTI global intangible low taxed income tested income deductions section two fifty GILTI deduction.
+
+CFC definitions foreign corporations US shareholders owning ten percent vote or value directly indirectly constructively. Students should apply control fifty percent total combined voting power value by US shareholders. Students should determine CFC status shareholder status tested units specified US persons. Graduate international tax lawyers should master CFC shareholder control tests. Corporations lessons should close definitions before Subpart paragraphs treat Subpart F following passive following related following party following following contexts following themes following module following sequence following advanced following corporate following taxation following.
+
+Subpart F income foreign base company income personal holding company income foreign personal holding company income. Students should compute inclusions pro rata year US shareholders earnings taxes previously taxed income PTI. Students should apply high tax exceptions effective rates twenty percent tested income de minimis full inclusion exceptions. Graduate Subpart F specialists should master inclusions PTI high tax thresholds. CFC lessons students should close Subpart before GILTI paragraphs treat GILTI following tested following income following qualified business following interest following following contexts following themes following module following sequence following shelters following judicial following doctrines following next lesson themes following sequence following.
+
+GILTI global intangible low taxed income inclusions CFC tested net income deductions routine returns tangible depreciable assets QBAI qualified business asset investment. Students should claim section two fifty deduction fifty percent GILTI taxable years foreign tax credits eighty percent limitations. Students should model tested losses high tax elections foreign derived intangible income FDII deductions interactions. Graduate GILTI calculators should master tested income QBAI section two fifty credits. Corporations lessons students should close GILTI before planning paragraphs treat planning following structures following check following box following following contexts following themes following module following sequence following.
+
+Planning structures check the box elections entity classifications hybrid entities foreign branches disregarded entities. Students should manage earnings stripping section section one sixty three j interest limits base erosion anti abuse BEAT payments related parties. Students should coordinate FTC baskets Subpart F GILTI foreign tax credit limitations expense allocations. Graduate planners should master elections BEAT interest credits allocations. CFCs thus current inclusions foreign earnings Subpart GILTI credits shareholders students compute plan.
+
+Students should also map ownership through tiers and constructive attribution. Indirect stakes can create control unexpectedly. Charts should show vote and value separately. Annual testing catches threshold crossings from buybacks.
+
+Accountants should also track previously taxed income accounts. Distributions of PTI generally avoid second tax. Basis adjustments follow inclusions and distributions. Poor PTI records distort future returns.
+
+Taxpayers should also consider foreign tax credit capacity carefully. GILTI credits face separate limitations and haircuts. Expense allocation can strand credits. Forecasts should model credits beside inclusions.
+
+For practice, students should determine CFC status US shareholders ten percent control fifty percent vote value direct indirect constructive ownerships. They should compute Subpart F inclusions base company personal holding PTI high tax de minimis full inclusions taxes. They should then calculate GILTI tested income losses QBAI routine returns section two fifty deductions eighty percent credits. Discussion should address FDII interactions expense allocations baskets limitations stranded credits forecasts. That exercise teaches controlled foreign corporations analysis hands-on.
+
+Students should also study planning through check box classifications branches disregarded hybrids entities elections. Students should evaluate BEAT related payments interest limits earnings stripping structures. PTI accounts basis adjustments distributions inclusions taxes. Graduate CFC specialists should use Subpart GILTI frameworks inclusions. Corporations lessons students should practice ownership charts inclusion calculations.
+
+Students should also examine tax shelters judicial doctrines next lesson following themes following sequence following advanced corporate taxation following. Students should assess tiers buybacks thresholds crossings controls. Foreign earnings currently taxed shareholders. Graduate international tax lawyers should master CFC regimes. CFC thus anti deferral foreign subsidiaries students govern.
+
+## Key ideas
+- CFC US shareholder ten percent control fifty percent vote value direct indirect constructive ownership thresholds.
+- Subpart F base company personal holding inclusions PTI earnings taxes high tax de minimis full exceptions.
+- GILTI tested income losses QBAI routine returns section two fifty deduction eighty percent foreign credits.
+- Check box entity classifications branches disregarded hybrids BEAT related payments section one sixty three j interest.
+- Ownership tiers buyback crossings PTI basis accounts distributions credit limitations expense allocations.

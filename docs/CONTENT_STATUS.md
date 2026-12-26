@@ -88,7 +88,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Statistics | Upper Division | 30/30 | available |
 | Statistics | Master's Level | 30/30 | planned |
 | Philosophy | Upper Division | 30/30 | planned |
-| Philosophy | Master's Level | 0/30 | planned |
+| Philosophy | Master's Level | 30/30 | planned |
 | Astronomy | Upper Division | 30/30 | available |
 | Astronomy | Master's Level | 0/30 | planned |
 | Anatomy & Physiology | Upper Division | 30/30 | planned |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1710/2640 | |
+| **All** | | 1740/2640 | |
 
 Per module:
 

@@ -34,6 +34,8 @@ Students should also calibrate rubrics examples annotated student wise. Anchor p
 
 Students should also require selection rationales item by item. Justifications evidence reflective judgment growth.
 
+Students should also schedule grading sessions fresh mornings. Fatigue degrades rater consistency measurably.
+
 ## Key ideas
 - Portfolios collections selections reflective introductions Yancey reflection learning growth.
 - Growth evidences drafts finals processes cover letters narratives becoming products.

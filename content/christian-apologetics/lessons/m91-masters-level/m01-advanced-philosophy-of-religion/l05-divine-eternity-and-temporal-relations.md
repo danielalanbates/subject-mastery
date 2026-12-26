@@ -34,6 +34,8 @@ Students should also study Sabbath rest theology and eternity together. Liturgic
 
 Students should also test eternity language against grief and mourning. Consolation amid loss speaks to everlasting presence pastorally.
 
+Students should also log eternity models encountered in reading. Logged models become seminar scoring capital.
+
 ## Key ideas
 - Eternity timeless everlasting models Boethius whole simultaneous possession unending life definition.
 - Augustine created time priority without earlier paradox preposition careful creation temporal language.

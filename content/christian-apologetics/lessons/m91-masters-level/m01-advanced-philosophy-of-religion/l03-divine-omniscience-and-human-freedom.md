@@ -34,6 +34,8 @@ Students should also study kairos and chronos language in scripture. Biblical ti
 
 Students should also test middle knowledge against libertarian intuitions. Moral responsibility intuitions constrain model building here.
 
+Students should also log foreknowledge models encountered in reading. Logged models become seminar comparison capital.
+
 ## Key ideas
 - Foreknowledge problem modal precision consequence consequent necessity distinction formulation demands.
 - Boethian timeless eternity spectator model solution relocation critique timeless gaze present times.

@@ -22,6 +22,10 @@ Students should also study autonomy protections through metrics patiences accoun
 
 Students should also examine intrapreneurship internal venturing next lesson following themes following sequence following strategic innovation corporate entrepreneurship following. Students should assess fits cores processes logics. Evidence milestones stories budgets. Graduate venture leaders should master corporate entrepreneurship. Frameworks thus entrepreneurship inside incumbents students foster.
 
+Students should also compare internal ventures with acquisitions. Building preserves learning, while buying purchases speed. Portfolio choices should weigh capability gaps honestly.
+
+Boards should also review venture mortality causes. Repeated kills from politics reveal governance flaws. Learning reviews should improve selection, not merely blame teams.
+
 ## Key ideas
 - New business creation product process renewal corporate venturing intrapreneurship entrepreneurship activities forms.
 - Burgelman strategic context induced autonomous initiatives internal corporate venturing processes structures.

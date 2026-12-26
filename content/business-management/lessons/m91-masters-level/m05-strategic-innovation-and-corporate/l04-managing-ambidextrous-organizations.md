@@ -22,6 +22,10 @@ Students should also study interfaces through transfers rotations bridges meetin
 
 Students should also examine scaling breakthrough innovations final lesson following themes following sequence following strategic innovation corporate entrepreneurship following. Students should assess separations integrations learnings flows. Tensions balances simultaneous. Graduate organization designers should master ambidexterity. Organizations thus both now and next firms students lead.
 
+Students should also rotate leaders between explore and exploit units. Rotation builds empathy and integration skill. Career paths should reward both logics.
+
+Senior teams should also resolve resource conflicts visibly. Hidden compromises breed resentment. Transparent choices reinforce common fate.
+
 ## Key ideas
 - March exploration exploitation experimentation refinement variance certainty learning traps balances.
 - O Reilly Tushman structural ambidexterity separate targeted units senior team integration common fate.

@@ -22,6 +22,10 @@ Students should also study protections through IP credits rewards ownerships fai
 
 Students should also examine innovation ecosystems open innovation next lesson following themes following sequence following strategic innovation corporate entrepreneurship following. Students should assess hypotheses goals learnings evidences bets. Market feedbacks enthusiasms internals. Graduate internal venturers should master intrapreneurship. Venturing thus employee entrepreneurship firms students enable.
 
+Students should also integrate successful ventures back into the core. Spin ins need transfer plans and owners. Orphaned successes fade without homes.
+
+Managers should also showcase demo day learnings widely. Internal audiences need evidence that venturing works. Stories recruit the next cohort of champions.
+
 ## Key ideas
 - Pinchot intrapreneuring bootlegging skunkworks venture teams spin ins outs employee entrepreneurship.
 - Product executive technology champions gatekeepers sponsors mentors coaches resistances persistences.

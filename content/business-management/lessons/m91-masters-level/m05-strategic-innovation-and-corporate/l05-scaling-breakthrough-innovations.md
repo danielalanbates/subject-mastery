@@ -22,6 +22,12 @@ Students should also study validations through paid conversions demands durabili
 
 Students should also examine integrated strategic capstone next module following themes following sequence following integrated strategic capstone following. Students should assess capacities commitments supplies pricings. Repeatable operations deliveries sales. Graduate breakthrough leaders should master scaling. Scaling thus inventions markets impacts students deliver.
 
+Students should also choose beachheads with reference value. Visible wins in one segment unlock adjacent segments. Sequencing matters as much as product quality.
+
+Scales should also standardize only after learning stabilizes. Premature process locks prevent necessary adaptation. Flexibility should shrink gradually with evidence.
+
+Teams should also monitor unit economics by segment. Aggregate growth can hide losing beachheads. Segment margins guide expansion choices.
+
 ## Key ideas
 - Rogers relative advantage compatibility complexity trialability observability diffusion attributes adopters.
 - Innovators early adopters majorities laggards Moore chasm whole product beachhead segments.

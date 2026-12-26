@@ -22,6 +22,10 @@ Students should also study rights through IP rewards evaluations solvers criteri
 
 Students should also examine managing ambidextrous organizations next lesson following themes following sequence following strategic innovation corporate entrepreneurship following. Students should assess learnings internals prototypes absorptions. External ideas internal capabilities combinations. Graduate innovation ecosystem leaders should master openness. Innovation thus networks knowledge flows firms students open.
 
+Students should also measure partner contribution over time. Ecosystems decay when value flows become one way. Reciprocity metrics keep networks healthy.
+
+Platforms should also document APIs and standards clearly. Complementors invest more when interfaces are stable. Versioning policies protect partner planning.
+
 ## Key ideas
 - Chesbrough open innovation inbound outbound licenses acquisitions collaborations spin offs knowledge flows.
 - Ecosystems actors universities governments startups investors intermediaries networks clusters hubs orchestrations.

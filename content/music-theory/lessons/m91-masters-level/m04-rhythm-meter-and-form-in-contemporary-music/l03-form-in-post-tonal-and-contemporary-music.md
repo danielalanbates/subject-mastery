@@ -30,6 +30,8 @@ Students should also timeline open form choices made performers. Orderings becom
 
 Students should also document concert spatial arrangements photographically. Speaker placement shapes contemporary form perception. Space is compositional material now.
 
+Students should also archive parametric graphs with audio links. Timelines synchronized sound support verification. Multimodal evidence strengthens arguments.
+
 ## Key ideas
 - Moment form Stockhausen blocks cuts continuities open mobile ordering choices.
 - Feldman durations Cage indeterminacy chance architectures textures densities layers.

@@ -30,6 +30,8 @@ Students should also analyze spectral attacks spectrographically. Visual spectra
 
 Students should also sustain piano phase performances metronome free. Internal pulse must govern phasing drift. Freedom tests discipline acquired.
 
+Students should also record spectral performances multispectral wise. Audio imaging documents partial emergence. Technology extends listening capacities.
+
 ## Key ideas
 - Grisey spectral harmonics partial spectra temporal stretching durations attacks decays.
 - Reich Piano Phase phasing patterns gradual shifts alignments unison rephasing.

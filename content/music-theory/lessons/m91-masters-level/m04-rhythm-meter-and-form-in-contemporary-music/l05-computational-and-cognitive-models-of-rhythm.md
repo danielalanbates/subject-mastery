@@ -30,6 +30,8 @@ Students should also model swing timing ratios computationally. Groove parameter
 
 Students should also fit Bayesian models to tapping datasets published. Replication strengthens cognitive claims robustly. Open data accelerates rhythm science.
 
+Students should also preregister tapping experiments design wise. Hypotheses before data prevent hindsight bias. Rigor improves cognitive musicology.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

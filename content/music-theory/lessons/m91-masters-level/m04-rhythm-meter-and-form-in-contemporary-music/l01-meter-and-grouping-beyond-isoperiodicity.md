@@ -30,6 +30,8 @@ Students should also notate additive meters with beaming explicit. Grouping nota
 
 Students should also study dance accompaniment in aksak traditions. Movement patterns generate grouping intuitions originally. Context enriches abstract meter models.
 
+Students should also teach additive meter through folk dance participation. Embodied tradition beats notation first learning. Culture precedes abstraction here.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

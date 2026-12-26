@@ -30,6 +30,8 @@ Students should also label displacement offsets in scores rehearsed. Markings gu
 
 Students should also diagram Krebs layers graphical notation wise. Visual taxonomies clarify conflict classifications instantly. Diagrams support rehearsal communication.
 
+Students should also test dissonance labels by conducting layers. Gestural clarity validates taxonomic claims. Performance verifies theory.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

@@ -30,7 +30,7 @@ Students should also revise paragraphs by function labels. Each paragraph should
 
 Writers should also end paragraphs with analytic payoffs. Summaries without analysis waste space. Every unit should advance theses.
 
-Students should also keep style sheets for recurring terms. Consistency signals editorial care visibly. Glossaries help long manuscripts cohere.
+Students should also keep style sheets for recurring terms. Consistency signals editorial care visibly. Glossaries help long manuscripts cohere well.
 
 ## Key ideas
 - Claims warrants evidence conclusions argument anatomy paragraph topic evidence analysis.

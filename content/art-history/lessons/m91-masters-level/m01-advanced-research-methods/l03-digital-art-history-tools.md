@@ -26,7 +26,7 @@ Students should also address sustainability of digital projects. Grant funded to
 
 Students should also negotiate image rights carefully for reuse. Museum licenses vary widely. Students should check rights statements per object. Legal literacy protects projects well.
 
-Students should also test tools on small corpora first. Pilots reveal data cleaning burdens early. Feasibility evidence guides scaling decisions.
+Students should also test tools on small corpora first. Pilots reveal data cleaning burdens early. Feasibility evidence guides scaling decisions well.
 
 ## Key ideas
 - IIIF canvases manifests viewers interoperable image APIs open access aggregation annotations.

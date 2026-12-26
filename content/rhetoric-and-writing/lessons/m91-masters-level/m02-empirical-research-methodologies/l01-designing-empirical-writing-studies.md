@@ -32,6 +32,8 @@ Students should also document recruitment exclusions transparently. Sampling dec
 
 Students should also archive instruments versions dated consents. Provenance supports replication attempts later. Records demonstrate ethical compliance.
 
+Students should also budget participant incentives IRB wise. Compensation affects recruitment equity significantly.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

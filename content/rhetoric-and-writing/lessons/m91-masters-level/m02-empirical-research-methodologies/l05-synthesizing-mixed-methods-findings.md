@@ -32,6 +32,8 @@ Students should also hold integration workshops team wise. Joint sensemaking sur
 
 Students should also narrate divergence explanations findings wise. Contradictions interpreted openly build trust. Transparency strengthens mixed conclusions.
 
+Students should also archive integration memos decision wise. Reasoning trails support peer scrutiny later.
+
 ## Key ideas
 - Convergent parallel explanatory sequential mixed designs Creswell integration points.
 - Joint displays tables visual mappings meta inferences convergence divergence analysis.

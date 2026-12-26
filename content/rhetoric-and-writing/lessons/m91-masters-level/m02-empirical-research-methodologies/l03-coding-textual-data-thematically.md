@@ -30,7 +30,9 @@ Students should also define theme criteria explicitly writing wise. Themes need 
 
 Students should also preserve codebook versions dated changes. Evolution trails support dependability audits. Documentation shows analytic rigor.
 
-Students should also write theme definitions memos analytic wise.Conceptual precision guides subsequent coding decisions. Memos clarify boundaries collectives.
+Students should also write theme definitions memos analytic wise. Conceptual precision guides subsequent coding decisions. Memos clarify boundaries collectives.
+
+Students should also test themes against raw datasets again. Return trips prevent drift interpretations.
 
 ## Key ideas
 - Coding units segments labels codes meanings excerpts textual data systematic generation.

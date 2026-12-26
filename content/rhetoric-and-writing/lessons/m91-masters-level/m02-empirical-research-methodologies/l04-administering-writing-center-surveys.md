@@ -32,6 +32,8 @@ Students should also analyze open ended survey comments thematically. Free text 
 
 Students should also publish survey instruments appendices reports. Transparency allows replication studies future. Instruments are research contributions.
 
+Students should also report margins error surveys wise. Uncertainty quantification informs decision confidence.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

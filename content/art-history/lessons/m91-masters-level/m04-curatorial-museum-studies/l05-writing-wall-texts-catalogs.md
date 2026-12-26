@@ -32,6 +32,8 @@ Students should also align label lengths by gallery zone. Dense rooms exhaust vi
 
 Students should also schedule label proofing before printing deadlines. Late changes become mounting crises quickly.
 
+Students should also collect visitor misconceptions systematically. Label revisions should answer real confusions.
+
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.
 - Concise evocative label prose reading levels sight distances visitor comprehension timings.

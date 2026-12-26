@@ -30,6 +30,8 @@ Students should also search dealer stock books systematically. Commercial archiv
 
 Students should also publish negative findings transparently. Dead ends prevent repeated claim research wastefully duplicated elsewhere indeed.
 
+Students should also consult conservation before loan commitments. Condition limits should govern touring decisions.
+
 ## Key ideas
 - Ownership chains object biographies transfers sales gaps red flags forced sales.
 - Nazi era looting ERR Washington Principles claims committees heirs negotiations.

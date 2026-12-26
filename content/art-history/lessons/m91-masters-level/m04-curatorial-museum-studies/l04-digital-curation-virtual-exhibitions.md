@@ -32,6 +32,8 @@ Students should also test virtual tours screen reader wise. Assistive navigation
 
 Students should also mirror content across devices tested. Responsive layouts survive varied screens much better.
 
+Students should also interview digital volunteers about breaks. User frustration points reveal interface failures.
+
 ## Key ideas
 - Google Arts Culture platforms gigapixel imaging IIIF viewers ultrahigh resolution galleries.
 - Virtual navigation tours hotspots stories pathways interactives annotations layers narratives.

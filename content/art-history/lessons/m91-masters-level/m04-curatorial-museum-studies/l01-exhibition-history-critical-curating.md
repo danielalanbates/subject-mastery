@@ -36,6 +36,8 @@ Students should also compare catalogues with installations directly. Books and r
 
 Students should also interview installers about hanging decisions. Craft knowledge supplements curatorial records very valuably.
 
+Students should also walk galleries repeatedly at varied hours. Visitor patterns reveal display friction clearly.
+
 ## Key ideas
 - Barr MoMA diagrams chronologies salon hangings white cube neutrality contexts displays.
 - Critical curating authorship interventions counter exhibitions rehangings reclamings sightlines.

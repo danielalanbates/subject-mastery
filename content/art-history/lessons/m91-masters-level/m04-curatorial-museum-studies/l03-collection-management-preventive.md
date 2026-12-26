@@ -30,6 +30,8 @@ Students should also quarantine incoming objects initially. New acquisitions bri
 
 Students should also log environment readings daily. Trends reveal building failures very early indeed today.
 
+Students should also chart collection strengths geographically. Lending patterns follow curatorial networks visibly.
+
 ## Key ideas
 - Registrar documentation accession deaccession loans inventories policies procedures governance.
 - Environments temperature humidity light pollutants storage enclosures housing standards.

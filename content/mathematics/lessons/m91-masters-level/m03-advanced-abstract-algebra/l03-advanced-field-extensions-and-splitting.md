@@ -17,7 +17,7 @@ Students should also study finite fields through multiplicative groups cyclic or
 Students should also examine algebraic closures existence universal algebraic elements fields embeddings uniqueness up to isomorphism theorems state. Students should prove algebraic closure maximal algebraic extensions embeddings extend uniquely isomorphisms countably most cases. Algebraic closure fields number theory absolute Galois groups profinite completions define. Absolute Galois theory research frontiers number fields students peek. Field theory culminates universal objects Galois theories profinite abstractions unify. Foundations prepare advanced arithmetic geometry studies eventually.
 
 Students should also compute tensor products fields compositum degrees linearly disjoint extensions criteria during field theory exercises. Tensor product fields components degrees extensions products relations structure reveal. Students should test linear disjointness adjoining roots compositum degree computations. Tensor field methods algebraic geometry generic fibers schemes anticipate. Field arithmetic tensor constructions bridge algebra geometry perspectives valuably.
- Valuably compositum degree computations tests disjoint linear extensions tensor field products reveal structures. indeed.
+ Valuably compositum degree computations tests disjoint linear extensions tensor field products reveal structures. indeed. indeed there.
 
 ## Key ideas
 - Tower multiplicativity minimal polynomial degrees finite extensions bases dimensions compute adjoining algebraic elements.

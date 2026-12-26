@@ -26,7 +26,7 @@ Students should also study censorship archives comparatively. Bans redirect circ
 
 Students should also digitize circulation evidence responsibly. Databases of inscriptions and sales enable mapping. Privacy and provenance need care. Digital book history multiplies insight greatly.
 
-Students should also study reprint and piracy editions. Cheap copies reached readers elite editions missed. Piracy is circulation evidence, not merely theft simply.
+Students should also study reprint and piracy editions. Cheap copies reached readers elite editions missed. Piracy is circulation evidence, not merely theft simply put.
 
 ## Key ideas
 - Darnton communications circuit author publisher printer shipper seller reader production cycles.

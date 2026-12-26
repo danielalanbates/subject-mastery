@@ -36,6 +36,8 @@ Students should also present DOE briefings in seminar rotation. Spoken surface d
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving trust judgment.
 
+Students should also grade aliasing awareness in peer campaign plans. Graded awareness prevents confounded effects in simulation studies.
+
 ## Key ideas
 - Design experiments factor spaces simulations efficiently planning response surfaces surrogate models fitting runs planned predictions responses.
 - Factorial designs two level main effects interactions estimating fractional matrices constructing manually aliasing risks teaching small cases.

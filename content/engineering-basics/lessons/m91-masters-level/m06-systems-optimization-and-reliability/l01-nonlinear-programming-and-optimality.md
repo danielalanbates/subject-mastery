@@ -36,6 +36,8 @@ Students should also present KKT briefings in seminar rotation. Spoken verificat
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving scaling judgment.
 
+Students should also grade scaling treatment in peer formulations. Graded treatment prevents solver convergence failures in production designs.
+
 ## Key ideas
 - Nonlinear programming conditions optimality Kuhn Tucker Karush characterizing constraints inequality equality under qualifications constraint theory.
 - Convex optimization foundations feasible convex sets global minima guaranteeing local conditions sufficient problems design sample testing convexity.

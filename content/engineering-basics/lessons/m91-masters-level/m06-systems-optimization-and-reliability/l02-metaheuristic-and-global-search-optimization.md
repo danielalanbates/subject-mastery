@@ -36,6 +36,8 @@ Students should also present benchmark briefings in seminar rotation. Spoken con
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
 
+Students should also grade seed reporting completeness in peer briefings. Graded completeness prevents single run claims in stochastic searches.
+
 ## Key ideas
 - Metaheuristic global search optimization rugged landscapes gradients without genetic annealing simulated swarm particle algorithms stochastic exploring.
 - Simulated annealing temperature acceptance minima local escaping probabilistically cooling schedules varying test function rugged annealing practice dynamics acceptance revealing.

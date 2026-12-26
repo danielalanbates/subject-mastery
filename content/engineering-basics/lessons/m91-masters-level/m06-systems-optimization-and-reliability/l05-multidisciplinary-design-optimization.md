@@ -36,6 +36,8 @@ Students should also present MDO briefings in seminar rotation. Spoken convergen
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving deployment judgment.
 
+Students should also grade coupling definition clarity in peer formulations. Graded clarity prevents coupled iteration chaos in framework designs.
+
 ## Key ideas
 - Multidisciplinary design optimization frameworks disciplines coupled coordinating system optima toward thermal controls structures aerodynamics trades variables shared through.
 - MDO formulations problem disciplinary analyses variables exchanging constraints coupling formally graph coupling diagramming sizing aircraft one pathways iteration revealing.

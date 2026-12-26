@@ -23,7 +23,7 @@ Business letters papyri students read trade orders accounts agents shipments ins
 Recommendation letters papyri students trace bearers introductions patrons clients trusts. Letters commendation carriers qualifications requests favors recipients obligations. Students should compare Paul Phoebe recommendation Romans sixteen documentary patterns. Epistolary conventions advanced level is patronage letter networks. Bearers carry trust. Letters introduce strangers.
 
 Consolation letters papyri deaths illnesses griefs philosophers letters conventions. Consolatory formulas fate gods endure deaths advice. Students should read consolation papyri next Seneca consolations literatures. Private letters advanced level is grief documentary rhetoric. Formulas console bereaved. Fates cited commonly.
- Documentary comparisons sharpen students Pauline formula adaptations usually asserted without papyri evidence. Formula tables built from papyri let students test Pauline adaptation claims quantitatively.
+ Documentary comparisons sharpen students Pauline formula adaptations usually asserted without papyri evidence. Formula tables built from papyri let students test Pauline adaptation claims quantitatively. Quantitative formula evidence gives Pauline adaptation arguments weight seminar rhetoric alone lacks.
 
 ## Key ideas
 - Private letter prescripts health wishes proems bodies closings subscriptions formulas structure documents.

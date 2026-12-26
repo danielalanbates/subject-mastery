@@ -23,7 +23,7 @@ Case syncretisms dative genitive mergers papyri students track prepositions repl
 Accents breathings papyri students note absence systems literate scribes later manuscripts add. Ancient documents scriptio continua word divisions accents absent mostly readers segment texts. Students should practice reading unaccented papyri word divisions ambiguities. Vulgar Greek advanced level is ancient reading technologies scripts. Continuous letters challenge. Accents arrive later codices.
 
 Abbreviations suspensions symbols papyri students expand nomina sacra Christian contractions numerals signs. Scribal abbreviations words letters suspensions strokes systematic. Students should expand formulaic abbreviations contexts dates. Phonetic spelling advanced level is scribal abbreviation systems. Contractions sacred names. Numerals symbolize amounts.
- Unaccented continuous script reading practice trains segmentation skills modern editions silently deprive students. Segmentation drills unaccented texts build reading stamina examinations with papyri images demand.
+ Unaccented continuous script reading practice trains segmentation skills modern editions silently deprive students. Segmentation drills unaccented texts build reading stamina examinations with papyri images demand. Image based examinations reward students who practiced segmentation before accents supplied.
 
 ## Key ideas
 - Itacisms vowel diphthong mergers papyri spellings spoken Koine sound changes document.

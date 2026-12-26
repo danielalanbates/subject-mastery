@@ -23,7 +23,7 @@ Byzantine Greek continuities koine students preview medieval Greek registers lea
 Coin legends Greek imperial cities students read magistrates emperors gods types values meanings. Civic coinages Greek legends Roman portraits types local identities. Students should correlate coin legends offices dates cities. Imperial context advanced level is numismatic Greek evidence. Coins speak cities. Legends name magistrates.
 
 Gymnasium ephebarchs Greek education cities Roman east students inscriptions youth corps oil trainings. Ephebic lists names fathers tribes years gymnasium careers. Students should read ephebic inscriptions civic education Greek. Koine imperial context advanced level is civic education Greek institutions. Youth train. Cities inscribe names.
- Coin legends ephebic lists give students mass Greek evidence beyond literary authors alone. Mass epigraphic numismatic evidence balances literary authors elite registers students overprivilege.
+ Coin legends ephebic lists give students mass Greek evidence beyond literary authors alone. Mass epigraphic numismatic evidence balances literary authors elite registers students overprivilege. Balanced corpora literary documentary readings produce imperial Greek pictures students can defend.
 
 ## Key ideas
 - Koine formation Attic based dialect convergence Alexander Hellenistic kingdoms trade armies cities spread.

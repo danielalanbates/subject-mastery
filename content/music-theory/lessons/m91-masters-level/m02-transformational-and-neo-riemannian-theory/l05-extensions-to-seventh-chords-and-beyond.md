@@ -28,6 +28,8 @@ Students should also improvise seventh chord tours at keyboard. Free exploration
 
 Students should also notate quartal voicings in jazz standards. Repertory practice grounds tetrachord theory. Standards provide extension laboratories.
 
+Students should also derive quartal operations from fourth stacks. Stack logic generates consistent transformations. Simple generators organize extensions.
+
 ## Key ideas
 - Seventh chord types dominant minor half diminished PLR tetrachordal Tonnetz extensions.
 - Quartal fourths stacks clusters seconds densities sonorities generalizations spaces.

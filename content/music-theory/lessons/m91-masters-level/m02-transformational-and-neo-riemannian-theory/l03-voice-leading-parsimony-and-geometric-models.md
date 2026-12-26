@@ -28,6 +28,8 @@ Students should also compute voice leading distances manually first. Hand calcul
 
 Students should also visualize orbifold folds with physical models. Tangible quotients clarify abstract embeddings. Geometry becomes manipulable learning.
 
+Students should also embed popular song chords geometrically. Current repertory tests parsimony models freshly. Geometry meets everyday hearing.
+
 ## Key ideas
 - Parsimonious voice leading minimal semitone motions total distances paths economies.
 - Tymoczko geometry pitch spaces orbifolds tessellations embeddings quotient configurations.

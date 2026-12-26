@@ -30,6 +30,8 @@ Students should also chart hexatonic tours for favorite passages. Mapping person
 
 Students should also compare rival PLR paths between same chords. Multiple routes reveal voice leading priorities distinctly. Choice justification is analysis proper.
 
+Students should also archive Tonnetz maps with tour annotations. Personal atlases support future analyses efficiently. Cartography is cumulative scholarship.
+
 ## Key ideas
 - Tonnetz triangular lattices thirds fifths pitch space triad positions neighborhoods.
 - P parallel L leadingtone R relative operations hexatonic cycles tours compounds.

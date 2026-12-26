@@ -28,6 +28,8 @@ Students should also read Hauptmann primary texts in translation. Philosophical 
 
 Students should also test dualist symmetry claims by singing. Undertone melodies feel speculative to most ears. Embodiment checks metaphysical systems.
 
+Students should also diagram Riemann function networks spatially. Tonics and dominants become navigable visually. Maps reveal variant relationships.
+
 ## Key ideas
 - Dualistic symmetry overtone undertone series major minor mirror constructions Hauptmann.
 - Riemann T D P functions tonics dominants parallels mediants variants networks.

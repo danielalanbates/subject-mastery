@@ -28,6 +28,8 @@ Students should also sing Tristan derived cells before graphing. Chromatic cells
 
 Students should also audiate mediant cycles before labeling. Internal hearing precedes diagrammatic analysis. Mental singing guides graph construction.
 
+Students should also trace Wagner leitmotif harmonies transformationally. Character themes move through mediant networks. Narrative and harmony intertwine analyses.
+
 ## Key ideas
 - Wagner Tristan chromatic cells Liszt mediant thirds cycles hexatonic regions poles.
 - PLR tours chromatic mediants Strauss Mahler passages transformational networks graphs.

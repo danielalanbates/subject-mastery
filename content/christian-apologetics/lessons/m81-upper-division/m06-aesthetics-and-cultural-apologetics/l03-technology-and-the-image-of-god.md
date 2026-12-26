@@ -24,6 +24,9 @@ Students should outline enhancement ethics cases longevity cognition prosthesis 
 Students should evaluate technology idolatries Ellul Heidegger cases autonomy enframing dominion sabbaths. Technique critiques tools ends humans servitudes theologies. Technology image advanced level is technology critique theologies cases. Systems dominate humans. Instruments serve ends chosen.
 
 
+Students should prepare technology ethics presentations AI enhancements technique cases seminar debates. Presentations imago criteria limits dominions sabbaths. Technology image advanced level is theology technology presentations seminars. Cases debated. Criteria argued.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

@@ -24,6 +24,9 @@ Students should outline biblical grand narrative seminars creation covenant king
 Students should evaluate narrative truth claims fictions histories testimonies transformations criteria stories. Story truth evaluations genres intentions sincerities evidences communities. Narrative apologetics advanced level is story truth evaluation methods. Fictions invent plots. Testimonies assert histories.
 
 
+Students should practice storytelling apologetics seminars testimonies grand narratives conversions transformations. Storytelling exercises lives plots God workings narratives. Narrative apologetics advanced level is storytelling practice seminars. Stories told personally. Hearers refigure identities.
+
+
 ## Key ideas
 - MacIntyre narrative unity lives quests goods traditions practices virtues intelligible action stories unify.
 - Ricoeur mimesis emplotment discordant concordance narrative identities selves temporality refigure configure.

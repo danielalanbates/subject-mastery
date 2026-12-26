@@ -24,6 +24,9 @@ Students should analyze art beauty judgments museums churches nature photographs
 Students should write beauty argument essays objective subjective transcendental cases wasted evidences. Essays aesthetic standards God evidences philosophies art theologies. Argument beauty advanced level is comparative beauty essays writing. Standards argued. Evidences weighed.
 
 
+Students should prepare beauty seminar presentations cases nature art music mathematics harmonies evidences. Presentations wasted beauties standards transcendental arguments audiences. Argument beauty advanced level is beauty presentation seminars practice. Cases delight audiences. Arguments persuade aesthetically.
+
+
 ## Key ideas
 - Objective beauty harmonies proportions radiance Aquinas claritas consonantia integritas forms properties real.
 - Wasted beauty unobserved flowers wilderness stars mind independent aesthetic values useless evidences argue.

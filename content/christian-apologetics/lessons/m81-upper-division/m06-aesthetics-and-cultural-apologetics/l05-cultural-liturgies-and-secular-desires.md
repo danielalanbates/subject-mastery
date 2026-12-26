@@ -22,6 +22,9 @@ Students should design counter liturgy practices sabbaths feasts worship sacrame
 Students should write Smith liturgical anthropology summaries mall stadium screen practices loves objects. Summaries cultural liturgies rituals desires formations church responses. Secular desires advanced level is Smith summary essays writing. Practices cataloged. Loves traced objects.
 
 
+Students should practice cultural liturgy audits families churches screens malls schedules communal examinations. Audits communal practices loves objects counter liturgies designs. Secular desires advanced level is communal liturgy audit practice. Families examine loves. Churches redesign practices.
+
+
 ## Key ideas
 - Smith cultural liturgies homo liturgicus practices loves kingdoms malls stadiums screens rival formations anthropology.
 - Secular liturgies consumer national therapeutic fame security comfort desires objects ultimate concerns aim.

@@ -28,6 +28,8 @@ Editors should also update digital pages as knowledge changes. Static web exhibi
 
 Teams should also measure who is not reached. Audience gaps reveal accessibility and language barriers. Outreach should target excluded groups deliberately.
 
+Students should also archive multimedia masters with transcripts. Future reuse depends on well documented files.
+
 ## Key ideas
 - Gold green diamond open access preprints repositories licenses Creative Commons BY publication routes.
 - Multimedia storytelling blogs podcasts videos maps timelines exhibitions workshops digital narratives.

@@ -17,7 +17,7 @@ Students should also study millenarian movements through prophetic biographies a
 Students should also examine agrarian rebellion memory through commemorative festivals and martyrologies sustaining movement identities generationally during memory studies. Rebel leaders transform into national heroes through retrospective canonizations selective. Students should compare commemorative versions against archival records biographically detailed. Memory politics recruit agrarian pasts for present territorial claims contentiously. Historians participate in memory contests whether acknowledging roles or not.
 
 Students should also study food riot crowd compositions through prosecution records revealing women's leadership roles prominently during gender history exercises. Market women enforcing customary prices deployed maternalist legitimacy claims strategically. Students should analyze crowd discipline sparing bakeries paying fair prices selectively. Moral economy crowds enacted normative judgments through patterned actions. Gendered subsistence defense leadership revises masculine rebellion imagery conventionally.
- Conventionally masculine rebellion imagery is revised by gendered subsistence leadership evidence. indeed in rebellion. indeed in practice. indeed there. indeed there too. indeed in practice there. indeed there.
+ Conventionally masculine rebellion imagery is revised by gendered subsistence leadership evidence. indeed in rebellion. indeed in practice. indeed there. indeed there too. indeed in practice there. indeed there. indeed too.
 
 ## Key ideas
 - Agrarian rebellions enforced moral economies against taxation and subsistence threats through ritually patterned collective action.

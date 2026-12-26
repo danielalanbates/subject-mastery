@@ -36,6 +36,8 @@ Students should also present epistemology briefings in seminar rotation. Spoken 
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving warrant judgment.
 
+Students should also grade warrant clarity in peer briefings. Graded clarity prevents confidence without justification here.
+
 ## Key ideas
 - Epistemology religious belief justification rational faith claims evidentialism Reformed epistemology Clifford ethics.
 - Clifford insufficient evidence wrong universally principle assessment ordinary practices plausibility empirical testing.

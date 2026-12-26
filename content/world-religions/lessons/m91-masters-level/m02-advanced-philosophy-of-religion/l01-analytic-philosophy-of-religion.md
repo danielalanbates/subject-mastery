@@ -36,6 +36,8 @@ Students should also present analytic briefings in seminar rotation. Spoken prem
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving analytic judgment.
 
+Students should also grade premise honesty in peer briefings. Graded honesty prevents hidden assumption theology here.
+
 ## Key ideas
 - Analytic philosophy religion linguistic analysis logic argument evaluation Swinburne Plantinga Craig positions.
 - Swinburne probabilistic Bayesian confirmation evidence accumulation priors diagramming commitments stated honestly.

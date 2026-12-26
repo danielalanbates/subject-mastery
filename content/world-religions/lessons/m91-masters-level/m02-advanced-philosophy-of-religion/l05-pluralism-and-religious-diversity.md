@@ -36,6 +36,8 @@ Students should also present pluralism briefings in seminar rotation. Spoken fit
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving model judgment.
 
+Students should also grade matrix fairness in peer briefings. Graded fairness prevents straw model pluralism here.
+
 ## Key ideas
 - Religious diversity sincere contradictions ultimate matters pluralism exclusivism inclusivism rival accounts models.
 - Hick Real ineffable exceeds conceptions personal nonpersonal culturally conditioned hypothesis summary restatement.

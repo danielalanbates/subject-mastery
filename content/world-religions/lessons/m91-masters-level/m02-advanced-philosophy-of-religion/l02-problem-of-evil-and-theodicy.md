@@ -36,6 +36,8 @@ Students should also present theodicy briefings in seminar rotation. Spoken past
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving pastoral judgment.
 
+Students should also grade pastoral adequacy in peer briefings. Graded adequacy prevents logical triumph without care here.
+
 ## Key ideas
 - Problem evil logical evidential versions good powerful God suffering permission tension formulation precise.
 - Mackie trilemma willing able alternatives Plantinga free will defense reply formalization dilemma.

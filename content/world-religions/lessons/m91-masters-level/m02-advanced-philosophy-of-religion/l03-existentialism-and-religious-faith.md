@@ -36,6 +36,8 @@ Students should also present existential briefings in seminar rotation. Spoken d
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving appropriation judgment.
 
+Students should also grade appropriation fidelity in peer briefings. Graded fidelity prevents slogan existentialism in sermons here.
+
 ## Key ideas
 - Existentialism freedom responsibility meaning absurdity Kierkegaard Jaspers Sartre traditions diverse shaping.
 - Kierkegaard absurd leap subjective truth pseudonym positions accurate summary attribution confusion prevention.

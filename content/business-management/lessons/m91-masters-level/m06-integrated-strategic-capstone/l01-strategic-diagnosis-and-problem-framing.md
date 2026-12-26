@@ -24,7 +24,7 @@ Students should also examine cross functional strategy formulation next lesson f
 
 Students should also separate diagnosis from solution advocacy. Teams attached to pet answers frame evidence selectively. Neutral diagnosis phases protect later choices.
 
-Facilitators should also record dissenting diagnoses. Minority views often contain early warnings. Decision logs should preserve them for later review.
+Facilitators should also record dissenting diagnoses. Minority views often contain early warnings. Decision logs should preserve them for later careful review.
 
 ## Key ideas
 - Internal resources capabilities external industries markets SWOT strengths weaknesses opportunities threats diagnosis.

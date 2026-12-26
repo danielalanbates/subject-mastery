@@ -30,6 +30,8 @@ Students should also separate signal variances from noise. Overreacting to rando
 
 Reviews should also celebrate early problem detection. Teams that surface risks early deserve protection.
 
+Students should also archive variance histories for trend analysis.
+
 ## Key ideas
 - KPI dashboards scorecards targets thresholds variances actuals budgets forecasts monitoring systems.
 - Variance investigations causes actions corrections escalations flexibilities controller analyses.

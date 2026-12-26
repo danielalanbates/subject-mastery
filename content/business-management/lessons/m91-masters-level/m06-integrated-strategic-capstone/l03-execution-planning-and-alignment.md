@@ -28,7 +28,7 @@ Owners should also publish dependency risks early. Hidden blockers surface too l
 
 Students should also visualize critical paths publicly. Shared calendars reduce dependency surprises significantly.
 
-Teams should also protect retrospective time after milestones. Lessons captured late are usually lost forever.
+Teams should also protect retrospective time after milestones. Lessons captured late are usually lost forever entirely.
 
 ## Key ideas
 - Roadmaps initiatives phases milestones deliverables dependencies owners RACI allocations budgets capacities.

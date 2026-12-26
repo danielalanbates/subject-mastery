@@ -40,6 +40,8 @@ Students should also grade metaphor discipline in peer briefings. Graded discipl
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving metaphor honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

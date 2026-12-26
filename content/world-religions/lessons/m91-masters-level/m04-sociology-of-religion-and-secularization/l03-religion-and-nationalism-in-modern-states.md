@@ -40,6 +40,8 @@ Students should also grade distance honesty in peer briefings. Graded honesty pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving distance honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Religion nationalism modern states sacralize territory history peoplehood legitimacy instrumentalize faith states church bargains.
 - Bellah civil religion American civic rituals national creeds sacralizing prophetic critique assessment devotion idolatry distinction.

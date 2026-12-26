@@ -40,6 +40,8 @@ Students should also grade comparison fairness in peer briefings. Graded fairnes
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving comparison honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Globalized fundamentalisms secular modernity reaction scripturalist movements traditions across media networks transnational transmission.
 - Marty Appleby project family resemblance criteria global movements comparative mapping summary criteria fair statement first.

@@ -40,6 +40,8 @@ Students should also grade indicator honesty in peer briefings. Graded honesty p
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving indicator honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Secularization theory modernization authority transfer secular institutions classical decline prediction modern transformation revision.
 - Comte Marx positivist stages opium class power religion fate mechanisms theorists distinguished fair summary.

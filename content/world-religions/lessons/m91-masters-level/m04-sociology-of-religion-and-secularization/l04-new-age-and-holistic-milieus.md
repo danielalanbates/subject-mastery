@@ -40,6 +40,8 @@ Students should also grade description fairness in peer briefings. Graded fairne
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fairness honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - New Age milieus healing astrology meditation eclectic spirituality institutions outside holistic health markets body mind spirit.
 - Workshop retreat online influencer networks nodes authority flows mapping post institutional religion shapes revelation.

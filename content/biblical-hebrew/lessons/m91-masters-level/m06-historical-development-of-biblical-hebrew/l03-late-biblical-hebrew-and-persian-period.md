@@ -48,6 +48,8 @@ Students should also grade every late claim by anchor independence. Graded claim
 
 Students should also keep error logs of misdated late features. Reviewed errors sharpen anchor weighting durably.
 
+Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

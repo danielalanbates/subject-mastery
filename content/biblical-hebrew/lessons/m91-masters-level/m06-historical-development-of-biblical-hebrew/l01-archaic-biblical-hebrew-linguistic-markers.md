@@ -48,6 +48,8 @@ Students should also grade every dating claim by cluster strength. Graded claims
 
 Students should also keep error logs of misclassified archaisms. Reviewed errors sharpen marker weighting durably.
 
+Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

@@ -48,6 +48,8 @@ Students should also grade every range claim by anchor firmness. Graded claims p
 
 Students should also keep error logs of overconfident date ranges. Reviewed errors sharpen probability calibration durably.
 
+Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

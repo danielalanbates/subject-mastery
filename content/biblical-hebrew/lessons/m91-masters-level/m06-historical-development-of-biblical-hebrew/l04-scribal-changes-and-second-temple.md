@@ -48,6 +48,8 @@ Students should also grade every motive claim by parallel support. Graded claims
 
 Students should also keep error logs of misjudged interventions. Reviewed errors sharpen motive judgment durably.
 
+Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

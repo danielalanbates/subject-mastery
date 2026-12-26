@@ -48,6 +48,8 @@ Students should also grade every deviation claim by baseline distance. Graded cl
 
 Students should also keep error logs of misread verb forms. Reviewed errors sharpen paradigm control durably.
 
+Students should also archive error logs with dated entries. Dated logs let peers audit improving judgment.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

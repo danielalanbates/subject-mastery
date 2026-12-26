@@ -16,6 +16,9 @@ Students should reduce a nested three-loop diagram by hand in a structured exerc
 Students should analyze sensitivity functions for a feedback loop with controller and plant blocks. The sensitivity S divides parameter disturbances by one plus loop gain. Where loop gain is large, sensitivity shrinks and tracking improves. Where loop gain is small, disturbances pass through almost unchanged. Students should sketch sensitivity against frequency and mark the waterbed effect. Raising bandwidth in one band necessarily raises sensitivity peaks elsewhere.
 
 
+Students should conclude by diagramming a two-axis positioning system with nested position and velocity loops. Inner velocity feedback dampens the outer position loop in a cascade structure. Students should reduce the whole diagram to one closed-loop transfer function. They should then identify where sensor noise enters and how filtering affects it. Cascade diagrams like this appear in machine tools and robotics everywhere. Fluency with them is a core employment skill.
+
+
 ## Key ideas
 - Series cascade products parallel summing feedback closed loop denominators block algebra rules reductions govern.
 - Summing junctions pickoff points takeoffs moving blocks commutation rules carefully reductions preserve transfers inputs.

@@ -16,6 +16,9 @@ Students should compute rise time, peak time, and percent overshoot for a standa
 Students should apply the Routh array to a cubic characteristic polynomial with a symbolic gain parameter. They should find the gain range for stability and the oscillation frequency at the boundary. Auxiliary polynomials at marginal gain give the sustained oscillation frequency directly. Students should verify that frequency by factoring poles at the critical gain. This exercise connects algebraic criteria to observable hunting in servos. It also prepares PID stability-limit experiments.
 
 
+Students should conclude by sketching root loci for a servo with rate feedback added. They should show how derivative feedback pulls branches leftward and improves damping. Students should mark the gain where the locus crosses the imaginary axis. That crossing predicts the oscillation frequency observed in laboratory hunting. Connecting locus geometry to measured ringing completes the stability story. Seminars should dwell on that connection.
+
+
 ## Key ideas
 - Second order underdamped critically overdamped step rise peak settling overshoot metrics zeta omega formulas govern.
 - Natural frequency damping ratio pole locations s planes dominance residues time responses shapes determine.

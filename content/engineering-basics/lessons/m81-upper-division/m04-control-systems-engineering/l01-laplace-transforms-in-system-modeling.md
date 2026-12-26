@@ -16,6 +16,9 @@ Students should model a series RL circuit and a mass-spring-damper side by side 
 Students should derive transfer functions from differential equations with nonzero initial conditions carefully. The standard transfer function assumes zero initial conditions, so nonzero states enter as additional forcing terms. Students should separate zero-state response from zero-input response in their derivations. That separation matters in servo start-up problems and in disturbance rejection calculations. Examiners penalize students who silently drop initial-condition terms. Explicit bookkeeping prevents that common loss of marks.
 
 
+Students should conclude by modeling one electromechanical servo completely from physical equations to simulated step response. They derive motor electrical and mechanical equations, combine them into a transfer function, and invert for the step response. Comparing simulated and measured responses exposes unmodeled friction and amplifier saturation. Students should write that comparison as a short laboratory report. Transfer-function modeling earns its keep only when tied to measurement.
+
+
 ## Key ideas
 - Laplace pairs derivatives s multiplications initials impulses steps exponentials sinusoids transforms tables convert.
 - Transfer functions output input ratios zero initials differential polynomials poles zeros relative degrees define systems.

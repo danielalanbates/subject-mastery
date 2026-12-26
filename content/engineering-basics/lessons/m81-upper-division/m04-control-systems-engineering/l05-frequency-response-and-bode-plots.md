@@ -16,6 +16,9 @@ Students should construct Bode plots for a third-order servo transfer function b
 Students should interpret phase margin physically in seminar discussion. A phase margin of thirty degrees roughly corresponds to a well-damped closed loop with modest overshoot. Margins below twenty degrees ring noticeably after steps. Margins above sixty degrees feel sluggish even when stable. Students should connect those impressions to sensitivity peaks on Bode plots. That connection turns margin numbers into design intuition.
 
 
+Students should conclude by designing a lead compensator from Bode specifications in a worked exercise. They choose phase boost at crossover to reach the required phase margin. They then size the lead network time constants to place that boost correctly. Students should check the resulting gain margin and high-frequency noise amplification. Lead design trades noise against phase recovery explicitly. That tradeoff is the practical heart of frequency-domain design.
+
+
 ## Key ideas
 - Bode magnitude decibels log frequencies asymptotes break slopes poles zeros corners phase curves plot.
 - Pole zero factors first double orders slope changes twenty decibel decades phase contributions accumulate.

@@ -16,6 +16,9 @@ Students should tune a simulated temperature loop by the Ziegler-Nichols reactio
 Students should implement anti-windup protection in a simulated level-control loop during laboratory work. They drive the valve to saturation with a large setpoint change and watch integral accumulation. Without anti-windup the loop overshoots badly after saturation ends. Back-calculation and clamping schemes both prevent that pathology. Students should tune the tracking time constant and justify its value. Anti-windup competence separates industrial controllers from textbook toys.
 
 
+Students should conclude by writing tuning recommendations for three plant loops with different dead times and noise levels. Temperature loops tolerate slow integral action, while flow loops need fast response with derivative filtering. Level loops often prefer proportional-only control because integrating processes wind up easily. Students should justify each recommendation from process dynamics, not habit. Industrial tuning judgment follows from process identification, not from rule memorization alone.
+
+
 ## Key ideas
 - Proportional gains bands offsets steady errors disturbances loop gains stabilities only controllers limit.
 - Integral action times reset offsets eliminate accumulations errors windups saturations actuators anti windup require.

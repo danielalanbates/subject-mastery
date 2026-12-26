@@ -40,6 +40,8 @@ Students should also grade model fit in peer presentations. Graded fit prevents 
 
 Students should also archive graded models with dated revisions. Versioned grades show improving fit honesty.
 
+Students should also share graded models in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

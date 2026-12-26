@@ -40,6 +40,8 @@ Students should also grade map completeness in peer presentations. Graded comple
 
 Students should also archive graded maps with dated revisions. Versioned grades show improving map honesty.
 
+Students should also share graded maps in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Second Temple messianic diversity Davidic priestly prophetic heavenly expectations mapping consensus absence.
 - Psalms Solomon righteous king political purge Jerusalem features hope royal characterization summary.

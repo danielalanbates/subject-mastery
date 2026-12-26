@@ -40,6 +40,8 @@ Students should also grade framework fit in peer presentations. Graded fit preve
 
 Students should also archive graded fits with dated revisions. Versioned grades show improving framework honesty.
 
+Students should also share graded fits in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

@@ -40,6 +40,8 @@ Students should also grade criterion reliability in peer verdicts. Graded reliab
 
 Students should also archive graded verdicts with dated revisions. Versioned grades show improving method honesty.
 
+Students should also share graded verdicts in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Dissimilarity criterion Judaism church double difference authenticity kernel form criticism origins logic.
 - Bultmann school community transmission reconstruction step reasoning fair presentation before demolition.

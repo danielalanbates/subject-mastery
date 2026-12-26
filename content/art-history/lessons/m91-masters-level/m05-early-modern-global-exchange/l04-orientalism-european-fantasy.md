@@ -34,6 +34,8 @@ Students should also trace harem imagery into advertising presently. Commercial 
 
 Students should also review museum shop merchandise critically. Souvenirs recycle fantasies commercially daily.
 
+Students should also annotate fantasy motifs with source citations. Tracing tropes exposes transmission routes clearly.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

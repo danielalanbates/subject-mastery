@@ -34,6 +34,8 @@ Students should also train GIS skills on port datasets small. Mapping competence
 
 Students should also publish wreck surveys open access fully. Shared data prevents private salvage monopolies.
 
+Students should also coordinate wreck mapping with conservators early. Recovery without treatment destroys finds quickly.
+
 ## Key ideas
 - Jingdezhen blue white porcelain export routes Indian cotton chintz calico textiles.
 - Spices nutmeg cloves pepper monopolies islands shipwreck cargoes manifests inventories.

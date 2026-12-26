@@ -16,6 +16,9 @@ Students should build a decision tree for a wildcat drilling prospect in a semin
 Students should elicit a risk-aversion utility function from a decision maker in a role-play exercise. They offer paired gambles over money outcomes and locate certainty equivalents. Fitting an exponential utility through those equivalents yields a risk-tolerance parameter. Students should then recompute a project choice under expected utility rather than expected money. Risk-averse firms rationally reject some positive-EMV gambles. That rejection is consistent, not cowardly, under utility theory.
 
 
+Students should conclude by computing expected value of sample information for a market-test decision. They compare EMV with and without test results before funding field research. If EVSI is below test cost, the rational recommendation is to decide now. Students should state prior probabilities and likelihoods behind the calculation. Information is valuable only when it can change an action. That principle should headline every decision-analysis report.
+
+
 ## Key ideas
 - Decision trees alternatives chance nodes branches foldbacks expected values policies optimal sequential decisions compute.
 - EMV maximax maximin Laplace Hurwicz regret criteria states probabilities ignorance risk postures compare matrices.

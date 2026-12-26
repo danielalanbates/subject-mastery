@@ -16,6 +16,9 @@ Students should rank three mutually exclusive machine alternatives by present wo
 Students should construct an incremental cash-flow diagram for two mutually exclusive alternatives. They order alternatives by first cost and test each increment at the minimum attractive rate. Increments failing the hurdle are eliminated regardless of standalone IRRs. This procedure prevents the classic error of choosing the highest IRR among unequal scales. Students should document each elimination step in the report. Incremental discipline is the professional answer to ranking conflicts.
 
 
+Students should conclude by recommending a capital rationing selection under a fixed budget. They rank independent projects by profitability index and test budget feasibility. If indivisibilities prevent perfect packing, they enumerate feasible combinations instead. Students should report forgone present worth from rationing explicitly. Capital rationing is a political constraint, not a value criterion. Naming its cost helps executives negotiate budgets honestly.
+
+
 ## Key ideas
 - Net present worth discounted cash flows minimum attractive rates wealth creation criterion project value measures.
 - Internal rate return zero present worth roots multiple modified reinvestment assumptions ranking conflicts scales.

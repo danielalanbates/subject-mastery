@@ -16,6 +16,9 @@ Students should formulate a production LP for a two-product factory and solve it
 Students should solve a transportation LP with a northwest-corner start and stepping-stone improvements. They allocate shipments from plants to warehouses respecting supplies and demands. Unused routes then receive evaluation indices for improvement potential. Students should verify optimality by checking all nonbasic routes. This classical problem appears in logistics and energy planning today. Tableaus remain instructive even though solvers now do the arithmetic.
 
 
+Students should conclude by interpreting shadow prices from a solver report in plain business language. Each shadow price states marginal profit from one more unit of a scarce resource. Nonbinding constraints correctly show zero shadow prices. Students should also report allowable ranges within which the current basis remains optimal. Decisions outside those ranges require re-optimization. Post-optimal analysis is where LP pays its consulting fees.
+
+
 ## Key ideas
 - LP variables objectives linear constraints feasible polytopes vertices optima corners linear functions attain.
 - Standard forms slacks surplus artificials big M phases simplex tableaus initial basics feasible construct.

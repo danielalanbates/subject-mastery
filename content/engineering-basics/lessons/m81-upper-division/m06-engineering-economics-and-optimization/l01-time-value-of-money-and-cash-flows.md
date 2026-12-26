@@ -16,6 +16,9 @@ Students should amortize a home mortgage loan by hand for the first few payments
 Students should distinguish nominal rates, effective rates, and inflation-adjusted real rates in loan and project contexts. A nominal annual rate compounded monthly yields a higher effective annual rate. The real rate then removes purchasing-power erosion from inflation. Students should convert a quoted mortgage rate to effective and real terms in an exercise. Confusing nominal with effective rates understates borrowing costs systematically. Lenders quote nominal rates partly because the confusion is profitable.
 
 
+Students should conclude by building a complete cash-flow diagram for a financed equipment purchase. The diagram should show down payment, loan proceeds, periodic payments, taxes, maintenance, and salvage. Equivalence factors then convert the diagram to present worth at the buyer's rate. Students should state whether payments occur at period beginnings or ends. That single convention shift changes values measurably. Diagrams force such choices into the open before arithmetic begins.
+
+
 ## Key ideas
 - Single payment compound present worth factors geometric limits interest periods future sums equivalence derive.
 - Uniform series annuities ordinary due deferred perpetuities payments timings factors values presentations compute.

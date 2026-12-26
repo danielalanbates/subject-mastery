@@ -16,6 +16,9 @@ Students should estimate a small process plant cost by the six-tenths rule from 
 Students should compute life-cycle present worth for two HVAC systems with different first costs and energy use. The cheaper unit typically loses once discounted energy and maintenance streams are included. Students should escalate energy prices and test sensitivity to discount rate and operating hours. A tornado diagram should show which assumptions dominate the decision. Life-cycle analysis earns its reputation in exactly such reversals. Purchase price is a down payment on ownership cost.
 
 
+Students should conclude by drafting an estimate basis memorandum for a homework facility project. The memorandum lists scope inclusions, exclusions, quantity sources, unit-price bases, and escalation assumptions. It also states the estimate class and contingency percentage with justification. Reviewers can then audit the number without hunting the author's memory. Basis memoranda are professional instruments, not homework decoration. They will recur in every estimating role students later hold.
+
+
 ## Key ideas
 - Estimate classes order magnitude to definitive accuracy ranges definition maturities contingencies bases report ranges.
 - Parametric models capacity cost ratios analogous projects scaling exponents databases regressions adjustments estimates use.

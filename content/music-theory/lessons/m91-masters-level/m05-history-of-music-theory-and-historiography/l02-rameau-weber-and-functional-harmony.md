@@ -34,6 +34,8 @@ Students should also notate fundamental basses for student harmonies. Rameau ana
 
 Students should also compare Weber functions across translations. Terminology drift alters meanings subtly. Philology guards interpretation.
 
+Students should also sing functional progressions before labeling. Tendency hearing precedes symbol assignment.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

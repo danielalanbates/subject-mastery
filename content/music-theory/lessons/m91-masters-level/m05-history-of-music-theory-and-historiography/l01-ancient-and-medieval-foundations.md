@@ -34,6 +34,8 @@ Students should also preserve chant manuscripts digitized accessibly. Imaging su
 
 Students should also teach staff notation through Guido history. Invention narratives motivate notation learning. History humanizes symbols.
 
+Students should also debate Pythagorean legend evidence seminar wise. Source skepticism practices historical thinking utilitarianly.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

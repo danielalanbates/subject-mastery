@@ -34,6 +34,8 @@ Students should also evaluate conference programs representation wise. Speaker r
 
 Students should also write public essays on concert programs. Program notes are public musicology gateways. Writing serves audiences directly.
 
+Students should also curate concert talks community partner wise. Public formats need local collaboration genuinely.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

@@ -19,6 +19,9 @@ Students should also examine secular engagement through common grace theologies 
 Students should also study secular spirituality dialogues through mindfulness and wellness cultures churches encounter seekers within during cultural theology study. "Spiritual but not religious" identities create engagement openings institutional distrusts present paradoxically. Students should analyze contemplative practices' migration secular contexts theological negotiations involved. Missional listening discovers spiritual longings secular vocabularies express searchingly. Engagement begins recognizing God's prior presence cultures theologies affirm.
  Theologies affirm God's prior presence in cultures when engagement recognizes spiritual longings expressed. indeed. indeed in practice.
 
+Students should also examine secular universities as mission contexts through campus ministries navigating pluralism and free speech norms during higher education study. Campus chaplaincies mediate interfaith coexistence educational missions institutionally. Students should analyze university partnerships' missional opportunities constraints distinctively. Higher education remains formative secular culture institution churches engage necessarily. Campus theologies prepare graduates public vocations faithfully identified.
+
+
 ## Key ideas
 - Missio Dei grounding positions churches participating God's mission amid secular contexts rather than conducting attractional programs.
 - Post-Christendom analyses accept pluralism permanently reframing evangelism persuasion forms secular publics require respectfully.

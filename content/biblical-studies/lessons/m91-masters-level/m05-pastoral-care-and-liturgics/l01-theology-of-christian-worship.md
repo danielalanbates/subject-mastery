@@ -19,6 +19,9 @@ Students should also examine lament liturgies through funeral rites and grief co
 Students should also study embodied worship protests through kneel-ins and liturgical disruptions during civil rights history study. Worship spaces became contested civil rights arenas where segregation theologies were challenged bodily. Students should analyze sanctuary protests' theological dramaturgies meanings communicated. Liturgical protest traditions reveal worship's public contestability inherent always. Embodied dissent methods extend worship theology into political ethics valuably.
  Valuably political ethics is extended into worship theology by embodied dissent methods. indeed in worship. indeed there.
 
+Students should also study processional worship through pilgrimage routes and feast-day movements embodying theology itinerantly during sacred geography study. Corpus Christi processions and Passion plays spatialize doctrines through communal movement rituals. Students should map processional routes' urban meanings protest and devotion combinedly. Moving worship forms theologies bodies enact territorially claim-making. Processional liturgics extend static sanctuary analyses valuably.
+
+
 ## Key ideas
 - Lex orandi formation shapes belief through liturgical enactment embodied communally across traditions variably.
 - Anaphora structures encode anamnesis-epiclesis theologies through memorial and invocation grammars liturgically.

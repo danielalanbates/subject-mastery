@@ -21,6 +21,9 @@ Students should write AI personhood evaluations arguments consciousness relation
 Students should outline enhancement ethics cases longevity cognition prosthesis species futures liberties limits. Enhancement scenarios tests imago creature boundaries theologies. Technology image advanced level is enhancement case ethics practice. Cases extend persons. Limits bound creatures.
 
 
+Students should evaluate technology idolatries Ellul Heidegger cases autonomy enframing dominion sabbaths. Technique critiques tools ends humans servitudes theologies. Technology image advanced level is technology critique theologies cases. Systems dominate humans. Instruments serve ends chosen.
+
+
 ## Key ideas
 - AI machine intelligence consciousness personhood rights simulacra agency criteria imago marks tests raise.
 - Turing Chinese room intentionality understanding simulation distinctions machine minds philosophers debate persons.

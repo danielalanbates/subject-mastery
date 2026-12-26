@@ -19,6 +19,9 @@ Students should write manipulation analyses speeches advertising preaching polit
 Students should audit evangelistic appeals speeches sermons fears promises evidences pressures freedoms honestly. Evangelistic audits altar calls hell sermons invitations integrity. Persuasion ethics advanced level is evangelistic rhetoric audits practice. Appeals sincerely made. Pressures examined honestly.
 
 
+Students should write rhetoric ethics guidelines preaching advertising evangelism speeches manipulation lines. Guidelines honest persuasion ethos pathos logos integrity norms. Ethics persuasion advanced level is rhetorical guideline writing practice. Guidelines bind speakers. Cases test lines.
+
+
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.
 - Manipulation bypass rational agencies covert deceptions vulnerabilities exploits freedoms persuasion boundaries cross.

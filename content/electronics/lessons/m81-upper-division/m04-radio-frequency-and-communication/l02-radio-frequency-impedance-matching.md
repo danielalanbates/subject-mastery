@@ -20,7 +20,7 @@ Students should also study broadband matching limits imposed by Bode-Fano criter
 
 
 Students should also match a transistor amplifier input using noise parameters from the datasheet. They locate the optimum noise impedance on the chart and transform toward it. Gain and stability circles then check whether the chosen match remains permissible. Students should iterate between noise, gain, and stability constraints explicitly. Single-criterion matching is a student shortcut professionals cannot afford. Multi-constraint matching is the RF design norm.
-
+ Multi-constraint matching remains the professional norm for RF front-end design work.
 
 ## Key ideas
 - Conjugate matches source load impedances complex maximum power transfers available powers sources deliver.

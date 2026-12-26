@@ -36,6 +36,10 @@ Students should also study restitution formulas in theft laws. Multiple repaymen
 
 Students should also parse asylum provisions clause by clause. Refuge syntax balances vengeance against sanctuary procedurally.
 
+Students should also compare legal syntax with oath syntax in treaties. Covenant curses reuse conditional architecture for sanctions.
+
+Students should also parse slave release provisions for temporal clauses. Release calendars encode manumission theology grammatically.
+
 ## Key ideas
 - Legal casuistic syntax ki protasis apodosis rulings conditional case architecture biblical law.
 - Weqatal apodosis versus wayyiqtol narrative function verb form distinction careful parsing.

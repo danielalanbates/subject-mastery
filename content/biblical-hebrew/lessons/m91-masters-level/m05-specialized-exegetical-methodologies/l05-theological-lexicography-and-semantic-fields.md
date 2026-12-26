@@ -36,6 +36,10 @@ Students should also map purity and impurity field oppositions. Clean and unclea
 
 Students should also study sonship language within covenant fields. Father son metaphors carry derivation semantics theologically.
 
+Students should also map election vocabulary fields in Deuteronomy. Choose language clusters covenant privilege theologically.
+
+Students should also study remnant terminology across judgment fields. Survivor words carry hope semantics amid doom oracles.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

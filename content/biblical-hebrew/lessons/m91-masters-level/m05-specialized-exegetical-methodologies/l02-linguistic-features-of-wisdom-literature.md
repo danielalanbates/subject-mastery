@@ -36,6 +36,10 @@ Students should also examine antithesis pairs in proverb couplets. Paired opposi
 
 Students should also study beatitude forms in wisdom sayings. Happy is formulas pronounce flourishing verdicts.
 
+Students should also study watchword repetitions in Proverbs collections. Repeated terms stitch anthologies into taught sequences.
+
+Students should also examine personified Wisdom speeches syntactically. Lady Wisdom claims speaking authority poetically.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

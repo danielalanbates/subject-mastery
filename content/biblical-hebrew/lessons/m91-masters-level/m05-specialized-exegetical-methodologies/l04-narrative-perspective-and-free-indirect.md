@@ -36,6 +36,10 @@ Students should also track ironic perspective gaps in Joseph narratives. Readers
 
 Students should also analyze dream reports as perspective instruments. Dreams grant characters knowledge readers share selectively.
 
+Students should also analyze perspective in Deuteronomy sermons. Moses as narrator focalizes law instruction directly.
+
+Students should also trace sympathy shifts across a whole novelistic narrative. Long arcs of focalization govern reader allegiance.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

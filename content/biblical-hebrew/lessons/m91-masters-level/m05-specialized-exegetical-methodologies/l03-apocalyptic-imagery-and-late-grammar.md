@@ -36,6 +36,10 @@ Students should also catalogue resurrection language in late texts. Rising image
 
 Students should also study courtroom imagery in heavenly scenes. Thrones and books frame final judgment visions.
 
+Students should also study beast imagery against imperial propaganda. Counter imperial symbols answer empire visually.
+
+Students should also catalogue throne scene formulas in visions. Heavenly court settings authorize revelations claimed.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

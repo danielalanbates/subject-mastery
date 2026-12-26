@@ -13,6 +13,9 @@ For practice compute Miller input capacitances compensation poles splitting nond
 Students should compute Miller input capacitance for a common-emitter stage with voltage gain of one hundred in a worked example. A two picofarad collector-base capacitance appears as roughly two hundred picofarads at the input. Students should then estimate the resulting input pole with source resistance. The exercise shows why emitter stages dominate bandwidth budgets in discrete amplifiers. Adding a cascode transistor shields the collector node and collapses that Miller multiplication. Students should repeat the pole estimate for the cascode.
 
 
+Students should conclude by estimating slew rate limits from compensation capacitance in a design exercise. The compensation capacitor must charge and discharge through the first-stage transconductance current. Maximum output slope equals tail current divided by compensation capacitance. Students should compute that limit and compare it with full-power bandwidth requirements. Internal compensation thus trades speed for stability knowingly. Datasheet slew specifications stop looking arbitrary after this calculation.
+
+
 ## Key ideas
 - Miller effect bridging capacitances input output inverting gains apparent input capacitance multiplied one plus gain.
 - Miller theorem decomposition floating impedances grounded sources gains currents voltages equivalent transformations apply circuits.

@@ -13,6 +13,9 @@ For practice draw Nyquist plots count encirclements open poles closed stabilitie
 Students should draw Nyquist plots for a third-order servo loop at three gain settings in a laboratory exercise. At low gain the plot avoids encircling minus one and the closed loop is stable. Raising gain eventually encircles the critical point once and oscillation begins. Students should record the gain at encirclement onset and compare it with Bode gain margin predictions. Agreement between graphical criteria builds trust in both methods. Disagreement usually traces to a sign error in the loop transmission.
 
 
+Students should conclude by applying Nyquist analysis to a conditionally stable loop from the literature. Multiple magnitude crossings make Bode margins ambiguous while encirclements remain unambiguous. Students should identify gain intervals where encirclement count changes. That exercise explains why experienced designers distrust margin readings alone. Nyquist's criterion remains the court of final appeal for linear stability. Bode shortcuts serve intuition, never jurisdiction.
+
+
 ## Key ideas
 - Argument principle contour mappings logarithmic zeros poles winding numbers images curves enclosed count theorem.
 - Nyquist plots frequency responses imaginary axis contours critical point minus one encirclements map.

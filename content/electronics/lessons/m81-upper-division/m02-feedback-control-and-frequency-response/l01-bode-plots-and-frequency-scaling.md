@@ -13,6 +13,9 @@ For practice construct Bode asymptotes phases scaling prototypes gain bandwidth 
 Students should sketch Bode plots for a standard op-amp open-loop response by hand in class. The low-frequency gain sits near one hundred decibels before a single dominant pole rolls it off. They should mark unity-gain frequency and the minus twenty decibel per decade slope. Extending that slope to zero decibels estimates gain-bandwidth product directly. Comparing the sketch with a datasheet plot teaches students what compensation inside the chip accomplished. Hand sketches remain the fastest sanity check on vendor curves.
 
 
+Students should conclude by scaling a normalized low-pass prototype to a kilohertz audio filter specification. They divide prototype frequencies by the desired corner and scale impedances to kilohms. Capacitor values then follow from time-constant preservation at the new scale. Students should verify cutoff and attenuation against the prototype response shape. Scaling errors in powers of ten are the classic student blunder here. A units check sentence in every solution prevents that blunder.
+
+
 ## Key ideas
 - Bode magnitude decibel asymptotes break frequencies pole zero slopes twenty decibels decade orders change.
 - Phase contributions transitions poles zeros degrees decades corrections resonant damping peaks exact curves deviate.

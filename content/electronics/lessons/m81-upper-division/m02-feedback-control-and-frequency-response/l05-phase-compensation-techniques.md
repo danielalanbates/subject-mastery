@@ -13,6 +13,9 @@ For practice design lead lag compensators Bode root locus placements margins ste
 Students should design a lead compensator for a motor position servo from explicit Bode specifications. Specifications might demand forty-five degrees phase margin and a crossover near twenty radians per second. Students compute required phase boost, choose the alpha ratio, and place zero and pole geometrically around crossover. They then check high-frequency noise gain and actuator effort. A simulation step response verifies overshoot and settling. This single design integrates Bode reading, compensator algebra, and validation habits.
 
 
+Students should conclude by comparing lead, lag, and PID compensation for the same servo plant. Lead action buys phase and bandwidth at noise cost. Lag action buys steady-state accuracy at phase-margin cost. PID combines both with integral memory and derivative filtering. Students should recommend one structure from the written specifications rather than habit. Examiners probe that recommendation logic specifically. Structure selection is design judgment, not algebra.
+
+
 ## Key ideas
 - Lead compensators phase boosts crossovers zero pole pairs alpha ratios geometric centers derivative noise filtered.
 - Lag compensators poles near origins steady errors constants accuracies bandwidth sacrifices phase erosions minimal place.

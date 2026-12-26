@@ -34,6 +34,8 @@ Students should also shadow settings before formal observations. Familiarity red
 
 Students should also write case chronologies narrative wise. Timelines clarify bounded system developments.
 
+Students should also debrief participants after observations ends. Closing conversations honor contributions participants.
+
 ## Key ideas
 - Bounded case systems Stake intrinsic instrumental Yin multiple Merriam particularistic.
 - Interviews voices perspectives observations settings artifacts practices interactions behaviors.

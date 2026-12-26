@@ -34,6 +34,8 @@ Students should also archive instruments versions dated consents. Provenance sup
 
 Students should also budget participant incentives IRB wise. Compensation affects recruitment equity significantly.
 
+Students should also randomize item orders surveys wise. Order effects bias responses systematically otherwise.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

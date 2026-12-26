@@ -34,6 +34,8 @@ Students should also publish survey instruments appendices reports. Transparency
 
 Students should also report margins error surveys wise. Uncertainty quantification informs decision confidence.
 
+Students should also segment reports tutor visitor wise. Distinct audiences need tailored findings summaries.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

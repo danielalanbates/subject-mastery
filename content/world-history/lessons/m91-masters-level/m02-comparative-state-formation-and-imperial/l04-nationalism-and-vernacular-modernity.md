@@ -17,7 +17,7 @@ Students should also study invented traditions through ceremony design archives 
 Students should also examine vernacular modernities in popular culture through cinema, music, and football fan publics comparatively during cultural history study. Regional film industries articulate modern aspirations through melodrama, song, and star systems locally rooted. Students should analyze reception evidence beyond production intentions when claiming modernity effects. Vernacular publics negotiate global formats through local idioms creatively. Cultural globalization models require vernacular mediation emphasis increasingly.
 
 Students should also study failed nationalisms and regional movements resisting central standardization during comparative study. Quebec, Catalonia, and Kurdish language movements expose nation-state congruence assumptions incomplete. Students should analyze minority vernacular publishing as counterpublic nationalism infrastructurally. Stateless nationalisms replicate forms while contesting territorial sovereignty claims simultaneously. Vernacular modernity operates multiscalarly against centralizing projects.
-
+ Against centralizing projects multiscalarly operates vernacular modernity through counterpublic infrastructures.
 
 ## Key ideas
 - Print capitalism, schooling, and state projects conjuncturally produce national consciousness against monocausal theories singly.

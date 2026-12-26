@@ -28,6 +28,8 @@ Students should also outline Chrysostom homilies pericopes sequential verse stru
 
 Students should also track second person congregational applications homilies applications. Preachers bridge texts hearers pastorally because application is the sermon telos.
 
+Students should also situate homilies liturgical calendars feasts lectionary readings church year occasions govern sermon themes selections.
+
 ## Key ideas
 - Chrysostom John homilies Gregory Nazianzen orations Basil Caesarea Nyssa catechetical sermons Greek.
 - Expository verse by verse homily commentary forms late antique preaching sequential exposition.

@@ -20,6 +20,9 @@ Students should also examine network controllability theory identifying driver n
 Students should also apply network alignment comparing interactomes across species during evolutionary systems exercises. Conserved modules reveal functional cores amid species-specific wiring variations. Alignment algorithms balance topological similarity against sequence homology evidence. Students should interpret conserved hubs as candidate essential functions cautiously. Alignment errors propagate into function transfer predictions measurably.
  Function transfer predictions inherit alignment errors measurably across species comparisons. Alignment errors propagate measurably into function transfer predictions across species. indeed.
 
+Students should also analyze temporal networks where edges rewire across conditions during dynamic systems study. Static interactomes miss condition-specific rewiring governing responses. Time-resolved interaction mapping captures signaling pulses propagating sequentially. Students should align network snapshots with phenotypic time courses carefully. Dynamic topology explains responses invisible to static analyses.
+
+
 ## Key ideas
 - Interaction, regulatory, and metabolic networks encode distinct relation types with hub, module, and motif topologies.
 - Recurring motifs implement filtering, oscillation, and combinatorial computation validated through perturbation dynamics.

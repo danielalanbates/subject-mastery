@@ -20,6 +20,9 @@ Students should also learn data analysis standards for proteomics reporting incl
 Students should also study absolute quantification strategies using spiked standards during assay design exercises. AQUA peptides and QconCAT concatamers calibrate copy numbers per cell estimates. Protein copy number estimates connect expression to biochemical reaction capacities meaningfully. Students should distinguish relative fold changes from absolute abundance claims carefully. Stoichiometric modeling requires absolute measurements panels rarely provide routinely.
  Absolute abundance panels rarely provide stoichiometric modeling inputs routinely in proteomics practice. Routine panels rarely supply absolute stoichiometric inputs in proteomics practice. indeed.
 
+Students should also study targeted proteomics assay validation following clinical laboratory standards during translational exercises. Multiplex panels require interference testing and reference interval establishment rigorously. Regulatory approvals demand analytical validation preceding clinical claims. Students should distinguish exploratory discovery signatures from validated clinical assays clearly. Validation standards protect patients from premature biomarker deployment.
+
+
 ## Key ideas
 - Bottom-up proteomics digests proteins, separates peptides, and infers identities from tandem mass spectra against sequence databases.
 - Data-independent acquisition and targeted assays trade discovery breadth against quantitative reproducibility and precision.

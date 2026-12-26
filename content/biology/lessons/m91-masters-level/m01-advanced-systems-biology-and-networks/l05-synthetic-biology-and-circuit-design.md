@@ -20,6 +20,9 @@ Students should also practice burden-aware circuit design quantifying growth cos
 Students should also design biosensors coupling analyte detection to interpretable outputs during application exercises. Whole-cell sensors report environmental chemicals through engineered promoters responding dose-dependently. Dynamic range and specificity characterize sensor performance quantitatively. Field deployment requires stability without laboratory cultivation support. Students should validate biosensors against chemical reference methods rigorously.
  Reference chemical methods provide rigorous biosensor validation standards for field deployment claims. Rigorous validation standards come from chemical reference methods for biosensor claims. indeed.
 
+Students should also engineer living therapeutics delivering drugs at disease sites during translational design exercises. Engineered bacteria sense tumor hypoxia locally activating therapeutic payloads selectively. Containment and dose control govern clinical translation challenges prominently. Students should evaluate therapeutic circuits by spatial specificity metrics rigorously. Living medicines blur boundaries between device and drug regulation.
+
+
 ## Key ideas
 - Standardized parts with measured transfer functions enable compositional genetic circuit design through abstraction hierarchies.
 - Logic gates, oscillators, toggles, and multicellular circuits implement computation subject to burden, crosstalk, and context constraints.

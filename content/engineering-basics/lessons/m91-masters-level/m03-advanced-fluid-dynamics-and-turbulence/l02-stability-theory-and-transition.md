@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Stability theory laminar disturbance amplification turbulence transition predicting linear infinitesimal perturbations eigenvalue problems tracking analysis.
 - Orr Sommerfeld normal modes spatial temporal growth rates ansatz separation profiles shear sample deriving expressions.

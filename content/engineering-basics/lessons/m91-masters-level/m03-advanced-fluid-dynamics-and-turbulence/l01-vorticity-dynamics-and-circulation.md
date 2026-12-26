@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Vorticity dynamics curl velocity rotation fluid motion circulation line integral loops strength measuring.
 - Kelvin circulation theorem material loops conservation baroclinic torques absent viscosity deriving assumptions barotropic inviscid.

@@ -25,6 +25,9 @@ Conditional omissions protases students recognize ellipsed if clauses apodoses c
 General temporal ki when clauses students distinguish conditional temporal overlaps cases times. Ki when if clauses temporal conditionals laws narratives. Students should translate ki contexts temporal conditional readings. Conditional clauses advanced level is ki temporal conditional semantics. Whens condition cases. Temporalities stipulate.
 
 
+Apodosis forms conditional sentences students classify imperfect perfect participle nominal sanctions outcomes. Apodosis syntaxes laws threats promises varied consequent clauses. Students should tabulate apodosis forms Deuteronomy Jeremiah. Conditional hypothetical advanced level is apodosis form inventories. Imperfects sanction. Nominals decree outcomes.
+
+
 ## Key ideas
 - Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.
 - Imperfect perfect protasis apodosis combinations obligations sanctions promises outcomes syntaxes govern.

@@ -25,6 +25,9 @@ Focal particles rak only ak exclusively students parse exclusive foci constituen
 Given new chains students trace referents articles Articles nouns given statuses discourse accessible entities. Students should compute accessibility chains pericopes participants. Word order advanced level is givenness chains syntax. Articles recall given. Indefinites introduce new.
 
 
+Paraphrase tests frontings students perform moving constituents emphasis meanings shifts evidence. Fronted constituents paraphrase defaults emphases losses reveal functions. Focus emphasis advanced level is paraphrase test method. Moves reveal foci. Defaults background topics.
+
+
 ## Key ideas
 - Default verb subject object narrative orders nominal subject predicate clauses canonical sequences form.
 - Fronted objects adverbials clause initial emphases contrasts topics frames constituent movements mark.

@@ -25,6 +25,9 @@ Imperfect permissions students parse may can allowed actions laws narratives gra
 Imperfect continuative actions students identify ongoing processes habitual imperfects narratives customs. Continuative imperfects ongoing simultaneous actions backgrounds. Students should map continuative imperfects narrative scenes. Imperfect modal advanced level is continuative habitual aspect distributions. Processes continue. Backgrounds imperfect simultaneous.
 
 
+Modal particles na please cohorts students parse volitive politeness emphases prayers commands. Na particle precatives cohortatives requests softenings. Students should translate volitive particles nuances speakers. Modal imperfect advanced level is volitive particle pragmatics. Please softens. Cohortatives urge.
+
+
 ## Key ideas
 - Imperfect yiqtol futures obligations permissions possibilities generic habits modal continuum contexts span.
 - Prophetic future predictions law obligations imperfect stipulations speakers certainties duties distinguish.

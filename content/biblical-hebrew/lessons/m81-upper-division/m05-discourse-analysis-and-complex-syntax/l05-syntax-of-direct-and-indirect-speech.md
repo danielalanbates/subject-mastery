@@ -25,6 +25,9 @@ Embedded speech reports prophets students parse divine words mediated prophet re
 Nested quotations speeches students track speakers within speakers direct indirect shifts. Quotations inside quotations narratives dreams interpretations frames. Students should diagram nested speech Genesis Joseph dreams. Direct indirect advanced level is nested discourse voices. Speakers quote speakers. Frames nest deictic centers.
 
 
+Speech framing dreams visions students analyze reported revelations direct indirect voices. Dream reports interpretations nested speeches Genesis Daniel Aramaic parallels. Students should bracket dream speech frames speakers. Speech syntax advanced level is revelatory nested discourse. Dreams quote speakers. Interpreters report meanings.
+
+
 ## Key ideas
 - Direct speech lemor quotative frames quoted words pronoun deictic shifts speakers voices present.
 - Indirect speech ki content clauses reporters paraphrases persons deictic centers shift mediated.

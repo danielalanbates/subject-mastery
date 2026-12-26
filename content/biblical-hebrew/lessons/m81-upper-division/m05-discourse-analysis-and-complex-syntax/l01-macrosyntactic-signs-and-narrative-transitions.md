@@ -25,6 +25,9 @@ Flashback disjunctive clauses students identify pluperfect anterior backgrounds 
 Summary transitions students mark phrases episodes closings openings next scenes. And it came to pass conclusions summaries. Students should outline Genesis cycle transitions summaries. Narrative transitions advanced level is summary boundary grammar. Summaries close episodes. Consecutives open new.
 
 
+Students should outline narrative pericopes waw chains backgrounds boundaries headings arguments support. Outlines Genesis Samuel episodes sequences visible. Macrosyntactic signs advanced level is narrative outline grammar. Chains outline episodes. Backgrounds indent subordinate.
+
+
 ## Key ideas
 - Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.
 - Disjunctive waw pronoun subject openings backgrounds circumstances simultaneous settings clauses interrupt.

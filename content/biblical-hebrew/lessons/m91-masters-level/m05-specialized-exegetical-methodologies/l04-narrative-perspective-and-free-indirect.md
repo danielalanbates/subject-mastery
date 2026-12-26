@@ -44,6 +44,8 @@ Students should also log focalizer shifts chapter by chapter. Shift logs expose 
 
 Students should also rehearse knowledge charts aloud scene by scene. Spoken charts expose perspective gaps clearly.
 
+Students should also file knowledge charts with scene citations. Filed charts support later narrative theology work.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

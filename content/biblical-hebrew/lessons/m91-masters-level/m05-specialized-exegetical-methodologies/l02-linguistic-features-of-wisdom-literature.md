@@ -44,6 +44,8 @@ Students should also log wisdom couplets by relation type. Relation logs reveal 
 
 Students should also rehearse proverbs aloud in couplet rhythm. Spoken balance fixes wisdom argument forms memorably.
 
+Students should also file couplet relation logs with examples. Filed logs support later wisdom theology writing.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

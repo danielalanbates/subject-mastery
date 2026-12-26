@@ -44,6 +44,8 @@ Students should also log field membership disputes in dictionary reviews. Logged
 
 Students should also rehearse field maps aloud term by term. Spoken maps fix conceptual neighborhoods durably.
 
+Students should also file field maps with attestation counts. Filed maps let peers audit membership claims.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

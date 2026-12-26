@@ -28,7 +28,7 @@ Students should also address repatriation law and museum holdings. NAGPRA govern
 
 Students should also learn site recording standards professionally. Field documentation underpins publication credibility strongly.
 
-Students should also compare calendar systems across cultures. Timekeeping shaped ritual and agriculture together.
+Students should also compare calendar systems across cultures. Timekeeping shaped ritual and agriculture together deeply.
 
 ## Key ideas
 - Maya glyphs stelae dynasties syllabic decipherment Palenque Copan inscriptions temples.

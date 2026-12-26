@@ -30,6 +30,8 @@ Students should also argue coinage choices seminars living Latin. Peer ratificat
 
 Students should also publish coinages living Latin journals communities. Usage circulation ratifies vocabulary emerging.
 
+Students should also prefer periphrases unfamiliar institutions describing. Clarity descriptions beats opaque coinages invented.
+
 ## Key ideas
 - Neologisms coinages circumlocutions periphrases modern concepts Latin translation strategies.
 - Vatican Lexicon Recentis Latinitatis recent words lists vocabularies authorities coinages.

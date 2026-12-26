@@ -30,6 +30,8 @@ Students should also diagram Philippics periods invective structures. Aggressive
 
 Students should also imitate Cicero periods Philippics invective wise. Aggressive periodic balances weaponize contempt elegantly.
 
+Students should also breath periods aloud pauses marking. Breath groups cola boundaries reveal naturally performance.
+
 ## Key ideas
 - Periodic sentence periods cola commata members suspensions resolutions architectures.
 - Cicero balanced symmetries cadential endings Philippics invective periodic weaponry.

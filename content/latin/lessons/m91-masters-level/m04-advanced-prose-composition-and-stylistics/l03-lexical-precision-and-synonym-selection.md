@@ -30,6 +30,8 @@ Students should also test verba propria substitutions corpus examples. Collocati
 
 Students should also profile Cicero Vergil lexical preferences individually. Authorial habits guide imitation diction choices.
 
+Students should also avoid elegant variation technical terms prose. Repetition clarifies concepts scientific precision values.
+
 ## Key ideas
 - Verba propria proper words lexical precision distinctions nuances registers synonyms.
 - Thesaurus Linguae Latinae TLL entries usages attestations dictionary historical lexicography.

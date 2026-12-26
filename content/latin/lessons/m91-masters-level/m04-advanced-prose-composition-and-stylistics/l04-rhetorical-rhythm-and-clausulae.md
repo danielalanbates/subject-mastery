@@ -30,6 +30,8 @@ Students should also mark medieval cursus letters chancery examples. Formulaic e
 
 Students should also vary clausulae types speeches compositions practice. Repetition fatigue listeners cadence identical audiences.
 
+Students should also tap endings cursus types aloud practice. Auditory drilling internalizes rhythmic patterns cadential.
+
 ## Key ideas
 - Clausulae rhythmic period endings cadences cretic trochee patterns Cicero prose.
 - Cursus planus tardus velox medieval Latin rhythmic prose chancery standards.

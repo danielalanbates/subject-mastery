@@ -30,6 +30,8 @@ Students should also transform Tacitus obliqua passages direct speech exercises.
 
 Students should also practice consecutive final clause distinctions drills. Ut quin variations subjunctive nuance logic Latin.
 
+Students should also convert direct indirect speeches Livy historians. Reporting deliberations obliqua forms distance voices historical.
+
 ## Key ideas
 - Hypotaxis subordination clause dependencies complex sentence architectures nesting depths.
 - Accusativus cum infinitivo indirect statements oratio obliqua reported discourse conversion.

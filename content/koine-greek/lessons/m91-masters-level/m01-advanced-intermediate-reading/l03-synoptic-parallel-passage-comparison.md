@@ -24,6 +24,8 @@ Students should also study agreements Matthew Luke against Mark. Agreements mino
 
 Students should also connect synoptic problem modern source scholarship. Farrer hypothesis alternatives to two source theories. Source theories evolve evidence arguments continuously. Hypotheses remain revisable scholarship synoptic.
 
+Students should also align pericopae three columns synopsis formats. Parallel layouts expose agreements disagreements wording redactional.
+
 ## Key ideas
 - Triple tradition Mark Matthew Luke overlaps double tradition Q sayings materials.
 - Markan priority two source hypothesis solutions source problem synoptic hypotheses.

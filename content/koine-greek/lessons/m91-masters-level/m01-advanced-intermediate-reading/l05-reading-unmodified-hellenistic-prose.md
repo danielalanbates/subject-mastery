@@ -24,6 +24,8 @@ Students should also study Septuagint translation Greek intermediate bridges. Tr
 
 Students should also address Atticizing authors secondary sophistication later. Lucian Second Sophistic revive Attic norms stylistically. Koine readers encounter classicizing registers eventually. Register range completes fluency advanced.
 
+Students should also sequence Polybius Epictetus difficulty ladders graded wise. Gradual authenticity prevents intermediate cliffs frustration reading.
+
 ## Key ideas
 - Polybius Thucydidean histories Epictetus discourses Arrian Alexander campaigns Hellenistic prose.
 - Documentary papyri letters petitions accounts everyday Koine informal registers texts.

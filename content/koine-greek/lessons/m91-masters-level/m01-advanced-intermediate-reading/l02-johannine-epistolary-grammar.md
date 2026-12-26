@@ -24,6 +24,8 @@ Students should also study antilogies Johannine antichrist deceivers eschatology
 
 Students should also connect Johannine epistles Gospel style continuities. Abiding language continuities link Gospel and epistles Johannine. Shared vocabulary links canonical John writings. Intertextual grammar rewards comparison.
 
+Students should also drill meneo collocations phrases abiding recurrent exercises. Networks phrase accelerate epistle fluency students Johannine.
+
 ## Key ideas
 - First John antitheses dualisms light darkness truth lie love hate pairs theology.
 - Meneo abiding indwelling collocations commands love community conditions vocabulary.

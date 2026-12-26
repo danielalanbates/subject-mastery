@@ -24,6 +24,8 @@ Students should also compare Mark Matthew narrative pacing contrasts. Synoptic r
 
 Students should also trace euthus formula distribution Gospel chapters. Clusters episodes structure narrative urgency mapping. Formula geography reveals compositional emphases. Counting maps meaning textually.
 
+Students should also count euthus chapters distribution Gospel Mark. Formula geography reveals compositional urgency emphases narrative.
+
 ## Key ideas
 - Mark euthus immediacy adverbs rapid episode transitions narrative pace urgency.
 - Paratactic kai clause chains Koine simplicity vocabulary frequencies vivid presents.

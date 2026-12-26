@@ -24,6 +24,8 @@ Students should also study skimming scanning strategies extensive reading. Rapid
 
 Students should also address vocabulary breadth thresholds extensive fluency. Research suggests coverage levels comprehension success. Readers need lexicons broad enough readings extensive. Breadth undergirds speed comprehension.
 
+Students should also log words minutes extensive reading weekly tracking. Quantified exposure motivates habits learners fluency building.
+
 ## Key ideas
 - Extensive reading volume graded readers comprehensible input Krashen hypotheses Stephen.
 - Timed readings words per minute fluency measurement progress speed accuracy gains.

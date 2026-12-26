@@ -26,7 +26,7 @@ Students should also visit sites with descendant guides. Community interpretatio
 
 Students should also address repatriation law and museum holdings. NAGPRA governs United States contexts specifically. Claims continue reshaping collections. Law and scholarship intertwine closely.
 
-Students should also learn site recording standards professionally. Field documentation underpins publication credibility.
+Students should also learn site recording standards professionally. Field documentation underpins publication credibility strongly.
 
 ## Key ideas
 - Maya glyphs stelae dynasties syllabic decipherment Palenque Copan inscriptions temples.

@@ -32,6 +32,9 @@ Quantum indeterminacy libertarian freedoms students examine randomness gaps agen
 Students should also analyze Frankfurt cases diagrams actual sequences unused intervener mechanisms responsibilities. Frankfurt scenarios alternate possibilities bypass responsibility theories test. Agency advanced level is Frankfurt case formalization. Interveners idle actually. Agents responsible actually sequences.
  Diagrammed scenarios Frankfurt cases make responsibility judgments visible students analyze.
 
+Students should note Pereboom manipulation arguments deterministic histories responsibility undermining analogies cause. Four case arguments manipulated agents natural determinism conclusions. Agency advanced level is Pereboom manipulation scholarship. Manipulators excuse agents. Determinisms excuse similarly hard incompatibilists claim.
+
+
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.
 - Causal closure physical completeness conservation laws mental causation exclusion overdetermination problems raise.

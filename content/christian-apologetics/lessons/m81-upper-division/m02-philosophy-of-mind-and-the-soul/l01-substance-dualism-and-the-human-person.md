@@ -32,6 +32,9 @@ Students should critique Descartes God veracity foundations real distinction arg
 Students should also read Descartes Meditations cogito arguments primary texts seminars historical contexts. Primary Descartes passages dualist foundations critics students engage directly. Substance dualism advanced level is Cartesian primary scholarship. Meditations doubt everything. Cogito survives doubt methodically.
  Primary Descartes reading anchors seminar dualism debates historically texts.
 
+Students should note Descartes cogito performance arguments self awareness thinking acts existence certainties demonstrate. Performative cogito readings modern scholars Descartes texts interpret. Dualism advanced level is cogito performative scholarship. Thinking performs existence. Doubt presupposes doubter.
+
+
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.
 - Cogito clear distinct separability God veracity arguments Cartesian metaphysical foundations build.

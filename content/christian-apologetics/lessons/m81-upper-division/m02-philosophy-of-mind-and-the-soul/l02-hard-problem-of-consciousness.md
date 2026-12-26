@@ -32,6 +32,9 @@ Students should assess illusionism claims experiences seemings realities theorie
 Students should also study Nagel bat article arguments forms subjective character philosophical positions. Primary Nagel text consciousness perspectives seminars foundational readings require. Hard problem advanced level is Nagel primary philosophy. Bats imagine experiences. Humans limit knowledge objectively.
  Primary Nagel reading seminars sets terms subjective experience debates subsequently.
 
+Students should note Nagel objective subjective knowledge limits perspectives organisms experiences forms possess. Objectivity ideals consciousness exclusions scientific methods. Hard problem advanced level is Nagel perspectival realism. Objects known objectively. Subjects known perspectivally experiences.
+
+
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
 - Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.

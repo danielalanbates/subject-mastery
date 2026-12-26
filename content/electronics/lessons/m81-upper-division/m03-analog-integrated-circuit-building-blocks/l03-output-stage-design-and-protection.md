@@ -19,6 +19,9 @@ Students should test foldback current limiting into a short circuit in a supervi
 Students should conclude by writing a protection review checklist for a power amplifier release. Items should cover quiescent bias stability, heatsink margins, foldback thresholds, and fault recovery. Each item should name the test that verifies it. Checklists convert scattered design rules into release discipline. Qualification engineers appreciate that conversion. Students should keep the checklist format for later design work.
  Release discipline improves when scattered design rules are converted into explicit checklists.
 
+Students should also examine safe-operating-area limits on output transistor datasheets in class. Voltage-current boundaries shrink at high case temperatures and during short transients. Students should plot a proposed load line against the SOA boundary for worst-case faults. Violations explain field failures that average-power reasoning missed. SOA literacy belongs beside efficiency calculations in every power-stage review. Datasheet curves, not slogans, define survivable operation.
+
+
 ## Key ideas
 - Class AB push pull followers bias quiescent crossovers Vbe multipliers servos temperatures thermal couplings stabilize.
 - Emitter source followers low output impedances drive loads currents complements NPN PNP MOS pairs.

@@ -19,6 +19,9 @@ Students should verify startup behaviour of a bandgap core across process corner
 Students should conclude by budgeting a complete voltage-reference specification for an ADC driver. The budget should include initial accuracy, tempco, line and load regulation, noise, and startup behaviour. Students should allocate each term against the converter's total error budget. References consume a surprising share of precision-system error. Explicit budgeting prevents that share from being discovered in qualification testing. Specifications negotiated on paper are cheaper than failures found in production.
  Qualification testing discovers reference failures that paper budgets would have caught much earlier.
 
+Students should also evaluate reference noise in precision measurements during laboratory sessions. Bandgap outputs carry flicker and thermal noise that buffers either pass or amplify. Students should measure output noise spectral density and integrate it over the measurement bandwidth. That integrated noise belongs in the ADC error budget beside tempco terms. Quiet references sometimes need explicit filtering capacitors. Buffer selection then trades noise against load regulation.
+
+
 ## Key ideas
 - Silicon bandgap one point two volts PTAT currents CTAT emitter voltages tempco cancellation temperature stable references.
 - Brokaw Banba topologies bipolar pairs area resistor ratios opamp current loops circuits design.

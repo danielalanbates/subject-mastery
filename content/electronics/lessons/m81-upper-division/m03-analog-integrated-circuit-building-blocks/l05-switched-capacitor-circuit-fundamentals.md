@@ -19,6 +19,9 @@ Students should design a first-order SC low-pass filter from an equivalent-resis
 Students should conclude by laying out a differential SC integrator with dummy switches on paper. They should label sampling phase, integration phase, and bottom-plate timing nodes. Charge-injection cancellation devices should appear at every critical switch. Differential signalling should be justified by common-mode injection rejection. Layout-level detail separates textbook SC circuits from manufacturable ones. Examiners reward that completeness in design exercises.
  Manufacturable SC circuits require layout-level injection cancellation beyond textbook schematics.
 
+Students should also budget kT/C noise for a sampled-data stage in a design exercise. Reset noise on a sampling capacitor sets a floor independent of op-amp noise. Students should compute rms noise voltage from Boltzmann constant, temperature, and capacitance. Enlarging the capacitor reduces that noise at area and settling cost. This tradeoff appears in every SC filter and ADC input design. Noise floors computed early prevent late redesign surprises.
+
+
 ## Key ideas
 - Switched capacitors charge packets cycles currents voltages equivalent resistances inverse frequency capacitance products derive.
 - Two phase nonoverlapping clocks bottom plate sampling phases switches samples transfers avoid injection errors timing.

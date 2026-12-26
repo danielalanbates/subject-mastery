@@ -19,6 +19,9 @@ Students should compare folded-cascode and two-stage op-amp architectures in a s
 Students should conclude by reading one classic op-amp datasheet as an architecture document. They should locate input stage type, compensation style, output stage class, and supply limits from the features list. They should then predict slew, bandwidth, and load behaviour before reading measurements. Prediction-then-verification builds datasheet intuition. Architecture knowledge converts marketing specifications into circuit understanding. That conversion is the professional skill this lesson targets.
  Datasheet prediction followed by verification builds architecture intuition that specifications alone cannot provide.
 
+Students should also study class-AB output biasing inside chip op-amps during seminar work. Quiescent currents there are smaller than in discrete power stages, but crossover control still matters. Thermal coupling on a single die is tight, so bias servos track output device temperatures closely. Students should locate the bias spreader transistors in a schematic and explain their floorplan placement. Die-level thermal sympathy has no discrete equivalent at the same fidelity.
+
+
 ## Key ideas
 - Differential input stages pairs mirrors loads tail currents offsets common modes first opamp blocks.
 - Second gain stages CE CS cascodes Miller compensation poles slews gains stages set.

@@ -23,7 +23,7 @@ Answer forms diatribe students classify negations affirmations examples contrast
 First person plural transitions diatribe students trace we answers community applications. Interlocutor you singular confrontations we shared human conditions Romans three universal sin indictments. Students should mark person shifts arguments scope expansions. Diatribe advanced level is dialogical person rhetoric. You confront. We include.
 
 Scripture proofs diatribe answers students cite quotations chains Romans three four. Abraham works faith Genesis quotations objections replies exegetical. Students should map quotation testimonia interlocutor refutations. Rhetorical questions advanced level is scriptural debate rhetoric Paul. Objections cite. Apostle answers texts.
-
+ Frequency maps questions Romans show theological pivots occurring precisely where objections press hardest.
 
 ## Key ideas
 - Diatribe rhetorical questions imaginary interlocutor objections answers dialogical style Paul letters stage.

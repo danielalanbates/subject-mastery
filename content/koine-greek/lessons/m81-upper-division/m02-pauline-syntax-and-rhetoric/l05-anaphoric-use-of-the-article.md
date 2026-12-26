@@ -23,7 +23,7 @@ Article participles substantivized persons groups students classify believers un
 Article abstract nouns theologies students examine faith love grace articular defaults theological concepts. Articular abstractions known Christian concepts shared discourse communities readers. Students should not overclaim article doctrines abstract occurrences contexts prove. Anaphoric article advanced level is conceptual referent tracking. Abstractions known. Articles assume communities.
 
 Genre article distributions narratives epistles speeches students survey corpus patterns. Narrative anaphoric tracking dense articles epistles conceptual articles argumentative. Students should quantify article functions genres samples. Article advanced level is discourse genre grammar. Stories track persons. Epistles track concepts.
-
+ Corpus distributions genres confirm article functions shift systematically discourse purposes authors pursue.
 
 ## Key ideas
 - Anaphoric articles previous mentioned referents subsequent mentions articular nouns discourse track.

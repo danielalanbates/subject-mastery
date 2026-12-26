@@ -34,7 +34,7 @@ Students should also document wall colors and lighting. Display conditions are h
 
 Students should also compare catalogues with installations directly. Books and rooms argue differently very revealingly.
 
-Students should also interview installers about hanging decisions. Craft knowledge supplements curatorial records valuably.
+Students should also interview installers about hanging decisions. Craft knowledge supplements curatorial records very valuably.
 
 ## Key ideas
 - Barr MoMA diagrams chronologies salon hangings white cube neutrality contexts displays.

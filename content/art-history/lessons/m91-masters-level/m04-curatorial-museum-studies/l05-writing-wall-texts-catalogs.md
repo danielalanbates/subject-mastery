@@ -30,7 +30,7 @@ Students should also proof labels at final mounting scale. Errors visible at vie
 
 Students should also align label lengths by gallery zone. Dense rooms exhaust visitors much faster.
 
-Students should also schedule label proofing before printing deadlines. Late changes become mounting crises.
+Students should also schedule label proofing before printing deadlines. Late changes become mounting crises quickly.
 
 ## Key ideas
 - Introductory panels orientations themes routes object labels makers mediums dimensions dates.

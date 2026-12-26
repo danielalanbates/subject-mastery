@@ -20,6 +20,11 @@ Metaphor dead metaphors lexicalized idioms students distinguish live figurative 
 King father judge metaphors God roles students map social source domains targets. Royal household courtroom domains divine rulership justice fatherhood entailments. Students should chart role metaphors passages theologies. Metaphor advanced level is social domain mappings. Kings rule analogically. Fathers discipline covenantally.
 
 
+Divine warrior metaphors students map battle domains theophanies enemies victories. Warrior God rides clouds arrows lightning swords domains psalms Isaiah. Students should chart warrior entailments smiting saving judgments nations. Metaphor anthropomorphism advanced level is martial divine imagery. God wars poetically. Enemies scatter analogically.
+
+Shepherd metaphor Psalm twenty three students exegete line by line mappings. Shepherd rod staff paths valleys tables oil cups domains provisions. Students should annotate metaphor transfers verse by verse. Anthropomorphism advanced level is psalm metaphor exegesis. Sheep follow. Shepherd leads analogically.
+
+
 ## Key ideas
 - Anthropomorphisms God body parts emotions actions human analogies descriptions poetic modes classify.
 - Metaphors rock shield shepherd king father source domains target theologies map entailments.

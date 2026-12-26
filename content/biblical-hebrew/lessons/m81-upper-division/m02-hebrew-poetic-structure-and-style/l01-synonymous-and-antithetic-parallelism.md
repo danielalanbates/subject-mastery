@@ -20,6 +20,11 @@ Tricolon structures three cola lines students identify expansions bicola pattern
 Parallelism studies modern meters students survey accentual counts Wilfred Watson verse structures. Bicolon lengths stresses syllables analyses cola cadences rhythms. Students should measure lines stresses patterns quantitative claims. Synonymous antithetic advanced level is contemporary Hebrew metrics research. Watson counts stresses. Moderns debate meters.
 
 
+Antithetic pairs Proverbs chapters students collect sequences wise foolish contrasts wisdom education. Proverb antithetical cola single sayings collections readers contrasts internalize. Students should table antithetic terms reversals evaluations. Parallelism advanced level is proverbial contrast pedagogy. Terms oppose. Characters judge lines.
+
+Synonymous expansions Psalm lines students trace ground purpose second cola additions. Synonymous lines not pure repetitions expansions nuances senses add. Students should argue second cola contributions passages always. Semantically advanced level is expansion careful analysis. Lines repeat-plus. Meanings grow second cola.
+
+
 ## Key ideas
 - Synonymous parallelism bicola second lines restate first synonyms repetitions intensifications senses.
 - Antithetic parallelism opposite cola contrasts righteousness wickedness wisdom proverbs moral evaluations teach.

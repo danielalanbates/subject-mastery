@@ -17,7 +17,7 @@ Students should distinguish energy efficiency from exergy rational efficiency in
 
 
 Students should apply pinch thinking to waste-heat recovery in a process plant exercise. Hot streams above the pinch should heat cold streams below it before utilities enter. Exergy destruction falls when heat cascades down temperature gracefully. Students should sketch composite curves and locate the pinch temperature. Even approximate pinch targeting reveals recovery opportunities worth millions. Energy analyses that ignore temperature levels miss this entirely.
-
+ indeed.
 
 ## Key ideas
 - Exergy maximum useful works dead states environments equilibrium departures physical chemical potentials streams carry.

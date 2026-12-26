@@ -20,6 +20,11 @@ Legal translation Leviticus Deuteronomy students study cultic systems Greek equi
 Genesis creation vocabulary students trace bara create verbs Greek poieo renderings theologies creation ex nihilo debates. Students should compare Genesis one Greek Hebrew verbs objects theologies contexts. Translation technique advanced level is creation vocabulary translation theologies. Hebrew bara. Greek makes.
 
 
+Translator stereotyping equivalences Hebrew particles Greek renderings regularities students quantify books. Waw consecutive kai, hinneh idou behold presentatives, gam kai also equivalents frequency counts. Students should test stereotyping claims corpus counts passages. Pentateuch technique advanced level is quantitative translation analysis. Equivalences stereotyped. Hands habits show.
+
+Alexandrian Greek dialect features Septuagint students identify Koine developments contemporaneous papyri comparisons next module. Vocabulary phonology spellings itacisms manuscripts centuries later copies normalize. Students should date linguistic features manuscripts translations layers. Translation technique advanced level is diachronic Greek corpus analysis. Copies later. Translations earlier.
+
+
 ## Key ideas
 - Septuagint Pentateuch Alexandria translators seventy elders legends Aristeas traditions translation origins narrate.
 - Book translation units Genesis laws purity speeches styles hands revisers generations vary.

@@ -22,6 +22,11 @@ Esdras Greek books First Second Esdras Ezra Nehemiah parallels Greek apocalypses
 Prayer Manasseh Greek liturgical additions students read penitential psalm Greek compositions traditions. Manasseh king Babylon captivity prayer repentance Greek liturgies odes collections. Students should trace prayer translations liturgical inclusions Odes canons. Greek Apocrypha advanced level is penitential liturgical Greek texts. Kings pray. Odes preserve prayers.
 
 
+Baruch Greek letters Jeremiah traditions students survey Epistle Jeremiah idol satire Greek. Baruch writings penitential prayers historical frames Greek deuterocanon books. Students should map Baruch Jeremiah epistle Greek styles contents. Apocrypha Greek advanced level is prophetic deuterocanon literatures. Jeremiah letters. Idols mocked Greek wit.
+
+Susanna Daniel Greek courtroom tale elders lust innocence Daniel judge. Greek added story Daniel versions Septuagint Theodotion placements canon positions ends. Students should compare Susanna versions Greek styles placements. Greek Apocrypha advanced level is Greek Daniel additions textual traditions. Elders accuse. Susanna rescued Greek wisdom.
+
+
 ## Key ideas
 - Apocrypha deuterocanon Greek Tobit Judith Wisdom Sira Maccabees Esther Daniel books canon traditions dispute.
 - Tobit Judith narrative Greek fictions Semitic backgrounds translations compositions styles assess.

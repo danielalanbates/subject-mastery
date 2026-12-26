@@ -36,6 +36,8 @@ Students should also present creed defenses in seminar rotation. Spoken criteria
 
 Students should also archive presented defenses with dated revisions. Versioned defenses show evolving confidence judgment.
 
+Students should also grade dating confidence in peer defenses. Graded confidence prevents creed enthusiasm excesses here.
+
 ## Key ideas
 - Pre-Pauline creeds First Corinthians fifteen received delivered tradition death resurrection summaries earliest.
 - Identification criteria non-Pauline vocabulary parallelism Aramaic remnants fragments testing convergence.

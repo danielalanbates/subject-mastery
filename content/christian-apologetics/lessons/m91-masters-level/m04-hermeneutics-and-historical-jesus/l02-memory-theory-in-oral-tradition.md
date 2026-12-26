@@ -36,6 +36,8 @@ Students should also present memory models in seminar rotation. Spoken model def
 
 Students should also archive presented models with dated revisions. Versioned models show evolving interdisciplinary judgment.
 
+Students should also grade model fit in peer presentations. Graded fit prevents psychology slogans in Gospel studies.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

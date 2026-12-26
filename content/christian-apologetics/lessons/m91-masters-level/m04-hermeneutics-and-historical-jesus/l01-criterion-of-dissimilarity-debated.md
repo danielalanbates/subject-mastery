@@ -36,6 +36,8 @@ Students should also present dissimilarity verdicts in seminar rotation. Spoken 
 
 Students should also archive presented verdicts with dated revisions. Versioned verdicts show evolving method judgment.
 
+Students should also grade criterion reliability in peer verdicts. Graded reliability prevents single criterion absolutism here.
+
 ## Key ideas
 - Dissimilarity criterion Judaism church double difference authenticity kernel form criticism origins logic.
 - Bultmann school community transmission reconstruction step reasoning fair presentation before demolition.

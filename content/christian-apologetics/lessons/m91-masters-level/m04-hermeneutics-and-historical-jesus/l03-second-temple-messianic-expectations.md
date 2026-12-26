@@ -36,6 +36,8 @@ Students should also present expectation maps in seminar rotation. Spoken map de
 
 Students should also archive presented maps with dated revisions. Versioned maps show evolving diversity judgment.
 
+Students should also grade map completeness in peer presentations. Graded completeness prevents diversity overclaims here.
+
 ## Key ideas
 - Second Temple messianic diversity Davidic priestly prophetic heavenly expectations mapping consensus absence.
 - Psalms Solomon righteous king political purge Jerusalem features hope royal characterization summary.

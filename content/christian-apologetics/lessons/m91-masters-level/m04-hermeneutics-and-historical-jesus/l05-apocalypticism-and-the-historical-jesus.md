@@ -36,6 +36,8 @@ Students should also present framework fits in seminar rotation. Spoken fit defe
 
 Students should also archive presented fits with dated revisions. Versioned fits show evolving framework judgment.
 
+Students should also grade framework fit in peer presentations. Graded fit prevents framework imperialism here.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

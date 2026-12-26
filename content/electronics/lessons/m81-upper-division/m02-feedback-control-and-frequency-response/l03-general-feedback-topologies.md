@@ -20,7 +20,7 @@ Students should also derive input and output impedances using Blackman's formula
  Impedance transformation through feedback is a design resource students should exploit deliberately. Deliberate topology selection transforms impedances toward source and load requirements in amplifiers.
 
 Students should also compare distortion reduction across the four topologies quantitatively. Feedback reduces distortion generated inside the loop by roughly the return difference. Distortion in output stages outside the sampled loop survives feedback largely untouched. Students should identify which distortion sources their topology actually encloses. That distinction explains disappointing THD measurements in otherwise correct builds. Topology diagrams should mark enclosed nonlinearities explicitly.
-
+ Students should apply that marking habit to every topology diagram.
 
 ## Key ideas
 - Series shunt voltage sampling current mixing four topologies classified output inputs feedback configurations define.

@@ -32,6 +32,8 @@ Students should also teach functions via jazz progressions comparatively. Popula
 
 Students should also notate fundamental basses for student harmonies. Rameau analysis becomes compositional exercise. Writing reinforces theory.
 
+Students should also compare Weber functions across translations. Terminology drift alters meanings subtly. Philology guards interpretation.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

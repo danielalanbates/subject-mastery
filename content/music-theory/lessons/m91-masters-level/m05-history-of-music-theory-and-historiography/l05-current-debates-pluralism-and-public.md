@@ -32,6 +32,8 @@ Students should also collaborate community music organizations directly. Partner
 
 Students should also evaluate conference programs representation wise. Speaker rosters expose inclusion patterns. Data drives advocacy informedly.
 
+Students should also write public essays on concert programs. Program notes are public musicology gateways. Writing serves audiences directly.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

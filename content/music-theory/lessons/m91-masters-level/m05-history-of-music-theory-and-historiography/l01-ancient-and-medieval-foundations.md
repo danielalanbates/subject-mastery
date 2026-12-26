@@ -32,6 +32,8 @@ Students should also compare Greek genera with Indian shruti systems. Cross cult
 
 Students should also preserve chant manuscripts digitized accessibly. Imaging supports classroom hexachord exercises. Open sources widen medieval studies.
 
+Students should also teach staff notation through Guido history. Invention narratives motivate notation learning. History humanizes symbols.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

@@ -32,6 +32,8 @@ Students should also data mine textbook indexes historically quantified. Word fr
 
 Students should also archive textbook copies annotated personally. Marginalia reveal generations of study. Personal copies are historical sources.
 
+Students should also update American theory timelines collaboratively. Wikis and shared docs maintain accuracy collectively. Collaboration improves historiography.
+
 ## Key ideas
 - Piston Harmony textbooks counterpoint orchestration curricula editions revisions American pedagogy.
 - Forte set theory pitch classes prime forms Babbitt serialism Princeton universities.

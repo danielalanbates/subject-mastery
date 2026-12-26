@@ -32,6 +32,8 @@ Students should also visit German institute archives when possible. Institutiona
 
 Students should also debate Ursatz universality evidence based. Empirical challenges should be heard fairly. Balance strengthens theory culture.
 
+Students should also present German traditions pluralistically in class. Rival schools should encounter fairly. Students choose methods informedly.
+
 ## Key ideas
 - Riemann functions dualism parallels mediants Harmonielehre German pedagogical systems.
 - Schenker Ursatz Urlinie organic wholes backgrounds Kurth energetic lines romantic.

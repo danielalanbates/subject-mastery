@@ -17,7 +17,7 @@ Students should derive transfer functions from differential equations with nonze
 
 
 Students should conclude by modeling one electromechanical servo completely from physical equations to simulated step response. They derive motor electrical and mechanical equations, combine them into a transfer function, and invert for the step response. Comparing simulated and measured responses exposes unmodeled friction and amplifier saturation. Students should write that comparison as a short laboratory report. Transfer-function modeling earns its keep only when tied to measurement.
- Students should compare simulated step responses with measured responses to expose unmodeled effects. Unmodeled effects become visible only when simulations are compared honestly with measurements.
+ Students should compare simulated step responses with measured responses to expose unmodeled effects. Unmodeled effects become visible only when simulations are compared honestly with measurements. Honest measurement comparisons reveal friction, saturation, and other effects models omitted initially.
 
 ## Key ideas
 - Laplace pairs derivatives s multiplications initials impulses steps exponentials sinusoids transforms tables convert.

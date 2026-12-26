@@ -26,6 +26,8 @@ Students should also compare formal innovations across regions carefully. Fragme
 
 Students should also include oral and performance modernisms. Print bias narrows modernist archives. Storytelling and theatre carried modernist energies. Media plurality expands the field considerably.
 
+Students should also learn key terms in source languages. Untranslated concepts resist flattening translation. Linguistic competence deepens comparative claims.
+
 ## Key ideas
 - Eisenstadt multiple modernities vernacular colonial anti colonial appropriation resistance forms.
 - Casanova world literary space capital consecration center periphery translation asymmetry.

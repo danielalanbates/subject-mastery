@@ -26,6 +26,8 @@ Students should also trace women editors and contributors systematically. Little
 
 Students should also study reading practices of subscribers. Marginalia and letters show reception. Circulation numbers need skepticism. Audiences were smaller and stranger than influence claims suggest today.
 
+Students should also digitize fragile runs with care. Originals survive scans better when handling is minimal. Digital access protects physical evidence.
+
 ## Key ideas
 - Marcus Nicholls NMS redefinition expanded chronology decentered canon minor texts.
 - Little magazines Blast Criterion Dial manifestos coteries editorial networks patronage.

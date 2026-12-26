@@ -30,6 +30,8 @@ Students should also compare fair copies with working drafts. Clean copies hide 
 
 Editors should also cite shelfmarks precisely in genetic work. Archive references let readers verify claims. Citation discipline is archival ethics.
 
+Students should also photograph paper, ink, and binding details. Material features date layers and hands. Physical description belongs in transcription notes.
+
 ## Key ideas
 - Genetic criticism critique genetique avant textes dossiers manuscripts notebooks drafts revisions.
 - Archival fonds provenance arrangement original order digitization surrogates cataloging standards.

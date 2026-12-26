@@ -30,6 +30,10 @@ Students should also study war writing continuities across nineteen forty five. 
 
 Critics should also examine drama revivals after the war. Stage economics and censorship shaped playwrights. Theatre archives complement novel histories.
 
+Students should also trace paperback design and pricing. Covers addressed new mass readers directly. Bibliographic change is literary change.
+
+Editors should also study university adoption timelines. Syllabi stabilized canons during the nineteen sixties. Curricula are periodizing forces too.
+
 ## Key ideas
 - Late modernism period debates nineteen forties fifties experiments Beckett nouveau roman.
 - Mid century turn Angry Young Men Beat confessional Cold War patronage movements.

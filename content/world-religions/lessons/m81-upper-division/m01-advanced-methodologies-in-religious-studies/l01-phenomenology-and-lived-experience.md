@@ -1,0 +1,26 @@
+# Phenomenology and Lived Experience
+
+Phenomenology lived experience religious studies Husserl intentionality epoché bracketing essences consciousness phenomena appearances horizons lifeworlds. Religious phenomenology Otto numinous Eliade hierophanies sacred manifestations Van der Leeuw empathic understanding phenomenons meaning structures to protect. Students must learn phenomenological methods epoché intentional analyses empathy Verstehen understanding lived religions practices embodied experiences. Phenomenology lived advanced level is descriptive consciousness methods religious experiences structures. Bracketing suspends existence judgments. Descriptions reveal intended objects essences experiences.
+
+Husserlian method students apply epoché reductions noesis noema intentional correlations acts objects horizons fulfillments frustrations consciousness structures invariant essences. Students should perform epoché exercises prayer meditation pilgrimage experiences bracketing Gods existences descriptions first. Phenomenology lived experience advanced level is intentional analysis religious consciousness acts. Acts intend objects. Horizons contextualize meanings experiences.
+
+Empathic Verstehen students practice verstehen understanding meaning Dilthey Weber social actions subjective meanings contexts empathetic relivings reliving experiences religious lifeworlds. Students should reconstruct worshippers meanings insiders perspectives without adopting beliefs judgments methods. Lived experience advanced level is empathic understanding insider meanings. Meanings accessed empathetically. Beliefs bracketed methodologically.
+
+Otto Eliade phenomenologies students compare numinous holy sacred manifestations hierophanies centers axes sacred profane structures comparative patterns. Students should catalog phenomenology religion essences sacred spaces times rituals experiences across traditions patterns. Phenomenology lived advanced level is comparative sacred phenomenology typologies. Numinous overwhelms worshippers. Hierophanies center worlds sacredly.
+
+For practice write epoché descriptions religious experiences intentional structures empathic insider meanings sacred patterns. Phenomenology and Lived Experience at advanced level is bracketed intentional description empathic sacred manifestation methods. Students suspending existence judgments first describe essences lived religions accurately. Phenomena appear consciously. Meanings intend objects religiously.
+
+Students should write epoché descriptions first person religious experiences supervised seminars brackets judgments separate. Prayer pilgrimage meditation descriptions essences intentional horizons fulfillments. Phenomenology lived experience advanced level is descriptive writing discipline practice. Brackets first. Judgments later philosophy theology evaluate.
+
+
+Van der Leeuw phenomenology students study empathy understanding religion essences structures sacred powers structures. Gerardus van der Leeuw Religion Essence Manifestation phenomenology chapters powers meanings. Students should compare Husserl Otto Eliade Van der Leeuw typologies structures. Phenomenology lived advanced level is Dutch phenomenology religion traditions. Powers manifest sacredly. Essences structure experiences comparatively.
+
+Merleau Ponty embodied phenomenology students glimpse perception body consciousness lived experiences chiasm flesh reversibility. Embodied phenomenologies religions bodies perceptions worlds intertwining subjects objects. Students should connect embodiment phenomenology ethnography sensory religion next module topics. Lived experience advanced level is embodied perception religious practices grounds. Bodies perceive sacredly. Flesh intertwines perceivers perceived worlds.
+
+
+## Key ideas
+- Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.
+- Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.
+- Otto numinous mysterium tremendum fascinans holy affective structures experiences religious categorize.
+- Eliade hierophanies sacred profane manifestations centers axes orientations kozmos patterns comparative reveal.
+- Lived religion practices bodies rituals spaces times experiences phenomenological descriptions methods ground.

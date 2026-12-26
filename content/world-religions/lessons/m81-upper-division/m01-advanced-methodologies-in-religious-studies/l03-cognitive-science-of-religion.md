@@ -1,0 +1,26 @@
+# Cognitive Science of Religion
+
+Cognitive science religion CSR minds gods beliefs agency detection hyperactive agency detection device HADD theory of mind promiscuous teleology intuitions. CSR explanations religious concepts minimally counterintuitive beings memorability transmission cultural evolutions Barrett Boyer Keil cognitive optima. Students must learn CSR theories agency detection teleology anthropomorphism ritual form hypotheses memorability. Cognitive science advanced level is minds religious concepts evolved cognitive byproduct explanations. Brains detect agents. Concepts transmit memorably.
+
+Agency detection students study Barrett HADD hyperactive agency detection Guthrie anthropomorphism ambiguous movements rustlings agents inferences. Promiscuous teleology Kelemen children purpose explanations clouds rain rocks functions intuitive design beliefs. Students should test agency teleology experiments children adults religious concepts. CSR advanced level is cognitive agency teleology intuitions. Agencies detected hyperactively. Purposes assumed promiscuously naturally minds infer.
+
+Minimally counterintuitive concepts students analyze Boyer memorable beings ghosts gods violations expectations ontological categories breaches. MCI concepts one two counterintuitive features memorability transmission narratives rituals gods. Students should compute recall experiments religious beings concepts optimal counterintuitiveness. Cognitive science religion advanced level is MCI transmission theory minds. Violations memorable moderately. Categories preserve ontologies.
+
+Ritual form hypotheses students examine McCauley Lawson ritual form theory agents actions instruments patients religious rituals complexity. Ritual structures modes intuitive doctrinal imaginistic frequency pageantry costs. Students should apply ritual form matrices rituals sacrifices initiations healings. CSR advanced level is ritual cognitive architectures theories. Actions agents patients structure rituals. Frequencies modes doctrinal imaginistic shape.
+
+For practice design CSR explanations concept recall agency teleology experiments ritual form analyses transmissions. Cognitive Science of Religion at advanced level is evolved minds religious byproducts memorability ritual architectures. Students testing cognitive hypotheses experiments argue CSR responsibly nonreductively. Byproducts explain beliefs. Truths remain philosophical questions separate.
+
+Students should critique CSR reductionisms byproducts truths genetic fallacies origins beliefs validity distinctions. CSR explanations origins god beliefs truth questions philosophical separate evaluations. Cognitive science religion advanced level is CSR limits philosophical interpretations. Origins explain beliefs psychologically. Truths assessed arguments independently.
+
+
+Anthropomorphism Guthrie students examine faces in clouds agency projections perception systems minds sports cars. Stewart Guthrie faces voids anthropomorphism religion systematic projections aliefs similar agency inferences. Students should test anthropomorphic god concepts experiments anthropologists. Cognitive science advanced level is Guthrie anthropomorphism systems. Faces seen clouds. Minds project agents world.
+
+Dual systems intuitions students survey Kahneman fast slow thinking religious beliefs system one intuitions system two reflections. Intuitive god beliefs atheism override reflective corrections studies beliefs dual processes. Students should examine experimental philosophy religion dual system evidences. CSR advanced level is dual process religious cognition. Intuitions fast believe gods. Reflections slow correct sometimes.
+
+
+## Key ideas
+- HADD hyperactive agency detection Barrett Guthrie ambiguous agents minds infer anthropomorphic projections.
+- Promiscuous teleology Kelemen purposes children intuit clouds rocks functions design promiscuously explanation.
+- Boyer minimally counterintuitive MCI concepts memorability recall transmissions ontological violations optimal beings.
+- Theory mind mental states gods beliefs intentions attribution social cognition religious concepts enable.
+- McCauley Lawson ritual form agents actions instruments patients structures modes frequencies analyze.

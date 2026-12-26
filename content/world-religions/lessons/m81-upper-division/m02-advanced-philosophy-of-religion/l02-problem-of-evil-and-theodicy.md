@@ -19,6 +19,9 @@ Adams horrendous evils students examine defeats integrations identities God pres
 Students should write evidential evil evaluations Rowe Plantinga Hick Adams frameworks cases weighed. Comparative evil essays fawns horrors freedoms soul makings. Problem evil theodicy advanced level is comparative evil essays writing. Frameworks weighed. Cases judged sufferings.
 
 
+Students should prepare Plantinga defense presentations feasible worlds transworld depravities modal diagrams seminars. Presentations distinction defenses theodicies modal successes limits. Evil theodicy advanced level is modal defense presentation practice. Worlds mapped feasible. Depravities defined transworldly.
+
+
 ## Key ideas
 - Logical problem Mackie triad omnipotence benevolence evil inconsistencies Plantinga free will defense modal dissolves.
 - Evidential Rowe fawn noseeum gratuitous sufferings probabilities inductive atheism arguments formulate.

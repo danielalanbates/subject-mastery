@@ -19,6 +19,9 @@ Alston track record arguments students evaluate doxastic practices reliability c
 Students should write justification case analyses beliefs evidentialist Reformed Alstonian models defeaters. Cases God beliefs mystical perceptions testimonies arguments epistemic statuses. Epistemology religious belief advanced level is case based justification essays writing. Models applied beliefs. Defeaters weighed statuses.
 
 
+Students should prepare Plantinga warrant presentations proper basicality defeaters sensus triggers seminars models. Presentations great pumpkin objections circularities basic beliefs warrants. Religious belief epistemology advanced level is Plantinga presentation practice. Objections steelmanned. Replies warrant models.
+
+
 ## Key ideas
 - Evidentialism Clifford Locke proportion assent evidences ethics belief responsibilities beliefs religious claims govern.
 - Reformed Plantinga proper basicality sensus divinitatis warrant circumstances defeaters Christian beliefs model.

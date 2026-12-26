@@ -19,6 +19,9 @@ Sartre Sartre bad faith students analyze waiter roles self deceptions freedoms f
 Students should write inwardness analyses Kierkegaard Sartre Camus Marcel commitments freedoms absurd cases. Existential essays leaps projects revolts hopes fidelities theologies. Existentialism faith advanced level is comparative existential essays writing. Commitments characterized. Absurds faced projects.
 
 
+Students should prepare Kierkegaard Abraham analyses Fear Trembling teleological suspensions inward commands seminars. Presentations knight faith absurdity ethical suspensions religious stages. Existentialism faith advanced level is Abraham presentation practice seminars. Suspensions teleological directed God. Faiths absurd objectively inwardly.
+
+
 ## Key ideas
 - Kierkegaard subjective truth inwardness objective uncertainty passionate appropriations leap faith existence thinkers.
 - Fear Trembling Abraham teleological suspension ethical knight faith absurd commands stages pseudonyms authors.

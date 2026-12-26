@@ -19,6 +19,9 @@ Swinburne analytic theism students study Bayesian arguments God existence simpli
 Students should write argument evaluation essays premises validities soundnesses objections replies theisms atheisms. Essays analytic arguments formalizations scholars debates cumulative. Analytic philosophy religion advanced level is comparative argument essays writing. Validities checked. Soundnesses argued.
 
 
+Students should prepare modal argument presentations ontological Plantinga possibles maximal greatness premises vulnerabilities. Presentations modal formalizations possibility assumptions critics examiners questions. Analytic religion advanced level is modal presentation practice seminars. Possibilities assumed explicitly. Validities modal logics check systems.
+
+
 ## Key ideas
 - Ontological Anselm perfect being Plantinga modal maximal greatness possible necessary existences arguments formalize.
 - Cosmological kalam Leibniz Craig beginnings causes contingency sufficient reasons necessary beings premises reconstruct.

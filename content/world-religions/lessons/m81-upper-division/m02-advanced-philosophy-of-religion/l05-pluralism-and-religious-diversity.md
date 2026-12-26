@@ -19,6 +19,9 @@ Religious diversity demographic arguments students survey world religions adhere
 Students should write salvific diversity evaluations Hick inclusivist exclusivist models truth claims cases. Comparative soteriology essays Real incarnations anonymous graces contradictions. Pluralism diversity advanced level is comparative salvific essays writing. Models weighed. Contradictions confronted honestly.
 
 
+Students should prepare Hick hypothesis presentations Real noumenon incarnation contradictions phenomenal responses seminars. Presentations Kantian Real distinctions salvific transformations critics challenges. Pluralism diversity advanced level is Hick presentation practice. Hypothesis steelmanned. Objections answered Hickians critics.
+
+
 ## Key ideas
 - Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
 - Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.

@@ -25,7 +25,7 @@ Students should evaluate proportionality intuitions finite crimes eternal punish
 
 
 Students should write proportionality evaluations essays traditional annihilation universalist justice models cases weighed. Essays finite sins eternal sanctions restorative ends biblical texts. Doctrine hell advanced level is comparative hell essays. Justices weighed. Texts exegeted.
-
+ Weighed justice models essays proportionality biblical texts students exegete comparatively.
 
 ## Key ideas
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.

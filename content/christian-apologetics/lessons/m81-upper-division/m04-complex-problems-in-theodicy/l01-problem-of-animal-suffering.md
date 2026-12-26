@@ -25,7 +25,7 @@ Students should analyze wild animal suffering cases predation parasitism starvat
 
 
 Students should write animal theodicy evaluations essays wilderness compensation soul making models cases weighed. Essays Rowe arguments replies creature eschatologies cumulative. Problem animal suffering advanced level is comparative animal theodicy essays. Models weighed. Cases judged.
-
+ Comparative essays students write cumulative animal theodicy cases actually weigh models.
 
 ## Key ideas
 - Animal suffering predation parasitism wild pain innocent creatures Rowe fawn evidential arguments pose.

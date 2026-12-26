@@ -30,6 +30,8 @@ Students should also invite external auditors for methods chapters. Fresh eyes c
 
 Writers should also state when methods changed mid project. Evolving designs are normal and defensible. Concealing pivots undermines credibility.
 
+Students should also revisit assumptions after fieldwork surprises. New experience should revise positionality statements. Reflexivity is iterative, not introductory boilerplate.
+
 ## Key ideas
 - Harding strong objectivity feminist standpoints reflexivity positionality insider outsider identities.
 - Bracketing epoché phenomenological assumption suspension presupposition management methods.

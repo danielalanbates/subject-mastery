@@ -30,6 +30,8 @@ Students should also rotate facilitation among members regularly. Shared ownersh
 
 Writers should also end workshops with written next steps. Verbal intentions evaporate quickly. Action lists convert critique into progress.
 
+Students should also protect workshop time from teaching cycles. Writing groups die when semesters intensify. Calendar commitments sustain momentum.
+
 ## Key ideas
 - Descriptive prescriptive feedback observations reactions interpretations actionable specific suggestions.
 - Timed writes silent readings structured rounds author silence facilitator timekeeper scribe roles.

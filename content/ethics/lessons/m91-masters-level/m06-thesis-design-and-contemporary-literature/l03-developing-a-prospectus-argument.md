@@ -30,6 +30,8 @@ Students should also rehearse prospectus defenses with peers. Mock questions exp
 
 Writers should also version prospectus drafts with dates. Committees should see the current text clearly. Version discipline prevents contradictory copies circulating.
 
+Students should also align budgets with chapter plans. Unfunded fieldwork chapters are fantasy. Resource plans belong in prospectuses.
+
 ## Key ideas
 - Prospectus abstract introduction questions thesis literature chapters methods workplan timelines.
 - Committee criteria significance originality feasibility clarity expertise sources access.

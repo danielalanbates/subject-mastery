@@ -22,6 +22,12 @@ Students should also study metrics through downloads citations altmetrics reache
 
 Students should also examine imperial borderlands frontiers next module following themes following sequence following imperial borderlands frontiers following. Students should assess preservations repositories identifiers links rots platforms. Partnerships sustainabilities feedbacks inclusivity. Graduate digital publishers should master engagement. Engagement thus publics scholarship archaeology students connect.
 
+Students should also co create content with local communities. Top down messaging misses local priorities. Partnerships improve relevance and trust together.
+
+Editors should also update digital pages as knowledge changes. Static web exhibits fossilize outdated claims. Version dates signal living scholarship.
+
+Teams should also measure who is not reached. Audience gaps reveal accessibility and language barriers. Outreach should target excluded groups deliberately.
+
 ## Key ideas
 - Gold green diamond open access preprints repositories licenses Creative Commons BY publication routes.
 - Multimedia storytelling blogs podcasts videos maps timelines exhibitions workshops digital narratives.

@@ -22,6 +22,10 @@ Students should also study reviews through panels merits impacts feasibilities r
 
 Students should also examine GIS spatial analysis archaeology next lesson following themes following sequence following research design digital methods following. Students should assess owners sections editors integrations partners. Disseminations publications datasets engagements publics. Graduate archaeological project designers should master grants. Writing thus fundable ancient research students secure execute.
 
+Students should also align budgets with workplans task by task. Reviewers detect invented numbers quickly. Justifications should tie costs to activities concretely.
+
+Reviewers should also reward risk honesty. Acknowledged uncertainties with mitigation plans beat false certainty. Feasibility includes contingency thinking.
+
 ## Key ideas
 - Broad puzzles specific testable research questions hypotheses theories gaps regions periods materials.
 - NEH NSF ERC agencies missions priorities guidelines formats deadlines eligibilities alignments.

@@ -22,6 +22,10 @@ Students should also study publishing through archives repositories viewers appl
 
 Students should also examine database design linked open data next lesson following themes following sequence following research design digital methods following. Students should assess geometries warps accuracies reports products. Uncertainties decisions sources London Charters. Graduate virtual archaeologists should master digital reconstructions. Reconstruction thus pasts models students access explore.
 
+Students should also benchmark mesh accuracy against taped measurements. Visual plausibility is not metrical accuracy. Reports should state errors in millimeters honestly.
+
+Reconstructors should also invite peer review of hypotheses. Alternative reconstructions expose hidden assumptions. Shared paradata strengthens interpretation debates.
+
 ## Key ideas
 - SfM MVS photogrammetry overlaps calibrations tie points dense clouds meshes textures orthophotos.
 - GCP scales distances controls accuracy reports LiDAR structured light laser scanning registrations.

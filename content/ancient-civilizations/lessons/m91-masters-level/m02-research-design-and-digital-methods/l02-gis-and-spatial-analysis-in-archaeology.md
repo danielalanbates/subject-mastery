@@ -22,6 +22,10 @@ Students should also study ethics through loadings lootings maskings coordinates
 
 Students should also examine three dimensional modeling photogrammetry virtual reconstruction next lesson following themes following sequence following research design digital methods following. Students should assess datums shifts meters hundreds metadata. Uncertainties maps scales communications. Graduate spatial archaeologists should master GIS methods. Analysis thus landscapes patterns places students analyze.
 
+Students should also ground truth remote sensing anomalies. Imagery interpretations require field confirmation. Local knowledge often corrects algorithmic guesses.
+
+Modelers should also report false positive rates. Predictive maps that overpredict waste survey budgets. Precision matters alongside recall.
+
 ## Key ideas
 - Points lines polygons rasters attributes topologies projections coordinates GIS layers georeferencing.
 - Least cost paths viewsheds intervisibility catchment territories landscape movement analyses.

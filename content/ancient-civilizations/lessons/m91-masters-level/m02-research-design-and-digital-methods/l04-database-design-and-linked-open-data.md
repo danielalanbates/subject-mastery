@@ -22,6 +22,10 @@ Students should also study SPARQL through queries federated datasets endpoints. 
 
 Students should also examine digital publication public engagement final lesson following themes following sequence following research design digital methods following. Students should assess changes fields questions evolutions scripts migrations. Changelogs trends interpretations users. Graduate archaeological informaticists should master linked data. Data thus interoperable records pasts students connect.
 
+Students should also test queries against research questions first. Schemas designed without queries fail users. Example questions should drive table structures.
+
+Curators should also publish vocabularies as linked data. Controlled terms themselves need identifiers. Reusable lists multiply interoperability value.
+
 ## Key ideas
 - Relational tables primary foreign keys normalization entities sites artifacts contexts schemas constraints.
 - RDF triples subjects predicates objects URIs linked open data vocabularies namespaces publication.

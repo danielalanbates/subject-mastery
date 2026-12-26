@@ -26,6 +26,9 @@ Students should write qualia descriptions colors pains sounds first person argum
 Students should evaluate integrated information theory claims consciousness quantities scientific tests falsifiability. IIT axioms postulates predictions neuroscience tests critics. Consciousness advanced level is scientific consciousness theories assessments. Quantities measure phi. Feelings remain gaps.
 
 
+Students should assess illusionism claims experiences seemings realities theories errors introspection. Illusionists phenomenal beliefs false seemings consciousness explanations. Hard problem advanced level is illusionist consciousness critiques. Seemings explained illusion. Feelings denied eliminatively.
+
+
 ## Key ideas
 - Easy problems functions mechanisms access consciousness neural correlates discriminate integrate report explain.
 - Hard problem Chalmers subjective experiences qualia physical facts explanatory gaps arise why.

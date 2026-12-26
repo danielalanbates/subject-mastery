@@ -26,6 +26,9 @@ Students should diagram Descartes real distinction arguments premises objections
 Students should compare dualist physicalist emergent person theories cases split brain NDE resurrection survivals. Case studies persons metaphysics evidences integrate philosophies theologies. Human person advanced level is case based anthropology. Cases test theories. Persons unify evidences.
 
 
+Students should critique Descartes God veracity foundations real distinction arguments circularity objections. Cartesian circle critics clear distinct ideas God guarantee leverage. Dualism advanced level is Cartesian circle scholarship. Certainties question. Arguments circle allegedly.
+
+
 ## Key ideas
 - Substance dualism minds bodies distinct substances Descartes thinking extension real distinction argue.
 - Cogito clear distinct separability God veracity arguments Cartesian metaphysical foundations build.

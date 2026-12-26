@@ -26,6 +26,9 @@ Students should diagram Lewis argument premises conclusions pictorial logical re
 Students should examine inference acts normativity logical laws minds ought premises conclusions obligations. Normative reasoning standards physical descriptions ought gaps arguments. Reason advanced level is normativity logic metaphysics. Atoms describe. Norms prescribe inferences bindingly.
 
 
+Students should test functionalist replies Lewis pictorial argument implemented inferences logical relations physical realizers. Multiple realizability functions neurons computers analogies reasoning processes. Argument reason advanced level is functionalist reply evaluations. Realizers implement inferences. Pictorial relations physicalize computationally.
+
+
 ## Key ideas
 - Lewis reason argument thoughts logical relations premises conclusions grounds neurons causes reduce cannot.
 - Pictorial spatial arrays atoms brains reasoning wholes parts inferences logical bridges require.

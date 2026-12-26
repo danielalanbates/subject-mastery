@@ -26,6 +26,9 @@ Students should case analyze responsibility actions physicalist compatibilist li
 Students should connect agency providence grace theologies determinisms libertarianisms synergisms doctrines freedom. Calvinist Armenian compatibilist libertarian grace models philosophical freedoms. Physicalism agency advanced level is theological freedom metaphysics. Grace moves agents. Freedoms respond.
 
 
+Quantum indeterminacy libertarian freedoms students examine randomness gaps agent control luck problems. Indeterministic events choices responsibilities luck objections. Agency advanced level is quantum freedom debates. Random breaks determinism. Control lacks luckily.
+
+
 ## Key ideas
 - Physicalism supervenience physical facts minds everything bodily bases derive ontologically depend claims.
 - Causal closure physical completeness conservation laws mental causation exclusion overdetermination problems raise.

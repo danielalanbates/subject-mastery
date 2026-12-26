@@ -24,6 +24,9 @@ Students should diagram form matter substances organisms faculties powers person
 Students should compare resurrection identities Locke memory soul form body criteria persons persistence. Resurrection numerical identity students theologians philosophers debates. Integrated self advanced level is person persistence after death. Forms persist souls. Matters rejoin persons resurrected.
 
 
+Students should read Aquinas soul subsistence texts primary arguments intellection separability operations. Primary Thomistic passages anthropology seminars. Hylomorphism integrated self advanced level is Aquinas primary texts study. Intellects operation subsist. Souls separate incomplete.
+
+
 ## Key ideas
 - Hylomorphism form actualizes matter potency substances soul living body form functions define.
 - Aristotle soul faculties nutrition perception thought hierarchy organisms living substances organize.

@@ -24,6 +24,8 @@ Students should also study Fanon Frantz colonial psychologies deeply. Black Skin
 
 Students should also connect discourse analysis land restitution movements. Colonial representations justify dispossession materially. Counter narratives support sovereignty claims legally politically. Analysis serves material justice.
 
+Students should also consult indigenous language revitalization scholars. Community linguists govern representation priorities. Authority sharing is decolonial method.
+
 ## Key ideas
 - Said Orientalism East West discourses representations Others colonial knowledge power.
 - Bhabha hybridity mimicry ambivalence third space negotiation colonial authority.

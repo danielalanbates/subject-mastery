@@ -24,6 +24,8 @@ Students should also study hospitality rhetorics guest host conventions. Politen
 
 Students should also connect translation to diplomacy speech adaptations. International addresses recalibrate appeals audiences. State rhetoric travels interculturally carefully. Strategy prevents offense failures.
 
+Students should also interview diplomats speech adaptations practical. Practitioners reveal calibration audience strategies. Testimony enriches translation theory.
+
 ## Key ideas
 - Kaplan contrastive rhetoric thought patterns paragraph organization cultural discourse.
 - Connor intercultural rhetoric revisions contrastive studies variation individual groups.

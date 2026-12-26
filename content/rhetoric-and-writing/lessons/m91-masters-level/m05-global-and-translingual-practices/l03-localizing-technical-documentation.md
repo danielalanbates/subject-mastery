@@ -24,6 +24,8 @@ Students should also address right to left interface design. Arabic Hebrew layou
 
 Students should also study accessibility localization together. Screen readers and captions vary languages. Inclusive global products need both. Standards converge documentation quality.
 
+Students should also test manuals task completion locales measured. Usability metrics quantify localization success. Evidence guides revision priorities.
+
 ## Key ideas
 - Internationalization strings externalization locale ready design software interfaces manuals.
 - Localization conventions dates numbers currencies formats culturally adapted documentation help.

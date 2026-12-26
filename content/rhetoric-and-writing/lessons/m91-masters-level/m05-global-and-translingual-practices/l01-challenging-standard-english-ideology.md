@@ -24,6 +24,8 @@ Students should also study English only policies movements resistance. Language 
 
 Students should also connect translingualism to AI writing tools. Translation technologies shape language norms. Multilingual writers negotiate machine mediation. New infrastructures reproduce standards.
 
+Students should also study accent bias hiring materials audibly. Voice discrimination persists professional gatekeeping. Linguistic justice challenges phonetic prejudice.
+
 ## Key ideas
 - Standard English ideology native speaker myth correctness intelligibility deficit discourses.
 - Matsuda Canagarajah translingual practices repertoires negotiations resources writers multilingual.

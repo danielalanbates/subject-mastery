@@ -24,6 +24,8 @@ Students should also address interpretation and translation in dialogues. Multil
 
 Students should also study restorative justice dialogues applications. Conflict transformation uses facilitated listening. Cross cultural mediation resolves disputes relationally. Dialogue heals institutions too.
 
+Students should also pilot dialogues small groups before scaling. Trials reveal facilitation friction early. Piloting improves large designs.
+
 ## Key ideas
 - Bohm dialogue suspension assumptions listening facilitation protocols ground rules.
 - Freire dialogical pedagogy conscientization banking model problem posing education.

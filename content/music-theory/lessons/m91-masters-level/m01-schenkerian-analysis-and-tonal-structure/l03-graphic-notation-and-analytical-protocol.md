@@ -32,6 +32,8 @@ Students should also archive graph drafts with dates. Revision history documents
 
 Students should also color code levels consistently always. Chromatic discipline aids hierarchical reading.
 
+Students should also proof graphs against scores measurewise. Misreadings multiply through copying errors.
+
 ## Key ideas
 - Stem directions upper lower voices beam groupings slurs ties prolongation spans.
 - Filled open noteheads durations values scale degrees harmonic figures labels annotations.

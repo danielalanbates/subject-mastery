@@ -32,6 +32,8 @@ Students should also mark cover tones colorfully distinct. Visual coding clarifi
 
 Students should also compare middlegrounds across editions. Editorial variants affect prolongational readings.
 
+Students should also test spans by singing basses alone. Harmonic skeletons become audible quickly.
+
 ## Key ideas
 - Neighbor notes upper lower complete incomplete passing tones stepwise filling.
 - Arpeggiations unfoldings chord spans prolongation tonal stabilization middleground.

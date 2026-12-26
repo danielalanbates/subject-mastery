@@ -32,6 +32,8 @@ Students should also assign critique and defense debates paired. Advocacy exerci
 
 Students should also update syllabi with recent critiques annually. Theory curricula should track living debates.
 
+Students should also invite cognitive scientists into theory seminars. Hearing research challenges introspective claims productively.
+
 ## Key ideas
 - Feminist critiques McClary tonal teleology gender codings organicism canon exclusions.
 - Schenker German nationalism ideology history tools founder politics ethical inheritance.

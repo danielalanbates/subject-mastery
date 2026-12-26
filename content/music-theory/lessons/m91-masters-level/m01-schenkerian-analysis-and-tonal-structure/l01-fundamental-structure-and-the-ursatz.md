@@ -32,6 +32,8 @@ Students should also memorize masterwork Ursatze comparatively. Repertory patter
 
 Students should also defend Ursatz choices orally timed. Verbal argument reveals graph assumptions clearly.
 
+Students should also study interrupted Ursatze specifically. Deviations illuminate fundamental expectations.
+
 ## Key ideas
 - Ursatz fundamental structure Urlinie scale degree descent bass arpeggiation tonic dominant.
 - Background middleground foreground layers prolongation reduction stepwise voice leading.

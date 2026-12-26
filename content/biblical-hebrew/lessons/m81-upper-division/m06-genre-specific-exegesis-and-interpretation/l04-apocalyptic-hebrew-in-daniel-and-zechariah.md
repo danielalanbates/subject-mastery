@@ -25,6 +25,9 @@ Daniel statue metals head gold silver bronze iron feet clay kingdoms successions
 Zechariah horses night patrol students interpret earth rest oppressors ages temple judgments. Horses colored riders patrols reports rest after exile oppressions. Students should map Zechariah vision cycles historical contexts Darius. Hebrew apocalyptic advanced level is Zechariah patrol visions temple. Horses report earth. Riders rest judgments pending.
  Kingdom identification arguments Daniel require historical evidence beyond symbol resemblance alone.
 
+Zechariah measuring vision students interpret Jerusalem city measuring lines lengths restoration promises. Measuring man city prosperity populations growth temple rebuilding. Students should map Zechariah middle visions theologies. Apocalyptic Hebrew advanced level is Zechariah restoration visions. City measured. Prosperity promised post exile.
+
+
 ## Key ideas
 - Daniel visions beasts horns kingdoms interpreters angelic dialogues Aramaic Hebrew bilingual reports frame.
 - Zechariah night visions horses horns lampstand measuring cycles Darius temple rebuilding sequences form.

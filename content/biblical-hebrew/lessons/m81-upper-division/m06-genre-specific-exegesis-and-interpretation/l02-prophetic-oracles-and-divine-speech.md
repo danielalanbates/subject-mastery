@@ -25,6 +25,9 @@ Rib lawsuits students map Isaiah Hosea warrants charges sentences covenant crime
 Salvation remnant oracles students parse returns remainders holy seeds futures consolations. Remnant theologies purifications regatherings new hearts spirits promises. Students should trace remnant syntaxes prophets. Divine speech advanced level is remnant salvation grammar. Remnants return. Hearts renew prophetically.
  Lawsuit diagrams rib oracles make covenant charges verdicts visible students analysis.
 
+Comfort oracles students map Isaiah forty onward shepherd king creator redeemer promises returns. Comfort syntax futures exiles restorations new exodus. Students should outline comfort oracle sequences themes. Prophetic oracles advanced level is salvation promise grammar. Comforts speak kindly. Returns promise exiles.
+
+
 ## Key ideas
 - Messenger formulas koh amar YHWH thus says LORD prophetic speech introductions frame oracles.
 - Word came prophetic call vision event introductions speakers mediators audiences bracket frames.

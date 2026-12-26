@@ -24,6 +24,14 @@ Students should also study numerical sayings in proverbs. How many constructions
 
 Students should finally present a feature analysis comparing Proverbs, Job, and Qohelet. The presentation should rank shared and divergent features. Students conclude by defining wisdom grammar. Definition earned from evidence beats inherited labels.
 
+Students should also study imperative chains in instruction speeches. Direct commands punctuate proverbial reasoning pedagogically.
+
+Students should also catalogue comparisons introduced by like and as. Simile frames carry wisdom analogies compactly.
+
+Students should also examine rhetorical questions in wisdom dialogues. Questions press hearers toward self verdicts.
+
+Students should also trace first person sage voice in Qohelet. Autobiographical framing authenticates observation claims there.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

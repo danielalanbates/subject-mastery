@@ -24,6 +24,14 @@ Students should also examine pseudonymity signals in apocalyptic attribution. An
 
 Students should finally present a late grammar and imagery analysis of one Daniel vision. The presentation should integrate lexical dating with symbolic decoding. Students conclude by ranking datable features. Integrated method is the lesson's aim.
 
+Students should also study numerical symbolism in apocalyptic timetables. Numbers encode destinies rather than mere counts there.
+
+Students should also catalogue angelic interpreter speeches across visions. Interpretation frames convert images into verdicts.
+
+Students should also examine sealed book imagery in vision closings. Sealing motifs claim predetermined revelation control.
+
+Students should also trace withholding formulas in apocalyptic speech. Shut up sayings heighten mystery toward end times.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

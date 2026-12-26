@@ -24,6 +24,14 @@ Students should also collect hapax theological terms and their field contexts. R
 
 Students should finally present a semantic field analysis with a drawn map. The presentation should defend boundaries and memberships. Students conclude by stating theological implications carefully. Lexicography serves theology best when restrained.
 
+Students should also map the field of blood and life terms. Vitality vocabulary clusters around nephesh and dam usage.
+
+Students should also study verbal fields for divine action. Verbs of creating, judging, and redeeming form theological clusters.
+
+Students should also catalogue title fields for God. King, judge, shepherd, and father titles organize theology lexically.
+
+Students should also examine oath vocabulary as covenant field core. Swearing terms anchor treaty semantics regionally.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

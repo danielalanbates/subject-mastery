@@ -24,6 +24,14 @@ Students should also study numerals and tariff phrases in penalty clauses. Fixed
 
 Students should finally present a parsed legal pericope with a translation reflecting clause structure. The translation should bracket protasis and apodosis visibly. Students conclude by defending one scope decision. Scope decisions shape doctrine and ethics.
 
+Students should also study conditional syntax in treaty curses. Sanction lists extend casuistic grammar to covenant enforcement.
+
+Students should also parse penalty gradations from injury to death. Graded sanctions show proportionality encoded syntactically.
+
+Students should also examine witness requirements inside legal syntax. Evidentiary clauses condition verdicts procedurally.
+
+Students should also compare dowry and bridewealth clauses across legal corpora. Economic casuistry reveals household law grammar.
+
 ## Key ideas
 - Legal casuistic syntax ki protasis apodosis rulings conditional case architecture biblical law.
 - Weqatal apodosis versus wayyiqtol narrative function verb form distinction careful parsing.

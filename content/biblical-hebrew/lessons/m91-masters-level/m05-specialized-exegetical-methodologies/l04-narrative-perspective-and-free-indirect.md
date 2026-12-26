@@ -24,6 +24,14 @@ Students should also examine perspective in parables and allegories. Parable nar
 
 Students should finally present a perspective analysis of a chapter with a knowledge chart. The presentation should defend focalization assignments. Students conclude by ranking perspective claims. Calibrated perspective work is graduate skill.
 
+Students should also study narrator comments on character motives. Motive ascriptions guide reader sympathy directly.
+
+Students should also track perception verbs as focalization signals. Seeing and hearing verbs often mark focal shifts.
+
+Students should also examine scene transitions between focalizers. Transitions test tracking across perspective changes.
+
+Students should also compare biblical withholding with modern suspense craft. Delayed disclosure techniques span millennia recognizably.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

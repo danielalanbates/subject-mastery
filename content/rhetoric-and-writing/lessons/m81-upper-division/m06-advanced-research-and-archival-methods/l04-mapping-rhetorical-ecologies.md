@@ -15,6 +15,9 @@ Ecological interventions ethics students should deliberate before proposing chan
 Temporal ecologies rhythms cycles systems students map calendars. Academic semesters fiscal years publishing cycles seasonal community patterns writing activities temporal scaffolds. Technologies update cycles platform changes actors habits destabilize maps snapshots dated quickly. Students ecological reports should timestamp maps update mechanisms longitudinal waves follow systems changes. Mapping rhetorical ecologies advanced level is systems research intervention ethics integrated. Students mapping participatorily intervene responsibly habitats writing. Systems shift. Maps date. Relationships endure.
 
 
+Comparative ecology studies settings students contrast cases systems vary. University writing programs workplace departments community organizations schools hospitals each ecologies actors technologies genres constraints unique configurations. Comparative maps principles transfer contexts local configurations recommendations adapt. Students ecological researchers should resist universal best practice claims maps contexts specifics support. Mapping rhetorical ecologies advanced level is comparative systems fieldwork. Cases contrast. Principles localize. Interventions fit habitats.
+
+
 ## Key ideas
 - Rhetorical ecologies systems texts actors places technologies times mutually constitute writing activity.
 - Edbauer dynamic exigence revisions Bitzer situations actors environments interact emergently.

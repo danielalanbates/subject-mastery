@@ -15,6 +15,9 @@ Committee reading practices prospectuses students should anticipate workload rea
 Post approval prospectus functions project management contract students revisit milestones. Advisors committees milestones meetings progress reports amendments scope changes ethics approvals modifications plans prospectus baselines deviations justify. Students deviating approved designs methods data sources should consult advisors amendments documented before implementation. Thesis writing chapters prospectus sections expand arguments evidence analyses. Senior thesis prospectus advanced level is contract proposal scholarly project management foundation. Students treating prospectuses living plans complete theses committees approve confidently. Approve honestly. Amend transparently. Finish demonstrably.
 
 
+Budget timelines prospectus sections students often underdevelop compared literature reviews. Library interlibrary costs archive travel participant incentives transcription equipment software access fees timelines sum project resources realistic totals. Committees funders institutional grants small awards applications budgets prospectus evidence financial planning competencies careers require. Students should consult grants offices library specialists service units costs hidden project plans. Prospectus credibility feasibility numbers working budgets demonstrate. Plans funded are plans finishable.
+
+
 ## Key ideas
 - Thesis prospectus proposes question literature methods timeline significance committees evaluate feasibility promise.
 - Architecture abstracts reviews frameworks methods budgets schedules mirror rubric sections evaluators check.

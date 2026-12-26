@@ -15,6 +15,9 @@ Researcher archivist relationships deserve cultivation students building archiva
 Digital surrogates limitations material evidence students should understand before substituting scans visits. Paper watermarks bindings annotations inks attachments physical clues digital images flatten lose. Metadata descriptions digital portals selective priorities researchers cannot assume complete collections represented online. Hybrid strategies digital surveys identify relevant physical visits verify depths contexts materiality arguments need. Students budgets timelines plan travel digitization fees reproduction rights costs in advance grant archival requests. Primary source research archives advanced level is relational material evidence gathering. Archivists guide. Materials testify physically. Methods honor both.
 
 
+Students budgets should include digitization fees travel reproduction rights requests timelines beyond library visits alone. Grant proposals archival projects funders expect archival access letters repository confirmations evidence feasibility plans. Research diaries one archive lead questions next repositories comparative collections searches iteratively refine. Archival serendipity browsing adjacent boxes unexpected materials discoveries serendipitous researchers leave slack schedules find. Structured search strategies serendipity openness balance archival craft novices learn visiting collections iteratively. Provenance research questions evolve documents encountered conversations archivists holdings direct.
+
+
 ## Key ideas
 - Archival research surveys repositories finding aids access systems prior visits planning.
 - Provenance appraisal selection preservation chains shape surviving documents evidence bases.

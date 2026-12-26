@@ -15,6 +15,9 @@ Longitudinal qualitative designs writing development students should appreciate 
 Mixed methods integrations qualitative quantitative strands students advanced designs combine. Survey distributions interview depths articulate complementary evidence phenomena writing behaviors attitudes each questions fit. Sequential exploratory explanatory designs strands order rationales integration points analysis reporting. Students should not append token interviews quantitative studies qualitative decorations reviewers detect. Integration joint displays meta inferences mixed methods rigor fields codify. Qualitative methods writing studies advanced level is interpretive field inquiry writing lives practices. Students aligning designs analyses ethics produce knowledge classrooms professions use. Depth justifies methods. Contexts justify claims.
 
 
+Reporting qualitative findings narrative evidence balance students should master. Thick description excerpts participant voices analytic claims threaded findings sections readers evaluate interpretations grounded data. Counts qualitative samples occasionally orient readers frequencies themes without pseudo statistical quantizing errors. Limitations transferability contexts readers judge applicability settings new. Students qualitative reports should state sampling logic analytic procedures researcher roles ethics approvals methods transparency sections journals require. Qualitative methods writing studies advanced level trustworthy interpretive scholarship requires reporting discipline. Voices evidence. Analyses argue. Limits transfer.
+
+
 ## Key ideas
 - Qualitative writing studies methods case ethnography interview artifact protocol designs fit questions.
 - Coding themes constant comparison analysis transparency trustworthiness criteria Lincoln Guba.

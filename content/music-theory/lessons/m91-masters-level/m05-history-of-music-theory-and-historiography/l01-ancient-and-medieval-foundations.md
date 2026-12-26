@@ -24,6 +24,8 @@ Students should also study Islamic theory transmissions comparatively. Al Farabi
 
 Students should also connect chant notation lessons modern pedagogy. Neumes teach phrasing before staff literacy. Early notation remains performance training. History enriches teaching.
 
+Students should also tune monochords to ratios aurally. Embodied intervals teach Pythagorean divisions. Hearing mathematics precedes notation.
+
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.

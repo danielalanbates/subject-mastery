@@ -24,6 +24,8 @@ Students should also study d Alembert elements dissemination. Rameau ideas sprea
 
 Students should also connect functional harmony to jazz pedagogy. II V I progressions descend functionally now. Popular teaching inherits nineteenth harmonies. Lineages continue transformed.
 
+Students should also realize thoroughbass in ensemble settings. Continuo parts teach harmony interactively. Collaboration clarifies figured bass.
+
 ## Key ideas
 - Rameau fundamental bass corps sonore Generation harmonique resonating harmonic bodies.
 - Thoroughbass continuo figured bass realizations keyboard practice functional hearing.

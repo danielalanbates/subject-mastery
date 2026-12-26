@@ -24,6 +24,8 @@ Students should also study translation histories into English. Schenker receptio
 
 Students should also connect German theory to conservatory teaching. Harmonielehre classes transmitted functions institutionally. Pedagogy preserved systems across regimes. Schools carry theories.
 
+Students should also translate key German terms carefully. Ursatz and Funktion resist simple equivalents. Terminology choices carry theory.
+
 ## Key ideas
 - Riemann functions dualism parallels mediants Harmonielehre German pedagogical systems.
 - Schenker Ursatz Urlinie organic wholes backgrounds Kurth energetic lines romantic.

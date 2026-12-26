@@ -24,6 +24,8 @@ Students should also study music theory pedagogy journals specifically. Teaching
 
 Students should also connect American theory to popular music studies. Rock and jazz analysis entered curricula from margins. Repertory expansion transformed examples. Pluralism has American roots too.
 
+Students should also compare Piston editions example by example. Canon shifts appear in choices concrete. Editions document pedagogical history.
+
 ## Key ideas
 - Piston Harmony textbooks counterpoint orchestration curricula editions revisions American pedagogy.
 - Forte set theory pitch classes prime forms Babbitt serialism Princeton universities.

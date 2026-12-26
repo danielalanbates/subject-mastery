@@ -24,6 +24,8 @@ Students should also address precarious academic labor debates. Contingent teach
 
 Students should also build international theory networks collaboratively. Translation and exchange decenter Anglophone dominance. Global musicologies pluralize knowledge production. Collaboration is decolonization infrastructure.
 
+Students should also publish syllabi openly for peer review. Transparent curricula invite improvement suggestions. Openness builds public trust.
+
 ## Key ideas
 - Theoretical pluralism Schenker set transformational cognitive methods coexist monopolies rejected.
 - Canon inclusions composers repertories Eurocentrism audits syllabi decolonial critiques.

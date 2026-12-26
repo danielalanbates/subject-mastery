@@ -30,7 +30,7 @@ Students should also graph rival fundamentals side by side. Comparison exposes d
 
 Students should also memorize masterwork Ursatze comparatively. Repertory patterns train structural intuition.
 
-Students should also defend Ursatz choices orally timed. Verbal argument reveals graph assumptions
+Students should also defend Ursatz choices orally timed. Verbal argument reveals graph assumptions clearly.
 
 Students should also study interrupted Ursatze specifically. Deviations illuminate fundamental expectations.
 

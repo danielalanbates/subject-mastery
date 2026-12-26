@@ -26,7 +26,7 @@ Students should also prepare visual summaries for defenses. Slides structure con
 
 Students should also plan post defense revision schedules immediately. Momentum after vivas decays quickly. Correction deadlines need calendar blocking. Completion favors prompt follow through.
 
-Students should also bring printed correction copies to meetings. Examiners appreciate offline access during discussion. Preparation materials signal seriousness
+Students should also bring printed correction copies to meetings. Examiners appreciate offline access during discussion. Preparation materials signal seriousness clearly.
 
 Candidates should also thank committees warmly at close. Collegial endings matter professionally. Gratitude is part of examination conduct.
 

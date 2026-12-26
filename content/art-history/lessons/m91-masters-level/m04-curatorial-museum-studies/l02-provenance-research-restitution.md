@@ -28,7 +28,7 @@ Students should also fund provenance staff permanently. Ad hoc projects miss col
 
 Students should also search dealer stock books systematically. Commercial archives preserve ownership traces well.
 
-Students should also publish negative findings transparently. Dead ends prevent repeated claim research wastefully duplicated elsewhere
+Students should also publish negative findings transparently. Dead ends prevent repeated claim research wastefully duplicated elsewhere indeed.
 
 Students should also consult conservation before loan commitments. Condition limits should govern touring decisions.
 

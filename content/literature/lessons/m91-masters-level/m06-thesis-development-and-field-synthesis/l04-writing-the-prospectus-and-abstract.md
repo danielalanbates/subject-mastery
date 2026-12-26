@@ -30,7 +30,7 @@ Students should also cut prospectuses ruthlessly in revision. Length signals ins
 
 Writers should also circulate abstracts for timed reading tests. Twenty second comprehension is the benchmark. Clarity survives speed or fails.
 
-Students should also read abstracts aloud for rhythm. Awkward cadence signals tangled claims
+Students should also read abstracts aloud for rhythm. Awkward cadence signals tangled claims clearly.
 
 Students should also version abstracts with proposal drafts. Mismatched versions confuse evaluators entirely needlessly today right now always widely found Students should keep this checklist beside them when drafting seminar papers throughout the module.
 

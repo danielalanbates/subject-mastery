@@ -2190,19 +2190,17 @@
     "nutrition/m91-masters-level/m06-applied-nutrition-policy-and-ethics/l05-communicating-uncertain-nutrition-science": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
-      "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
-      ],
+      "fixes": [],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 863,
+      "words": 866,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }

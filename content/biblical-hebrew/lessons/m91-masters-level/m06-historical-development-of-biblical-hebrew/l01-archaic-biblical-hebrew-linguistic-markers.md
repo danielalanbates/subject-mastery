@@ -32,6 +32,10 @@ Students should also compare archaic vocabulary with inscriptional Hebrew. Inscr
 
 Students should also log archaic markers by poem and confidence. Logged clusters prevent single marker dating errors.
 
+Students should also rehearse archaic poem reading aloud. Vocal rhythm exposes ancient syntax physically.
+
+Students should also file marker dossiers with confidence grades. Filed dossiers support later dating debates efficiently.
+
 ## Key ideas
 - Archaic Biblical Hebrew markers morphology vocabulary syntax early poetry strata diagnostics.
 - Song Deborah Jacob blessing catalogues archaic forms diagnostic instincts building method.

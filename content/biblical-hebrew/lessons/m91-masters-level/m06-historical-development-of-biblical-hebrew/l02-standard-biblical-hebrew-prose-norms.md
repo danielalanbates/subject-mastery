@@ -32,6 +32,10 @@ Students should also compare nominal clause rates by book. Rates profile genre a
 
 Students should also drill paradigm generation for common verbs. Generated forms consolidate standard morphology productively.
 
+Students should also rehearse narrative chaining aloud extemporaneously. Spoken chains consolidate wayyiqtol control quickly.
+
+Students should also file frequency lists from reading samples. Filed lists set realistic vocabulary goals.
+
 ## Key ideas
 - Standard Biblical Hebrew prose norms wayyiqtol chaining paradigms monarchic classical baseline measurement.
 - Prefixed forms weqatal yiqtol future modal functions genre maps law prophecy commands.

@@ -32,6 +32,10 @@ Students should also control for book length in feature counts. Raw counts misle
 
 Students should also archive dating reports with revision histories. Versioned reports model falsifiable scholarship.
 
+Students should also rehearse dating defenses in seminar rotation. Spoken defense exposes circularity assumptions quickly.
+
+Students should also file feature databases with anchor notes. Filed databases make revision transparent to peers.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

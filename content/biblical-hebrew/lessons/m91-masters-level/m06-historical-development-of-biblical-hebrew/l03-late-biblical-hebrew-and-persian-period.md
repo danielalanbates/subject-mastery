@@ -32,6 +32,10 @@ Students should also examine late prepositional phrases of time. Temporal phrasi
 
 Students should also log loanwords by semantic domain in Ezra. Domain logs date imperial contact precisely.
 
+Students should also rehearse late clause parsing aloud. Spoken parsing exposes analytic syntax differences clearly.
+
+Students should also file late feature checklists with counts. Filed checklists prevent impressionistic dating claims.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

@@ -32,6 +32,10 @@ Students should also examine euphemistic substitutions in copied texts. Reverent
 
 Students should also log harmonizations by motive category. Motive logs convert variants into editorial history.
 
+Students should also rehearse parallel collation aloud clause by clause. Spoken collation exposes harmonization direction audibly.
+
+Students should also file intervention dossiers by motive type. Filed dossiers support edition comparisons later.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

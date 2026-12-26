@@ -17,7 +17,7 @@ Students should design a tuned absorber for a machine frame resonance in a worke
 
 
 Students should conclude by comparing passive, active, and semiactive isolation for a precision instrument in a decision essay. Passive mounts win on simplicity and fail-safe behaviour above resonance. Active systems win at very low frequencies where passive sags become impractical. Semiactive magnetorheological dampers adapt damping with modest power demands. Students should score each option on attenuation, stability, cost, and failure mode. Such scoring matrices mirror real procurement decisions.
-
+ Scoring matrices mirror real procurement decisions for sensitive precision instruments in laboratories.
 
 ## Key ideas
 - Passive isolators springs elastomeric air mounts stiffness static deflections natural frequencies transmissibilities frequency ratios above root two isolate.

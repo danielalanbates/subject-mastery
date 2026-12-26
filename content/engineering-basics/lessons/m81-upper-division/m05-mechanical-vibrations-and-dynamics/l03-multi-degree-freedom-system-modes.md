@@ -17,7 +17,7 @@ Students should use modal superposition to compute transient response of the two
 
 
 Students should conclude by checking modal mass participation totals in a seismic software exercise. Participations should sum to essentially all participating mass when enough modes are retained. Students should add modes until cumulative participation passes ninety percent. They should also inspect mode shapes for torsional or stray local modes. Software output without those checks misleads beginners routinely. Participation accounting is the audit trail of modal analysis.
-
+ Modal mass participation accounting is the audit trail of every credible response calculation.
 
 ## Key ideas
 - MDOF matrix equations mass stiffness damping generalized coordinates lumped masses springs couplings assemble systems.

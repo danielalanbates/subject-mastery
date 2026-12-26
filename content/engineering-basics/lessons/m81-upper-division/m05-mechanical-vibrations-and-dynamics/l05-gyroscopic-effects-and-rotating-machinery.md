@@ -17,7 +17,7 @@ Students should diagnose subsynchronous vibration in a turbine case history duri
 
 
 Students should conclude by analyzing a spacecraft reaction-wheel assembly as a gyroscopic system. Momentum wheels store angular momentum and exert gyroscopic torques during spacecraft slews. Control laws must account for coupling between wheel spin and vehicle rotation. Students should estimate the gyroscopic moment for a representative slew rate. This application shows that gyroscopic theory governs both turbines and satellites. The equations are identical; only the machinery changes.
-
+ Turbines and satellites obey identical gyroscopic equations despite very different machinery scales.
 
 ## Key ideas
 - Angular momentum Euler equations inertia tensors torque free precessions nutations rigid bodies motions derive.

@@ -17,7 +17,7 @@ Students should analyze rotating unbalance response across a critical speed in a
 
 
 Students should conclude by specifying isolation requirements for a foundation-mounted compressor. They need the operating speed, unbalance spectrum, and allowable transmitted force. From those inputs they choose mount stiffness placing the ratio safely above root two. They must still traverse resonance at startup, so damping and run-up procedure matter. Students should state the startup passage plan explicitly. Isolation design without a passage plan fails in the first week of operation.
-
+ Isolation designs without explicit startup passage plans often fail during the first week.
 
 ## Key ideas
 - Harmonic forcing sinusoidal steady particular amplitude phase frequency ratio damping magnification response functions derive.

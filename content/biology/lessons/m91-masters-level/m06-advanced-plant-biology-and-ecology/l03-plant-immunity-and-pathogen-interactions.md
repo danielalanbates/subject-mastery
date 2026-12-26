@@ -20,7 +20,7 @@ Students should also engineer resistance through susceptibility gene editing rem
 
 
 Students should also study effector-triggered susceptibility where pathogen effectors exploit host proteins for infection during molecular pathology research. Hacked susceptibility hubs including translation factors serve diverse viruses convergently. Removing hacked targets without fitness costs requires precise isoform editing. Students should screen edited lines for viral resistance breadth experimentally. Susceptibility editing opens durable resistance avenues complementing R genes.
- indeed.
+ indeed. indeed there.
 
 ## Key ideas
 - Pattern-triggered and effector-triggered immunity layers detect pathogens through surface receptors and intracellular resistance proteins.

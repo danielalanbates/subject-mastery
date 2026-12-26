@@ -40,6 +40,8 @@ Students should also grade case accuracy in peer briefings. Graded accuracy prev
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving case honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Human rights universal protections particular traditions transcending religious particularism distinct vocabularies moral communities keeping.
 - Universal Declaration postwar drafting diplomats diversity religious amid compromises influences documented assessment history.

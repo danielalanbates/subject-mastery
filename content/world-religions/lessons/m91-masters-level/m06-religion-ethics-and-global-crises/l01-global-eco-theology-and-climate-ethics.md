@@ -40,6 +40,8 @@ Students should also grade stewardship honesty in peer briefings. Graded honesty
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving stewardship honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Eco theology creation care scripture tradition ecological science climate ethics duties generations future vulnerable neighbors.
 - Radah shamar Genesis dominion semantics domination readings responsible care weighing Hebrew proof text prevention slogan.

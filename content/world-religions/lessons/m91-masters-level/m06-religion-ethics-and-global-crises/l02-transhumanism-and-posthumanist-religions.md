@@ -40,6 +40,8 @@ Students should also grade criteria clarity in peer briefings. Graded clarity pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving criteria honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Transhumanism technological transcendence biological limits enhancement machine intelligence posthumanist religions sacralized versions projects.
 - Humanity Plus singularity literature enhancement trajectories organizational manifestos founding summary neutral evaluation theological before.

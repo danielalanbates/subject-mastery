@@ -146,10 +146,10 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | World Religions | Upper Division | 30/30 | planned |
 | World Religions | Master's Level | 30/30 | planned |
 | Engineering Basics | Upper Division | 30/30 | planned |
-| Engineering Basics | Master's Level | 0/30 | planned |
+| Engineering Basics | Master's Level | 30/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 2580/2640 | |
+| **All** | | 2610/2640 | |
 
 Per module:
 

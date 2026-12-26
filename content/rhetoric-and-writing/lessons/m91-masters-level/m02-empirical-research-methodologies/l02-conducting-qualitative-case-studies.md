@@ -36,6 +36,8 @@ Students should also write case chronologies narrative wise. Timelines clarify b
 
 Students should also debrief participants after observations ends. Closing conversations honor contributions from participants.
 
+Students should also archive consent forms separately secure wise. Protection separation strengthens confidentiality practice.
+
 ## Key ideas
 - Bounded case systems Stake intrinsic instrumental Yin multiple Merriam particularistic.
 - Interviews voices perspectives observations settings artifacts practices interactions behaviors.

@@ -22,6 +22,10 @@ Students should also study audits provenances acquisitions histories collections
 
 Students should also examine network theory complexity science final lesson following themes following sequence following theoretical frameworks ancient studies following. Students should assess digital returns images datas sensitivities controls. Trust agreements grants ends. Graduate ancient studies scholars should master decolonial practices. Archaeologies thus sovereign knowledges pasts students steward.
 
+Students should also return research data in community languages. English archives may be inaccessible locally. Bilingual products increase real use.
+
+Programs should also fund descendant scholars long term. Short grants extract knowledge without building capacity. Enduring partnerships change who produces archaeology.
+
 ## Key ideas
 - Said Orientalism colonial representations museums loot classifications diffusion civilizational critiques narratives.
 - Tuhiwai Smith decolonizing methodologies indigenous knowledges research imperialism agendas protocols.

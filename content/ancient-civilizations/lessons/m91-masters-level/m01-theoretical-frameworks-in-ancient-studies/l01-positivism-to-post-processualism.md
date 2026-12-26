@@ -22,6 +22,8 @@ Students should also study assumptions through paired readings debates schools r
 
 Students should also examine Marxist political economy approaches next lesson following themes following sequence following theoretical frameworks ancient studies following. Students should assess evidences patterns symbols supports. Meaning adaptations powers practices. Graduate ancient studies scholars should master theory histories. Postprocessualism thus theory trajectories archaeology students critique inherit.
 
+Students should also teach theory through artifact case studies. Pots, houses, and burials force concrete choices. Abstract debates become tangible quickly.
+
 ## Key ideas
 - Childe culture historical typologies diffusion migration pots peoples normative trait cultures.
 - Binford New Archaeology processual systems adaptation hypothesis testing middle range theory.

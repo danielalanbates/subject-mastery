@@ -22,6 +22,8 @@ Students should also study extractions through surpluses taxes tributes rents fl
 
 Students should also examine gender agency identity studies next lesson following themes following sequence following theoretical frameworks ancient studies following. Students should assess mechanisms classes coercions traces stress. Ideologies legitimations productions distributions. Graduate ancient studies scholars should master political economy. Approaches thus material power ancient worlds students interrogate.
 
+Students should also trace surplus destinations concretely. Storage, monuments, and armies reveal extraction scales. Destination evidence grounds abstract exploitation claims.
+
 ## Key ideas
 - Historical materialism modes production forces relations base superstructure Asiatic tributary sequences.
 - Labor organization workshops households estates mines class struggle exploitation surplus extraction.

@@ -22,6 +22,10 @@ Students should also study life courses through childrens elders labors learning
 
 Students should also examine post colonial indigenous archaeologies next lesson following themes following sequence following theoretical frameworks ancient studies following. Students should assess multidimensional samplings databases bodies. Personhood practices powers categories. Graduate ancient studies scholars should master identity theories. Identity thus embodied ancient persons students recognize.
 
+Students should also include queer and nonbinary possibilities cautiously. Evidence may support diverse gender arrangements. Open questions beat forced binary assignments.
+
+Researchers should also sample burials beyond elite contexts. Rich graves dominate publications but distort norms. Representative cemeteries reveal everyday personhood.
+
 ## Key ideas
 - Conkey Gero feminist archaeologies women invisibility androcentric critiques producers traders rituals recoveries.
 - Gell distributed personhood Bourdieu habitus Giddens structuration agency practices indexes idols.

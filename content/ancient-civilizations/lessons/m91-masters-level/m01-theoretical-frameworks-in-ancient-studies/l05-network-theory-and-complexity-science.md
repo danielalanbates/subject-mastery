@@ -22,6 +22,10 @@ Students should also study archaeological constructions through artifacts simila
 
 Students should also examine research design digital methods next module following themes following sequence following research design digital methods following. Students should assess validations simulations out samples periods sites. Sensitive locations looting coordinates generalizations disclosures. Graduate complexity scientists should master ancient networks. Science thus connected pasts systems students model.
 
+Students should also compare network results across edge definitions. Robust hubs survive reasonable construction choices. Fragile rankings should not drive interpretations.
+
+Modelers should also share code and network data openly. Sensitivity analyses need replication materials. Sensitive coordinates can be generalized first.
+
 ## Key ideas
 - Nodes edges ties directions weights strengths actors sites artifacts networks definitions components.
 - Degree betweenness closeness eigenvector centralities brokerage shortest paths SNA measures.

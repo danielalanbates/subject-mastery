@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Religion nationalism modern states sacralize territory history peoplehood legitimacy instrumentalize faith states church bargains.
 - Bellah civil religion American civic rituals national creeds sacralizing prophetic critique assessment devotion idolatry distinction.

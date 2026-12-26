@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Secularization theory modernization authority transfer secular institutions classical decline prediction modern transformation revision.
 - Comte Marx positivist stages opium class power religion fate mechanisms theorists distinguished fair summary.

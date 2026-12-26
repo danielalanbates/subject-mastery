@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Rational choice religious economies participation costs rewards competition supply vitality models Stark Iannaccone.
 - Stark monopoly enervation clergy participation laziness competition energizing mechanisms fair statement first.

@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade evidence honesty in peer briefings. Graded honesty prevents slogan development theology here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving evidence honesty.
+
 ## Key ideas
 - Global justice wealthy societies duties poor neighbors borders across economic ethics markets redistribution vocation weighing.
 - Jubilee gleaning debt release Israelite responsibility laws biblical economic texts close exegesis historical context.

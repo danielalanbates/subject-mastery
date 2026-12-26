@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade case accuracy in peer briefings. Graded accuracy prevents rights slogan theology here.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving case honesty.
+
 ## Key ideas
 - Human rights universal protections particular traditions transcending religious particularism distinct vocabularies moral communities keeping.
 - Universal Declaration postwar drafting diplomats diversity religious amid compromises influences documented assessment history.

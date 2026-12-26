@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Hamiltonian mechanics phase space canonical coordinates reformulating dynamics symplectic structure preserving flows exactly equations generating.
 - Legendre transform momenta conjugate coordinates independent variables swapping roles pendulum Lagrangian Hamiltonian transforming explicitly structure canonical showing.

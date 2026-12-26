@@ -42,6 +42,8 @@ Students should also archive graded diagrams with dated revisions. Versioned gra
 
 Students should also share graded diagrams in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded diagrams with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Nonlinear vibration amplitude dependent stiffness damping oscillations bifurcation equilibria parameters varying vanishing emerging tracking analysis.
 - Duffing oscillator cubic stiffness hardening softening frequencies amplitude dependent backbone curves plotting signs both relationships amplitude frequency revealing.

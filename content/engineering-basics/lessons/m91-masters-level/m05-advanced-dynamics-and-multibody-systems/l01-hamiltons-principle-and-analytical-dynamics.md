@@ -42,6 +42,8 @@ Students should also archive graded derivations with dated revisions. Versioned 
 
 Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded derivations with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Hamilton principle action stationary true motions making intervals time over analytical dynamics energy functionals equations deriving.
 - Action integral kinetic minus potential time integrated particle equations stationarity fixed endpoints deriving concretely power variational showing.

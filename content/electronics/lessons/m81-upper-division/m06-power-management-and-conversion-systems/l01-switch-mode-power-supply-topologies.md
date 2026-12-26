@@ -19,6 +19,9 @@ Students should conclude by comparing buck, boost, and flyback topologies for th
 Students should also analyze discontinuous conduction mode small-signal behavior during seminar work. In DCM the inductor current returns to zero each cycle, changing converter order. Control gains then vary with load current in ways CCM models miss. Students should derive DCM voltage ratios and compare load regulation. Light-load efficiency characteristically sags in DCM unless burst modes intervene. Mode boundaries deserve explicit calculation in every converter design.
 
 
+Students should also calculate switch voltage stress for flyback and forward topologies in a design review. Flyback switches withstand reflected output voltage plus input and leakage ringing. Forward switches withstand twice the input in single-ended designs. Students should add snubber dissipation to efficiency budgets. Stress arithmetic decides device voltage ratings before any purchase. Waveform sketches with measured ringing belong in the review package.
+
+
 ## Key ideas
 - Buck converters duties voltage ratios inductors CCM DCM boundaries ripples capacitors synchronous rectifiers design.
 - Boost converters energy pump inductors off intervals output charges voltages steps up inputs inductively.

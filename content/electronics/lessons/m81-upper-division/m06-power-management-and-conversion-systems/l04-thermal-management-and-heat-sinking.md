@@ -19,6 +19,9 @@ Students should conclude by auditing an existing enclosure for thermal bottlenec
 Students should also apply Arrhenius acceleration thinking to electrolytic capacitor selection. Capacitor life roughly halves for every ten degree rise in core temperature. Ripple current self-heating therefore belongs in the lifetime budget. Students should estimate hot-spot temperature from ripple and ambient data. Replacing long-life capacitors is planned maintenance, not failure surprise. Thermal-electrical co-design extends service intervals measurably.
 
 
+Students should also verify heatsink mounting torque and interface pressure during assembly review. Dry or uneven interfaces dominate many thermal budgets unexpectedly. Students should inspect thermal compound coverage after a trial mount. Rework instructions should specify torque sequence and compound thickness. Assembly craft is thermal design executed by hand. Checklists should verify interfaces, not assume them.
+
+
 ## Key ideas
 - Thermal resistances junction case interface sink ambient series temperature rises power dissipations budgets sum.
 - Heatsink fins surfaces extrusions natural forced airflow velocities pressure profiles orientations convection enhance.

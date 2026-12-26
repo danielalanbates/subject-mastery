@@ -19,6 +19,9 @@ Students should conclude by running a pre-compliance conducted-emissions scan on
 Students should also separate common-mode from differential-mode noise in conducted measurements. A LISN with mode-separation networks identifies which mode dominates each frequency. Filter choices differ sharply between modes, so diagnosis precedes component selection. Students should record mode spectra before and after one filter change. That evidence discipline prevents shotgun filter loading. Mode-aware EMI work converges; mode-blind work wanders.
 
 
+Students should also review cable shield terminations during EMI laboratory work. Pigtail shields behave as inductors at high frequencies and defeat filtering. Three-hundred-sixty-degree terminations preserve shield integrity into connectors. Students should compare radiated peaks for pigtail versus circumferential terminations. Cable treatment often buys more margin than enclosure changes. Shield termination discipline is inexpensive compliance.
+
+
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
 - Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.

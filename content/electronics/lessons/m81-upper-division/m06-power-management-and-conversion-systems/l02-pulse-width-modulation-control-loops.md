@@ -19,6 +19,9 @@ Students should conclude by simulating load-step transients for voltage-mode and
 Students should also examine subharmonic oscillations in peak current-mode control during laboratory simulation. When duty exceeds one half without slope compensation, alternating wide and narrow pulses appear. Students should trigger on the switching waveform and observe period-two behaviour. Adding slope compensation removes the oscillation predictably. This pathology teaches that sampling effects are real circuit effects. Control courses that skip it produce surprised designers.
 
 
+Students should also measure loop Bode responses with a network analyzer in the laboratory session. They inject a small perturbation through a coupling network and sweep frequency. Measured crossover and margins should be compared with simulated compensator predictions. Discrepancies usually reveal layout inductance or sense-resistor parasitics. Loop measurement closes the design-verify cycle honestly. Simulation alone never proves a shipped regulator stable.
+
+
 ## Key ideas
 - Voltage mode error amplifiers compensators type II III output ESR poles zeros crossover phase margins placements.
 - Current mode senses cycle limitations slope compensations subharmonic duties half oscillations peak controls inherent protections.

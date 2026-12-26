@@ -19,6 +19,9 @@ Students should conclude by winding a small gapped inductor and measuring its in
 Students should also account for proximity-effect losses in multi-layer windings during design exercises. Alternating fields from neighbouring layers crowd current into thin conductor regions. Interleaving primary and secondary windings reduces proximity loss and leakage simultaneously. Students should compare interleaved and non-interleaved transformer hot-spot temperatures. Winding arrangement is a thermal decision as much as an electrical one. Layout sketches should show layer order explicitly.
 
 
+Students should also select core materials by frequency and flux density in a comparison exercise. Ferrites serve high frequencies at modest flux densities. Powdered iron handles higher flux with distributed gaps and softer saturation. Amorphous and nanocrystalline cores serve specialised low-loss niches. Students should justify material choice from loss curves at operating temperature. Core material is a frequency-and-flux decision, not a default.
+
+
 ## Key ideas
 - Area products core windows inductances currents flux densities frequencies Steinmetz losses selections core size method design.
 - Saturation flux peaks volt second duties temperatures curie materials ferrites powdered amorphous limits margins.

@@ -16,6 +16,8 @@ Students should also study Sayer intensive extensivity abstraction causal powers
 
 Students should also examine mixed methods qualitative GIS next module following themes following sequence following advanced mixed methods qualitative GIS following. Students should assess concept coherence packing stretching cases comparisons generalizations travel. Mechanisms tendencies open systems retroduction explanations rivals. Graduate theory crafters should use abduction realism frameworks. Framework thus guiding inquiry geography students deliberate.
 
+Students should also state what evidence would weaken each proposition. Clear disconfirming observations protect frameworks from becoming flexible stories. They also show case selectors where comparisons will be most informative.
+
 ## Key ideas
 - Frameworks questions concepts propositions mechanisms implications rivals scopes literatures gaps contributions geography research organization.
 - Peirce abduction Bhaskar retroduction critical realism empirical actual real stratified mechanisms powers tendencies open systems.

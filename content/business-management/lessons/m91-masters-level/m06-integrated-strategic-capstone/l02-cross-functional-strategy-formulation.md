@@ -26,6 +26,8 @@ Students should also scenario test formulated strategies. Plans that only work i
 
 Teams should also assign integration owners explicitly. Cross functional work without owners drifts. Named integrators resolve conflicts daily.
 
+Students should also rehearse strategy stories with frontline staff. Refinements from operators improve credibility.
+
 ## Key ideas
 - Corporate scope portfolios diversification vertical integration parenting advantages headquarters value creation.
 - Porter cost leadership differentiation focus five forces industry positioning value propositions segments.

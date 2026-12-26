@@ -26,6 +26,10 @@ Students should also translate syntheses into next role commitments. Reflections
 
 Mentors should also challenge flattering identity narratives. Supportive honesty accelerates growth more than praise. Feedback loops should continue after formal programs end.
 
+Students should also share syntheses with trusted peers. External readers spot gaps authors cannot see.
+
+Reflectors should also schedule annual revisits deliberately. Growth changes which lessons matter most.
+
 ## Key ideas
 - Kolb concrete experience reflective observation abstract conceptualization active experimentation learning cycle styles.
 - Schön reflection in action on action tacit knowing framing reflective practitioner practice.

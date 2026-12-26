@@ -26,6 +26,10 @@ Students should also protect slack for emergent work. Fully loaded plans collaps
 
 Owners should also publish dependency risks early. Hidden blockers surface too late in reviews. Transparency lets leaders reallocate help quickly.
 
+Students should also visualize critical paths publicly. Shared calendars reduce dependency surprises significantly.
+
+Teams should also protect retrospective time after milestones. Lessons captured late are usually lost forever.
+
 ## Key ideas
 - Roadmaps initiatives phases milestones deliverables dependencies owners RACI allocations budgets capacities.
 - Kaplan Norton strategy maps hypotheses cause effects balanced scorecards perspectives linkages targets.

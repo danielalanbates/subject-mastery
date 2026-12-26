@@ -26,6 +26,10 @@ Students should also review whether metrics still match strategy. Old indicators
 
 Teams should also document lessons from variance investigations. Repeating the same correction wastes learning. Action logs should become organizational memory.
 
+Students should also separate signal variances from noise. Overreacting to random swings wastes management attention.
+
+Reviews should also celebrate early problem detection. Teams that surface risks early deserve protection.
+
 ## Key ideas
 - KPI dashboards scorecards targets thresholds variances actuals budgets forecasts monitoring systems.
 - Variance investigations causes actions corrections escalations flexibilities controller analyses.

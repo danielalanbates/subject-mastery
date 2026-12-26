@@ -80,7 +80,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Computer Science | Upper Division | 30/30 | available |
 | Computer Science | Master's Level | 30/30 | planned |
 | Church History | Upper Division | 30/30 | planned |
-| Church History | Master's Level | 0/30 | planned |
+| Church History | Master's Level | 30/30 | planned |
 | Calculus | Upper Division | 30/30 | available |
 | Calculus | Master's Level | 0/30 | planned |
 | Physics | Upper Division | 30/30 | available |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1590/2640 | |
+| **All** | | 1620/2640 | |
 
 Per module:
 

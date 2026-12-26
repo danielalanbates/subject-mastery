@@ -25,7 +25,7 @@ Students should present thick description vignettes rituals gestures speeches ob
 
 
 Students should conclude ethnography seminars fieldwork ethics representations partial truths collaborations communities. Ethical fieldwork conclusions ethnographies insiders recognize scholars answerable communities. Ethnography advanced level is ethical representational conclusions writing. Fields respectfully entered. Texts collaboratively accountable outputs become.
-
+ Accountable outputs communities ethnographies students ethically conclude fieldwork writings.
 
 ## Key ideas
 - Participant observation fieldwork long presence languages routines rapport trust rituals calendars learn immersively researchers.

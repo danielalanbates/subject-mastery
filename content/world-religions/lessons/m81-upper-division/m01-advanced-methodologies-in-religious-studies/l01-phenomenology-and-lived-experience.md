@@ -25,7 +25,7 @@ Students should present epoché description exercises peers evaluate brackets in
 
 
 Students should conclude phenomenology seminars lived religion bodies practices experiences descriptions foundations. Foundations lived religions phenomenology ethnography CSR methods triangulate. Phenomenology lived experience advanced level is methodological foundations conclusions. Experiences described primarily. Interpretations follow descriptions disciplined.
-
+ Disciplined descriptions interpretations follow experiences students phenomenology seminars produce.
 
 ## Key ideas
 - Husserlian epoché brackets natural attitudes essences intentional noesis noema correlations describe no-existence judgments suspend.

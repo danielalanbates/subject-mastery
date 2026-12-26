@@ -25,7 +25,7 @@ Students should present Lefebvre triad analyses shrines cities productions perce
 
 
 Students should conclude sacred geography seminars centers routes productions rhythms places students argue theoretically. Theoretical place arguments geographies religions spaces powers. Spatial theory advanced level is theoretical sacred geography conclusions. Centers oriented cosmically. Productions lived ritually spaces.
-
+ Ritually lived spaces productions students sacred geographies argue theoretically conclusions.
 
 ## Key ideas
 - Eliade sacred profane centers axes mundi imago mundi omphalos hierophanies cosmic orientations break homogeneity.

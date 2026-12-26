@@ -14,7 +14,7 @@ Students should also separate impairment from disability carefully. Social model
 
 Critics should also avoid metaphorical disability critique alone. Mitchell Snyder move beyond metaphor hunting. Material access and representation interact. Prosthesis readings need embodiment grounding.
 
-Writers should also center disabled creators and critics. Nothing about us without us guides scholarship. Citation and access practices enact principle. Disability studies is participatory method always practiced very actively indeed today now.
+Writers should also center disabled creators and critics. Nothing about us without us guides scholarship. Citation and access practices enact principle. Disability studies is participatory method always practiced very actively indeed today right now.
 
 For practice, students should define medicals socials relationals models disabilities. They should apply barriers socials attitudes environments disabling models. They should then examine Mitchell Snyders prostheses narratives metaphors devices. Discussion should address cures killings motivations plots dependencies narratives. That exercise teaches disability studies narrative prosthesis analysis hands-on.
 

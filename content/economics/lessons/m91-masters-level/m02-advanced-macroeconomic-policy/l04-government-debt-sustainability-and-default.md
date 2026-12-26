@@ -16,7 +16,7 @@ Students should also examine maturity structure choices that governments use to 
 
 
 Students should also study debt restructuring instruments including maturity extensions, coupon reductions, and GDP-linked bonds during advanced reading. GDP-linked instruments index payments to output realizations, sharing cyclical risk between debtor and creditors. Collective action clauses limit holdout disruption during negotiated exchanges. Maturity reprofiling without face-value haircuts preserves market access faster in liquidity crises. Instrument choice should match crisis type rather than applying uniform templates.
- Uniform templates mislead restructuring choices when crisis types differ across sovereign debt episodes historically. Historically across sovereign debt episodes restructuring templates applied uniformly have repeatedly misled policymakers. Episode histories repeatedly show uniform restructuring templates misleading policymakers when crisis types differ.
+ Uniform templates mislead restructuring choices when crisis types differ across sovereign debt episodes historically. Historically across sovereign debt episodes restructuring templates applied uniformly have repeatedly misled policymakers. Episode histories repeatedly show uniform restructuring templates misleading policymakers when crisis types differ. Templates applied uniformly have repeatedly misled policymakers when crisis types differ across episodes.
 
 ## Key ideas
 - Debt dynamics combine primary balances, interest-growth differentials, and stock-flow adjustments governing sustainability paths.

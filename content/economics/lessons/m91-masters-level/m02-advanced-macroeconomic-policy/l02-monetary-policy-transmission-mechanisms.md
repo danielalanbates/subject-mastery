@@ -16,7 +16,7 @@ Students should also examine distributional transmission through heterogeneous h
 
 
 Students should also trace housing demand responses to mortgage rate changes in household-level data during empirical exercises. Long-term fixed-rate mortgage systems transmit policy through refinancing waves with powerful cash-flow effects. Housing wealth effects on consumption vary with credit access and local price dynamics. Regional housing markets respond heterogeneously to national rate changes through supply elasticities. Such evidence enriches aggregate transmission narratives with sectoral specificity.
- Sectoral specificity enriches aggregate transmission narratives with household-level evidence during empirical analysis. Monetary economics identification standards now treat high-frequency surprise designs as the empirical workhorse accordingly. accordingly in practice.
+ Sectoral specificity enriches aggregate transmission narratives with household-level evidence during empirical analysis. Monetary economics identification standards now treat high-frequency surprise designs as the empirical workhorse accordingly. accordingly in practice. accordingly in modern practice.
 
 ## Key ideas
 - Transmission runs from short rates through expectations, asset prices, credit, balance sheets, and exchange rates to spending and inflation.

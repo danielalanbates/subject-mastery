@@ -12,7 +12,7 @@ For practice annotate Cena passage vulgar features characterization functions so
 
 Satyricon verse insertions poems parodies epic tragedy Priapus episodes literary satires students annotate. Poems characters recite rhetorical exercises schools declamations episodes narrative interruptions prosimetric Menippean textures. Students should collect inserted verse genres functions parody characterizations. Vulgar Latin influence advanced level is prosimetric register literary systems satire. Verses mock. Prose narrates. Voices stratify.
 
-Petronius Arbiter Nero court wit arbiter elegantiarum Tacitus obituary death theatrical suicide. Students should contextualize Satyricon court satire Nero corrupttions? Corruptions aesthetics luxuries. Fragment survival medieval excerpts Cena popularity. Vulgar Latin influence advanced level is court satire fragments linguistic documents. Court wit dies. Freedmen speeches survive.
+Petronius Arbiter Nero court wit arbiter elegantiarum Tacitus obituary death theatrical suicide. Students should contextualize Satyricon court satire and Nero's corruptions, aesthetics, and luxuries. Fragment survival medieval excerpts Cena popularity. Vulgar Latin influence advanced level is court satire fragments linguistic documents. Court wit dies. Freedmen speeches survive.
 
 
 Pompeian graffiti vulgar evidence students compare Petronius speeches features. Wall inscriptions tavern accounts electoral notices gladiator records spellings grammar colloquial Latin Pompeii destruction date corroborations. Students should collect inscription features syntax phonology compare literary vulgarisms frequencies. Vulgar Latin influence advanced level is epigraphic literary evidence triangulation. Walls speak. Freedmen echo.

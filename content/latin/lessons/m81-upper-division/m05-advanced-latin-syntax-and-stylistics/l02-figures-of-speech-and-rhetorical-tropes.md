@@ -22,7 +22,7 @@ Argumentative tropes political discourse students analyze metaphor frames public
 
 Speech figures delivery gestures actio Roman rhetoric tropes performed voices bodies. Irony tones audiences hear actor deliveries contexts sarcasm signals vocal cues. Students should study figures performance dimensions texts silent pages also imply. Rhetorical tropes advanced level is embodied stylistics delivery traditions. Voices ironize. Gestures emphasize.
 
-Modern rhetoric metaphor theory Lakoff Johnson conceptual metaphor systems students survey philosophies language. Metaphor mappings source target domains unavoidable thought language systems. Students should connect ancient ancient taxonomies modern cognitive theories tropes. Figures advanced level is historical cognitive stylistics integrated. Ancients catalogue. Moderns cognize.
+Modern rhetoric metaphor theory Lakoff Johnson conceptual metaphor systems students survey philosophies language. Metaphor mappings source target domains unavoidable thought language systems. Students should connect ancient taxonomies with modern cognitive theories of tropes. Figures advanced level is historical cognitive stylistics integrated. Ancients catalogue. Moderns cognize.
 
 
 ## Key ideas

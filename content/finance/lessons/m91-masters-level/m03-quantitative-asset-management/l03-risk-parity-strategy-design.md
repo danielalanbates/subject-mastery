@@ -24,6 +24,8 @@ Students should also examine smart beta factor timing next lesson following them
 
 Students should also rebalance risk budgets, not just weights. Volatility changes can drift contributions materially. Scheduled risk checks restore intended budgets.
 
+Students should also track financing costs as a performance drag. Persistent borrowing costs can erase diversification gains over time.
+
 ## Key ideas
 - Risk contributions marginal volatilities correlations Euler budgets equalizations assets groups factors.
 - Leveraged low volatility bonds commodities equity risk targets all weather growth inflation regimes.

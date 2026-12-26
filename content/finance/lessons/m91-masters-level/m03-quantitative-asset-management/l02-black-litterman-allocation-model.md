@@ -24,7 +24,7 @@ Students should also examine risk parity strategy design next lesson following t
 
 Students should also compare posterior portfolios with equilibrium weights. Large deviations should correspond to strong views. Unexplained tilts often reveal optimizer artifacts.
 
-Allocators should also archive view rationales and data sources. Future committees need to know why views were expressed. Documentation supports accountability when views fail.
+Allocators should also archive view rationales and data sources. Future committees need to know why views were expressed. Documentation supports accountability when views fail or succeeds unexpectedly over time.
 
 ## Key ideas
 - Reverse optimization market capitalizations implied equilibrium returns risk aversion weights Black Litterman priors.

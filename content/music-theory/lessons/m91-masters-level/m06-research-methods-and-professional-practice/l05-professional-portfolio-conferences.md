@@ -30,6 +30,8 @@ Students should also target journals fit audiences specifically. Venue choice sh
 
 Students should also thank reviewers and editors promptly always. Gratitude sustains peer review systems functioning. Courtesy is professional infrastructure.
 
+Students should also maintain ORCID and profile records updated. Digital identities aid discovery collaborators. Profiles are professional portals.
+
 ## Key ideas
 - SMT AMS conferences proposals presentations papers posters submissions acceptances.
 - Journals peer review revisions resubmissions rejections publications editors responsiveness.

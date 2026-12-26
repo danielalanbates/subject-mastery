@@ -30,6 +30,8 @@ Students should also validate encodings against recordings aurally. Listening ch
 
 Students should also share encoding scripts openly repositories wise. Code transparency enables replication attempts. Open methods build trust fieldwide.
 
+Students should also test algorithms on held out corpora. Validation sets prevent overfitting illusions. Generalization claims need evidence.
+
 ## Key ideas
 - Corpora datasets Humdrum kern encodings MusicXML MIDI symbolic representations scores.
 - musictwoone Python toolkit query algorithms features patterns statistical models corpora.

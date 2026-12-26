@@ -30,6 +30,8 @@ Students should also consult librarians before major searches. Reference experti
 
 Students should also export bibliographies before system migrations. Portability preserves decades research investments. Backups prevent catastrophic losses.
 
+Students should also learn database syntax per platform. Advanced operators improve precision searches significantly. Skills compound retrieval returns.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

@@ -30,6 +30,8 @@ Students should also pilot assessments before grading stakes high. Trial items r
 
 Students should also align teaching loads with research expectations realistically. Workload planning prevents burnout professionals. Sustainability belongs career design.
 
+Students should also design accessible slides and handouts teaching wise. Inclusive materials widen participation immediately. Design is pedagogy equity.
+
 ## Key ideas
 - Curriculum sequencing scaffolding spiraling outcomes learning maps gaps prevention.
 - Backward design Wiggins Grant desired results evidences performances understandings.

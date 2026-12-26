@@ -30,6 +30,8 @@ Students should also workshop analytical drafts peer wise regularly. External re
 
 Students should also maintain observation journals dated electronic wise. Listening logs accumulate analyzable records. Diaries support future manuscripts.
 
+Students should also sing analytical examples before writing. Vocal embodiment deepens observations made. Hearing precedes prose writing.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

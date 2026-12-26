@@ -29,6 +29,9 @@ Students should study testimonial chains miracles scriptures saints traditions h
 Students should audit testimonial chains scripture manuscripts translations traditions hearers centuries beliefs warrant evaluate. Chain breakages anonymity interpolations testimonial evaluations. Testimony advanced level is transmission chain criticism. Chains transmit. Gaps weaken warrants measurably cases.
  Chain audits transmissions show students exactly where testimonial warrant strengthens weakens.
 
+Students should trace miracle testimonial chains depositions investigations church recognitions hearers standards. Lourdes-type investigations medical testimonies commissions assessments. Testimony advanced level is religious miracle testimonial scrutiny. Medical experts testify. Churches evaluate claims.
+
+
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.
 - Reductionist hearer positive reasons reliability sincerity competence evaluations trust require.

@@ -27,7 +27,7 @@ Students should examine memory testimony perception externalist spiritual parall
 
 
 Students should distinguish animal reflective knowledge levels beliefs children adults theologians possess. Reflective warrant upgrades animal beliefs but animal warrant suffices many faiths. Internalism externalism advanced level is knowledge grades faith. Animals know basically. Reflectives access grounds additionally.
- Knowledge grades distinguished cases prevent students claiming reflective access every warranted belief needs.
+ Knowledge grades distinguished cases prevent students claiming reflective access every warranted belief needs. claims in student essays.
 
 ## Key ideas
 - Internalism justified beliefs accessible reflective reasons subjects possess evidence responsibly hold demand.

@@ -16,6 +16,9 @@ Students should evaluate Lynn White's 1967 thesis against counterexamples from O
 Students should exegete Genesis dominion and stewardship texts word by word before drawing climate conclusions. The verb radah and the noun-based garden mandate of shamar invite careful comparison. Whatever those texts meant originally, later traditions read them through exploitative or preservational lenses. Students should show how translation choices, such as subdue versus serve, tilt environmental ethics. Careful philology therefore belongs inside climate theology, not outside it.
 
 
+Students should weigh climate responsibilities using at least three principles in their essays. Contribution matters because historical emissions concentrated in industrialized nations. Capacity matters because wealthy actors can finance adaptation more easily. Vulnerability matters because low-emitting communities often face the severest harms. A strong essay shows how these principles pull apart in real negotiations, such as loss-and-damage funds. Religious traditions contribute motivational language for accepting costly duties.
+
+
 ## Key ideas
 - Lynn White 1967 thesis Christian orthodoxies dominion Genesis roots ecological crisis science technology histories.
 - Dominion radah subdue earth Genesis interpretations exploitation stewardship servant models creation ethics distinguish.

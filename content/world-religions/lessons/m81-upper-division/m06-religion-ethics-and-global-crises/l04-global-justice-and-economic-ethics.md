@@ -16,6 +16,9 @@ Students should evaluate Singer's pond analogy against Pogge's institutional ana
 Students should study Rawls's Law of Peoples against cosmopolitan alternatives in structured debate. Rawls tolerates decent non-liberal peoples and limits assistance to burdened societies. Cosmopolitans object that peoples are artificial units and persons matter ultimately. Pogge adds that affluent states cannot claim innocence while enforcing a harmful global order. Students should judge which unit of justice best fits trade, climate, and migration duties in practice.
 
 
+Students should evaluate effective altruism organizations by outcomes per dollar rather than by intentions. Singer's duty argument becomes practical only when charities demonstrably prevent deaths efficiently. Randomized evaluations and disease-specific metrics give students empirical material for judgments. Critics still object that demandingness swallows personal projects and relationships. A balanced essay grants the force of both the pond analogy and the demandingness objection.
+
+
 ## Key ideas
 - Singer pond drowning children affluence duties preventable bad comparable sacrifices Famine Affluence Morality arguments.
 - Effective altruism aid effectiveness charities organizations lives saved costs affluent obligations Singerians maximize.

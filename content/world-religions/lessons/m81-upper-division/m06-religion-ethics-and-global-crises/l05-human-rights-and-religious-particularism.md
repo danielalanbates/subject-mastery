@@ -16,6 +16,9 @@ Students should analyze one freedom-of-religion case through the forum internum 
 Students should trace the UDHR drafting record before repeating claims that rights are merely Western exports. Delegates such as Peng-chun Chang brought Confucian vocabulary into committee debates. Charles Malik pressed religious freedom protections from a Lebanese Christian perspective. John Humphrey and Rene Cassin shaped influential drafts through comparative legal work. The archive shows overlapping agreement produced across cultures, not a single tradition dictating terms. This history strengthens universal claims without denying particular foundations.
 
 
+Students should compare Asian-values communitarian critiques with Rawlsian overlapping consensus in seminar debate. Communitarians such as Lee Kuan Yew prioritized duties, family, and state order over individual rights claims. Rawls replied that citizens holding diverse comprehensive doctrines can still converge politically on rights. That convergence needs no single metaphysical foundation, only shared political conceptions. Students should test both accounts against apostasy and blasphemy cases in Muslim-majority states.
+
+
 ## Key ideas
 - UDHR 1948 declarations drafting Roosevelt Malik Chang Cassin committees universal rights foundations histories.
 - Article eighteen freedom thought conscience religion manifest teaching practice worship observance limitations rights protect.

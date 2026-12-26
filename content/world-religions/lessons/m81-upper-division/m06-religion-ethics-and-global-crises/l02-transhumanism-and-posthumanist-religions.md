@@ -16,6 +16,9 @@ Students should compare Bostrom's liberal enhancement vision with Haraway's rela
 Students should examine Habermas's ethics of the species in relation to liberal eugenics. Habermas fears that prenatal design lets later persons resent unchosen traits imposed by designers. He argues that shared human nature underwrites equal moral status and democratic self-understanding. Defenders reply that therapy-enhancement lines are unstable and parental freedom matters. Students should present both sides before invoking playing-God rhetoric.
 
 
+Students should read Haraway's cyborg manifesto alongside Bostrom's transhumanist principles in guided discussion. Haraway celebrates blurred boundaries between human, animal, and machine as resources for kinship. Bostrom celebrates rational self-direction toward greatly extended healthy capacities. Both projects reject a fixed human essence, though Haraway's rejection is relational and Bostrom's is liberal. Students should identify what each project preserves, such as justice or freedom, while dissolving old categories.
+
+
 ## Key ideas
 - Bostrom transhumanist enhancements morphological freedoms longevity cognition uploads singularites principles wellbeing posthuman futures propose.
 - Kurzweil singularites intelligence explosions predictions enhancements technologies transcendences death technological futures forecast.

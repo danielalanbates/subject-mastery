@@ -16,6 +16,9 @@ Students should apply just-war criteria to one historical case in a structured s
 Students should compare Gandhi's satyagraha with King's Christian nonviolence in a seminar presentation. Gandhi grounded resistance in ahimsa and truth-force experiments conducted against empire. King grounded marches and boycotts in agape, personal dignity, and constitutional appeals. Both accepted suffering rather than inflicting it, yet their theologies of means differed. Contrasting them teaches students that nonviolence has internal varieties worth specifying.
 
 
+Students should examine double-effect reasoning in bombing campaigns with unusual care. The doctrine distinguishes intended civilian deaths from foreseen collateral deaths. Critics reply that foreseeable certainty collapses the intended-foreseen distinction in practice. Defenders require proportionality between military advantage and expected civilian harm. Seminar papers should state the expected harm numbers they assume rather than hiding behind doctrine. Precision here separates moral analysis from rationalization.
+
+
 ## Key ideas
 - Augustine Aquinas jus ad bellum authority cause intention last resort proportionality success criteria just war tradition.
 - Jus in bello discrimination noncombatant immunity double effect proportionality necessity prisoner mercies perfidy prohibitions govern.

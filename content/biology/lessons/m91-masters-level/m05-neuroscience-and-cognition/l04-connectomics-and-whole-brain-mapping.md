@@ -20,7 +20,7 @@ Students should also integrate connectomes with molecular cell typing through sp
 
 
 Students should also confront connectome incompleteness from annotation errors propagating into circuit models during data quality exercises. Synapse prediction false positives create phantom connections misleading simulations. Proofreading sampling estimates error rates by compartment and cell type. Students should sensitivity-test model predictions against annotation uncertainty levels. Error-aware connectomics treats reconstructions as probabilistic estimates.
-
+ indeed.
 
 ## Key ideas
 - Electron microscopy connectomes reconstruct synaptic wiring completely within volumes trading coverage against resolution fundamentally.

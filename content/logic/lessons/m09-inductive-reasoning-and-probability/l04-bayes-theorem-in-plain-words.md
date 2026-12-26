@@ -1,28 +1,38 @@
 # Bayes Theorem in Plain Words
 
-Imagine a doctor tells you that a quick blood test for a rare illness has come back positive. Your mind jumps to the worst case. Yet the illness affects only one person in a thousand. The test catches nearly every true case, but it also raises a false alarm about five percent of the time. How likely is it that you actually have the disease? The answer is much lower than most people expect, and a simple calculation shows why.
+During the Second World War, at Bletchley Park, Alan Turing and his colleagues needed a way to add up many small clues about the settings of German cipher machines. Turing measured evidence in a unit he called the ban, and a tenth of it, the deciban, became the working unit. A clue worth one ban multiplied the odds on a hypothesis by ten. The name came from Banbury, the town where the long sheets of paper used in the method were printed. Why measure evidence by how much it multiplies the odds, and why would anyone prefer to add clues rather than multiply them?
 
-In the previous lesson we saw how ignoring the base rate makes a rare event feel common. That mistake is called the base rate fallacy. Bayes theorem gives a precise rule for correcting it. It blends what we believed before the test with what the test result tells us now. The theorem does not replace intuition. It makes the hidden arithmetic open to inspection.
+The answer is Bayes' theorem, named for Thomas Bayes, an eighteenth-century English minister whose essay on the subject was published after his death. The previous lesson used it without naming it, by counting. This lesson states it as a rule for updating a belief when evidence arrives. Its cleanest form uses odds rather than probabilities. The odds on a hypothesis compare the chance that it is true with the chance that it is false: a probability of one quarter is odds of one to three.
 
-Let us name the three ingredients. The prior probability is your best estimate before the new evidence arrives. The posterior probability is your updated estimate after you have seen the evidence. Between them sits the likelihood, and here care is needed. There are really two likelihoods. One is the chance of seeing the evidence if the hypothesis is true. The other is the chance of seeing the same evidence if the hypothesis is false. Neither one is a belief about the hypothesis. Each is the chance of the evidence under an assumption.
+Here is the rule in plain words. New odds equal old odds times the likelihood ratio. The old odds, called the prior, express what you believed before the evidence. The likelihood ratio measures the evidence: how many times more likely you would be to see this evidence if the hypothesis were true than if it were false. The new odds, called the posterior, express what you should believe after.
 
-Here is the rule in plain words. Take each possible world, and multiply your prior for that world by how likely the evidence would be in it. Then add those products together to get the total chance of seeing the evidence at all. Finally, divide the product for the world you care about by that total. The answers across all the worlds then add up to one hundred percent.
+Why multiply? Counting shows it. Odds of one to three mean picturing one case where the hypothesis is true for every three where it is false. Evidence that turns up eight times as often in the true cases as in the false ones keeps the true cases eight times as well as the false ones. Whatever survives has the old ratio scaled up by eight. Multiplying is just the bookkeeping for that thinning out.
 
-Now the clinic, told with people instead of percentages. Picture one hundred thousand people tested. One in a thousand is sick, so one hundred people are sick. The test catches ninety nine percent of them, so ninety nine sick people test positive. The other ninety nine thousand nine hundred are healthy. Five percent of them, which is four thousand nine hundred and ninety five people, also test positive. So about five thousand people test positive, and only ninety nine of them are really sick. Ninety nine out of roughly five thousand is about two percent. That is the posterior.
+Here is a made-up case, worked in steps.
 
-Notice the two questions that people confuse. One is: if you are sick, how likely is a positive test? That is ninety nine percent. The other is: if you have a positive test, how likely are you to be sick? That is about two percent. They are different questions with different answers. Mixing them up is the core error Bayes corrects.
+Step one: the prior. An auction house is offered a landscape attributed to Hendrik Vos, a painter invented for this example. From experience, it judges that about one in four such works offered to it is genuine. The prior odds are one to three.
 
-A second example is an email spam filter. Suppose ten percent of incoming mail is spam. The word "free" appears in eighty percent of spam but only five percent of legitimate mail. Take the spam world first. Ten percent times eighty percent gives eight percent. Take the legitimate world next. Ninety percent times five percent gives four and a half percent. The total is twelve and a half percent. Divide eight by twelve and a half, and you get about sixty four percent, nearly two thirds. One clue moved the estimate a long way, because the prior was not tiny.
+Step two: the first evidence. A conservator finds that the canvas weave matches the supplier Vos is known to have used. That match turns up in eighty percent of genuine Vos paintings and in ten percent of other paintings from the period. The likelihood ratio is eighty percent divided by ten percent, which is eight.
 
-The posterior from one round becomes the prior for the next piece of evidence. Suppose a second test is run and it also comes back positive. Suppose also that the two tests make errors independently, given whether the person is truly sick or healthy. That condition matters. Then you start from two percent and update again. The result is about twenty eight percent. That is higher, but still far from certain. A negative result would have pushed the number down instead. Evidence raises a probability when it is more likely if the hypothesis is true, and lowers it when it is more likely if the hypothesis is false.
+Step three: update. One to three, times eight, gives eight to three. As a probability, that is eight out of eleven, about seventy-three percent.
 
-The lesson of Bayes is that sound belief revision is disciplined arithmetic, not a gut feeling. The base rate must stay in the calculation. Evidence is never absolute. Its force depends on how much more likely it is under one hypothesis than under its rivals. Keeping that in mind makes your confidence honest and easy to check.
+Step four: check by counting. Picture four hundred offered paintings, one hundred genuine and three hundred not. The weave matches in eighty of the genuine ones and thirty of the others. Among the one hundred ten matches, eighty are genuine and thirty are not, eight to three, exactly as the rule said.
 
-Next we turn from updating beliefs to choosing actions, using expected value and decision trees.
+Step five: a second, independent piece of evidence. A specialist judges the brushwork typical of Vos. Specialists say this of ninety percent of genuine works and thirty percent of others, a likelihood ratio of three. The posterior from step three now serves as the prior. Eight to three, times three, gives twenty-four to three, which is eight to one, a probability of about eighty-nine percent.
+
+Turing's units turn the same calculation into addition. A likelihood ratio of eight is worth about nine decibans, a ratio of three about five, and the prior odds of one to three about minus five. Adding gives about nine decibans, which is odds of about eight to one. Logarithms turn multiplying into adding, and adding is far easier when there are dozens of clues on a worksheet.
+
+The usual mistake is to multiply by evidence that is not independent. Suppose two newspapers report that the painting is genuine, but both got the story from the same dealer. That is one piece of evidence, not two, and multiplying by its ratio twice inflates the posterior. Each new clue must be assessed given everything already counted. A second mistake is to start from a prior of zero. Zero times any likelihood ratio is still zero, so no evidence can ever move a belief that something is impossible. A sensible reasoner leaves at least a little room for being wrong.
+
+Your turn. A claim starts at odds of one to four. Evidence arrives that is six times as likely if the claim is true as if it is false. What are the new odds, and what is the new probability? Answer before going on.
+
+One to four, times six, gives six to four, which simplifies to three to two. Three to two means three chances for every two against, a probability of three fifths, or sixty percent. A belief that began at twenty percent now leans in favor, but not by much.
+
+You can now state Bayes' theorem in odds form, compute a likelihood ratio from two rates, update a belief step by step as evidence arrives, and explain why dependent evidence and a prior of zero break the rule.
 
 ## Key ideas
-- Bayes theorem turns a prior belief and new evidence into a posterior belief by weighing every possible world.
-- A likelihood is the chance of the evidence under one assumption, so it is not a belief about the hypothesis.
-- The chance of a positive test given disease is different from the chance of disease given a positive test.
-- With a rare condition, even an accurate test can leave a positive result at only about two percent.
-- Repeated updating can raise or lower a probability, reusing the same test figures assumes the errors are independent, and a second positive here reaches only about twenty eight percent.
+- In odds form, Bayes' theorem says that new odds equal old odds times the likelihood ratio.
+- The likelihood ratio is how many times more likely the evidence is if the hypothesis is true than if it is false.
+- Prior odds of one to three and evidence with a likelihood ratio of eight give posterior odds of eight to three, about seventy-three percent.
+- With independent evidence, each posterior becomes the next prior, so likelihood ratios multiply, and Turing's decibans let them be added instead.
+- Counting the same evidence twice, or starting from a prior of zero, breaks the updating rule.

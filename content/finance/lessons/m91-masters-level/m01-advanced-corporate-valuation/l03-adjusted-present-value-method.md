@@ -22,6 +22,10 @@ Students should also study applications through buyout project valuations debt s
 
 Students should also examine sum of parts valuation next lesson following themes following sequence following advanced corporate valuation following. Students should assess consistency WACC answers gaps assumptions. Unlevered values financing effects separations. Graduate corporate valuators should master APV. Value thus operating financing components students sum.
 
+Students should also value guarantees and subsidized loans explicitly. Below market debt creates financing value beyond tax shields. Government support terms belong in side effect schedules.
+
+Teams should also archive debt capacity reasoning. Lender covenants constrain how much shield firms can safely use. Capacity limits prevent tax only optimization.
+
 ## Key ideas
 - Myers APV levered equals unlevered plus present value financing effects decomposition framework.
 - Tax shields interest deductions debt levels Miles Ezzell Harris Pringle discount risk assumptions.

@@ -22,6 +22,8 @@ Students should also study allocations through headquarters shared brands techno
 
 Students should also examine cross border valuation challenges next lesson following themes following sequence following advanced corporate valuation following. Students should assess double counting synergies services separations costs. Spin off reactions market evidences. Graduate corporate valuators should master SOTP. Parts thus conglomerate values segments students sum.
 
+Students should also present SOTP bridges visually. Waterfall charts show segments, debt, and corporate items clearly. Investors can then challenge each assumption directly.
+
 ## Key ideas
 - Segment standalone DCF multiples forecasts revenues margins investments aggregations net debt adjustments SOTP.
 - Conglomerate discount diversification complexity opacity internal capital markets cross subsidization explanations.

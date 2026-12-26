@@ -22,6 +22,8 @@ Students should also study incentives through bonuses improvements targets divis
 
 Students should also examine adjusted present value method next lesson following themes following sequence following advanced corporate valuation following. Students should assess portfolio capitals spreads units divestitures. Documented adjustments trails bonuses governance. Graduate value consultants should master EVA applications. Added thus profits above capital costs students measure.
 
+Students should also smooth WACC estimates across cycles. Temporary rate spikes should not dominate long run capital charges. Documented averaging rules keep EVA comparable.
+
 ## Key ideas
 - EVA NOPAT minus invested capital WACC capital charge Stern Stewart residual operating profit framework.
 - MVA market values invested capital residual income dividend discounting present value equivalence creations.

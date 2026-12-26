@@ -30,6 +30,8 @@ Students should also print conjectures apparatus discussion accompanying. Reader
 
 Students should also study failed conjectures failures instructive history. Famous errors teach restraint editorial humility.
 
+Students should also prefer transmitted readings sense making. Conjectures require burdens proof higher editors.
+
 ## Key ideas
 - Emendatio ope ingenii conjectures corruptions divination ingenuity Housman Bentley.
 - Madvig critical principles necessity plausibility recensio examinatio diagnosis steps.

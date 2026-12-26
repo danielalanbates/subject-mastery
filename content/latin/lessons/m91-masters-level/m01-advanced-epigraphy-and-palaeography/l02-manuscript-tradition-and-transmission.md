@@ -30,6 +30,8 @@ Students should also identify codices descripti eliminations before stemmata. Co
 
 Students should also trace palimpsest undertexts imaging multispectral. Recovered layers reveal lost transmission branches.
 
+Students should also map stemmata trees visually families. Diagrams clarify genealogical hypotheses scholars.
+
 ## Key ideas
 - Manuscript witnesses scribal copies families classifications codices archetypes stemmata.
 - Lachmann recensio examinatio emendatio eliminatio codices descripti editorial method.

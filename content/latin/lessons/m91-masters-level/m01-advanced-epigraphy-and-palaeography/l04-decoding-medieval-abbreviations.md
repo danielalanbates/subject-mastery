@@ -30,6 +30,8 @@ Students should also expand common suspensions drills timed practice. Speed matt
 
 Students should also memorize Tironian signs list frequent. Shorthand fluency unlocks legal administrative manuscripts.
 
+Students should also expand per conprae signs context executions. Prepositional brevity recurs legal texts medieval.
+
 ## Key ideas
 - Suspensions contractions macrons bars curls lines medieval abbreviation systems signs.
 - Nomina sacra sacred names divine special Christian manuscript symbols conventions.

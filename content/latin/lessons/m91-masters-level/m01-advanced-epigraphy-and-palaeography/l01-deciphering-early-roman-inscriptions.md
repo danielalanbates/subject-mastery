@@ -30,6 +30,8 @@ Students should also record squeezes provenances stones find contexts. Paper arc
 
 Students should also learn letter inventories archaic alphabets. Missing signs challenge decipherment attempts directly.
 
+Students should also date coins legends magistrate names crosscheck. Numismatic sequences anchor epigraphic chronologies.
+
 ## Key ideas
 - Early Roman archaic alphabets lapidary scripts boustrophedon letter forms directions.
 - Lapis Niger Forum Duenos vase Praeneste fibula inscriptions rituals prayers curses.

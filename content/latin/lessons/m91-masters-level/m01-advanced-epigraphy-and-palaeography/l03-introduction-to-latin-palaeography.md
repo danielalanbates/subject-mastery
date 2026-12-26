@@ -30,6 +30,8 @@ Students should also visit scriptoria reconstructions museum exhibits. Tangible 
 
 Students should also practice Caroline letterforms ductus exercises. Handwriting drills internalize script movements.
 
+Students should also compare Beneventan scripts Benevento centers. Regional hands embody local scribal traditions.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

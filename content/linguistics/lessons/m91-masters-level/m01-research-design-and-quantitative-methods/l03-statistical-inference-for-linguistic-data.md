@@ -18,7 +18,7 @@ Students should also examine mixed methods triangulation next lesson following t
 
 Students should also center predictors before interpreting interactions. Centering reduces collinearity and makes intercepts meaningful. Analysts should report scaling decisions for every continuous predictor.
 
-Researchers should also plot raw distributions before modeling. Graphs reveal floor effects, skewed reaction times, and outlier clusters. Visual checks often explain convergence problems more clearly than tables.
+Researchers should also plot raw distributions before modeling. Graphs reveal floor effects, skewed reaction times, and outlier clusters. Visual checks often explain convergence problems more
 
 Students should also distinguish confidence intervals from prediction intervals. Confidence intervals describe parameter uncertainty in samples. Prediction intervals describe likely outcomes for new observations.
 

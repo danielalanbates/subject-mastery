@@ -18,7 +18,7 @@ Students should also study flux analysis in compartmentalized mammalian systems 
 
 
 Students should also examine extracellular flux analysis measuring oxygen consumption and acidification rates during laboratory exercises. Respirometry profiles mitochondrial substrate dependencies in living cells dynamically. Glycolytic rate assays complement isotope tracing through functional flux readouts. Students should integrate respirometry with tracing data for pathway conclusions. Functional assays validate model predictions independently usefully.
-
+ Independent functional assays validate flux model predictions usefully beyond tracing data alone.
 
 ## Key ideas
 - Metabolomics profiles metabolite pools through untargeted surveys and targeted absolute quantification with identification confidence tiers.

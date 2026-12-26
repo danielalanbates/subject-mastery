@@ -32,6 +32,8 @@ Students should also export bibliographies before system migrations. Portability
 
 Students should also learn database syntax per platform. Advanced operators improve precision searches significantly. Skills compound retrieval returns.
 
+Students should also cite datasets and software versions precisely. Computational reproducibility requires version specificity. Citations acknowledge infrastructure labor.
+
 ## Key ideas
 - RILM Répertoire International Littérature Musicale abstracts indexes Music Index databases.
 - JSTOR ProQuest archives Hofmeister catalogs incipits WorldCat scores editions recordings.

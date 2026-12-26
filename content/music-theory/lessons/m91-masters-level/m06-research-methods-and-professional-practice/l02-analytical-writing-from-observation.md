@@ -32,6 +32,8 @@ Students should also maintain observation journals dated electronic wise. Listen
 
 Students should also sing analytical examples before writing. Vocal embodiment deepens observations made. Hearing precedes prose writing.
 
+Students should also revise analytical prose distance wise. Fresh readers catch assumed contexts missing. Time improves editorial judgment.
+
 ## Key ideas
 - Observation protocols listening notes score readings recordings descriptions phenomena.
 - Observation inference judgment distinctions descriptive accuracy analytical honesty boundaries.

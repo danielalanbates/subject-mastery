@@ -13,6 +13,9 @@ For practice write prejudice inventories horizon maps question analyses applicat
 Students should inventory their prejudices before interpreting a difficult biblical or Qur'anic passage in seminar exercises. They should then map the text's historical horizon separately from their own horizon. Only after both maps exist should they attempt a fusion of horizons in applicative reading. This procedure makes Gadamer's advice concrete: prejudices are not eliminated but examined dialogically against the text's otherness. Students who skip the inventory usually project their assumptions silently onto the passage.
 
 
+Students should compare Gadamer's rehabilitation of prejudice with Ricoeur's hermeneutics of suspicion toward ideology and illusion. Gadamer emphasizes belonging to tradition, while Ricoeur adds a critical detour through explanation and structural analysis. A strong seminar essay shows that both moments belong together: suspicion without belonging becomes sterile, and belonging without suspicion becomes naive. Students should apply that balance to preaching, legal interpretation, and interfaith reading alike.
+
+
 ## Key ideas
 - Gadamer prejudices fore understandings historically effected consciousness traditions authorities enabling prejudgments rehabilitate.
 - Wirkungsgeschichte effective histories temporal distances classical texts productive alienations understanding conditions form.

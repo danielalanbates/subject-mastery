@@ -13,6 +13,9 @@ For practice reread empire texts Biblical Qur'anic passages decolonial feminist 
 Students should reread a conquest or mission text twice, once for imperial legitimation and once for subaltern resistance. The first reading notices how the text might authorize domination, land claims, or missionary superiority. The second reading notices silences, displaced victims, and counter-memories preserved in the same text. Comparing both readings teaches students that scriptures can function as weapons and as resources of liberation. Musa Dube's postcolonial lens work models this double reading for the Gospel of John specifically.
 
 
+Students should examine one colonial translation history, such as Bible translations into colonized languages or Orientalist Qur'an translations. Translation choices of key terms, such as land, law, or spirit, often carried imperial assumptions. Indigenous translators also sometimes subverted those assumptions through local idioms. Postcolonial reading therefore studies translation itself as a site of power and resistance. This approach keeps students from treating any English rendering as culturally neutral.
+
+
 ## Key ideas
 - Horsley empire criticism Roman hegemonies Biblical counter empire kingdom texts hidden imperial readings expose.
 - Dube Segovia postcolonial Biblical diasporas mestizaje colonial lenses readings John conquest texts reread.

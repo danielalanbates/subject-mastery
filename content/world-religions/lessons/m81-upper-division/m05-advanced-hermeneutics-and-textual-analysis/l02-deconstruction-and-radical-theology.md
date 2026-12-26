@@ -13,6 +13,9 @@ For practice deconstruct binary oppositions theological texts gift hospitality a
 Students should practice binary reversal exercises on theological texts, such as speech over writing or soul over body. They should first identify which term a text privileges. Then they should show how the privileged term depends on the subordinated term it excludes. Finally they should ask whether the hierarchy can be displaced rather than merely inverted. These exercises train the deconstructive move from reversal to displacement that Derrida insists upon. Applied to grace and works, gift and exchange, or insider and outsider, students learn how theological oppositions quietly govern arguments.
 
 
+Students should compare Caputo's weak theology with traditional doctrines of divine omnipotence in seminar presentations. Caputo argues that God relates to the world as a weak force that insists rather than insists coercively. Critics ask whether such a God can still answer prayer, judge evil, or ground hope. Students should present both the attraction and the cost of weak-theology proposals honestly. This comparison teaches that deconstruction is not merely wordplay but a serious challenge to metaphysical consolation.
+
+
 ## Key ideas
 - Derrida différance difference deferral traces signs supplements metaphysics presence logocentrism decenter hierarchies.
 - Binary oppositions speech writing soul body inside outside reversals underminings deconstructive readings perform.

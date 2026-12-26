@@ -13,6 +13,9 @@ For practice map gaps implied readers interpretive communities affective respons
 Students should map the blanks in a parable such as the Prodigal Son and list what different reader communities typically fill in. They should notice how Fish's interpretive communities, such as a church congregation or a literature seminar, train readers to fill those blanks differently. Iser's wandering viewpoint also explains why the elder brother's ending frustrates readers who expect closure. Holland's identity themes help explain why some readers identify with the father, others with the younger son, and still others with the elder brother. Together these theories show that meaning events happen in reading, not merely in ink on the page.
 
 
+Students should keep a reading journal that records emotional responses to assigned texts before seminar discussion. Entries should note where sympathy shifts, where anger or boredom rises, and which blanks they filled instinctively. Comparing journals across the cohort reveals interpretive communities at work in miniature. Holland's framework then helps students connect those reactions to identity themes rather than treating them as purely private quirks. The journal becomes evidence for reader-response claims.
+
+
 ## Key ideas
 - Iser implied readers gaps blanks negations repertoire wandering viewpoints concretizations literary works readers assemble.
 - Fish interpretive communities strategies produce meanings texts readings persuasions academic church communities constitute.

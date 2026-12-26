@@ -13,6 +13,9 @@ For practice psychoanalyze biblical narratives symptoms dreams sacrifices scapeg
 Students should analyze one biblical narrative case, such as Abraham's sacrifice or Joseph's dreams, through Freudian, Jungian, and Girardian lenses in turn. The Freudian reading asks what wishes and guilt the narrative might symptomatically express. The Jungian reading identifies archetypal patterns of father, son, and individuation. The Girardian reading traces mimetic desire and scapegoat dynamics within the story. Comparing the three results teaches students that psychoanalytic methods illuminate different layers and can also overreach when they claim exclusive access to a text's meaning.
 
 
+Students should evaluate Freud's Moses hypothesis against archaeological and textual evidence in a seminar paper. Freud proposed that Moses was an Egyptian priest murdered by the Israelites, whose guilt returned in Mosaic religion. Most scholars reject the historical reconstruction, yet the essay remains important for understanding religion and guilt. Students should distinguish Freud's historical claims from his psychological interpretation of monotheism's emotional power. That distinction models responsible use of psychoanalytic theory.
+
+
 ## Key ideas
 - Freud Moses Monotheism Egyptian Moses murder guilt totem fathers religions infantile wish illusions psychoanalytic theories.
 - Future Illusion helplessness projections exalted fathers obsessive neurosis collective religions Freud diagnoses.

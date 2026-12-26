@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade boundary term completeness in peer derivations. Graded completeness prevents neglected natural conditions here.
 
+Students should also archive graded derivations with dated revisions. Versioned grades show improving boundary honesty.
+
 ## Key ideas
 - Calculus variations functionals extremizing potential energy virtual work principles finite element underpinning formulations structural.
 - Euler Lagrange equations stationarity conditions first variation perturbed paths neighboring functional values comparison derivation.

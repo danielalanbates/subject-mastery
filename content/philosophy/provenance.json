@@ -1741,7 +1741,7 @@
       "seconds": 40,
       "words": 714
     },
-    "philosophy/m91-masters-level/l01-dutch-books-and-accuracy-first-epistemology.md/l01-dutch-books-and-accuracy-first-epistemology": {
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l01-dutch-books-and-accuracy-first-epistemology": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1752,7 +1752,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 882
     },
-    "philosophy/m91-masters-level/l02-conditionalization-imprecise-credences.md/l02-conditionalization-imprecise-credences": {
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l02-conditionalization-imprecise-credences": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1763,7 +1763,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 834
     },
-    "philosophy/m91-masters-level/l03-causal-versus-evidential-decision-theory.md/l03-causal-versus-evidential-decision-theory": {
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l03-causal-versus-evidential-decision-theory": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1774,7 +1774,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 828
     },
-    "philosophy/m91-masters-level/l04-epistemic-logic-and-common-knowledge.md/l04-epistemic-logic-and-common-knowledge": {
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l04-epistemic-logic-and-common-knowledge": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1785,7 +1785,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 902
     },
-    "philosophy/m91-masters-level/l05-agm-belief-revision-and-non-monotonic.md/l05-agm-belief-revision-and-non-monotonic": {
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l05-agm-belief-revision-and-non-monotonic": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1796,7 +1796,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 867
     },
-    "philosophy/m91-masters-level/l01-metaontology-and-ontological-commitment.md/l01-metaontology-and-ontological-commitment": {
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l01-metaontology-and-ontological-commitment": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1807,7 +1807,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 881
     },
-    "philosophy/m91-masters-level/l02-mereology-and-the-special-composition.md/l02-mereology-and-the-special-composition": {
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l02-mereology-and-the-special-composition": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1818,7 +1818,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 881
     },
-    "philosophy/m91-masters-level/l03-laws-of-nature-humeanism.md/l03-laws-of-nature-humeanism": {
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l03-laws-of-nature-humeanism": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1829,7 +1829,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 880
     },
-    "philosophy/m91-masters-level/l04-counterfactuals-and-metaphysics-of-causation.md/l04-counterfactuals-and-metaphysics-of-causation": {
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l04-counterfactuals-and-metaphysics-of-causation": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1840,7 +1840,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 894
     },
-    "philosophy/m91-masters-level/l05-philosophy-of-time-presentism-and-growing.md/l05-philosophy-of-time-presentism-and-growing": {
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l05-philosophy-of-time-presentism-and-growing": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1851,7 +1851,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 992
     },
-    "philosophy/m91-masters-level/l01-conceivability-arguments-and-phenomenal.md/l01-conceivability-arguments-and-phenomenal": {
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l01-conceivability-arguments-and-phenomenal": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1862,7 +1862,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 929
     },
-    "philosophy/m91-masters-level/l02-mental-causation-and-the-exclusion-problem.md/l02-mental-causation-and-the-exclusion-problem": {
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l02-mental-causation-and-the-exclusion-problem": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1873,7 +1873,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 926
     },
-    "philosophy/m91-masters-level/l03-intentionality-and-teleosemantic-theories.md/l03-intentionality-and-teleosemantic-theories": {
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l03-intentionality-and-teleosemantic-theories": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1884,7 +1884,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 940
     },
-    "philosophy/m91-masters-level/l04-higher-order-and-global-workspace-theories.md/l04-higher-order-and-global-workspace-theories": {
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l04-higher-order-and-global-workspace-theories": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1895,7 +1895,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 992
     },
-    "philosophy/m91-masters-level/l05-extended-mind-predictive-processing.md/l05-extended-mind-predictive-processing": {
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l05-extended-mind-predictive-processing": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1906,7 +1906,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1017
     },
-    "philosophy/m91-masters-level/l01-tarskis-theory-of-truth-and-deflationism.md/l01-tarskis-theory-of-truth-and-deflationism": {
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l01-tarskis-theory-of-truth-and-deflationism": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1917,7 +1917,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 936
     },
-    "philosophy/m91-masters-level/l02-liar-paradox-and-kripkean-fixed-points.md/l02-liar-paradox-and-kripkean-fixed-points": {
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l02-liar-paradox-and-kripkean-fixed-points": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1928,7 +1928,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1062
     },
-    "philosophy/m91-masters-level/l03-vagueness-sorites-paradox.md/l03-vagueness-sorites-paradox": {
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l03-vagueness-sorites-paradox": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1939,7 +1939,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 973
     },
-    "philosophy/m91-masters-level/l04-dynamic-semantics-and-context-sensitivity.md/l04-dynamic-semantics-and-context-sensitivity": {
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l04-dynamic-semantics-and-context-sensitivity": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1950,7 +1950,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 982
     },
-    "philosophy/m91-masters-level/l05-two-dimensional-semantics-and-modal.md/l05-two-dimensional-semantics-and-modal": {
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l05-two-dimensional-semantics-and-modal": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1961,7 +1961,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1003
     },
-    "philosophy/m91-masters-level/l01-scanlonian-contractualism-and-reasonable.md/l01-scanlonian-contractualism-and-reasonable": {
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l01-scanlonian-contractualism-and-reasonable": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1972,7 +1972,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 954
     },
-    "philosophy/m91-masters-level/l02-population-ethics-and-the-repugnant.md/l02-population-ethics-and-the-repugnant": {
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l02-population-ethics-and-the-repugnant": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1983,7 +1983,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 993
     },
-    "philosophy/m91-masters-level/l03-non-identity-problem-and-future-generations.md/l03-non-identity-problem-and-future-generations": {
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l03-non-identity-problem-and-future-generations": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -1994,7 +1994,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1007
     },
-    "philosophy/m91-masters-level/l04-moral-uncertainty-and-intertheoretic.md/l04-moral-uncertainty-and-intertheoretic": {
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l04-moral-uncertainty-and-intertheoretic": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2005,7 +2005,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 952
     },
-    "philosophy/m91-masters-level/l05-deontic-constraints-thresholds-and-doing.md/l05-deontic-constraints-thresholds-and-doing": {
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l05-deontic-constraints-thresholds-and-doing": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2016,7 +2016,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 995
     },
-    "philosophy/m91-masters-level/l01-husserlian-phenomenology-and-intentional.md/l01-husserlian-phenomenology-and-intentional": {
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l01-husserlian-phenomenology-and-intentional": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2027,7 +2027,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 856
     },
-    "philosophy/m91-masters-level/l02-heidegger-being-in-the-world-and-temporality.md/l02-heidegger-being-in-the-world-and-temporality": {
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l02-heidegger-being-in-the-world-and-temporality": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2038,7 +2038,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 1017
     },
-    "philosophy/m91-masters-level/l03-philosophical-hermeneutics-and-gadamerian.md/l03-philosophical-hermeneutics-and-gadamerian": {
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l03-philosophical-hermeneutics-and-gadamerian": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2049,7 +2049,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 942
     },
-    "philosophy/m91-masters-level/l04-madhyamaka-emptiness-and-buddhist.md/l04-madhyamaka-emptiness-and-buddhist": {
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l04-madhyamaka-emptiness-and-buddhist": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],
@@ -2060,7 +2060,7 @@
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
       "words": 987
     },
-    "philosophy/m91-masters-level/l05-comparative-metaphysics-in-classical-chinese.md/l05-comparative-metaphysics-in-classical-chinese": {
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l05-comparative-metaphysics-in-classical-chinese": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],

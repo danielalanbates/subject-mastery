@@ -31,7 +31,7 @@ Students should present Molinist middle knowledge defenses seminars counterfactu
  Explained selections Molinist presentations show sovereignty choices philosophers debate.
 
 Students should conclude providence freedom seminars models compatibilities mystery reverence texts. Providential mystery students confess models limits. Divine sovereignty advanced level is reverent providence conclusions. Sovereignties affirmed. Freedoms responsible somehow mysterious.
- Mysterious freedoms responsible students providence models affirm reverently. Reverently affirmed models students providence seminars present texts. Seminar presentations should compare providence models honestly rather than caricaturing rivals. Caricatures weaken providence arguments each rival model deserves fair hearing.
+ Mysterious freedoms responsible students providence models affirm reverently. Reverently affirmed models students providence seminars present texts. Seminar presentations should compare providence models honestly rather than caricaturing rivals. Caricatures weaken providence arguments each rival model deserves fair hearing. indeed in examinations.
 
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.

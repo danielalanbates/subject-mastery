@@ -28,6 +28,8 @@ Students should also map textile dye sources geographically. Indigo and madder l
 
 Students should also plot shipwreck recovery dates on timelines. Excavation histories correlate with salvage law changes. Legal chronology explains archaeological knowledge gaps.
 
+Students should also document underwater site conditions photographically. Visibility and currents shape excavation possibilities. Marine environments constrain archaeological methods.
+
 ## Key ideas
 - Jingdezhen blue white porcelain export routes Indian cotton chintz calico textiles.
 - Spices nutmeg cloves pepper monopolies islands shipwreck cargoes manifests inventories.

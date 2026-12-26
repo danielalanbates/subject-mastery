@@ -28,6 +28,8 @@ Students should also examine Orientalist paintings provenance histories. Dealer 
 
 Students should also collect tourist ephemera and postcards systematically. Popular imagery disseminated Orientalist tropes mass scale. Ephemera archives reception beyond painting.
 
+Students should also analyze Orientalist framing devices photographically. Cropped vistas and posed figures manufactured authenticity. Visual rhetoric deserves close formal reading.
+
 ## Key ideas
 - Said Orientalism discourses power knowledge East West binaries representations Others.
 - Ingres Grand Odalisque Grande Baigneuse Delacroix Women Algiers harem paintings.

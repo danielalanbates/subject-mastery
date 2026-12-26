@@ -28,6 +28,8 @@ Students should also compare viceregal capitals architecturally. Urban plans enc
 
 Students should also interview descendant makers about baroque revivals. Living workshops interpret colonial forms presently and creatively. Contemporary practice extends historical arguments beyond archives.
 
+Students should also survey silver refining technologies comparatively. Metallurgy innovations transformed mining productivity dramatically. Technical histories explain imperial wealth accumulation.
+
 ## Key ideas
 - Viceroyalties New Spain Peru Lima Mexico administrations missions reductions frontiers.
 - Cuzco School baroque churches angelic arquebusiers syncretic Virgins saints iconographies.

@@ -28,6 +28,8 @@ Students should also trace ivory carvers guilds and apprenticeships. Workshop or
 
 Students should also consult Kongo and Benin scholars directly. Regional expertise corrects metropolitan exhibition narratives routinely. Collaboration improves provenance and display decisions.
 
+Students should also study shell and bead currencies in trade. Ivory circuits intersected monetary systems regionally. Exchange media shaped object values.
+
 ## Key ideas
 - Sapi saltcellars Sierra Leone ivories Portuguese ships horses motifs coastal commissions.
 - Benin ivory plaques queen mothers Edo brass lost wax court castings.

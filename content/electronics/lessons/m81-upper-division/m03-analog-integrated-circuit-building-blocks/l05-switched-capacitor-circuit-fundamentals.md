@@ -20,7 +20,7 @@ Students should conclude by laying out a differential SC integrator with dummy s
  Manufacturable SC circuits require layout-level injection cancellation beyond textbook schematics.
 
 Students should also budget kT/C noise for a sampled-data stage in a design exercise. Reset noise on a sampling capacitor sets a floor independent of op-amp noise. Students should compute rms noise voltage from Boltzmann constant, temperature, and capacitance. Enlarging the capacitor reduces that noise at area and settling cost. This tradeoff appears in every SC filter and ADC input design. Noise floors computed early prevent late redesign surprises.
-
+ Students should compute that noise floor before choosing sampling capacitances.
 
 ## Key ideas
 - Switched capacitors charge packets cycles currents voltages equivalent resistances inverse frequency capacitance products derive.

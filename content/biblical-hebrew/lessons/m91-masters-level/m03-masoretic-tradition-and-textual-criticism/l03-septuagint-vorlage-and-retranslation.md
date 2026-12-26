@@ -30,6 +30,10 @@ Students should also profile one translator's handling of Hebrew participles. Pa
 
 Students should also argue both sides of a disputed retroversion in writing. Adversarial drafting exposes assumptions that single advocacy hides.
 
+Students should also examine Greek renderings of Hebrew paronomasia and wordplay. Translator struggle with puns reveals source consonants indirectly.
+
+Students should also test retroversions against Qumran Hebrew where available. Dead Sea parallels arbitrate Greek-based reconstructions decisively.
+
 ## Key ideas
 - Septuagint Vorlage Greek translation Hebrew parent differing Masoretic consonants retranslation recovery.
 - Retroversion principles misunderstandings definite consonants free renderings concealment calibration cases clear.

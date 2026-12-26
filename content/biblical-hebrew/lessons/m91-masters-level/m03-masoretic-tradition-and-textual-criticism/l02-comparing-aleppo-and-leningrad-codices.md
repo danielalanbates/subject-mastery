@@ -30,6 +30,10 @@ Students should also trace how print editions inherited Leningrad readings for c
 
 Students should also inspect Aleppo facsimile pages for marginal Masoretic notes. Notes reveal the scholarly apparatus traveling with the biblical text.
 
+Students should also compare the two codices' handling of one famous variant. Famous variants teach editorial reasoning publicly and memorably.
+
+Students should also study how Aleppo's loss was partially compensated by daughter manuscripts. Related witnesses outdoors the lost leaves informed modern reconstruction work.
+
 ## Key ideas
 - Aleppo Codex Aaron ben Asher exemplar authority lost portions reconstruction flagging requirements.
 - Leningrad Codex Samuel ben Yaakov complete text Biblia Hebraica standard practical witness.

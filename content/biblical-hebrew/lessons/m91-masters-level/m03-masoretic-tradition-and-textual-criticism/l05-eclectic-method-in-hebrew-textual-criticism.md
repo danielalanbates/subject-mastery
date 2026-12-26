@@ -30,6 +30,10 @@ Students should also practice writing apparatus entries in standard critical for
 
 Students should also review a published critical edition's preface for stated principles. Stated principles reveal how editors balanced eclecticism against a base text.
 
+Students should also evaluate the lectio difficilior rule and its limits. Harder readings sometimes arise from scribal blundering rather than originality.
+
+Students should also weigh intrinsic probability against external attestation in sample dossiers. Balanced weighing prevents single-criterion editing habits.
+
 ## Key ideas
 - Eclectic method variant by variant witnesses Masoretic Qumran versions disciplined judgment case.
 - Transcriptional probability scribal harmonization omission smoothing harder reading explains direction corruption.

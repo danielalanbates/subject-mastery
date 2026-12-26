@@ -30,6 +30,10 @@ Students should also compare Qumran orthography with inscriptional spelling from
 
 Students should also date one scroll by script and then check the radiocarbon range. Discussing agreement or tension teaches integrated dating judgment.
 
+Students should also study abbreviations and nomina sacra-like conventions in sectarian copies. Special signs mark community textual culture visibly.
+
+Students should also collate spelling variants by scribal hand within one scroll. Multiple hands complicate school profile assignments instructively.
+
 ## Key ideas
 - Qumran scrolls millennium older codices orthography plene defective spelling pronunciation evidence.
 - Great Isaiah scroll closeness Masoretic text orthographic minor variants collation classification conservative.

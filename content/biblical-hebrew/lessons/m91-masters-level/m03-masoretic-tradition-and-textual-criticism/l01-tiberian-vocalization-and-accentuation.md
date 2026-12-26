@@ -30,6 +30,10 @@ Students should also transcribe one pointed verse from memory after study. Writi
 
 Students should also compare Tiberian accents with modern punctuation in a printed Bible. Modern editors often follow accent phrasing silently when they punctuate.
 
+Students should also drill accent hierarchy from the greatest disjunctive downward. Hierarchical parsing converts chant marks into sentence diagrams.
+
+Students should also note where Masoretic pointing preserves archaic pronunciation. Archaisms in pointing are phonological fossils worth collecting carefully.
+
 ## Key ideas
 - Tiberian Masoretes vowel points accents ninth tenth centuries reading tradition written interpretation.
 - Seven vowel system reduced vowels stress syllable closure patterns pointing rules automaticity.

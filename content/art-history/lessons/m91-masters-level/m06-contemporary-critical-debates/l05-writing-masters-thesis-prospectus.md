@@ -40,7 +40,7 @@ Students should also meet librarians about interlibrary resources. Collections s
 
 Students should also draft defense questions anticipated systematically. Preparation answers reveal thesis vulnerabilities honestly.
 
-Students should also confirm funding application deadlines early. Fellowships shape research timelines materially.
+Students should also confirm funding application deadlines early. Fellowships shape research timelines very materially.
 
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.

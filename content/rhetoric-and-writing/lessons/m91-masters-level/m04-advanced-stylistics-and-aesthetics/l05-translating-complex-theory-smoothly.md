@@ -34,7 +34,7 @@ Students should also build analogy banks theory concepts. Reusable examples acce
 
 Students should also consult bilingual scholars terminology wise. Native expertise prevents calque errors frequent. Consultation improves gloss accuracy.
 
-Students should also test glossed terms comprehension student wise. Recall checks reveal transmission failures very clearly.
+Students should also test glossed terms comprehension student wise. Recall checks reveal transmission failures very clearly indeed.
 
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.

@@ -19,6 +19,9 @@ Students should also examine active inference frameworks minimizing expected fre
 Students should also model cognitive control through conflict monitoring and adjustment loops during executive function study. Anterior cingulate signals conflict recruiting dorsolateral prefrontal control adaptively. Expected value of control theory formalizes effort allocation decisions quantitatively. Students should test control allocation predictions through effort-choice paradigms experimentally. Control models integrate valuation with executive implementation mechanisms.
 
 
+Students should also compare symbolic and connectionist accounts of compositional reasoning during cognitive architecture study. Systematic generalization tests distinguish structured representations from associative pattern completion. Students should benchmark models on novel combinations never trained explicitly. Compositionality failures in neural networks constrain architectural claims informatively. Hybrid neuro-symbolic models attempt combining strengths from both traditions.
+
+
 ## Key ideas
 - Marr's computational, algorithmic, and implementation levels organize cognitive models from goals through algorithms to neural mechanisms.
 - Bayesian inference frameworks formalize perception and decision-making as probabilistic updating under priors and likelihoods.

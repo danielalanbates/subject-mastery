@@ -19,6 +19,9 @@ Students should also examine communication codes between brain areas through coh
 Students should also study noise correlation structures limiting population coding capacity during decoding analysis exercises. Shared variability reduces information beyond independent neuron assumptions substantially. Factor analysis models structured noise separating signal from shared fluctuations. Students should estimate noise covariances from trial-matched data carefully. Correlated noise directions orthogonal to signal preserve information differently.
 
 
+Students should also practice bias correction for mutual information estimates from finite samples during analysis exercises. Plug-in estimators overestimate information systematically with limited trials. Shuffle corrections and cross-validated estimators bound true information conservatively. Students should report estimator choices alongside information values routinely. Finite-sample rigor separates credible coding claims from artifacts.
+
+
 ## Key ideas
 - Rate, temporal, and population codes represent stimuli with distinct spike budget efficiencies and decoding properties.
 - Mutual and Fisher information formalize coding capacity, precision bounds, and efficient sensory representation principles.

@@ -19,6 +19,9 @@ Students should also examine connectome ethics and data governance for human bra
 Students should also integrate connectomes with molecular cell typing through spatially resolved transcriptomics during circuit atlas exercises. Transmitter phenotypes assign excitatory and inhibitory identities to reconstructed neurons systematically. Neuromodulatory receptor expression maps potential modulation sites across wiring diagrams. Students should overlay molecular profiles onto electron microscopy reconstructions integratively. Combined anatomical-molecular atlases increasingly define modern connectomics standards.
 
 
+Students should also confront connectome incompleteness from annotation errors propagating into circuit models during data quality exercises. Synapse prediction false positives create phantom connections misleading simulations. Proofreading sampling estimates error rates by compartment and cell type. Students should sensitivity-test model predictions against annotation uncertainty levels. Error-aware connectomics treats reconstructions as probabilistic estimates.
+
+
 ## Key ideas
 - Electron microscopy connectomes reconstruct synaptic wiring completely within volumes trading coverage against resolution fundamentally.
 - Automated segmentation with human proofreading generates cell-type annotated circuits enabling pathway hypotheses from fly to mammalian cortex.

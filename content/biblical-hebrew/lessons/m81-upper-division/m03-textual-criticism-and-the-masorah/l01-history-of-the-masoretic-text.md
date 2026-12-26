@@ -26,7 +26,7 @@ Counts masorah mid letters words verses books students marvel scribal accuracies
  Counting accuracies masoretes impress students manuscripts facsimiles actually inspect closely.
 
 Facsimile inspection Aleppo Leningrad pages scripts vocalizations accents masorah margins students practice. Digital manuscript libraries images codices pages readers study plates. Masoretic history advanced level is facsimile codex literacy. Pages visualize traditions. Hands date centuries.
- Facsimile study Aleppo margins students see masorah working page surfaces directly. directly in every facsimile session. Students should inspect Aleppo facsimiles regularly throughout their training.
+ Facsimile study of Aleppo margins lets students see the masorah working on page surfaces directly in every facsimile session. Students should inspect Aleppo facsimiles regularly throughout their training.
 
 ## Key ideas
 - Proto Masoretic scrolls Second Temple plurality consonantal traditions converge Masoretic standardization.

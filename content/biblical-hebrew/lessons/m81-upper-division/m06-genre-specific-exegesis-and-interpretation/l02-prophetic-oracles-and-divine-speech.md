@@ -26,7 +26,7 @@ Salvation remnant oracles students parse returns remainders holy seeds futures c
  Lawsuit diagrams rib oracles make covenant charges verdicts visible students analysis.
 
 Comfort oracles students map Isaiah forty onward shepherd king creator redeemer promises returns. Comfort syntax futures exiles restorations new exodus. Students should outline comfort oracle sequences themes. Prophetic oracles advanced level is salvation promise grammar. Comforts speak kindly. Returns promise exiles.
- Comfort sequences mapped Isaiah students trace salvation promise developments chapters. Promise developments traced chapters show comfort oracles building restoration hopes gradually. Gradual developments comfort themes reward chapter by chapter student outlines. Chapter outlines comfort developments help students preach texts with literary sensitivity. indeed in preaching preparation contexts.
+ Comfort sequences mapped Isaiah students trace salvation promise developments chapters. Promise developments traced chapters show comfort oracles building restoration hopes gradually. Gradual developments comfort themes reward chapter by chapter student outlines. Chapter outlines of comfort developments help students preach texts with literary sensitivity, indeed in preaching preparation contexts.
 
 ## Key ideas
 - Messenger formulas koh amar YHWH thus says LORD prophetic speech introductions frame oracles.

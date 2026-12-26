@@ -12,12 +12,12 @@ For practice classify qal verbs stative intransitive transitive perfect imperfec
 
 Stative participles adjectives students distinguish verbal adjectives lexical adjectives qadosh holy participles. Participle stative forms adjectives predicates lexemes. Students should classify nominal verbal stative forms passages. Stative verbs advanced level is adjectival verbal boundary morphology. Adjectives predicate. Participles stative.
 
-Intransitive hiphil causatives students parse valency changes stems derived transitives. Hiphil stative roots causatives made states transitive objects hips? Students should trace valency stem derivations intransitive causatives. Meanings advanced level is stem valency systems. Qals state. Hiphils cause states.
+Intransitive hiphil causatives students parse valency changes stems derived transitives. Hiphil forms of stative roots are causatives: they made states transitive with objects. Students should trace valency changes in stem derivations from intransitive to causative. Meanings advanced level is stem valency systems. Qals state. Hiphils cause states.
 
 
 Qal stative perfect vowel classes students distinguish a e classes roots lexemes lists. Kavod heavy a class, yafe beautiful e classes stative perfects lists. Students should memorize frequent stative roots lexicon markings. Stative verbs advanced level is perfect class lexeme knowledge. Vowels classify states. Lists memorize.
 
-Intransitive daniel? Daniel Aramaic sections Hebrew books kings narratives intransitive verbs passages. Students should parse intransitive clauses narrative divine speech contexts. Meanings advanced level is clause valency exegesis. Subjects act intransitively. Objects absent clauses.
+Intransitive clauses occur in Daniel's Aramaic sections and in the Hebrew books of Kings narratives. Students should parse intransitive clauses in narrative and divine speech contexts. Meanings advanced level is clause valency exegesis. Subjects act intransitively. Objects absent clauses.
 
 
 Stative syntax nominal clauses students analyze verbless predicates adjectives subjects. Nominal clauses adjective predicates stative meanings clauses copulas implied. Students should translate nominal stative clauses contexts. Intransitive advanced level is nominal clause stativity. Adjectives predicate states. Copulas absent.

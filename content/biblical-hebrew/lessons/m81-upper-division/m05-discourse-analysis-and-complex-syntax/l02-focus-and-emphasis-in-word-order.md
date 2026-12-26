@@ -29,7 +29,7 @@ Paraphrase tests frontings students perform moving constituents emphasis meaning
  Paraphrase evidence fronting claims separates discourse analysis impressionistic emphasis hunting exercises.
 
 Clause position inventories students compile narrative law prophecy genres orders defaults frontings distributions. Corpus word order studies students quantitative profiles genres. Focus emphasis advanced level is corpus information structure. Defaults statistical. Frontings marked departures.
- Marked departures defaults become visible students corpus profiles compile genres. Profiles genres students compile reveal fronting frequencies defaults vary systems. systems genres actually profiled. Corpus profiles built students themselves prove genre defaults differ.
+ Marked departures defaults become visible students corpus profiles compile genres. Profiles of genres students compile reveal fronting frequencies and show that defaults vary by system. Corpus profiles students build themselves prove genre defaults differ from the systems actually profiled.
 
 ## Key ideas
 - Default verb subject object narrative orders nominal subject predicate clauses canonical sequences form.

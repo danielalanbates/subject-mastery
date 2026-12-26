@@ -1,6 +1,6 @@
 # Conditional and Hypothetical Clauses
 
-Conditional hypothetical clauses Hebrew im ki conditions protasis apodosis real unreal possibilities laws promises threats narratives. Im if particles ki because if clauses we im when clauses lu hypothetical wishes, lamely syntax conditions forms. Students must learn conditional sentence types perfect imperfect protases apodoses real expected contrary fact scenarios. Conditional clauses advanced level is hypothetical syntax laws prophecies counsels. Im stipulates. Apodoses consequence.
+Conditional hypothetical clauses Hebrew im ki conditions protasis apodosis real unreal possibilities laws promises threats narratives. Im is 'if'; ki clauses can mean 'because' or 'if'; we'im is 'when'; lu marks hypothetical wishes. Conditional forms follow these particles. Students must learn conditional sentence types perfect imperfect protases apodoses real expected contrary fact scenarios. Conditional clauses advanced level is hypothetical syntax laws prophecies counsels. Im stipulates. Apodoses consequence.
 
 Real conditional forms students parse laws cases. Im perfect protasis apodosis imperfect obligations sanctions laws conditional penalties blessings curses Deuteronomy. Ki clauses causal conditional overlaps because if contexts. Students should translate conditional particles contexts apodosis forms duties outcomes. Conditional advanced level is legal stipulation syntax. Cases stipulate. Sanctions follow protases.
 
@@ -29,7 +29,7 @@ Apodosis forms conditional sentences students classify imperfect perfect partici
  Apodosis inventories laws prophecies show conditional consequences forms vary systematically texts.
 
 Conditional sentences translations students compare English if when since renderings Hebrew particles contexts ambiguities. Im ki waw conditional translations choices arguments. Students should defend particle renderings clauses. Clauses hypothetical advanced level is conditional translation method. Ifs stipulate. Whens temporalize.
- Particle defenses translations show students conditional readings argued rather than assumed. Assumed readings avoided defended particle choices translations examiners credit. indeed in every defended translation.
+ Particle defenses translations show students conditional readings argued rather than assumed. Defended particle choices in translation are what examiners credit. indeed in every defended translation.
 
 ## Key ideas
 - Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.

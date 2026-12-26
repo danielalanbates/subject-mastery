@@ -28,6 +28,12 @@ Students should also keep a foreknowledge vocabulary log for this module. Entrie
 
 Students should then re-read one primary passage from Boethius or Molina in seminar. Slow reading exposes distinctions summaries often blur. Discussion follows the text's joints. Primary voices still discipline the debate.
 
+Students should also examine prophecy and foreknowledge distinctions. Predictive prophecy raises different issues than secret future knowledge.
+
+Students should also study kairos and chronos language in scripture. Biblical time language resists imported metaphysical systems sometimes.
+
+Students should also test middle knowledge against libertarian intuitions. Moral responsibility intuitions constrain model building here.
+
 ## Key ideas
 - Foreknowledge problem modal precision consequence consequent necessity distinction formulation demands.
 - Boethian timeless eternity spectator model solution relocation critique timeless gaze present times.

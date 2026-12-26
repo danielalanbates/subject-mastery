@@ -28,6 +28,12 @@ Students should also keep a composition vocabulary log for this module. Entries 
 
 Students should then re-read one primary simplicity passage in seminar. Slow communal reading exposes argument steps modern summaries flatten. Discussion debates each step. Primary reading remains the teacher of teachers here.
 
+Students should also examine simplicity and divine freedom together. A simple God willing creation eternally raises questions about contingency.
+
+Students should also study nominalist alternatives to simplicity. Medieval dissenters prepared modern objections critics still press today.
+
+Students should also test simplicity language in pastoral counseling. Comforting presence language must survive metaphysical refinement.
+
 ## Key ideas
 - Simplicity no parts attributes identical essence aseity perfection composite dependence arguments.
 - Aquinas composition essence existence cause joining subsistent existence exclusion reconstruction premises.

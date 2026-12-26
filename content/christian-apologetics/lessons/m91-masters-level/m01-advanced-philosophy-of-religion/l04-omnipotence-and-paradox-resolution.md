@@ -28,6 +28,12 @@ Students should also keep a paradox log for this module. Entries should record e
 
 Students should then re-read one primary omnipotence passage aloud. Slow textual reading exposes assumptions summaries conceal. Discussion follows textual joints. Primary discipline applies to paradoxes too.
 
+Students should also study power language in exodus narratives. Divine might there is covenantal and directed, not merely maximal.
+
+Students should also examine omnipotence and resurrection hope together. Raising the dead tests past irreversibility assumptions pastorally.
+
+Students should also test definitions against creation ex nihilo claims. Absolute origination stretches coherent task language instructively.
+
 ## Key ideas
 - Omnipotence paradox stone too heavy lift formalization horns coherent tasks definition power.
 - Aquinas impossible objects contradictions non-things power over nothing limitation no argument.

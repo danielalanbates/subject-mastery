@@ -28,6 +28,12 @@ Students should also keep an eternity vocabulary log for this module. Entries sh
 
 Students should then re-read the Boethius passage in seminar aloud. Slow reading exposes distinctions summaries flatten. Discussion debates the definition's adequacy. Primary endurance tests secondary confidence.
 
+Students should also examine prophetic future speech under timelessness. Prediction becomes timeless sight rather than forecast in Boethian models.
+
+Students should also study Sabbath rest theology and eternity together. Liturgical rest anticipates changeless divine fullness symbolically.
+
+Students should also test eternity language against grief and mourning. Consolation amid loss speaks to everlasting presence pastorally.
+
 ## Key ideas
 - Eternity timeless everlasting models Boethius whole simultaneous possession unending life definition.
 - Augustine created time priority without earlier paradox preposition careful creation temporal language.

@@ -30,6 +30,12 @@ Students should also keep an integration models log for this module. Entries sho
 
 Students should then re-read one BioLogos article passage in seminar. Slow reading exposes qualifications summaries drop. Discussion restores qualifications. Nuance is the integration lesson's essence.
 
+Students should also log integration models from assigned readings. Logged models become seminar comparison material.
+
+Students should also present integration briefings in seminar rotation. Spoken critique invitation sharpens model claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving integration judgment.
+
 ## Key ideas
 - Theistic evolution God creates evolutionary processes deep time BioLogos Collins evangelical integration.
 - Evolutionary consensus common descent selection drift speciation textbook literacy apologetic prerequisite scientific.

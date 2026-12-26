@@ -30,6 +30,12 @@ Students should also keep a divine action models log for this module. Entries sh
 
 Students should then re-read one Russell passage in seminar. Slow reading exposes proposal joints summaries flatten. Discussion debates joint strength. Primary proposals deserve primary scrutiny here.
 
+Students should also log divine action models from assigned readings. Logged models become seminar taxonomy material.
+
+Students should also present action briefings in seminar rotation. Spoken assumption defense sharpens credibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving credibility judgment.
+
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
 - NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.

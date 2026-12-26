@@ -30,6 +30,12 @@ Students should also keep an information definitions log for this module. Entrie
 
 Students should then re-read one information argument passage in seminar. Slow reading exposes equivocation summaries hide. Discussion names equivocations precisely. Equivocation hunting is the seminar skill here.
 
+Students should also log information definitions from assigned readings. Logged definitions become seminar equivocation material.
+
+Students should also present information briefings in seminar rotation. Spoken definition defense sharpens analogy claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving analogy judgment.
+
 ## Key ideas
 - Information theory biological origin specified information codes messages instructions analogy strength evaluation.
 - Shannon information statistical uncertainty semantic information distinction rigorous conflation confusion popular.

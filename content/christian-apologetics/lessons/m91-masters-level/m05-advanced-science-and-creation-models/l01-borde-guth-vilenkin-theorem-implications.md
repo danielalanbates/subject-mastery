@@ -30,6 +30,12 @@ Students should also keep a cosmology assumptions log for this module. Entries s
 
 Students should then re-read one theorem exposition passage in seminar. Slow reading exposes conditional language summaries flatten. Discussion debates condition scope. Precision in conditionals is the lesson's core.
 
+Students should also log theorem assumptions from assigned readings. Logged assumptions become seminar scope material.
+
+Students should also present scope briefings in seminar rotation. Spoken scope defense sharpens claim discipline.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving scope judgment.
+
 ## Key ideas
 - Borde Guth Vilenkin theorem inflationary past incompleteness average expansion positive conditions scope.
 - Inflation basics exponential expansion horizon problems summary clarity formalism before theorem study.

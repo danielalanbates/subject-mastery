@@ -30,6 +30,12 @@ Students should also keep a creation models log for this module. Entries should 
 
 Students should then re-read Genesis one in seminar aloud. Slow reading exposes literary structures concordism often flattens. Discussion favors text joints. Literary reading corrects model enthusiasm healthily.
 
+Students should also log creation models from assigned readings. Logged models become seminar taxonomy material.
+
+Students should also present taxonomy briefings in seminar rotation. Spoken ranking defense sharpens plausibility claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving taxonomy judgment.
+
 ## Key ideas
 - Old earth creationism ancient universe evolution resistance day age epochs literal days distinction.
 - Yom ordinal evening morning Genesis textual evidence weighting model preference textual leading initially.

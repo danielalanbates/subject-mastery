@@ -36,6 +36,8 @@ Students should also log comparative readings with charity grades. Graded logs p
 
 Students should also present comparative readings in seminar rotation. Spoken steelmanning sharpens fairness habits quickly.
 
+Students should also archive presented readings with dated revisions. Versioned readings show evolving fairness habits.
+
 ## Key ideas
 - Rabbinic Judaism messianic prophecy Isaiah Daniel covenant history readings comparative study.
 - Second Temple expectation diversity Davidic priestly heavenly deliverance Dead Sea apocalypses mapping.

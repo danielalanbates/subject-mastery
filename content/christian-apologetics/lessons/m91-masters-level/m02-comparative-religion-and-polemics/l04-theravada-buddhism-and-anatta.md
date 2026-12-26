@@ -36,6 +36,8 @@ Students should also study Theravada commentaries on nibbana carefully. Commenta
 
 Students should also present Theravada summaries in seminar rotation. Spoken accuracy checks sharpen comparative claims quickly.
 
+Students should also archive presented summaries with dated revisions. Versioned summaries show evolving accuracy habits.
+
 ## Key ideas
 - Anatta no permanent self aggregates body feeling perception formations consciousness composition analysis.
 - Dependent origination conditions phenomena arise substance metaphysics replacement conditionality chains tracing.

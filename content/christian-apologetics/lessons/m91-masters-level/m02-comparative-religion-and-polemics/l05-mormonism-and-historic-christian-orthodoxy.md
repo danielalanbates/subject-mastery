@@ -36,6 +36,8 @@ Students should also study ecumenical assessment differences among churches. Dif
 
 Students should also present doctrine summaries in seminar rotation. Spoken accuracy checks sharpen critique fairness quickly.
 
+Students should also archive presented summaries with dated revisions. Versioned summaries show evolving fairness habits.
+
 ## Key ideas
 - Mormonism Godhead three beings unity purpose Nicene essence contrast precise formulation.
 - Continuing revelation additional scripture Book Mormon canon claims insider sources summary.

@@ -36,6 +36,8 @@ Students should also study modern Advaita teachers and their audiences. Receptio
 
 Students should also present Vedanta summaries in seminar rotation. Spoken accuracy checks sharpen comparative labels quickly.
 
+Students should also archive presented summaries with dated revisions. Versioned summaries show evolving accuracy habits.
+
 ## Key ideas
 - Advaita Vedanta atman brahman nonduality maya ignorance liberation knowledge Shankara claims.
 - Ramanuja qualified nondualism distinction self world unity schools contrast internal diversity.

@@ -36,6 +36,8 @@ Students should also study early Muslim-Christian debate translations. Medieval 
 
 Students should also present Christology charts in seminar rotation. Spoken chart defense sharpens accuracy claims quickly.
 
+Students should also archive presented charts with dated revisions. Versioned charts show evolving accuracy habits.
+
 ## Key ideas
 - Islamic Christology Jesus prophet Messiah divinity denial crucifixion denial Quranic affirmations inventory.
 - Tahrif corruption doctrine meaning manuscript distinction developments charges early later formulations separation.

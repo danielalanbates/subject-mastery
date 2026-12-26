@@ -26,6 +26,8 @@ Students should also connect translation to diplomacy speech adaptations. Intern
 
 Students should also interview diplomats speech adaptations practical. Practitioners reveal calibration audience strategies. Testimony enriches translation theory.
 
+Students should also adapt directness norms audience relational wise. Politeness calibration prevents offense unintended. Sensitivity improves persuasion outcomes.
+
 ## Key ideas
 - Kaplan contrastive rhetoric thought patterns paragraph organization cultural discourse.
 - Connor intercultural rhetoric revisions contrastive studies variation individual groups.

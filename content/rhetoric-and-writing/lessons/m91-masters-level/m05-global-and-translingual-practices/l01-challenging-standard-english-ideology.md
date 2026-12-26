@@ -26,6 +26,8 @@ Students should also connect translingualism to AI writing tools. Translation te
 
 Students should also study accent bias hiring materials audibly. Voice discrimination persists professional gatekeeping. Linguistic justice challenges phonetic prejudice.
 
+Students should also teach World Englishes texts syllabi inclusive wise. Students read global English literatures diverse. Canon breadth models linguistic plurality.
+
 ## Key ideas
 - Standard English ideology native speaker myth correctness intelligibility deficit discourses.
 - Matsuda Canagarajah translingual practices repertoires negotiations resources writers multilingual.

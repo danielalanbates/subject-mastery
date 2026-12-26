@@ -26,6 +26,8 @@ Students should also study restorative justice dialogues applications. Conflict 
 
 Students should also pilot dialogues small groups before scaling. Trials reveal facilitation friction early. Piloting improves large designs.
 
+Students should also budget interpretation services dialogue wise. Language access costs should planned upfront. Resources enable genuine participation.
+
 ## Key ideas
 - Bohm dialogue suspension assumptions listening facilitation protocols ground rules.
 - Freire dialogical pedagogy conscientization banking model problem posing education.

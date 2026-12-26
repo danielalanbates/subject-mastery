@@ -26,6 +26,8 @@ Students should also study accessibility localization together. Screen readers a
 
 Students should also test manuals task completion locales measured. Usability metrics quantify localization success. Evidence guides revision priorities.
 
+Students should also maintain style guides locale wise updated. Conventions evolve markets cultures linguistically. Guides ensure consistency products.
+
 ## Key ideas
 - Internationalization strings externalization locale ready design software interfaces manuals.
 - Localization conventions dates numbers currencies formats culturally adapted documentation help.

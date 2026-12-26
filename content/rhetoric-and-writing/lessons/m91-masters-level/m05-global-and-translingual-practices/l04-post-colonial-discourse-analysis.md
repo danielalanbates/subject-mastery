@@ -26,6 +26,8 @@ Students should also connect discourse analysis land restitution movements. Colo
 
 Students should also consult indigenous language revitalization scholars. Community linguists govern representation priorities. Authority sharing is decolonial method.
 
+Students should also read Fanon primary texts translation careful wise. Colonial psychology diagnoses require contextual reading careful. Sources deepen discourse analysis.
+
 ## Key ideas
 - Said Orientalism East West discourses representations Others colonial knowledge power.
 - Bhabha hybridity mimicry ambivalence third space negotiation colonial authority.

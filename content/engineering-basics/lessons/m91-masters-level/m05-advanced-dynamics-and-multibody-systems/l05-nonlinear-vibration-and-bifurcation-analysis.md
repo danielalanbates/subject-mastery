@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade branch stability marking in peer diagrams. Graded marking prevents resonance surprise in machinery limits.
 
+Students should also archive graded diagrams with dated revisions. Versioned grades show improving branch honesty.
+
 ## Key ideas
 - Nonlinear vibration amplitude dependent stiffness damping oscillations bifurcation equilibria parameters varying vanishing emerging tracking analysis.
 - Duffing oscillator cubic stiffness hardening softening frequencies amplitude dependent backbone curves plotting signs both relationships amplitude frequency revealing.

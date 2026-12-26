@@ -38,6 +38,8 @@ Students should also archive presented briefings with dated revisions. Versioned
 
 Students should also grade invariant identification in peer briefings. Graded identification prevents momentum confusion in phase portraits.
 
+Students should also archive graded briefings with dated revisions. Versioned grades show improving invariant honesty.
+
 ## Key ideas
 - Hamiltonian mechanics phase space canonical coordinates reformulating dynamics symplectic structure preserving flows exactly equations generating.
 - Legendre transform momenta conjugate coordinates independent variables swapping roles pendulum Lagrangian Hamiltonian transforming explicitly structure canonical showing.

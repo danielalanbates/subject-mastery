@@ -17,7 +17,7 @@ Students should test foldback current limiting into a short circuit in a supervi
 
 
 Students should conclude by writing a protection review checklist for a power amplifier release. Items should cover quiescent bias stability, heatsink margins, foldback thresholds, and fault recovery. Each item should name the test that verifies it. Checklists convert scattered design rules into release discipline. Qualification engineers appreciate that conversion. Students should keep the checklist format for later design work.
-
+ Release discipline improves when scattered design rules are converted into explicit checklists.
 
 ## Key ideas
 - Class AB push pull followers bias quiescent crossovers Vbe multipliers servos temperatures thermal couplings stabilize.

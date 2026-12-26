@@ -17,7 +17,7 @@ Students should compare chopper, auto-zero, and trimmed architectures for a prec
 
 
 Students should conclude by drafting an offset error budget for a bridge sensor interface. Terms should include initial offset, drift over temperature, supply sensitivity, and ageing allowance. Students should root-sum-square independent terms where appropriate. The budget should then be compared with the ADC resolution being paired. Offsets exceeding one LSB deserve architecture changes, not hope. Error budgeting is the quantitative conscience of precision analog design.
-
+ Hope is not an offset-correction strategy when budgets exceed one converter LSB.
 
 ## Key ideas
 - Input offsets differential mismatches thresholds betas mobilities systematic random Pelgrom area laws mismatch physics.

@@ -17,7 +17,7 @@ Students should conclude by comparing simple, Wilson, and cascode mirrors in one
 
 
 Students should also study startup and compliance failure modes in mirror-fed bias networks. A mirror without a startup path can latch at zero current after power sequencing errors. Widlar and low-voltage mirrors address different subsets of these pathologies. Students should trace branch currents through a brownout transient on paper. Bias networks must recover from every supply ramp the system can produce. Startup analysis is reliability analysis here.
- Brownout transients reveal mirror startup failures that steady-state analysis completely misses.
+ Brownout transients reveal mirror startup failures that steady-state analysis completely misses. Steady-state analysis misses startup failures that brownout transients expose immediately in circuits.
 
 ## Key ideas
 - Simple mirrors diode connected copies ratios dimensions areas Early length errors compliance saturations headrooms limit.

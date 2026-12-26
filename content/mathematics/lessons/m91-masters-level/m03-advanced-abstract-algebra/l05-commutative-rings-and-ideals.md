@@ -17,7 +17,7 @@ Students should also study primary decomposition ideals Noetherian rings primary
 Students should also examine Cohen-Macaulay regular sequences depth dimension homological algebra modules projective resolutions connections during advanced commutative study. Auslander-Buchsbaum formula projective dimensions depths Noetherian local rings relate exactly. Students should preview homological commutative algebra research literature sophistication. Regular local rings homological characterizations global dimension finite rings Serre theorems state. Commutative algebra interfaces homological algebra deeply research programs pursue. Graduate commutative algebra pathways branch homological specialties here.
 
 Students should also study étale morphisms schemes unramified extensions algebraizations inverse function criteria during algebraic geometry preview study. Étale maps local isomorphisms completions formally étale tangent spaces isomorphisms characterize. Students should recognize commutative algebra local criteria geometric smoothness notions translate. Scheme theory vocabularies build commutative foundations lessons provide. Étale cohomology spectacular applications number theory fields reward foundations mastery eventually.
-
+ Eventually mastery foundations reward applications theory number spectacular cohomology étale fields.
 
 ## Key ideas
 - Prime maximal spectra Zariski topologies ring ideal duality algebraic geometry foundations dictionary establish.

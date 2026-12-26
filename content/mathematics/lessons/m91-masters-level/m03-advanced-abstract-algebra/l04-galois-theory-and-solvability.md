@@ -17,7 +17,7 @@ Students should also study Galois groups polynomials computation algorithms thro
 Students should also examine Galois theory of equations through solvable quintic special families Bring radicals elliptic functions solutions transcendental extensions enlarge radical notions. Students should distinguish radical solvability limits stricter function classes enlargements allow. Hermite quintic solutions elliptic modular functions transcendental radicals require. Solvability boundaries depend allowed operations functions classes specified precisely. Galois insights clarify impossibility statements relative operations sets presupposed authors often leave implicit. Precision impossibility discourse rewards Galois literacy applications broadly.
 
 Students should also study Galois groups of specializations polynomial families Hilbert irreducibility specialization theorems during arithmetic geometry preview study. Specialization Galois groups generic polynomials preserved values density theorems state. Students should appreciate Hilbert irreducibility field arithmetic deep results elementary Galois theory extends. Specialization methods Diophantine geometry inverse Galois approaches use. Elementary Galois theory seeds arithmetic geometry research programs flowering fields.
-
+ Flowering fields research geometry arithmetic programs extend specialization theorems irreducibility Hilbert elementary Galois seeds.
 
 ## Key ideas
 - Fundamental correspondence anti-isomorphisms Galois groups intermediate fields degrees indices subgroup lattices relate exactly.

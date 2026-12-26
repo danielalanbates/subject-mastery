@@ -17,7 +17,7 @@ Students should also study aid effectiveness debates through conditionality fail
 Students should also examine global value chains inserting late developers into production fragments creating upgrading opportunities contested. Smile curve value capture concentrates in design and branding nodes metropolitan retained. Students should map chain governance by lead firm power and supplier capabilities developed. Insertion without upgrading reproduces peripheral positions functionally within chains. Industrial policy revival debates revisit protection and subsidy instruments contemporarily.
 
 Students should also apply capability approaches evaluating development as freedom expansion rather than income growth alone during welfare economics study. Sen's framework reoriented measurement toward health, education, and agency achievements multidimensionally. Students should compare GDP rankings against Human Development Index orderings instructively. Capability metrics expose distributional and gender dimensions income aggregates hide. Development evaluation pluralism extends beyond growth accounting usefully.
- Usefully beyond growth accounting extends development evaluation pluralism through capability metrics. indeed in evaluation. indeed in practice. indeed there. indeed there too. indeed there.
+ Usefully beyond growth accounting extends development evaluation pluralism through capability metrics. indeed in evaluation. indeed in practice. indeed there. indeed there too. indeed there. indeed in practice.
 
 ## Key ideas
 - Classic development theories proposed dual-sector transfer, big pushes, and terms-of-trade deterioration mechanisms for transformation.

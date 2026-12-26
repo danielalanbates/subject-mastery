@@ -24,6 +24,8 @@ Students should also study Gadamer historically effected consciousness applicati
 
 Students should also connect framework to preaching exposition demands. Expository sermons require disciplined observation first. Congregations deserve texts not agendas imported. Method serves pulpit integrity exegetical.
 
+Students should also separate observation interpretation stages explicitly written procedures. Discipline stage prevents eisegesis agendas contemporary importing texts.
+
 ## Key ideas
 - Hirsch validity authorial intent genre observation interpretation application stages framework.
 - Thiselton hermeneutics fusion horizons reader author text understandings historical consciousness.

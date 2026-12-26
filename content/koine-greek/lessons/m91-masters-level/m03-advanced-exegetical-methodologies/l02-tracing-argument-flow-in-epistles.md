@@ -24,6 +24,8 @@ Students should also study hina purpose clauses argument subordination joints. P
 
 Students should also connect discourse markers modern discourse grammar analyses. Lund discourse grammar traditions inform marker studies biblical. Connector studies matured fields biblical linguistics. Methods refine marker interpretation epistles.
 
+Students should also map gar oun markers cumulative epistle outlines arguments. Connector chains structure Romans reasoning inferential joints.
+
 ## Key ideas
 - Gar inferential reasons grounds Paul epistolary argument connectors discourse markers.
 - Oun inferential consecutive transitions therefore conclusions particle functions epistles.

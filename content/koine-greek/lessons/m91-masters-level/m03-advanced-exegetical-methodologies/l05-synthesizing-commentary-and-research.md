@@ -24,6 +24,8 @@ Students should also study peer review processes scholarly publication gatekeepi
 
 Students should also connect synthesis digital bibliographies databases Zotero tools research. Reference managers organize literatures secondary efficiently scholars. Digital tools accelerate synthesis literature research projects. Technology transforms commentary research workflows.
 
+Students should also formulate falsifiable research questions exegetical precisely statements. Problem hypotheses guide disciplined inquiry literature synthesis productive.
+
 ## Key ideas
 - Research questions problem statements hypotheses formulation falsifiable exegetical inquiry guiding.
 - Bibliographies reviews scholarly positions secondary literature critical evaluation strengths weaknesses.

@@ -24,6 +24,8 @@ Students should also study midrashic techniques New Testament authors. Haggadic 
 
 Students should also connect intertextuality canonical reading theology developments. Whole Bible readings trace echoes canonically across testaments. Hermeneutical theology integrates intertextual evidence. Canon shapes quotation interpretation meaningfully.
 
+Students should also apply Hays seven tests echo evaluation methodically written. Availability volume recurrence coherence plausibility criteria discipline claims.
+
 ## Key ideas
 - Septuagint citations formula introductions quotations Old Testament New Testament textual bases.
 - Hays Richard scriptural echoes allusions seven tests availability volume recurrence coherence plausibility.

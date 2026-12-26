@@ -32,6 +32,8 @@ Students should also review board minutes for mission drift evidence. Governance
 
 Students should also publish restitution timelines publicly updated. Slow progress needs visible accountability mechanisms. Delay without communication erodes trust.
 
+Students should also invite unions and staff into reform planning. Labor voices improve governance designs materially. Workers are institutional stakeholders directly.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

@@ -32,6 +32,8 @@ Students should also study model cards and dataset documentation. Transparency a
 
 Students should also compare outputs across model generations. Technical change alters aesthetics and biases measurably. Version histories matter critical analysis.
 
+Students should also document prompt iterations and selections. Creative process archives support authorship claims. Generation logs are studio notes now.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

@@ -32,6 +32,8 @@ Students should also archive conversation transcripts with consent. Dialogue rec
 
 Students should also evaluate projects by participant defined success. External metrics miss community priorities often. Goals should be negotiated initially.
 
+Students should also plan project endings and handovers carefully. Relationships continue beyond exhibition dates ethically. Exit strategies are care strategies.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

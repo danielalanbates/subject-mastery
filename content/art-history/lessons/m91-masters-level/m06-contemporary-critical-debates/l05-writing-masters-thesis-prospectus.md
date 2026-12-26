@@ -32,6 +32,8 @@ Students should also prepare prospectus summaries for public readers. Plain lang
 
 Students should also rehearsal defend prospectus questions mock wise. Oral preparation reveals argument weaknesses early. Practice improves committee performance.
 
+Students should also attach sample chapter excerpts to prospectuses. Writing samples demonstrate readiness tangibly. Committees judge prose capability directly.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

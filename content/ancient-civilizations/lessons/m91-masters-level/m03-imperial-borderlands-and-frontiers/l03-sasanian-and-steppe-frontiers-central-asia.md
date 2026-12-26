@@ -22,7 +22,7 @@ Students should also study comparisons through Romans Sasanians Chineses systems
 
 Students should also examine Han China Xiongnu diplomacy wall building next lesson following themes following sequence following imperial borderlands frontiers following. Students should assess texts letters Sogdians archives coins. Prices risks marriages networks merchants. Graduate frontier historians should master Central Asian edges. Asia thus empires steppes oases students study comparatively.
 
-Students should also survey deserted qanat galleries systematically. Underground channels preserve labor histories invisibly. Their gradients encode engineering knowledge enduringly very well indeed.
+Students should also survey deserted qanat galleries systematically. Underground channels preserve labor histories invisibly. Their gradients encode engineering knowledge enduringly very well indeed always.
 
 ## Key ideas
 - Derbent Caucasus walls Gorgan Alexander ramparts Sasanian eastern defensive systems frontiers.

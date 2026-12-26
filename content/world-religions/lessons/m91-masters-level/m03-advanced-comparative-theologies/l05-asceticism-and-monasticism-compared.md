@@ -40,6 +40,8 @@ Students should also grade motive accuracy in peer briefings. Graded accuracy pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving motive honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Asceticism monasticism renunciation institutionalized communal rules offices motives practices functions social comparison.
 - Benedict Rule prayer labor obedience rhythms communal primary reading romantic monasticism prevention summary.

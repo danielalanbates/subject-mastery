@@ -40,6 +40,8 @@ Students should also grade criteria fidelity in peer briefings. Graded fidelity 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving criteria honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Prophecy revelation models source mediation finality biblical Quranic shruti rival channels divine speech comparison.
 - Biblical typology predictive forthtelling apocalyptic functions coexist classification sample texts dominant function marking.

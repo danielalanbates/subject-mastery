@@ -40,6 +40,8 @@ Students should also grade freedom clarity in peer briefings. Graded clarity pre
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving freedom honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Creation ex nihilo freely will nothing makes God emanationism necessarily overflow deriving world contrast.
 - Genesis word being existence substrate absent ancient Near Eastern parallels fair weighing proof prevention.

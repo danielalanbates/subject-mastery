@@ -40,6 +40,8 @@ Students should also grade matrix fairness in peer briefings. Graded fairness pr
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fairness honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Comparative soteriology salvation liberation enlightenment grammars diagnosis remedy agent goal structures mapping.
 - Christian atonement justification sanctification sin death deliverance models biblical warrants summary testing.

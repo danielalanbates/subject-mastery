@@ -40,6 +40,8 @@ Students should also grade label discipline in peer briefings. Graded discipline
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving label honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Monistic metaphysics one substance principle nondualism duality denial self world mind matter types distinction.
 - Advaita brahman alone real world appearance ignorance levels truth Shankara careful summary illusion caricature prevention.

@@ -44,6 +44,8 @@ Students should also share graded reductions in seminar rotation. Spoken review 
 
 Students should also file graded reductions with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Constitutive equations stress deformation history relations material symmetry invariance requirements constants reduction independence.
 - Elasticity tensor major minor symmetries stiffness components reducing isotropic cubic transversely isotropic classes counting.

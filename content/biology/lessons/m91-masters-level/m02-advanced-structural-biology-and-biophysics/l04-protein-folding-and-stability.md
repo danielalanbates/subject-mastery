@@ -17,7 +17,7 @@ Students should also study cotranslational folding discovered through ribosome-b
 Students should also examine intrinsically disordered proteins defying folded-native paradigms during functional study. Disorder prevalence in eukaryotic proteomes exceeds bacterial counterparts substantially. Coupled folding-binding transitions enable specificity with low affinity in signaling interactions. Phase separation propensities exploit disordered low-complexity domains multivalently. Students should model disordered ensembles functionally rather than treating them as unfolded failures. Disorder constitutes evolved functional states requiring ensemble descriptions.
 
 Students should also examine co-translational folding intermediates trapped on ribosomes during advanced translation study. Cryo-EM reconstructions of translating ribosomes reveal nascent chain compaction states. Arrest peptides and codon pauses synchronize domain folding temporally. Students should interpret in vitro folding pathways against cotranslational realities cautiously. Cellular synthesis contexts reshape folding landscapes substantially.
-
+ Cellular synthesis contexts reshape folding landscapes substantially relative to dilute in vitro conditions.
 
 ## Key ideas
 - Sequence determines native folds through marginal thermodynamic stability balancing hydrophobic collapse against conformational entropy.

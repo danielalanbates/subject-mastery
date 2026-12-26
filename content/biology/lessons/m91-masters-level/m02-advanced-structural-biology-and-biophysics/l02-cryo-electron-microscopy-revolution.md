@@ -17,7 +17,7 @@ Students should also study time-resolved cryo-microscopy trapping intermediates 
 Students should also examine emerging detector and phase plate technologies improving contrast for small proteins during methods study. Volta phase plates boost low-frequency contrast aiding small particle alignment. Electron counting detectors improve signal-to-noise for radiation-sensitive specimens. Small protein structures below traditional size limits now yield to optimized workflows. Students should track size thresholds as moving methodological frontiers.
 
 Students should also confront radiation damage limits in cryo-EM reconstructions during imaging physics study. Electron exposure destroys high-resolution features earliest through radiolysis of specimens. Dose-symmetric acquisition schemes preserve early frames weighted appropriately for resolution. Students should understand dose budgeting as fundamental resolution constraint. Detector improvements cannot repeal radiation chemistry limits on information extraction.
-
+ Information extraction limits follow fundamentally from radiation chemistry budgets in electron imaging.
 
 ## Key ideas
 - Single-particle cryo-EM averages thousands of frozen particle images computationally without requiring crystal periodicity.

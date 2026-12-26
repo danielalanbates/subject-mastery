@@ -16,6 +16,10 @@ Students should also study question scopes through manageable languages populati
 
 Students should also examine quantitative data collection design next lesson following themes following sequence following research design quantitative methods following. Students should assess feasibility ethics relevance novelty interests contributions. Anomalies exceptions surprising patterns motivated questions. Graduate researchers should master question formulation stages. Questions thus answerable linguistic inquiries students craft precisely.
 
+Students should also test whether each proposed question can be answered with obtainable evidence. A question that needs unavailable populations or measures should be narrowed early. Feasibility checks prevent elegant ideas from failing during data collection.
+
+Researchers should also state the population of interest explicitly. Speaker age, dialect background, language variety, and register all shape findings. Clear scope statements help readers judge where results apply.
+
 ## Key ideas
 - FINER feasible interesting novel ethical relevant descriptive explanatory predictive causal researchable questions scopes.
 - Independent dependent confounding moderating mediating variables constructs operationalizations judgments timings productions measures.

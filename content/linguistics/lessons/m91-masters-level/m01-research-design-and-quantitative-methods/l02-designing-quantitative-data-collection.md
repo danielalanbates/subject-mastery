@@ -16,6 +16,10 @@ Students should also study measures through judgments ratings timings accuracies
 
 Students should also examine statistical inference linguistic data next lesson following themes following sequence following research design quantitative methods following. Students should assess sample representativeness missing participants exclusions biases. Protocols quality checks calibrations timings. Graduate quantitative linguists should master collection quality. Data thus samples designs measures students gather rigorously.
 
+Students should also plan missing data procedures before recruitment begins. Absences, equipment failures, and excluded trials are predictable in speech studies. Prespecified rules protect analyses from post hoc choices.
+
+Designers should also document every stimulus source. Corpus frequencies, speaker identities, and recording conditions affect difficulty. Complete logs let other labs recreate the materials accurately.
+
 ## Key ideas
 - Populations samples frames probability random stratified cluster convenience recruitment speakers languages dialects contexts.
 - Power analysis effect sizes variances alpha beta sample sizes dropouts recruitment linguistic quantitative designs.

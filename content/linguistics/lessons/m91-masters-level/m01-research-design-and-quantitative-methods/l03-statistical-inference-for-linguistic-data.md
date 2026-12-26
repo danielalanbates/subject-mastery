@@ -16,6 +16,10 @@ Students should also study reporting through coefficients intervals predictions 
 
 Students should also examine mixed methods triangulation next lesson following themes following sequence following research design quantitative methods following. Students should evaluate generalization speakers items languages contexts populations. Multiple comparisons errors discoveries thresholds. Graduate quantitative linguists should master inference reporting. Data thus effects uncertainties populations speakers items students infer.
 
+Students should also center predictors before interpreting interactions. Centering reduces collinearity and makes intercepts meaningful. Analysts should report scaling decisions for every continuous predictor.
+
+Researchers should also plot raw distributions before modeling. Graphs reveal floor effects, skewed reaction times, and outlier clusters. Visual checks often explain convergence problems more clearly than tables.
+
 ## Key ideas
 - Populations samples parameters estimators sampling distributions confidence intervals standards errors magnitudes precision.
 - Null alternative hypotheses p values alpha multiple comparisons effect sizes odds ratios practical significance tests.

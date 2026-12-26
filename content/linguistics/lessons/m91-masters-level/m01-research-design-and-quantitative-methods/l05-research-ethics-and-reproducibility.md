@@ -16,6 +16,10 @@ Students should also study integrity through selective reporting p hacking HARKi
 
 Students should also examine laboratory phonology next module following themes following sequence following laboratory phonology following. Students should assess fabrication falsification plagiarism misconduct investigations trainings authorships disclosures. Community fieldwork recordings archives sensitive languages protections. Graduate research integrity specialists should use standards cumulative linguistics. Ethics thus protections transparency trust participants readers students uphold.
 
+Students should also revisit consent when recordings enter archives. Future uses may exceed what participants imagined during the session. Renewed permission protects people and communities over time.
+
+Teams should also test whether shared files can reidentify speakers. Voices, names, and small-community details often reveal identities. Careful deidentification balances openness with safety.
+
 ## Key ideas
 - Autonomy beneficence justice informed consent confidentiality vulnerable populations IRB exempt expedited full Common Rule protections.
 - Deception manipulations false feedback confederates debriefings justifications harms alternatives necessity risks experimental ethics.

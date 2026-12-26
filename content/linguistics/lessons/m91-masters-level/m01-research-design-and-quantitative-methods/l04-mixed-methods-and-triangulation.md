@@ -16,6 +16,10 @@ Students should also study legitimation through sample integration weakness conv
 
 Students should also examine research ethics reproducibility next lesson following themes following sequence following research design quantitative methods following. Students should assess ethics consent openness reproducibility mixed studies. Multiple evidence sources investigators theories methods. Graduate mixed researchers should master triangulation quality. Triangulation thus corroborated expanded linguistic inferences students draw.
 
+Students should also keep strand conclusions separate before integrating them. Premature merging can hide genuine disagreements between measures. Explicit comparisons make divergences visible and discussable.
+
+Integration teams should also assign responsibility for follow-up questions. Someone must decide which surprises require new interviews or additional experiments. Clear ownership prevents integration meetings from ending without actions.
+
 ## Key ideas
 - Convergent explanatory exploratory sequential mixed designs Creswell Plano Clark priorities timings corroboration expansion.
 - Joint displays merging connecting embedding building weaving integration points meta inferences legitimation strands.

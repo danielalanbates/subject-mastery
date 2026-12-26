@@ -1,1815 +1,2145 @@
 {
-  "lessons": {
-    "chemistry/m01-matter-and-measurement/l01-what-chemistry-studies": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 38,
-      "words": 808
-    },
-    "chemistry/m01-matter-and-measurement/l02-classifying-matter": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 56,
-      "words": 828
-    },
-    "chemistry/m01-matter-and-measurement/l03-measurement-and-significant-figures": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 30,
-      "words": 824
-    },
-    "chemistry/m01-matter-and-measurement/l04-unit-conversions": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 4
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 50,
-      "words": 908
-    },
-    "chemistry/m02-atoms-molecules-and-ions/l01-development-of-atomic-theory": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 25,
-      "words": 764
-    },
-    "chemistry/m02-atoms-molecules-and-ions/l02-atomic-structure-and-isotopes": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 96,
-      "words": 820
-    },
-    "chemistry/m02-atoms-molecules-and-ions/l03-the-periodic-table": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 129,
-      "words": 844
-    },
-    "chemistry/m02-atoms-molecules-and-ions/l04-ionic-and-molecular-compounds": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 30,
-      "words": 766
-    },
-    "chemistry/m02-atoms-molecules-and-ions/l05-naming-compounds": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 112,
-      "words": 896
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l01-formula-mass-and-the-mole": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 27,
-      "words": 814
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l02-empirical-and-molecular-formulas": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 16,
-      "words": 784
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l03-balancing-chemical-equations": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 63,
-      "words": 853
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l04-precipitation-and-acid-base-reactions": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 259,
-      "words": 781
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l05-oxidation-reduction-reactions": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 43,
-      "words": 827
-    },
-    "chemistry/m03-moles-and-chemical-reactions/l06-stoichiometry-and-yield": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 41,
-      "words": 810
-    },
-    "chemistry/m04-thermochemistry/l01-energy-heat-and-work": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 47,
-      "words": 806
-    },
-    "chemistry/m04-thermochemistry/l02-calorimetry-and-specific-heat": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 215,
-      "words": 827
-    },
-    "chemistry/m04-thermochemistry/l03-enthalpy": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 96,
-      "words": 879
-    },
-    "chemistry/m04-thermochemistry/l04-hess-law-and-enthalpies-of-formation": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 31,
-      "words": 970
-    },
-    "chemistry/m05-electronic-structure-and-periodic-trends/l01-light-and-electromagnetic-energy": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 23,
-      "words": 833
-    },
-    "chemistry/m05-electronic-structure-and-periodic-trends/l02-bohr-model-and-line-spectra": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 17,
-      "words": 818
-    },
-    "chemistry/m05-electronic-structure-and-periodic-trends/l03-quantum-numbers-and-orbitals": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 44,
-      "words": 845
-    },
-    "chemistry/m05-electronic-structure-and-periodic-trends/l04-electron-configurations": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 14,
-      "words": 818
-    },
-    "chemistry/m05-electronic-structure-and-periodic-trends/l05-periodic-trends": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 5
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 25,
-      "words": 818
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l01-ionic-and-covalent-bonding": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 34,
-      "words": 933
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l02-lewis-structures-and-resonance": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 27,
-      "words": 864
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l03-molecular-shape-and-vsepr": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 98,
-      "words": 751
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l04-molecular-polarity": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 31,
-      "words": 883
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l05-valence-bond-theory-and-hybridization": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 30,
-      "words": 831
-    },
-    "chemistry/m06-chemical-bonding-and-molecular-shape/l06-molecular-orbital-theory": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 33,
-      "words": 735
-    },
-    "chemistry/m07-gases/l01-pressure-and-the-gas-laws": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 17,
-      "words": 851
-    },
-    "chemistry/m07-gases/l02-the-ideal-gas-law": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 17,
-      "words": 816
-    },
-    "chemistry/m07-gases/l03-gas-mixtures-and-gas-stoichiometry": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 47,
-      "words": 908
-    },
-    "chemistry/m07-gases/l04-kinetic-molecular-theory-and-real-gases": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 35,
-      "words": 758
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l01-intermolecular-forces-and-liquids": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 18,
-      "words": 813
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l02-phase-changes-and-phase-diagrams": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 18,
-      "words": 838
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l03-the-solid-state": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 26,
-      "words": 806
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l04-dissolution-and-solubility": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 21,
-      "words": 857
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l05-molarity-and-dilution": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 896
-    },
-    "chemistry/m08-liquids-solids-and-solutions/l06-colligative-properties": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 887
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l01-reaction-rates-and-rate-laws": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 343,
-      "words": 845
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l02-integrated-rate-laws-and-half-life": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 108,
-      "words": 740
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l03-collision-theory-and-activation-energy": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 167,
-      "words": 807
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l04-mechanisms-and-catalysis": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 28,
-      "words": 908
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l05-dynamic-equilibrium-and-the-constant": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 138,
-      "words": 902
-    },
-    "chemistry/m09-reaction-rates-and-equilibrium/l06-le-chateliers-principle": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 20,
-      "words": 881
-    },
-    "chemistry/m10-acids-bases-and-solubility/l01-acids-bases-and-ph": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 28,
-      "words": 813
-    },
-    "chemistry/m10-acids-bases-and-solubility/l02-strong-and-weak-acids-and-bases": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 40,
-      "words": 947
-    },
-    "chemistry/m10-acids-bases-and-solubility/l03-buffers": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 4
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 43,
-      "words": 836
-    },
-    "chemistry/m10-acids-bases-and-solubility/l04-acid-base-titrations": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 38,
-      "words": 891
-    },
-    "chemistry/m10-acids-bases-and-solubility/l05-solubility-equilibria": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 43,
-      "words": 856
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l01-entropy-and-spontaneity": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 37,
-      "words": 914
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l02-gibbs-free-energy": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 139,
-      "words": 877
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l03-balancing-redox-reactions": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 37,
-      "words": 819
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l04-galvanic-cells-and-cell-potentials": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 34,
-      "words": 872
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l05-batteries-fuel-cells-and-corrosion": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 28,
-      "words": 743
-    },
-    "chemistry/m11-thermodynamics-and-electrochemistry/l06-electrolysis": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "numeric"
-        ],
-        "date": "2026-10-27",
-        "edits": 4
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 671,
-      "words": 774
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l01-hydrocarbons": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 477,
-      "words": 909
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l02-oxygen-containing-functional-groups": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 124,
-      "words": 827
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l03-amines-amides-and-polymers": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 163,
-      "words": 773
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l04-nuclear-stability-and-radioactive-decay": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 650,
-      "words": 853
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l05-half-life-and-radiometric-dating": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 47,
-      "words": 871
-    },
-    "chemistry/m12-organic-and-nuclear-chemistry/l06-fission-fusion-and-radiation": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "contract"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 44,
-      "words": 807
-    },
-    "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l01-conformational-analysis": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 61,
-      "words": 861
-    },
-    "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l02-reaction-mechanisms-and-polar-pathways": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 18,
-      "words": 1009
-    },
-    "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l03-pericyclic-reactions-and-orbital-symmetry": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 15,
-      "words": 952
-    },
-    "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l04-retrosynthetic-analysis-and-disconnections": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 1040
-    },
-    "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l05-asymmetric-catalysis-and-enantioselectivity": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash",
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 105,
-      "words": 869
-    },
-    "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l01-coordination-complexes-and-crystal-field": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [
-        "gemini:gemini-3-flash-preview"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 37,
-      "words": 881
-    },
-    "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l02-ligand-field-and-electronic-spectroscopy": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3-flash-preview",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-3-flash-preview"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 31,
-      "words": 860
-    },
-    "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l03-organometallic-chemistry-and-electron": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3.8-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-3-flash-preview",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 193,
-      "words": 988
-    },
-    "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l04-homogeneous-catalytic-cycles": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3.8-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "audio",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 3
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 311,
-      "words": 1003
-    },
-    "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l05-bioinorganic-chemistry-and-metalloproteins": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-3.8-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 134,
-      "words": 1002
-    },
-    "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l01-schr-dinger-equation-and-wavefunctions": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 15,
-      "words": 851
-    },
-    "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l02-simple-quantum-models-and-potential-wells": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 3
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 24,
-      "words": 917
-    },
-    "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l03-molecular-structure-and-approximation": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 21,
-      "words": 967
-    },
-    "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l04-rotational-and-vibrational-spectroscopy": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 3
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 21,
-      "words": 900
-    },
-    "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l05-electronic-transitions-and-photochemistry": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 15,
-      "words": 1082
-    },
-    "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l01-microstates-and-the-boltzmann-distribution": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 121,
-      "words": 778
-    },
-    "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l02-canonical-partition-function": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 12,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 82,
-      "words": 954
-    },
-    "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l03-non-ideal-systems-and-solution": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "audio",
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 3
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 9,
-      "words": 1050
-    },
-    "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l04-transition-state-theory-and-reaction": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "audio",
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 5
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 21,
-      "words": 938
-    },
-    "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l05-transport-processes-and-energy-transfer": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 5
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 760,
-      "words": 797
-    },
-    "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l01-nuclear-magnetic-resonance-spectroscopy": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 802,
-      "words": 833
-    },
-    "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l02-mass-spectrometry-and-ionization-methods": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite",
-        "gemini:gemini-3.1-flash-lite"
-      ],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 16,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 649,
-      "words": 845
-    },
-    "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l03-analytical-chromatography-and-separations": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 4,
-      "words": 927
-    },
-    "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l04-electroanalytical-methods-and-potentiometry": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 2
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 13,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 22,
-      "words": 1059
-    },
-    "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l05-surface-characterization-and-interface": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 5
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 45,
-      "words": 986
-    },
-    "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l01-macromolecular-structure-and-folding": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 625,
-      "words": 908
-    },
-    "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l02-advanced-enzyme-kinetics-and-catalysis": {
-      "date": "2026-12-18",
-      "draft": "groq:openai/gpt-oss-120b",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [
-        "gemini:gemini-3.5-flash-lite"
-      ],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 591,
-      "words": 859
-    },
-    "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l03-bioenergetics-and-metabolic-pathways": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "audio",
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 4
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 529,
-      "words": 757
-    },
-    "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l04-chemical-nucleic-acid-biology": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-12-21",
-        "edits": 0
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 597,
-      "words": 984
-    },
-    "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l05-chemical-probes-and-molecular-imaging": {
-      "date": "2026-12-18",
-      "draft": "gemini:gemini-2.5-flash",
-      "expert_review": {
-        "by": "Claude expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-12-21",
-        "edits": 1
-      },
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 591,
-      "words": 946
-    }
+ "lessons": {
+  "chemistry/lessons/m91-masters-level/m01-physical-organic-chemistry/l01-linear-free-energy-relationships": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
   },
-  "outline": {
-    "date": "2026-10-02",
-    "hand_edit": "logs/hand_edit_outlines_wave2.py (2026-10-02)",
-    "hand_reviewed": true,
-    "instructor_review": "logs/review_outlines_wave2_math_chem_cs.py (2026-10-02)",
-    "model": "gemini:gemini-3.5-flash-lite",
-    "raw": "outline-raw-chemistry-20261002-181939.json"
+  "chemistry/lessons/m91-masters-level/m01-physical-organic-chemistry/l02-kinetic-isotope-effects-in-mechanisms": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 667
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3.5-flash"
+  "chemistry/lessons/m91-masters-level/m01-physical-organic-chemistry/l03-reactive-intermediates-and-carbene-chemistry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
   },
-  "outline_masters": {
+  "chemistry/lessons/m91-masters-level/m01-physical-organic-chemistry/l04-solvent-effects-and-non-covalent-catalysis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 693
+  },
+  "chemistry/lessons/m91-masters-level/m01-physical-organic-chemistry/l05-photochemical-mechanisms-and-excited-states": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 694
+  },
+  "chemistry/lessons/m91-masters-level/m02-graduate-organometallic-chemistry/l01-oxidative-addition-and-reductive-elimination": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 683
+  },
+  "chemistry/lessons/m91-masters-level/m02-graduate-organometallic-chemistry/l02-cross-coupling-and-palladacycle-mechanisms": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 694
+  },
+  "chemistry/lessons/m91-masters-level/m02-graduate-organometallic-chemistry/l03-olefin-metathesis-and-metal-carbenes": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "chemistry/lessons/m91-masters-level/m02-graduate-organometallic-chemistry/l04-carbon-hydrogen-bond-activation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 690
+  },
+  "chemistry/lessons/m91-masters-level/m02-graduate-organometallic-chemistry/l05-photoredox-and-dual-metal-catalysis": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 677
+  },
+  "chemistry/lessons/m91-masters-level/m03-computational-and-theoretical-chemistry/l01-hartree-fock-and-electron-correlation": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 714
+  },
+  "chemistry/lessons/m91-masters-level/m03-computational-and-theoretical-chemistry/l02-density-functional-theory-foundations": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 719
+  },
+  "chemistry/lessons/m91-masters-level/m03-computational-and-theoretical-chemistry/l03-potential-energy-surfaces-and-transition": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 671
+  },
+  "chemistry/lessons/m91-masters-level/m03-computational-and-theoretical-chemistry/l04-classical-force-fields-and-molecular": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 698
+  },
+  "chemistry/lessons/m91-masters-level/m03-computational-and-theoretical-chemistry/l05-machine-learning-potentials-in-chemistry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 706
+  },
+  "chemistry/lessons/m91-masters-level/m04-materials-and-solid-state-chemistry/l01-defect-chemistry-and-non-stoichiometry": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 675
+  },
+  "chemistry/lessons/m91-masters-level/m04-materials-and-solid-state-chemistry/l02-metal-organic-frameworks-and-reticular": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 695
+  },
+  "chemistry/lessons/m91-masters-level/m04-materials-and-solid-state-chemistry/l03-polymer-physics-and-controlled": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 668
+  },
+  "chemistry/lessons/m91-masters-level/m04-materials-and-solid-state-chemistry/l04-nanocrystals-and-quantum-confinement": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 683
+  },
+  "chemistry/lessons/m91-masters-level/m04-materials-and-solid-state-chemistry/l05-battery-electrodes-and-solid-electrolytes": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 690
+  },
+  "chemistry/lessons/m91-masters-level/m05-graduate-chemical-biology-and-drug-discovery/l01-bioorthogonal-chemistry-in-living-systems": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 670
+  },
+  "chemistry/lessons/m91-masters-level/m05-graduate-chemical-biology-and-drug-discovery/l02-structure-based-and-fragment-drug-design": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 674
+  },
+  "chemistry/lessons/m91-masters-level/m05-graduate-chemical-biology-and-drug-discovery/l03-covalent-inhibitors-and-targeted-protein": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 676
+  },
+  "chemistry/lessons/m91-masters-level/m05-graduate-chemical-biology-and-drug-discovery/l04-chemical-proteomics-and-activity-profiling": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 669
+  },
+  "chemistry/lessons/m91-masters-level/m05-graduate-chemical-biology-and-drug-discovery/l05-nucleic-acid-therapeutics-and-delivery": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 678
+  },
+  "chemistry/lessons/m91-masters-level/m06-advanced-spectroscopy-and-ultrafast-dynamics/l01-multidimensional-nmr-and-protein-structure": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 680
+  },
+  "chemistry/lessons/m91-masters-level/m06-advanced-spectroscopy-and-ultrafast-dynamics/l02-femtosecond-spectroscopy-and-wavepackets": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 673
+  },
+  "chemistry/lessons/m91-masters-level/m06-advanced-spectroscopy-and-ultrafast-dynamics/l03-synchrotron-x-ray-absorption-and-scattering": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 675
+  },
+  "chemistry/lessons/m91-masters-level/m06-advanced-spectroscopy-and-ultrafast-dynamics/l04-single-molecule-fluorescence-and-force": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 678
+  },
+  "chemistry/lessons/m91-masters-level/m06-advanced-spectroscopy-and-ultrafast-dynamics/l05-cryo-em-and-microcrystal-electron": {
+   "date": "2026-12-25",
+   "draft": "muse:muse-ember-1.1",
+   "fixes": [],
+   "level": "masters",
+   "review": "muse:muse-ember-1.1 (self-review)",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "written by hand and self-reviewed; independent verification still required before narration",
+   "words": 668
+  },
+  "chemistry/m01-matter-and-measurement/l01-what-chemistry-studies": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 38,
+   "words": 808
+  },
+  "chemistry/m01-matter-and-measurement/l02-classifying-matter": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 56,
+   "words": 828
+  },
+  "chemistry/m01-matter-and-measurement/l03-measurement-and-significant-figures": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 30,
+   "words": 824
+  },
+  "chemistry/m01-matter-and-measurement/l04-unit-conversions": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 4
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 50,
+   "words": 908
+  },
+  "chemistry/m02-atoms-molecules-and-ions/l01-development-of-atomic-theory": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 25,
+   "words": 764
+  },
+  "chemistry/m02-atoms-molecules-and-ions/l02-atomic-structure-and-isotopes": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 96,
+   "words": 820
+  },
+  "chemistry/m02-atoms-molecules-and-ions/l03-the-periodic-table": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 129,
+   "words": 844
+  },
+  "chemistry/m02-atoms-molecules-and-ions/l04-ionic-and-molecular-compounds": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 30,
+   "words": 766
+  },
+  "chemistry/m02-atoms-molecules-and-ions/l05-naming-compounds": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 112,
+   "words": 896
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l01-formula-mass-and-the-mole": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 27,
+   "words": 814
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l02-empirical-and-molecular-formulas": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 16,
+   "words": 784
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l03-balancing-chemical-equations": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 63,
+   "words": 853
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l04-precipitation-and-acid-base-reactions": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 259,
+   "words": 781
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l05-oxidation-reduction-reactions": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 43,
+   "words": 827
+  },
+  "chemistry/m03-moles-and-chemical-reactions/l06-stoichiometry-and-yield": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 41,
+   "words": 810
+  },
+  "chemistry/m04-thermochemistry/l01-energy-heat-and-work": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 47,
+   "words": 806
+  },
+  "chemistry/m04-thermochemistry/l02-calorimetry-and-specific-heat": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 215,
+   "words": 827
+  },
+  "chemistry/m04-thermochemistry/l03-enthalpy": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 96,
+   "words": 879
+  },
+  "chemistry/m04-thermochemistry/l04-hess-law-and-enthalpies-of-formation": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 31,
+   "words": 970
+  },
+  "chemistry/m05-electronic-structure-and-periodic-trends/l01-light-and-electromagnetic-energy": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 23,
+   "words": 833
+  },
+  "chemistry/m05-electronic-structure-and-periodic-trends/l02-bohr-model-and-line-spectra": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 17,
+   "words": 818
+  },
+  "chemistry/m05-electronic-structure-and-periodic-trends/l03-quantum-numbers-and-orbitals": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 44,
+   "words": 845
+  },
+  "chemistry/m05-electronic-structure-and-periodic-trends/l04-electron-configurations": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 14,
+   "words": 818
+  },
+  "chemistry/m05-electronic-structure-and-periodic-trends/l05-periodic-trends": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 5
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 25,
+   "words": 818
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l01-ionic-and-covalent-bonding": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 34,
+   "words": 933
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l02-lewis-structures-and-resonance": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 27,
+   "words": 864
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l03-molecular-shape-and-vsepr": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 98,
+   "words": 751
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l04-molecular-polarity": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 31,
+   "words": 883
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l05-valence-bond-theory-and-hybridization": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 30,
+   "words": 831
+  },
+  "chemistry/m06-chemical-bonding-and-molecular-shape/l06-molecular-orbital-theory": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 33,
+   "words": 735
+  },
+  "chemistry/m07-gases/l01-pressure-and-the-gas-laws": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 17,
+   "words": 851
+  },
+  "chemistry/m07-gases/l02-the-ideal-gas-law": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 17,
+   "words": 816
+  },
+  "chemistry/m07-gases/l03-gas-mixtures-and-gas-stoichiometry": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 47,
+   "words": 908
+  },
+  "chemistry/m07-gases/l04-kinetic-molecular-theory-and-real-gases": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 35,
+   "words": 758
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l01-intermolecular-forces-and-liquids": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 18,
+   "words": 813
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l02-phase-changes-and-phase-diagrams": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 18,
+   "words": 838
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l03-the-solid-state": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 26,
+   "words": 806
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l04-dissolution-and-solubility": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 21,
+   "words": 857
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l05-molarity-and-dilution": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 896
+  },
+  "chemistry/m08-liquids-solids-and-solutions/l06-colligative-properties": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 887
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l01-reaction-rates-and-rate-laws": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 343,
+   "words": 845
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l02-integrated-rate-laws-and-half-life": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 108,
+   "words": 740
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l03-collision-theory-and-activation-energy": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 167,
+   "words": 807
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l04-mechanisms-and-catalysis": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 28,
+   "words": 908
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l05-dynamic-equilibrium-and-the-constant": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 138,
+   "words": 902
+  },
+  "chemistry/m09-reaction-rates-and-equilibrium/l06-le-chateliers-principle": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 20,
+   "words": 881
+  },
+  "chemistry/m10-acids-bases-and-solubility/l01-acids-bases-and-ph": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 28,
+   "words": 813
+  },
+  "chemistry/m10-acids-bases-and-solubility/l02-strong-and-weak-acids-and-bases": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 40,
+   "words": 947
+  },
+  "chemistry/m10-acids-bases-and-solubility/l03-buffers": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 4
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 43,
+   "words": 836
+  },
+  "chemistry/m10-acids-bases-and-solubility/l04-acid-base-titrations": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 38,
+   "words": 891
+  },
+  "chemistry/m10-acids-bases-and-solubility/l05-solubility-equilibria": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 43,
+   "words": 856
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l01-entropy-and-spontaneity": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 37,
+   "words": 914
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l02-gibbs-free-energy": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 139,
+   "words": 877
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l03-balancing-redox-reactions": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 37,
+   "words": 819
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l04-galvanic-cells-and-cell-potentials": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 34,
+   "words": 872
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l05-batteries-fuel-cells-and-corrosion": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 28,
+   "words": 743
+  },
+  "chemistry/m11-thermodynamics-and-electrochemistry/l06-electrolysis": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "numeric"
+    ],
+    "date": "2026-10-27",
+    "edits": 4
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 671,
+   "words": 774
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l01-hydrocarbons": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 477,
+   "words": 909
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l02-oxygen-containing-functional-groups": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 124,
+   "words": 827
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l03-amines-amides-and-polymers": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 163,
+   "words": 773
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l04-nuclear-stability-and-radioactive-decay": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 650,
+   "words": 853
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l05-half-life-and-radiometric-dating": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 47,
+   "words": 871
+  },
+  "chemistry/m12-organic-and-nuclear-chemistry/l06-fission-fusion-and-radiation": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "contract"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 44,
+   "words": 807
+  },
+  "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l01-conformational-analysis": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
     "date": "2026-12-21",
-    "hand_reviewed": true,
-    "model": "gemini-neon-high"
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 61,
+   "words": 861
+  },
+  "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l02-reaction-mechanisms-and-polar-pathways": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 18,
+   "words": 1009
+  },
+  "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l03-pericyclic-reactions-and-orbital-symmetry": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 15,
+   "words": 952
+  },
+  "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l04-retrosynthetic-analysis-and-disconnections": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 1040
+  },
+  "chemistry/m81-upper-division/m01-advanced-organic-mechanisms-and-synthesis/l05-asymmetric-catalysis-and-enantioselectivity": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash",
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 105,
+   "words": 869
+  },
+  "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l01-coordination-complexes-and-crystal-field": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [
+    "gemini:gemini-3-flash-preview"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 37,
+   "words": 881
+  },
+  "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l02-ligand-field-and-electronic-spectroscopy": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3-flash-preview",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-3-flash-preview"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 31,
+   "words": 860
+  },
+  "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l03-organometallic-chemistry-and-electron": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3.8-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "gemini:gemini-3-flash-preview",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 193,
+   "words": 988
+  },
+  "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l04-homogeneous-catalytic-cycles": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3.8-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "audio",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 3
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 311,
+   "words": 1003
+  },
+  "chemistry/m81-upper-division/m02-inorganic-and-coordination-chemistry/l05-bioinorganic-chemistry-and-metalloproteins": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-3.8-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 134,
+   "words": 1002
+  },
+  "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l01-schr-dinger-equation-and-wavefunctions": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 15,
+   "words": 851
+  },
+  "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l02-simple-quantum-models-and-potential-wells": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 3
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 24,
+   "words": 917
+  },
+  "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l03-molecular-structure-and-approximation": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 21,
+   "words": 967
+  },
+  "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l04-rotational-and-vibrational-spectroscopy": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 3
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 21,
+   "words": 900
+  },
+  "chemistry/m81-upper-division/m03-quantum-chemistry-and-spectroscopy/l05-electronic-transitions-and-photochemistry": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 15,
+   "words": 1082
+  },
+  "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l01-microstates-and-the-boltzmann-distribution": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 121,
+   "words": 778
+  },
+  "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l02-canonical-partition-function": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 12,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 82,
+   "words": 954
+  },
+  "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l03-non-ideal-systems-and-solution": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "audio",
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 3
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 9,
+   "words": 1050
+  },
+  "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l04-transition-state-theory-and-reaction": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "audio",
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 5
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 21,
+   "words": 938
+  },
+  "chemistry/m81-upper-division/m04-statistical-mechanics-and-chemical-dynamics/l05-transport-processes-and-energy-transfer": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 5
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 760,
+   "words": 797
+  },
+  "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l01-nuclear-magnetic-resonance-spectroscopy": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 802,
+   "words": 833
+  },
+  "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l02-mass-spectrometry-and-ionization-methods": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-3.1-flash-lite"
+   ],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 16,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 649,
+   "words": 845
+  },
+  "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l03-analytical-chromatography-and-separations": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 4,
+   "words": 927
+  },
+  "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l04-electroanalytical-methods-and-potentiometry": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 2
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 13,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 22,
+   "words": 1059
+  },
+  "chemistry/m81-upper-division/m05-instrumental-analysis-and-chemical/l05-surface-characterization-and-interface": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 5
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 45,
+   "words": 986
+  },
+  "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l01-macromolecular-structure-and-folding": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 625,
+   "words": 908
+  },
+  "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l02-advanced-enzyme-kinetics-and-catalysis": {
+   "date": "2026-12-18",
+   "draft": "groq:openai/gpt-oss-120b",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [
+    "gemini:gemini-3.5-flash-lite"
+   ],
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 591,
+   "words": 859
+  },
+  "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l03-bioenergetics-and-metabolic-pathways": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "audio",
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 4
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 529,
+   "words": 757
+  },
+  "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l04-chemical-nucleic-acid-biology": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-12-21",
+    "edits": 0
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 597,
+   "words": 984
+  },
+  "chemistry/m81-upper-division/m06-physical-biochemistry-and-chemical-biology/l05-chemical-probes-and-molecular-imaging": {
+   "date": "2026-12-18",
+   "draft": "gemini:gemini-2.5-flash",
+   "expert_review": {
+    "by": "Claude expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-12-21",
+    "edits": 1
+   },
+   "fixes": [],
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 591,
+   "words": 946
   }
+ },
+ "outline": {
+  "date": "2026-10-02",
+  "hand_edit": "logs/hand_edit_outlines_wave2.py (2026-10-02)",
+  "hand_reviewed": true,
+  "instructor_review": "logs/review_outlines_wave2_math_chem_cs.py (2026-10-02)",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "raw": "outline-raw-chemistry-20261002-181939.json"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3.5-flash"
+ },
+ "outline_masters": {
+  "date": "2026-12-21",
+  "hand_reviewed": true,
+  "model": "gemini-neon-high"
+ }
 }

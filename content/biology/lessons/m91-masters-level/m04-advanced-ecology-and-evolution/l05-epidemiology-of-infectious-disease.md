@@ -20,7 +20,7 @@ Students should also model antimicrobial resistance transmission through healthc
 
 
 Students should also evaluate wastewater surveillance detecting pathogen circulation independent of clinical testing during public health exercises. Sewage concentrations track community prevalence with lead times before case reports. Variant detection in wastewater reveals cryptic lineages missed clinically. Students should calibrate wastewater signals against incidence baselines locally. Population-level monitoring complements individual diagnostics powerfully.
- Individual diagnostics are complemented powerfully by population-level wastewater monitoring programs. indeed.
+ Individual diagnostics are complemented powerfully by population-level wastewater monitoring programs. indeed. indeed there.
 
 ## Key ideas
 - Compartmental models quantify transmission through reproduction numbers, generation intervals, and contact heterogeneity structures.

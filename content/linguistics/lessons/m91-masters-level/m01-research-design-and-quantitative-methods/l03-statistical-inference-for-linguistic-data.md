@@ -20,6 +20,8 @@ Students should also center predictors before interpreting interactions. Centeri
 
 Researchers should also plot raw distributions before modeling. Graphs reveal floor effects, skewed reaction times, and outlier clusters. Visual checks often explain convergence problems more clearly than tables.
 
+Students should also distinguish confidence intervals from prediction intervals. Confidence intervals describe parameter uncertainty in samples. Prediction intervals describe likely outcomes for new observations.
+
 ## Key ideas
 - Populations samples parameters estimators sampling distributions confidence intervals standards errors magnitudes precision.
 - Null alternative hypotheses p values alpha multiple comparisons effect sizes odds ratios practical significance tests.

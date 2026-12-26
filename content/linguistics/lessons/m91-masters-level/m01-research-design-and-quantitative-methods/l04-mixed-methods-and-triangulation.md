@@ -20,6 +20,8 @@ Students should also keep strand conclusions separate before integrating them. P
 
 Integration teams should also assign responsibility for follow-up questions. Someone must decide which surprises require new interviews or additional experiments. Clear ownership prevents integration meetings from ending without actions.
 
+Students should also sample qualitative follow-ups from quantitative extremes. Outliers and typical cases illuminate mechanisms behind averages. Comparing those groups prevents selective storytelling.
+
 ## Key ideas
 - Convergent explanatory exploratory sequential mixed designs Creswell Plano Clark priorities timings corroboration expansion.
 - Joint displays merging connecting embedding building weaving integration points meta inferences legitimation strands.

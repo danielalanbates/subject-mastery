@@ -20,6 +20,8 @@ Students should also test whether each proposed question can be answered with ob
 
 Researchers should also state the population of interest explicitly. Speaker age, dialect background, language variety, and register all shape findings. Clear scope statements help readers judge where results apply.
 
+Students should also ask colleagues to restate each question independently. Their paraphrases reveal hidden ambiguities quickly. Revisions based on those paraphrases sharpen variables and expected patterns.
+
 ## Key ideas
 - FINER feasible interesting novel ethical relevant descriptive explanatory predictive causal researchable questions scopes.
 - Independent dependent confounding moderating mediating variables constructs operationalizations judgments timings productions measures.

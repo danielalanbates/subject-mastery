@@ -20,6 +20,10 @@ Students should also plan missing data procedures before recruitment begins. Abs
 
 Designers should also document every stimulus source. Corpus frequencies, speaker identities, and recording conditions affect difficulty. Complete logs let other labs recreate the materials accurately.
 
+Students should also schedule sessions to control fatigue and learning. Short blocks with breaks preserve attention across conditions. Session logs record timing deviations that may affect responses.
+
+Pilot data should also guide final sample targets. Early variance estimates are imperfect but better than guesses. Teams can then adjust recruitment before the main study begins.
+
 ## Key ideas
 - Populations samples frames probability random stratified cluster convenience recruitment speakers languages dialects contexts.
 - Power analysis effect sizes variances alpha beta sample sizes dropouts recruitment linguistic quantitative designs.

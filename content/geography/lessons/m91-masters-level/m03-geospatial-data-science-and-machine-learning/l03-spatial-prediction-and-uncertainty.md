@@ -16,6 +16,8 @@ Students should also study uncertainty propagation through measurement positiona
 
 Students should also examine big geospatial data cloud computing next lesson following themes following sequence following geospatial data science machine learning following. Students should assess forecast horizons temporal dependencies spatial fields uncertainties. Input errors sensor classifications model structures ensemble spreads disagreement. Graduate uncertainty scholars should master propagation communication frameworks. Quantification thus honest spatial forecasts students deliver.
 
+Students should also reserve independent validation sites. Held-out stations and survey points test whether intervals cover new places. Those tests guide revisions to covariance models and calibration choices.
+
 ## Key ideas
 - IDW splines kriging ordinary universal block BLUP variograms nugget sill range covariance spatial fields interpolation.
 - Gaussian processes forests boosting quantile regression kernels length scales posterior means variances calibrated probabilities.

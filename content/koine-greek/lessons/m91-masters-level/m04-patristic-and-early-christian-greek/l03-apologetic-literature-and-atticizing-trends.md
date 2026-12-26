@@ -24,6 +24,8 @@ Students should also study Tatian Diatessaron harmony gospel compositions. Syria
 
 Students should also address Irenaeus anti-Gnostic apologetics Greek theology. Against Heresies refutes Gnostic systems philosophically theologically. Apostolic tradition appeals ground orthodox apologetics. Irenaeus bridges apologetic theology patristic Greek.
 
+Students should also analyze Attic optatives morphology apologists choices register. Classicizing education signals substratum Koine beneath surface literary.
+
 ## Key ideas
 - Justin Martyr Athenagoras Theophilus apologies defenses legations imperial addresses apologetic Greek.
 - Second Sophistic Attic revival classicism paideia prestige rhetorical movements empire Greek.

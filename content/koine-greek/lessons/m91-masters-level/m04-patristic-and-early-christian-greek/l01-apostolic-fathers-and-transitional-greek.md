@@ -24,6 +24,8 @@ Students should also study Polycarp letter Philippians apostolic bridge. Early b
 
 Students should also connect Apostolic Fathers modern critical editions scholarship. Loeb Holmes Michael editions texts establish reliably. Apparatus criticalus variants readings manuscript. Editions discipline patristic exegesis Greek.
 
+Students should also read Polycarp Philippians letter bridge apostolic generations. Community instruction transitional preserves bishop early Christian.
+
 ## Key ideas
 - Apostolic Fathers Clement Rome Ignatius Antioch Hermas Shepherd Didache transitional Greek.
 - Ignatian epistles journeys Smyrna Polycarp bishop monarchical episcopacy exhortations urgency.

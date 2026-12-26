@@ -24,6 +24,8 @@ Students should also study Ignatius Romans letter martyrdom apex. Rome epistle i
 
 Students should also connect Ignatian rhetoric later martyr acts traditions. Martyr literature inherits Ignatian pathos models death. Acts martyrs develop rhetoric suffering Christian. Legacy shapes hagiography subsequently Greek.
 
+Students should also study Romans letter Ignatius martyrdom apex pathos rhetoric. Desire death intensifies epistle short Asian exhortations contrast.
+
 ## Key ideas
 - Ignatius seven epistles middle recension authenticity long recension interpolations criticism.
 - Magnesians Trallians Ephesians Smyrnaeans Polycarp church addresses monarchical bishop unity.

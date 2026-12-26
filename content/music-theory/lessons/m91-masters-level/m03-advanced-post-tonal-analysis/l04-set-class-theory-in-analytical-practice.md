@@ -24,6 +24,8 @@ Students should also study algorithmic set segmentation software. Programs propo
 
 Students should also connect sets to jazz and popular harmony. Chord collections become pitch sets naturally. Theory travels repertories broadly. Sets unify pitch analysis.
 
+Students should also segment film cues with set labels. Media repertories test post tonal methods practically. Theory earns relevance through application.
+
 ## Key ideas
 - Forte numbers prime forms normal order pitch sets cardinalities collections transposition.
 - Interval vectors contents qualities computations Straus algorithms analytical practice.

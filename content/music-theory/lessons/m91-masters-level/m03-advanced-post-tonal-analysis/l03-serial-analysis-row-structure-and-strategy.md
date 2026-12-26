@@ -24,6 +24,8 @@ Students should also study derived rows and all combinatorial forms. Source rows
 
 Students should also connect serialism to electronic studios. Princeton and Columbia laboratories realized arrays sonically. Technology extended twelve tone thought. Media history belongs theory.
 
+Students should also audiate aggregates as pitch fields. Saturation hearing supports hexachord recognition aurally. Total chromatic contexts need listening training.
+
 ## Key ideas
 - Twelve tone rows P I R RI forms matrices Babbitt Schoenberg Webern operations.
 - Hexachordal combinatoriality aggregates partitions invariants derived rows sources.

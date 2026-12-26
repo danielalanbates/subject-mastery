@@ -24,6 +24,8 @@ Students should also address improvisation as formal process. Real time choices 
 
 Students should also study spectralism as process music. Harmonic spectra generate temporal unfoldings. Timbre becomes formal driver. Process includes resonance.
 
+Students should also timeline process changes measure by measure. Micro tracking reveals gradual transformations clearly. Granularity complements whole piece listening.
+
 ## Key ideas
 - Nonfunctional post tonal architectures textures densities layers gestures trajectories.
 - Feldman time graphs Cage indeterminacy chance operations durations stasis processes.

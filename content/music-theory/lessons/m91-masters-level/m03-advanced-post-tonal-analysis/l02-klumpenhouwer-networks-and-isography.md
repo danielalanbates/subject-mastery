@@ -24,6 +24,8 @@ Students should also apply networks to jazz chord relations. Harmonic substituti
 
 Students should also teach network reading visually first. Students see relations before naming classes. Graphics precede taxonomy pedagogically. Seeing supports hearing.
 
+Students should also draw isographies for home row collections. Familiar sets become network laboratories pedagogically. Hand graphs build relational intuition.
+
 ## Key ideas
 - Klumpenhouwer networks pitch class relations nodes edges interval labels graphs.
 - Isography isomorphism preservation mappings set class equivalences Forte labels.

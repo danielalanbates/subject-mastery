@@ -24,6 +24,8 @@ Students should also model rhythm intervals with GIS analogies. Temporal distanc
 
 Students should also connect GIS to set class theory. Interval vectors become functions in spaces. Forte labels gain algebraic grounding. Foundations support later analysis.
 
+Students should also embed rhythmic intervals in GIS systems. Temporal spaces mirror pitch isomorphisms revealingly. Generality was Lewin central ambition throughout.
+
 ## Key ideas
 - Lewin generalized interval systems interval functions embeddings generators cycles.
 - Pitch class modulo arithmetic integer spaces chromatic whole tone interval cycles.

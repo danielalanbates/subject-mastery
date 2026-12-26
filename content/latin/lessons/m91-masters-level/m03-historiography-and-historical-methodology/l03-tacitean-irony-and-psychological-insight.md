@@ -26,6 +26,8 @@ Students should also connect Tacitean irony modern political satire. Compressed 
 
 Students should also annotate Tacitean sententiae collections thematic wise. Maxims gathered reveal moral psychology patterns. Anthologies aid commentary writing.
 
+Students should also construe Agricola syntax literally before paraphrase. Clause omissions Tacitean irony encode grammatically.
+
 ## Key ideas
 - Tacitus Annals Tiberius Histories civil wars four emperors brevitas sententiae.
 - Irony insinuation psychological insight character dramatization senatorial courts hypocrisy.

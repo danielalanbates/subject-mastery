@@ -26,6 +26,8 @@ Students should also connect speeches modern documentary reconstructions. Verbat
 
 Students should also stage paired speeches classroom debate format. Students enact historians inventions orations rhetorical. Embodiment reveals dramaturgy speech functions.
 
+Students should also compare Thucydides Melian dialogue speakers. Spartan Athenian antitheses stage power arguments starkly.
+
 ## Key ideas
 - Thucydides methodological speeches sentiments occasions speakers announced principles.
 - Sallust Catiline senate deliberations Livy exempla speeches pedagogical models invented.

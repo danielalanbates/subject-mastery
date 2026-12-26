@@ -26,6 +26,8 @@ Students should also connect Livy to Machiavelli Discourses reception. Renaissan
 
 Students should also trace Livy exempla later school textbooks European. Moral models shaped curricula centuries education classical. Reception extends ancient intentions.
 
+Students should also map Livy books decades losses periochae summaries. Epitomes preserve outlines missing narrative books.
+
 ## Key ideas
 - Livy Ab Urbe Condita foundation legends Romulus kings republic decades books.
 - Exempla virtutes Lucretia Horatii Brutus deeds moral pedagogical models readers.

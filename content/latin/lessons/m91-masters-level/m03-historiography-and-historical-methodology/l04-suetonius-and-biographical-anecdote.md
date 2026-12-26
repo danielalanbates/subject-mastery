@@ -26,6 +26,8 @@ Students should also address sexual anecdotes evidentiary caution. Scandal tales
 
 Students should also evaluate gossip chains transmission Suetonius sources. Rumor genealogies expose court interest biases. Source criticism precedes biographical use.
 
+Students should also catalog omens portents Caesars lives deaths. Supernatural signs frame biographical moral judgments.
+
 ## Key ideas
 - Suetonius Twelve Caesars rubrics species characterizations virtues vices categories.
 - Anecdotes gossip rumors imperial chamber secretaries sources reliability evaluations.

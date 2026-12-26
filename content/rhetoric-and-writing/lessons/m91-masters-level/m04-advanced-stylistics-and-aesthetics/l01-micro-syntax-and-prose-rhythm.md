@@ -24,6 +24,8 @@ Students should also study translation syntax rhythms comparatively. Languages p
 
 Students should also connect micro syntax to speechwriting delivery. Cadences memorability depends clause architecture. Orators craft periodic endings deliberately. Rhythm aids recall audiences.
 
+Students should also mark breath pauses scores manuscript wise. Performers need phrasing cues visible pages. Punctuation guides delivery cadences.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

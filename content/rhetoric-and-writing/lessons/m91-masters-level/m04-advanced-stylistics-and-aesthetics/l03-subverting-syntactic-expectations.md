@@ -24,6 +24,8 @@ Students should also study poetry syntax suspensions especially. Poetic lines br
 
 Students should also connect deviations to humor mechanisms. Incongruity theories explain surprise laughter. Syntax violations trigger comic effects. Stylistics meets pragmatics there.
 
+Students should also catalog deviations poetry corpora systematic wise. Verse disruptions pattern historical stylistic trends. Data enriches foregrounding theory.
+
 ## Key ideas
 - Mukarovsky foregrounding Prague school deviation standard language norms background.
 - Shklovsky ostranenie defamiliarization estrangement device perception automatization habits.

@@ -24,6 +24,8 @@ Students should also address machine translation theory texts. Automated renderi
 
 Students should also build multilingual glossaries collaboratively. Teams harmonize equivalents across languages. Shared resources prevent idiosyncratic renderings. Collaboration improves terminology stability.
 
+Students should also pilot translated essays reader groups diverse. Comprehension feedback revisions guide smoothing. Testing improves public theory reach.
+
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.
 - Untranslatables Bourdieu field terms strategic retention glossed precision traditions.

@@ -24,6 +24,8 @@ Students should also study political metaphor campaigns framing. Election discou
 
 Students should also connect motifs to visual rhetoric. Images recur across media ecologies. Multimodal motifs travel texts images. Networks cross modes now.
 
+Students should also trace campaign metaphors election cycles longitudinally. Source domain shifts reveal strategic reframings. Diachronic tracking exposes manipulation.
+
 ## Key ideas
 - Lakoff cognitive metaphor conceptual mappings source target domains systems networks.
 - Burke dramatistic pentad act scene agent agency purpose terministic screens ratios.

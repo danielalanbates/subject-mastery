@@ -24,6 +24,8 @@ Students should also study voice in grant proposals specifically. Funders reward
 
 Students should also address nonnative English academic voices. Multilingual scholars negotiate authority translingually. Journals should support editing equity. Inclusion affects voice legitimacy.
 
+Students should also audit journal author guidelines voice wise. Submission constraints shape acceptable personas. Instructions reveal disciplinary norms.
+
 ## Key ideas
 - Hyland hedging stance engagement boosters self mention metadiscourse academic voice.
 - Swales research article moves territory niche occupying announcing findings structure.

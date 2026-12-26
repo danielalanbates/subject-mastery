@@ -25,6 +25,11 @@ Polysemy domain assignments students resolve words multiple fields senses contex
 Euphemism taboo lexical substitutions students note death sleep sex body vocabulary domains. Sleep metaphors death euphemisms Greek literatures New Testament. Students should trace euphemistic domain transfers. Semantic domains advanced level is taboo metaphor vocabularies. Deaths sleep. Bodies metaphored.
  Domain assignments occurrences tested against collocations prevent lexicon glosses dictating exegesis.
 
+Semantic componential analysis features students decompose lexeme senses distinctive components domains fields. Seeing verbs visual perception immediacy purpose components lexical matrices. Students should build component tables synonym sets passages. Lexical choice advanced level is componential semantic analysis. Features distinguish synonyms. Components define senses.
+
+Domain dictionary revisions Louw Nida second edition students consult entries updates senses arrangements. Lexicon editions semantic classifications scholars debates domains boundaries. Students should cite lexicon editions domain numbers accurately arguments. Semantic domains advanced level is reference lexicon critical usage. Editions revise classifications. Citations specify sources.
+
+
 ## Key ideas
 - Semantic domains meaning fields lexicons Louw Nida classifications senses words belong organize.
 - Near synonyms lexical choices components manners registers authors discourse contexts select.

@@ -25,6 +25,11 @@ Discourse outlines epistles students construct thesis units transitions particle
 Narrative outlines Synoptic pericopes students boundaries participants settings crises summaries headings. Gospel episodes units traditional pericopes modern editions paragraphs compare. Students should outline Mark passages boundaries markers episodes. Outline advanced level is narrative unit evidence. Headings segment stories. Participants anchor units.
  Heading revisions after clause work keep outlines honest arguments structures actually present.
 
+Exegetical outlines sermons students construct preaching structures texts units headings applications. Sermon outlines participants topics foci boundaries homiletic presentations prepare. Students should outline pericopes preaching audiences applications movements. Syntactical outline advanced level is homiletic structural preparation. Headings preach. Units apply.
+
+Outline examinations students present Romans John passages boards diagrams headings arguments. Examiners test clause hierarchies discourse units headings evidence. Students should practice timed outlines unseen passages. Constructing outline advanced level is examination structural fluency. Timed diagrams. Headings defend.
+
+
 ## Key ideas
 - Syntactical outlines clauses hierarchies indentations brackets diagrams texts arguments structures map.
 - Main subordinate participial infinitival relative causal clause relations levels outlines display.

@@ -25,6 +25,11 @@ Particles men de correlations students analyze balances contrasts clause pairs. 
 Question word orders interrogatives foci students examine wh words fronted information requests. Interrogative pronouns syntactical positions emphases questions answers dialogues John passages. Students should map question foci replies. Information structure advanced level is interrogative pragmatics. Questions front unknowns. Answers focus.
  Correlation tags foci maps give students evidence prominence claims commentaries assert.
 
+Students should practice paraphrase tests foci topics alternative positions meanings shifts readers perceive. Moving constituents positions emphasis contrasts change paraphrases arguments reveal functions. Information structure advanced level is positional paraphrase evidence. Positions moved. Emphases shift measurably readers judgments.
+
+Given new diagnostics pronouns articles students compute referent distances clauses chains. Accessibility hierarchies full forms pronouns zeros exponents givenness degrees. Students should score accessibility passages predict referential forms. Word order advanced level is quantitative accessibility analysis. Distances predict forms. Forms signal distances.
+
+
 ## Key ideas
 - Topics clause initial known referents comments new assertions information structures organize.
 - Foci pre verbal contrastive post verbal new crucial prominence positions emphasize.

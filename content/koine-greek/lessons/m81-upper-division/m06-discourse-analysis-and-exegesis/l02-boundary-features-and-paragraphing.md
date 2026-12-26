@@ -25,6 +25,11 @@ Temporal scene shifts boundaries narratives students mark days nights journeys p
 Epistle closing boundary features benedictions grace formulas autographs travel plans. Closing sections prayers greetings holy kisses signatures. Students should outline closings Romans Corinthians specimens. Boundary features advanced level is epistolary closure structures. Benedictions close. Travel plans transition.
  Marker inventories pericopes let students defend paragraph divisions manuscripts editions propose.
 
+Lectionary divisions liturgical readings pericopes boundaries students compare manuscripts lessons church years. Lectionaries incipits headings lessons boundaries worship readings segment texts. Students should map lectionary divisions modern paragraphs pericopes. Boundary features advanced level is liturgical segmentation traditions. Lessons divide scriptures. Churches read units.
+
+Discourse marker frequencies books students count oun de gar distributions genre patterns. Markers frequencies narrative epistles argumentative styles. Students should profile marker usage authors books. Paragraphing advanced level is quantitative discourse markers. Frequencies fingerprint genres. Boundaries cluster markers.
+
+
 ## Key ideas
 - Discourse boundaries conjunctions particles topics settings vocatives summaries markers signal.
 - Paragraph pericopes episodes sections argument units openings closings transitions structure.

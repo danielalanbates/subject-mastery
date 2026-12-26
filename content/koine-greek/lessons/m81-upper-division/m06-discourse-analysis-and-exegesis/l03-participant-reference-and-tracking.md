@@ -25,6 +25,11 @@ Switch reference conjunctions participles absolute constructions students track 
 Kinship role nouns participants sons fathers brothers slaves masters tracking students map relationships narratives epistles households codes. Relational nouns referents identities audiences infer. Students should chart kinship participant references passages. Participant reference advanced level is relational noun tracking. Roles identify persons. Families populate texts.
  Chain maps referent expressions make participant continuity visible students silent reading miss.
 
+Anaphora resolution pronoun ambiguities students test agreement proximity salience topics passages. Pronoun antecedents masculine feminine neuter numbers cases constrain candidates contexts resolve. Students should list candidate antecedents arguments resolutions. Participant tracking advanced level is anaphora resolution method. Agreements constrain. Topics resolve pronouns.
+
+Participant foregrounding dramatic participants students track God Jesus disciples crowds opponents salience shifts. Foreground characters full names foci zero continuities switches. Students should map character salience pericopes scenes climaxes. Tracking advanced level is narrative participant prominence. Foregrounds full. Backgrounds zero.
+
+
 ## Key ideas
 - Participant tracking full noun phrases pronouns zeros referent accessibility expressions code.
 - Salient continued participants pronoun zero forms distant switched full lexical reactivations require.

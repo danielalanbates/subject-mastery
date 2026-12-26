@@ -23,7 +23,7 @@ Isaiah Greek translations students compare Hebrew readings prophecies renderings
 Greek Pentateuch retroversions students practice legal cultic vocabulary equivalences ambiguities. Leviticus sacrificial terms Greek Hebrew consonants retroversions. Students should justify retroversions equivalences contexts. Translation witness advanced level is cultic retroversion philology. Priests Greekify. Consonants constrain.
 
 Recensional Greek texts kaige revisions students trace toward proto Masoretic standards corrections. Kaige group Greek revisions Hebrew alignments Second Temple periods. Students should identify revision layers Greek books. Septuagint witness advanced level is Greek recensional histories. Revisers Hebraize Greek. Standards converge Masoretic.
-
+ Recensional layers Greek texts remind students retroversions must date translation stages.
 
 ## Key ideas
 - Septuagint Greek renderings Hebrew Vorlagen retroversions textual histories witnesses reconstruct editions.

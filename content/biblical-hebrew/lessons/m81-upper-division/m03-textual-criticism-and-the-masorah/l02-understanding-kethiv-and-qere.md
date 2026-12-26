@@ -23,7 +23,7 @@ Kethiv readings originality cases students decide scrolls versions evidence. Jer
 Qere statistics books students tabulate perpetual legitimate frequencies distributions Joshua Kings. Qere lists occurrences books chapters parallel Chronicles discrepancies. Students should compare qere traditions parallel histories passages. Kethiv qere advanced level is distribution statistics traditions. Lists classify readings. Margins accumulate centuries.
 
 Divine name Tetragrammaticon translations LORD capitals students explain English Bible conventions. YHWH Adonai perpetual qere LORD substitutions all caps traditions. Students should render divine name passages editions policies footnotes. Understanding advanced level is divine name translation conventions. Capitals signal substitutes. Vowels hybridize names.
-
+ Distribution tables perpetual readings help students predict qere types passages encounter.
 
 ## Key ideas
 - Kethiv written consonants spellings qere read pronunciations vowels traditions margins record discrepancies.

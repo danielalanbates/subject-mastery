@@ -23,7 +23,7 @@ Thanksgiving Hymns scrolls psalms sectarian hymns Teacher Righteousness communit
 War Scroll eschatology students read sectarian war plans angels lots final battle sons light darkness. War scroll rule war columns tactical preparations eschatological dualism. Students should map war scroll structures sectarian dualisms. Scrolls Hebrew advanced level is sectarian eschatology documents. Sons light fight. Lots war angels.
 
 Pesharim commentaries students analyze Habakkuk pesher Teacher Wicked Priest historical allusions sectarian exegesis. Pesharim lemma comment forms contemporary events interpretations. Students should read pesher passages lemma interpretations. Dead Sea Scrolls advanced level is sectarian biblical commentaries. Texts lemma. Events decode prophecies sectarianly.
-
+ Sectarian dualisms war hymns pesharim contexts scrolls students classify provenances carefully.
 
 ## Key ideas
 - Qumran cave scrolls jars fragments biblical books sectarian rules hymns parchment witnesses preserve.

@@ -23,7 +23,7 @@ Masoretic studies Yeivin traditions students read scholarship families schools T
 Pointing systems comparative students trace Babylonian Palestinian vowel signs supralinear dots dashes. Tiberian sublinear prestige ultimately print editions dominate readers learn. Students should recognize pointing systems manuscripts facsimiles. Masoretic history advanced level is vocalization systems plurality. Dots above consonants Babylonian. Tiberian below wins.
 
 Counts masorah mid letters words verses books students marvel scribal accuracies checks. Middle letter Torah vav counts words verses centers codices masoretic notes. Students should verify counts manuscripts editions examples. History advanced level is masoretic counting accuracies. Letters counted. Centers marked.
-
+ Counting accuracies masoretes impress students manuscripts facsimiles actually inspect closely.
 
 ## Key ideas
 - Proto Masoretic scrolls Second Temple plurality consonantal traditions converge Masoretic standardization.

@@ -17,7 +17,7 @@ Students should also study scribal culture through professional soferim practice
 Students should also examine computer-assisted collation stemmatics through Coherence-Based Genealogical Method applied Hebrew corpus projects during digital textual criticism. CBem genealogical coherence quantifies witness relationships without assuming Lachmannian archetypes recoverable simply. Students should evaluate algorithmic outputs against philological judgments independently. Computational stemmatics supplements manual criticism at corpus scales. Method transparency requirements govern software-mediated textual decisions increasingly.
 
 Students should also apply Qumran harmonizing tendencies recognizing scribal expansions blending parallel texts during scrolls study exercises. The Temple Scroll rewrites Torah law through divine first-person voice authoritatively recompiled. Students should catalog harmonization directions distinguishing ancient editorial theologies from accidental conflations. Rewritten scripture categories blur modern authorship assumptions productively. Second Temple textual culture exhibits fluidity Masoretic stabilization later narrowed.
- Productively fluidity is exhibited by Second Temple textual culture before later narrowed stabilization. indeed. indeed in practice.
+ Productively fluidity is exhibited by Second Temple textual culture before later narrowed stabilization. indeed. indeed in practice. indeed there.
 
 ## Key ideas
 - Hebrew witnesses diversify across Masoretic conservatism, Qumran plurality, and Septuagint Vorlage divergences substantially.

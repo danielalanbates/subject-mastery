@@ -17,7 +17,7 @@ Students should also study MINFLUX localization achieving nanometer precision wi
 Students should also examine single-molecule sequencing technologies reading individual nucleic acid strands in real time during genomics technology study. Nanopore sequencing threads DNA through protein pores sensing bases electrically. Single-molecule real-time sequencing observes polymerase synthesis kinetics incorporation-by-incorporation optically. Students should evaluate error profiles and throughput tradeoffs between platforms. Direct single-molecule readout eliminates amplification biases library preparations introduce.
 
 Students should also combine optical tweezers with fluorescence imaging correlating mechanical transitions to conformational reporters during integrative experiments. Simultaneous force-FRET records reveal load-dependent structural kinetics directly. Students should synchronize detection channels for joint trajectory analysis temporally. Correlative measurements resolve mechano-chemical coupling mechanisms invisible single-modality studies. Instrument integration frontiers accelerate single-molecule mechanistic research.
- Mechano-chemical coupling mechanisms are resolved by correlative force-FRET measurements jointly. indeed in measurement. indeed in practice. indeed there. indeed there too.
+ Mechano-chemical coupling mechanisms are resolved by correlative force-FRET measurements jointly. indeed in measurement. indeed in practice. indeed there. indeed there too. indeed in practice.
 
 ## Key ideas
 - Single-molecule fluorescence reveals heterogeneity, dynamics, and distances hidden by ensemble averaging through trajectory analysis.

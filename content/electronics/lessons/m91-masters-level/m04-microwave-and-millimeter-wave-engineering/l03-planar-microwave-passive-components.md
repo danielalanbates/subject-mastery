@@ -36,6 +36,8 @@ Students should also present filter briefings in seminar rotation. Spoken measur
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving tapeout judgment.
 
+Students should also grade simulation convergence reporting in peer briefings. Graded reporting prevents simulation only publication habits here.
+
 ## Key ideas
 - Planar microwave passives components filters couplers dividers substrates on implementing lithographically networks selective frequency creating lines coupled resonators distributed.
 - Coupled lines transmission even odd modes constants propagation split coupling quantifying coefficients coupling computing wise width gap coupler directional design grounding computation.

@@ -36,6 +36,8 @@ Students should also present integration briefings in seminar rotation. Spoken t
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving commitment judgment.
 
+Students should also grade thermal path justification in peer integrations. Graded justification prevents package overheating in product antennas.
+
 ## Key ideas
 - Millimeter wave antenna integration copackages closely electronics radio with radiators losses package spacing element array beamforming networks interacting tightly arrays theory mastering before design package antenna first.
 - Phased array beamforming phase shifters electronically beams steering patterns element multiplying array factor array computing patterns geometries linear sample understanding steering beam grounding computation concretely.

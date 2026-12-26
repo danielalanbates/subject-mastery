@@ -36,6 +36,8 @@ Students should also present amplifier briefings in seminar rotation. Spoken sta
 
 Students should also archive presented briefings with dated revisions. Versioned briefings show evolving commitment judgment.
 
+Students should also grade stability margin evidence in peer designs. Graded evidence prevents oscillation surprises in production amplifiers.
+
 ## Key ideas
 - High frequency amplifier principles design power stability noise gain balancing together devices parameters S bias networks matching circuits interacting systemically.
 - Unilateral approximations merit of figure cascadability isolation direction signal one way assuming bounds error unilateral computing wise sample gain necessity design bilateral grounding computation.

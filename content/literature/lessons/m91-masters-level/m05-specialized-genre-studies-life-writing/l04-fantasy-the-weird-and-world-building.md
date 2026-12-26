@@ -26,6 +26,8 @@ Students should also address Tolkien appendices and franchise world building. Tr
 
 Students should also study wonder as aesthetic category seriously. Awe and terror organize fantasy affect. Eucatastrophe promises grace structurally. Emotional architecture matters greatly.
 
+Students should also map secondary world timelines carefully. Internal chronology consistency sustains belief. Appendices can encode history elegantly.
+
 ## Key ideas
 - Mendlesohn portal quest intrusion immersive rhetorics Todorov hesitation uncanny marvelous.
 - Lovecraft cosmic horror weird pulp Arkham Mieville VanderMeer new weird ecohorror.

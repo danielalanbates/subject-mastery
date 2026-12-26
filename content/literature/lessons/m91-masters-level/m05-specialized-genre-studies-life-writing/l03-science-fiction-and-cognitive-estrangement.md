@@ -28,6 +28,8 @@ Students should also map novum consequences chapter by chapter. Ripples should b
 
 Critics should also distinguish estrangement from mere novelty. Strange settings without cognitive work are decoration. Suvin demands validated alternatives. Cognition disciplines wonder.
 
+Students should also read early SF magazines quantitatively. Publication patterns reveal genre cycles clearly. Bibliographic data grounds literary histories.
+
 ## Key ideas
 - Suvin cognitive estrangement novum validation cognition science fiction poetics definition.
 - Pulp magazines fan letters fanzines media franchising genre history editors markets.

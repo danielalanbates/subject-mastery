@@ -26,6 +26,8 @@ Students should also address posthumous reputation interests legally. Defamation
 
 Students should also include subjects self representations critically. Diaries and letters are performances too. Biographer voice should not erase subject voice. Polyphony improves biography greatly.
 
+Students should also interview surviving associates carefully. Oral evidence supplements archives valuably. Consent protocols govern interviews.
+
 ## Key ideas
 - Hermione Lee biographical freedoms subjects selves archives interviews letters diaries evidence.
 - Biography memoir autobiography ghostwriting distinctions public private proportionality disclosure.

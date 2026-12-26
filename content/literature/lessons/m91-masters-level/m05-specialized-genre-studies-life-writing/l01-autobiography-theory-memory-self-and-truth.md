@@ -26,6 +26,8 @@ Students should also consider fabricated memoirs and fraud debates. False autobi
 
 Students should also study trauma testimony and witnessing ethics. Survivors narrate under conditions of harm. Listening norms differ from ordinary criticism. Careful reading is ethical practice always.
 
+Students should also compare diary entries with retrospective chapters. Contemporaneous records constrain later shaping. Source comparison disciplines memory claims.
+
 ## Key ideas
 - Olney metabiography Gusdorf conditions Couser vulnerable subjects Smith Watson relational selves.
 - Lejeune autobiographical pact author narrator protagonist signature identity truth claims.

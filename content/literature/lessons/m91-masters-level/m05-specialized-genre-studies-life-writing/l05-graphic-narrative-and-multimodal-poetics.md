@@ -28,6 +28,8 @@ Students should also sketch panel thumbnails before drawing finals. Sequence exp
 
 Artists should also vary panel sizes purposefully. Uniform grids flatten rhythm often. Size shifts emphasize beats and shocks. Layout is narration.
 
+Students should also review color palettes across chapters. Recurring hues carry thematic tracking. Palette discipline supports long narratives.
+
 ## Key ideas
 - Eisner sequential art panels tiers gutters McCloud closure Understanding Comics inference.
 - Groensteen arthrology spatio topical systems panel networks relations classifications.

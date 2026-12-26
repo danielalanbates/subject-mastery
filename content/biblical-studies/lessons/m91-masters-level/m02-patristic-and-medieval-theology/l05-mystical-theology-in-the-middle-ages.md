@@ -20,7 +20,7 @@ Students should also study mystical theology through art historical sources incl
  Valuably historiography for mystical theology is democratized by material culture methods.
 
 Students should also analyze communal mysticisms through Beguine courtly love spiritualities in Low Countries urban contexts during lay religion study. Beguinages structured women's devotional autonomy outside monastic enclosure constraints partially. Students should trace Beguine writings' transmission through vernacular manuscripts urbanely. Lay mysticism expanded beyond cloistered elites geographically socially. Urban devotional movements democratized mystical theology access historically.
-
+ indeed there.
 
 ## Key ideas
 - Dionysian apophasis and Bernardine affectivity established divergent medieval mystical paths through negation and devotion.

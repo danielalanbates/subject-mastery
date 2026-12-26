@@ -32,7 +32,7 @@ Writers should also state when methods changed mid project. Evolving designs are
 
 Students should also revisit assumptions after fieldwork surprises. New experience should revise positionality statements. Reflexivity is iterative, not introductory boilerplate.
 
-Students should also name what evidence would change their minds. Falsifiability statements discipline interpretation throughout very well indeed today.
+Students should also name what evidence would change their minds. Falsifiability statements discipline interpretation throughout very well indeed today now.
 
 ## Key ideas
 - Harding strong objectivity feminist standpoints reflexivity positionality insider outsider identities.

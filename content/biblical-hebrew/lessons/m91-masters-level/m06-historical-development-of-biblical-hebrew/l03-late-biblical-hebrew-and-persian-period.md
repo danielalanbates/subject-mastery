@@ -36,6 +36,10 @@ Students should also rehearse late clause parsing aloud. Spoken parsing exposes 
 
 Students should also file late feature checklists with counts. Filed checklists prevent impressionistic dating claims.
 
+Students should also study late court vocabulary in Esther. Palace terminology dates narrative setting linguistically.
+
+Students should also log analytic constructions by book. Book logs reveal uneven late development across the corpus.
+
 ## Key ideas
 - Late Biblical Hebrew Persian period Aramaic influence drift classical norms deviations clusters.
 - Aramaisms Chronicles lexical catalogues contact intensity imperial dominance language history.

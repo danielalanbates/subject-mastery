@@ -36,6 +36,10 @@ Students should also rehearse parallel collation aloud clause by clause. Spoken 
 
 Students should also file intervention dossiers by motive type. Filed dossiers support edition comparisons later.
 
+Students should also study scribal section dividers in scrolls. Vacats and spacing segment texts materially.
+
+Students should also log correction hands distinct from main scribes. Second hands reveal review stages in copying.
+
 ## Key ideas
 - Second Temple scribal changes copying revisions harmonization parallels Samuel Chronicles intervention patterns.
 - Jeremiah short long editions expansion abbreviation gloss entry edition growth scribal processes mapping.

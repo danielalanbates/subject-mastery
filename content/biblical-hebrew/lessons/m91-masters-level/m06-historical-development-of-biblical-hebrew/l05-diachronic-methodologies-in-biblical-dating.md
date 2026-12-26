@@ -36,6 +36,10 @@ Students should also rehearse dating defenses in seminar rotation. Spoken defens
 
 Students should also file feature databases with anchor notes. Filed databases make revision transparent to peers.
 
+Students should also study absolute dating imports from archaeology. Imported anchors must be checked for independence.
+
+Students should also log feature counts with denominators stated. Stated denominators make frequency claims replicable.
+
 ## Key ideas
 - Diachronic dating linguistic change relative absolute methods strengths circularity risks controlled judgment.
 - Feature accumulation archaic standard late clusters anchored corpora calibration database building.

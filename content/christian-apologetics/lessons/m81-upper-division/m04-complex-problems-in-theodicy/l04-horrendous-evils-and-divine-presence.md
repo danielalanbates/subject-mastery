@@ -27,6 +27,9 @@ Students should distinguish defeats balancings global goods person relative inte
 Students should write pastoral theodicy care plans horrendous sufferings presence defeats eschatologies appropriately. Pastoral responses trauma survivors God closeness meanings integrations. Horrendous evils advanced level is pastoral Adams applications. Care meets horrors. Defeats hoped eschatologically.
  Pastoral plans horrendous sufferings students prepare presence defeats carefully applied.
 
+Students should present Adams defeat framework seminars horrendous cases participations integrations eschatologies. Adams presentations participation requirements God presence closeness. Horrendous evils advanced level is Adams framework presentations. Defeats defined. Integrations argued.
+
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

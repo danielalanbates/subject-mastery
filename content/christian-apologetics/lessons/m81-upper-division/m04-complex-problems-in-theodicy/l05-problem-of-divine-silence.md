@@ -27,6 +27,9 @@ Students should assess soul making hiddenness distances epistemic humility seeke
 Students should write seeker pastoral responses hiddenness absences relationships evidences graciously. Pastoral apologetics seekers silences prayers experiences. Problem divine silence advanced level is pastoral hiddenness responses. Seekers honored. Absences acknowledged honestly.
  Gracious seeker responses hiddenness students learn absences acknowledge without dismissing.
 
+Students should present Schellenberg hiddenness arguments seminars nonresistant cases love premises replies. Schellenberg presentations relationship expectations seeker cases. Problem divine silence advanced level is hiddenness argument presentations. Premises formalized. Replies answered.
+
+
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
 - Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.

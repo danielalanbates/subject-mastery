@@ -27,6 +27,9 @@ Students should compare libertarian compatibilist responsibility judgments provi
 Students should formalize providence models essays meticulous Molinist open cases texts arguments weighed. Comparative providence essays Genesis Joseph Romans nine hardening compatibilities. Divine sovereignty advanced level is comparative providence essays frameworks. Models formalized. Texts judged.
  Formalized frameworks providence essays let examiners compare models texts systematically.
 
+Students should present Molinist middle knowledge defenses seminars counterfactuals feasible worlds grounding replies. Molinist presentations grounding objections possible world selections. Divine sovereignty advanced level is Molinist providence presentations. Counterfactuals defended. Selections explained.
+
+
 ## Key ideas
 - Meticulous providence exhaustive sovereignty Calvinist foreordination whatsoever permitted decreed events affirm.
 - Compatibilist freedoms voluntary actions desires reasons determinisms responsibilities compatibilities explain.

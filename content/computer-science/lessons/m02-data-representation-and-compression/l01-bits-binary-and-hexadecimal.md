@@ -1,22 +1,44 @@
 # Bits, Binary and Hexadecimal
 
-Imagine you are standing in a dark room with a single light switch. You have only two options: the light is either on, or it is off. This simple choice represents the fundamental way a computer understands the world. In our last lesson, we looked at the history of computing, moving from massive, room-filling vacuum tubes to the compact smartphones in our pockets. Today, we go beneath the screen and the glass to look at the silent, invisible language that powers every calculation those devices perform. That language is built entirely on the concept of the bit.
+In 1948 Claude Shannon, a mathematician at Bell Telephone Laboratories, published a paper on the mathematics of communication that measured information in a new unit. He called it the bit, short for binary digit, and credited the word to his colleague John Tukey. A bit is the answer to one yes-or-no question: one of two possible values, written as zero or one. Every photo, song and message in a computer is stored as bits. Why two values, and how do strings of them stand for numbers?
 
-A bit, which is short for binary digit, is the smallest unit of information a computer can store. Think of it like that light switch. It can exist in one of two states: on or off. We represent these states with the numerals one and zero. Because electricity is either flowing through a circuit or it is not, two states are the most reliable way to design hardware. By grouping these bits together, we can represent complex information. A group of eight bits is called a byte. If a single bit is a light switch, a byte is like a row of eight switches that can be flipped in different combinations to represent a specific value.
+Start with why two. A computer stores a bit as a physical state: a voltage that is high or low, a tiny region magnetized one way or the other, a small charge present or absent. Telling two states apart is easy even when the signal is weakened or disturbed, because the gap between them can be wide. Telling ten levels apart in the same range would mean narrow gaps, and a small disturbance could turn a seven into an eight. The Pennsylvania machine of 1946 did compute in decimal, with a ring of ten switching circuits for each digit, but nearly every machine since has used two states, because two is the most reliable number of states to build. Electronics shows how much disturbance a two-level signal can tolerate.
 
-To count in binary, we use a base two system. In our everyday decimal system, which is base ten, each position represents a power of ten. The first position is ones, the second is tens, the third is hundreds, and so on. In binary, each position represents a power of two. Moving from right to left, the positions are ones, twos, fours, eights, sixteens, and thirty-twos. To convert the binary number one, zero, one, one into a decimal number, we look at the positions where there is a one. We have one eight, zero fours, one two, and one one. Adding eight plus two plus one gives us eleven.
+One bit says little, so bits are grouped. A group of eight bits is a byte, the standard unit of computer storage since the 1960s. How many patterns can eight bits make? Each added bit doubles the count, because every old pattern can be followed by either a zero or a one. One bit gives two patterns, two bits give four, three bits give eight, and eight bits give two hundred fifty-six.
 
-This binary system is incredibly efficient for a machine, but it is quite cumbersome for humans to read. If you wanted to represent a large number or a color code in binary, you would end up with a very long, confusing string of ones and zeros. This is why computer scientists use a shorthand called hexadecimal. Hexadecimal is a base sixteen system. It uses the digits zero through nine, followed by the first six letters of the alphabet to represent values ten through fifteen.
+To read those patterns as numbers, we use place value, the same idea as decimal. In decimal each place is worth ten times the place to its right: ones, tens, hundreds. In binary each place is worth two times the place to its right: ones, twos, fours, eights, sixteens, thirty-twos, and so on.
 
-Because sixteen is two to the power of four, each hexadecimal digit maps perfectly to a group of four binary bits. This makes conversion straightforward. For example, if you have the binary sequence one, one, one, zero, one, zero, zero, one, you can split it into two groups of four. The first group, one, one, one, zero, corresponds to the decimal value fourteen, which is represented by the letter E in hexadecimal. The second group, one, zero, zero, one, is the decimal value nine. Therefore, the binary sequence one, one, one, zero, one, zero, zero, one is simply E nine in hexadecimal.
+Here is a worked case: convert the binary number one, zero, zero, one, one, zero to decimal.
 
-Using hexadecimal allows programmers and engineers to look at a block of memory and quickly translate it into something readable. It acts as a bridge between the raw, electrical reality of the hardware and the abstract logic that humans use to write software. While we rarely have to perform these conversions by hand in modern development, understanding the relationship between bits, bytes, and hexadecimal is essential. It helps you grasp how data is packed into memory and how computers manage to move vast amounts of information through their internal pathways without losing track of a single digit.
+Step one: label the places from the right. The rightmost digit is in the ones place, then come the twos, fours, eights and sixteens, and the leftmost digit is in the thirty-twos place.
 
-As we continue our exploration of data representation, you will see that these bits are not just used for simple counting. They are the building blocks for every letter in a text file, every pixel in a photograph, and every note in a digital recording. However, before we can begin encoding words or images, we must first learn how computers handle larger numbers and what happens when those numbers grow too large for the space we have allocated to store them. In our next lesson, we will examine the concept of whole numbers and the problem of overflow.
+Step two: note which places hold a one. Reading from the left, the thirty-twos place holds one, the sixteens and eights hold zero, the fours holds one, the twos holds one, and the ones holds zero.
+
+Step three: add the values of those places. Thirty-two plus four plus two is thirty-eight.
+
+Now the other direction: convert forty-five to binary.
+
+Step one: find the largest place value that fits. Sixty-four is too big, so start with thirty-two. Forty-five minus thirty-two leaves thirteen.
+
+Step two: work down the places. Sixteen does not fit in thirteen, so that digit is zero. Eight fits, leaving five. Four fits, leaving one. Two does not fit, so zero. One fits, leaving nothing.
+
+Step three: read off the digits in order: one, zero, one, one, zero, one. Check it: thirty-two plus eight plus four plus one is forty-five.
+
+Long strings of bits are hard for people to read and easy to miscopy, so programmers use hexadecimal, a base-sixteen system. Its digits are zero to nine, followed by the first six letters of the alphabet for the values ten to fifteen. Its usefulness comes from one fact: sixteen is two times two times two times two, so one hexadecimal digit stands for exactly four bits. To convert, split the bits into groups of four from the right and replace each group by its digit. Forty-five in eight bits is zero, zero, one, zero, then one, one, zero, one. The first group is two, and the second is thirteen, written D. So forty-five is two D in hexadecimal. A full byte is always exactly two hexadecimal digits, which is why memory contents and color codes are so often written that way.
+
+Your turn. Convert the hexadecimal number C three into binary and then into decimal. Answer before going on.
+
+C is twelve, which is one, one, zero, zero. Three is zero, zero, one, one. Together they make one, one, zero, zero, zero, zero, one, one. In decimal that is one hundred twenty-eight plus sixty-four plus two plus one, which is one hundred ninety-five. You can check it another way: C three means twelve sixteens and three ones, and twelve sixteens are one hundred ninety-two.
+
+The usual mistake is to think the computer stores hexadecimal, or that hexadecimal numbers are a different kind of number. Memory holds only bits. Hexadecimal is a way of writing those bits for human eyes, just as forty-five, two D, and one, zero, one, one, zero, one are three spellings of the same quantity. A related point carries through the rest of this module: a byte has no meaning on its own. The same eight bits can be a number, a letter or part of a color, depending on how a program reads them.
+
+You can now say why computers use two states, count the patterns a group of bits can make, convert between binary and decimal in both directions, and use hexadecimal as shorthand for groups of four bits.
 
 ## Key ideas
 
-- A bit is the smallest unit of data in a computer, representing one of two states, while a byte consists of eight bits.
-- Computers use binary because it is the most reliable way to represent data using the two states of electrical current, either on or off.
-- Binary numbers are converted to decimal by adding the values of each position, where every position represents a successive power of two.
-- Hexadecimal is a base sixteen system that serves as a human-readable shorthand for binary, where one hexadecimal digit represents a group of four bits.
+- A bit is one of two values, zero or one, and computers use two states because two widely separated states are the easiest to tell apart reliably.
+- Each added bit doubles the number of patterns, so a byte of eight bits has two hundred fifty-six patterns.
+- In binary each place is worth twice the place to its right, so one, zero, zero, one, one, zero is thirty-two plus four plus two, which is thirty-eight.
+- Converting a decimal number to binary means taking the largest place values that fit, so forty-five becomes one, zero, one, one, zero, one.
+- One hexadecimal digit stands for exactly four bits, so a byte is two hexadecimal digits, and forty-five is two D.
+- Hexadecimal is only a way of writing bits for people, and a byte's meaning depends on how a program reads it.

@@ -1,22 +1,44 @@
 # Boolean Logic and Logic Gates
 
-Imagine you are trying to decide whether to go for a hike. You have a simple rule: you will go only if the sun is shining and you have finished your work. If either of those conditions is not met, you stay home. This kind of decision-making process is the bedrock of all computing. In our last lesson, we looked at how data like images and sounds are represented as patterns of ones and zeros. But how does a computer actually process those patterns to make decisions? The answer lies in the elegant, rigid world of Boolean logic.
+In November 1937 George Stibitz, a mathematician at Bell Telephone Laboratories, took a few spare telephone relays home and built a device on his kitchen table that added two binary digits. A relay is a switch flipped by an electromagnet. Two switches he pressed supplied the inputs, and two small bulbs lit to show the answer in binary. The device came to be called the Model K, for kitchen. How can switches, which only open and close, do arithmetic?
 
-Boolean logic is a branch of algebra where the values are restricted to just two states: true and false. In the physical realm of a computer, these values correspond to electricity being either on or off. A high voltage represents true, while a low voltage represents false. To manipulate these values, we use logic gates. A logic gate is a physical device, built from tiny electronic switches called transistors, that takes one or more input signals and produces a single output based on a specific logical rule.
+The bridge is logic. George Boole showed in the 1840s and 1850s, as an earlier lesson described, that reasoning with statements that are either true or false can be done as algebra. Call true one and false zero, and a switch that is closed or open, or a voltage that is high or low, can stand for a truth value. Three operations are enough to build all the rest.
 
-The simplest gate is the not gate. It acts like a logical inverter. If you feed it a true signal, it outputs false. If you feed it a false signal, it outputs true. Think of it like a light switch that is wired to always do the opposite of what you want; when you flip it up for on, the light goes off. Because transistors can be arranged to physically block or allow the flow of current based on the voltage at their control terminal, they are the perfect building blocks for these gates. By etching millions of these microscopic transistors onto a piece of silicon, we create the complex circuitry that powers modern technology.
+The not operation takes one input and gives the opposite: not true is false, and not false is true. The and operation takes two inputs and gives true only when both are true. Of the four possible input pairs, false and false, false and true, true and false, and true and true, only the last gives true. The or operation gives true when at least one input is true, so only false and false gives false. A table listing the output for every combination of inputs is called a truth table, and two inputs always need four rows.
 
-Beyond the not gate, we have the and gate and the or gate. An and gate requires all of its inputs to be true to output a true signal. If you have two inputs, the only way to get a true result is to provide a true signal to both. The or gate is more flexible. It outputs true if at least one of its inputs is true. It only produces a false result if every single input is false. These three operations—not, and, or—are the fundamental building blocks of all computer logic.
+A logic gate is a small circuit that carries out one of these operations on voltages. In modern chips each gate is built from a few transistors used as switches, and Electronics shows how. The point here is that once gates exist, they can be wired together, the output of one feeding the input of another, to compute any truth table at all.
 
-You might wonder how these simple gates can perform actual math. The secret is that we can combine them into more complex circuits. Consider the task of adding two binary digits. When you add zero plus zero, you get zero. Zero plus one is one. One plus one is one, zero, which is two in decimal. This requires two outputs: a sum and a carry. By connecting specific combinations of and, or, and not gates, we can build what engineers call a half adder. This circuit calculates the sum and the carry for two individual bits. However, a half adder cannot handle a carry from a previous addition. To add large binary numbers, we must use full adders. A full adder includes an extra input for a carry from a previous bit, which allows us to chain these circuits together to compute multi-bit sums correctly.
+Before addition, one combined operation is needed. Exclusive or gives true when exactly one input is true, but not when both are. It can be built from the three basic gates. Take the or of the two inputs. Take the and of the two inputs and put it through a not. Then take the and of those two results. In words: at least one is true, and not both are true.
 
-It is truly remarkable that the complex programs we use today, from word processors to video games, are built upon these simple, binary decisions. Every time you click a button or type a character, your computer is firing millions of these gates in sequence. They are constantly evaluating logical expressions, shifting bits, and adding values in a rhythmic, high-speed dance of electricity. The transistors are the muscles of the machine, while the logic gates provide the structure that turns raw voltage into meaningful information.
+Now addition. Adding two single bits gives four cases. Zero plus zero is zero. Zero plus one, or one plus zero, is one. One plus one is two, written one, zero in binary: a sum bit of zero and a carry of one. Look at the sum bit across the four cases. It is one exactly when one input is one, which is exclusive or. The carry is one only when both inputs are one, which is and. So an exclusive or gate and an and gate side by side form a half adder, which adds two bits. To add longer numbers, every column after the first must also take in a carry from the column to its right. A full adder handles three input bits, the two digits and the carry in, and gives a sum bit and a carry out, using the same kinds of gates.
 
-As we move forward, we will leave the individual gates behind to look at how these massive collections of circuits are organized into the brain of the computer. Understanding these gates is the first step toward peering inside the central processing unit to see how it orchestrates the flow of data through the entire system.
+Here is the worked case: add two and three, written one, zero and one, one, using a half adder for the first column and a full adder for the second.
+
+Step one: the ones column. The inputs are zero and one. Exclusive or gives a sum bit of one, and and gives a carry of zero.
+
+Step two: the twos column. The inputs are one and one, plus the carry of zero from step one. The two digits give a sum of zero and a carry of one, and the incoming zero changes nothing. So this column's sum bit is zero, and its carry out is one.
+
+Step three: the carry out of the last column becomes the leading digit. Reading from the left, the answer is one, zero, one.
+
+Step four: check it. One, zero, one is four plus one, which is five, and two plus three is five.
+
+A sixty-four-bit adder is simply sixty-four such columns in a row, each passing its carry to the next.
+
+Your turn. A full adder receives one, one, and a carry in of one. What are its sum bit and its carry out? Answer before going on.
+
+Three ones add up to three, which is one, one in binary, so the sum bit is one and the carry out is one.
+
+The usual mistake is to translate everyday English straight into logic. Asked for a list of customers in Ohio and Texas, a beginner takes the and of lives in Ohio and lives in Texas, and gets nobody, because no customer lives in both. The request means anyone in either state, which is the or. The English word and often joins two groups to be collected together, while logical and demands that a single item pass both tests. When a search, a query or a circuit returns nothing at all or everything at once, check this first.
+
+So two values, three operations and the gates that perform them are enough to build arithmetic. Stibitz's relays clicked slowly. A modern processor holds billions of transistor switches doing the same kind of work billions of times a second.
+
+You can now state the and, or and not operations by their truth tables, build exclusive or from them, and trace an addition through half and full adders.
 
 ## Key ideas
 
-- Boolean logic uses two states, true and false, which are represented in hardware by the presence or absence of electrical voltage.
-- Transistors serve as the fundamental physical switches that, when arranged in specific patterns, form logic gates.
-- The three primary logic operations are the not gate, which inverts a signal, the and gate, which requires all inputs to be true, and the or gate, which requires at least one input to be true.
-- Full adders are necessary for multi-bit addition because they include a carry-in input that allows them to process carries from previous bit positions.
+- Boolean logic works with two values, true and false, written as one and zero, which a switch or a voltage can represent.
+- The not operation reverses its input, the and operation is true only when both inputs are true, and the or operation is true when at least one is.
+- Logic gates built from transistor switches carry out these operations, and wiring gates together can compute any truth table.
+- A half adder uses exclusive or for the sum bit and and for the carry, and a full adder also takes in a carry from the column to its right.
+- Adding one, zero and one, one column by column gives one, zero, one, which is five.
+- Everyday and often means logical or, as in customers in Ohio and Texas, who are the customers in either state.

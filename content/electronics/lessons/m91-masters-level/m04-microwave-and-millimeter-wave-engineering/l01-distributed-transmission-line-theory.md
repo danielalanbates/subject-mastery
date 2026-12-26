@@ -30,6 +30,12 @@ Students should also keep a transmission lines log for this module. Entries shou
 
 Students should then re-read Smith chart exposition passage in seminar. Slow reading exposes impedance navigation reasoning summaries flatten. Discussion debates chart methods directly. Primary microwave texts correct matching folklore here.
 
+Students should also log line designs from assigned readings. Logged designs become seminar matching material.
+
+Students should also present matching briefings in seminar rotation. Spoken transformation defense sharpens calibration claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving calibration judgment.
+
 ## Key ideas
 - Distributed transmission line guided waves parameters length per unit through modeling propagation current voltage equations telegrapher governing lines along.
 - Telegrapher equations series inductance shunt capacitance length per propagation wave defining expressions impedance characteristic constant propagation deriving derivation theory line grounding concretely.

@@ -30,6 +30,12 @@ Students should also keep a high frequency amplifiers log for this module. Entri
 
 Students should then re-read Pozar amplifier passage in seminar. Slow reading exposes matching reasoning summaries flatten. Discussion debates bilateral effects directly. Primary microwave texts correct amplifier folklore here.
 
+Students should also log amplifier stages from assigned readings. Logged stages become seminar matching material.
+
+Students should also present amplifier briefings in seminar rotation. Spoken stability defense sharpens commitment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving commitment judgment.
+
 ## Key ideas
 - High frequency amplifier principles design power stability noise gain balancing together devices parameters S bias networks matching circuits interacting systemically.
 - Unilateral approximations merit of figure cascadability isolation direction signal one way assuming bounds error unilateral computing wise sample gain necessity design bilateral grounding computation.

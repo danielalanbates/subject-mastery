@@ -30,6 +30,12 @@ Students should also keep an antenna integration log for this module. Entries sh
 
 Students should then re-read phased array passage in seminar. Slow reading exposes array reasoning summaries flatten. Discussion debates scan assumptions directly. Primary antenna texts correct integration folklore here.
 
+Students should also log antenna integrations from assigned readings. Logged integrations become seminar package material.
+
+Students should also present integration briefings in seminar rotation. Spoken thermal defense sharpens commitment claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving commitment judgment.
+
 ## Key ideas
 - Millimeter wave antenna integration copackages closely electronics radio with radiators losses package spacing element array beamforming networks interacting tightly arrays theory mastering before design package antenna first.
 - Phased array beamforming phase shifters electronically beams steering patterns element multiplying array factor array computing patterns geometries linear sample understanding steering beam grounding computation concretely.

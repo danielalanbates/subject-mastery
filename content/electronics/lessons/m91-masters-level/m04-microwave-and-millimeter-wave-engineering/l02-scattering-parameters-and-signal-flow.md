@@ -30,6 +30,12 @@ Students should also keep an S parameter measurements log for this module. Entri
 
 Students should then re-read Mason rule derivation passage in seminar. Slow reading exposes signal flow reasoning summaries flatten. Discussion debates graph adequacy directly. Primary microwave texts correct VNA habits here.
 
+Students should also log VNA measurements from assigned readings. Logged measurements become seminar calibration material.
+
+Students should also present calibration briefings in seminar rotation. Spoken residual defense sharpens confidence claims.
+
+Students should also archive presented briefings with dated revisions. Versioned briefings show evolving confidence judgment.
+
 ## Key ideas
 - Scattering parameters signal flow graphs microwave networks describing wise impedance reference relationships power port defining waves reflected incident normalized wave power.
 - Wave definitions normalization impedances reference incident reflected waves power real defined typically parameters S to measurements current voltage converting conversion language network microwave grounding concretely.

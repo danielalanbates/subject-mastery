@@ -32,7 +32,7 @@ Writers should also end workshops with written next steps. Verbal intentions eva
 
 Students should also protect workshop time from teaching cycles. Writing groups die when semesters intensify. Calendar commitments sustain momentum.
 
-Students should also archive workshop handouts and notes. Past critique informs later revision decisions.
+Students should also archive workshop handouts and notes. Past critique informs later revision decisions well.
 
 ## Key ideas
 - Descriptive prescriptive feedback observations reactions interpretations actionable specific suggestions.

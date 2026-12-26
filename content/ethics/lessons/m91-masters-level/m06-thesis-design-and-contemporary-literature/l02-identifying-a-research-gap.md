@@ -30,7 +30,7 @@ Students should also keep null gap logs honestly. Searches finding saturation ar
 
 Problematizers should also test assumptions with practitioners. Field assumptions differ from seminar assumptions. Grounded problematization earns relevance.
 
-Students should also distinguish gaps in evidence from gaps in imagination. Literature may lack data or lack questions entirely sometimes.
+Students should also distinguish gaps in evidence from gaps in imagination. Literature may lack data or lack questions entirely sometimes indeed.
 
 ## Key ideas
 - Gap spotting Sandberg Alvesson problematization assumptions literatures fields grounded unquestioned.

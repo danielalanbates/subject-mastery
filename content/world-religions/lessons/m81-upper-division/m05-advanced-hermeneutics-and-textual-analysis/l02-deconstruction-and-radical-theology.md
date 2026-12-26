@@ -1,0 +1,21 @@
+# Deconstruction and Radical Theology
+
+Deconstruction Derrida différance undecidability logocentrism metaphysics presence binary oppositions hierarchies supplements margins texts. Derridean deconstructions aporias undecidables decisions responsibilities events others incoming futures hospitality Messiah messianisms sans messianism. Students must learn deconstruction philosophy texts theologies radical theologians Caputo Kearney Westphal God events weak forces. Deconstruction radical theology advanced level is Derridean undecidability aporetic decisions religions theologies. Binaries hierarchize. Deconstructions reverse undermine oppositions hierarchies texts.
+
+Derrida différance students study difference deferral meanings signs traces writings supplements originary lacks presence metaphysics criticisms. Différance neither word concept differences deferrals spelling silent inaudible differences traces systems signs. Students should read Derrida Of Grammatology Speech Phenomena binary decenterings. Radical theology advanced level is Derridean différance trace philosophy languages. Differences defer meanings signs. Traces precede presences writing supplements speech origins.
+
+Aporias undecidables decisions students analyze Gift Death Giving Time forgiveness impossibilities pure gifts circles annulments responsibilities decisions others. Derrida aporetic ethics hospitality unconditional conditional laws paradoxes nations strangers. Students should apply aporia analyses theological concepts grace gift forgiveness hospitality texts. Deconstruction theology advanced level is aporetic undecidable responsibility ethics. Decisions leap undecidables responsibly. Gifts annul reciprocities pure forgiving unconditional impossibly.
+
+Radical theologies students examine Caputo weak theology event God loves insists prayers tears, Kearney anatheism God after God strangers welcomes, Westphal overcoming onto theology. Altizer death God radical theologies Thomas Altizer gospel Christian atheism deaths gods transcendences immanent historical processes. Students should compare Derrida Caputo Kearney theological appropriations critiques. Radical theology advanced level is weak anatheistic death God theologies. Events insist weak forces love prayers tears God Caputo theologizes.
+
+For practice deconstruct binary oppositions theological texts gift hospitality aporias radical theology events weak forces evaluations. Deconstruction and Radical Theology at advanced level is différance undecidability messianic responsibilities weak theologies. Students reversing hierarchies binary speeches writings souls bodies insides outsides argue theologies aporetically. Presence metaphysically privileged logocentrically Western texts Derrida shows. Others arrive events messianically sans messianisms religiously.
+
+Students should practice binary reversal exercises on theological texts, such as speech over writing or soul over body. They should first identify which term a text privileges. Then they should show how the privileged term depends on the subordinated term it excludes. Finally they should ask whether the hierarchy can be displaced rather than merely inverted. These exercises train the deconstructive move from reversal to displacement that Derrida insists upon. Applied to grace and works, gift and exchange, or insider and outsider, students learn how theological oppositions quietly govern arguments.
+
+
+## Key ideas
+- Derrida différance difference deferral traces signs supplements metaphysics presence logocentrism decenter hierarchies.
+- Binary oppositions speech writing soul body inside outside reversals underminings deconstructive readings perform.
+- Aporias undecidables gift forgiveness hospitality impossibilities responsibilities decisions others ethics Derrida analyzes.
+- Caputo weak theology event God insists love prayers tears kingdom weak forces radical theologizes.
+- Kearney anatheism God after God strangers welcomes mediations gods deaths radical theological appropriations alternative.

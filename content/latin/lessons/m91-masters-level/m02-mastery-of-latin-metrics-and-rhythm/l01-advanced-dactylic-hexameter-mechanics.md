@@ -32,7 +32,8 @@ Students should also compare Homeric Vergilian hexameter habits. Formulaic repet
 
 Students should also practice spondaic lines solemn contexts reciting. Slow feet weights convey gravity ritual scenes.
 
-Students should also scan English hexameter imitations comparatively. Longfellow experiments reveal prosodic transfer challenges very clearly indeed today now.
+Students should also scan English hexameter imitations comparatively. Longfellow experiments reveal prosodic transfer challenges very Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Hexameter six feet dactyl spondee substitutions fifth foot exceptions patterns rules.

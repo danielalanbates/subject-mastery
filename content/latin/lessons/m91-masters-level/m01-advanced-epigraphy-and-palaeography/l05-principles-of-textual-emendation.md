@@ -32,6 +32,8 @@ Students should also study failed conjectures failures instructive history. Famo
 
 Students should also prefer transmitted readings sense making. Conjectures require burdens proof higher editors.
 
+Students should also document conjecture authors apparatus entries. Credit attributions track scholarly ingenuity history.
+
 ## Key ideas
 - Emendatio ope ingenii conjectures corruptions divination ingenuity Housman Bentley.
 - Madvig critical principles necessity plausibility recensio examinatio diagnosis steps.

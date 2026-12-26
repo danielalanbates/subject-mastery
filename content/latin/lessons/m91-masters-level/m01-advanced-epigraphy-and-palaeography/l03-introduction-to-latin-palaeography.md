@@ -32,6 +32,8 @@ Students should also practice Caroline letterforms ductus exercises. Handwriting
 
 Students should also compare Beneventan scripts Benevento centers. Regional hands embody local scribal traditions.
 
+Students should also note Visigothic punctuation systems regional. Scribal punctuation fingerprints local scriptoria.
+
 ## Key ideas
 - Uncial majuscule Caroline minuscule scripts hands letter forms features dating.
 - Beneventan Visigothic regional hands scriptoria localizations Carolingian reforms.

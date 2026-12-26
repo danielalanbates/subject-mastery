@@ -1,0 +1,30 @@
+# Phonetic Perception and Categorical Boundaries
+
+Phonetic perception categorical boundaries listeners classify continuous acoustic cues sounds categories boundaries shifts. Students should define phonetic perception speech sound identification discrimination cues prototypes exemplars. Graduate perception research should master categorical perception Liberman initial phoneme boundaries untrained infants adults. Boundaries lessons should connect identification functions labeling curves discrimination peaks near boundaries. Perception should be analyzed through cue weighting trading relations acoustic dimensions voice onset time VOT formants.
+
+Categorical perception Liberman Halle Cooper phoneme identification sharp boundaries discrimination best acoustic differences straddling categories. Students should trace identification experiments synthetic continua ba da category steps percentages labels. Students should measure discrimination ABX same different pairs peaks boundary regions poorer within categories. Graduate psycholinguists should master identification discrimination curves boundary peaks. Perception lessons should close curves before cues paragraphs treat VOT following voice following onset following time following formant following transitions following following contexts following themes following module following sequence following laboratory following phonology following.
+
+Acoustic cues voice onset time VOT prevoicing lag aspiration stop consonants voicing categories. Students should cue weight listeners languages dialects cue reliability validity distributions contexts. Students should analyze formant frequencies transitions places vowels consonants spectral shapes fricative noise. Graduate speech perception scientists should master cue classes weightings trading relations. Boundaries lessons students should close cues before prototypes paragraphs treat prototype following exemplars following distributions following normalization following following contexts following themes following module following sequence following.
+
+Theories perception prototype models central best examples category structures. Students should apply exemplar models stored instances memories tokens speakers contexts voice specific. Students should examine distributional learning infants categories statistical patterns acoustic spaces. Graduate theorists should master prototype exemplar distributional models. Perception lessons students should close theories before acoustic paragraphs treat analysis following segmental following suprasegmental following features following next lesson themes following sequence following laboratory following phonology following.
+
+Listener normalization talker voice rate context shifts boundaries cues recalibration adaptation. Students should measure lexical effects Ganong phoneme restoration continuity illusions top down. Students should assess developmental categorical perception infants discrimination declines nonnative contrasts. Graduate perception researchers should master normalization lexical developmental changes. Phonetic perception thus cues categories boundaries prototypes exemplars listeners classify speech sounds students test.
+
+Students should also design continua carefully when testing boundaries. Step size, endpoint naturalness, and randomization determine curve sharpness. Poorly spaced steps can create artificial categories or hide real ones. Pilots with naive listeners reveal whether endpoints sound plausible.
+
+Researchers should also separate identification from discrimination tasks. Identification shows labeling decisions, while discrimination shows sensitivity to differences. Using both tasks prevents students from equating a label shift with lost sensitivity. That distinction is central to categorical perception debates.
+
+For practice, students should construct synthetic continua ba da identification percentages discrimination ABX pairs peaks boundary regions. They should measure VOT prevoicing lag aspiration formants transitions fricative spectral cue weightings languages. They should then model prototypes exemplars distributional learning category structures acoustic spaces infants. Discussion should address normalization talker rate context recalibration Ganong lexical restoration illusions. That exercise teaches phonetic perception categorical boundaries analysis hands-on.
+
+Students should also study cue trading through multiple cues compensatory relations boundaries shifts. Students should evaluate listener dialects languages experiences reliability cue validities. Developmental perception infants adults nonnative discrimination declines categories. Graduate perception scientists should use identification discrimination frameworks. Perception lessons students should practice continuum designs cue measurements.
+
+Students should also examine acoustic analysis segmental suprasegmental features next lesson following themes following sequence following laboratory phonology following. Students should assess naturalness endpoints step sizes randomization tasks. Prototypes exemplars distributions memories categories. Graduate psycholinguists should master perception theories experiments. Boundaries thus speech categories listeners perceive students map.
+
+Students should also counterbalance talker voices across trials. Voice changes can shift boundaries independently of cue manipulations. Balanced designs separate cue effects from familiarity with particular speakers.
+
+## Key ideas
+- Identification discrimination curves categorical perception boundaries peaks synthetic continua ABX pairs phoneme labeling.
+- VOT formant transitions fricative spectral cues weightings reliability trading relations languages dialects perception.
+- Prototype central exemplars stored instances distributional learning infants acoustic category structures models.
+- Talker normalization voice rate context recalibration Ganong lexical effects restoration illusions perception.
+- Developmental infants adults nonnative contrasts discrimination declines continuum designs endpoint naturalness tasks.

@@ -20,6 +20,11 @@ Archaic Latin literary fragments Plautus Terence early dramatists colloquial arc
 Italic languages comparative contexts Oscan Umbrian inscriptions students glimpse Indo European masters module later. Latin Italic branches shared innovations divergences epigraphic corpora. Students should appreciate Latin not isolated ancient Italy languages ecosystem. Archaic inscriptions advanced level is Italic comparative philology beginnings. Languages neighbor. Stones converse.
  Dating convergent evidence disciplines students enthusiasm single feature chronologies often mislead.
 
+Students handling squeezes rubbings photographs inscriptions field methods learn reading damaged stones techniques. Weathering breaks reuse spolia buildings stones displaced contexts provenances arguments uncertainty. Epigraphy fieldwork students join excavations surveys recordings drawings RTI imaging technologies letters surfaces reveal. Archaic Latin advanced level is field documentary science combining philology archaeology. Stones weather. Contexts date.
+
+Comparative alphabets scripts early Italy students trace Greek Etruscan Latin letter adaptations forms values shifts. Letter shapes directions scripts boustrophedon writings turnings lines archaic alphabets. Students should date scripts forms regional workshops. Inscriptions advanced level is graphic philology scripts histories. Alphabets migrate. Hands date stones.
+
+
 ## Key ideas
 - Archaic inscriptions Duenos Lapis Niger Twelve Tables Scipio elogia documentary Latin evidence supply.
 - Epigraphic conventions abbreviations brackets restorations provenances Corpus editions students expand date.

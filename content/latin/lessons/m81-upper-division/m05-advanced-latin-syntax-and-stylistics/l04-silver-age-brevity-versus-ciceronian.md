@@ -20,6 +20,11 @@ Epigram Martial brevity Silver extremes students read couplets pointed closures 
 Modern Latin prose styles Neo Latin humanist revivals Ciceronianism debates Erasmus Ciceronianus satire. Students should trace Cicero model cults Renaissance prose compositions standards. Brevity copiousness advanced level is reception style paradigms centuries. Humanists imitate Cicero. Erasmus mocks.
  Corpus metrics paired close readings prevent style labels floating free textual evidence.
 
+Silver Age poetic diction epic Lucan Statius students contrast prose brevity families. Poetic archaisms neologisms Graecisms syntax licenses epic styles Silver innovations. Students should map Silver Latin literatures prose poetry style systems. Brevity copiousness advanced level is Silver literary system wide. Epics compress violence. Epigrams point.
+
+Ciceronianism later Latin prose standards Renaissance Jesuit schools curricula centuries. Students should trace Cicero model education Latin composition traditions Europe. Brevity copiousness advanced level is reception canon style education. Schools imitate Cicero. Styles ossify revivals.
+
+
 ## Key ideas
 - Ciceronian copiousness periodic abundance amplifications synonyms exempla republican oratory fullness characterizes.
 - Silver brevity sententiae antitheses abrupt transitions epigrammatic closures imperial court styles mark.

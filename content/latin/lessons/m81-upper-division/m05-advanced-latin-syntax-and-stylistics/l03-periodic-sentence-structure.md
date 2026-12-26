@@ -20,6 +20,11 @@ Periods speeches openings Cicero exordia sentences propositions periodic preview
 Translating Latin periods English students strategies subordinate reorderings preserve emphases compromises. English SVO orders periods verb early positions Latin suspensions cannot replicate fully. Students should choose priorities information hierarchy suspense cadence clauses losses acknowledge translators notes. Periodic advanced level is translation syntax negotiation. English reorders. Latin suspends. Meanings compromise.
  Diagramming habits practiced weekly make long Ciceronian sentences tractable under examination pressure reliably.
 
+Clausula drills students practice Latin prose composition sentence endings rhythms. Cretic trochee combinations favored Cicero endings velox tardus cadences types. Students writing periods should scan endings tastes cultivate oratorical ears. Periodic advanced level is rhythmic prose craft composition. Endings cadence. Ears judge closings.
+
+Philosophical periods Cicero Tusculans De Finibus sentences arguments suspended definitions resolutions. Students should diagram philosophical periods doctrines hierarchies speakers schools changes. Periodic structure advanced level is argumentative prose architectures genres. Speeches persuade. Dialogues suspend doctrines.
+
+
 ## Key ideas
 - Periodic sentences protasis apodosis suspensions main verbs delayed clause circuits complete.
 - Subordinate temporal causal concessive cum clauses participial absolutes backgrounds periods frame.

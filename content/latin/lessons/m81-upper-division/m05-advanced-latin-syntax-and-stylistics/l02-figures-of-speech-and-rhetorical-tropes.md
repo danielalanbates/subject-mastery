@@ -20,6 +20,11 @@ Sound figures Latin poetry students hear performances alliterations assonances V
 Argumentative tropes political discourse students analyze metaphor frames public policy module connections. War on poverty tax relief family values frames metaphors synecdoches debates shape policies. Students should trace tropes contemporary texts Latin traditions conceptual continuities. Figures rhetorical tropes advanced level is conceptual political rhetoric analysis. Metaphors govern. Frames legislate minds.
  Taxonomy exercises gain value only when students argue effects passages audiences experience directly.
 
+Speech figures delivery gestures actio Roman rhetoric tropes performed voices bodies. Irony tones audiences hear actor deliveries contexts sarcasm signals vocal cues. Students should study figures performance dimensions texts silent pages also imply. Rhetorical tropes advanced level is embodied stylistics delivery traditions. Voices ironize. Gestures emphasize.
+
+Modern rhetoric metaphor theory Lakoff Johnson conceptual metaphor systems students survey philosophies language. Metaphor mappings source target domains unavoidable thought language systems. Students should connect ancient ancient taxonomies modern cognitive theories tropes. Figures advanced level is historical cognitive stylistics integrated. Ancients catalogue. Moderns cognize.
+
+
 ## Key ideas
 - Tropes metaphor metonymy synecdoche irony transfer meanings words senses contexts.
 - Schemes alliteration anaphora asyndeton chiasmus hyperbaton arrangements sounds syntax pattern.

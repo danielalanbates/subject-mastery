@@ -1,0 +1,26 @@
+# Archaeology and the Old Testament
+
+Archaeology Old Testament evidences inscriptions artifacts sites Tel Dan Stele House David Ketef Hinnom silver amulets Lachish letters. Biblical maximal minimal debates histories patriarchs exodus conquest monarchy evidences material cultures chronologies. Students must learn archaeology methods stratigraphy pottery typologies inscriptions scripts remains biblical histories corroborations silences. Archaeology Old Testament advanced level is material evidences biblical historicity debates methods. Shards speak. Silences argue sometimes.
+
+Inscriptional evidences students read primary artifacts. Tel Dan Stele Aramean king House David dynasty ninth century claims, Ketef Hinnom silver scrolls priestly blessings seventh century Jerusalem burials, Mesha Stele Moab king Omri conflicts. Students should date inscriptions scripts contexts historians interpretations. Archaeology advanced level is inscriptional corroborations dynasties blessings. Stones name David. Silvers bless priests.
+
+Patriarchs exodus narratives students evaluate material backgrounds customs accuracies debates Albright Wright minimalists. Patriarchal customs Jordan valley tents altars wells marriages parallels Hammurabi Nuzi archives disputed. Exodus conquest archaeological absences Jericho Ai cities destructions settlement patterns highlands. Students should weigh absence evidences arguments archaeological methods limits. Old Testament archaeological advanced level is origins narratives material tests. Altars lack cities. Absences dispute conquests.
+
+Monarchy United Division histories students assess Jerusalem structures Iron Age administrations bullae seals ostraca. City David fortifications Large Stone Structure debates Egyptian campaigns Sheshonq Karnak lists Rehoboam. Students should distinguish minimal maximal monarchy evidences scripts administrations. Archaeology advanced level is Iron Age Israel Judah material histories. Bullae seal officials. Ostraca write orders.
+
+For practice evaluate inscription dating method limits biblical narratives maximal minimal arguments cases. Archaeology and the Old Testament at advanced level is artifacts inscriptions stratigraphy historicity debates. Students distinguishing absence evidence historical claims argue archaeology responsibly. Stones inscribe kings. Potsherds date layers.
+
+Dead Sea Scrolls archaeology texts students connect Qumran caves jars settlements sectarian libraries biblical manuscripts. Scrolls Isaiah copper temple judgments community rules archaeological sites contexts. Students should correlate scrolls artifacts settlements sectarian identifications. Archaeology Old Testament advanced level is Qumran texts material contexts. Jars store scrolls. Ruins settlements sectaries.
+
+Iron Age houses households students survey domestic artifacts pillared houses collared jars cult stands figurines Judean pillars. Household archaeology Israel Judah religions lives texts contexts. Students should map material religions biblical narratives domestic cults. Archaeology advanced level is household religion material culture. Stands hold figurines. Houses reveal faiths.
+
+
+Bullae Jerusalem administrations students read seal impressions officials names titles Hezekiah king Judah gem seals. City David bullae archives burnt rooms Babylonian destruction layers. Students should date bullae scripts destruction contexts. Archaeology advanced level is Judahite administration sealings. Officials seal documents. Burns destroy archives.
+
+
+## Key ideas
+- Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.
+- Tel Dan Stele House David Ketef Hinnom blessings Mesha Moab inscriptional corroborations supply.
+- Patriarchs exodus conquest narratives material customs absences settlement patterns debates evaluate.
+- Maximal minimal historiographies archaeology biblical historicities origins monarchy arguments frame debates.
+- Iron Age bullae seals ostraca administrations Jerusalem structures Sheshonq lists monarchy evidences.

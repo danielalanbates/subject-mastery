@@ -16,7 +16,7 @@ Students should also study yield curve control as an unconventional framework ad
 
 
 Students should also analyze central bank balance sheet risks arising from large-scale asset holdings during seminar discussion. Duration losses during tightening campaigns can erase capital and complicate remittance policies. Negative equity concerns are operationally manageable for sovereign currency issuers but politically sensitive. Transparency about loss-bearing arrangements preserves independence credibility better than denial. Students should read balance sheet disclosures as policy documents in their own right.
- Policy documents in their own right should be read as balance sheet disclosures by students of monetary economics.
+ Policy documents in their own right should be read as balance sheet disclosures by students of monetary economics. accordingly indeed.
 
 ## Key ideas
 - The zero lower bound prevents sufficiently negative real rates during recessions, risking deflationary spirals when expectations adjust adversely.

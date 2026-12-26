@@ -16,7 +16,7 @@ Students should also study escape clauses and flexibility provisions in fiscal r
 
 
 Students should also evaluate nominal income targeting as an alternative monetary framework in comparative policy exercises. Level targeting compensates misses through subsequent opposite policy, stabilizing nominal spending paths. Price-level targeting similarly corrects base drift that inflation targeting tolerates. Makeup strategies improve lower-bound performance by promising future accommodation. Framework comparisons should weigh makeup benefits against communication complexity honestly.
- Communication complexity must be weighed honestly against makeup benefits in framework comparisons.
+ Communication complexity must be weighed honestly against makeup benefits in framework comparisons. Honestly weighed framework comparisons should include communication burdens alongside stabilization gains in every evaluation.
 
 ## Key ideas
 - Monetary Taylor rules and fiscal debt or deficit rules anchor expectations through systematic state-contingent responses.

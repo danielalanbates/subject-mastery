@@ -16,7 +16,7 @@ Students should also study financial friction extensions in which borrowing cons
 
 
 Students should also confront DSGE models with microeconomic evidence on price setting frequencies and wage rigidity during advanced reading. Survey and scanner data discipline nominal rigidity parameters more credibly than aggregate fit alone. Microfoundations mismatched to micro data undermine policy experiments built upon them. Calibrating stickiness from aggregate moments alone invites criticism from empirical colleagues. Joint macro-micro discipline improves both estimation credibility and policy relevance measurably.
- Joint macro-micro discipline improves both estimation credibility and policy relevance measurably in modern practice.
+ Joint macro-micro discipline improves both estimation credibility and policy relevance measurably in modern practice. Replication exercises by students should include prior sensitivity tables beside headline parameter estimates.
 
 ## Key ideas
 - Optimizing households, firms, and policy rules jointly determine equilibrium allocations, prices, and dynamics under random shocks.

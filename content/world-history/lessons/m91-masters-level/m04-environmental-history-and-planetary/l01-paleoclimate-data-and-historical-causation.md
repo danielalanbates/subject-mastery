@@ -17,7 +17,7 @@ Students should also study documentary climate indices encoding weather observat
 Students should also examine ENSO teleconnections linking Pacific sea surface anomalies to harvests continents distant during global climate history study. El Niño occurrences correlate monsoon failures and droughts across Asian and American records synchronously. Students should trace transmission through atmospheric circulation mechanisms physically specified. Teleconnection analysis globalizes climate causation beyond local weather determinism. Coupled ocean-atmosphere dynamics structured historical vulnerabilities interregionally.
 
 Students should also correlate volcanic winter cooling with famine mortality records during crisis demography exercises. Mortality peaks following eruptions estimate short-term forcing impacts on subsistence systems. Students should control epidemic coincidences confounding climate mortality attributions carefully. Eruption response studies quantify vulnerability differentials across relief institutions compared. Natural experiments in climate history require epidemiological discipline as well as climatology.
- Climatology as well as epidemiological discipline is required for natural experiments in climate history. indeed.
+ Climatology as well as epidemiological discipline is required for natural experiments in climate history. indeed. indeed in practice.
 
 ## Key ideas
 - Ice, tree, sediment, and documentary proxies reconstruct past climates with resolution matched to historical questions.

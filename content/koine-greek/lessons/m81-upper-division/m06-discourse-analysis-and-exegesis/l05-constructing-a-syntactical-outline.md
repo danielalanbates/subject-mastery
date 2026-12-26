@@ -28,7 +28,7 @@ Narrative outlines Synoptic pericopes students boundaries participants settings 
 Exegetical outlines sermons students construct preaching structures texts units headings applications. Sermon outlines participants topics foci boundaries homiletic presentations prepare. Students should outline pericopes preaching audiences applications movements. Syntactical outline advanced level is homiletic structural preparation. Headings preach. Units apply.
 
 Outline examinations students present Romans John passages boards diagrams headings arguments. Examiners test clause hierarchies discourse units headings evidence. Students should practice timed outlines unseen passages. Constructing outline advanced level is examination structural fluency. Timed diagrams. Headings defend.
-
+ Timed practice unseen passages converts outlining methods examination fluency reliably.
 
 ## Key ideas
 - Syntactical outlines clauses hierarchies indentations brackets diagrams texts arguments structures map.

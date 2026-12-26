@@ -28,6 +28,8 @@ Students should also study the stele's verb inventory for building, capturing, a
 
 Students should also examine how the stone's modern reconstruction was assembled from fragments. Joining pieces requires matching breaks, letter strokes, and syntax together.
 
+Students should also list every place the stele claims Mesha built or rebuilt. Building claims map the kingdom's recovered territory after rebellion.
+
 ## Key ideas
 - Mesha stele Moabite Dibon ninth century Chemosh deliverance rebellion building inscription.
 - Squeeze photographs copies transmission preservation damaged stone readings lost evidence.

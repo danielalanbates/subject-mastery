@@ -28,6 +28,8 @@ Students should also practice reading faded ink by tracing letter remnants again
 
 Students should also plot the Samaria source villages on a map of the northern kingdom. Delivery distances reveal estate structure and road networks behind the dockets.
 
+Students should also read one Lachish letter entirely in Hebrew aloud. Epistolary cadence becomes clear only in continuous performance.
+
 ## Key ideas
 - Samaria ostraca wine oil delivery dockets year formulas palace storerooms administration.
 - Lachish letters gate room siege reports signal fires Azekah Babylonian destruction crisis.

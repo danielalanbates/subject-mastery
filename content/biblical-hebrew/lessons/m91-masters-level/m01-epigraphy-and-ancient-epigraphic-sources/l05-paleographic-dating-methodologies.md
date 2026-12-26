@@ -30,6 +30,8 @@ Students should also test their trait matrix against a deliberately misdated spe
 
 Students should also record uncertainty ranges in writing for every assigned inscription. A narrow range earns trust only when the trait evidence is unusually dense.
 
+Students should also compare a carved inscription with a cursive docket from the same reign. Hand type differences prevent false dating from single letter shapes.
+
 ## Key ideas
 - Paleographic dating letterform seriation anchors trait clusters Hebrew script development.
 - Diagnostic letters aleph he mem taw inventories securely dated inscription calibration sequence.

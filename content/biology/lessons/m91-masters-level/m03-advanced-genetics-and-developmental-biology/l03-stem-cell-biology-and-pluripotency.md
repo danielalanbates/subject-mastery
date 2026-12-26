@@ -20,7 +20,7 @@ Students should also evaluate pluripotency quality through genomic imprinting an
 
 
 Students should also design differentiation protocols minimizing batch variability through defined media during bioprocess exercises. Undefined serum components undermine reproducibility across laboratories substantially. Chemically defined formulations improve protocol transferability and regulatory readiness. Students should benchmark differentiation efficiency against primary tissue references. Defined conditions enable mechanistic signaling dissection cleanly.
- indeed.
+ indeed. indeed there.
 
 ## Key ideas
 - Pluripotency sustains self-renewal through Oct4, Sox2, and Nanog circuitry across naive and primed developmental states.

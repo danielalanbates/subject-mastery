@@ -32,7 +32,7 @@ Curators should also test sightlines with full scale mockups. Spatial surprises 
 
 Students should also document wall colors and lighting. Display conditions are historical evidence too always.
 
-Students should also compare catalogues with installations directly. Books and rooms argue differently revealingly.
+Students should also compare catalogues with installations directly. Books and rooms argue differently very revealingly.
 
 ## Key ideas
 - Barr MoMA diagrams chronologies salon hangings white cube neutrality contexts displays.

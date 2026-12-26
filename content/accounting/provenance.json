@@ -1672,7 +1672,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 711
+      "words": 711,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l02-off-balance-sheet-financing": {
       "date": "2026-12-25",
@@ -1683,7 +1690,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 739
+      "words": 739,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l03-credit-risk-assessment-models": {
       "date": "2026-12-25",
@@ -1694,7 +1708,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 738
+      "words": 738,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l04-sustainable-growth-rate-analytics": {
       "date": "2026-12-25",
@@ -1705,7 +1726,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 728
+      "words": 728,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m01-advanced-financial-statement-analysis/l05-multi-year-restatements-and-adjustments": {
       "date": "2026-12-25",
@@ -1716,7 +1744,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 713
+      "words": 713,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m02-strategic-cost-management/l01-strategic-costing-and-value-chains": {
       "date": "2026-12-25",
@@ -1727,7 +1762,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 707
+      "words": 707,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m02-strategic-cost-management/l02-target-costing-and-life-cycle": {
       "date": "2026-12-25",
@@ -1738,7 +1780,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 713
+      "words": 713,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m02-strategic-cost-management/l03-customer-profitability-analysis": {
       "date": "2026-12-25",
@@ -1749,7 +1798,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 684
+      "words": 684,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m02-strategic-cost-management/l04-capacity-cost-management": {
       "date": "2026-12-25",
@@ -1760,7 +1816,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 671
+      "words": 671,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m02-strategic-cost-management/l05-environmental-and-sustainability-costing": {
       "date": "2026-12-25",
@@ -1771,7 +1834,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 695
+      "words": 695,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m03-empirical-capital-markets-research/l01-market-efficiency-and-accounting-data": {
       "date": "2026-12-25",
@@ -1782,7 +1852,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 687
+      "words": 687,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m03-empirical-capital-markets-research/l02-event-studies-in-accounting": {
       "date": "2026-12-25",
@@ -1793,7 +1870,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 702
+      "words": 702,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m03-empirical-capital-markets-research/l03-earnings-response-coefficients": {
       "date": "2026-12-25",
@@ -1804,7 +1888,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 668
+      "words": 668,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m03-empirical-capital-markets-research/l04-value-relevance-of-financial-disclosures": {
       "date": "2026-12-25",
@@ -1815,7 +1906,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 679
+      "words": 679,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m03-empirical-capital-markets-research/l05-behavioral-finance-and-mispricing": {
       "date": "2026-12-25",
@@ -1826,7 +1924,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 682
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m04-advanced-corporate-taxation/l01-corporate-reorganizations-and-mergers": {
       "date": "2026-12-25",
@@ -1837,7 +1942,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 704
+      "words": 704,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m04-advanced-corporate-taxation/l02-multi-state-tax-apportionment": {
       "date": "2026-12-25",
@@ -1848,7 +1960,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 707
+      "words": 707,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m04-advanced-corporate-taxation/l03-international-taxation-and-transfer-pricing": {
       "date": "2026-12-25",
@@ -1859,7 +1978,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 725
+      "words": 725,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m04-advanced-corporate-taxation/l04-controlled-foreign-corporations": {
       "date": "2026-12-25",
@@ -1870,7 +1996,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 769
+      "words": 769,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m04-advanced-corporate-taxation/l05-tax-shelters-and-judicial-doctrines": {
       "date": "2026-12-25",
@@ -1881,7 +2014,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 729
+      "words": 729,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l01-benfords-law-in-fraud-detection": {
       "date": "2026-12-25",
@@ -1892,7 +2032,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 690
+      "words": 690,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l02-machine-learning-for-fraud-prediction": {
       "date": "2026-12-25",
@@ -1903,7 +2050,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 679
+      "words": 679,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l03-textual-analysis-of-disclosures": {
       "date": "2026-12-25",
@@ -1914,7 +2068,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 672
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l04-digital-ledger-forensics": {
       "date": "2026-12-25",
@@ -1925,7 +2086,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 683
+      "words": 683,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m05-data-analytics-and-forensic-accounting/l05-continuous-auditing-and-monitoring": {
       "date": "2026-12-25",
@@ -1936,7 +2104,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 682
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l01-virtue-ethics-and-professional-judgment": {
       "date": "2026-12-25",
@@ -1947,7 +2122,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 667
+      "words": 667,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l02-whistleblower-protection-and-culture": {
       "date": "2026-12-25",
@@ -1958,7 +2140,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 669
+      "words": 669,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l03-esg-reporting-and-assurance-standards": {
       "date": "2026-12-25",
@@ -1969,7 +2158,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 690
+      "words": 690,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l04-cryptocurrency-and-digital-assets": {
       "date": "2026-12-25",
@@ -1980,7 +2176,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 698
+      "words": 698,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     },
     "accounting/m91-masters-level/m06-ethics-and-contemporary-issues/l05-future-of-the-profession": {
       "date": "2026-12-25",
@@ -1991,7 +2194,14 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 682
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

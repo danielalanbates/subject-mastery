@@ -12,7 +12,7 @@ MRI magnetorotational instabilities disks accretion angular momentum transports 
 
 For practice, students should derive ideal MHD system equations continuity momentum induction energy magnetic fields Lorentz forces pressures magnetic tensions electric fields formulations Ohm's law conductivity infinite plasmas equations MHD ideal derivations systems equations induction momentum continuity energy fields magnetic tensions pressures magnetic Lorentz forces law Ohm fields electric plasmas conductivities infinities.
 
-They should prove flux freezing theorems field lines frozen fluids perfect conductivity plasmas induction equations Alfvén theorem lines field frozen movements fluids flux conservations surfaces material theorems freezing flux Alfvén law Alfven? Alfven theorem frozen lines field fluids perfect plasmas conductivity equations induction conservations flux surfaces material movements fluids frozen lines field.
+They should prove flux freezing theorems field lines frozen fluids perfect conductivity plasmas induction equations Alfvén theorem lines field frozen movements fluids flux conservations surfaces material theorems freezing flux Alfvén law Alfven theorem frozen lines field fluids perfect plasmas conductivity equations induction conservations flux surfaces material movements fluids frozen lines field.
 
 Discussion should address wave modes ideal MHD linearized perturbations dispersions relations frequencies solutions modes Alfvén magnetosonic fast slow compressions modes polarizations velocities waves modes wave MHD ideal dispersions relations frequencies wavenumbers directions fields magnetic modes frequencies solutions dispersions relations modes polarizations perturbations linearized systems MHD ideal waves compressions.
 

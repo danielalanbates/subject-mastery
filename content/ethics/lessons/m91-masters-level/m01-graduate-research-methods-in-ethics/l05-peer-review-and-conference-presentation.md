@@ -32,6 +32,8 @@ Presenters should also collect audience questions in writing. Written questions 
 
 Students should also decline review invitations they cannot complete well. Reliability matters more than visible service counts.
 
+Students should also share talks as handouts afterward. Slides plus notes extend conference reach considerably.
+
 ## Key ideas
 - Blind double blind peer review referees editors standards revise resubmit decisions processes.
 - Point by point reviewer responses collegial rebuttals revisions manuscripts strengthenings.

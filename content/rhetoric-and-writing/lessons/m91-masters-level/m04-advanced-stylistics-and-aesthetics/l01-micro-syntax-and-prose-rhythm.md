@@ -36,6 +36,8 @@ Students should also diagram clause embeddings tree wise. Hierarchies become vis
 
 Students should also smooth cadences aloud rehearsal wise. Spoken tuning reveals awkward suspensions. Voice edits syntax effectively.
 
+Students should also vary sentence openings rhythmic wise. Monotony openings weaken prose momentum.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

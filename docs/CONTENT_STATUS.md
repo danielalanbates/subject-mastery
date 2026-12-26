@@ -62,7 +62,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Subject | Level | Lessons written | Status |
 |---|---|---|---|
 | Economics | Upper Division | 30/30 | available |
-| Economics | Master's Level | 0/30 | planned |
+| Economics | Master's Level | 30/30 | planned |
 | Biology | Upper Division | 30/30 | available |
 | Biology | Master's Level | 0/30 | planned |
 | World History | Upper Division | 30/30 | available |
@@ -149,7 +149,7 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Engineering Basics | Master's Level | 0/30 | planned |
 | Electronics | Upper Division | 30/30 | planned |
 | Electronics | Master's Level | 0/30 | planned |
-| **All** | | 1320/2640 | |
+| **All** | | 1350/2640 | |
 
 Per module:
 

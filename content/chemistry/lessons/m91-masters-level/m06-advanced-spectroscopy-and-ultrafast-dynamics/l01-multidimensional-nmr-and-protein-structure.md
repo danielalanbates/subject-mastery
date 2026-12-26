@@ -16,8 +16,8 @@ Students should also study methyl-TROSY methods extending NMR to large complexes
 
 Students should also examine in-cell NMR observing proteins inside living cells crowding effects during cellular biophysics study. Cytosolic viscosity and nonspecific interactions shift spectra relative to dilute solutions measurably. Delivery of labeled proteins into cells enables native environment characterization directly. Students should interpret in-cell shifts against purified baselines cautiously. Crowding corrections govern extrapolation from test tubes to cytoplasms.
 
-Students should also apply NMR to protein-ligand kinetics through exchange regimes distinguishing fast and slow binding during screening exercises. Line shape analysis extracts dissociation rates beyond equilibrium affinities alone. Students should combine titration shifts with relaxation measurements for kinetic completeness. Exchange regime assignment governs appropriate NMR screening methodologies specifically. Slow-exchange complexes permit direct bound-state observation spectroscopically distinctively.
- Spectroscopically distinct bound states are observed directly in slow-exchange binding regimes. indeed. indeed in practice. indeed there. indeed too. indeed. indeed there.
+Students should also apply NMR to protein-ligand kinetics through exchange regimes distinguishing fast and slow binding during screening exercises. Line shape analysis extracts dissociation rates beyond equilibrium affinities alone. Students should combine titration shifts with relaxation measurements for kinetic completeness. Exchange regime assignment governs appropriate NMR screening methodologies specifically. Slow-exchange complexes permit direct bound-state observation spectroscopically distinctively. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Multidimensional heteronuclear experiments resolve assignments through scalar coupling networks across proton, nitrogen, and carbon dimensions.

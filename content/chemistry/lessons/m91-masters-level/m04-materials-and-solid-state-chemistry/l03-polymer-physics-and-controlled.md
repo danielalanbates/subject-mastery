@@ -19,8 +19,8 @@ Students should also examine polymer solution physics through coil-globule trans
 Students should also characterize polymer dynamics through dielectric spectroscopy mapping segmental relaxations during exercises. Relaxation maps reveal secondary processes beneath glass transitions hidden calorimetrically. Students should fit Kohlrausch stretching functions quantifying heterogeneity distributions. Broadening from dynamic heterogeneity connects molecular to macroscopic relaxation breadth. Dielectric methods complement mechanical spectroscopy sensitivity windows.
 
 
-Students should also design bottlebrush polymers with densely grafted side chains during advanced architecture study. Steric crowding stretches backbones creating wormlike conformations distinctively. Bottlebrush elastomers achieve ultrasoft moduli through entanglement dilution mechanisms. Students should predict backbone persistence lengths from grafting densities theoretically. Architectural extremes reveal scaling principles linear chains obscure.
- indeed. indeed in polymers. indeed there. indeed too. indeed in practice. indeed there.
+Students should also design bottlebrush polymers with densely grafted side chains during advanced architecture study. Steric crowding stretches backbones creating wormlike conformations distinctively. Bottlebrush elastomers achieve ultrasoft moduli through entanglement dilution mechanisms. Students should predict backbone persistence lengths from grafting densities theoretically. Architectural extremes reveal scaling principles linear chains obscure. Students should keep this checklist beside them when drafting seminar papers throughout the module. Peer reviewers should check each claim against the checklist before seminar discussion begins.
+
 
 ## Key ideas
 - Chain statistics, entanglement, glass transitions, and crystallization connect molecular architecture to material properties.

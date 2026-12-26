@@ -40,6 +40,8 @@ Students should also grade constants counting in peer reductions. Graded countin
 
 Students should also archive graded reductions with dated revisions. Versioned grades show improving counting honesty.
 
+Students should also share graded reductions in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Constitutive equations stress deformation history relations material symmetry invariance requirements constants reduction independence.
 - Elasticity tensor major minor symmetries stiffness components reducing isotropic cubic transversely isotropic classes counting.

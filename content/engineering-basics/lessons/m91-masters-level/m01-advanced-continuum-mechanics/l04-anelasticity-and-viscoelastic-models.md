@@ -40,6 +40,8 @@ Students should also grade fitting honesty in peer briefings. Graded honesty pre
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving fitting honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Anelasticity viscoelastic delayed recoverable deformation elastic viscous extremes between creep relaxation hysteresis models capture.
 - Maxwell Kelvin Voigt spring dashpot elements relaxation creep responses step functions deriving characteristic behavior elements.

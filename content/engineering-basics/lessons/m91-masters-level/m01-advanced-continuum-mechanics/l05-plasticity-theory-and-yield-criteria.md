@@ -40,6 +40,8 @@ Students should also grade criterion fit in peer briefings. Graded fit prevents 
 
 Students should also archive graded briefings with dated revisions. Versioned grades show improving criterion honesty.
 
+Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Plasticity theory permanent deformation yield stress exceeded elastic plastic response demarcation criteria yield surface geometry.
 - Tresca maximum shear hexagonal principal stress space loci plane stress plotting geometry revealing visual.

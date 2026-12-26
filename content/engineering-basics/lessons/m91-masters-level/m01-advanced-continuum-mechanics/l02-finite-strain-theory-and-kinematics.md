@@ -40,6 +40,8 @@ Students should also grade measure selection in peer derivations. Graded selecti
 
 Students should also archive graded derivations with dated revisions. Versioned grades show improving measure honesty.
 
+Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
+
 ## Key ideas
 - Finite strain kinematics deformation gradient reference current configurations mapping large deformations exact description.
 - Polar decomposition rotation stretch left right tensors factorization unique physical interpretation sample motions.

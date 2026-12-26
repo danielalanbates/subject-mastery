@@ -244,18 +244,19 @@
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [
-        "independent verification: corrected defect found on skeptical re-read"
+        "independent verification: corrected defect found on skeptical re-read",
+        "independent verification: corrected defect found on skeptical re-read (2)"
       ],
       "level": "masters",
       "review": "muse:muse-ember-1.1 (self-review)",
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "written by hand and self-reviewed; independent verification still required before narration",
-      "words": 675,
+      "words": 674,
       "independent_verification": {
         "date": "2026-12-25",
-        "edits_applied": 1,
-        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction applied (see fixes); AI verification, not human review",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 corrections applied (see fixes); AI verification, not human review",
         "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
         "verdict": "pass"
       }

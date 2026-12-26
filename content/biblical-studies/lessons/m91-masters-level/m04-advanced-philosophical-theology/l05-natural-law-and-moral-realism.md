@@ -17,7 +17,7 @@ Students should also study natural law in Islamic jurisprudence through maqasid 
 Students should also examine new natural lawyers' public reason engagements through Habermas translation provisos debates during secular ethics study. Religious citizens' reasons translation requirements in liberal democracies remain contested normatively. Students should evaluate natural law arguments' public accessibility claims Habermasian standards against. Theology-politics interfaces in pluralist societies test natural law civic viability. Democratic theory enriches natural law applications beyond intra-ecclesial contexts valuably.
 
 Students should also study natural law through canon law traditions integrating moral theology juridical systems medievally during legal history study. Gratian Decretum's natural law tracts shaped Western jurisprudence foundations durably. Students should trace canonico-moral integrations secular legal borrowings inherited. Legal history reveals natural law's institutional embodiments beyond treatises abstractly. Canon law archives expand moral theology evidence bases valuably.
- Valuably evidence bases for moral theology are expanded by canon law archives institutionally.
+ Valuably evidence bases for moral theology are expanded by canon law archives institutionally. indeed.
 
 ## Key ideas
 - Thomistic eternal law participation grounds natural morality in rational inclinations toward basic goods teleologically.

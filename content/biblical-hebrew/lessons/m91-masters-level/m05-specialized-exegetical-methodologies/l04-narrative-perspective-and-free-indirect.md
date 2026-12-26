@@ -40,6 +40,8 @@ Students should also analyze perspective in Deuteronomy sermons. Moses as narrat
 
 Students should also trace sympathy shifts across a whole novelistic narrative. Long arcs of focalization govern reader allegiance.
 
+Students should also log focalizer shifts chapter by chapter. Shift logs expose narrative design across long stories.
+
 ## Key ideas
 - Narrative perspective narrator voice focalization information withholding sympathy judgment governance.
 - Omniscience patterns interiors futures motives Genesis intrusions narrator privilege authority.

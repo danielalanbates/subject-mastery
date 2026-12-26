@@ -40,6 +40,8 @@ Students should also map election vocabulary fields in Deuteronomy. Choose langu
 
 Students should also study remnant terminology across judgment fields. Survivor words carry hope semantics amid doom oracles.
 
+Students should also log field membership disputes in dictionary reviews. Logged disputes teach lexicographic humility productively.
+
 ## Key ideas
 - Theological lexicography semantic fields covenant righteousness glory spirit neighbors oppositions analysis.
 - Field maps covenant oath treaty witness loyalty clusters conceptual neighborhoods drawing membership.

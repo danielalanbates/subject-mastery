@@ -40,6 +40,8 @@ Students should also study beast imagery against imperial propaganda. Counter im
 
 Students should also catalogue throne scene formulas in visions. Heavenly court settings authorize revelations claimed.
 
+Students should also log vision symbols with dated attestations. Dated symbol logs prevent anachronistic decoding.
+
 ## Key ideas
 - Apocalyptic bilingual Daniel Hebrew Aramaic code switching genre signals language maps.
 - Late grammar Aramaisms Persian Greek loanwords lexical strata dating evidence cataloguing.

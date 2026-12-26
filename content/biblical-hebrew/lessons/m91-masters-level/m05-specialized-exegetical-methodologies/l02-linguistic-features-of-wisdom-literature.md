@@ -40,6 +40,8 @@ Students should also study watchword repetitions in Proverbs collections. Repeat
 
 Students should also examine personified Wisdom speeches syntactically. Lady Wisdom claims speaking authority poetically.
 
+Students should also log wisdom couplets by relation type. Relation logs reveal argument habits across collections.
+
 ## Key ideas
 - Wisdom grammar nominal clauses proverbial couplets balanced cola claim ground relations.
 - Better-than tov min comparative ranking values argument move sages characteristic logic.

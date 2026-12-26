@@ -40,6 +40,8 @@ Students should also compare legal syntax with oath syntax in treaties. Covenant
 
 Students should also parse slave release provisions for temporal clauses. Release calendars encode manumission theology grammatically.
 
+Students should also keep a legal syntax clause log by statute. Logged clauses accelerate comparative law research later.
+
 ## Key ideas
 - Legal casuistic syntax ki protasis apodosis rulings conditional case architecture biblical law.
 - Weqatal apodosis versus wayyiqtol narrative function verb form distinction careful parsing.

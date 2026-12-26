@@ -38,6 +38,8 @@ Students should also log eternity models encountered in reading. Logged models b
 
 Students should also present logged models in seminar rotation. Spoken comparison sharpens model scoring quickly.
 
+Students should also archive presented comparisons with dated revisions. Versioned comparisons show evolving judgment over the term.
+
 ## Key ideas
 - Eternity timeless everlasting models Boethius whole simultaneous possession unending life definition.
 - Augustine created time priority without earlier paradox preposition careful creation temporal language.

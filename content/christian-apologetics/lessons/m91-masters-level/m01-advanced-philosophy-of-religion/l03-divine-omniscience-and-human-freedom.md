@@ -38,6 +38,8 @@ Students should also log foreknowledge models encountered in reading. Logged mod
 
 Students should also present logged models in seminar rotation. Spoken comparison sharpens model scoring quickly.
 
+Students should also archive presented comparisons with dated revisions. Versioned comparisons show evolving judgment over the term.
+
 ## Key ideas
 - Foreknowledge problem modal precision consequence consequent necessity distinction formulation demands.
 - Boethian timeless eternity spectator model solution relocation critique timeless gaze present times.

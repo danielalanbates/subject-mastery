@@ -38,6 +38,8 @@ Students should also log paradox formulations encountered in reading. Logged par
 
 Students should also present logged paradoxes in seminar rotation. Spoken tournament sharpens resolution scoring quickly.
 
+Students should also archive presented paradoxes with dated revisions. Versioned tournaments show evolving judgment over the term.
+
 ## Key ideas
 - Omnipotence paradox stone too heavy lift formalization horns coherent tasks definition power.
 - Aquinas impossible objects contradictions non-things power over nothing limitation no argument.

@@ -44,6 +44,8 @@ Students should also share graded briefings in seminar rotation. Spoken review a
 
 Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
 
+Students should also review filed grades before final presentations. Reviewed grades focus revision effort efficiently.
+
 ## Key ideas
 - Pluralism Hick ineffable Real personal nonpersonal images absolutely proposals fairly summarized before evaluation.
 - Exclusivism John Acts particularity claims incarnate crucified risen doctrinal grounding defenses assessment.

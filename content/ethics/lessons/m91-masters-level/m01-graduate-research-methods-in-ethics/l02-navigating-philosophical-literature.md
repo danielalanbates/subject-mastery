@@ -28,6 +28,8 @@ Writers should also distinguish primary sources from commentary. Classic texts d
 
 Students should also revisit foundational texts after secondary debates. Primaries read later carry new questions. Two pass reading deepens understanding considerably.
 
+Students should also annotate margins with dialectical roles. Tagging claims as objections or replies speeds synthesis.
+
 ## Key ideas
 - PhilPapers SEP handbooks databases catalogs archives fields searching bibliographies navigation.
 - Backward forward citation tracking snowballing authors arguments chains objection replies.

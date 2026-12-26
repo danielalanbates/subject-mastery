@@ -28,6 +28,8 @@ Teams should also schedule integration meetings early and often. Surprises disco
 
 Students should also publish glossaries for interdisciplinary readers. Defined terms prevent cross field misunderstandings. Shared vocabularies are collaborative infrastructure.
 
+Students should also budget translation time in project plans. Cross field learning is real work, not overhead. Timelines should include joint training.
+
 ## Key ideas
 - Disciplinary teams questions methods coauthorship credit translations vocabularies standards collaborations.
 - Empirical ethics experiments surveys interviews ethnographies intuitions judgments behaviors measurements.

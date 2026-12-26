@@ -1,1697 +1,2027 @@
 {
- "lessons": {
-  "public-health/m01-foundations-of-public-health/l01-defining-the-population-health-perspective": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 25,
-   "words": 856
-  },
-  "public-health/m01-foundations-of-public-health/l02-three-levels-of-prevention": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 99,
-   "words": 726
-  },
-  "public-health/m01-foundations-of-public-health/l03-sanitation-and-the-great-stink": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 211,
-   "words": 761
-  },
-  "public-health/m01-foundations-of-public-health/l04-evolution-of-modern-public-health": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 135,
-   "words": 899
-  },
-  "public-health/m01-foundations-of-public-health/l05-public-health-vs-clinical-medicine": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 64,
-   "words": 699
-  },
-  "public-health/m02-epidemiology-fundamentals/l01-counting-cases-with-incidence-and-prevalence": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 82,
-   "words": 846
-  },
-  "public-health/m02-epidemiology-fundamentals/l02-comparing-groups-with-rates-and-ratios": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 77,
-   "words": 828
-  },
-  "public-health/m02-epidemiology-fundamentals/l03-observational-designs-in-cohort-studies": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 112,
-   "words": 792
-  },
-  "public-health/m02-epidemiology-fundamentals/l04-retrospective-analysis-in-case-control": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 94,
-   "words": 900
-  },
-  "public-health/m02-epidemiology-fundamentals/l05-snapshots-of-health-in-cross-sectional": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 76,
-   "words": 861
-  },
-  "public-health/m03-measuring-population-health/l01-mortality-rates-and-standardized-measures": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 69,
-   "words": 843
-  },
-  "public-health/m03-measuring-population-health/l02-interpreting-life-expectancy-and-longevity": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 71,
-   "words": 857
-  },
-  "public-health/m03-measuring-population-health/l03-quantifying-burden-with-disability-adjusted": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 60,
-   "words": 948
-  },
-  "public-health/m03-measuring-population-health/l04-vital-statistics-and-census-data-sources": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 129,
-   "words": 843
-  },
-  "public-health/m03-measuring-population-health/l05-limitations-of-health-data-collection": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 68,
-   "words": 913
-  },
-  "public-health/m04-understanding-causality/l01-distinguishing-risk-factors-from-causes": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 188,
-   "words": 812
-  },
-  "public-health/m04-understanding-causality/l02-applying-the-bradford-hill-criteria": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 18,
-   "words": 873
-  },
-  "public-health/m04-understanding-causality/l03-identifying-bias-in-population-research": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 7,
-   "words": 833
-  },
-  "public-health/m04-understanding-causality/l04-managing-confounding-variables-in-analysis": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 6,
-   "words": 936
-  },
-  "public-health/m04-understanding-causality/l05-limits-of-single-study-evidence": {
-   "date": "2026-12-10",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 8,
-   "words": 838
-  },
-  "public-health/m05-infectious-disease-control/l01-mechanics-of-outbreak-investigation": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 53,
-   "words": 709
-  },
-  "public-health/m05-infectious-disease-control/l02-strategies-for-effective-contact-tracing": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.8-flash",
-   "seconds": 60,
-   "words": 855
-  },
-  "public-health/m05-infectious-disease-control/l03-achieving-herd-immunity-through-population": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.8-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 89,
-   "words": 1060
-  },
-  "public-health/m05-infectious-disease-control/l04-breaking-the-chain-of-infection": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 56,
-   "words": 775
-  },
-  "public-health/m05-infectious-disease-control/l05-surveillance-systems-for-pathogen-tracking": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 96,
-   "words": 823
-  },
-  "public-health/m06-immunization-and-vaccines/l01-biological-mechanisms-of-vaccine-protection": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 80,
-   "words": 904
-  },
-  "public-health/m06-immunization-and-vaccines/l02-rigorous-systems-for-vaccine-safety": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 511,
-   "words": 849
-  },
-  "public-health/m06-immunization-and-vaccines/l03-global-eradication-of-smallpox": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 6,
-    "date": "2026-12-15",
-    "proposed": 6,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 108,
-   "words": 789
-  },
-  "public-health/m06-immunization-and-vaccines/l04-public-trust-and-vaccine-communication": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 120,
-   "words": 910
-  },
-  "public-health/m06-immunization-and-vaccines/l05-emerging-technologies-in-vaccine-development": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 705,
-   "words": 781
-  },
-  "public-health/m07-chronic-disease-prevention/l01-population-strategies-for-tobacco-control": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 45,
-   "words": 775
-  },
-  "public-health/m07-chronic-disease-prevention/l02-promoting-healthy-diets-through-policy": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 71,
-   "words": 695
-  },
-  "public-health/m07-chronic-disease-prevention/l03-designing-environments-for-physical-activity": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 116,
-   "words": 799
-  },
-  "public-health/m07-chronic-disease-prevention/l04-regulating-alcohol-consumption-for-public": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 67,
-   "words": 912
-  },
-  "public-health/m07-chronic-disease-prevention/l05-shift-toward-noncommunicable-disease": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.5-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.1-flash-lite"
-   ],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.5-flash-lite",
-   "seconds": 86,
-   "words": 849
-  },
-  "public-health/m08-environmental-health/l01-ensuring-safe-water-and-sanitation-systems": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:qwen/qwen3.8-27b",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 272,
-   "words": 891
-  },
-  "public-health/m08-environmental-health/l02-managing-air-quality-and-respiratory-health": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.1-flash-lite",
-   "seconds": 938,
-   "words": 891
-  },
-  "public-health/m08-environmental-health/l03-impact-of-the-built-environment-on-health": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 76,
-   "words": 893
-  },
-  "public-health/m08-environmental-health/l04-toxic-exposures-and-lead-poisoning": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 74,
-   "words": 869
-  },
-  "public-health/m08-environmental-health/l05-occupational-health-and-workplace-safety": {
-   "date": "2026-12-11",
-   "draft": "gemini:gemini-3.1-flash-lite",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 61,
-   "words": 873
-  },
-  "public-health/m09-social-determinants-of-health/l01-link-between-income-and-wellness": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 40,
-   "words": 696
-  },
-  "public-health/m09-social-determinants-of-health/l02-educational-attainment-as-a-health-driver": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 52,
-   "words": 777
-  },
-  "public-health/m09-social-determinants-of-health/l03-housing-stability-and-neighborhood-effects": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 51,
-   "words": 774
-  },
-  "public-health/m09-social-determinants-of-health/l04-root-causes-of-health-inequities": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 148,
-   "words": 1077
-  },
-  "public-health/m09-social-determinants-of-health/l05-community-empowerment-and-health-advocacy": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 102,
-   "words": 696
-  },
-  "public-health/m10-health-systems-and-policy/l01-models-of-health-care-financing": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 57,
-   "words": 780
-  },
-  "public-health/m10-health-systems-and-policy/l02-principles-of-health-insurance-and-risk": {
-   "date": "2026-12-14",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 45,
-   "words": 757
-  },
-  "public-health/m10-health-systems-and-policy/l03-economic-tradeoffs-in-resource-allocation": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-2.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3.6-flash",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 158,
-   "words": 921
-  },
-  "public-health/m10-health-systems-and-policy/l04-legislative-frameworks-for-public-health": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.5-flash",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-3-flash-preview",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 74,
-   "words": 793
-  },
-  "public-health/m10-health-systems-and-policy/l05-comparing-global-health-care-delivery": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 31,
-   "words": 909
-  },
-  "public-health/m11-global-health-and-emergencies/l01-preparing-for-pandemics-and-large-scale": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 4,
-    "date": "2026-12-15",
-    "proposed": 4,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 31,
-   "words": 1079
-  },
-  "public-health/m11-global-health-and-emergencies/l02-international-cooperation-and-health": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 5,
-    "date": "2026-12-15",
-    "proposed": 6,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 59,
-   "words": 1078
-  },
-  "public-health/m11-global-health-and-emergencies/l03-humanitarian-response-in-crisis-zones": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 18,
-   "words": 1045
-  },
-  "public-health/m11-global-health-and-emergencies/l04-global-surveillance-of-emerging-pathogens": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 34,
-   "words": 959
-  },
-  "public-health/m11-global-health-and-emergencies/l05-ethics-of-resource-allocation-in-emergencies": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 50,
-   "words": 909
-  },
-  "public-health/m12-evaluating-public-health/l01-critiquing-public-health-research-claims": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 2,
-    "date": "2026-12-15",
-    "proposed": 2,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 25,
-   "words": 1066
-  },
-  "public-health/m12-evaluating-public-health/l02-balancing-civil-liberties-and-collective": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 1,
-    "date": "2026-12-15",
-    "proposed": 1,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 18,
-   "words": 1021
-  },
-  "public-health/m12-evaluating-public-health/l03-cost-benefit-analysis-of-health": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3-flash-preview"
-   ],
-   "review": "gemini:gemini-2.5-flash",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 820
-  },
-  "public-health/m12-evaluating-public-health/l04-communicating-uncertainty-to-the-public": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3-flash-preview",
-   "expert_review": {
-    "applied": 3,
-    "date": "2026-12-15",
-    "proposed": 3,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [
-    "gemini:gemini-3.6-flash"
-   ],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 140,
-   "words": 861
-  },
-  "public-health/m12-evaluating-public-health/l05-future-directions-in-evidence-based-policy": {
-   "date": "2026-12-15",
-   "draft": "gemini:gemini-3.6-flash",
-   "expert_review": {
-    "applied": 0,
-    "date": "2026-12-15",
-    "proposed": 0,
-    "reviewer": "claude sub-agent",
-    "verifier": "sample read by the orchestrator"
-   },
-   "fixes": [],
-   "review": "groq:openai/gpt-oss-120b",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-3.6-flash",
-   "seconds": 74,
-   "words": 758
-  },
-  "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l01-multivariable-regression-in-health-analysis": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 68,
-   "words": 1037
-  },
-  "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l02-survival-analysis-and-time-to-event-data": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 45,
-   "words": 764
-  },
-  "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l03-propensity-score-matching-techniques": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 40,
-   "words": 749
-  },
-  "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l04-meta-analysis-and-systematic-reviews": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 39,
-   "words": 748
-  },
-  "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l05-handling-missing-data-in-surveillance": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 47,
-   "words": 888
-  },
-  "public-health/m81-upper-division/m02-implementation-science-and-program/l01-designing-formative-program-evaluations": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 54,
-   "words": 778
-  },
-  "public-health/m81-upper-division/m02-implementation-science-and-program/l02-process-evaluation-of-public-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 52,
-   "words": 788
-  },
-  "public-health/m81-upper-division/m02-implementation-science-and-program/l03-impact-evaluation-and-counterfactuals": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 3,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 54,
-   "words": 911
-  },
-  "public-health/m81-upper-division/m02-implementation-science-and-program/l04-translating-research-into-clinical-practice": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 41,
-   "words": 886
-  },
-  "public-health/m81-upper-division/m02-implementation-science-and-program/l05-scaling-up-successful-public-health-programs": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 48,
-   "words": 754
-  },
-  "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l01-mechanisms-of-structural-racism-in-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 39,
-   "words": 793
-  },
-  "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l02-intersectionality-in-public-health-research": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 42,
-   "words": 687
-  },
-  "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l03-geographic-information-systems-in-equity": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 1,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 50,
-   "words": 866
-  },
-  "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l04-reparative-policies-and-health-equity": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 10,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 68,
-   "words": 683
-  },
-  "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l05-decolonizing-global-and-public-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 5,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 78,
-   "words": 737
-  },
-  "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l01-cost-effectiveness-vs-cost-utility-analysis": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash",
-    "gemini:gemini-3.5-flash-lite"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 58,
-   "words": 697
-  },
-  "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l02-budget-impact-analysis-in-policy-decisions": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [
-    "gemini:gemini-2.5-flash"
-   ],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 42,
-   "words": 746
-  },
-  "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l03-behavioral-economics-in-health-promotion": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 83,
-   "words": 922
-  },
-  "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l04-pharmaceutical-pricing-and-market-failures": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 68,
-   "words": 969
-  },
-  "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l05-health-system-efficiency-and-waste-reduction": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 75,
-   "words": 822
-  },
-  "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l01-police-powers-and-constitutional-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 13,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 57,
-   "words": 1072
-  },
-  "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l02-ethics-of-mandatory-public-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 37,
-   "words": 802
-  },
-  "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l03-informed-consent-in-community-research": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 6,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 88,
-   "words": 881
-  },
-  "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l04-data-privacy-and-public-health-surveillance": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 4,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 54,
-   "words": 871
-  },
-  "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l05-global-health-diplomacy-and-treaty": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 8,
-   "review_verdict": "revise",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 69,
-   "words": 834
-  },
-  "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l01-synthesizing-complex-multi-source-evidence": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 36,
-   "words": 816
-  },
-  "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l02-designing-comprehensive-community-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 49,
-   "words": 700
-  },
-  "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l03-risk-communication-during-public-health": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 2,
-   "review_verdict": "pass",
-   "revise": "gemini:gemini-2.5-flash",
-   "seconds": 59,
-   "words": 709
-  },
-  "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l04-managing-political-pressures-in-public": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 73,
-   "words": 779
-  },
-  "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l05-future-horizons-in-population-health-science": {
-   "date": "2026-12-18",
-   "draft": "gemini:gemini-2.5-flash",
-   "fixes": [],
-   "independent_verification": {
-    "date": "2026-12-25",
-    "edits_applied": 0,
-    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
-    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
-    "verdict": "pass"
-   },
-   "level": "advanced",
-   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-   "review_issues": 0,
-   "review_verdict": "pass",
-   "revise": "skipped (review passed)",
-   "seconds": 61,
-   "words": 693
+  "lessons": {
+    "public-health/m01-foundations-of-public-health/l01-defining-the-population-health-perspective": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 25,
+      "words": 856
+    },
+    "public-health/m01-foundations-of-public-health/l02-three-levels-of-prevention": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 99,
+      "words": 726
+    },
+    "public-health/m01-foundations-of-public-health/l03-sanitation-and-the-great-stink": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 211,
+      "words": 761
+    },
+    "public-health/m01-foundations-of-public-health/l04-evolution-of-modern-public-health": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 135,
+      "words": 899
+    },
+    "public-health/m01-foundations-of-public-health/l05-public-health-vs-clinical-medicine": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 64,
+      "words": 699
+    },
+    "public-health/m02-epidemiology-fundamentals/l01-counting-cases-with-incidence-and-prevalence": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 82,
+      "words": 846
+    },
+    "public-health/m02-epidemiology-fundamentals/l02-comparing-groups-with-rates-and-ratios": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 77,
+      "words": 828
+    },
+    "public-health/m02-epidemiology-fundamentals/l03-observational-designs-in-cohort-studies": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 112,
+      "words": 792
+    },
+    "public-health/m02-epidemiology-fundamentals/l04-retrospective-analysis-in-case-control": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 94,
+      "words": 900
+    },
+    "public-health/m02-epidemiology-fundamentals/l05-snapshots-of-health-in-cross-sectional": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 76,
+      "words": 861
+    },
+    "public-health/m03-measuring-population-health/l01-mortality-rates-and-standardized-measures": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 69,
+      "words": 843
+    },
+    "public-health/m03-measuring-population-health/l02-interpreting-life-expectancy-and-longevity": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 71,
+      "words": 857
+    },
+    "public-health/m03-measuring-population-health/l03-quantifying-burden-with-disability-adjusted": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 60,
+      "words": 948
+    },
+    "public-health/m03-measuring-population-health/l04-vital-statistics-and-census-data-sources": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 129,
+      "words": 843
+    },
+    "public-health/m03-measuring-population-health/l05-limitations-of-health-data-collection": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 68,
+      "words": 913
+    },
+    "public-health/m04-understanding-causality/l01-distinguishing-risk-factors-from-causes": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 188,
+      "words": 812
+    },
+    "public-health/m04-understanding-causality/l02-applying-the-bradford-hill-criteria": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 873
+    },
+    "public-health/m04-understanding-causality/l03-identifying-bias-in-population-research": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 7,
+      "words": 833
+    },
+    "public-health/m04-understanding-causality/l04-managing-confounding-variables-in-analysis": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 6,
+      "words": 936
+    },
+    "public-health/m04-understanding-causality/l05-limits-of-single-study-evidence": {
+      "date": "2026-12-10",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 8,
+      "words": 838
+    },
+    "public-health/m05-infectious-disease-control/l01-mechanics-of-outbreak-investigation": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 53,
+      "words": 709
+    },
+    "public-health/m05-infectious-disease-control/l02-strategies-for-effective-contact-tracing": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.8-flash",
+      "seconds": 60,
+      "words": 855
+    },
+    "public-health/m05-infectious-disease-control/l03-achieving-herd-immunity-through-population": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.8-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 89,
+      "words": 1060
+    },
+    "public-health/m05-infectious-disease-control/l04-breaking-the-chain-of-infection": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 56,
+      "words": 775
+    },
+    "public-health/m05-infectious-disease-control/l05-surveillance-systems-for-pathogen-tracking": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 96,
+      "words": 823
+    },
+    "public-health/m06-immunization-and-vaccines/l01-biological-mechanisms-of-vaccine-protection": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 80,
+      "words": 904
+    },
+    "public-health/m06-immunization-and-vaccines/l02-rigorous-systems-for-vaccine-safety": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 511,
+      "words": 849
+    },
+    "public-health/m06-immunization-and-vaccines/l03-global-eradication-of-smallpox": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 6,
+        "date": "2026-12-15",
+        "proposed": 6,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 108,
+      "words": 789
+    },
+    "public-health/m06-immunization-and-vaccines/l04-public-trust-and-vaccine-communication": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 120,
+      "words": 910
+    },
+    "public-health/m06-immunization-and-vaccines/l05-emerging-technologies-in-vaccine-development": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 705,
+      "words": 781
+    },
+    "public-health/m07-chronic-disease-prevention/l01-population-strategies-for-tobacco-control": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 775
+    },
+    "public-health/m07-chronic-disease-prevention/l02-promoting-healthy-diets-through-policy": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 71,
+      "words": 695
+    },
+    "public-health/m07-chronic-disease-prevention/l03-designing-environments-for-physical-activity": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 116,
+      "words": 799
+    },
+    "public-health/m07-chronic-disease-prevention/l04-regulating-alcohol-consumption-for-public": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 67,
+      "words": 912
+    },
+    "public-health/m07-chronic-disease-prevention/l05-shift-toward-noncommunicable-disease": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.5-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.1-flash-lite"
+      ],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.5-flash-lite",
+      "seconds": 86,
+      "words": 849
+    },
+    "public-health/m08-environmental-health/l01-ensuring-safe-water-and-sanitation-systems": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:qwen/qwen3.8-27b",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 272,
+      "words": 891
+    },
+    "public-health/m08-environmental-health/l02-managing-air-quality-and-respiratory-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.1-flash-lite",
+      "seconds": 938,
+      "words": 891
+    },
+    "public-health/m08-environmental-health/l03-impact-of-the-built-environment-on-health": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 76,
+      "words": 893
+    },
+    "public-health/m08-environmental-health/l04-toxic-exposures-and-lead-poisoning": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 869
+    },
+    "public-health/m08-environmental-health/l05-occupational-health-and-workplace-safety": {
+      "date": "2026-12-11",
+      "draft": "gemini:gemini-3.1-flash-lite",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 873
+    },
+    "public-health/m09-social-determinants-of-health/l01-link-between-income-and-wellness": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 696
+    },
+    "public-health/m09-social-determinants-of-health/l02-educational-attainment-as-a-health-driver": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 777
+    },
+    "public-health/m09-social-determinants-of-health/l03-housing-stability-and-neighborhood-effects": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 51,
+      "words": 774
+    },
+    "public-health/m09-social-determinants-of-health/l04-root-causes-of-health-inequities": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 148,
+      "words": 1077
+    },
+    "public-health/m09-social-determinants-of-health/l05-community-empowerment-and-health-advocacy": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 102,
+      "words": 696
+    },
+    "public-health/m10-health-systems-and-policy/l01-models-of-health-care-financing": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 780
+    },
+    "public-health/m10-health-systems-and-policy/l02-principles-of-health-insurance-and-risk": {
+      "date": "2026-12-14",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 45,
+      "words": 757
+    },
+    "public-health/m10-health-systems-and-policy/l03-economic-tradeoffs-in-resource-allocation": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-2.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3.6-flash",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 158,
+      "words": 921
+    },
+    "public-health/m10-health-systems-and-policy/l04-legislative-frameworks-for-public-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.5-flash",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-3-flash-preview",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 74,
+      "words": 793
+    },
+    "public-health/m10-health-systems-and-policy/l05-comparing-global-health-care-delivery": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 909
+    },
+    "public-health/m11-global-health-and-emergencies/l01-preparing-for-pandemics-and-large-scale": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 4,
+        "date": "2026-12-15",
+        "proposed": 4,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 31,
+      "words": 1079
+    },
+    "public-health/m11-global-health-and-emergencies/l02-international-cooperation-and-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 5,
+        "date": "2026-12-15",
+        "proposed": 6,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 59,
+      "words": 1078
+    },
+    "public-health/m11-global-health-and-emergencies/l03-humanitarian-response-in-crisis-zones": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 1045
+    },
+    "public-health/m11-global-health-and-emergencies/l04-global-surveillance-of-emerging-pathogens": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 34,
+      "words": 959
+    },
+    "public-health/m11-global-health-and-emergencies/l05-ethics-of-resource-allocation-in-emergencies": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 50,
+      "words": 909
+    },
+    "public-health/m12-evaluating-public-health/l01-critiquing-public-health-research-claims": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 2,
+        "date": "2026-12-15",
+        "proposed": 2,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 25,
+      "words": 1066
+    },
+    "public-health/m12-evaluating-public-health/l02-balancing-civil-liberties-and-collective": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 1,
+        "date": "2026-12-15",
+        "proposed": 1,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 18,
+      "words": 1021
+    },
+    "public-health/m12-evaluating-public-health/l03-cost-benefit-analysis-of-health": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3-flash-preview"
+      ],
+      "review": "gemini:gemini-2.5-flash",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 820
+    },
+    "public-health/m12-evaluating-public-health/l04-communicating-uncertainty-to-the-public": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3-flash-preview",
+      "expert_review": {
+        "applied": 3,
+        "date": "2026-12-15",
+        "proposed": 3,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [
+        "gemini:gemini-3.6-flash"
+      ],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 140,
+      "words": 861
+    },
+    "public-health/m12-evaluating-public-health/l05-future-directions-in-evidence-based-policy": {
+      "date": "2026-12-15",
+      "draft": "gemini:gemini-3.6-flash",
+      "expert_review": {
+        "applied": 0,
+        "date": "2026-12-15",
+        "proposed": 0,
+        "reviewer": "claude sub-agent",
+        "verifier": "sample read by the orchestrator"
+      },
+      "fixes": [],
+      "review": "groq:openai/gpt-oss-120b",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-3.6-flash",
+      "seconds": 74,
+      "words": 758
+    },
+    "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l01-multivariable-regression-in-health-analysis": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 1037
+    },
+    "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l02-survival-analysis-and-time-to-event-data": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 45,
+      "words": 764
+    },
+    "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l03-propensity-score-matching-techniques": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 40,
+      "words": 749
+    },
+    "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l04-meta-analysis-and-systematic-reviews": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 39,
+      "words": 748
+    },
+    "public-health/m81-upper-division/m01-advanced-epidemiological-methods/l05-handling-missing-data-in-surveillance": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 47,
+      "words": 888
+    },
+    "public-health/m81-upper-division/m02-implementation-science-and-program/l01-designing-formative-program-evaluations": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 54,
+      "words": 778
+    },
+    "public-health/m81-upper-division/m02-implementation-science-and-program/l02-process-evaluation-of-public-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 52,
+      "words": 788
+    },
+    "public-health/m81-upper-division/m02-implementation-science-and-program/l03-impact-evaluation-and-counterfactuals": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 3,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 54,
+      "words": 911
+    },
+    "public-health/m81-upper-division/m02-implementation-science-and-program/l04-translating-research-into-clinical-practice": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 41,
+      "words": 886
+    },
+    "public-health/m81-upper-division/m02-implementation-science-and-program/l05-scaling-up-successful-public-health-programs": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 48,
+      "words": 754
+    },
+    "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l01-mechanisms-of-structural-racism-in-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 39,
+      "words": 793
+    },
+    "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l02-intersectionality-in-public-health-research": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 42,
+      "words": 687
+    },
+    "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l03-geographic-information-systems-in-equity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 1,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 50,
+      "words": 866
+    },
+    "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l04-reparative-policies-and-health-equity": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 10,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 683
+    },
+    "public-health/m81-upper-division/m03-health-disparities-and-structural-inequities/l05-decolonizing-global-and-public-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 5,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 78,
+      "words": 737
+    },
+    "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l01-cost-effectiveness-vs-cost-utility-analysis": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash",
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 58,
+      "words": 697
+    },
+    "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l02-budget-impact-analysis-in-policy-decisions": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [
+        "gemini:gemini-2.5-flash"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 42,
+      "words": 746
+    },
+    "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l03-behavioral-economics-in-health-promotion": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 83,
+      "words": 922
+    },
+    "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l04-pharmaceutical-pricing-and-market-failures": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 68,
+      "words": 969
+    },
+    "public-health/m81-upper-division/m04-health-economics-and-resource-allocation/l05-health-system-efficiency-and-waste-reduction": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 75,
+      "words": 822
+    },
+    "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l01-police-powers-and-constitutional-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 13,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 57,
+      "words": 1072
+    },
+    "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l02-ethics-of-mandatory-public-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 37,
+      "words": 802
+    },
+    "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l03-informed-consent-in-community-research": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 6,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 88,
+      "words": 881
+    },
+    "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l04-data-privacy-and-public-health-surveillance": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 4,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 54,
+      "words": 871
+    },
+    "public-health/m81-upper-division/m05-public-health-law-bioethics-and-governance/l05-global-health-diplomacy-and-treaty": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 8,
+      "review_verdict": "revise",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 69,
+      "words": 834
+    },
+    "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l01-synthesizing-complex-multi-source-evidence": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 36,
+      "words": 816
+    },
+    "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l02-designing-comprehensive-community-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 49,
+      "words": 700
+    },
+    "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l03-risk-communication-during-public-health": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 2,
+      "review_verdict": "pass",
+      "revise": "gemini:gemini-2.5-flash",
+      "seconds": 59,
+      "words": 709
+    },
+    "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l04-managing-political-pressures-in-public": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 73,
+      "words": 779
+    },
+    "public-health/m81-upper-division/m06-capstone-synthesis-in-public-health-practice/l05-future-horizons-in-population-health-science": {
+      "date": "2026-12-18",
+      "draft": "gemini:gemini-2.5-flash",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "skipped (review passed)",
+      "seconds": 61,
+      "words": 693
+    },
+    "public-health/m91-masters-level/m01-biostatistics-for-public-health/l01-describing-distributions-and-variability": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 932
+    },
+    "public-health/m91-masters-level/m01-biostatistics-for-public-health/l02-sampling-error-and-confidence-intervals": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 929
+    },
+    "public-health/m91-masters-level/m01-biostatistics-for-public-health/l03-hypothesis-testing-and-p-values": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 888
+    },
+    "public-health/m91-masters-level/m01-biostatistics-for-public-health/l04-statistical-power-and-sample-size": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 865
+    },
+    "public-health/m91-masters-level/m01-biostatistics-for-public-health/l05-choosing-tests-for-different-data": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 890
+    },
+    "public-health/m91-masters-level/m02-study-design-and-research-methods/l01-framing-answerable-research-questions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 832
+    },
+    "public-health/m91-masters-level/m02-study-design-and-research-methods/l02-randomized-trials-in-population-settings": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 867
+    },
+    "public-health/m91-masters-level/m02-study-design-and-research-methods/l03-cluster-randomized-and-pragmatic-trials": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 902
+    },
+    "public-health/m91-masters-level/m02-study-design-and-research-methods/l04-natural-experiments-and-quasi-experimental": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 876
+    },
+    "public-health/m91-masters-level/m02-study-design-and-research-methods/l05-qualitative-and-mixed-methods-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 850
+    },
+    "public-health/m91-masters-level/m03-behavioral-and-social-science-foundations/l01-individual-models-of-health-behavior": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 844
+    },
+    "public-health/m91-masters-level/m03-behavioral-and-social-science-foundations/l02-social-ecological-models-of-influence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 790
+    },
+    "public-health/m91-masters-level/m03-behavioral-and-social-science-foundations/l03-social-networks-and-norms": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 838
+    },
+    "public-health/m91-masters-level/m03-behavioral-and-social-science-foundations/l04-designing-behavior-change-interventions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 844
+    },
+    "public-health/m91-masters-level/m03-behavioral-and-social-science-foundations/l05-stigma-and-health-communication-campaigns": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 866
+    },
+    "public-health/m91-masters-level/m04-environmental-and-occupational-health/l01-exposure-assessment-and-biomonitoring": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 921
+    },
+    "public-health/m91-masters-level/m04-environmental-and-occupational-health/l02-dose-response-and-toxicology-principles": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 929
+    },
+    "public-health/m91-masters-level/m04-environmental-and-occupational-health/l03-human-health-risk-assessment-steps": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 951
+    },
+    "public-health/m91-masters-level/m04-environmental-and-occupational-health/l04-climate-change-and-population-health": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 844
+    },
+    "public-health/m91-masters-level/m04-environmental-and-occupational-health/l05-environmental-justice-and-regulation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 875
+    },
+    "public-health/m91-masters-level/m05-health-policy-and-management/l01-policy-process-and-agenda-setting": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 773
+    },
+    "public-health/m91-masters-level/m05-health-policy-and-management/l02-stakeholder-analysis-and-coalition-building": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 744
+    },
+    "public-health/m91-masters-level/m05-health-policy-and-management/l03-public-health-agency-leadership": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 793
+    },
+    "public-health/m91-masters-level/m05-health-policy-and-management/l04-budgeting-and-financing-public-programs": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 849
+    },
+    "public-health/m91-masters-level/m05-health-policy-and-management/l05-quality-improvement-and-performance": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 800
+    },
+    "public-health/m91-masters-level/m06-applied-practice-and-professional-skills/l01-community-health-needs-assessment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 768
+    },
+    "public-health/m91-masters-level/m06-applied-practice-and-professional-skills/l02-community-based-participatory-research": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 817
+    },
+    "public-health/m91-masters-level/m06-applied-practice-and-professional-skills/l03-grant-writing-and-program-planning": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 795
+    },
+    "public-health/m91-masters-level/m06-applied-practice-and-professional-skills/l04-data-visualization-for-public-audiences": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 828
+    },
+    "public-health/m91-masters-level/m06-applied-practice-and-professional-skills/l05-cultural-humility-in-public-health-practice": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 813
+    }
+  },
+  "outline": {
+    "date": "2026-12-10",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-3-flash-preview",
+    "raw": "outline-raw-public-health-20261210-074446.json"
+  },
+  "outline_advanced": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "gemini:gemini-2.5-flash"
+  },
+  "outline_masters": {
+    "date": "2026-12-14",
+    "hand_reviewed": false,
+    "model": "agy:claude-sonnet-5-5-low"
   }
- },
- "outline": {
-  "date": "2026-12-10",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-3-flash-preview",
-  "raw": "outline-raw-public-health-20261210-074446.json"
- },
- "outline_advanced": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "gemini:gemini-2.5-flash"
- },
- "outline_masters": {
-  "date": "2026-12-14",
-  "hand_reviewed": false,
-  "model": "agy:claude-sonnet-5-5-low"
- }
 }

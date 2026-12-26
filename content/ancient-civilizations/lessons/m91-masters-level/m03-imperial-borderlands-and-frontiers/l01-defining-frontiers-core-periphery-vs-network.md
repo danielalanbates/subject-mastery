@@ -24,7 +24,7 @@ Students should also examine Roman limes archaeology military zones next lesson 
 
 Students should also map frontier gradients empirically. Densities of imperial goods decline unevenly. Gradient shapes reveal interaction intensities.
 
-Modelers should also test network hubs against documentary gateways. Texts and artifacts should converge on brokers. Independent agreement strengthens network claims.
+Modelers should also test network hubs against documentary gateways. Texts and artifacts should converge on brokers. Independent agreement strengthens network claims substantially.
 
 ## Key ideas
 - Borderland marches limits middle grounds White liminal zones frontiers boundaries distinctions.

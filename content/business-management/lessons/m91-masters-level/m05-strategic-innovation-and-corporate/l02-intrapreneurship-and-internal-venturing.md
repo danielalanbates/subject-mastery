@@ -26,7 +26,8 @@ Students should also integrate successful ventures back into the core. Spin ins 
 
 Managers should also showcase demo day learnings widely. Internal audiences need evidence that venturing works. Stories recruit the next cohort of champions.
 
-Students should also budget demo days as pipeline management. Investor attention follows visible momentum in venture pipelines very clearly indeed.
+Students should also budget demo days as pipeline management. Investor attention follows visible momentum in venture pipelines very Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Pinchot intrapreneuring bootlegging skunkworks venture teams spin ins outs employee entrepreneurship.

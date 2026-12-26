@@ -10,7 +10,7 @@ State formation African kingdoms Nile cataracts deserts resources. Students shou
 
 Heritage modern Sudan Ethiopia Nubia Aksum archaeology politics. Students should protect sites dams looting development threats. Students should center African scholars communities interpretations. Graduate heritage specialists should master protections centerings. Nubia Aksum thus Nile kingdoms Red Sea trade African states students study decenter.
 
-Students should also situate Nubia within African histories fully. Egypt centric narratives long marginalized Kush. Recent scholarship restores Nubian agency. Balanced textbooks should change accordingly.
+Students should also situate Nubia within African histories fully. Egypt centric narratives long marginalized Kush. Recent scholarship restores Nubian agency. Balanced textbooks should change
 
 Archaeologists should also excavate settlements, not only pyramids. Houses, workshops, and farms reveal state societies. Royal monuments overrepresent elites. Everyday Nubia deserves equal fieldwork.
 
@@ -24,7 +24,8 @@ Students should also examine steppe empires Xiongnu Turks next lesson following 
 
 Students should also study terraces and dams in Aksumite highlands. Waterworks sustained dense farming populations. Infrastructure evidence complements port histories.
 
-Researchers should also support Sudanese and Ethiopian excavation leadership. Local missions should direct priorities and training. Capacity building outlasts single projects very easily.
+Researchers should also support Sudanese and Ethiopian excavation leadership. Local missions should direct priorities and training. Capacity building outlasts single projects very easily. Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Kerma Napata Meroe Kushite kingdoms Nubia Nile Piankhy Taharqa Meroitic iron pyramids.

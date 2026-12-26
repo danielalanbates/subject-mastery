@@ -22,7 +22,8 @@ Students should also study syntheses through Turks Mongols steppes formations st
 
 Students should also examine borderland identities material culture hybridity final lesson following themes following sequence following imperial borderlands frontiers following. Students should assess kinship courts steppes statecrafts marriages. Confederation labels in Han texts should be assessed critically. Graduate steppe historians should master Han Xiongnu relations. Building thus steppe agrarian frontiers students compare.
 
-Students should also excavate beacon towers and garrison refuse. Wooden documents from Juyan record rations and patrols. Daily logs reveal wall system operations very vividly indeed today clearly right now.
+Students should also excavate beacon towers and garrison refuse. Wooden documents from Juyan record rations and patrols. Daily logs reveal wall system operations very vividly Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Modu Chanyu Xiongnu confederation mounted archery pastoralism raids tribute Pingcheng encirclement.

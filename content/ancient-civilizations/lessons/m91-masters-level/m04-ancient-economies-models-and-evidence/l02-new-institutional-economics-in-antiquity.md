@@ -24,7 +24,8 @@ Students should also examine quantifying trade amphorae shipwrecks lead isotopes
 
 Students should also examine guilds and associations as institutions. Collegia provided insurance, burial, and reputation networks. Associational rules lowered transaction uncertainty.
 
-Researchers should also trace legal reforms as institutional change. Edicts altering inheritance changed investment horizons. Rule changes should show behavioral effects clearly.
+Researchers should also trace legal reforms as institutional change. Edicts altering inheritance changed investment horizons. Rule changes should show behavioral effects Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - North institutions formal informal rules constraints organizations players games economic frameworks.

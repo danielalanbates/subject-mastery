@@ -28,7 +28,8 @@ Researchers should also interview descendant communities about heritage meanings
 
 Curators should also label hybrid objects with power context. Celebration without coercion history misleads visitors. Honest labels build public trust.
 
-Students should also track intermarriage evidence in burials. Mixed ornament sets can signal family histories clearly.
+Students should also track intermarriage evidence in burials. Mixed ornament sets can signal family histories Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Bhabha third space ambivalence mimicry hybridity creolization bricolage recombination theories.

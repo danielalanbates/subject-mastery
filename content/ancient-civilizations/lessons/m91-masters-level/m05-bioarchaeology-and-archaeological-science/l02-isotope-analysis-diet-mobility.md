@@ -24,7 +24,8 @@ Students should also examine ancient DNA population history next lesson followin
 
 Students should also model diet mixing with uncertainty. Single source diets simplify real meals. Bayesian mixing models report plausible ranges.
 
-Analysts should also sample modern reference foods locally. Market imports distort ancient baselines. Local wild and cultivated references anchor interpretations very strongly indeed.
+Analysts should also sample modern reference foods locally. Market imports distort ancient baselines. Local wild and cultivated references anchor interpretations very strongly Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Stable isotope ratios delta per mil mass spectrometry carbon nitrogen oxygen strontium sulfur.

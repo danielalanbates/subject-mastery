@@ -26,6 +26,8 @@ Students should also report response rates transparently always. Low participati
 
 Students should also thank survey respondents follow up reports. Closing loops respect participant contributions. Feedback sustains future participation.
 
+Students should also segment survey invitations tutor trainees wise. Separate tracks reflect distinct experiences accurately. Tailoring improves relevance responses.
+
 ## Key ideas
 - Writing center surveys questionnaires Likert scales attitudes behaviors instruments items.
 - Sampling visitors tutors frames Dillman tailored design response maximization incentives.

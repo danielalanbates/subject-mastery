@@ -26,6 +26,8 @@ Students should also preserve raw excerpts beside codes always. Context loss thr
 
 Students should also revisit codes after theme drafting stages. Recoding checks drift analytic wise. Consistency audits improve trustworthiness.
 
+Students should also define theme criteria explicitly writing wise. Themes need central organizing concepts clear. Criteria prevent arbitrary grouping.
+
 ## Key ideas
 - Coding units segments labels codes meanings excerpts textual data systematic generation.
 - Braun Clarke thematic analysis phases familiarization generation searching reviewing defining.

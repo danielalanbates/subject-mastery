@@ -26,6 +26,8 @@ Students should also archive strand separate results before merging. Audit trail
 
 Students should also display strand results separately before merging. Readers trace integration logic transparently. Separation clarifies synthesis steps.
 
+Students should also weight strands by sample quality evidence. Unequal strands should not merge equally blindly. Weighting reflects inferential strength.
+
 ## Key ideas
 - Convergent parallel explanatory sequential mixed designs Creswell integration points.
 - Joint displays tables visual mappings meta inferences convergence divergence analysis.

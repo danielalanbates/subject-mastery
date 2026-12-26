@@ -26,6 +26,8 @@ Students should also plan data management and archiving early. Consent forms rec
 
 Students should also consult statisticians during design phases. Methodological collaboration prevents analytic dead ends. Expertise early saves resources.
 
+Students should also pilot research questions with colleagues. External critique exposes vague constructs early. Pretesting improves design clarity.
+
 ## Key ideas
 - Research questions hypotheses variables operationalizations constructs empirical designs.
 - Sampling populations representativeness criteria instruments surveys tests observations.

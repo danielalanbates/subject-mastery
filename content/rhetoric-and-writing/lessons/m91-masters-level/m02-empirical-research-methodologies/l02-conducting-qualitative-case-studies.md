@@ -26,6 +26,8 @@ Students should also return findings participants before publication. Member ref
 
 Students should also maintain fieldnote logs daily entries. Contemporaneous records outlast memory distortions. Journals anchor case credibility.
 
+Students should also audio record interviews consent wise. Transcripts preserve voices accurately research wise. Recordings support quotation verification.
+
 ## Key ideas
 - Bounded case systems Stake intrinsic instrumental Yin multiple Merriam particularistic.
 - Interviews voices perspectives observations settings artifacts practices interactions behaviors.

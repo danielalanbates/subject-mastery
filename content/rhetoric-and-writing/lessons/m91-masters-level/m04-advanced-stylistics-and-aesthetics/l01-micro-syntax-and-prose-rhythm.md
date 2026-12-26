@@ -28,6 +28,8 @@ Students should also mark breath pauses scores manuscript wise. Performers need 
 
 Students should also rewrite paragraphs Williams principles applied. Clarity drills build stylistic muscle daily. Practice converts theory habits.
 
+Students should also collect cadence examples beloved speeches. Memorized periods teach periodic architecture. Anthologies train rhythmic ears.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

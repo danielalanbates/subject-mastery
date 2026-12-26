@@ -28,6 +28,8 @@ Students should also catalog deviations poetry corpora systematic wise. Verse di
 
 Students should also time reading delays disruption experiments. Eye tracking quantifies foregrounding effects. Data validates stylistic intuitions.
 
+Students should also teach deviation spotting undergraduate workshops. Students practice foregrounding identification actively. Exercises build stylistic sensitivity.
+
 ## Key ideas
 - Mukarovsky foregrounding Prague school deviation standard language norms background.
 - Shklovsky ostranenie defamiliarization estrangement device perception automatization habits.

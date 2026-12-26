@@ -28,6 +28,8 @@ Students should also trace campaign metaphors election cycles longitudinally. So
 
 Students should also diagram source target mappings visual wise. Domain arrows clarify metaphorical entailments. Graphics support abstract analysis.
 
+Students should also interview political speechwriters metaphor wise. Practitioners reveal intentional framing choices. Testimony enriches Burkean analysis.
+
 ## Key ideas
 - Lakoff cognitive metaphor conceptual mappings source target domains systems networks.
 - Burke dramatistic pentad act scene agent agency purpose terministic screens ratios.

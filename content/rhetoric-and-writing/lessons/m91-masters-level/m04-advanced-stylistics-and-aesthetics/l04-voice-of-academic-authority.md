@@ -28,6 +28,8 @@ Students should also audit journal author guidelines voice wise. Submission cons
 
 Students should also compare hedges across disciplines journals. Corpus samples reveal field stance norms. Quantification guides calibration choices.
 
+Students should also revise abstracts voice calibrated audience wise. Conference reviewers judge stance quickly. Abstract personas affect acceptance chances.
+
 ## Key ideas
 - Hyland hedging stance engagement boosters self mention metadiscourse academic voice.
 - Swales research article moves territory niche occupying announcing findings structure.

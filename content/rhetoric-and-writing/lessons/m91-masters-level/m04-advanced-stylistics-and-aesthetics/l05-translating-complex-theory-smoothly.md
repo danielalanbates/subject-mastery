@@ -28,6 +28,8 @@ Students should also pilot translated essays reader groups diverse. Comprehensio
 
 Students should also sequence glossaries before chapters difficult. Advance definitions scaffold theoretical reading. Preparation reduces cognitive overload.
 
+Students should also footnote untranslatable terms first occurrences. Glosses signal scholarly care precision. Readers thank transparent translators.
+
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.
 - Untranslatables Bourdieu field terms strategic retention glossed precision traditions.

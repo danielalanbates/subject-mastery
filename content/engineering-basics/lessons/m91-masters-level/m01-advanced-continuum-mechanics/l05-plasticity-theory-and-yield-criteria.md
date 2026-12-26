@@ -42,6 +42,8 @@ Students should also archive graded briefings with dated revisions. Versioned gr
 
 Students should also share graded briefings in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded briefings with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Plasticity theory permanent deformation yield stress exceeded elastic plastic response demarcation criteria yield surface geometry.
 - Tresca maximum shear hexagonal principal stress space loci plane stress plotting geometry revealing visual.

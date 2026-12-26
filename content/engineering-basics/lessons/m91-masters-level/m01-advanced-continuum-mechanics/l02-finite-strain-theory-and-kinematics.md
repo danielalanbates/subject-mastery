@@ -42,6 +42,8 @@ Students should also archive graded derivations with dated revisions. Versioned 
 
 Students should also share graded derivations in seminar rotation. Spoken review accelerates collective calibration here.
 
+Students should also file graded derivations with dated revision notes. Filed grades let peers audit improving honesty.
+
 ## Key ideas
 - Finite strain kinematics deformation gradient reference current configurations mapping large deformations exact description.
 - Polar decomposition rotation stretch left right tensors factorization unique physical interpretation sample motions.

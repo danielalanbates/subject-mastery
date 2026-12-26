@@ -32,7 +32,7 @@ Students should read Aristotle Rhetoric ethos pathos logos books primary seminar
  Appeals analyzed speeches students Aristotle rhetorical proofs apply seminars.
 
 Students should compare Aristotle Plato sophistry rhetoric truths manipulations pedagogies dialogues. Plato Gorgias Phaedrus rhetoric philosophies Aristotle arts. Ethics persuasion advanced level is comparative rhetoric essays ancient. Sophists corrupt rhetoric Plato charges. Aristotle disciplines art proofs.
- Proofs disciplined art students Aristotle rhetoric essays evaluate historically. Historically evaluate students ancient rhetorical philosophies seminar debates conduct. Seminar debates ancient rhetoric help students distinguish genuine persuasive arts from manipulative sophistry. Such distinctions guide preaching sincerity in practice. Students practice these distinctions in supervised exercises.
+ Proofs disciplined art students Aristotle rhetoric essays evaluate historically. Historically evaluate students ancient rhetorical philosophies seminar debates conduct. Seminar debates ancient rhetoric help students distinguish genuine persuasive arts from manipulative sophistry. Such distinctions guide preaching sincerity in practice. Students practice these distinctions in supervised exercises. regularly throughout the term.
 
 ## Key ideas
 - Aristotle ethos pathos logos enthymemes rhetorical proofs speeches audiences characters emotions arguments analyze.

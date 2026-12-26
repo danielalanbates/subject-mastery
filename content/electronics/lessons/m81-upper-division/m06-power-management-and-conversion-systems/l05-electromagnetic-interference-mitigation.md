@@ -20,7 +20,7 @@ Students should also separate common-mode from differential-mode noise in conduc
 
 
 Students should also review cable shield terminations during EMI laboratory work. Pigtail shields behave as inductors at high frequencies and defeat filtering. Three-hundred-sixty-degree terminations preserve shield integrity into connectors. Students should compare radiated peaks for pigtail versus circumferential terminations. Cable treatment often buys more margin than enclosure changes. Shield termination discipline is inexpensive compliance.
- Inexpensive compliance often comes from disciplined cable shield terminations at connectors. Connector shield discipline buys compliance margin more cheaply than enclosure redesign usually does. Enclosure redesign usually costs more than disciplined shield terminations for compliance margin. Disciplined shield terminations usually cost less than enclosure redesign for comparable compliance margin. indeed in products.
+ Disciplined cable shield terminations usually buy compliance margin more cheaply than enclosure redesign, indeed in products.
 
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.

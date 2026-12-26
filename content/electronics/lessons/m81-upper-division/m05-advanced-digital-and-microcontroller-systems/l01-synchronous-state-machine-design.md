@@ -20,7 +20,7 @@ Students should also analyze reset strategies for synchronous machines during se
 
 
 Students should also verify FSM safety invariants with assertions in simulation. The traffic example should assert never both greens simultaneously. Students should force illegal input combinations in the testbench and confirm safe recovery. Randomized input sequences discover corner cases directed tests miss. Verification effort should scale with safety consequence. Controllers for vehicles deserve proof-grade attention.
- Verification effort should scale with safety consequence, and vehicle controllers deserve proof-grade attention. Safety-critical controllers deserve verification effort scaled in proportion to their consequences. Verification effort for safety-critical controllers should scale with the consequences of failure. Failure consequences should determine verification intensity in every safety-critical controller project. indeed. in seminar exercises. there too.
+ Verification effort should scale with safety consequence, and vehicle controllers deserve proof-grade attention in seminar exercises there too.
 
 ## Key ideas
 - Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.

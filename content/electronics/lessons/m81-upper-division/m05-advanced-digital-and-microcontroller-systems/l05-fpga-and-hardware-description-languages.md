@@ -20,7 +20,7 @@ Students should also write assertions for protocol handshakes in their testbench
 
 
 Students should also partition a design between fabric logic and embedded blocks during planning. Multipliers, memories, and processors often belong in hardened blocks. Fabric LUTs should handle glue logic and custom interfaces. Students should justify partition choices by timing and resource reports. Blind fabric implementations waste power and area. Heterogeneous awareness improves FPGA designs measurably.
- Heterogeneous partition awareness improves FPGA designs through better power and timing outcomes. Power and timing outcomes improve when hardened blocks take work fabric handles poorly. Fabric logic handles glue and interfaces while hardened blocks handle multipliers and memories. Hardened blocks should take multipliers and memories that fabric implements inefficiently. indeed. in seminar exercises.
+ Heterogeneous partition awareness improves FPGA designs through better power and timing outcomes, because hardened blocks should take multipliers and memories that fabric implements inefficiently, indeed in seminar exercises.
 
 ## Key ideas
 - Verilog VHDL RTL behavioral structural synthesizable subsets always blocks assignments modeling languages describe hardware.

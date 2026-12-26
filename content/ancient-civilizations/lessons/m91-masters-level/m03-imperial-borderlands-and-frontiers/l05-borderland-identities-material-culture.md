@@ -22,6 +22,12 @@ Students should also study objects through biographies lives travels reworkings 
 
 Students should also examine ancient economies models evidence next module following themes following sequence following ancient economies models evidence following. Students should assess situations strategies identities belongings. Celebrations mixtures distortions curation shared. Graduate frontier scholars should master borderland identities. Hybridity thus frontier peoples cultures students understand.
 
+Students should also study foodways as identity statements. Recipes, vessels, and feasting choices signal belonging. Taste and taboo mark border crossings daily.
+
+Researchers should also interview descendant communities about heritage meanings. Present identities shape interpretations of past mixtures. Consultation improves both ethics and insight.
+
+Curators should also label hybrid objects with power context. Celebration without coercion history misleads visitors. Honest labels build public trust.
+
 ## Key ideas
 - Bhabha third space ambivalence mimicry hybridity creolization bricolage recombination theories.
 - White middle grounds Great Lakes accommodation trade intermarriage diplomacy frontier invention.

@@ -22,6 +22,8 @@ Students should also study society through civilians families crafts markets lay
 
 Students should also examine Sasanian steppe frontiers Central Asia next lesson following themes following sequence following imperial borderlands frontiers following. Students should assess declines abandonments limitanei armies fields. Eastern Danube Rhine African comparisons systems. Graduate frontier archaeologists should master military zones. Zones thus defended edges empires students investigate.
 
+Students should also study soldiers families in vici cemeteries. Inscriptions record origins, spouses, and children. Personal histories humanize frontier garrisons.
+
 ## Key ideas
 - Limes roads corridors palisades Hadrians Wall Antonine Wall Upper German Raetian frontier systems.
 - Forts legionary bases auxiliaries alae watchtowers beacons signals milecastles turrets installations.

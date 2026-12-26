@@ -22,6 +22,10 @@ Students should also study scales through empires villages regions nations. Stud
 
 Students should also examine Roman limes archaeology military zones next lesson following themes following sequence following imperial borderlands frontiers following. Students should assess gradients cultures materials fortifications ignores. Operational definitions questions researches. Graduate borderland scholars should master frontier concepts. Frontiers thus imperial edges zones peoples students define.
 
+Students should also map frontier gradients empirically. Densities of imperial goods decline unevenly. Gradient shapes reveal interaction intensities.
+
+Modelers should also test network hubs against documentary gateways. Texts and artifacts should converge on brokers. Independent agreement strengthens network claims.
+
 ## Key ideas
 - Borderland marches limits middle grounds White liminal zones frontiers boundaries distinctions.
 - Turner closing frontier thesis American West identity frontier historiography concepts critiques.

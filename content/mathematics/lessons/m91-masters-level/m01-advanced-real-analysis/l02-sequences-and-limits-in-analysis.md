@@ -1,0 +1,30 @@
+# Sequences and Limits in Analysis
+
+Sequences and limits formalize convergence through epsilon neighborhoods arbitrarily close eventually permanently. Limit definitions quantify approximation tolerances guaranteeing eventual closeness beyond thresholds stated. Uniqueness of limits follows Hausdorff separation properties sequences spaces exhibit. Divergent sequences oscillate or escape to infinities unboundedly cases classified. Students should prove limits epsilon arguments rather than appealing motion intuitions vaguely. Quantifier order in definitions must be parsed carefully before manipulations proceed.
+
+Squeeze theorems bound sequences between converging partners forcing limits sandwich inequalities. Monotone convergence theorems guarantee limits bounded monotone sequences completeness ensures. Cauchy criterion characterizes convergence internal comparisons without referencing limits a priori. Absolute convergence series implies conditional convergence subtleties later series theory develops. Students should match convergence tests sequences series structures appropriately selecting. Test selection heuristics grow through problem classifications extensively practiced.
+
+Subsequences preserve limits convergence extracting thinned terms indices increasing. Every convergent sequence's subsequences share limits theorems prove conversely. Bolzano-Weierstrass guarantees convergent subsequences bounded real sequences compactness consequence. Limit superior and limit inferior quantify asymptotic clustering subsequential limits generalized. Students should compute limsup liminf oscillatory sequences examples carefully. Extended real limits infinities handled consistently generalized definitions adopt.
+
+Rate of convergence comparisons through asymptotic notation big-O and little-o quantify approximation speeds. Geometric sequences decay exponentially dominating polynomial growth asymptotic hierarchies establish. Students should compare convergence rates numerical methods applications later courses use. Slow harmonic divergence contrasts rapid geometric decay instructively. Asymptotic literacy supports algorithmic analysis students meet computer science contexts. Rate language bridges pure analysis applied computation beneficially.
+
+Limit laws algebraic operations preserve convergence sums products quotients denominators nonvanishing. Indeterminate forms require algebraic rearrangements limits evaluating standard techniques apply. L'Hôpital rules handle ratios derivatives limits conditions satisfy carefully. Students should verify hypotheses before applying limit laws mechanically blindly. Counterexamples expose law violations careless applications produce frequently textbook exercises warn. Hypothesis checking constitutes mathematical rigor habits foundational training instills.
+
+For practice, students should prove three sequence limits epsilon definitions from scratch rigorously. They should determine convergence monotone bounded sequences identifying suprema limits equal. They should then compute limsup liminf alternating sequences infinite cases mixed. Discussion should address quantifier parsing errors common novice limit proofs. That exercise teaches limit foundations hands-on.
+
+Students should also study iterated limits and double sequences through interchange failures counterexamples during advanced real analysis study. Uniform convergence notions resolve interchange questions series contexts later lessons develop. Students should construct double limit examples limits depend order evaluation. Interchange cautionary tales motivate uniform concepts students meet subsequently. Pathologies instructive rather than merely pathological curiosities dismissible. Counterexample construction skills graduate analysis training develops valuedly.
+
+Students should also examine convergence in metric spaces through abstract distance axioms generalizing real sequences later topology. Cauchy completeness generalizes Banach spaces functional analysis students will encounter. Students should prove metric sequence theorems parallel real proofs comparing hypotheses used. Abstraction reveals which real proofs used order completeness specifically. Metric generalization prepares functional analysis sequence concepts systematically. Analysis concepts transfer through axiomatic variations instructively.
+
+Students should also apply limit definitions justifying calculus derivative definitions through difference quotients sequences during differential calculus preparation study. Derivatives emerge limits difference quotient sequences increments shrink. Students should connect sequence limit rigor calculus rules students previously applied formally. Foundations lessons retroactively justify computational practices productively. Analysis sequentially understood strengthens calculus instruction comprehension significantly.
+ Significantly calculus instruction comprehension is strengthened by sequentially understood analysis foundations retroactively.
+
+Students should also study convergence tests for series through comparison ratio root criteria during infinite series unit exercises. Tests classify convergence speeds absolute conditional cases distinguished carefully. Students should select tests series structures terms present recognize patterns. Test fluency supports improper integrals Fourier series applications later. Series convergence taxonomy mastery analysis competence core constitutes.
+
+
+## Key ideas
+- Epsilon limit definitions quantify eventual arbitrary closeness permanence beyond thresholds rigorously formalized.
+- Monotone and Cauchy criteria characterize convergence through completeness and internal comparisons respectively.
+- Subsequential limits through limsup liminf quantify asymptotic clustering generalized extended limits.
+- Asymptotic rate notation compares convergence speeds exponential hierarchies dominating polynomial growths.
+- Limit laws require hypothesis verification indeterminate forms repaired algebraic rearrangements before evaluation.

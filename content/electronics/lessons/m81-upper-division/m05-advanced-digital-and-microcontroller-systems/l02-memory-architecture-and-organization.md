@@ -13,6 +13,9 @@ For practice compute cache hits misses penalties associativities replacements me
 Students should simulate a small cache trace by hand in a seminar exercise. They feed a sequence of word addresses through a direct-mapped cache configuration. Students mark tag matches, misses, and evictions line by line. They then repeat with two-way set associativity and compare miss counts. Conflict misses that vanish under associativity become visible immediately. Replacement policy effects appear when three blocks contest one set. Hand simulation builds intuition software simulators later confirm.
 
 
+Students should conclude by estimating average memory access time from hit ratio and miss penalty. A ninety-five percent hit rate with twenty-cycle miss penalty yields roughly two cycles average. Students should then show how miss rate improvements dominate small hit-time optimizations. That arithmetic explains cache research priorities. They should also distinguish compulsory misses no organization can avoid. Trace-driven miss classification belongs in every cache design report.
+
+
 ## Key ideas
 - Hierarchies registers caches RAM disks latencies capacities costs locality temporal spatial exploit levels bridge.
 - Direct mapped set associative fully caches tags indexes blocks valid dirty lines organizations hit.

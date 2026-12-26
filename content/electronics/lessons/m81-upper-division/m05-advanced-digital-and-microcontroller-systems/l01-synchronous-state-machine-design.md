@@ -13,6 +13,9 @@ For practice design FSM traffic protocol controllers encodings minimizations syn
 Students should design a traffic-light controller FSM in a seminar exercise. States represent green, yellow, and red phases for two crossing streets. Inputs from vehicle sensors and pedestrian buttons advance the sequence safely. Students should choose Moore outputs for lamp signals so lights change only on clock edges. They should also prove that conflicting greens can never occur. Safety invariants stated as assertions belong in the design report.
 
 
+Students should conclude by comparing one-hot and binary encodings for the traffic controller. One-hot uses more flops but decodes outputs simply and runs fast. Binary encoding saves registers yet adds decode logic to output paths. Students should state selection criteria tied to their target device. FPGA fabrics favour one-hot, while ASIC flops make binary attractive. Encoding choice is technology-dependent engineering, not dogma.
+
+
 ## Key ideas
 - Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.
 - State diagrams transition tables equations next state outputs encodings FSM specifications design formalize.

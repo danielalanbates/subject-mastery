@@ -13,6 +13,9 @@ For practice configure GPIO timers PWM ADC DMA SPI I2C UART interrupts oscillosc
 Students should generate PWM with a timer peripheral and measure duty cycle on an oscilloscope in the laboratory. They set prescaler and auto-reload values for a twenty kilohertz carrier. Duty steps of ten percent increments should appear cleanly on the trace. Students should then capture an external pulse width with input capture mode. Timer interfacing combines register configuration with measurement verification. That pairing is embedded practice in miniature.
 
 
+Students should conclude by designing a sensor node that samples an ADC channel by DMA into a circular buffer. Timer-triggered conversions should run without CPU intervention each sample. The main loop processes blocks while DMA refills the alternate half. Students should verify no buffer overruns at the sampling rate chosen. Peripheral autonomy like this is the essence of modern microcontroller use. Polling loops belong in early bring-up only.
+
+
 ## Key ideas
 - GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.
 - Timers counters captures compares PWM duties dead times encoders overflows interrupts motor measurements applications.

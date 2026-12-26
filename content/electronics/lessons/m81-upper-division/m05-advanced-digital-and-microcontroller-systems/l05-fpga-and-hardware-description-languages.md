@@ -13,6 +13,9 @@ For practice write synthesizable HDL testbenches synthesis constraints place rou
 Students should write a synthesizable serial transmitter FSM in Verilog during a laboratory session. The design uses a baud-rate enable generated from a counter comparison. Students must use nonblocking assignments inside clocked always blocks. A matching testbench sends known bytes and checks the serial waveform. Synthesis warnings about latches should be zero before proceeding. This exercise integrates FSM design, HDL semantics, and verification in one build.
 
 
+Students should conclude by closing timing on the laboratory transmitter design. They apply clock constraints and read post-route timing reports. Any negative slack paths should be pipelined or simplified before submission. Students should report utilization percentages for LUTs and flip-flops. Timing closure is a deliverable, not an aspiration. Designs that route once rarely meet specifications.
+
+
 ## Key ideas
 - Verilog VHDL RTL behavioral structural synthesizable subsets always blocks assignments modeling languages describe hardware.
 - Blocking nonblocking semantics procedural sequential schedules registers inferences sensitivity lists races simulation synthesis mismatches hazards.

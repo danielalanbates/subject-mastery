@@ -13,6 +13,9 @@ For practice implement UART CAN SPI I2C drivers terminations waveform debugging 
 Students should bring up a CAN link between two microcontroller nodes in a laboratory exercise. They configure bit timing for one megabit per second and verify sample points. A logic analyzer trace should show arbitration when both nodes transmit simultaneously. Students should then remove termination and observe ringing and errors. Termination effects stop being textbook claims once seen on a scope. CAN fault counters should be read and explained afterward.
 
 
+Students should conclude by selecting a fieldbus for a factory sensor network specification. Criteria should include node count, cable length, noise environment, and update rate. CAN suits distributed control with arbitration, while RS-485 suits simple multidrop data. Students should justify termination and grounding from the physical layer chosen. Protocol selection divorced from electrical reality fails in plants. Examiners expect both layers addressed together.
+
+
 ## Key ideas
 - UART asynchronous start stop framing baud oversampling parity errors buffers interrupts serial links implement.
 - RS232 RS485 single ended differential levels distances multidrop terminations noise immunities physical layers compare.

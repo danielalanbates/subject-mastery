@@ -18,6 +18,9 @@ Ghazali kalam critiques falsafa students study Tahafut incoherence philosophers 
 Averroes Aristotelian commentaries students survey harmony reason revelation falsafa transmissions Latin scholastic influences. Ibn Rushd Decisive Treatise law philosophy obligations interpretations. Students should trace Averroist legacies Christian Islamic philosophies schools. Trinity Islamic philosophy advanced level is Averroist transmission histories. Commentaries preserve Aristotle. Latins inherit falsafa.
 
 
+Students should exegete Qur'an Jesus crucifixion verses surah Nisa interpretations substitution theories deaths debates. Crucifixion denials seeming likeness God raises Isa texts scholars. Islamic philosophy Trinity advanced level is Qur'anic crucifixion exegesis disputes. Isa raised God. Crucifixion seeming mainstream reads.
+
+
 ## Key ideas
 - Tawhid Islamic absolute unity God shirk association sins Trinity persons number gods objections.
 - Qur'anic Jesus Isa prophet Messiah spirit word virgin birth crucifixion denials mainstream interpretations teach.

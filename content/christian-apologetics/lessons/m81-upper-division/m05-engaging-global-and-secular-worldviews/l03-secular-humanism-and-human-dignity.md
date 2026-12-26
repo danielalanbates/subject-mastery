@@ -16,6 +16,9 @@ Capabilities approaches Nussbaum Sen students study flourishing lists central ca
 Marginal cases dignity arguments students examine Singer species membership capacities infants dementia profound disabilities ethics challenges. Marginal cases animals humans capacities equality moral statuses arguments. Students should test secular theistic dignity grounds exclusion cases. Humanism dignity advanced level is marginal cases moral philosophy. Capacities vary. Memberships ground equally theists propose.
 
 
+Students should evaluate species dignity arguments memberships human kinds equal worth nature teleologies. Species membership Singer critiques dignities natural kinds. Secular humanism advanced level is species membership ethics debates. Humans share dignity species. Capacities differ individuals marginal cases.
+
+
 ## Key ideas
 - Amsterdam Declaration humanist values reason inquiry rights duties persons secular commitments define.
 - Naturalistic dignity capacities autonomy vulnerabilities capabilities marginal cases equal worth persons grounds.

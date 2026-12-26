@@ -16,6 +16,9 @@ Global south Christianity growths students survey Pentecostal expansions Africa 
 European secularization data students inspect attendance beliefs clergy vocations institutional declines regional exceptions Poland Ireland. Secular Europe exceptionalisms eastern western churches post communisms. Students should chart European religion datasets sociologists interpretations. Post secularism advanced level is European secularization empirics. Attendance declines west. East translates differently postsecular contexts.
 
 
+Students should map United States religion datasets attendance beliefs exceptions secularization theses tests. American religion persistence pluralism markets religious economies Stark Finke. Post secularism advanced level is American religion sociology debates. Markets supply religion. Secularizations lag Europe.
+
+
 ## Key ideas
 - Secularization theses differentiation privatization decline modernization predictions religions Europe institutions beliefs test.
 - Desecularization Berger recantation world furiously religious two exceptions elites Europe America sociology.

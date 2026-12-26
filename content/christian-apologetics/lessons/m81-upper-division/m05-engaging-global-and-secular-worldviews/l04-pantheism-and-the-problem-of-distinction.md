@@ -16,6 +16,9 @@ Process theology panentheism students examine Whitehead Hartshorne dipolar God p
 Advaita maya distinctions students analyze world appearances Brahman reality ignorance superimpositions liberation knowledge. Maya illusion names forms Brahman sole reality atman identity liberations. Students should compare Advaita Spinoza distinctions monisms theologies. Pantheism distinction advanced level is Advaita maya monisms. Worlds appear Brahman. Ignorance superimposes names forms.
 
 
+Students should diagram Spinoza modes attributes substance seminars Ethics definitions systems. Substance diagrams attributes infinite modes finite affects. Pantheism distinction advanced level is Spinoza diagramming systems. Attributes thought extension. Modes bodies minds necessitated.
+
+
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.
 - Pantheist identity God everything creator creature distinctions collapse monistic nature sacred unity claims.

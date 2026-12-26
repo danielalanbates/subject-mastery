@@ -16,6 +16,9 @@ Nagarjuna emptiness arguments students formalize tetralemma neither exists nonex
 Yogacara consciousness only students glimpse Vijanavada mind only stores alaya seeds appearances idealisms Buddhist. Alaya vijnana storehouse consciousness seeds karmas transformation basis idealist metaphysics. Students should compare Yogacara emptiness Madhyamaka Buddhist metaphysics schools. Soul Buddhist metaphysics advanced level is Yogacara consciousness theories. Minds only appearances. Seeds store karmas.
 
 
+Students should diagram twelve nidanas meditation seminars links ignorance craving clinging becoming. Dependent origination visualizations wheels life twelve spokes conditions. Buddhist metaphysics soul advanced level is nidana diagramming meditation. Links condition birth suffering. Cessations liberate nirvana.
+
+
 ## Key ideas
 - Anatta no self doctrine aggregates skandhas impermanence suffering marks existence Buddhist metaphysics deny.
 - Five aggregates form feeling perception formations consciousness self controller search unfindable arguments conclude.

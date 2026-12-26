@@ -26,6 +26,9 @@ Students writing phenomenological descriptions should practice epoché exercises
 Students should collect first person religious experience accounts bracket descriptions essences traditions compare. Near death conversion contemplative awe accounts phenomenologies intentional structures horizons. Phenomenological divine advanced level is experiential report analysis. Reports describe experiences. Essences compare traditions carefully.
 
 
+Students should examine sacred places pilgrimages rituals phenomenological descriptions spaces times bodies. Pilgrim shrines temples calendars embodied sacred orientations. Phenomenological divine advanced level is embodied sacred practice descriptions. Bodies pilgrimage sacredly. Spaces orient worshippers.
+
+
 ## Key ideas
 - Husserlian epoché brackets natural attitudes phenomena essences intentional consciousness structures describe.
 - Noesis noema intentional acts objects correlations prayer God horizons motivations analyze.

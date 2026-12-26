@@ -26,6 +26,9 @@ Students presenting Bayesian cases should state priors likelihoods sources sensi
 Students should also learn graphical probability trees evidence branches updating sequential testimonies documents artifacts. Sequential Bayes updating gospel evidences witnesses documents appearances chains posteriors shift steps. Bayesian cumulative cases advanced level is sequential evidence management. Branches update. Posteriors converge evidences orderings.
 
 
+Students should present sensitivity ranges rather than point posteriors final paragraphs. Ranges like likelihood ratios priors disputes honest conclusions beliefs degrees communicate. Bayesian probability cumulative cases advanced level is ranged conclusion scholarship. Points pretend precision. Ranges argue responsibly.
+
+
 ## Key ideas
 - Bayes theorem priors likelihoods posteriors Bayes factors evidence confirmations update beliefs quantitatively.
 - Cumulative cases independent evidence strands consilience webs weak alone collectively strong arguments form.

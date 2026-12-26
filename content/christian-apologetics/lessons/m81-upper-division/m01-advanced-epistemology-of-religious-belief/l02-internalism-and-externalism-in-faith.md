@@ -26,6 +26,9 @@ Students analyzing faith beliefs should classify internal accessible reasons ext
 Students should examine memory testimony perception externalist spiritual parallels religious beliefs formation processes. Social testimonial chains church beliefs external warrant transmissions generations. Internalism externalism faith advanced level is social process warrant. Memories warrant externally. Traditions transmit beliefs.
 
 
+Students should distinguish animal reflective knowledge levels beliefs children adults theologians possess. Reflective warrant upgrades animal beliefs but animal warrant suffices many faiths. Internalism externalism advanced level is knowledge grades faith. Animals know basically. Reflectives access grounds additionally.
+
+
 ## Key ideas
 - Internalism justified beliefs accessible reflective reasons subjects possess evidence responsibly hold demand.
 - Externalism reliabilist proper function warrant processes reliable faculties environments truth aptness grant.

@@ -26,6 +26,9 @@ Students exegeting Romans one two should trace sensus evidences suppressions con
 Students should compare sensus models Calvin Plantinga Alston perception faculty mechanisms cases. Experiential overwhelming presence beliefs guilt longings triggers circumstantial awakenings. Sensus divinitatis advanced level is faculty mechanism comparisons. Triggers awaken sensus. Beliefs form basically.
 
 
+Students should test sensus models religious diversity explanations idolatry suppressions corruptions God abandonments. Diversity religions sensus seeds exchanges worships forms. Sensus divinitatis advanced level is diversity theology epistemology. Seeds universal. Corruptions diverse religions produce.
+
+
 ## Key ideas
 - Sensus divinitatis Calvin innate seed religion awareness God implanted humanity universal disposition.
 - Corruptions idolatry superstition fall sensus expressions distortions suppressions seed produces.

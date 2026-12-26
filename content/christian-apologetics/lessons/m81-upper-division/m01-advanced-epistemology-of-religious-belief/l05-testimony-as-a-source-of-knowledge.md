@@ -26,6 +26,9 @@ Students evaluating gospel testimonies should apply reductionist anti reductioni
 Students should study testimonial chains miracles scriptures saints traditions hearers beliefs centuries transmissions. Miracle testimonies depositions churches investigations standards testimonial assessments. Testimony advanced level is religious testimonial chains scrutinies. Depositions assert events. Hearers evaluate witnesses.
 
 
+Students should audit testimonial chains scripture manuscripts translations traditions hearers centuries beliefs warrant evaluate. Chain breakages anonymity interpolations testimonial evaluations. Testimony advanced level is transmission chain criticism. Chains transmit. Gaps weaken warrants measurably cases.
+
+
 ## Key ideas
 - Testimony hearer beliefs speakers assertions testimonial warrant knowledge transmission epistemology theories analyze.
 - Reductionist hearer positive reasons reliability sincerity competence evaluations trust require.

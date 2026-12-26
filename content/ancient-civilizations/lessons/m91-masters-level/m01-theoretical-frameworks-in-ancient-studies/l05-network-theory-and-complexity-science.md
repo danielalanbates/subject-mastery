@@ -26,6 +26,8 @@ Students should also compare network results across edge definitions. Robust hub
 
 Modelers should also share code and network data openly. Sensitivity analyses need replication materials. Sensitive coordinates can be generalized first.
 
+Students should also visualize networks at multiple scales. Local ties and global hubs tell different stories.
+
 ## Key ideas
 - Nodes edges ties directions weights strengths actors sites artifacts networks definitions components.
 - Degree betweenness closeness eigenvector centralities brokerage shortest paths SNA measures.

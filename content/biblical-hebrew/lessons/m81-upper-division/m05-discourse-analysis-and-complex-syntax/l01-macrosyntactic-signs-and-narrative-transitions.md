@@ -26,7 +26,7 @@ Summary transitions students mark phrases episodes closings openings next scenes
 
 
 Students should outline narrative pericopes waw chains backgrounds boundaries headings arguments support. Outlines Genesis Samuel episodes sequences visible. Macrosyntactic signs advanced level is narrative outline grammar. Chains outline episodes. Backgrounds indent subordinate.
-
+ Outlines built waw chains make narrative structures students assignments can actually defend.
 
 ## Key ideas
 - Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.

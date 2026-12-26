@@ -38,6 +38,8 @@ Students should also archive presented fits with dated revisions. Versioned fits
 
 Students should also grade framework fit in peer presentations. Graded fit prevents framework imperialism here.
 
+Students should also archive graded fits with dated revisions. Versioned grades show improving framework honesty.
+
 ## Key ideas
 - Schweitzer apocalyptic Jesus imminent kingdom expectation failed death thesis fair reconstruction presentation.
 - Weiss kingdom announcement consensus formation fractures later research scholarly mapping debate.

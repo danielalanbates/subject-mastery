@@ -38,6 +38,8 @@ Students should also archive presented defenses with dated revisions. Versioned 
 
 Students should also grade dating confidence in peer defenses. Graded confidence prevents creed enthusiasm excesses here.
 
+Students should also archive graded defenses with dated revisions. Versioned grades show improving dating honesty.
+
 ## Key ideas
 - Pre-Pauline creeds First Corinthians fifteen received delivered tradition death resurrection summaries earliest.
 - Identification criteria non-Pauline vocabulary parallelism Aramaic remnants fragments testing convergence.

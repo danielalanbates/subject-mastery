@@ -38,6 +38,8 @@ Students should also archive presented verdicts with dated revisions. Versioned 
 
 Students should also grade criterion reliability in peer verdicts. Graded reliability prevents single criterion absolutism here.
 
+Students should also archive graded verdicts with dated revisions. Versioned grades show improving method honesty.
+
 ## Key ideas
 - Dissimilarity criterion Judaism church double difference authenticity kernel form criticism origins logic.
 - Bultmann school community transmission reconstruction step reasoning fair presentation before demolition.

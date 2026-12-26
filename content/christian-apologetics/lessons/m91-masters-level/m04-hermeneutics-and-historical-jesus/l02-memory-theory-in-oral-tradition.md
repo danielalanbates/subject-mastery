@@ -38,6 +38,8 @@ Students should also archive presented models with dated revisions. Versioned mo
 
 Students should also grade model fit in peer presentations. Graded fit prevents psychology slogans in Gospel studies.
 
+Students should also archive graded models with dated revisions. Versioned grades show improving fit honesty.
+
 ## Key ideas
 - Memory theory oral tradition communal performance rehearsal preservation Dunn thesis models.
 - Eyewitness testimony psychology confidence accuracy laboratory findings Gospel claims careful transfer.

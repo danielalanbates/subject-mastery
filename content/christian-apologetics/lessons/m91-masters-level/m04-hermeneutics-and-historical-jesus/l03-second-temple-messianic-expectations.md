@@ -38,6 +38,8 @@ Students should also archive presented maps with dated revisions. Versioned maps
 
 Students should also grade map completeness in peer presentations. Graded completeness prevents diversity overclaims here.
 
+Students should also archive graded maps with dated revisions. Versioned grades show improving map honesty.
+
 ## Key ideas
 - Second Temple messianic diversity Davidic priestly prophetic heavenly expectations mapping consensus absence.
 - Psalms Solomon righteous king political purge Jerusalem features hope royal characterization summary.

@@ -17,7 +17,7 @@ Students should also study asynchronous industrializations through putting-out p
 Students should also examine labor internationalism through Internationals, congresses, and solidarity campaigns across borders historically. Second International coordination foundered under nationalist pressures August 1914 catastrophically. Students should trace revolutionary syndicalist networks through port-city maritime circuits transnationally. Labor internationalism achievements and limits illuminate globalization's political dimensions. Class solidarity contends persistently against national citizenship boundaries.
 
 Students should also examine convict leasing systems extending coerced labor into industrial sectors post-emancipation during reconstruction history study. Southern states leased prisoners to mines and railroads under mortality regimes lethal comparably slavery. Students should connect penal labor continuities to industrialization's coercive foundations nationally. Free labor ideologies coexisted with state-mediated unfreedom substantially. Labor regime histories must cross the supposedly free-coerced boundary.
- Substantially state-mediated unfreedom coexisted with free labor ideologies in industrializing nations. indeed.
+ Substantially state-mediated unfreedom coexisted with free labor ideologies in industrializing nations. indeed. indeed in practice.
 
 ## Key ideas
 - Factory time discipline transformed task-oriented work through machine pacing, codes, and internalized thrift norms.

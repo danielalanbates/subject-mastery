@@ -32,6 +32,8 @@ Students should also document concert spatial arrangements photographically. Spe
 
 Students should also archive parametric graphs with audio links. Timelines synchronized sound support verification. Multimodal evidence strengthens arguments.
 
+Students should also study Cage chance operations formal consequences. Indeterminacy designs time architectures differently. Freedom has structural logics too.
+
 ## Key ideas
 - Moment form Stockhausen blocks cuts continuities open mobile ordering choices.
 - Feldman durations Cage indeterminacy chance architectures textures densities layers.

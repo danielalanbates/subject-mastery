@@ -32,6 +32,8 @@ Students should also fit Bayesian models to tapping datasets published. Replicat
 
 Students should also preregister tapping experiments design wise. Hypotheses before data prevent hindsight bias. Rigor improves cognitive musicology.
 
+Students should also collaborate with neuroscientists on beat studies. Imaging partnerships expand evidence types. Rhythm science is interdisciplinary now.
+
 ## Key ideas
 - Internal clock oscillator entrainment synchronization tapping asynchrony variance experiments.
 - Large Jones dynamic attending theory expectations attention phases period tracking.

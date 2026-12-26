@@ -32,6 +32,8 @@ Students should also diagram Krebs layers graphical notation wise. Visual taxono
 
 Students should also test dissonance labels by conducting layers. Gestural clarity validates taxonomic claims. Performance verifies theory.
 
+Students should also analyze Stravinsky metric conflicts historically. Rite passages exemplify displacement vividly. Modernist repertory tests Krebs categories.
+
 ## Key ideas
 - Krebs grouping displacement dissonances consonant dissonant layer classifications cardinalities.
 - Nondisplaceable modules displacement anchors phases alignment rates offset accents.

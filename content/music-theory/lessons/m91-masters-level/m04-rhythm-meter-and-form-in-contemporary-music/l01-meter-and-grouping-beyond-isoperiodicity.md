@@ -32,6 +32,8 @@ Students should also study dance accompaniment in aksak traditions. Movement pat
 
 Students should also teach additive meter through folk dance participation. Embodied tradition beats notation first learning. Culture precedes abstraction here.
 
+Students should also compare Western and Balkan conducting patterns. Gesture vocabularies encode different meter assumptions. Embodiment reveals theory culturally.
+
 ## Key ideas
 - Isoperiodic pulse regular meter additive groupings two three aksak patterns.
 - Bulgarian aksak nine eighth limping asymmetric divisions odd conducting patterns.

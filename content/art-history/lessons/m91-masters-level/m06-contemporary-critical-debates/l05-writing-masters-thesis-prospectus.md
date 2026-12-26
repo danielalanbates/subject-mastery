@@ -26,6 +26,8 @@ Students should also schedule writing milestones monthly accounted. Chapters nee
 
 Students should also circulate prospectus drafts to peer readers. External critique exposes vague questions mercilessly early. Revision cycles improve fundability substantially.
 
+Students should also align chapter drafts with timeline milestones. Writing backward from deadlines prevents terminal rushing. Calendars discipline production effectively.
+
 ## Key ideas
 - Problem statements research questions significance gaps literature reviews theses.
 - Methods archives objects fieldworks justifications chapter outlines sequences burdens.

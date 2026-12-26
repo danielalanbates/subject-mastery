@@ -26,6 +26,8 @@ Students should also publish reform metrics annually. Hiring acquisitions restit
 
 Students should also audit museum partnerships and land acknowledgments. Symbolic gestures require material follow through consistently. Rhetoric without resources fails decolonial tests.
 
+Students should also track staff demographics and pay equity. Workforce data exposes reform gaps quantitatively. Justice metrics guide institutional change.
+
 ## Key ideas
 - Haacke institutional critique sponsors trustees exposures Fraser tours Broodthaers fictive museum.
 - Restitution colonial holdings provenance audits governance board reform hiring acquisitions.

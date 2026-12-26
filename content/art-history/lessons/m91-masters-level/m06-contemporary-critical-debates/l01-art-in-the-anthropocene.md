@@ -26,6 +26,8 @@ Students should also collaborate with climate scientists directly. Interdiscipli
 
 Students should also collaborate with geologists on deep time narratives. Scientific formations require accuracy in artistic claims regularly. Interdisciplinary literacy prevents epoch misuse.
 
+Students should also map extraction sites photographically over seasons. Longitudinal imagery reveals landscape transformations visibly. Time series strengthen environmental arguments.
+
 ## Key ideas
 - Anthropocene geological debates golden spikes plastics stratigraphies epoch markers.
 - Mining sacrifice zones oil pipelines refineries extraction landscapes infrastructures photography.

@@ -26,6 +26,8 @@ Students should also study non Western AI art traditions. Regional aesthetics re
 
 Students should also test generated images against dataset sources. Provenance audits reveal appropriation patterns clearly. Technical inspection supports ethical criticism.
 
+Students should also negotiate dataset licenses for student projects. Educational use still requires permission clearances. Rights literacy prevents infringement surprises.
+
 ## Key ideas
 - GAN diffusion transformers generative models prompt image systems post digital conditions.
 - Training datasets web scraping biases representations copyrights consent appropriation debates.

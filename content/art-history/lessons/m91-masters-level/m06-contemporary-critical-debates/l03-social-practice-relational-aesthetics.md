@@ -26,6 +26,8 @@ Students should also study Indigenous relational protocols and care. Ceremonial 
 
 Students should also interview participants after projects conclude. Retrospective accounts correct artist centered narratives usefully. Voices should outlive opening events.
 
+Students should also budget participant compensation fairly always. Unpaid labor extracts value from communities repeatedly. Payment is relational ethics materialized.
+
 ## Key ideas
 - Bourriaud relational aesthetics conviviality interstices microutopias encounters encounters.
 - Bishop antagonism participations disruptions consensual harmony critiques productive conflict.

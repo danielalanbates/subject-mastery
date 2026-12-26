@@ -16,5 +16,5 @@ Studying the Church of the East along the Silk Road challenges Eurocentric narra
 - The Church of the East expanded far beyond the Roman Empire, establishing vibrant communities across Persia, Central Asia, India, and China along the Silk Road.
 - Formal ecclesiastical structures directed from the patriarchal see in Seleucia-Ctesiphon organized metropolitan provinces for distant regions like China and India by the seventh and eighth centuries.
 - Syriac Christians utilized trade networks, monastic settlements, and cultural translation rather than imperial force to spread and sustain their faith.
-- The seventh-century Xi'an Stele and surviving Sogdian manuscripts demonstrate how Christian theology was successfully articulated within Chinese and Central Asian cultural frameworks.
+- The eighth-century Xi'an Stele and surviving Sogdian manuscripts demonstrate how Christian theology was successfully articulated within Chinese and Central Asian cultural frameworks.
 - The Saint Thomas Christians of India preserved an ancient Syriac liturgical tradition while remaining integrated into local South Asian society for centuries before European contact.

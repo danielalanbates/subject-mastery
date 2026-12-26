@@ -1,1620 +1,1830 @@
 {
-  "lessons": {
-    "church-history/m01-the-apostolic-church/l01-jewish-world-of-jesus": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 34,
-      "words": 841
-    },
-    "church-history/m01-the-apostolic-church/l02-pentecost-and-the-jerusalem-church": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 3
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 45,
-      "words": 778
-    },
-    "church-history/m01-the-apostolic-church/l03-paul-and-the-gentile-mission": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 32,
-      "words": 850
-    },
-    "church-history/m01-the-apostolic-church/l04-early-worship-and-leadership": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 135,
-      "words": 782
-    },
-    "church-history/m01-the-apostolic-church/l05-parting-of-the-ways": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 25,
-      "words": 806
-    },
-    "church-history/m02-the-church-of-the-martyrs/l01-persecution-under-rome": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 42,
-      "words": 870
-    },
-    "church-history/m02-the-church-of-the-martyrs/l02-the-apologists": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 24,
-      "words": 787
-    },
-    "church-history/m02-the-church-of-the-martyrs/l03-gnosticism-and-marcion": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 36,
-      "words": 850
-    },
-    "church-history/m02-the-church-of-the-martyrs/l04-rule-of-faith-bishops-and-canon": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 35,
-      "words": 807
-    },
-    "church-history/m02-the-church-of-the-martyrs/l05-irenaeus-tertullian-origen-and-cyprian": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 22,
-      "words": 796
-    },
-    "church-history/m03-constantine-and-the-imperial-church/l01-constantine-and-the-edict-of-milan": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 20,
-      "words": 904
-    },
-    "church-history/m03-constantine-and-the-imperial-church/l02-arius-and-the-council-of-nicaea": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 33,
-      "words": 859
-    },
-    "church-history/m03-constantine-and-the-imperial-church/l03-athanasius-cappadocians-and-constantinople": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 815
-    },
-    "church-history/m03-constantine-and-the-imperial-church/l04-rise-of-monasticism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 3
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 17,
-      "words": 868
-    },
-    "church-history/m04-fathers-councils-and-divisions/l01-augustine-of-hippo": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 36,
-      "words": 788
-    },
-    "church-history/m04-fathers-councils-and-divisions/l02-jerome-ambrose-and-chrysostom": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 16,
-      "words": 840
-    },
-    "church-history/m04-fathers-councils-and-divisions/l03-ephesus-and-chalcedon": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 3
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 24,
-      "words": 788
-    },
-    "church-history/m04-fathers-councils-and-divisions/l04-churches-beyond-chalcedon": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 159,
-      "words": 832
-    },
-    "church-history/m04-fathers-councils-and-divisions/l05-fall-of-rome-benedict-and-gregory": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 33,
-      "words": 792
-    },
-    "church-history/m05-the-early-medieval-church/l01-missions-to-ireland-britain-and-germany": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 26,
-      "words": 809
-    },
-    "church-history/m05-the-early-medieval-church/l02-the-papacy-and-charlemagne": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 146,
-      "words": 904
-    },
-    "church-history/m05-the-early-medieval-church/l03-christians-under-islam": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 51,
-      "words": 816
-    },
-    "church-history/m05-the-early-medieval-church/l04-church-of-the-east-in-asia": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 41,
-      "words": 812
-    },
-    "church-history/m05-the-early-medieval-church/l05-byzantium-and-iconoclasm": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 27,
-      "words": 753
-    },
-    "church-history/m05-the-early-medieval-church/l06-cyril-methodius-and-the-slavs": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 29,
-      "words": 833
-    },
-    "church-history/m06-the-high-medieval-church/l01-monastic-and-papal-reform": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 220,
-      "words": 841
-    },
-    "church-history/m06-the-high-medieval-church/l02-east-west-schism-of-1054": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 762
-    },
-    "church-history/m06-the-high-medieval-church/l03-the-crusades": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 25,
-      "words": 776
-    },
-    "church-history/m06-the-high-medieval-church/l04-francis-dominic-and-the-friars": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 20,
-      "words": 811
-    },
-    "church-history/m06-the-high-medieval-church/l05-universities-and-scholasticism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 33,
-      "words": 986
-    },
-    "church-history/m06-the-high-medieval-church/l06-dissent-and-the-inquisition": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 24,
-      "words": 851
-    },
-    "church-history/m07-the-late-medieval-church/l01-avignon-and-the-western-schism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 25,
-      "words": 870
-    },
-    "church-history/m07-the-late-medieval-church/l02-wycliffe-hus-and-dissent": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 30,
-      "words": 850
-    },
-    "church-history/m07-the-late-medieval-church/l03-mystics-and-lay-devotion": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 31,
-      "words": 919
-    },
-    "church-history/m07-the-late-medieval-church/l04-renaissance-humanism-and-erasmus": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 39,
-      "words": 896
-    },
-    "church-history/m07-the-late-medieval-church/l05-fall-of-constantinople-and-russia": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 91,
-      "words": 817
-    },
-    "church-history/m08-the-protestant-reformations/l01-luther-and-wittenberg": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 12,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 20,
-      "words": 784
-    },
-    "church-history/m08-the-protestant-reformations/l02-the-lutheran-reformation-spreads": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 22,
-      "words": 855
-    },
-    "church-history/m08-the-protestant-reformations/l03-zwingli-and-reformed-beginnings": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "quotation"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 16,
-      "words": 831
-    },
-    "church-history/m08-the-protestant-reformations/l04-calvin-and-geneva": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 25,
-      "words": 825
-    },
-    "church-history/m08-the-protestant-reformations/l05-anabaptists-and-radical-reformers": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 3
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 26,
-      "words": 785
-    },
-    "church-history/m08-the-protestant-reformations/l06-english-and-scottish-reformations": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 3
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 859
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l01-council-of-trent": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 31,
-      "words": 839
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l02-jesuits-and-catholic-spirituality": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 132,
-      "words": 853
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l03-catholic-missions-worldwide": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 961
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l04-wars-of-religion-and-westphalia": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 43,
-      "words": 783
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l05-puritans-and-pietists": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 31,
-      "words": 798
-    },
-    "church-history/m09-catholic-reform-and-the-confessional-age/l06-orthodoxy-under-ottomans-and-tsars": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 24,
-      "words": 830
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l01-science-enlightenment-and-faith": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 24,
-      "words": 765
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l02-wesley-and-methodism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 32,
-      "words": 864
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l03-the-great-awakenings": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 35,
-      "words": 864
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l04-the-modern-missionary-movement": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 5
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 28,
-      "words": 958
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l05-slavery-abolition-and-the-black-church": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual",
-          "tts"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 32,
-      "words": 834
-    },
-    "church-history/m10-enlightenment-revival-and-missions/l06-vatican-i-and-catholic-revival": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 30,
-      "words": 837
-    },
-    "church-history/m11-the-church-in-the-modern-world/l01-liberal-theology-and-its-critics": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 203,
-      "words": 845
-    },
-    "church-history/m11-the-church-in-the-modern-world/l02-birth-of-pentecostalism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 29,
-      "words": 812
-    },
-    "church-history/m11-the-church-in-the-modern-world/l03-fundamentalist-modernist-controversy": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 36,
-      "words": 852
-    },
-    "church-history/m11-the-church-in-the-modern-world/l04-churches-under-nazism-and-communism": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 45,
-      "words": 861
-    },
-    "church-history/m11-the-church-in-the-modern-world/l05-the-ecumenical-movement": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 35,
-      "words": 819
-    },
-    "church-history/m11-the-church-in-the-modern-world/l06-civil-rights-and-the-church": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "quotation"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 202,
-      "words": 842
-    },
-    "church-history/m12-global-christianity-today/l01-second-vatican-council": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "coherence",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 38,
-      "words": 862
-    },
-    "church-history/m12-global-christianity-today/l02-evangelicals-and-lausanne": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 2,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 39,
-      "words": 906
-    },
-    "church-history/m12-global-christianity-today/l03-christianity-in-africa": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "clarity",
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 2
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 21,
-      "words": 861
-    },
-    "church-history/m12-global-christianity-today/l04-christianity-in-latin-america": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 7
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 627,
-      "words": 792
-    },
-    "church-history/m12-global-christianity-today/l05-christianity-in-asia": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [
-          "factual"
-        ],
-        "date": "2026-10-27",
-        "edits": 1
-      },
-      "fixes": [],
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 19,
-      "words": 775
-    },
-    "church-history/m12-global-christianity-today/l06-the-church-today": {
-      "date": "2026-10-03",
-      "draft": "gemini:gemini-3.1-flash-lite",
-      "expert_review": {
-        "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
-        "categories": [],
-        "date": "2026-10-27",
-        "edits": 0
-      },
-      "fixes": [],
-      "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.1-flash-lite",
-      "seconds": 27,
-      "words": 919
-    },
-    "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l01-task-of-the-church-historian": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 1192,
-      "words": 897
-    },
-    "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l02-primary-sources-and-critical-analysis": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 12,
-      "words": 992
-    },
-    "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l03-providence-and-social-history": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 14,
-      "words": 715
-    },
-    "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l04-problem-of-periodization": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 14,
-      "words": 884
-    },
-    "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l05-decentering-the-european-narrative": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [
-        "gemini:gemini-2.5-flash"
-      ],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 21,
-      "words": 775
-    },
-    "church-history/m81-upper-division/m02-development-of-christian-doctrine/l01-lex-orandi-lex-credendi": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 15,
-      "words": 857
-    },
-    "church-history/m81-upper-division/m02-development-of-christian-doctrine/l02-cappadocian-legacy-and-trinitarianism": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 5,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 12,
-      "words": 819
-    },
-    "church-history/m81-upper-division/m02-development-of-christian-doctrine/l03-christology-in-the-syriac-tradition": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 10,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 20,
-      "words": 796
-    },
-    "church-history/m81-upper-division/m02-development-of-christian-doctrine/l04-grace-and-nature-in-western-thought": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 11,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 19,
-      "words": 873
-    },
-    "church-history/m81-upper-division/m02-development-of-christian-doctrine/l05-sacramental-system-and-scholasticism": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 23,
-      "words": 761
-    },
-    "church-history/m81-upper-division/m03-church-state-and-political-theology/l01-two-swords-and-christendom": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 13,
-      "words": 896
-    },
-    "church-history/m81-upper-division/m03-church-state-and-political-theology/l02-magisterial-reformation-and-state-churches": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "groq:openai/gpt-oss-120b",
-      "review_issues": 8,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.5-flash-lite",
-      "seconds": 22,
-      "words": 835
-    },
-    "church-history/m81-upper-division/m03-church-state-and-political-theology/l03-religious-liberty-and-the-radical-tradition": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 627,
-      "words": 731
-    },
-    "church-history/m81-upper-division/m03-church-state-and-political-theology/l04-church-in-the-age-of-revolution": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 53,
-      "words": 753
-    },
-    "church-history/m81-upper-division/m03-church-state-and-political-theology/l05-political-witness-and-liberation-theology": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 40,
-      "words": 872
-    },
-    "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l01-deaconesses-and-martyrs-of-antiquity": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 55,
-      "words": 849
-    },
-    "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l02-desert-mothers-and-medieval-mystics": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 6,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 30,
-      "words": 761
-    },
-    "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l03-women-of-the-reformation-era": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 43,
-      "words": 964
-    },
-    "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l04-missionary-movement-and-leadership": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 39,
-      "words": 807
-    },
-    "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l05-modern-debates-on-womens-ordination": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 48,
-      "words": 892
-    },
-    "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l01-byzantine-synthesis-and-hesychasm": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 22,
-      "words": 818
-    },
-    "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l02-slavic-missions-and-russian-orthodoxy": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 49,
-      "words": 782
-    },
-    "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l03-coptic-and-ethiopian-traditions": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 1,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 658,
-      "words": 782
-    },
-    "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l04-syriac-christianity-and-the-silk-road": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 60,
-      "words": 928
-    },
-    "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l05-orthodoxy-in-the-contemporary-diaspora": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 7,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-3.6-flash",
-      "seconds": 70,
-      "words": 760
-    },
-    "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l01-rise-of-biblical-criticism": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-3.6-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "gemini:gemini-2.5-flash",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 212,
-      "words": 842
-    },
-    "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l02-neo-orthodoxy-and-the-crisis-of-modernity": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 3,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 47,
-      "words": 814
-    },
-    "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l03-vatican-ii-and-catholic-modernity": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 9,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 50,
-      "words": 764
-    },
-    "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l04-pentecostalism-as-a-global-phenomenon": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 4,
-      "review_verdict": "revise",
-      "revise": "gemini:gemini-2.5-flash",
-      "seconds": 31,
-      "words": 904
-    },
-    "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l05-church-in-the-mid-2020s": {
-      "date": "2026-12-21",
-      "draft": "gemini:gemini-2.5-flash",
-      "fixes": [],
-      "level": "advanced",
-      "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "review_issues": 0,
-      "review_verdict": "pass",
-      "revise": "skipped (review passed)",
-      "seconds": 29,
-      "words": 703
-    }
+ "lessons": {
+  "church-history/m01-the-apostolic-church/l01-jewish-world-of-jesus": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 34,
+   "words": 841
   },
-  "outline": {
-    "date": "2026-10-02",
-    "hand_edit": "logs/hand_edit_outlines_wave2.py (2026-10-02)",
-    "hand_reviewed": true,
-    "model": "gemini:gemini-3.5-flash-lite",
-    "raw": "outline-raw-church-history-20261002-182052.json",
-    "review_date": "2026-10-02",
-    "review_edit": "logs/review_edit_outlines_wave2_psy_ush_ch.py (2026-10-02)"
+  "church-history/m01-the-apostolic-church/l02-pentecost-and-the-jerusalem-church": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 3
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 45,
+   "words": 778
   },
-  "outline_advanced": {
-    "date": "2026-12-14",
-    "hand_reviewed": false,
-    "model": "gemini:gemini-3-flash-preview"
+  "church-history/m01-the-apostolic-church/l03-paul-and-the-gentile-mission": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 32,
+   "words": 850
   },
-  "outline_masters": {
-    "date": "2026-12-21",
-    "hand_reviewed": true,
-    "model": "gemini-neon-high"
+  "church-history/m01-the-apostolic-church/l04-early-worship-and-leadership": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 135,
+   "words": 782
+  },
+  "church-history/m01-the-apostolic-church/l05-parting-of-the-ways": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 25,
+   "words": 806
+  },
+  "church-history/m02-the-church-of-the-martyrs/l01-persecution-under-rome": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 42,
+   "words": 870
+  },
+  "church-history/m02-the-church-of-the-martyrs/l02-the-apologists": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 24,
+   "words": 787
+  },
+  "church-history/m02-the-church-of-the-martyrs/l03-gnosticism-and-marcion": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 36,
+   "words": 850
+  },
+  "church-history/m02-the-church-of-the-martyrs/l04-rule-of-faith-bishops-and-canon": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 35,
+   "words": 807
+  },
+  "church-history/m02-the-church-of-the-martyrs/l05-irenaeus-tertullian-origen-and-cyprian": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 22,
+   "words": 796
+  },
+  "church-history/m03-constantine-and-the-imperial-church/l01-constantine-and-the-edict-of-milan": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 20,
+   "words": 904
+  },
+  "church-history/m03-constantine-and-the-imperial-church/l02-arius-and-the-council-of-nicaea": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 33,
+   "words": 859
+  },
+  "church-history/m03-constantine-and-the-imperial-church/l03-athanasius-cappadocians-and-constantinople": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 815
+  },
+  "church-history/m03-constantine-and-the-imperial-church/l04-rise-of-monasticism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 3
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 17,
+   "words": 868
+  },
+  "church-history/m04-fathers-councils-and-divisions/l01-augustine-of-hippo": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 36,
+   "words": 788
+  },
+  "church-history/m04-fathers-councils-and-divisions/l02-jerome-ambrose-and-chrysostom": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 16,
+   "words": 840
+  },
+  "church-history/m04-fathers-councils-and-divisions/l03-ephesus-and-chalcedon": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 3
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 24,
+   "words": 788
+  },
+  "church-history/m04-fathers-councils-and-divisions/l04-churches-beyond-chalcedon": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 159,
+   "words": 832
+  },
+  "church-history/m04-fathers-councils-and-divisions/l05-fall-of-rome-benedict-and-gregory": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 33,
+   "words": 792
+  },
+  "church-history/m05-the-early-medieval-church/l01-missions-to-ireland-britain-and-germany": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 26,
+   "words": 809
+  },
+  "church-history/m05-the-early-medieval-church/l02-the-papacy-and-charlemagne": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 146,
+   "words": 904
+  },
+  "church-history/m05-the-early-medieval-church/l03-christians-under-islam": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 51,
+   "words": 816
+  },
+  "church-history/m05-the-early-medieval-church/l04-church-of-the-east-in-asia": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 41,
+   "words": 812
+  },
+  "church-history/m05-the-early-medieval-church/l05-byzantium-and-iconoclasm": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 27,
+   "words": 753
+  },
+  "church-history/m05-the-early-medieval-church/l06-cyril-methodius-and-the-slavs": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 29,
+   "words": 833
+  },
+  "church-history/m06-the-high-medieval-church/l01-monastic-and-papal-reform": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 220,
+   "words": 841
+  },
+  "church-history/m06-the-high-medieval-church/l02-east-west-schism-of-1054": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 762
+  },
+  "church-history/m06-the-high-medieval-church/l03-the-crusades": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 25,
+   "words": 776
+  },
+  "church-history/m06-the-high-medieval-church/l04-francis-dominic-and-the-friars": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 20,
+   "words": 811
+  },
+  "church-history/m06-the-high-medieval-church/l05-universities-and-scholasticism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 33,
+   "words": 986
+  },
+  "church-history/m06-the-high-medieval-church/l06-dissent-and-the-inquisition": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 24,
+   "words": 851
+  },
+  "church-history/m07-the-late-medieval-church/l01-avignon-and-the-western-schism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 25,
+   "words": 870
+  },
+  "church-history/m07-the-late-medieval-church/l02-wycliffe-hus-and-dissent": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 30,
+   "words": 850
+  },
+  "church-history/m07-the-late-medieval-church/l03-mystics-and-lay-devotion": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 31,
+   "words": 919
+  },
+  "church-history/m07-the-late-medieval-church/l04-renaissance-humanism-and-erasmus": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 39,
+   "words": 896
+  },
+  "church-history/m07-the-late-medieval-church/l05-fall-of-constantinople-and-russia": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 91,
+   "words": 817
+  },
+  "church-history/m08-the-protestant-reformations/l01-luther-and-wittenberg": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 12,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 20,
+   "words": 784
+  },
+  "church-history/m08-the-protestant-reformations/l02-the-lutheran-reformation-spreads": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 22,
+   "words": 855
+  },
+  "church-history/m08-the-protestant-reformations/l03-zwingli-and-reformed-beginnings": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "quotation"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 16,
+   "words": 831
+  },
+  "church-history/m08-the-protestant-reformations/l04-calvin-and-geneva": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 25,
+   "words": 825
+  },
+  "church-history/m08-the-protestant-reformations/l05-anabaptists-and-radical-reformers": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 3
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 26,
+   "words": 785
+  },
+  "church-history/m08-the-protestant-reformations/l06-english-and-scottish-reformations": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 3
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 859
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l01-council-of-trent": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 31,
+   "words": 839
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l02-jesuits-and-catholic-spirituality": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 132,
+   "words": 853
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l03-catholic-missions-worldwide": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 961
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l04-wars-of-religion-and-westphalia": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 43,
+   "words": 783
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l05-puritans-and-pietists": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 31,
+   "words": 798
+  },
+  "church-history/m09-catholic-reform-and-the-confessional-age/l06-orthodoxy-under-ottomans-and-tsars": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 24,
+   "words": 830
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l01-science-enlightenment-and-faith": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 24,
+   "words": 765
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l02-wesley-and-methodism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 32,
+   "words": 864
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l03-the-great-awakenings": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 35,
+   "words": 864
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l04-the-modern-missionary-movement": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 5
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 28,
+   "words": 958
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l05-slavery-abolition-and-the-black-church": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual",
+     "tts"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 32,
+   "words": 834
+  },
+  "church-history/m10-enlightenment-revival-and-missions/l06-vatican-i-and-catholic-revival": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 30,
+   "words": 837
+  },
+  "church-history/m11-the-church-in-the-modern-world/l01-liberal-theology-and-its-critics": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 203,
+   "words": 845
+  },
+  "church-history/m11-the-church-in-the-modern-world/l02-birth-of-pentecostalism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 29,
+   "words": 812
+  },
+  "church-history/m11-the-church-in-the-modern-world/l03-fundamentalist-modernist-controversy": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 36,
+   "words": 852
+  },
+  "church-history/m11-the-church-in-the-modern-world/l04-churches-under-nazism-and-communism": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 45,
+   "words": 861
+  },
+  "church-history/m11-the-church-in-the-modern-world/l05-the-ecumenical-movement": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 35,
+   "words": 819
+  },
+  "church-history/m11-the-church-in-the-modern-world/l06-civil-rights-and-the-church": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "quotation"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 202,
+   "words": 842
+  },
+  "church-history/m12-global-christianity-today/l01-second-vatican-council": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "coherence",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 38,
+   "words": 862
+  },
+  "church-history/m12-global-christianity-today/l02-evangelicals-and-lausanne": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 2,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 39,
+   "words": 906
+  },
+  "church-history/m12-global-christianity-today/l03-christianity-in-africa": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "clarity",
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 2
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 21,
+   "words": 861
+  },
+  "church-history/m12-global-christianity-today/l04-christianity-in-latin-america": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 7
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 627,
+   "words": 792
+  },
+  "church-history/m12-global-christianity-today/l05-christianity-in-asia": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [
+     "factual"
+    ],
+    "date": "2026-10-27",
+    "edits": 1
+   },
+   "fixes": [],
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 19,
+   "words": 775
+  },
+  "church-history/m12-global-christianity-today/l06-the-church-today": {
+   "date": "2026-10-03",
+   "draft": "gemini:gemini-3.1-flash-lite",
+   "expert_review": {
+    "by": "Claude (Opus 5.5) expert reviewer + independent verifier",
+    "categories": [],
+    "date": "2026-10-27",
+    "edits": 0
+   },
+   "fixes": [],
+   "review": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.1-flash-lite",
+   "seconds": 27,
+   "words": 919
+  },
+  "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l01-task-of-the-church-historian": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 1192,
+   "words": 897
+  },
+  "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l02-primary-sources-and-critical-analysis": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 12,
+   "words": 992
+  },
+  "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l03-providence-and-social-history": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 14,
+   "words": 715
+  },
+  "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l04-problem-of-periodization": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 14,
+   "words": 884
+  },
+  "church-history/m81-upper-division/m01-historiography-and-the-historians-craft/l05-decentering-the-european-narrative": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [
+    "gemini:gemini-2.5-flash"
+   ],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 21,
+   "words": 775
+  },
+  "church-history/m81-upper-division/m02-development-of-christian-doctrine/l01-lex-orandi-lex-credendi": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 15,
+   "words": 857
+  },
+  "church-history/m81-upper-division/m02-development-of-christian-doctrine/l02-cappadocian-legacy-and-trinitarianism": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 5,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 12,
+   "words": 819
+  },
+  "church-history/m81-upper-division/m02-development-of-christian-doctrine/l03-christology-in-the-syriac-tradition": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 10,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 20,
+   "words": 796
+  },
+  "church-history/m81-upper-division/m02-development-of-christian-doctrine/l04-grace-and-nature-in-western-thought": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 11,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 19,
+   "words": 873
+  },
+  "church-history/m81-upper-division/m02-development-of-christian-doctrine/l05-sacramental-system-and-scholasticism": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 23,
+   "words": 761
+  },
+  "church-history/m81-upper-division/m03-church-state-and-political-theology/l01-two-swords-and-christendom": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 13,
+   "words": 896
+  },
+  "church-history/m81-upper-division/m03-church-state-and-political-theology/l02-magisterial-reformation-and-state-churches": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "groq:openai/gpt-oss-120b",
+   "review_issues": 8,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.5-flash-lite",
+   "seconds": 22,
+   "words": 835
+  },
+  "church-history/m81-upper-division/m03-church-state-and-political-theology/l03-religious-liberty-and-the-radical-tradition": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 627,
+   "words": 731
+  },
+  "church-history/m81-upper-division/m03-church-state-and-political-theology/l04-church-in-the-age-of-revolution": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 53,
+   "words": 753
+  },
+  "church-history/m81-upper-division/m03-church-state-and-political-theology/l05-political-witness-and-liberation-theology": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 40,
+   "words": 872
+  },
+  "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l01-deaconesses-and-martyrs-of-antiquity": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 55,
+   "words": 849
+  },
+  "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l02-desert-mothers-and-medieval-mystics": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 6,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 30,
+   "words": 761
+  },
+  "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l03-women-of-the-reformation-era": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 43,
+   "words": 964
+  },
+  "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l04-missionary-movement-and-leadership": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 39,
+   "words": 807
+  },
+  "church-history/m81-upper-division/m04-women-in-the-christian-tradition/l05-modern-debates-on-womens-ordination": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 48,
+   "words": 892
+  },
+  "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l01-byzantine-synthesis-and-hesychasm": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 22,
+   "words": 818
+  },
+  "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l02-slavic-missions-and-russian-orthodoxy": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 49,
+   "words": 782
+  },
+  "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l03-coptic-and-ethiopian-traditions": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 1,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 658,
+   "words": 782
+  },
+  "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l04-syriac-christianity-and-the-silk-road": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 60,
+   "words": 928
+  },
+  "church-history/m81-upper-division/m05-eastern-orthodoxy-and-oriental-christianity/l05-orthodoxy-in-the-contemporary-diaspora": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 7,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-3.6-flash",
+   "seconds": 70,
+   "words": 760
+  },
+  "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l01-rise-of-biblical-criticism": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-3.6-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "gemini:gemini-2.5-flash",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 212,
+   "words": 842
+  },
+  "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l02-neo-orthodoxy-and-the-crisis-of-modernity": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 3,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 47,
+   "words": 814
+  },
+  "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l03-vatican-ii-and-catholic-modernity": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 9,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 50,
+   "words": 764
+  },
+  "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l04-pentecostalism-as-a-global-phenomenon": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 4,
+   "review_verdict": "revise",
+   "revise": "gemini:gemini-2.5-flash",
+   "seconds": 31,
+   "words": 904
+  },
+  "church-history/m81-upper-division/m06-christianity-and-the-intellectual-challenge/l05-church-in-the-mid-2020s": {
+   "date": "2026-12-21",
+   "draft": "gemini:gemini-2.5-flash",
+   "fixes": [],
+   "independent_verification": {
+    "date": "2026-12-25",
+    "edits_applied": 0,
+    "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+    "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+    "verdict": "pass"
+   },
+   "level": "advanced",
+   "review": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "review_issues": 0,
+   "review_verdict": "pass",
+   "revise": "skipped (review passed)",
+   "seconds": 29,
+   "words": 703
   }
+ },
+ "outline": {
+  "date": "2026-10-02",
+  "hand_edit": "logs/hand_edit_outlines_wave2.py (2026-10-02)",
+  "hand_reviewed": true,
+  "model": "gemini:gemini-3.5-flash-lite",
+  "raw": "outline-raw-church-history-20261002-182052.json",
+  "review_date": "2026-10-02",
+  "review_edit": "logs/review_edit_outlines_wave2_psy_ush_ch.py (2026-10-02)"
+ },
+ "outline_advanced": {
+  "date": "2026-12-14",
+  "hand_reviewed": false,
+  "model": "gemini:gemini-3-flash-preview"
+ },
+ "outline_masters": {
+  "date": "2026-12-21",
+  "hand_reviewed": true,
+  "model": "gemini-neon-high"
+ }
 }

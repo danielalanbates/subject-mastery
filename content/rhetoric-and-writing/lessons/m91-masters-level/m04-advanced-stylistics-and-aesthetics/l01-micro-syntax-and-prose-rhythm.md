@@ -34,6 +34,8 @@ Students should also analyze endings beloved novels cadentially. Closures reveal
 
 Students should also diagram clause embeddings tree wise. Hierarchies become visible structural maps. Diagrams support syntactic instruction.
 
+Students should also smooth cadences aloud rehearsal wise. Spoken tuning reveals awkward suspensions. Voice edits syntax effectively.
+
 ## Key ideas
 - Micro syntax clause lengths arrangements periodic loose suspensive sentence structures.
 - Williams Joseph Style lessons clarity concision coherence subjects actions characters.

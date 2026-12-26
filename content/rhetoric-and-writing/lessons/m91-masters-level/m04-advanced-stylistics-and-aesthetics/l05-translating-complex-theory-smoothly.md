@@ -32,6 +32,8 @@ Students should also footnote untranslatable terms first occurrences. Glosses si
 
 Students should also build analogy banks theory concepts. Reusable examples accelerate translation drafting. Banks improve consistency popularizations.
 
+Students should also consult bilingual scholars terminology wise. Native expertise prevents calque errors frequent. Consultation improves gloss accuracy.
+
 ## Key ideas
 - Theory translation terminology glossing jargon scaffolding exemplification analogy accessibility.
 - Untranslatables Bourdieu field terms strategic retention glossed precision traditions.

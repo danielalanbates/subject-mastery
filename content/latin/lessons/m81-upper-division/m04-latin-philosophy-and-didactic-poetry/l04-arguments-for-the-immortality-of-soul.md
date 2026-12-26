@@ -18,7 +18,7 @@ Immortality arguments modern philosophy survivals students preview evaluations. 
 Body soul dualisms arguments ancient students compare materialist alternatives. Lucretius soul atoms dissolution previous lesson mortal therapies same conclusion different premises. Students should juxtapose Platonic separable souls Epicurean corporeal souls proofs fears therapies. Arguments immortality soul advanced level is dualisms materialisms ancient philosophy confrontations. Souls divided. Atoms dissolve. Therapies differ.
 
 Consolatory functions immortality arguments students acknowledge persuasive purposes philosophies. Grief deaths loved ones hopes reunions assurances doctrines communities rituals support. Students should evaluate arguments logical merits pastoral functions distinctly without conflating. Advanced level analysis separates proof comfort claims. Hopes console. Arguments test.
-
+ Juxtaposing mortal materialist therapies same conclusions clarifies arguments premises actually carry weight.
 
 ## Key ideas
 - Platonic immortality arguments cyclical recollection affinity final cause Phaedo Cicero traditions transmit.

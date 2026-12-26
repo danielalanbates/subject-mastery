@@ -18,7 +18,7 @@ Stoicism later receptions Renaissance Neostoicism Lips Seneca readings early mod
 Stoic physics theology ethics unity students should grasp system indivisibility. Logic physics ethics parts philosophy egg shell yolk white analogies Stoic systems. Latin authors ethical excerpts physics theologies contexts letters tragedies presuppose systems. Students reading Seneca letters should recall doctrines cosmologies fates grounding exercises. Stoic ethics Latin literature advanced level is system parts literary selections. Eggshells break. Systems cohere.
 
 Modern Stoicism popular revivals students assess critically sources. Self help Stoic quotations exercises decontextualized Roman texts ancient doctrines distortions. Students should distinguish ancient systems contemporary appropriations evidence. Ethics Latin literature advanced level is historical doctrines modern receptions judgements. Ancients systematize. Moderns excerpt. Scholars distinguish.
-
+ System unity reminders prevent students treating letter excerpts floating self help maxims alone.
 
 ## Key ideas
 - Stoic ethics virtue only good externals preferred indifferents dichotomy control judgments assents.

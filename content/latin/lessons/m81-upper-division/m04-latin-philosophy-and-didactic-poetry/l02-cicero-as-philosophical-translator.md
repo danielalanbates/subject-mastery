@@ -18,7 +18,7 @@ Latin philosophical vocabulary afterlife students trace Seneca Boethius medieval
 Cicero De Re Publica fragments Somnium political philosophy translation Roman constitution mixed government arguments. Scipio circle statesmen best practicable regimes degeneration cycles justice foundations. Students should read fragments Macrobius dream transmissions political thought Latin vocabularies. Translator advanced level is political philosophy Roman republicanisms. Republics theorized Latin.
 
 Cicero philosophical works lost incomplete transmissions students survey. Hortensius protreptic urging philosophy Augustine converted readings lost text effects. Students should appreciate fragmentary Cicero corpus reception histories. Translator advanced level is fragmentary philosophical heritage. Losses shape traditions. Survivals guide.
-
+ Fragmentary survivals Macrobius dream transmissions political vocabulary students trace carefully contexts.
 
 ## Key ideas
 - Cicero translates Greek schools doctrines dialogues treatises Roman adaptations exempla contexts.

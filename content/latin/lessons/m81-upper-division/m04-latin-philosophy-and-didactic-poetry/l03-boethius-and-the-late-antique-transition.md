@@ -18,7 +18,7 @@ Boethius afterlife medieval reception students survey commentaries translations 
 Boethius fate providence argument book four students should formalize carefully. Providence divine reason simplicity eternity fate temporal unfolding chains causes God's foresight knowledge future contingents freedom compatibilities. Evil privation good arguments Theodicy problems prisoner objections Philosophy replies. Late antique transition advanced level is providence fate theology philosophy systems. Providence orders. Fate unfolds. Freedom argued.
 
 Boethius musical treatise quadrivium harmonic ratios students glimpse transmission. De institutione musica Greek harmonic sciences Latin medieval music theory foundations. Astronomy arithmetic geometry curricular plans unrealized death Latin sciences transmissions partial. Transition advanced level is quadrivium preservation fragments. Musica teaches ratios. Sciences await translators.
-
+ Providence fate formalizations reward diagramming arguments chains causes God's eternal present knowledge.
 
 ## Key ideas
 - Boethius senator fall Theodoric execution Consolation Philosophy Neoplatonic Christian prison dialogue wrote.

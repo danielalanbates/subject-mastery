@@ -26,6 +26,8 @@ Students should also address climate change impacts on buildings. Extreme weathe
 
 Students should also digitize inventories for disaster recovery. Offsite copies preserve records copies. Documentation redundancy supports insurance claims. Digital backups are preventive conservation too.
 
+Students should also quarantine incoming objects initially. New acquisitions bring pests and pollutants.
+
 ## Key ideas
 - Registrar documentation accession deaccession loans inventories policies procedures governance.
 - Environments temperature humidity light pollutants storage enclosures housing standards.

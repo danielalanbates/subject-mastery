@@ -30,6 +30,8 @@ Students should also analyze thresholds and entry sequences. First rooms frame w
 
 Curators should also test sightlines with full scale mockups. Spatial surprises emerge only in three dimensional space.
 
+Students should also document wall colors and lighting. Display conditions are historical evidence too.
+
 ## Key ideas
 - Barr MoMA diagrams chronologies salon hangings white cube neutrality contexts displays.
 - Critical curating authorship interventions counter exhibitions rehangings reclamings sightlines.

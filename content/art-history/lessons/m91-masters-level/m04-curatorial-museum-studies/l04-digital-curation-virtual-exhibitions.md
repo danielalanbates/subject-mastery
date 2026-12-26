@@ -26,6 +26,8 @@ Students should also address three dimensional scanning and printing. Surrogates
 
 Students should also plan platform exit strategies. Vendors fold and formats expire. Exportable archives survive migrations. Longevity planning is curatorial responsibility always.
 
+Students should also caption videos and transcribe audio fully. Accessibility is curatorial quality.
+
 ## Key ideas
 - Google Arts Culture platforms gigapixel imaging IIIF viewers ultrahigh resolution galleries.
 - Virtual navigation tours hotspots stories pathways interactives annotations layers narratives.

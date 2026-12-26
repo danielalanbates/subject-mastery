@@ -26,6 +26,8 @@ Students should also recruit outsider readers clarity tests. Non specialists exp
 
 Students should also map subfields neighboring debates anticipations. Adjacent literatures offer tools cautions. Boundary awareness enriches gap positioning.
 
+Students should also record dead ends scopings failed honestly. Logs prevent repeated wanderings field mapping wise. Failures teach terrain scholars.
+
 ## Key ideas
 - Literature reviews syntheses fields debates schools gaps niches territories conversations.
 - Swales create niche establish occupy moves research article introductions territory.

@@ -26,6 +26,8 @@ Students should also celebrate milestones progress thesis wise. Defenses mark tr
 
 Students should also sleep eat defense days before properly. Fatigue degrades oral performance measurably candidates. Rest is preparation strategy wise.
 
+Students should also archive defense feedback letters filed. Examiner comments guide revision work postdefense. Records document scholarly development trajectories.
+
 ## Key ideas
 - Prospectus defense timed pitches presentation structures contributions feasibility summaries.
 - Question handling clarifications challenges graceful concessions firm defenses performances.

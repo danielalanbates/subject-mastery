@@ -26,6 +26,8 @@ Students should also date thesis statement versions tracked. Evolution documents
 
 Students should also align thesis variants chapter claims matrix wise. Coherence checks expose drift claims across chapters. Matrices ensure consistency arguments.
 
+Students should also workshop thesis statements peer readers diverse. Fresh eyes catch assumed knowledge gaps. Community improves claim clarity.
+
 ## Key ideas
 - Thesis statements arguable contestable claims precision scope formulations assertions.
 - Topic to question to thesis conversions claims arguments topics statements.

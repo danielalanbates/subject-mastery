@@ -26,6 +26,8 @@ Students should also workshop chapter orders mock readings through. Sequence con
 
 Students should also color code chapter dependencies visual wise. Diagrams expose overloaded bridge chapters quickly. Visual planning improves architecture.
 
+Students should also test chapter titles claim clarity signaling. Vague titles hide weak architectures outlines. Assertive titles guide readers honestly.
+
 ## Key ideas
 - Chapter functions sequences dependencies burdens standalone coherence integration balances.
 - Cumulative arcs roadmaps prerequisites payoffs introductions conclusions bookends.

@@ -30,7 +30,8 @@ Students should also collect Adagia proverbs copiousness style exercises. Abunda
 
 Students should also situate Folly praise Reformation dangers religious contexts. Confessional risks shaped satire humanist circulation Europe.
 
-Students should also analyze Greek Testament Erasmus philology scriptural. Ad fontes methods grounded reform theology very textually indeed today now.
+Students should also analyze Greek Testament Erasmus philology scriptural. Ad fontes methods grounded reform theology very textually Students should keep this checklist beside them when drafting seminar papers throughout the module.
+
 
 ## Key ideas
 - Erasmus Praise Folly Stultitiae Laus persona Folly self praise ironic satire voice.

@@ -2,7 +2,7 @@
 
 Introduction to quantum electronic devices covers qubits fabricated semiconductor superconducting platforms. Single electron transistors Cooper pair boxes illustrate charge quantum devices. Students should master two level systems before device fabrication studies. Qubits first prevents quantum hype confusion here.
 
-Students should begin with two level quantum systems foundationally. Superposition states qubit bases computational defining. Students should represent qubit states Bloch sphere using? Students should represent qubit states carefully. Careful geometry grounds quantum control intuition here.
+Students should begin with two level quantum systems foundationally. Superposition states qubit bases computational defining. Students should represent qubit states using Bloch sphere geometry carefully. Careful geometry grounds quantum control intuition here.
 
 Students should also study superconducting transmon qubits architecture carefully. Josephson junctions shunting capacitors anharmonic oscillators forming transmons. Students should analyze transmon spectra anharmonicity wise sample. Analysis shows qubit isolation level transitions here.
 

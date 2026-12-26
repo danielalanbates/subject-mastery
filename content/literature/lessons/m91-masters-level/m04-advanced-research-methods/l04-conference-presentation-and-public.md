@@ -28,6 +28,8 @@ Students should also network follow ups after conferences. Emails thanking hosts
 
 Students should also moderate panels with time discipline firmly. Kind interruption protects discussion quality. Facilitation is intellectual hospitality practiced.
 
+Students should also collect business cards and contacts systematically. Conference networks decay without follow up.
+
 ## Key ideas
 - Twenty minute papers panels posters workshops keynotes discussants audiences presentations.
 - Q and A handling timed rehearsal pacing professional courtesy delivery skills.

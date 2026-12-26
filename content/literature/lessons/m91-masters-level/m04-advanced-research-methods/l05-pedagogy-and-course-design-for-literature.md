@@ -28,6 +28,8 @@ Students should also collect midcourse student feedback formatively. Early corre
 
 Students should also align office hours with assignment cycles. Help arrives when students need it most. Availability design is pedagogy design truly.
 
+Students should also pilot new assignments with small groups. Early trials reveal unclear instructions quickly.
+
 ## Key ideas
 - Backward design Wiggins McTighe outcomes assessments units scaffolds alignment stages.
 - UDL multiple means representation action expression engagement inclusive accessible teaching.

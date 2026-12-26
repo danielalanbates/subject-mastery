@@ -26,6 +26,8 @@ Students should also consider algorithmic bias in NLP tools. Tokenizers and mode
 
 Students should also design visualizations for argument, not decoration. Charts should reveal patterns honestly. Axis choices and omissions mislead easily. Visual rhetoric belongs in methods training very properly.
 
+Students should also version corpora with changelogs. Text additions change distant results measurably.
+
 ## Key ideas
 - Moretti distant reading graphs maps trees corpus world literature scaled analysis.
 - OCR cleaning tokenization corpus representativeness copyright preservation sampling biases.

@@ -28,6 +28,8 @@ Students should also handle fragile materials conservatively. Pencils, clean han
 
 Students should also request letters and diaries around manuscripts. Context files explain gaps in drafts. Correspondence is manuscript ecosystem evidence vitally.
 
+Students should also log every box consulted precisely. Citation trails support later verification efforts.
+
 ## Key ideas
 - Finding aids inventories repositories primary sources requests permissions reproduction citation design.
 - Paleography scripts hands inks codicology watermarks quires gatherings ruling pricking descriptions.

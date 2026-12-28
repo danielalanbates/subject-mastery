@@ -370,197 +370,197 @@
       "title": "Upper Division",
       "level": "advanced",
       "status": "planned",
-      "summary": "World Religions at the level of the upper-division courses a major takes in the third and fourth years.",
+      "summary": "Upper-division religious studies: advanced methods, philosophy of religion, comparative theology, sociology, hermeneutics, and global ethics.",
       "modules": [
         {
-          "id": "m01-critical-theories-of-religion",
-          "title": "Critical Theories of Religion",
-          "summary": "Learners will analyze the foundational sociological and psychological frameworks that shaped the modern academic study of religious phenomena.",
+          "id": "m01-advanced-methodologies-in-religious-studies",
+          "title": "Advanced Methodologies in Religious Studies",
+          "summary": "Advanced methods for describing lived religion: phenomenology, genealogy, cognitive science, sacred space, and ethnography.",
           "lessons": [
             {
-              "id": "l01-durkheim-and-the-social-totem",
-              "title": "Durkheim and the Social Totem",
-              "summary": "Learners will examine how Emile Durkheim defined religion as a system of symbols that reinforces social cohesion and collective identity."
+              "id": "l01-phenomenology-and-lived-experience",
+              "title": "Phenomenology and Lived Experience",
+              "summary": "How Husserl's epoché, Otto's numinous, and Eliade's hierophanies shape the descriptive study of lived sacred experience."
             },
             {
-              "id": "l02-weber-and-the-spirit-of-capitalism",
-              "title": "Weber and the Spirit of Capitalism",
-              "summary": "Learners will explore Max Weber’s thesis on how religious ethics, particularly Calvinism, influenced the development of modern economic systems."
+              "id": "l02-genealogy-and-power-dynamics",
+              "title": "Genealogy and Power Dynamics",
+              "summary": "How Nietzschean and Foucauldian genealogy exposes the historical construction of religious categories under colonial power."
             },
             {
-              "id": "l03-marx-and-the-critique-of-power",
-              "title": "Marx and the Critique of Power",
-              "summary": "Learners will investigate Karl Marx’s view of religion as a tool for social control and a reflection of material alienation."
+              "id": "l03-cognitive-science-of-religion",
+              "title": "Cognitive Science of Religion",
+              "summary": "How agency detection, theory of mind, and minimally counterintuitive concepts explain the memorability and spread of religious ideas."
             },
             {
-              "id": "l04-freud-and-the-psychological-illusion",
-              "title": "Freud and the Psychological Illusion",
-              "summary": "Learners will evaluate Sigmund Freud’s psychoanalytic interpretation of religious belief as a projection of childhood needs and neuroses."
+              "id": "l04-spatial-theory-and-sacred-geography",
+              "title": "Spatial Theory and Sacred Geography",
+              "summary": "How Eliade's sacred center and Lefebvre's production of space organize temples, routes, and holy cities."
             },
             {
-              "id": "l05-post-structuralism-and-the-construction",
-              "title": "Post-Structuralism and the Construction of Religion",
-              "summary": "Learners will analyze how scholars like Talal Asad argue that the very category of religion is a modern Western construct."
+              "id": "l05-ethnography-in-religious-studies",
+              "title": "Ethnography in Religious Studies",
+              "summary": "How participant observation, thick description, and reflexivity ground the ethnographic study of religion."
             }
           ]
         },
         {
-          "id": "m02-post-colonialism-and-global-traditions",
-          "title": "Post-Colonialism and Global Traditions",
-          "summary": "Learners will investigate how colonial history and globalization have reshaped religious identities and the way they are studied.",
+          "id": "m02-advanced-philosophy-of-religion",
+          "title": "Advanced Philosophy of Religion",
+          "summary": "Analytic debates over God's existence, evil, faith, justification, and religious diversity.",
           "lessons": [
             {
-              "id": "l01-orientalism-and-the-study-of-the-east",
-              "title": "Orientalism and the Study of the East",
-              "summary": "Learners will understand Edward Said’s critique of how Western scholarship has historically misrepresented Eastern religious traditions."
+              "id": "l01-analytic-philosophy-of-religion",
+              "title": "Analytic Philosophy of Religion",
+              "summary": "How analytic arguments for and against God's existence are assessed for validity and soundness."
             },
             {
-              "id": "l02-decolonizing-indigenous-religious-studies",
-              "title": "Decolonizing Indigenous Religious Studies",
-              "summary": "Learners will explore methodologies for studying Indigenous traditions that prioritize native voices over colonial ethnographic frameworks."
+              "id": "l02-problem-of-evil-and-theodicy",
+              "title": "Problem of Evil and Theodicy",
+              "summary": "How logical and evidential problems of evil meet free-will defenses and skeptical theism."
             },
             {
-              "id": "l03-global-pentecostalism-and-charismatic",
-              "title": "Global Pentecostalism and Charismatic Expansion",
-              "summary": "Learners will examine the rapid growth of Spirit-filled Christianity across the Global South and its cultural adaptations."
+              "id": "l03-existentialism-and-religious-faith",
+              "title": "Existentialism and Religious Faith",
+              "summary": "How Kierkegaard, Sartre, and Camus frame faith, anxiety, authenticity, and the absurd."
             },
             {
-              "id": "l04-islamic-modernism-and-reform-movements",
-              "title": "Islamic Modernism and Reform Movements",
-              "summary": "Learners will analyze 19th and 20th-century intellectual movements that sought to reconcile Islamic tradition with modern science and governance."
+              "id": "l04-epistemology-of-religious-belief",
+              "title": "Epistemology of Religious Belief",
+              "summary": "How evidentialism and Reformed epistemology debate justification and proper basicality for religious belief."
             },
             {
-              "id": "l05-transnational-buddhism-and-western",
-              "title": "Transnational Buddhism and Western Adaptations",
-              "summary": "Learners will investigate how Buddhist practices have been modified and secularized as they moved from Asia to the West."
+              "id": "l05-pluralism-and-religious-diversity",
+              "title": "Pluralism and Religious Diversity",
+              "summary": "How Hick's pluralistic hypothesis and exclusivism and inclusivism compete to explain religious diversity."
             }
           ]
         },
         {
-          "id": "m03-sacred-texts-and-critical-hermeneutics",
-          "title": "Sacred Texts and Critical Hermeneutics",
-          "summary": "Learners will master the advanced methods used to interpret and critique sacred scriptures across different traditions.",
+          "id": "m03-advanced-comparative-theologies",
+          "title": "Advanced Comparative Theologies",
+          "summary": "Comparative doctrines of liberation, ultimate reality, cosmic origin, revelation, and renunciation.",
           "lessons": [
             {
-              "id": "l01-historical-critical-method-in-biblical",
-              "title": "Historical Critical Method in Biblical Studies",
-              "summary": "Learners will understand the linguistic and archaeological tools used to determine the authorship and dating of biblical texts."
+              "id": "l01-comparative-soteriology-across-traditions",
+              "title": "Comparative Soteriology Across Traditions",
+              "summary": "How salvation, liberation, moksha, and nirvana diagnose the human problem differently across traditions."
             },
             {
-              "id": "l02-hadith-criticism-and-islamic-jurisprudence",
-              "title": "Hadith Criticism and Islamic Jurisprudence",
-              "summary": "Learners will examine the sophisticated science of evaluating the authenticity of prophetic traditions in the development of Sharia."
+              "id": "l02-monistic-metaphysics-and-non-dualism",
+              "title": "Monistic Metaphysics and Non Dualism",
+              "summary": "How Advaita Vedanta, Spinoza, and other non-dual systems dissolve the appearance of ultimate plurality."
             },
             {
-              "id": "l03-vedic-exegesis-and-mimamsa-philosophy",
-              "title": "Vedic Exegesis and Mimamsa Philosophy",
-              "summary": "Learners will explore the Hindu philosophical school dedicated to the precise interpretation of ritual injunctions in the Vedas."
+              "id": "l03-creation-ex-nihilo-versus-emanationism",
+              "title": "Creation Ex Nihilo Versus Emanationism",
+              "summary": "How creation from nothing contrasts with Plotinian emanation and Greek demiurge models of cosmic origin."
             },
             {
-              "id": "l04-midrashic-method-and-jewish-interpretive",
-              "title": "Midrashic Method and Jewish Interpretive Logic",
-              "summary": "Learners will analyze the creative and legalistic ways Rabbinic tradition fills gaps and resolves contradictions in the Torah."
+              "id": "l04-prophecy-and-revelation-comparative-models",
+              "title": "Prophecy and Revelation Comparative Models",
+              "summary": "How prophetic vocation, scriptural inspiration, and sruti models of revelation differ across traditions."
             },
             {
-              "id": "l05-feminist-hermeneutics-and-reclaiming",
-              "title": "Feminist Hermeneutics and Reclaiming Narrative",
-              "summary": "Learners will evaluate how contemporary scholars re-read sacred texts to uncover marginalized voices and challenge patriarchal interpretations."
+              "id": "l05-asceticism-and-monasticism-compared",
+              "title": "Asceticism and Monasticism Compared",
+              "summary": "How sannyasa, Buddhist monasticism, and Christian desert and Benedictine traditions discipline the body."
             }
           ]
         },
         {
-          "id": "m04-religion-and-the-political-sphere",
-          "title": "Religion and the Political Sphere",
-          "summary": "Learners will analyze the complex relationship between religious conviction, national identity, and state power.",
+          "id": "m04-sociology-of-religion-and-secularization",
+          "title": "Sociology of Religion and Secularization",
+          "summary": "Sociological theories of secularization, religious markets, nationalism, New Age milieus, and fundamentalism.",
           "lessons": [
             {
-              "id": "l01-liberation-theology-in-latin-america",
-              "title": "Liberation Theology in Latin America",
-              "summary": "Learners will examine the movement that interprets Christian teachings through the lens of political and economic liberation for the poor."
+              "id": "l01-classical-and-modern-secularization-theory",
+              "title": "Classical and Modern Secularization Theory",
+              "summary": "How differentiation, privatization, and decline models of secularization have been revised by modern critics."
             },
             {
-              "id": "l02-political-zionism-and-religious-identity",
-              "title": "Political Zionism and Religious Identity",
-              "summary": "Learners will investigate the diverse religious responses to the establishment and governance of the modern State of Israel."
+              "id": "l02-rational-choice-and-religious-economies",
+              "title": "Rational Choice and Religious Economies",
+              "summary": "How religious-economies models explain vitality through supply, demand, competition, and compensators."
             },
             {
-              "id": "l03-hindutva-and-modern-indian-nationalism",
-              "title": "Hindutva and Modern Indian Nationalism",
-              "summary": "Learners will analyze the ideology that seeks to define Indian national identity through the lens of Hindu culture and religion."
+              "id": "l03-religion-and-nationalism-in-modern-states",
+              "title": "Religion and Nationalism in Modern States",
+              "summary": "How imagined communities, invented traditions, and civil religions fuse sacred symbols with modern states."
             },
             {
-              "id": "l04-iranian-revolution-and-political-islam",
-              "title": "The Iranian Revolution and Political Islam",
-              "summary": "Learners will explore the 1979 revolution as a case study in the implementation of a modern theocratic state."
+              "id": "l04-new-age-and-holistic-milieus",
+              "title": "New Age and Holistic Milieus",
+              "summary": "How holistic healing, channeling, and wellness marketplaces form New Age spiritual milieus."
             },
             {
-              "id": "l05-religion-and-the-american-public-square",
-              "title": "Religion and the American Public Square",
-              "summary": "Learners will evaluate the legal and social tensions regarding the role of religious expression in United States governance."
+              "id": "l05-globalized-fundamentalisms",
+              "title": "Globalized Fundamentalisms",
+              "summary": "How scriptural literalism, separatism, and reactive traditionalism recur across modern movements."
             }
           ]
         },
         {
-          "id": "m05-ethics-bioethics-and-technology",
-          "title": "Ethics Bioethics and Technology",
-          "summary": "Learners will explore how ancient religious traditions address contemporary moral dilemmas in science and technology.",
+          "id": "m05-advanced-hermeneutics-and-textual-analysis",
+          "title": "Advanced Hermeneutics and Textual Analysis",
+          "summary": "Hermeneutic theories from Gadamer and Derrida to postcolonial, psychoanalytic, and reader-response reading.",
           "lessons": [
             {
-              "id": "l01-religious-perspectives-on-environmental",
-              "title": "Religious Perspectives on Environmental Crisis",
-              "summary": "Learners will examine eco-theology and the concept of stewardship or interconnectedness in response to climate change."
+              "id": "l01-philosophical-hermeneutics-and-gadamer",
+              "title": "Philosophical Hermeneutics and Gadamer",
+              "summary": "How Gadamer's historically effected consciousness and fusion of horizons recast textual understanding."
             },
             {
-              "id": "l02-bioethics-and-the-beginning-of-life",
-              "title": "Bioethics and the Beginning of Life",
-              "summary": "Learners will compare how different traditions approach the moral status of the embryo and reproductive technologies."
+              "id": "l02-deconstruction-and-radical-theology",
+              "title": "Deconstruction and Radical Theology",
+              "summary": "How Derridean deconstruction unsettles presence and binary hierarchies in religious texts."
             },
             {
-              "id": "l03-end-of-life-care-and-ritual",
-              "title": "End of Life Care and Ritual",
-              "summary": "Learners will investigate religious views on euthanasia, palliative care, and the ethics of prolonging life through technology."
+              "id": "l03-post-colonial-biblical-and-quranc-reading",
+              "title": "Post-Colonial Biblical and Qur'anic Reading",
+              "summary": "How empire criticism and decolonial hermeneutics reread biblical and Qur'anic texts from subaltern standpoints."
             },
             {
-              "id": "l04-artificial-intelligence-and-religious",
-              "title": "Artificial Intelligence and Religious Personhood",
-              "summary": "Learners will explore theological arguments regarding the possibility of machine consciousness and the definition of the soul."
+              "id": "l04-psychoanalytic-approaches-to-scripture",
+              "title": "Psychoanalytic Approaches to Scripture",
+              "summary": "How Freudian drives, dreams, and symptoms are brought to bear on biblical texts and religious illusion."
             },
             {
-              "id": "l05-digital-religion-and-virtual-communities",
-              "title": "Digital Religion and Virtual Communities",
-              "summary": "Learners will analyze how the internet has transformed ritual practice, authority, and the experience of sacred space."
+              "id": "l05-reader-response-and-affective-poetics",
+              "title": "Reader Response and Affective Poetics",
+              "summary": "How Iser's gaps, Fish's interpretive communities, and affective poetics locate meaning with readers."
             }
           ]
         },
         {
-          "id": "m06-materiality-and-sensory-religious-experience",
-          "title": "Materiality and Sensory Religious Experience",
-          "summary": "Learners will shift from studying beliefs to examining the physical objects, sounds, and spaces that constitute lived religion.",
+          "id": "m06-religion-ethics-and-global-crises",
+          "title": "Religion, Ethics, and Global Crises",
+          "summary": "Religious ethics for climate, enhancement, war, global poverty, and human rights.",
           "lessons": [
             {
-              "id": "l01-power-of-relics-and-icons",
-              "title": "The Power of Relics and Icons",
-              "summary": "Learners will investigate how physical objects are believed to mediate divine presence and facilitate miracles across traditions."
+              "id": "l01-global-eco-theology-and-climate-ethics",
+              "title": "Global Eco Theology and Climate Ethics",
+              "summary": "How stewardship, ecojustice, and critiques of dominion frame religious climate ethics after Lynn White."
             },
             {
-              "id": "l02-sacred-sound-and-the-efficacy-of-chant",
-              "title": "Sacred Sound and the Efficacy of Chant",
-              "summary": "Learners will examine the role of aurality and the belief that specific vibrations or recitations have inherent spiritual power."
+              "id": "l02-transhumanism-and-posthumanist-religions",
+              "title": "Transhumanism and Posthumanist Religions",
+              "summary": "How enhancement, longevity, and mind-upload projects challenge religious accounts of personhood and death."
             },
             {
-              "id": "l03-food-laws-and-the-sanctified-body",
-              "title": "Food Laws and the Sanctified Body",
-              "summary": "Learners will analyze how dietary restrictions like Kosher, Halal, and vegetarianism transform the act of eating into a religious ritual."
+              "id": "l03-comparative-just-war-and-pacifism",
+              "title": "Comparative Just War and Pacifism",
+              "summary": "How Augustinian and Thomistic just-war criteria compare with pacifist traditions."
             },
             {
-              "id": "l04-pilgrimage-as-embodied-transformation",
-              "title": "Pilgrimage as Embodied Transformation",
-              "summary": "Learners will explore the physical and psychological impact of sacred travel on the practitioner’s religious identity."
+              "id": "l04-global-justice-and-economic-ethics",
+              "title": "Global Justice and Economic Ethics",
+              "summary": "How Rawlsian, cosmopolitan, and Poggean accounts assign duties amid poverty, trade, debt, and migration."
             },
             {
-              "id": "l05-clothing-and-the-performance-of-identity",
-              "title": "Clothing and the Performance of Identity",
-              "summary": "Learners will evaluate how religious dress and modest codes serve as visual markers of community belonging and internal piety."
+              "id": "l05-human-rights-and-religious-particularism",
+              "title": "Human Rights and Religious Particularism",
+              "summary": "How the 1948 Universal Declaration negotiates universal rights against religious particularism."
             }
           ]
         }

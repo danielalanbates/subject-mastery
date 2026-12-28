@@ -1,4 +1,4 @@
-# Stakeholder Capitalism and Long Term Value
+# Stakeholder Capitalism and Long-Term Value
 
 Stakeholder capitalism long term value balance shareholder stakeholder interests durability resilience purpose prosperity. Students should define stakeholder capitalism shareholder primacy Milton Friedman doctrine stakeholder theory Freeman. Graduate stakeholder theory should master Freeman stakeholder management primary secondary stakeholders. Value lessons should connect long termism horizons intergenerational responsibilities. Capitalism should be analyzed through Business Roundtable statements purpose profit governance reforms.
 

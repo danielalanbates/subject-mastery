@@ -1,4 +1,4 @@
-# Data Driven Customer Experience Design
+# Data-Driven Customer Experience Design
 
 Data driven customer experience design personalizes journeys using behavioral transactional signals insights. Students should define customer experience CX touchpoints journeys moments truth. Graduate experience design should master journey mapping service design blueprinting. Design lessons should connect personalization engines recommendation systems experimentation A B tests. Experience should be analyzed through customer data platforms CDPs consent privacy first party data.
 

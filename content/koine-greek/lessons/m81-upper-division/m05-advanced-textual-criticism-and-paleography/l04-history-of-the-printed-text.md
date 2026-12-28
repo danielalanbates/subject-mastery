@@ -1,4 +1,4 @@
-# History of the Printed Text
+# The History of the Printed Text
 
 History printed text Greek New Testament Erasmus's Novum Instrumentum of fifteen sixteen, the Aldine and Complutensian Polyglot, the Textus Receptus, and the Stephanus and Beza editions. Erasmus Greek manuscripts few late minuscules Basel prints translations Latin revisions Vulgate comparisons complaints. Stephanus sixteen fifty text subdivided verses paragraphs Beza editions Geneva printed standard texts centuries. Students must learn critical editions histories Tischendorf Westcott Hort Nestle Aland NA UBS United Bible Societies ECM ongoing. Printed text advanced level is editorial history manuscripts printed traditions readers inherit. Erasmuses print. Critics reconstruct.
 

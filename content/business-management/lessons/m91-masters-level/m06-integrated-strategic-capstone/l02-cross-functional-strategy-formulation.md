@@ -1,4 +1,4 @@
-# Cross Functional Strategy Formulation
+# Cross-Functional Strategy Formulation
 
 Cross functional strategy formulation integrate functions choices corporate business functional strategies coherent plans. Students should define strategy formulation choices missions markets advantages capabilities. Graduate formulation should master corporate strategies portfolios parenting advantages. Formulation lessons should connect business strategies cost differentiation focus Porter generic strategies. Cross should be analyzed through functional strategies marketing operations finance human resources alignment.
 

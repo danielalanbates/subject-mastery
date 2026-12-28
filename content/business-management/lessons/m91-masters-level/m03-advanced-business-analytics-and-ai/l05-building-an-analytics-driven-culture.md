@@ -1,4 +1,4 @@
-# Building an Analytics Driven Culture
+# Building an Analytics-Driven Culture
 
 Building analytics driven culture embed data informed decisions skills leadership experimentation organizations. Students should define analytics culture data driven decision making evidence based management. Graduate culture building should master Davenport Harris analytics competitiveness stages. Culture lessons should connect data literacy training talent hiring. Driven should be analyzed through experimentation A B testing learning organizations psychological safety.
 

@@ -22,6 +22,8 @@ Students should also handle open-loop unstable plants, such as inverted pendulum
 Students should also treat time delay explicitly in Nyquist exercises. Pure delay adds phase proportional to frequency without changing magnitude. Margins therefore shrink rapidly as crossover frequency rises in delayed loops. Students should compute phase loss from transport lag at crossover in milliseconds. That computation explains why high-gain delayed servos oscillate. Delay budgets belong on every servo specification sheet.
 
 
+The Nyquist plot turns stability into counting. As frequency sweeps around the open-loop response, the number of clockwise encirclements of the minus one point equals the excess of unstable closed-loop poles over unstable open-loop poles. Two margins read directly off the plot: the gain margin is the reciprocal of the magnitude where the phase reaches minus one hundred eighty degrees, and the phase margin is the remaining phase headroom where the magnitude crosses unity. A design with sixty degrees of phase margin and twelve decibels of gain margin tolerates component variation comfortably, while margins under thirty degrees ring audibly in the step response.
+
 ## Key ideas
 - Argument principle contour mappings logarithmic zeros poles winding numbers images curves enclosed count theorem.
 - Nyquist plots frequency responses imaginary axis contours critical point minus one encirclements map.

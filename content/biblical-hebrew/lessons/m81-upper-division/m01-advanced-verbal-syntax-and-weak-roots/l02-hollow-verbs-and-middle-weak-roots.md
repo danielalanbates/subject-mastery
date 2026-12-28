@@ -29,7 +29,7 @@ Students should also drill hollow verb recognition reading narratives aloud, whe
 
 
 ## Key ideas
-- Hollow verbs middle radical waw yod gimel weak roots qum shuv muth exemplify.
+- Hollow verbs are weak roots whose middle radical is waw or yod, as in the common verbs qum, meaning to rise, shuv, meaning to return, and muth, meaning to die.
 - Diphthong monophthongization aw ay long vowels medial radicals disappear forms contract.
 - Perfect hollow forms singular roots plural suffix clusters distinctions paradigms show.
 - Imperfect hiphil hollow lengthenings causatives imperatives shortenings contractions interact.

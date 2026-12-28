@@ -28,6 +28,6 @@ Printed editions incunabula textual traditions students survey typography errors
 ## Key ideas
 - Manuscript copying errors omissions interpolations gloss intrusions lacunae traditions corrupt texts processes.
 - Recensio collation stemmata shared significant errors witness families archetypes reconstruct genealogies.
-- Descripti elimination contaminated open traditions Lachmann methods Bédier critiques limits editors weigh.
-- Emendatio conjectures meter sense syntax usage ductus litterarum criteria cruxes heal passages.
+- Editors weigh elimination of descripti, copies descended from surviving manuscripts, against contaminated and open traditions, and they weigh Lachmannian method against the critiques of Joseph Bédier.
+- Conjectural emendation heals cruxes by criteria of meter, sense, syntax, and usage, and by the ductus of the manuscript letterforms.
 - Apparatus criticus variants witnesses editors choices readers evidence Latin texts evaluate critically.

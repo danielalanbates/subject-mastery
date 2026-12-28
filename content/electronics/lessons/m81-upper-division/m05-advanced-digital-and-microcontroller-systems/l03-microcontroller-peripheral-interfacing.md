@@ -22,6 +22,8 @@ Students should also configure interrupt priorities and nesting for competing pe
 Students should also calibrate an ADC channel against a precision reference in the laboratory session. They sweep input voltages and fit offset and gain errors. Correction coefficients then live in firmware calibration tables. Students should verify residual error after correction across temperature. Uncalibrated converters waste resolution on systematic errors. Calibration converts datasheet accuracy into system accuracy.
  Calibration tables convert datasheet converter accuracy into usable system accuracy beyond raw converter figures, indeed in seminar exercises there too.
 
+Peripherals differ from bare GPIO by doing work while the processor is busy. A timer generates pulse-width modulation without software bit-banging, an analog-to-digital converter trades resolution against sample rate, and a direct memory access channel moves blocks of data while the core executes other code. Interrupts invert the polling trade-off: polling wastes cycles checking status flags, while interrupts respond promptly but add entry latency and shared-data hazards that interrupt masking must control. Serial buses divide by speed and wiring: UART is simple point-to-point at agreed baud rates, SPI is fast with separate clock and chip lines, and I2C shares two wires among many devices at lower speed.
+
 ## Key ideas
 - GPIO pin mux alternate functions directions pullups open drain analog modes clocks register configurations.
 - Timers counters captures compares PWM duties dead times encoders overflows interrupts motor measurements applications.

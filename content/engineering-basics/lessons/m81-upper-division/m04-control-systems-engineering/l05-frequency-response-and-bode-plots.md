@@ -19,6 +19,8 @@ Students should interpret phase margin physically in seminar discussion. A phase
 Students should conclude by designing a lead compensator from Bode specifications in a worked exercise. They choose phase boost at crossover to reach the required phase margin. They then size the lead network time constants to place that boost correctly. Students should check the resulting gain margin and high-frequency noise amplification. Lead design trades noise against phase recovery explicitly. That tradeoff is the practical heart of frequency-domain design.
  Frequency-domain design trades phase recovery against noise amplification explicitly in every lead network, indeed in designs and in practice.
 
+Margins translate the Bode picture into robustness numbers. Gain margin is the distance, in decibels, from the zero-decibel line at the frequency where phase reaches minus one hundred eighty degrees, and phase margin is the phase remaining at the gain crossover frequency. A resonance peak sharpens both readings: for a standard second-order loop the peak magnitude is one over twice the damping ratio times the square root of one minus damping squared, so light damping produces a tall narrow peak that erodes both margins at once. Students should read margins from the plot before computing anything, because a single glance at crossover slopes predicts dominant-pole behavior, conditional stability risks, and sensitivity peaks more reliably than algebra alone.
+
 ## Key ideas
 - Bode magnitude decibels log frequencies asymptotes break slopes poles zeros corners phase curves plot.
 - Pole zero factors first double orders slope changes twenty decibel decades phase contributions accumulate.

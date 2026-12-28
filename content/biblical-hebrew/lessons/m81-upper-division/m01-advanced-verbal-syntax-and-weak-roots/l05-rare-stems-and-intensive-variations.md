@@ -29,8 +29,8 @@ Rare stem sightings reading students note lexemes concordance trails before argu
  Concordance trails for rare lexemes show students the contexts on which entire semantic arguments must rest in student essays and examinations. Contextual burdens rare forms carry require explicit argument students must supply.
 
 ## Key ideas
-- Seven common binyanim qal niphal piel pual hiphil hophal hitpael stem inventories dominate Hebrew verbs.
-- Rare poel polel pilpel stems geminate hollow reduplicative intensive active roots form.
+- Seven common verb stems dominate Hebrew. The basic stems are qal, niphal, and piel, and the derived stems are pual, hiphil, hophal, and hitpael, each learned by its prefixes, vowels, and meaning.
+- Rare intensive stems formed from geminate, hollow, and reduplicative roots occur in a handful of active verbs, including the poel, polel, and pilpel patterns.
 - Hitpolel hithpoel reflexive intensive compounds trembling rolling selves rare lexemes mark.
 - Piel intensive, factitive, denominative, and declarative semantic ranges vary by lexeme in translation.
 - Lexicon frequencies stem labels students identify rare forms dictionaries occurrences teach.

@@ -19,6 +19,8 @@ Students should derive transfer functions from differential equations with nonze
 Students should conclude by modeling one electromechanical servo completely from physical equations to simulated step response. They derive motor electrical and mechanical equations, combine them into a transfer function, and invert for the step response. Comparing simulated and measured responses exposes unmodeled friction and amplifier saturation. Students should write that comparison as a short laboratory report. Transfer-function modeling earns its keep only when tied to measurement.
  Students should compare simulated step responses with measured responses, exposing unmodeled friction and saturation and guiding subsequent model revisions, indeed.
 
+Three transform pairs carry most modeling work. A constant becomes that constant over s, a unit step becomes one over s, and an impulse becomes one. The derivative rule converts differentiation into multiplication by s with the initial condition subtracted, which is where initial energy enters the algebra. A first-order system driven by a step therefore produces a transfer function with one pole, and its time response is the partial-fraction sum of an exponential mode and a constant. Poles in the left half plane decay, poles on the imaginary axis persist, and poles in the right half plane grow, so stability can be read from the s-plane picture before any inversion is attempted.
+
 ## Key ideas
 - Laplace pairs derivatives s multiplications initials impulses steps exponentials sinusoids transforms tables convert.
 - Transfer functions output input ratios zero initials differential polynomials poles zeros relative degrees define systems.

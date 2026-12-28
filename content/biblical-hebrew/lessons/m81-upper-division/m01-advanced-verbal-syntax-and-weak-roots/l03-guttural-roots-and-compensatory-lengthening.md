@@ -29,7 +29,7 @@ Segholate noun drills students paradigm melekh alike kings cities nouns construc
  Written paradigm columns for segholate nouns fix vowel reductions in memory better than rereading lists alone.
 
 ## Key ideas
-- Guttural consonants aleph he het ayin laryngeal pharyngeal radicals vowel qualities lower.
+- The guttural consonants aleph, he, het, and ayin are laryngeal or pharyngeal radicals that lower the quality of a neighboring vowel.
 - Dagesh gemination vocal shewa gutturals resist syllable onset restrictions phonology governs.
 - Compensatory lengthening lost consonants vowels stretch durations syllable repairs morphology.
 - Aleph quiescence vowel lengthenings het ayin a qualities paradigms show.

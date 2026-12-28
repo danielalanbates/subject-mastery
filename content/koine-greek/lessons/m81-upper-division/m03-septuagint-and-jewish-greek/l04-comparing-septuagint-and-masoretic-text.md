@@ -29,5 +29,5 @@ Isaiah scroll Great Isaiah scroll Hebrew Greek alignments students example. Grea
 - Septuagint Masoretic comparisons Jeremiah Samuel Genesis divergences editions orders lengths variants catalog.
 - Retroversion Greek readings Hebrew Vorlagen columns alignments translation techniques assess.
 - Dead Sea Scrolls Hebrew fragments pre Masoretic editions Septuagint agreements witnesses supply.
-- Göttingen Rahlfs editions apparatuses textual units scholars collate critical texts compare.
+- Scholars collate the critical texts by comparing textual units across the Göttingen and Rahlfs editions and their apparatuses.
 - New Testament quotations Septuagint forms authors bases freedoms exegesis analyze.

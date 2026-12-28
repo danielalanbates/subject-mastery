@@ -22,6 +22,8 @@ Students should also practice reading phase margins directly from Bode sketches 
 Students should also practice normalizing transfer functions before sketching asymptotes. Factoring out the lowest break frequency lets them plot a prototype once and reuse it. They can then shift the entire sketch along the frequency axis for each application. Such reuse saves examination time and reduces arithmetic slips. Prototype thinking also clarifies what scaling can and cannot change. Shapes survive scaling; absolute frequencies and impedances do not.
 
 
+Building a Bode plot starts by factoring the transfer function into its poles and zeros and normalizing each corner frequency. A single pole contributes a minus twenty decibel per decade slope beyond its corner and minus forty-five degrees of phase exactly at the corner. Scaling then moves those corners: doubling a capacitance halves the associated corner frequency, while the gain-bandwidth product of a single-pole stage stays fixed when the load changes. Students should sketch asymptotes first and only then refine near the corners, because the asymptotic sketch already reveals the dominant pole, the phase margin risk, and where gain will cross unity.
+
 ## Key ideas
 - Bode magnitude decibel asymptotes break frequencies pole zero slopes twenty decibels decade orders change.
 - Phase contributions transitions poles zeros degrees decades corrections resonant damping peaks exact curves deviate.

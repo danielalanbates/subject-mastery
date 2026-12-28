@@ -31,6 +31,8 @@ False etymologies folk loanwords students guard homophones chance resemblances l
 Loanword databases etymological dictionaries students consult HALOT BDB entries donor languages. Lexicon loanword notes etymologies debates references students verify. Corpus advanced level is etymological reference scholarship. Dictionaries argue. Entries cite evidence.
 
 
+Loanword identification follows the contact history. Egyptian loans dominate early vocabulary for materials, measures, and administration, including terms for papyrus, linen, and chariots that arrived with trade and diplomacy. Akkadian vocabulary enters through the Late Bronze Age diplomatic correspondence preserved at Amarna and through later Assyrian and Babylonian domination. Persian loans mark the exilic and post-exilic periods, notably words for imperial administration and for religion in its organized sense. Greek loans arrive latest, in Hellenistic administrative and cultural vocabulary such as terms for council and private citizen. Phonology betrays the borrowing: consonant clusters and sounds foreign to native Hebrew patterns, together with semantic domains like administration that travel with institutions, mark a word as imported rather than inherited.
+
 ## Key ideas
 - Egyptian loanwords papyrus linen chariots Nile trade military borrowings Hebrew vocabularies enter.
 - Akkadian diplomatic scribal loans Amarna letters boundary stones treaty terms Mesopotamian contacts supply.

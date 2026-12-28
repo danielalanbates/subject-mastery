@@ -22,6 +22,8 @@ Students should also write assertions for protocol handshakes in their testbench
 Students should also partition a design between fabric logic and embedded blocks during planning. Multipliers, memories, and processors often belong in hardened blocks. Fabric LUTs should handle glue logic and custom interfaces. Students should justify partition choices by timing and resource reports. Blind fabric implementations waste power and area. Heterogeneous awareness improves FPGA designs measurably.
  Heterogeneous partition awareness improves FPGA designs through better power and timing outcomes, because hardened blocks should take multipliers and memories that fabric implements inefficiently, indeed in seminar exercises.
 
+A lookup table with four inputs implements any four-variable Boolean function, and FPGA fabrics combine these tables with flip-flops, multiplexers, block memories, and dedicated routing. Written code is not the circuit: synthesis maps behavioral descriptions onto those resources, and routing delays between blocks usually dominate timing. Timing closure means every register-to-register path meets setup and hold constraints at the target clock, checked by static timing analysis after placement. Testbenches simulate the design before synthesis and catch protocol errors that synthesis would faithfully implement. Synchronous style, one clock domain with registered outputs, closes timing far more reliably than informal logic styles.
+
 ## Key ideas
 - Verilog VHDL RTL behavioral structural synthesizable subsets always blocks assignments modeling languages describe hardware.
 - Blocking nonblocking semantics procedural sequential schedules registers inferences sensitivity lists races simulation synthesis mismatches hazards.

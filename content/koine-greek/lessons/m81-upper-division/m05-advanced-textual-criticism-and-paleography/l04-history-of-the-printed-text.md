@@ -27,7 +27,7 @@ Digital editions ECM INTF Münster institute transcriptions online virtual manus
 
 ## Key ideas
 - Erasmus Novum Instrumentum Greek Latin editions Basel minuscules Revelation back translations print foundations lay.
-- Stephanus Beza Elzevir printed texts verse divisions Textus Receptus standards centuries disseminate.
+- The printed texts of Stephanus, Beza, and the Elzevirs disseminated verse divisions and the Textus Receptus standard for centuries.
 - Tischendorf Westcott Hort critical theories genealogical Alexandrian reconstructions nineteenth century advance.
-- Nestle Aland NA28 ECM apparatuses corpus methods papyri coherence manuscripts decisions present.
+- Modern critical editions such as Nestle-Aland and the Editio Critica Maior use apparatuses, corpus-wide methods, and papyri coherence to present manuscript decisions.
 - Printed editions reception histories manuscripts evidence readers inherit textual decisions apparatuses record.

@@ -26,7 +26,7 @@ Homoioteleuton examples John passages omissions students classify lengths eye sk
  Trigger annotations omissions turn error catalogues into predictive scribal psychology students apply. Predictive profiles scribes let students anticipate likely errors before collating variants passages. Anticipating errors from profiles makes collation work faster students manuscripts examine. Collation speed students gain profiles repays hours spent cataloguing habits carefully. Profile catalogues kept over a term become reference tools students consult constantly throughout training years ahead.
 
 ## Key ideas
-- Unintentional scribal errors homoioteleuton dittography haplography itacisms transpositions mechanical origins explain variants.
+- Unintentional scribal errors have mechanical origins: homoioteleuton skips between similar line endings, dittography writes a passage twice, haplography writes it once, and itacisms and transpositions introduce further variants.
 - Intentional harmonizations doctrinal corrections stylistic smoothings liturgical adaptations copyists deliberately alter texts.
 - Gospel harmonizations synoptic parallels assimilations scribal memories unfamiliar readings familiarize contaminate.
 - Theological alterations Christological titles Trinitarian expansions orthodox corruptions scholarly theses debate.

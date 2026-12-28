@@ -29,5 +29,5 @@ Resurrection appearances theology longer ending parallels Matthew Luke John narr
 - Mark long ending verses nine twenty resurrection appearances signs ascension conclusions manuscripts divide traditions.
 - Shorter ending Freer ending alternative supplements scribal completions plurality endings witnesses attest.
 - Vaticanus Sinaiticus absence fathers versions citations external evidence distributions conflicting weighs.
-- Style vocabulary seams Markan usage hapax compounds narrative connectives intrinsic evidence shifts.
+- Intrinsic evidence rests on style and vocabulary: seams in the narrative, distinctively Markan usage, and characteristic compounds and connectives shift the judgment.
 - Abrupt fear ending authentic loss leaf ecclesiastical completion hypotheses literary arguments evaluate.

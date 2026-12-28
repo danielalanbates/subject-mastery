@@ -31,6 +31,6 @@ Damascus Document sectarian rules students read covenant penal codes purity sabb
 ## Key ideas
 - Qumran cave scrolls jars fragments biblical books sectarian rules hymns parchment witnesses preserve.
 - Great Isaiah scroll complete ancient Hebrew Bible manuscript cave discoveries publication histories trace.
-- Plene orthography Qumran scribal schools full spellings matres lectionis vowel markings proliferate.
+- Qumran scribal schools favored plene orthography, writing full vowel spellings with matres lectionis far more often than later manuscripts do.
 - Textual families proto Masoretic pre Samaritan Septuagint Vorlage alignments scrolls classify.
 - Paleography scripts hands dating orthographies sectarian vocabularies scrolls students analyze.

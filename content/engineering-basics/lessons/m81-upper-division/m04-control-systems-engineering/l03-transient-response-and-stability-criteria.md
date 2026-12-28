@@ -19,6 +19,8 @@ Students should apply the Routh array to a cubic characteristic polynomial with 
 Students should conclude by sketching root loci for a servo with rate feedback added. They should show how derivative feedback pulls branches leftward and improves damping. Students should mark the gain where the locus crosses the imaginary axis. That crossing predicts the oscillation frequency observed in laboratory hunting. Connecting locus geometry to measured ringing completes the stability story. Seminars should dwell on that connection.
  Seminars should dwell on connecting locus geometry to measured ringing in laboratory servos, indeed in laboratories, because careful hunting-frequency measurements confirm the crossing predictions.
 
+The standard second-order step response ties specifications to two parameters. Percent overshoot depends only on damping ratio, falling from about sixteen percent at a damping ratio of one half to about four percent at seven tenths. Settling time to within two percent is approximately four divided by the product of damping ratio and natural frequency. Routh-Hurwitz then tests stability without factoring: the first column of the array must keep one sign, and each sign change counts a right-half-plane pole. A zero in the first column needs the epsilon replacement trick or an auxiliary equation. Together these give the working sequence: place poles for the transient shape, then confirm every sign in the first column stays positive.
+
 ## Key ideas
 - Second order underdamped critically overdamped step rise peak settling overshoot metrics zeta omega formulas govern.
 - Natural frequency damping ratio pole locations s planes dominance residues time responses shapes determine.

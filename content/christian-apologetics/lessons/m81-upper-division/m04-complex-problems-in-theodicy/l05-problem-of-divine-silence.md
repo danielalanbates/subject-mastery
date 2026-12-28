@@ -33,6 +33,8 @@ Students should present Schellenberg hiddenness arguments seminars nonresistant 
 Students should conclude hiddenness seminars pastoral seeker care relational epistemology humility. Seeker care silences students practice honestly graciously. Problem divine silence advanced level is pastoral hiddenness conclusions. Seekers welcomed. Silences acknowledged truthfully.
  Truthfully acknowledged silences students hiddenness pastoral responses handle. Honestly handled students seeker seminars silences discuss pastorally. Pastoral discussions silences should honor seekers' experiences without minimizing theological questions honestly raised in classrooms.
 
+John Schellenberg's hiddenness argument turns on relationship rather than evidence in the abstract. If a perfectly loving God exists, then no nonresistant nonbeliever should fail to be in conscious relationship with God, because love seeks the beloved's awareness and response. Apparently sincere nonbelievers who would welcome such relationship yet experience only silence would then count against that premise. Responses attack different links: soul-making accounts propose that epistemic distance is itself a good, free-will responses hold that hiddenness protects genuine choice, and Reformed epistemologists allow belief to arise through a sensus divinitatis that resistance blocks. The debate therefore turns on what perfect love requires of evidence, not on the quantity of arguments available.
+
 ## Key ideas
 - Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
 - Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.

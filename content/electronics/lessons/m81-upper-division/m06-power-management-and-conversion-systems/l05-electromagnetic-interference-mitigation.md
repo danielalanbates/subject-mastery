@@ -22,6 +22,8 @@ Students should also separate common-mode from differential-mode noise in conduc
 Students should also review cable shield terminations during EMI laboratory work. Pigtail shields behave as inductors at high frequencies and defeat filtering. Three-hundred-sixty-degree terminations preserve shield integrity into connectors. Students should compare radiated peaks for pigtail versus circumferential terminations. Cable treatment often buys more margin than enclosure changes. Shield termination discipline is inexpensive compliance.
  Disciplined cable shield terminations usually buy compliance margin more cheaply than enclosure redesign, indeed in products.
 
+Emissions and susceptibility are measured separately. Conducted emissions travel on power and signal lines, measured through a line impedance stabilization network from one hundred fifty kilohertz to thirty megahertz. Radiated emissions escape through cables and apertures from thirty megahertz upward and are measured in anechoic chambers at a set distance. Common-mode chokes oppose noise moving the same direction on both conductors, while differential filters oppose noise between them. Grounding strategy follows frequency: single-point grounding controls low-frequency loops, while multipoint bonding with short straps controls radio-frequency currents. Twisted pairs cancel magnetic pickup by presenting equal and opposite loop areas to external fields to within one twist pitch.
+
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
 - Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.

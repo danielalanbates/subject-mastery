@@ -26,7 +26,7 @@ Emissions and susceptibility are measured separately. Conducted emissions travel
 
 ## Key ideas
 - Conducted emissions mains filters common mode chokes Y X capacitors differentials safety leakage compliance limits.
-- Radiated emissions enclosures shields gaskets seams apertures honeycomb vents waveguide cutoff shielding effectiveness.
+- Radiated emissions are controlled by enclosures, shields, gaskets, seams, apertures, honeycomb vents, and waveguide-beyond-cutoff shielding effectiveness.
 - Cable shields terminations pigtails apertures slots antennas wavelengths lengths seams emission paths leakages.
 - Grounding partitions signal power chassis return currents loops switching areas star planes layout controls.
 - FCC CISPR automotive standards quasi peak average measurements LISN receivers precompliance limits margins testing.

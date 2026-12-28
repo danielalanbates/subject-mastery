@@ -34,5 +34,5 @@ Students should read Husserl Cartesian Meditations intentionality noesis noema p
 - Husserlian epoché brackets natural attitudes, describing essences through intentional noesis-noema correlations with existence judgments suspended.
 - Verstehen empathic understanding Dilthey Weber subjective meanings insider perspectives actions interpretive methods.
 - Otto numinous mysterium tremendum fascinans holy affective structures experiences religious categorize.
-- Eliade hierophanies sacred profane manifestations centers axes orientations kozmos patterns comparative reveal.
+- Eliade describes hierophanies, manifestations of the sacred in the profane world, around which sacred centers and cosmic axes orient human orientation and comparative patterns.
 - Lived religion practices bodies rituals spaces times experiences phenomenological descriptions methods ground.

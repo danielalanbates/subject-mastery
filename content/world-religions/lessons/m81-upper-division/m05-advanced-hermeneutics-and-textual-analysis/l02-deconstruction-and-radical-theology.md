@@ -23,7 +23,7 @@ Students should conclude by comparing Derrida's messianicity without messianism 
 
 
 ## Key ideas
-- Derrida différance difference deferral traces signs supplements metaphysics presence logocentrism decenter hierarchies.
+- Derrida describes différance as difference and deferral at once, tracing how signs and supplements decenter hierarchies built on a metaphysics of presence and logocentrism.
 - Binary oppositions speech writing soul body inside outside reversals underminings deconstructive readings perform.
 - Aporias undecidables gift forgiveness hospitality impossibilities responsibilities decisions others ethics Derrida analyzes.
 - Caputo weak theology event God insists love prayers tears kingdom weak forces radical theologizes.

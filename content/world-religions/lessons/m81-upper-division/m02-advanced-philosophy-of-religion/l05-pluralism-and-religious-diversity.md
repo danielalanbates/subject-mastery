@@ -1,6 +1,6 @@
 # Pluralism and Religious Diversity
 
-Pluralism religious diversity Hick pluralistic hypothesis Real an sich experiences interpretations world religions salvations responses ineffable Real. Pluralist theories exclusivism inclusivism pluralism, inclusivism, Christ salvations anonymous Christians Rahner frameworks. Students must learn religious pluralism exclusivism inclusivism Hick noumenal Real phenomenal responses critiques. Pluralism diversity advanced level is salvific religions epistemologies comparative theologies. Real experienced diversely. Responses culturally conditioned pluralists claim.
+Hick's pluralistic hypothesis posits an ineffable Real, noumenal in itself, known through personal and impersonal phenomenal manifestations in the religions. Pluralist theories exclusivism inclusivism pluralism, inclusivism, Christ salvations anonymous Christians Rahner frameworks. Students must learn religious pluralism exclusivism inclusivism Hick noumenal Real phenomenal responses critiques. Pluralism diversity advanced level is salvific religions epistemologies comparative theologies. Real experienced diversely. Responses culturally conditioned pluralists claim.
 
 Hick pluralistic hypothesis students reconstruct Real an sich noumenal Kantian unknowable experiential phenomenal manifestations personal impersonal responses. John Hick God Has Many Names pluralistic Real experiences interpretations salvation liberation transformations self centered God centered. Students should test Hick Kantian noumena objections Christian incarnation particularities. Pluralism advanced level is Hickian Real hypothesis critiques. Real ineffable an sich. Manifestations phenomenal responses multiply religions.
 
@@ -32,7 +32,7 @@ Students should compare Hick Rahner exclusivist salvific universals particularit
  Pluralists hypothesize Reals phenomenally students Hick models soteriology comparative evaluate. Soteriology comparative models students salvific claims traditions evaluate. Salvific claims evaluated traditions students comparative models seminar presentations defend. Students defend presented salvific models through comparative tradition arguments in seminars, indeed in essays.
 
 ## Key ideas
-- Hick pluralistic hypothesis Real an sich noumenal ineffable manifestations personal impersonal phenomenal responses religions.
+- Hick's pluralistic hypothesis posits an ineffable Real, noumenal in itself, known through personal and impersonal phenomenal manifestations in the religions.
 - Kantian noumena phenomena distinctions Real experiences interpretations salvations self God center transformations pluralist frame.
 - Exclusivism explicit Christ faith salvations particular mediations scriptural universals tensions theologies claim.
 - Rahner inclusivism anonymous Christians implicit faith graces logos seeds salvations universals extend.

@@ -1,6 +1,6 @@
 # Archaeology and the Old Testament
 
-Archaeology Old Testament evidences inscriptions artifacts sites Tel Dan Stele House David Ketef Hinnom silver amulets Lachish letters. Biblical maximal minimal debates histories patriarchs exodus conquest monarchy evidences material cultures chronologies. Students must learn archaeology methods stratigraphy pottery typologies inscriptions scripts remains biblical histories corroborations silences. Archaeology Old Testament advanced level is material evidences biblical historicity debates methods. Shards speak. Silences argue sometimes.
+Inscriptional corroborations include the Tel Dan Stele naming the House of David, the Ketef Hinnom blessings, and the Mesha inscription from Moab. Biblical maximal minimal debates histories patriarchs exodus conquest monarchy evidences material cultures chronologies. Students must learn archaeology methods stratigraphy pottery typologies inscriptions scripts remains biblical histories corroborations silences. Archaeology Old Testament advanced level is material evidences biblical historicity debates methods. Shards speak. Silences argue sometimes.
 
 Inscriptional evidences students read primary artifacts. Tel Dan Stele Aramean king House David dynasty ninth century claims, Ketef Hinnom silver scrolls priestly blessings seventh century Jerusalem burials, Mesha Stele Moab king Omri conflicts. Students should date inscriptions scripts contexts historians interpretations. Archaeology advanced level is inscriptional corroborations dynasties blessings. Stones name David. Silvers bless priests.
 
@@ -32,7 +32,7 @@ Students should evaluate absence arguments Jericho Ai settlements methods texts 
 
 ## Key ideas
 - Archaeology methods stratigraphy pottery inscriptions artifacts sites biblical histories material evidences test.
-- Tel Dan Stele House David Ketef Hinnom blessings Mesha Moab inscriptional corroborations supply.
+- Inscriptional corroborations include the Tel Dan Stele naming the House of David, the Ketef Hinnom blessings, and the Mesha inscription from Moab.
 - Patriarchs exodus conquest narratives material customs absences settlement patterns debates evaluate.
 - Maximal minimal historiographies archaeology biblical historicities origins monarchy arguments frame debates.
 - Iron Age bullae seals ostraca administrations Jerusalem structures Sheshonq lists monarchy evidences.

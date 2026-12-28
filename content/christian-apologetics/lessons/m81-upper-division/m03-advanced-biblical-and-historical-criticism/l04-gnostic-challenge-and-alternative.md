@@ -33,6 +33,6 @@ Students should summarize Irenaeus heresiology accuracies Gnostic texts Nag Hamm
 ## Key ideas
 - Nag Hammadi codices Gnostic texts Thomas Judas Mary Philip secret sayings collection library comprises.
 - Valentinian aeons Sophia pleroma salvation classes spiritual psychics hylics material escapes systems.
-- Marcion demiurge canon Luke Paul edits Old Testament gods creator distinctions radicalize.
+- Marcion distinguished the demiurge of the Old Testament from the God of Jesus, radicalizing distinctions between creator gods in his edited canon of Luke and Paul.
 - Basilides Abraxas systems diverse Gnosticism monolithic myths scholars warn against oversimplification.
 - Irenaeus Adversus Haereses rules faith successions bishops heresiology proto orthodox constructions refute.

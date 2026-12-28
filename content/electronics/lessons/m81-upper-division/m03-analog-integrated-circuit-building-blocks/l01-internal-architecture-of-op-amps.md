@@ -26,5 +26,5 @@ Students should also study class-AB output biasing inside chip op-amps during se
 - Differential input stages pairs mirrors loads tail currents offsets common modes first opamp blocks.
 - Second gain stages CE CS cascodes Miller compensation poles slews gains stages set.
 - Output stages emitter followers push pull class AB currents swings loads capacitive stability drive.
-- Folded cascode PMOS NMOS branches headrooms supplies common ranges gains impedances folded architectures.
+- Folded-cascode branches using PMOS and NMOS pairs trade headroom against supply range, gain, and impedance in folded architectures.
 - Fully differential halves CMFB common mode feedbacks level shifts ADC filter driver applications outputs.

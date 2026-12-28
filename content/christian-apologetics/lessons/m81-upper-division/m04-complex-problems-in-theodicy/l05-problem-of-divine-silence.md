@@ -2,7 +2,7 @@
 
 Problem divine silence hiddenness God apparent absence nonresistant nonbelievers relationships love epistemic arguments Schellenberg hidden God. Hiddenness arguments God perfect love relationships conscious reciprocal awareness persons seek nonresistant unbelief evidences. Students must learn divine hiddenness arguments theistic replies voluntary unbelief cognitive diversities relational epistemologies. Divine silence advanced level is hidden God philosophy arguments replies. God hidden apparently. Nonresistant lack beliefs apparently.
 
-Schellenberg hiddenness argument students formalize. Perfectly loving God existent relationships conscious reciprocity access believers nonresistant nonbelievers existence defeats. Students should reconstruct premises objections cognitive disability cultural upbringings freedom defenses. Problem divine silence advanced level is Schellenberg relational argument theodicies. Love seeks relationships. Absence defeats love apparently.
+Schellenberg formalizes the hiddenness argument: a perfectly loving God would keep conscious relationship accessible to nonresistant nonbelievers, whose evident absence of such access counts against that love. Perfectly loving God existent relationships conscious reciprocity access believers nonresistant nonbelievers existence defeats. Students should reconstruct premises objections cognitive disability cultural upbringings freedom defenses. Problem divine silence advanced level is Schellenberg relational argument theodicies. Love seeks relationships. Absence defeats love apparently.
 
 Nonresistant nonbelief cases students examine persons honestly seeking God no belief experiences arguments cultures. Seekers examine evidences prayers relationships no conscious God awareness. Students should distinguish resistant culpable unbelief nonresistant cases epistemic conditions. Divine silence advanced level is nonresistance unbelief epistemology. Seekers lack beliefs. Resistances absent culpably.
 
@@ -36,8 +36,8 @@ Students should conclude hiddenness seminars pastoral seeker care relational epi
 John Schellenberg's hiddenness argument turns on relationship rather than evidence in the abstract. If a perfectly loving God exists, then no nonresistant nonbeliever should fail to be in conscious relationship with God, because love seeks the beloved's awareness and response. Apparently sincere nonbelievers who would welcome such relationship yet experience only silence would then count against that premise. Responses attack different links: soul-making accounts propose that epistemic distance is itself a good, free-will responses hold that hiddenness protects genuine choice, and Reformed epistemologists allow belief to arise through a sensus divinitatis that resistance blocks. The debate therefore turns on what perfect love requires of evidence, not on the quantity of arguments available.
 
 ## Key ideas
-- Schellenberg hiddenness perfectly loving God conscious relationships access nonresistant nonbelievers evidently absence arguments formalize.
-- Nonresistant nonbelief honest seekers evidences prayers no belief experiences absence cases examine.
+- Schellenberg formalizes the hiddenness argument: a perfectly loving God would keep conscious relationship accessible to nonresistant nonbelievers, whose evident absence of such access counts against that love.
+- The argument examines nonresistant nonbelief: honest seekers offer evidences and prayers, yet experience no belief and only absence.
 - Resistant unbelief suppression culpable voluntary blindness Romans one truth suppressions contrast distinction.
 - Theistic replies freedoms soul making distances cognitive limitations hiddenness goods autonomy defend.
 - Perfect love relationships expectable awareness reciprocity hiddenness objections theists answer love conditions.

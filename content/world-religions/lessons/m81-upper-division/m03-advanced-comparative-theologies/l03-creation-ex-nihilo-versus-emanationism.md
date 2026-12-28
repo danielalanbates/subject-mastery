@@ -35,5 +35,5 @@ Students should read Plotinus Enneads emanation processions primary treatises se
 - Ex nihilo second century Theophilus Irenaeus creations God omnipotent matter made good anti eternalisms.
 - Plato Timaeus demiurge receptacle preexisting matters disordered ordering dualisms Gnostic evil creators contrast.
 - Plotinus One Nous Soul hypostases processions reversions contemplations matter privation evils emanate.
-- Ibn Arabi wahdat al wujud being manifestations theophanies Sufi emanation cosmologies self disclose.
+- Ibn Arabi's doctrine of wahdat al-wujud, the unity of being, describes manifestations and theophanies in which being discloses itself through emanation cosmologies in Sufi thought.
 - Creator creature distinctions contingencies goodness necessary processions ex nihilo emanation models students compare.

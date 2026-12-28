@@ -37,5 +37,5 @@ Students should conclude hell justice seminars proportionality restorations trad
 - Eternal conscious torment traditional hell justice retributive sin seriousness God dignity infinite offenses argue.
 - Annihilationism conditional immortality perish destruction souls second death finite proportionalities punish ends.
 - Universal restoration apokatastasis all reconciled purgatorial rehabilitative love eschatologies hope finally.
-- Aionios gehenna lake fire worms outer darkness scriptural texts exegeses hell doctrines dispute.
+- Scriptural texts speak of aionios punishment, gehenna, a lake of fire, undying worms, and outer darkness, and exegetes dispute what hell doctrines each image supports.
 - Proportionality desert finite sins eternal penalties moral objections traditional defenses Anselm measure.

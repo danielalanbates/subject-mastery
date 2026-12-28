@@ -33,7 +33,7 @@ Students should read Deuteronomy thirteen eighteen prophet tests primary texts J
 
 ## Key ideas
 - Biblical prophets covenant heralds lawsuits ecstasies dreams visions words Deuteronomy authentications tests mediations office.
-- Qur'an wahy Gabriel revelations Muhammad memorizers scribes ijaz inimitability recitations preserve communities.
-- Hindu sruti heard authorless Vedas rishis seers eternal sounds smriti remembered traditions human authored distinguish.
+- In Islamic models, wahy, revelation through Gabriel to Muhammad, was memorized by memorizers and written by scribes, and recitations preserve communities through ijaz, inimitability.
+- Hindu traditions distinguish sruti, heard and authorless Vedic revelation of eternal sounds perceived by rishi seers, from smriti, remembered and humanly authored tradition.
 - Buddhist awakenings enlightenments Buddha discoveries paths truths teachings teachers revelations personal awakenings contrast models.
 - False prophecy tests Deuteronomy Jeremiah Hananiah predictive covenantal criteria prophets assess communities truth claims.

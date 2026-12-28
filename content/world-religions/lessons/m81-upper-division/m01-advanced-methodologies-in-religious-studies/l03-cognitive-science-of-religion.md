@@ -24,7 +24,7 @@ Students should design MCI recall experiments seminar gods ghosts beings counter
 Students should present ritual form analyses sacrifices initiations matrices agents patients modes seminars. Ritual analyses complexity frequencies pageantry intuitive doctrinal modes. Cognitive science religion advanced level is ritual form presentation matrices. Structures mapped rituals. Modes predicted frequencies costs.
 
 
-Students should conclude CSR seminars byproduct explanations truth distinctions reduction limits nonreductive integrations. Nonreductive CSR interpretations minds religions philosophies theologies dialogues. Cognitive science religion advanced level is nonreductive methodological conclusions. Origins cognitively explained. Truths philosophically assessed separately.
+Students should conclude cognitive science of religion seminars by weighing byproduct explanations against questions of truth, reduction limits, and nonreductive integration. Nonreductive cognitive science interpretations engage minds, religions, philosophies, and theologies in dialogue. Cognitive science religion advanced level is nonreductive methodological conclusions. Origins cognitively explained. Truths philosophically assessed separately.
  Separately assessed truths philosophies CSR explanations students nonreductively conclude.
 
 Students should read Barrett Boyer CSR experiments theories primary articles seminars god concepts memories. Primary CSR articles agency MCI teleology students evaluate evidences. Cognitive science religion advanced level is CSR primary experiments study. Experiments test intuitions. Concepts transmit memorably cognitively.
@@ -32,7 +32,7 @@ Students should read Barrett Boyer CSR experiments theories primary articles sem
 
 ## Key ideas
 - HADD hyperactive agency detection Barrett Guthrie ambiguous agents minds infer anthropomorphic projections.
-- Promiscuous teleology Kelemen purposes children intuit clouds rocks functions design promiscuously explanation.
+- Promiscuous teleology, in Kelemen's research, shows children intuiting purposes for clouds and rocks and explaining functions by design.
 - Boyer minimally counterintuitive MCI concepts memorability recall transmissions ontological violations optimal beings.
 - Theory mind mental states gods beliefs intentions attribution social cognition religious concepts enable.
 - McCauley Lawson ritual form agents actions instruments patients structures modes frequencies analyze.

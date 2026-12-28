@@ -33,7 +33,7 @@ Students should read Shankara Brahma Sutra commentaries Advaita primary texts se
 
 ## Key ideas
 - Advaita Shankara Brahman sole reality maya appearances avidya superimpositions atman identity knowledge liberates.
-- Nirguna saguna Brahman attributes without with sruti scriptures authorities Advaita commentaries exegete.
+- Advaita commentaries exegete scripture on Brahman with attributes, saguna, and without attributes, nirguna, treating sruti scriptures as the governing authorities.
 - Spinoza one substance attributes thought extension modes minds bodies parallel necessitarian expressions follow.
 - Taoist wu wei yin yang reversals pu uncarved simplicity ineffable Tao sages align spontaneously.
 - Parmenides Eleatic unity being monisms origins distinctions appearances problems philosophical traditions raise.

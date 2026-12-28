@@ -26,5 +26,5 @@ Students should conclude by evaluating the difference between therapeutic, liter
 - Freud Moses Monotheism Egyptian Moses murder guilt totem fathers religions infantile wish illusions psychoanalytic theories.
 - Future Illusion helplessness projections exalted fathers obsessive neurosis collective religions Freud diagnoses.
 - Jung collective unconscious archetypes shadow selves heroes mothers individuation myths symbols scriptural figures pattern.
-- Lacan mirror imaginary symbolic others language lack desires objet a jouissance unconscious structured texts.
+- Lacan reads texts through the mirror stage, the imaginary and symbolic orders, the Other's language, lack and desire, and jouissance in unconscious structured texts.
 - Girard mimetic desires triangular models scapegoat victims innocence persecution texts crosses reveal mechanisms.

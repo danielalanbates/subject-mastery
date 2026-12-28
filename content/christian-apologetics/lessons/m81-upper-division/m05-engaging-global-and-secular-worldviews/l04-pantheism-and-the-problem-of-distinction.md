@@ -37,6 +37,6 @@ Students should summarize distinction typologies essays Spinoza panentheism Adva
 ## Key ideas
 - Spinoza one substance God nature attributes thought extension finite modes necessitarianism system presents.
 - Pantheist identity God everything creator creature distinctions collapse monistic nature sacred unity claims.
-- Panentheist inclusion world in God God exceeds world transcendence immanence participations distinguish.
-- Finite modes bodies minds affects conatus Spinoza definitions Ethics substance modalize infinitely.
+- Panentheism holds that the world is included in God while God also exceeds the world, so transcendence and immanence are held together by participation that still distinguishes them.
+- In Spinoza's Ethics, finite modes are bodies and minds with their affects, and conatus describes substance expressing itself in infinitely many ways.
 - Advaita nondual mysticisms maya appearances atman Brahman identities monistic experiences metaphysics infer.

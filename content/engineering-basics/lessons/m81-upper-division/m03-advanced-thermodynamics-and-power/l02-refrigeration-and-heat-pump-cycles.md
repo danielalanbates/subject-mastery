@@ -26,4 +26,4 @@ The coefficient of performance puts both services on one scale. For cooling, COP
 - Carnot refrigeration COP temperature ratios reversible bounds heat pump COPs unity exceed works minima.
 - Compressor isentropic efficiencies superheat subcooling pressure drops throttling irreversibilities actual cycles performances reduce.
 - Absorption generator absorber solution pumps thermal drives ammonia water lithium bromide COPs heat inputs utilize.
-- Refrigerant properties R134a R410A ammonia carbon dioxide glide flammability toxicity environmental regulations selections govern.
+- Refrigerant choice balances properties such as glide, flammability, and toxicity against environmental regulations, from ammonia and carbon dioxide to modern hydrofluoroolefins.

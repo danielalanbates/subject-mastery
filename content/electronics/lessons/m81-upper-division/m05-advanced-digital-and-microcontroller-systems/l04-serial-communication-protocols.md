@@ -27,4 +27,4 @@ Students should also decode an I2C transaction with a logic analyzer in a labora
 - RS232 RS485 single ended differential levels distances multidrop terminations noise immunities physical layers compare.
 - CAN arbitration identifiers dominant recessive nondestructive priorities ACK stuffing error confinement bus off fault management.
 - SPI master clock chip selects CPOL CPHA full duplex shifts modes point point synchronous buses.
-- I2C addresses ACK NACK repeated START clock stretching multi master arbitrations pullup capacitances two wire.
+- I2C addressing, acknowledge and not-acknowledge responses, repeated start conditions, clock stretching, multi-master arbitration, and pull-up capacitances shape the two-wire bus.

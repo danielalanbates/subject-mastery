@@ -24,7 +24,7 @@ Students should also evaluate reference noise in precision measurements during l
 
 ## Key ideas
 - Silicon bandgap one point two volts PTAT currents CTAT emitter voltages tempco cancellation temperature stable references.
-- Brokaw Banba topologies bipolar pairs area resistor ratios opamp current loops circuits design.
+- The Brokaw and Banba topologies use bipolar pairs, area and resistor ratios, and op-amp current loops to design the reference circuit.
 - Curvature bow quadratic corrections tempco ppm degrees piecewise dynamic trimmings precision improvements techniques.
 - Startup kickers zero current degenerate states power sequencing brownouts operating points guarantee circuits inject.
 - Initial accuracy line load regulation PSRR noise output impedance reference specifications datasheets characterize.

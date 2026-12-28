@@ -1,4 +1,4 @@
-# Sarbanes Oxley and Corporate Governance
+# Sarbanes-Oxley and Corporate Governance
 
 At the turn of the century, accounting scandals at Enron, WorldCom, and Tyco destroyed enormous shareholder wealth and, with it, public confidence in corporate reporting. The common thread was not merely greed in the abstract but governance failure in the particular. Boards that did not challenge management, auditors compromised by consulting income, and executives certifying numbers they had not honestly examined combined to produce frauds that grew for years before collapsing. Congress responded in two thousand two with the Sarbanes Oxley Act, a law that rewired the relationship among management, auditors, audit committees, and regulators for companies whose securities trade on public exchanges. Understanding the act explains much of modern financial reporting practice.
 

@@ -5,7 +5,7 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.18.0:** 3,513 available lessons across all 44 college subjects (331.0 recorded hours), including upper-division paths in 27 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Sociology, Political Science, Law Basics, Geography, Linguistics, US History, and Philosophy). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
+**Version 0.19.0:** 3,603 available lessons across all 44 college subjects (339.3 recorded hours), including upper-division paths in 30 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Sociology, Political Science, Law Basics, Geography, Linguistics, Accounting, Finance, Business Management, US History, and Philosophy). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
@@ -34,9 +34,9 @@ Learn a subject by listening or reading. Skip what you already know, resume wher
 | Law Basics (incl. Upper Division) | 90 | 8.4 |
 | Geography (incl. Upper Division) | 90 | 8.7 |
 | Linguistics (incl. Upper Division) | 89 | 8.3 |
-| Accounting | 60 | 5.3 |
-| Finance | 60 | 5.5 |
-| Business Management | 61 | 5.8 |
+| Accounting (incl. Upper Division) | 90 | 8.2 |
+| Finance (incl. Upper Division) | 90 | 8.0 |
+| Business Management (incl. Upper Division) | 91 | 8.8 |
 | US History (incl. Upper Division) | 96 | 9.5 |
 | Ancient Civilizations | 60 | 5.7 |
 | Philosophy (incl. Upper Division) | 90 | 8.3 |

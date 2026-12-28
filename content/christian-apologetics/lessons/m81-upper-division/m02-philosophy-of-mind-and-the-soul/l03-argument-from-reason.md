@@ -1,4 +1,4 @@
-# Argument from Reason
+# The Argument from Reason
 
 Argument reason Lewis Haldane minds logical inferences truths universals reasoning physical processes brains atoms thoughts. Reason argument non reduction mental acts inferences validity truths physical descriptions neurons firing chemical events logical relations grounds. Students must learn argument reason versions Lewis Miracles chapter three, Haldane arguments naturalism self defeat reasoning reliability premises. Reason advanced level is anti naturalist inferences minds metaphysics apologetics. Atoms fire. Minds infer invalidly reductionistically.
 

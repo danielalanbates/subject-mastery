@@ -2216,7 +2216,7 @@
         "verdict": "pass"
       }
     },
-    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l02-instrumental-variables-and-regression-discontinuity": {
+    "statistics/m91-masters-level/m06-advanced-applied-topics-and-causal-inference/l02-instrumental-variables-and-regression": {
       "date": "2026-12-25",
       "draft": "muse:muse-ember-1.1",
       "fixes": [],

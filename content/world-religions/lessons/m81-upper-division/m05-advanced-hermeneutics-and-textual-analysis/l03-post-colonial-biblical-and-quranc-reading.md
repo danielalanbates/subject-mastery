@@ -1,4 +1,4 @@
-# Post Colonial Biblical and Quranc Reading
+# Post-Colonial Biblical and Qur'anic Reading
 
 Post colonial Biblical Qur'anic reading empire criticism texts liberations indigenous readings Musa Dube Sugirtharajah decolonial hermeneutics subaltern voices. Postcolonial readings colonial Bible Qur'an missions translations resistant appropriations hybridities Bhabha mimicries ambivalences Third Spaces. Students must learn postcolonial hermeneutics empire readings decolonizing texts feminist indigenous interventions. Colonial reading advanced level is empire resistant appropriations subaltern Biblical Qur'anic interpretations. Empires wield scriptures colonially. Subjects reread resistantly hybridly texts appropriating.
 

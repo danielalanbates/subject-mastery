@@ -2,11 +2,13 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-12-22 for v0.15.0. All 44 entry-level subjects plus 12 Upper-Division flagship subjects are available (3,063 pages, 17,164 audio minutes / 286.1 hours), every page recorded in Hadley (default). The first 16 entry-level subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every published upper-division subject underwent a full strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`); 9 more upper-division subjects (270 lessons) are verified and queued for v0.16.0 narration. Every written lesson has a record in its subject's provenance.json._
+_Updated 2026-12-27 for v0.16.0. All 44 entry-level subjects plus 21 Upper-Division subjects are available (3,333 pages, 18,766 audio minutes / 312.8 hours), every page recorded in Hadley (default). The first 16 entry-level subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every published upper-division subject underwent a full strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`). The remaining 23 upper-division subjects (690 lessons) and all 44 master's levels (1,320 lessons) are written and verified, still hidden (`status: planned`) until narrated. Every written lesson has a record in its subject's provenance.json._
 
-## Entry-level complete + Upper-Division Flagship Wave live (2026-12-22)
+## Entry level complete; Upper-Division Waves 1–2 live (2026-12-27)
 
-All 44 entry-level subjects (2,703 lessons) plus 12 verified, Hadley-narrated Upper-Division flagship subjects (360 lessons; 3,063 total) are available in v0.15.0. Nine more independently verified Upper-Division subjects (270 lessons) are committed and ready for narration in v0.16.0; all remaining upper-division and master's-level nodes stay hidden (`status: planned`) until written, independently verified, and narrated.
+All 44 entry-level subjects (2,703 lessons) plus 21 verified, Hadley-narrated Upper-Division subjects (630 lessons; 3,333 total) are available in v0.16.0. Wave 2 (Logic, US History, Anatomy & Physiology, Political Science, Law Basics, Geology, Environmental Science, Philosophy, Medicine Basics) was narrated 2026-12-27 and published the same day (audio on `subjectmastery-audio-2`; deploy check verified 7,182/7,182 recordings across both audio origins). All remaining upper-division and master's-level nodes stay hidden (`status: planned`) until narrated.
+
+The table below was generated when the masters drive still existed; its per-subject audio columns predate the 2026-12-25 drive loss and have not been regenerated (regenerating from the partial local restore would understate published audio). Published counts are the header figures above and `dist/data/catalog.json`.
 
 <!-- STATUS-TABLE -->
 | Subject | Modules | Lessons written | With audio | Hadley | Trevor | Easton | Harper | John | Audio minutes | Hand-reviewed | Draft models |

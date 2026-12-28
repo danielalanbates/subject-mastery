@@ -19,6 +19,8 @@ Students should conclude by designing a MOS diff pair input stage for an op-amp 
 Students should also analyze emitter-degenerated diff pairs and their gain-swing tradeoffs. Degeneration extends linear range at the expense of transconductance gain. Input common-mode range widens when tail devices have extra headroom. Students should sketch transfer curves for degenerated and non-degenerated pairs. The sketches show where clipping begins in each case. Degeneration budgeting belongs in every precision input-stage design.
  Precision input-stage designs always budget degeneration against linear range and available headroom, so students should budget supplies first in every diff-pair design.
 
+Finite tail resistance is what limits common-mode rejection in practice. The differential gain is set by transconductance and load, while the common-mode gain falls as the tail resistance rises, since common-mode signals must drive the tail source impedance. A tail resistance one hundred times the emitter resistance improves the common-mode gain by about forty decibels over a grounded tail. Device mismatch then sets the input offset, typically a few millivolts untrimmed in bipolar pairs and larger in MOS pairs. Current-mirror loads, especially cascode mirrors, raise both the differential gain and the common-mode rejection, which is why they appear in nearly every integrated differential stage.
+
 ## Key ideas
 - BJT diff pairs long tailed half circuits differential common mode signals tail currents constrain pairs.
 - MOS diff pairs square law overdrives headrooms common ranges matching Pelgrom layout gradients offsets.

@@ -31,6 +31,8 @@ Students should outline narrative pericopes waw chains backgrounds boundaries he
 Narrative outline assignments students complete Genesis episodes wayyiqtol chains backgrounds summaries headings. Outlines pericopes evidence arguments structures examiners can inspect. Macrosyntactic advanced level is outlineable narrative grammar. Outlines defend segmentations. Headings argue episodes.
  Segmentations defended in outlines survive examiner questions when wayyiqtol chains actually support them. Outlines submitted for examinations should show chains marked clause by clause, making segmentation arguments examinable by peers.
 
+The waw-consecutive wayyiqtol chain is the narrative backbone, carrying the main sequence of events forward in unusually uniform form. Discourse breaks are marked by departures from that chain: a disjunctive waw followed by a fronted constituent backgrounds information or opens a new scene, and explicit time or place phrases reset the setting. Genesis 1 shows the pattern at full strength, where successive wayyiqtol clauses advance creation day by day and temporal phrases close each unit. Paragraph boundaries accumulate several signals at once: a fronted phrase, a participant change, and a shift from narration to speech. Readers who track only local syntax therefore miss the architecture, because the markers operate at the level of whole episodes rather than single clauses.
+
 ## Key ideas
 - Wayyiqtol waw consecutive narrative mainline sequences events episodes advance foreground chains.
 - Disjunctive waw pronoun subject openings backgrounds circumstances simultaneous settings clauses interrupt.

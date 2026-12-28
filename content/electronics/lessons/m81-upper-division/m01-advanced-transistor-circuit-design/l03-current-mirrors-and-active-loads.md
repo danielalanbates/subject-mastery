@@ -19,6 +19,8 @@ Students should conclude by comparing simple, Wilson, and cascode mirrors in one
 Students should also study startup and compliance failure modes in mirror-fed bias networks. A mirror without a startup path can latch at zero current after power sequencing errors. Widlar and low-voltage mirrors address different subsets of these pathologies. Students should trace branch currents through a brownout transient on paper. Bias networks must recover from every supply ramp the system can produce. Startup analysis is reliability analysis here.
  Brownout transients reveal mirror startup failures that steady-state analysis misses, so bias networks earn trust through brownout recovery tests, indeed in tests.
 
+The simple two-transistor mirror copies current accurately only when both drain voltages are equal. Channel-length modulation makes the copied current depend on the output drain voltage, so a mirror feeding a varying load voltage introduces a systematic error proportional to that voltage swing. Cascoding the mirror raises its output resistance by roughly the intrinsic gain of the cascode device and largely removes that dependence. Wilson mirrors improve accuracy further by holding the mirror devices at nearly equal drain voltages. Random mismatch between the mirror pair adds a separate percent-level error that no topology removes, so precision references use large devices, common-centroid layout, and trimming where the budget allows.
+
 ## Key ideas
 - Simple mirrors diode connected copies ratios dimensions areas Early length errors compliance saturations headrooms limit.
 - Wilson cascodes regulated wide swing low voltage shields drains impedances outputs multiply accuracies improve while stacking headroom voltage.

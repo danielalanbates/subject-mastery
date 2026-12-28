@@ -25,8 +25,10 @@ Accents breathings papyri students note absence systems literate scribes later m
 Abbreviations suspensions symbols papyri students expand nomina sacra Christian contractions numerals signs. Scribal abbreviations words letters suspensions strokes systematic. Students should expand formulaic abbreviations contexts dates. Phonetic spelling advanced level is scribal abbreviation systems. Contractions sacred names. Numerals symbolize amounts.
  Unaccented continuous script reading practice trains segmentation skills modern editions silently deprive students. Segmentation drills unaccented texts build reading stamina examinations with papyri images demand. Image based examinations reward students who practiced segmentation before accents supplied. accents supplied in modern editions hide difficulties ancient readers actually faced daily without editorial assistance.
 
+Documentary papyri preserve the spoken language that literary texts conceal. Spellings exchanging eta, iota, and ei record itacism, the merger of several vowels and diphthongs toward the sound of iota, which advanced unevenly by region and century. Confusion of omicron and omega spellings tracks the rounding merger, doubled and single consonants interchange under weakening gemination, and movable nu appears or disappears hypercorrectly at word boundaries. Case usage wavers as the dative retreats before the genitive, and prepositions absorb functions once carried by cases. These errors are not carelessness to be corrected away: dated, localized papyri let historians chart sound change decade by decade, which literary manuscripts, copied under classical norms, obscure entirely.
+
 ## Key ideas
-- Itacisms vowel diphthong mergers papyri spellings spoken Koine sound changes document.
+- Itacisms in the papyri, spellings that merge vowels and diphthongs such as eta and iota, document the sound changes of spoken Koine.
 - Consonant simplifications movable nu case confusions phonetic orthography scribes ears betray.
 - Biblical manuscript variants scribal phonetics authorial spellings textual critics distinguish layers.
 - Scribal education professional clerks semi literate hands orthographies registers stratify.

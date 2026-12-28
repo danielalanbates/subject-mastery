@@ -33,6 +33,8 @@ Students should present Adams defeat framework seminars horrendous cases partici
 Students should conclude horrendous evils seminars pastoral presence eschatological defeats hope reverently. Hopeful reverence trauma theologies students sustain. Horrendous evils advanced level is hopeful presence conclusions. Defeats hoped finally. Presence abides sufferings now.
  Students conclude horrendous-evils theologies hopefully, sustaining hopeful trauma theologies in seminar discussions, reverently, indeed in pastoral contexts.
 
+Marilyn McCord Adams presses a stronger demand than most theodicies accept. A horrendous evil, in her definition, is one whose participation in it gives a person's life a prima facie reason to judge that life not worth living, such as torture, rape, or becoming a perpetrator of genocide through one's own suffering. Generic goods balancing cannot defeat such evils, because the defeat must occur within the victim's own life. Adams argues the defeat comes through intimate participation in horrors themselves, supremely in the crucifixion, where God identifies with sufferers rather than observing them, and through eschatological intimacy in which former horrors are integrated into a life endorsable from inside.
+
 ## Key ideas
 - Adams horrendous evils, lives prima facie ruined worth living participations define horrendous.
 - Defeats person relative goods integrations identities retrospective meanings global greater goods outweighing comparisons contrasts.

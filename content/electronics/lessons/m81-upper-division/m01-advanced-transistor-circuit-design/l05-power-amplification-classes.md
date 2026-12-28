@@ -19,6 +19,8 @@ Students should conclude by selecting an amplifier class for three applications 
 Students should also compute heatsink thermal resistance from a junction temperature budget. They allocate allowable rises across junction-to-case, case-to-sink, and sink-to-ambient interfaces. Forced airflow reduces sink-to-air resistance but adds noise and fan failure risk. Students should check safe-operating-area curves at the actual load line. SOA violations destroy output transistors even when average power looks safe. Thermal design is load-line design.
  Indeed, average power calculations alone cannot certify output transistors against safe-operating-area limits.
 
+The conduction angle defines each class and its ideal efficiency ceiling. Class A conducts for the full cycle and reaches at most fifty percent efficiency with a transformer-coupled load, twenty-five percent with a simple resistive load. Class B conducts for half the cycle and approaches seventy-eight and a half percent in theory, at the price of crossover distortion where one device hands off to the other. Class AB biases slightly into conduction to soften that handoff. Class C conducts for less than half the cycle and exceeds class B efficiency, but only in narrowband tuned circuits that filter the harmonics. Class D switches devices fully on or off and exceeds ninety percent in good designs, moving the loss into switching transitions and output filtering.
+
 ## Key ideas
 - Class A full conduction quiescent bias efficiencies theoretical quarter half transformer crossovers none distortions heats idle.
 - Class B half conduction push pull theoretical seventy eight percent crossover dead zones AB bias fills.

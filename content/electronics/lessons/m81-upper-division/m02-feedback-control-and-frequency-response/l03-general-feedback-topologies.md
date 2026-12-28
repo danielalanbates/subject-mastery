@@ -22,6 +22,8 @@ Students should also derive input and output impedances using Blackman's formula
 Students should also compare distortion reduction across the four topologies quantitatively. Feedback reduces distortion generated inside the loop by roughly the return difference. Distortion in output stages outside the sampled loop survives feedback largely untouched. Students should identify which distortion sources their topology actually encloses. That distinction explains disappointing THD measurements in otherwise correct builds. Topology diagrams should mark enclosed nonlinearities explicitly.
  Students should apply that marking habit to every topology diagram.
 
+Every feedback connection is one of four combinations. The output is sampled in voltage or in current, and the feedback signal is mixed in series or in shunt at the input. Series mixing raises the input impedance, because the feedback voltage subtracts opposition to the source, while shunt mixing lowers it. Voltage sampling lowers the output impedance, and current sampling raises it. The classic four cases are voltage-series, voltage-shunt, current-series, and current-shunt, and naming the pair tells a designer immediately which impedances move which direction. Blackman impedance relations then give the exact closed-loop impedances from the open-loop values and the loop gain.
+
 ## Key ideas
 - Series shunt voltage sampling current mixing four topologies classified output inputs feedback configurations define.
 - Voltage series noninverting gains input impedances boosted output low bandwidth distortion loop gains improve.

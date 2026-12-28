@@ -1,6 +1,6 @@
 # Horace and the Roman Odes
 
-Horace Roman Odes Odes books one three opening six Roman Odes programmatic lyrics Augustan ideology youth discipline moral regeneration imperium themes. Lyric meters Greek aeolic Alcaic Sapphic Horace Latin adaptations stanza architectures innovations poems contents rework Greek models Roman materials. Students must learn Odes books architecture thematic groupings meters politics poetry bridges Philippi civil war deaths Augustan settlement. Horace lyric persona modest recusatio farmer scholar soldier masks Odes voices varied. Roman Odes are Augustan cultural program lyric form statecraft fused advanced study.
+Horace's Roman Odes, in Books One and Three, are programmatic lyrics of Augustan ideology, youth discipline, moral regeneration, and imperial themes. Lyric meters Greek aeolic Alcaic Sapphic Horace Latin adaptations stanza architectures innovations poems contents rework Greek models Roman materials. Students must learn Odes books architecture thematic groupings meters politics poetry bridges Philippi civil war deaths Augustan settlement. Horace lyric persona modest recusatio farmer scholar soldier masks Odes voices varied. Roman Odes are Augustan cultural program lyric form statecraft fused advanced study.
 
 Roman Odes one three one six poems sequence historical exempla virtues disciplina mores maiores ancestral customs Roman youth regeneration. Poem one addressed gods Romulus Numa Cato exemplars gods cities founders protectors; subsequent poems luxury corruption civil war Augustus descent Jupiter themes. Ode three six closing seal monumentum aere perennius fame claims lyric immortality monuments outlast bronze pyramids. Students should map six odes argument sequence moral historical frames Augustan restoration rhetoric. Roman Odes are manifesto lyric poetry serves state renews morals.
 
@@ -21,7 +21,7 @@ Greek lyric models Horace transforms students using Greek texts translations com
 
 
 ## Key ideas
-- Roman Odes one three one six programmatic Augustan moral regeneration ancestral exempla themes.
+- The Roman Odes in Books One and Three are programmatic poems on Augustan moral regeneration and ancestral examples.
 - Alcaic Sapphic aeolic stanzas Horace Greek adaptations Latin lyric architectures innovate.
 - Monumentum fame claims lyric immortality bronze pyramids outlast verses Horace asserts.
 - Persona masks soldier farmer friend voices Odes performative shifts students analyze.

@@ -19,6 +19,8 @@ Students should conclude by architecting a three-stage discrete amplifier on pap
 Students should also examine phase splitting and compensation needs in three-stage amplifiers. Each stage adds a pole, and total phase shift threatens closed-loop stability. Miller compensation places a dominant pole deliberately to tame that phase. Students should locate poles stage by stage before proposing compensation. Compensation designed without pole locations is guesswork. This preview sets up the next module's feedback work directly.
  Pole locations should be identified stage by stage before any compensation is proposed, because compensation without identified poles is guesswork.
 
+Cascaded stages multiply their gains only when each stage does not load the previous one. A second stage with low input resistance can halve the gain of a bipolar first stage whose output resistance is comparable, so impedance levels must be checked stage by stage. Capacitances between stages then set the bandwidth: the Miller effect multiplies a bridging capacitance by one plus the stage gain, often creating a low-frequency dominant pole at the input and a high-frequency pole at the output. Noise follows the Friis rule, where the first stage dominates and later stages contribute little if the first gain is high, which is why low-noise first stages use large, quiet devices.
+
 ## Key ideas
 - Stage cascades gains multiply loadings input output impedances interstage interactions overall responses determine.
 - Miller capacitances feedback stages input poles multiply gains splittings dominant bandwidths bottlenecks poles.

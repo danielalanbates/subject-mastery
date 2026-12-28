@@ -22,6 +22,8 @@ Students should also analyze reset strategies for synchronous machines during se
 Students should also verify FSM safety invariants with assertions in simulation. The traffic example should assert never both greens simultaneously. Students should force illegal input combinations in the testbench and confirm safe recovery. Randomized input sequences discover corner cases directed tests miss. Verification effort should scale with safety consequence. Controllers for vehicles deserve proof-grade attention.
  Verification effort should scale with safety consequence, and vehicle controllers deserve proof-grade attention in seminar exercises there too.
 
+Moore and Mealy outputs trade states against timing. A Moore output depends only on the current state, so it changes cleanly on the clock edge but may need an extra state to respond on time. A Mealy output also depends on the present input, so it reacts within the same cycle with fewer states, at the risk of combinational glitches reaching downstream logic. Asynchronous inputs such as push-buttons introduce metastability when they change inside a flip-flop setup window, and a two-flip-flop synchronizer gives the circuit a cycle to resolve. State reduction merges equivalent states before encoding, and one-hot encoding suits FPGA-style logic where simple next-state decoding matters more than flip-flop count.
+
 ## Key ideas
 - Moore outputs state only registered Mealy outputs states inputs combinational reaction timing classes models distinguish.
 - State diagrams transition tables equations next state outputs encodings FSM specifications design formalize.

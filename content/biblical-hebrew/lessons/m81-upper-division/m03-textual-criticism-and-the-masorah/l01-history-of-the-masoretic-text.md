@@ -32,5 +32,5 @@ Facsimile inspection Aleppo Leningrad pages scripts vocalizations accents masora
 - Proto Masoretic scrolls Second Temple plurality consonantal traditions converge Masoretic standardization.
 - Masoretes guardians consonants vowels accents margins counts letters verses Tiberian schools standardize.
 - Ben Asher Ben Naphtali families vocalization accent readings rival schools lists differ.
-- Aleppo Leningrad Cairo codices dated complete manuscripts BHS editions base texts supply.
+- The Aleppo, Leningrad, and Cairo codices are dated complete manuscripts that supply the base texts for BHS editions.
 - Consonantal text vocalization traditions histories Hebrew Bible editions students trace readings.

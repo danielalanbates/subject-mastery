@@ -22,6 +22,8 @@ Students should also measure conversion loss and port isolation for a diode-ring
 Students should also study half-IF spurious responses in superheterodyne receivers during seminar work. Signals separated from the desired station by twice the IF can masquerade as true signals. Preselector filtering alone cannot always reject them because they lie near the desired band. Students should compute half-IF frequencies for a broadcast receiver case. Architecture choices such as upconversion exist largely to defeat such spurs. Spurious charts should accompany every receiver design review.
  Receiver design reviews should include spurious-response charts beside sensitivity specifications.
 
+A mixer multiplies the radio signal by a local oscillator, producing sum and difference frequencies. The wanted difference product is the intermediate frequency, but a signal on the opposite side of the oscillator, the image frequency, produces the same intermediate frequency and must be rejected by filtering before mixing or by an image-reject architecture. Passive diode mixers add conversion loss of roughly six to seven decibels but tolerate large inputs, while active mixers provide gain at the cost of power and noise. Linearity is quoted through the third-order intercept point, where extrapolated third-order products would equal the fundamental, and every decibel of intercept buys roughly two thirds of a decibel of usable dynamic range.
+
 ## Key ideas
 - Heterodyne mixing local oscillator signals sum difference products intermediate frequencies translations spectra convert.
 - Superheterodyne preselectors mixers IF filters amplifiers detectors chains images selectivity sensitivities architectures.

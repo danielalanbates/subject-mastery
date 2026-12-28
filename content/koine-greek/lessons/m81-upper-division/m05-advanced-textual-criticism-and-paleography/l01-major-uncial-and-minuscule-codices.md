@@ -12,7 +12,7 @@ For practice siglorum table major codices dates contents scripts text types sign
 
 Lectionaries Greek manuscripts liturgical readings appointed days pericopes lessons systems students survey. Lectionary minuscules cursives lessons Gospels Epistles apostles readings church years. Students should distinguish continuous text codices lectionary manuscripts apparatuses citations. Major codices advanced level is liturgical manuscript traditions included. Lessons appoint readings. Hands copy pericopes.
 
-Palimpsest manuscripts erased undertexts students examine Ephraemi Sinaiticus leaves overwrites. Ultraviolet multispectral imaging recover underwriting erased parchment scraped reuse. Students should inspect palimpsest images layers scripts centuries. Codices advanced level is palimpsest recovery technologies. Undertexts speak. Overwritings date.
+Students examine palimpsest manuscripts in which erased undertexts survive beneath later overwrites, such as the leaves of Codex Ephraemi rewritten over reused parchment. Ultraviolet and multispectral imaging recover the underwriting erased when parchment was scraped for reuse. Students should inspect palimpsest images layer by layer, separating scripts written centuries apart. Codices advanced level is palimpsest recovery technologies. Undertexts speak. Overwritings date.
 
 
 Sinaiticus binding leaves codex travels Tischendorf Leipzig Sinai monastery purchases manuscripts discoveries legends. Students should know Sinaiticus leaves libraries London Leipzig Sinai St Petersburg distributions. Wastebasket origin stories manuscript basket discoveries debunked historians. Major codices advanced level is manuscript provenance histories. Leaves travel. Libraries hold fragments.

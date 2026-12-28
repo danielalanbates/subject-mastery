@@ -27,7 +27,7 @@ Liturgical Latin prayer collects orations variable prayers collects masses hours
 
 ## Key ideas
 - Jerome Vulgate Hebrew Greek scriptures translations Old Latin revisions canonization processes culminate.
-- Christian Latin vocabularies Deus ecclesia gratia fides caritas semantic fields classical words resemanticize.
+- Christian Latin resemanticized classical vocabulary: Deus for God, ecclesia for the assembly, gratia for grace, fides for faith, and caritas for charity.
 - Patristic sermons treatises councils creeds Latin theology doctrines definitions formulate languages.
 - Syntax vulgar developments sermons registers late Latin biblical styles trace.
 - Carolingian pandect manuscripts printed Clementine editions Vulgate transmission standardizations follow.

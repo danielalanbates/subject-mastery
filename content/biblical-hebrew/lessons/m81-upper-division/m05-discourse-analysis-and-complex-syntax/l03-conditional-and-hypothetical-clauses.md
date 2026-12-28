@@ -1,6 +1,6 @@
 # Conditional and Hypothetical Clauses
 
-Conditional hypothetical clauses Hebrew im ki conditions protasis apodosis real unreal possibilities laws promises threats narratives. Im is 'if'; ki clauses can mean 'because' or 'if'; we'im is 'when'; lu marks hypothetical wishes. Conditional forms follow these particles. Students must learn conditional sentence types perfect imperfect protases apodoses real expected contrary fact scenarios. Conditional clauses advanced level is hypothetical syntax laws prophecies counsels. Im stipulates. Apodoses consequence.
+Conditional and hypothetical clauses in Hebrew use im and ki to frame protasis and apodosis across real and unreal possibilities in laws, promises, threats, and narratives. Im is 'if'; ki clauses can mean 'because' or 'if'; we'im is 'when'; lu marks hypothetical wishes. Conditional forms follow these particles. Students must learn conditional sentence types perfect imperfect protases apodoses real expected contrary fact scenarios. Conditional clauses advanced level is hypothetical syntax laws prophecies counsels. Im stipulates. Apodoses consequence.
 
 Real conditional forms students parse laws cases. Im perfect protasis apodosis imperfect obligations sanctions laws conditional penalties blessings curses Deuteronomy. Ki clauses causal conditional overlaps because if contexts. Students should translate conditional particles contexts apodosis forms duties outcomes. Conditional advanced level is legal stipulation syntax. Cases stipulate. Sanctions follow protases.
 
@@ -32,7 +32,7 @@ Conditional sentences translations students compare English if when since render
  Particle defenses translations show students conditional readings argued rather than assumed. Defended particle choices in translation are what examiners credit. indeed in every defended translation.
 
 ## Key ideas
-- Conditional protasis apodosis im ki clauses real expected cases stipulations laws form.
+- Conditional clauses divide into protasis and apodosis, with im and ki introducing real and expected cases in stipulations and laws.
 - Imperfect perfect protasis apodosis combinations obligations sanctions promises outcomes syntaxes govern.
 - Hypothetical lu wishes counterfactual particle forms impossible situations modal wishes express.
 - Causal conditional ki overlaps because if contexts particles meanings disambiguate clauses.

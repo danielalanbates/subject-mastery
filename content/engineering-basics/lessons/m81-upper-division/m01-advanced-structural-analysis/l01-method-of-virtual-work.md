@@ -21,6 +21,8 @@ Students should relate virtual work to Castigliano's theorem in a short comparis
 
 Students should conclude by solving one truss deflection problem two ways and reconciling the answers. The joint-by-joint method and the virtual-work method should agree within rounding. Any disagreement signals a member-force error in one method. Students should write the reconciliation explicitly rather than discarding one result. Examiners reward that habit because practicing engineers cross-check energy methods routinely in practice.
 
+A truss example shows the bookkeeping. To find the horizontal displacement of a joint, the analyst first solves the real structure under the actual loads and records the axial force in every member. A dummy unit horizontal load is then applied at that joint, in the direction whose displacement is wanted, and the structure is solved again for the unit-load forces. The displacement is the sum over members of force times unit force times length, divided by axial rigidity. Positive terms mean the member stretches in the direction the unit load pulls, and negative terms mean it shortens. The same procedure with a unit couple gives rotations, and with the load placed at a point on a beam it gives deflections by integrating force times unit moment over the length.
+
 ## Key ideas
 - Virtual work principle external virtual works internal strain energies equilibrium compatible displacements equality states.
 - Truss deflections unit load methods real member forces virtual forces axial stiffness summations compute.

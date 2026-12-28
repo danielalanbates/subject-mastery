@@ -22,6 +22,8 @@ Students should also account for proximity-effect losses in multi-layer windings
 Students should also select core materials by frequency and flux density in a comparison exercise. Ferrites serve high frequencies at modest flux densities. Powdered iron handles higher flux with distributed gaps and softer saturation. Amorphous and nanocrystalline cores serve specialised low-loss niches. Students should justify material choice from loss curves at operating temperature. Core material is a frequency-and-flux decision, not a default.
  Students should justify core material choice from loss curves at operating temperature and flux density, indeed in selections.
 
+Magnetic design balances flux, copper, and core size through the area product of core cross-section and winding window. Power and frequency push the product up: higher frequency shrinks the required core, until core losses in the ferrite overtake the saving. Flux density swing is capped by saturation, around three tenths of a tesla for common ferrites near operating temperature, with margin for transients. A discrete air gap stores most of the inductor energy and sets the inductance independently of the core permeability, while powdered-iron cores distribute the gap through the material, avoiding fringing flux that heats nearby windings. Curie temperature marks where permeability collapses, so hot spots set the real current limit.
+
 ## Key ideas
 - Area products core windows inductances currents flux densities frequencies Steinmetz losses selections core size method design.
 - Saturation flux peaks volt second duties temperatures curie materials ferrites powdered amorphous limits margins.

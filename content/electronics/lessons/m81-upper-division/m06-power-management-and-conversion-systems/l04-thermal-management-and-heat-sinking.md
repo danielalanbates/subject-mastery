@@ -22,6 +22,8 @@ Students should also apply Arrhenius acceleration thinking to electrolytic capac
 Students should also verify heatsink mounting torque and interface pressure during assembly review. Dry or uneven interfaces dominate many thermal budgets unexpectedly. Students should inspect thermal compound coverage after a trial mount. Rework instructions should specify torque sequence and compound thickness. Assembly craft is thermal design executed by hand. Checklists should verify interfaces, not assume them.
  Assembly checklists should verify interface pressure and compound coverage explicitly, with rework instructions specifying torque sequence and compound thickness for every thermal interface, indeed in assemblies and in practice.
 
+Junction temperature is the sum to manage: ambient plus power times the total thermal resistance from junction through case and interface to the sink. A ten-watt device across a four-degree-per-watt total path rises forty degrees above ambient, so a sixty-degree ambient already puts the junction near one hundred degrees. Thermal paste matters because microscopic air gaps conduct far worse than metal, and a properly applied interface can halve the case-to-sink resistance. Natural convection suits a few watts per hundred square centimeters of fin area, while forced air multiplies the conductance several-fold. Datasheet derating curves then reduce allowable power linearly once ambient passes the rating point.
+
 ## Key ideas
 - Thermal resistances junction case interface sink ambient series temperature rises power dissipations budgets sum.
 - Heatsink fins surfaces extrusions natural forced airflow velocities pressure profiles orientations convection enhance.

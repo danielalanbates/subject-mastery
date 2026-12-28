@@ -28,6 +28,6 @@ Alexandrian Greek dialect features Septuagint students identify Koine developmen
 ## Key ideas
 - Septuagint Pentateuch Alexandria translators seventy elders legends Aristeas traditions translation origins narrate.
 - Book translation units Genesis laws purity speeches styles hands revisers generations vary.
-- Literal stereotyped equivalences Hebrew Greek renderings waw kai construct genitive calques mark.
+- Literal, stereotyped equivalences mark the translation technique: waw becomes kai, and Hebrew construct chains become genitive constructions copied into Greek.
 - Cultic legal vocabulary Greek equivalents priesthood offerings institutions communities contexts translate.
 - Retroversion Greek readings Hebrew Vorlagen New Testament quotations apparatuses students reconstruct.

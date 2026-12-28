@@ -19,6 +19,8 @@ Students should analyze sensitivity functions for a feedback loop with controlle
 Students should conclude by diagramming a two-axis positioning system with nested position and velocity loops. Inner velocity feedback dampens the outer position loop in a cascade structure. Students should reduce the whole diagram to one closed-loop transfer function. They should then identify where sensor noise enters and how filtering affects it. Cascade diagrams like this appear in machine tools and robotics everywhere. Fluency with them is a core employment skill.
  Nested-loop fluency is a core employment skill, and graduation examinations should test that diagram fluency directly in controls courses.
 
+Mason's gain formula packages the inspection. The determinant accounts for all loop gains: one minus the sum of individual loop gains, plus the sum of products of pairs of non-touching loops, minus triples, and so on. Each forward path contributes its gain times the determinant of the subgraph that does not touch it, and the overall transfer function is the sum over paths divided by the determinant. Two loops touch when they share a node, which is the condition students most often misjudge. A worked habit: list every forward path first, then every loop, then mark touching pairs, and only then substitute numbers, because the bookkeeping errors vanish when the structure is enumerated before arithmetic.
+
 ## Key ideas
 - Series cascade products parallel summing feedback closed loop denominators block algebra rules reductions govern.
 - Summing junctions pickoff points takeoffs moving blocks commutation rules carefully reductions preserve transfers inputs.

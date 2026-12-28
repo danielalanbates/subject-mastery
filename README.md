@@ -5,14 +5,14 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.16.0:** 3,333 available lessons across all 44 college subjects (312.8 recorded hours), including upper-division paths in 21 core subjects (Economics, Biology, World History, Mathematics, Calculus, Statistics, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Psychology, Logic, US History, Anatomy & Physiology, Political Science, Law Basics, Geology, Environmental Science, Philosophy, and Medicine Basics). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
+**Version 0.17.0:** 3,423 available lessons across all 44 college subjects (321.7 recorded hours), including upper-division paths in 24 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Political Science, Law Basics, US History, and Philosophy). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
 | Economics (incl. Upper Division) | 91 | 9.1 |
 | Biology (incl. Upper Division) | 91 | 9.2 |
 | World History (incl. Upper Division) | 93 | 9.7 |
-| Biblical Studies & Theology | 65 | 6.2 |
+| Biblical Studies & Theology (incl. Upper Division) | 95 | 9.1 |
 | Mathematics (incl. Upper Division) | 132 | 12.4 |
 | Calculus (incl. Upper Division) | 89 | 8.4 |
 | Statistics (incl. Upper Division) | 90 | 8.6 |
@@ -26,8 +26,8 @@ Learn a subject by listening or reading. Skip what you already know, resume wher
 | Environmental Science (incl. Upper Division) | 90 | 8.7 |
 | Anatomy & Physiology (incl. Upper Division) | 90 | 8.8 |
 | Medicine Basics (incl. Upper Division) | 89 | 8.4 |
-| Nutrition | 60 | 5.8 |
-| Public Health | 60 | 5.8 |
+| Nutrition (incl. Upper Division) | 90 | 8.8 |
+| Public Health (incl. Upper Division) | 90 | 8.8 |
 | Psychology (incl. Upper Division) | 98 | 9.2 |
 | Sociology | 61 | 6.1 |
 | Political Science (incl. Upper Division) | 87 | 8.5 |

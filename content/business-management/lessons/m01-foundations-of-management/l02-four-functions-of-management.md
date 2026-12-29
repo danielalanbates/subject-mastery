@@ -26,9 +26,9 @@ That finding sends the manager back to planning and organizing. The technician's
 
 Here is the usual mistake: hearing the four functions as stages a manager completes in order, planning in January and controlling in December. In practice they run at once and over many timescales. In a single hour the practice manager may check yesterday's waits, reshuffle a schedule, calm an upset technician and sketch next quarter's targets. The functions describe kinds of work, not steps in a calendar. They are also a model, a tidy way of sorting messy work, and the lesson Managerial Roles and Skills shows what observers find when they watch managers directly.
 
-Check yourself. Sort these four activities into functions. Writing a new staff rota. Reading the monthly wait-time report. Setting next year's target for client visits. Talking with a technician who feels overloaded. Answer before going on.
+Check yourself. Sort these four activities into functions. Writing a new staff schedule. Reading the monthly wait-time report. Setting next year's target for client visits. Talking with a technician who feels overloaded. Answer before going on.
 
-The rota is organizing, because it assigns people to work. The report is controlling, because it compares results with the plan. The target is planning. The conversation is leading, because it deals with a person's motivation. Notice that the report would be useless without the target, and the rota would be guesswork without the report. Each function feeds the others.
+The schedule is organizing, because it assigns people to work. The report is controlling, because it compares results with the plan. The target is planning. The conversation is leading, because it deals with a person's motivation. Notice that the report would be useless without the target, and the schedule would be guesswork without the report. Each function feeds the others.
 
 You can now name the four functions of management and explain why the plan, the arrangement, the people and the check depend on one another. You can also trace how a budget and a control report send a manager back into planning.
 

@@ -19,6 +19,6 @@ Students should also examine calibration through frequentist validation Bayesian
 ## Key ideas
 - Maximum entropy selects distributions maximizing Shannon entropy subject to known moment constraints minimally informatively.
 - Exponential family solutions follow Lagrange multiplier derivations from entropy maximization constraint optimization problems.
-- Jeffreys and reference priors achieve reparametrization invariance objective Bayesian assignments parameter families.
+- Jeffreys and reference priors achieve reparametrization invariance for objective Bayesian assignments across parameter families in applied inference.
 - Minimum cross-entropy and Jeffrey conditioning generalize Bayesian updating uncertain evidence constraints coherently.
 - Constraint choices and entropy functionals retain subjective elements challenging fully objective prior justification claims.

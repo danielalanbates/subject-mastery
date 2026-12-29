@@ -23,5 +23,5 @@ Students should also study natural law through canon law traditions integrating 
 - Thomistic eternal law participation grounds natural morality in rational inclinations toward basic goods teleologically.
 - Grisez-Finnis reconstructions enumerate self-evident goods separating natural law from physicalist is-ought deductions naively.
 - Moral realism's stance-independent facts face evolutionary debunking and queerness objections contemporary metaethics presses.
-- Divine command modifications navigate Euthyphro horns distributing moral foundations voluntaristically differently systemically.
+- Modified divine command theory navigates the Euthyphro dilemma by distributing moral foundations differently within a voluntarist system.
 - Applied natural law casuistry through prudence and epikeia specifies principles bioethics and just war cases practically.

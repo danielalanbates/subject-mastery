@@ -19,6 +19,6 @@ Students should also examine thermal technologies through ERH steam radiofrequen
 ## Key ideas
 - Excavation disposal capping slurry containment source removal hydraulic barriers protect receptors residual risks contaminated sites costs.
 - Pump treat SVE air sparging capture volatile plumes treatment trains tailing rebound back diffusion longevity limitations sites.
-- Bioremediation phytoremediation ISCO oxidants fermentative dechlorination destroy contaminants delivery heterogeneity scavenging treatability pilots in situ.
+- Bioremediation and phytoremediation, in situ chemical oxidation with oxidants, and fermentative dechlorination destroy contaminants, although delivery heterogeneity and scavenging require treatability pilots in situ.
 - Thermal ERH steam destruction DNAPL source zones permeable reactive barriers ZVI long term reactive media plume capture treatments.
 - Monitored natural attenuation remedy selection sustainability stewardship institutional controls performance reviews protect receptors long term decisions.

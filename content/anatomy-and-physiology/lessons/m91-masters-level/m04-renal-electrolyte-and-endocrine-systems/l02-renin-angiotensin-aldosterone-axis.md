@@ -17,7 +17,7 @@ Students should also study receptor subtypes through AT-one mediated constrictio
 Students should also examine feedback integration through arterial pressure, effective circulating volume, potassium, and sodium chloride sensing converging on renin release. Students should model hemorrhage responses where renin activation restores volume despite hypertension risks during recovery. Chronic activation in heart failure promotes remodeling and sodium retention worsening congestion outcomes prognostically. Blockade therapies improve survival by interrupting maladaptive activation in cardiac and renal disease states. Renin-angiotensin regulation thus exemplifies endocrine feedback balancing acute survival against chronic disease progression.
 
 ## Key ideas
-- Renin cleaves angiotensinogen to angiotensin I converted to angiotensin II acting systemically and renally.
+- Renin cleaves angiotensinogen to angiotensin I, which is converted to angiotensin II, acting systemically and on the kidneys.
 - Angiotensin II constricts vessels, retains sodium, stimulates thirst, vasopressin, sympathetic outflow, and aldosterone.
 - Aldosterone induces collecting duct sodium-potassium exchange coupling volume retention to potassium excretion precisely.
 - ACE inhibition and receptor blockade reduce pressure and glomerular injury with hyperkalemia and cough caveats.

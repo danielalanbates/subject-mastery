@@ -19,6 +19,6 @@ Students should also examine censored data through nondetect reporting limits su
 ## Key ideas
 - Random errors quantify scatter precision while systematic errors bias accuracy calibration standards reference materials correct.
 - Error propagation derivatives Monte Carlo combine input uncertainties nonlinear calculations ages mixing models geochronology.
-- Detection quantification limits blank distributions define distinguishable signals nondetects censored statistics datasets geochemical.
-- Traceability chains certified standards interlaboratory comparisons document calibration quality assurance measurement credibility laboratories.
+- Detection and quantification limits from blank distributions define distinguishable signals, and nondetects require censored statistics in geochemical datasets.
+- Traceability chains, certified standards, and interlaboratory comparisons document calibration and quality assurance, supporting measurement credibility in laboratories.
 - Uncertainty reporting significant figures metadata determines conclusions measurements support honestly reusable data archives.

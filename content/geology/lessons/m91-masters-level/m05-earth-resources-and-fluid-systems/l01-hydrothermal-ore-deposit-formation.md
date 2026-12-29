@@ -19,6 +19,6 @@ Students should also examine VMS systems through seafloor black smoker fluids ch
 ## Key ideas
 - Hydrothermal fluids magmatic meteoric seawater origins boiling mixing cooling precipitate metals crustal vein replacement systems.
 - Chloride bisulfide complexes transport gold copper zinc fluids sulfur oxygen fugacity wallrock reactions precipitation triggers.
-- Porphyry epithermal skarn deposits alteration zonation phyllic propylitic adularia garnet vectors exploration targeting ore centers.
+- Porphyry, epithermal, and skarn deposits show alteration zonation from phyllic and propylitic assemblages to adularia and garnet vectors that guide exploration targeting of ore centers.
 - VMS black smoker orogenic gold systems seafloor vents shear zones massive sulfides quartz vein fluid pathways deposits.
 - Fluid inclusion microthermometry alteration geochemistry geophysics drilling integrate exploration models mining districts deposits targeting.

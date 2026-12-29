@@ -18,7 +18,7 @@ Students should also examine data synthesis through PAGES database compilations 
 
 ## Key ideas
 - Proxy archives ice sediments corals caves trees pollen record climate through isotope biomarker assemblage biological responses.
-- Carbonate oxygen Mg/Ca clumped isotope thermometers deconvolve temperature ice volume seawater signals shells foraminifera.
+- Carbonate oxygen isotopes, magnesium-calcium ratios, and clumped isotope thermometers in foraminifera shells deconvolve temperature, ice volume, and seawater signals.
 - Alkenone TEX-eighty-six biomarkers reconstruct sea surface temperatures marine algae archaeal membrane lipids global ocean calibrations.
 - Pollen speleothem lake multi-proxy transfer functions reconstruct terrestrial temperature precipitation monsoon hydrology histories past.
 - Multi-proxy syntheses data assimilation integrate age uncertainties proxy system models climate simulations past fields reconstructions.

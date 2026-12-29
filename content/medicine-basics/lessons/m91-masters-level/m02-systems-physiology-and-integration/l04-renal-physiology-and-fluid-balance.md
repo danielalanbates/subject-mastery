@@ -17,7 +17,7 @@ Students should also study potassium acid base through principal intercalated ce
 Students should also examine concentrating mechanisms through vasa recta countercurrent exchange medullary blood flow washout prostaglandins NSAIDs concentrating defects urea transporters UT inner medullary collecting duct. Students should simulate interstitial osmotic gradients loop segments water permeabilities ADH levels urine osmolality outputs predictions. Fluid compartment shifts dehydration hemorrhage saline infusions educational scenarios osmoreceptor baroreceptor thirst vasopressin responses. Graduate renal physiologists should use compartment models whole body sodium water balances educational clinical physiology contexts general. Renal physiology thus integrates filtration tubular transport countercurrent hormonal controls students synthesize.
 
 ## Key ideas
-- Glomerular filtration barriers GFR autoregulation tubuloglomerular feedback peritubular reabsorption nephron blood purification filtration fraction.
+- Glomerular filtration barriers determine GFR with autoregulation and tubuloglomerular feedback, while peritubular reabsorption shapes nephron blood purification and filtration fraction.
 - Proximal loop distal collecting segment transporters SGLT NKCC NCC ENaC aquaporins sodium glucose water electrolyte diuretic mechanisms.
 - Countercurrent multiplication vasa recta urea recycling medullary gradients ADH aquaporin urine concentrating diluting abilities mechanisms.
 - Potassium sodium hydrogen acid base intercalated principal cells aldosterone ammoniagenesis bicarbonate regeneration net acid excretion regulation.

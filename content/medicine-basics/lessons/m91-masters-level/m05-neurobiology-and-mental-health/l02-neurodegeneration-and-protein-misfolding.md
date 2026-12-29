@@ -20,5 +20,5 @@ Students should also examine therapeutics through anti amyloid antibodies ARIA r
 - Proteostasis chaperones proteasome autophagy ER stress quality control neurons aggregate clearance ubiquitin lysosome pathways failures.
 - Alzheimer amyloid plaques tau tangles Braak spread APOE risks ATN biomarkers PET CSF plasma anti amyloid antibody therapies.
 - Alpha synuclein Lewy Parkinson TDP ALS RNA cryptic splicing prion templated conversion strains species barriers propagation diseases.
-- Prion RT QuIC diagnostics strain conformations codon susceptibility kuru vCJD sporadic CJD transmissible spongiform encephalopathy patterns.
+- Prion diagnostics from real-time quaking-induced conversion detect strain conformations, while codon susceptibility shapes kuru, variant Creutzfeldt-Jakob disease, and sporadic Creutzfeldt-Jakob disease patterns in transmissible spongiform encephalopathies.
 - Proteostasis enhancers antisense suppression immunotherapies microglial modulation biomarker staged prevention trials neurodegeneration translation challenges.

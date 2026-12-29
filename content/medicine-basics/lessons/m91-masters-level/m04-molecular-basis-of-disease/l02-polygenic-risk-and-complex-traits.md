@@ -18,7 +18,7 @@ Students should also examine causal follow up through genetic correlations pleio
 
 ## Key ideas
 - Complex trait polygenic architectures GWAS loci heritability SNP twin family partitioned missing variants environments interactions explanations.
-- PRS weighted allele sums clumping LDpred SBayesR shrinkage training validations discrimination calibration ancestry adjustments scores construction.
+- Polygenic risk scores sum weighted alleles with clumping and shrinkage methods such as LDpred and SBayesR, requiring training, validation, discrimination and calibration checks, and ancestry adjustments in score construction.
 - Ancestry portability allele frequency LD causal tagging differences European bias multi ancestry cohorts transferability prediction accuracies equity.
 - Clinical utility PRS quantiles absolute risks integrated monogenic family clinical factors screening prevention thresholds validation prospective.
 - Pleiotropy genetic correlations colocalization eQTL Mendelian randomization functional follow up causal variants genes tissues drug targets.

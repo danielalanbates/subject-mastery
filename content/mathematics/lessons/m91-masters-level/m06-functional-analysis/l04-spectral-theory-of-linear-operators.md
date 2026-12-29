@@ -22,6 +22,6 @@ Students should also study essential spectrum Fredholm operators index theories 
 ## Key ideas
 - Spectra resolvents invertibility failures point continuous residual decompositions operator analytic functions define.
 - Spectral mapping functional calculi polynomial Borel operator functions spectra images measure projections construct.
-- Compact self-adjoint diagonalizations eigenvalue accumulations Fredholm Riesz-Schauder integral equations theory solve.
+- Compact self-adjoint operators admit diagonalizations with eigenvalue accumulations only at zero, and Fredholm theory solves the associated integral equations.
 - Self-adjoint spectral measures unbounded quantum observables Stone unitary groups multiplication representations model.
 - Normal C-star von Neumann operator algebras Gelfand-Naimark double commutant classifications culminate abstractly.

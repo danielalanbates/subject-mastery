@@ -14,7 +14,7 @@ For practice, students should construct action angle coordinates integrable Hami
 
 They should state KAM hypotheses Diophantine frequency conditions constants exponents measures Cantor sets frequencies surviving perturbations positive measures full limits hamiltonians analytic smooth perturbations small systems.
 
-Discussion should address resonance widths pendulum approximations separatrix splittings Melnikov integrals homoclinic orbits perturbations transversal intersections exponentials small splittings separatrix.
+Discussion should address resonance widths, pendulum approximations, separatrix splittings, Melnikov integrals, homoclinic orbits, and transversal intersections, where perturbations split separatrices exponentially.
 
 That exercise teaches Hamiltonian chaos KAM analysis hands-on.
 

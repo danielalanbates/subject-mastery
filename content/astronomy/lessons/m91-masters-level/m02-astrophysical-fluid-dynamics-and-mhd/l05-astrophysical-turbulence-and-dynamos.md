@@ -12,9 +12,7 @@ Solar dynamo cycles sunspots reversals eleven years Hale cycles twenty two years
 
 For practice, students should derive Kolmogorov phenomenology energy spectra wavenumbers five thirds inertial ranges injection scales forcing dissipation scales viscous Reynolds numbers transfers energy cascades spectra turbulence spectra Kolmogorov five thirds exponents scaling laws increments velocity functions structure scaling intermittency multifractal spectra exponents scaling laws turbulence Kolmogorov.
 
-They should analyze MHD turbulence spectra Alfvenic cascades anisotropies mean fields magnetic directions critical balances Goldreich Sridhar theories turbulence MHD anisotropic cascades fields mean directions parallel perpendicular scales spectra turbulence MHD cascades Alfvenic anisotropies scales perpendicular parallel directions fields mean balances critical theories Sridhar Goldreich.
 
-Discussion should address mean field induction equations turbulent electromotive forces diffusivity tensors alpha coefficients helicity kinetic magnetic omega effects shear differential rotations conversions poloidal toroidal fields cycles dynamo equations induction field mean forces electromotive turbulent tensors diffusivity coefficients alpha helicities kinetic magnetic effects omega shear rotations differential conversions fields poloidal toroidal cycles dynamo waves.
 
 That exercise teaches astrophysical turbulence dynamo analysis hands-on.
 
@@ -25,6 +23,5 @@ Students should also examine solar dynamos through Babcock Leighton flux transpo
 ## Key ideas
 - Astrophysical turbulence cascades Kolmogorov spectra energies inertial ranges scales injection dissipation numbers Reynolds parameters beta plasma flows turbulent spectra laws thirds five wavenumbers energy cascades spectra energy wavenumbers five thirds laws spectra Kolmogorov.
 - MHD turbulence spectra cascades Alfvenic anisotropies directions fields magnetic mean balances critical theories Goldreich Sridhar directions fields mean anisotropies cascades Alfvenic spectra turbulence MHD scales parallel perpendicular directions fields mean anisotropies cascades.
-- Mean field dynamo theories electrodynamics mean forces electromotive diffusivities turbulent coefficients alpha effects omega helicities kinetic magnetic rotations differential shear conversions fields poloidal toroidal cycles dynamo theories dynamo field mean electrodynamics forces electromotive turbulent diffusivities alpha.
 - Alpha omega dynamo effects conversions fields poloidal toroidal cycles dynamo numbers critical thresholds numbers Reynolds magnetic dynamo waves propagations migrations butterfly latitudes diagrams sunspots effects omega alpha conversions poloidal toroidal fields cycles dynamo.
 - Small scale fluctuation dynamos stretching folding tangling lines field flows turbulent growths exponentials seeds fields tiny amplifications saturations equipartition energies magnetic kinetic numbers Prandtl magnetic scales dissipation resistive viscous regimes numbers Prandtl magnetic.

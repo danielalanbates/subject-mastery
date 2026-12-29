@@ -25,5 +25,5 @@ Students should also study Goursat theorem proof circumventing twice differentia
 - Contour integrals analytic functions closed contractible paths vanish Cauchy theorem powerfully homologously.
 - Integral formula reconstructs values derivatives interior boundary integrals proving analyticity power series expansions.
 - Simply connected homotopy deformations justify path reshaping contours integral evaluations ingeniously applied.
-- Primitives antiderivatives exist simply connected domains multivalued obstructions around punctures monodromy diagnose.
+- Antiderivatives, or primitives, exist on simply connected domains, while multivalued obstructions around punctures are diagnosed by monodromy.
 - Morera converse characterizes analyticity integral vanishing uniform limits holomorphic functions preserving closure.

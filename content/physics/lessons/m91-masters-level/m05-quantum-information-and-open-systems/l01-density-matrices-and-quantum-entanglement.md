@@ -23,6 +23,6 @@ Students should also examine Bell correlations through CHSH inequalities for mea
 ## Key ideas
 - Density operators matrices positive trace ensembles mixed decompositions representations nonunique pure projectors states mixed ensembles.
 - Reduced matrices density traces partial subsystems purifications states pure spaces Hilbert extended ancillas environments representations ensembles purifications.
-- Schmidt decompositions states pure bipartite coefficients Schmidt values singular spectra entropies Rényi entropies orders.
+- Schmidt decompositions write pure bipartite states with Schmidt coefficients, whose singular values give spectra and Renyi entropies of each order.
 - Von Neumann entropies entropies Rényi orders alpha subsystems limits entropies von Neumann differences informations mutual correlations.
 - Bell inequalities correlations nonlocal variables hidden realism local violations witnesses entanglement measurements settings choices correlations inequalities CHSH bounds values classical.

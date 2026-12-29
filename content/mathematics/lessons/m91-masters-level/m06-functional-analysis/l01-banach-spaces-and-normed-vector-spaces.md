@@ -22,6 +22,6 @@ Students should also study contraction mappings complete metric spaces fixed poi
 ## Key ideas
 - Banach completeness normed spaces Cauchy limits internal existence Lp canonical examples populate.
 - Bounded operators norms continuity equivalences finite dimensional automatic infinite pathological discontinuous functionals contrast.
-- Quotient direct sum constructions closed subspaces distances infima norms Banach operations define.
+- Quotient and direct sum constructions, closed subspaces whose distances are infima of norms, define the basic operations on Banach spaces.
 - Dual reflexive canonical embeddings weak compactness Lp conjugacy dualities functional structures organize.
 - Gelfand Banach algebras spectra characters transforms commutative semisimple isometries culminate algebraically.

@@ -18,7 +18,7 @@ Students should also examine fertility fairness through token counts per word la
 
 ## Key ideas
 - BPE iteratively merges frequent symbol pairs building subword vocabularies balancing size, sharing, and coverage.
-- WordPiece and Unigram probabilistic segmentations optimize likelihood vocabularies SentencePiece multilingual tokenizers implementations.
+- Word piece and unigram segmentations optimize likelihood over vocabularies, and Sentence piece multilingual tokenizers implement both ideas.
 - Byte-level tokenization guarantees coverage all scripts through universal byte alphabets avoiding unknown tokens systems.
-- Pretokenization regex patterns and normalization rules shape merges before BPE training encoding optimizations.
+- Pretokenization regex patterns and normalization rules shape the merges learned before byte pair encoding training and final encoding optimizations.
 - Fertility and token length disparities create multilingual cost fairness issues context budgets languages speakers.

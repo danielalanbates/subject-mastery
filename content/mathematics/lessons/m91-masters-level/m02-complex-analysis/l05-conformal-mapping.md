@@ -26,4 +26,4 @@ Students should also study Koebe distortion quarter theorems univalent functions
 - Schwarz Pick contraction hyperbolic metrics disk automorphisms rigidity derivative bounds quantify.
 - Riemann mapping existence simply connected domains disk equivalence nonconstructive theoretical power asserts.
 - Schwarz-Christoffel polygonal mappings Laplace boundary solutions transport conformal invariance PDE applications exploit.
-- Quasiconformal bounded distortion generalizations Teichmüller moduli research frontiers extend classical conformality.
+- Quasiconformal maps generalize conformality to bounded distortion, and Teichmuller theory of moduli spaces extends classical results at the research frontier.

@@ -12,7 +12,7 @@ Emission spectra daysides planets secondary eclipses phase curves heat redistrib
 
 For practice, students should derive radiative transfer equations atmospheres exoplanets opacities molecular atomic cross sections clouds hazes scattering extinctions thermal profiles hydrostatic gravity transfer equations radiative atmospheres exoplanets opacities cross sections molecular atomic clouds hazes extinctions scattering profiles thermal hydrostatic equilibria gravity compositions abundances.
 
-They should construct opacity databases molecules H2O CO2 CH4 CO HCN NH3 SO2 alkalis sodium potassium atoms ions cross sections temperature pressure broadenings line lists ExoMol HITRAN databases opacity molecules alkalis atoms ions sodium potassium SO2 NH3 HCN CO CH4 CO2 H2O cross sections broadenings pressure temperature lists line HITRAN ExoMol.
+They should construct opacity databases for molecules such as water vapor, carbon dioxide, methane, carbon monoxide, hydrogen cyanide, ammonia, and sulfur dioxide, and for alkali atoms, sodium and potassium ions, with cross sections, temperature and pressure broadenings, and line lists from the ExoMol and HITRAN databases.
 
 Discussion should address Bayesian retrieval frameworks posteriors priors likelihoods data spectra errors noises evidences models comparisons samplings nested MCMC parameters degeneracies clouds compositions temperatures abundances inverse problems retrievals Bayesian parameters posteriors priors likelihoods spectra data errors noises evidences comparisons models samplings nested MCMC.
 
@@ -24,7 +24,7 @@ Students should also examine emission phase curves through brightness temperatur
 
 ## Key ideas
 - Exoplanet atmospheric retrieval forward models transfer radiative atmospheres opacities molecules atoms clouds hazes profiles thermal equilibria hydrostatic equations temperatures pressures compositions abundances gravity radii structures atmospheres.
-- Opacity databases molecules H2O CO CH4 CO2 NH3 HCN SO2 alkalis sodium potassium atoms ions sections cross broadenings pressure temperature lists line databases ExoMol HITRAN opacities molecular sections cross molecules databases opacity ExoMol HITRAN.
+- Opacity databases list molecules such as water vapor, carbon monoxide, methane, carbon dioxide, ammonia, hydrogen cyanide, and sulfur dioxide, plus alkali atoms and sodium and potassium ions, with cross sections, pressure and temperature broadenings, and line lists from the ExoMol and HITRAN databases.
 - Bayesian retrievals frameworks inverse problems posteriors parameters priors likelihoods errors data spectra evidences comparisons models samplings nested MCMC degeneracies parameters clouds temperatures compositions abundances retrievals Bayesian inverses problems posteriors.
 - Transmission spectra radii measures wavelengths transits limbs atmospheres heights scale temperatures weights molecular gravity features molecules terminators chords depths optical limbs terminators atmospheres radii wavelengths measures spectra transmission planets transiting.
 - Emission spectra daysides planets eclipses secondary curves phase redistributions heat temperatures brightness winds jets superrotation equatorial nightsides traps cold condensations clouds hotspots offsets amplitudes phase curves.

@@ -14,7 +14,7 @@ For practice, students should classify second order linear PDEs two variables di
 
 They should derive characteristics first order linear PDE systems ODE flows vector fields characteristics solutions transport equations domains dependence.
 
-Discussion should address Cauchy Kowalevski analytic existence surfaces noncharacteristic majorant series methods coefficients analytic conditions Holmgren uniqueness duality adjoint problems.
+Discussion should address the Cauchy-Kowalevski theorem on analytic existence for noncharacteristic surfaces, majorant series methods under analytic coefficient conditions, and Holmgren uniqueness via duality with adjoint problems.
 
 That exercise teaches PDE classification reasoning hands-on.
 
@@ -25,6 +25,6 @@ Students should also examine principal symbols through quadratic forms coefficie
 ## Key ideas
 - Principal symbols quadratic forms coefficient matrices symmetric signatures operators differential second order classifications elliptic hyperbolic parabolic types.
 - Characteristics hypersurfaces tangent characteristic directions conormals symbols principal vanishings directions cones null cones quadratic forms determinations domains.
-- Cauchy problems surfaces initial noncharacteristic data conditions existence uniqueness theorems Holmgren Kowalevski Cauchy analytic coefficients majorant series methods.
+- Cauchy problems with initial data on noncharacteristic surfaces satisfy existence and uniqueness theorems, and for analytic coefficients the majorant series method proves existence, with uniqueness following by duality.
 - Domains dependence cones backward waves equations determinations propagations speeds finite energies local uniqueness cones truncations estimations.
-- Microlocal analysis cotangent bundles symbols principal operators pseudodifferential sets wavefront propagations singularities theorems Hörmander bicharacteristic flows fields vector Hamilton.
+- Microlocal analysis uses cotangent bundles, principal symbols of pseudodifferential operators, and wavefront sets to study propagation of singularities along bicharacteristic flows of the Hamilton vector field, with propagation theorems for these flows.

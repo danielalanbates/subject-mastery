@@ -20,5 +20,5 @@ Students should also examine moment retrieval through query conditioned temporal
 - Video classification three-dimensional CNN two-stream SlowFast architectures learn spatiotemporal action representations clips datasets.
 - Temporal localization segmentation grounding detect action boundaries moments query spans untrimmed videos precisely.
 - Optical flow RAFT correlation iterative updates estimate pixel motions frame pairs action recognition inputs.
-- VideoMAE masked tube pretraining learns temporal dynamics representations efficiently redundant spacetime patch masking dictionaries.
+- Masked tube pretraining for video learns temporal dynamics representations efficiently from redundant spacetime through patch masking dictionaries.
 - Video language captioning question answering align events temporal dynamics text descriptions queries multimodal reasoning.

@@ -26,5 +26,5 @@ Students should also examine wave fundamental solutions through Kirchhoff spheri
 - Fundamental solutions Laplace equations logarithms Newtonian inverse distances dimensions flux normalizations areas surface spheres charges point singularities potentials.
 - Green identities integrals Laplacians domains boundary terms normal derivatives reciprocity symmetry representation formulas solutions Dirichlet problems.
 - Method images constructions reflections charges image points spheres planes domains discs balls half spaces Green functions vanishing boundaries values cancellations singularities.
-- Heat kernels Gaussian convolutions diffusions semigroups transforms Fourier representations problems Cauchy decays data initial smoothing effects singularities.
+- Heat kernels give Gaussian convolutions for diffusions and semigroups, Fourier representations solve Cauchy problems, and initial data decays exhibit smoothing effects away from singularities.
 - Wave fundamental solutions supports cones distributions Huygens principles signals sharp dimensions fronts propagations representations Kirchhoff Poisson spherical means.

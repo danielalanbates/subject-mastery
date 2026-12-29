@@ -20,5 +20,5 @@ Students should also examine masked modeling through BERT token masking predicti
 - InfoNCE contrastive losses align augmented positive views while repelling negatives on normalized embedding spheres.
 - MoCo momentum queues provide large negative dictionaries slowly updated key encoders query networks training.
 - BYOL and DINO prevent collapse without negatives through bootstrap predictors momentum teachers centering sharpening.
-- Masked token patch prediction trains bidirectional contextual representations MAE BERT pretraining objectives autoencoding.
+- Masked prediction of tokens and image patches trains bidirectional contextual representations, as in masked autoencoders and Bert pretraining with autoencoding objectives.
 - Augmentation invariances and linear probe evaluations determine transferable semantic features learned unlabeled data.

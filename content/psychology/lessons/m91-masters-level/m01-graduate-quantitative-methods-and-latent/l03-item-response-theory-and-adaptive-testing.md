@@ -20,7 +20,7 @@ Students should also study vertical scaling developmental tests IRT linking grad
 
 
 ## Key ideas
-- Rasch 2PL 3PL logistic models item probabilities latent traits sample free calibrations item banks enable.
+- Rasch, two-parameter, and three-parameter logistic models give item probabilities from latent traits, and sample-free calibrations then enable adaptive item banks.
 - Information test precision adaptive selection sequential maximum information CAT efficiency precision gains deliver.
 - DIF detection matched group item functioning fairness diagnostics content reviews equity assurance integrate.
 - Polytomous graded partial credit category thresholds ordinal rating scales measurement violations address appropriately.

@@ -22,6 +22,6 @@ Students should also study Origenist controversies through Jerome-Rufinus transl
 ## Key ideas
 - Nicene homoousios defended soteriological necessity requiring the Son's full divinity for salvation efficacy.
 - Apollinarian controversy established complete human assumption axiom through Gregory's healing logic theologically.
-- Antiochene and Alexandrine emphases clashed producing Ephesus definitions amid terminological confusion substantially.
+- Antiochene and Alexandrine emphases clashed, producing the definitions of Ephesus amid substantial terminological confusion.
 - Chalcedon four adverbs bounded one hypostasis in two natures without metaphysically explaining union mechanisms.
 - Imperial politics and liturgical pedagogy shaped conciliar outcomes and doctrinal reception materially historically.

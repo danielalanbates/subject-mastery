@@ -18,7 +18,7 @@ Students should also examine Archaean tectonics through sagduction dome keel gre
 
 ## Key ideas
 - Jack Hills zircons record oldest crystallization ages oxygen hafnium isotopes early crust water interactions Hadean Earth.
-- Archaean granite greenstone belts TTG komatiites preserve early crust mantle melting tectonic regimes craton nuclei.
+- Archaean granite-greenstone belts and TTG suites with komatiites preserve evidence of early crust, mantle melting, tectonic regimes, and craton nuclei.
 - Magma ocean crystallization crustal flotation formed buoyant granitic continents resisting subduction preserving landmasses early.
 - Plate tectonics initiation debated stagnant mobile lid evidence Archaean structures diamond inclusions craton roots.
 - Higher radiogenic heat flow hotter Archaean mantle drove melting convection crustal genesis planetary cooling transitions.

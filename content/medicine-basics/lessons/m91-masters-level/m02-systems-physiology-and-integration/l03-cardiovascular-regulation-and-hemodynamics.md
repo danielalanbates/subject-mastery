@@ -18,7 +18,7 @@ Students should also examine oxygen delivery through Fick cardiac output arteria
 
 ## Key ideas
 - Cardiac output heart rate stroke volume preload afterload contractility Frank Starling pressure volume loops ejection mechanics pumping.
-- Poiseuille resistance radius fourth power compliance Windkessel venous capacitance return Guyton curves vascular pressure flow mechanics.
-- Baroreflex autonomic metabolic myogenic endothelial autoregulation adjust arteriolar tone heart functions tissue perfusion pressure moments.
+- Poiseuille resistance scales with the fourth power of radius, compliance and the Windkessel effect govern arterial pressure, and venous capacitance with Guyton curves links vascular pressure and flow mechanics.
+- Baroreflex, autonomic, metabolic, myogenic, and endothelial autoregulation adjust arteriolar tone and heart function to maintain tissue perfusion pressure at each moment.
 - Microcirculation Starling filtration oncotic lymphatic edema formation capillary exchange interstitial fluid balance tissues organs pressures.
 - Oxygen delivery Fick cardiac output hemoglobin dissociation exercise uptake long term renal sodium volume blood pressure regulation Guyton.

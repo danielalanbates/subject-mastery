@@ -20,5 +20,5 @@ Students should also examine web GIS through tile services APIs dashboards senso
 - Vector raster layers projections datums attributes topologies organize spatial environmental features continuous fields geodatabases.
 - Overlay buffer interpolation network suitability geoprocessing spatial operations analyze habitats watersheds risks regulations decisions.
 - Coordinate datum choices control distance area accuracy transformations EPSG standards scale resolution generalization cartographic design.
-- Spatial databases PostGIS Python automation reproducible geoprocessing workflows interoperable environmental GIS analyses platforms efficient.
+- Spatial databases with PostGIS, Python automation, and reproducible geoprocessing workflows make interoperable environmental GIS analyses efficient across platforms.
 - Web GIS services metadata infrastructures FAIR standards publish interactive environmental maps data portals sensor dashboards public.

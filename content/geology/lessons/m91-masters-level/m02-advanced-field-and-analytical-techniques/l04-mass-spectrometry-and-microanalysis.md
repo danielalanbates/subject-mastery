@@ -18,7 +18,7 @@ Students should also examine cosmogenic dating through beryllium-ten aluminum-tw
 
 ## Key ideas
 - TIMS MC-ICP-MS solution isotope ratios precisely tracers sources reservoirs ages chemical separations mass bias corrections.
-- U-Pb zircon LA-ICP-MS SIMS dating resolves core rim inheritance discordance spot domains spatial chronology crystals.
-- Rb-Sr Sm-Nd Lu-Hf Re-Os Ar-Ar systems diverse half lives closures parent daughter tracers dating materials ranges.
+- Uranium-lead dating of zircon by laser ablation and ion microprobe resolves core and rim inheritance and spot-scale discordance, giving the spatial chronology of crystals.
+- Rubidium-strontium, samarium-neodymium, lutetium-hafnium, rhenium-osmium, and argon-argon systems have diverse half-lives and closure temperatures, and their parent-daughter tracers date materials across wide ranges.
 - Laser ablation ion microprobe spot depths mapping trace elements isotopes zoning diffusion chronometry mineral scales.
 - Cosmogenic radiocarbon AMS noble gas techniques date exposures burials organic materials recent geological archaeological timescales.

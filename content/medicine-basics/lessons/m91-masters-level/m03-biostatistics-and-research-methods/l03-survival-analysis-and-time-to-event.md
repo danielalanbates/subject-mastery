@@ -17,7 +17,7 @@ Students should also study censoring through administrative loss follow up infor
 Students should also examine recurrent multi state models through Andersen Gill repeated events frailty within patient correlations illness death transitions state probabilities. Students should fit recurrent event models hospitalizations infections exacerbations rates mean cumulative functions frailties. Cure fraction models long term survivors plateaus Kaplan tails immunotherapy cancers mixture cure latency incidence components. Graduate biostatisticians should use multi state cure recurrent frameworks patient journey outcomes trials registries. Survival analysis thus extends single event hazards complex longitudinal patient histories students model.
 
 ## Key ideas
-- Kaplan Meier Nelson Aalen nonparametric survival cumulative hazard estimators censoring risk sets log rank comparisons curves.
+- Kaplan-Meier and Nelson-Aalen nonparametric estimators give survival and cumulative hazard curves under censoring with risk sets, and log-rank comparisons test the curves.
 - Cox proportional hazards partial likelihood hazard ratios stratification Schoenfeld diagnostics time varying covariates nonproportional departures.
 - Parametric exponential Weibull lognormal AFT time ratios accelerated failure hazards shapes extrapolations cure plateaus models.
 - Competing risks cumulative incidence subdistribution cause specific hazards Fine Gray estimands recurrent frailty multi state patient trajectories.

@@ -17,7 +17,7 @@ Students should also study organoids through intestinal crypt budding brain hepa
 Students should also examine clinical translation through hematopoietic transplantation graft versus host disease immune reconstitution donor registries sickle cell gene edited HSC therapies Casgevy approvals. Students should evaluate iPSC derived retinal beta cell therapies safety tumorigenicity purity maturation engraftment immune rejection trial designs endpoints. Manufacturing GMP cell identity potency sterility genomic stability cryopreservation distribution logistics autologous allogeneic off shelf hypoimmune edited cells. Graduate cell therapy developers should use regulatory quality frameworks first in human trials regenerative medicine products evidence standards. Stem repair thus moves laboratory niches regeneration patients treatments students govern rigorously.
 
 ## Key ideas
-- Totipotent pluripotent multipotent stem cells potency Oct Sox Nanog networks iPSC reprogramming Yamanaka factors differentiation lineages.
+- Totipotent, pluripotent, and multipotent stem cells differ in potency, from Oct, Sox, and Nanog networks to induced pluripotent stem cell reprogramming with Yamanaka factors and differentiation into lineages.
 - Adult hematopoietic intestinal epidermal muscle niches Wnt Notch BMP mechanics maintain quiescence self renewal differentiation tissue hierarchies.
 - Wound healing inflammation proliferation remodeling phases regeneration versus fibrosis fetal salamander macrophage contexts repair outcomes architecture.
 - Organoids directed differentiation model development diseases drug screening patient mutations miniature organ tissues vascular maturation limitations.

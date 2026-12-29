@@ -21,7 +21,7 @@ Students should also study product metrics infinite products through diagonal me
 
 ## Key ideas
 - Subspace induced topologies universal inclusions factorizations initial pullback topologies general constructions recover.
-- Finite arbitrary product bases coordinate cylinders Tychonoff box distinctions continuity componentwise characterize.
+- Product topologies have bases of coordinate cylinders for finite and arbitrary products, the Tychonoff theorem and box topology distinctions matter, and continuity is characterized componentwise.
 - Quotient final topologies saturated preimages identifications cells CW constructions universal factorizations characterize.
 - Box finer product coarser universal property failures projections continuity criteria distinguish topologies.
 - Sums coproducts disjoint components wedges quotient attachments algebraic topology spaces assemble toolkit.

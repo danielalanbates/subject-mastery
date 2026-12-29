@@ -22,6 +22,6 @@ Students should also study group cohomology through extensions classified cohomo
 ## Key ideas
 - Coset orbit counting Lagrange Sylow theorems constrain subgroup existence conjugacy numbers arithmetic congruences.
 - Sylow counting simplicity proofs classify small finite groups solvability configurations ruled congruences powerful.
-- Composition series Jordan-Hölder factors nilpotent solvable filtrations structure finite groups layered classification.
+- Composition series with Jordan-Holder factors, nilpotent and solvable filtrations, give the layered classification of the structure of finite groups.
 - Permutation primitivity block systems transitive actions Galois group representations polynomial roots connect later.
 - Representations characters Maschke complete reducibility preview linear algebra group symmetry applications sciences.

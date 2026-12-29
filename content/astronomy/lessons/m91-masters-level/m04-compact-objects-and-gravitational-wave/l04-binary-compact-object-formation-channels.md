@@ -12,7 +12,6 @@ Dynamical formation channels triples hierarchical systems Kozai Lidov oscillatio
 
 For practice, students should derive binary stellar evolution phases main sequence giants envelopes common spiral ins ejections alpha lambda energy formalisms binding envelopes orbital shrinkages periods separations phases evolution stellar binary sequence main giants tides winds transfers envelope common ins spiral ejections formalisms energy alpha lambda binding envelopes shrinkages orbital separations periods.
 
-They should analyze common envelope phases companion inspirals envelopes gas drags ejections envelopes survivals binaries post common envelope periods separations systems compact progenitors phases envelope common inspirals companion drags gas ejections envelopes survivals binaries envelope common post periods separations progenitors compact systems binaries survivals.
 
 Discussion should address natal kicks supernovae explosions asymmetries ejecta momentum recoils remnant velocities distributions Maxwellian Hobbs dispersions stars neutron black holes kicks magnitudes fallback amounts ejecta masses momentum recoils velocities remnant supernovae kicks natal asymmetries explosions ejecta momentum recoils.
 
@@ -24,7 +23,6 @@ Students should also examine dynamical channels through triple Kozai Lidov oscil
 
 ## Key ideas
 - Binary compact object formation channels evolutions stellar binaries envelopes common kicks supernova mergers sources waves gravitational channels formation binary compact objects evolutions stellar binaries common envelopes kicks supernovae sources gravitational wave mergers.
-- Isolated binary channels evolutions stars orbits separations periods masses metallicities winds transfers mass stable unstable overflows lobe Roche envelopes common inspiral spiral drags gas ejections envelopes formalisms lambda alpha parameters energies binding channels isolated binary evolutions stars.
-- Common envelope phases CE inspirals companion envelopes gas drags ejections envelopes survivals binaries envelope common post periods separations systems envelope common phases inspirals companion drags gas ejections envelope survivals binaries post periods separations systems compact progenitors binaries.
-- Supernova kicks natal asymmetries explosions momentum ejecta recoils velocities remnant distributions Maxwellian Hobbs dispersions stars neutron holes black magnitudes kicks fallback amounts ejecta fallback masses ejecta momentum recoils remnant velocities distributions Maxwellian dispersions Hobbs magnitudes kicks natal supernovae asymmetries explosions.
 - Population synthesis codes COMPAS POSYDON StarTrack prescriptions physics winds stellar transfers mass envelopes common supernovae kicks remnants populations Monte Carlo inspirals times delay distributions merger rates channels formation binaries compact synthesis population codes prescriptions physics stars binaries populations evolutions Monte Carlo channels formation delay times merger rates.
+- Isolated binary evolution through common-envelope phases predicts merger rates that gravitational wave detectors test against observed populations.
+- Dynamical formation in dense star clusters provides a second channel that hardens binaries through three-body encounters.

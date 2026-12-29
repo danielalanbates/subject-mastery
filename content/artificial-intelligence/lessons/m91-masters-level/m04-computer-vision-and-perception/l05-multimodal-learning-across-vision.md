@@ -19,6 +19,6 @@ Students should also examine grounding through referring expressions localizatio
 ## Key ideas
 - CLIP dual encoders contrastively align image text embeddings zero-shot classification retrieval prompt evaluations efficiently.
 - Cross encoder early fusion jointly attends image text tokens VQA reasoning tasks accuracy latency tradeoffs architectures.
-- BLIP Flamingo LLaVA generative VLMs pretrain finetune image text instruction following few-shot multimodal capabilities.
+- BLIP, Flamingo, and LLaVA are generative vision-language models pretrained and finetuned for image-text instruction following and few-shot multimodal capabilities.
 - Referring grounding VQA compositional benchmarks test spatial alignment descriptions answers images VLMs reasoning localization.
 - Multimodal hallucination probing evaluations measure fabricated objects attributes relations despite visual grounding instructions prompts.

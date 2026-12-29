@@ -25,5 +25,5 @@ Students should also study Fourier series convergence through Dirichlet kernel e
 - Uniform convergence simultaneous closeness all points preserves continuity integration against pointwise-only failures.
 - M-test Dirichlet Abel criteria dominate series terms ensuring uniform convergence sufficient conditions checkable.
 - Termwise differentiation stronger derivative-uniform hypotheses requires beyond integration interchange justifications less demanding.
-- Arzela-Ascoli equicontinuity and Stone-Weierstrass characterize compactness approximation function spaces uniformly.
+- The Arzela-Ascoli theorem gives equicontinuity criteria for compactness in function spaces, and the Stone-Weierstrass theorem characterizes uniform approximation by subalgebras.
 - Moving hump Gibbs pathologies diagnose supremum errors escaping uniformity mass concentration points.

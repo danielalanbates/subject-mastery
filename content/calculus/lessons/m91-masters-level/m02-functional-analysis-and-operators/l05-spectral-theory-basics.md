@@ -25,6 +25,6 @@ Students should also examine self adjoint spectra through multiplication operato
 ## Key ideas
 - Spectra operators scalars lambda operator minus identity lambda times noninvertible bounded operators spaces Banach invertibility fails points.
 - Point approximate continuous residual spectra classifications eigenspaces spectral decompositions operators examples shifts multiplication spaces sequences.
-- Resolvent holomorphic functions sets spectral projections contours Riesz calculi functional operators theorems spectral functional calculi.
-- Compact operators spectra eigenvalues nonzero finite multiplicities eigenspaces generalized dimensions ascent descent nilpotency Riesz Schauder.
+- Resolvent sets and holomorphic functional calculus define spectral projections over contours, and Riesz calculi extend the spectral theorem to functional calculi for operators.
+- Compact operators have spectra where every nonzero eigenvalue has finite multiplicity, finite-dimensional generalized eigenspaces, and finite ascent and descent, so the operator is nilpotent on each generalized eigenspace.
 - Self adjoint spectral theorems measures projections valued resolutions identity integrals spectral functions operators calculi Borel.

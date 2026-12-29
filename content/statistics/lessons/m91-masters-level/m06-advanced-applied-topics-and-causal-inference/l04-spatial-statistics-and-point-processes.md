@@ -25,6 +25,6 @@ Students should also examine areal models through Moran I global local statistic
 ## Key ideas
 - Spatial data types areal lattice point pattern geostatistical continuous fields locations coordinates distances neighborhoods adjacency matrices references geographical data types spatial.
 - Geostatistical models fields random Gaussian covariances locations functions covariance distance decay exponentials Gaussian Matern families parameters smoothness ranges nuggets errors measurement sill.
-- Kriging predictions BLUP unbiased best linear predictors locations prediction observation covariances matrices distances kriging variances errors prediction universal kriging trends models ordinary simple kriging.
+- Kriging predictions use best linear unbiased predictors built from observation covariances and distance matrices: ordinary kriging assumes a constant mean, while universal kriging adds trend models, and both report prediction variances.
 - Point processes patterns events locations windows functions intensity processes Poisson homogeneous inhomogeneous randomness spatial complete CSR tests counts quadrat distances neighbor nearest functions empty space distributions G F.
 - Ripley K functions counts pair distances expected CSR corrections edge areas boundaries translations isotropic guards border minus sampling variances simulations envelopes Monte Carlo tests CSR patterns point.

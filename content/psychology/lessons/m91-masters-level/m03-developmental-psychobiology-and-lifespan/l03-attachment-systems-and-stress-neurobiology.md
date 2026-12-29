@@ -23,5 +23,5 @@ Students should also study cortisol awakening responses attachment diurnal rhyth
 - Attachment proximity systems working models classifications secure insecure patterns emotion regulation physiology organize developmentally.
 - HPA cortisol social buffering secure presence threat dampening caregiving programming adult health predict longitudinally.
 - Oxytocin social salience context person dependencies replication cautions neuropeptide hype corrections field maturities teach.
-- Allostatic load insecure early adversity multisystem wear health aging gradients lifecourse pathways mediate.
+- Allostatic load from insecure early adversity produces multisystem wear on health, and aging gradients along life course pathways mediate these effects.
 - Disorganized trauma transmission attachment interventions sensitivity reflective functioning RCT evidence bases build translationally.

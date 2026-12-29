@@ -23,5 +23,5 @@ Students should also study convergence in measure metrics through Ky Fan metrics
 - Dominated monotone Fatou interchanges governed domination monotonicity hypotheses escaping mass counterexamples necessity show.
 - A.e. convergence measure convergence subsequence extractions Egorov almost uniform upgrades finite spaces bridge.
 - Uniform integrability Vitali conditions prevent mass concentration escapes Lp convergence characterize completely.
-- Lp completeness Riesz Fischer sequences a.e. subsequences Cauchy limits integrable functions guarantee.
+- Completeness of Lp spaces, the Riesz-Fischer theorem for Cauchy sequences, and almost everywhere convergent subsequences guarantee integrable limits for these functions.
 - Differentiation under integrals dominated derivative bounds Leibniz interchanges justify parameter applications formally performed.

@@ -27,4 +27,4 @@ Students should also examine Fock spaces through occupation bases symmetric anti
 - Klein Gordon scalar fields real mode expansions waves plane creation annihilation operators vacua normal ordering Hamiltonians energies particles antiparticles complex.
 - Fock spaces tensor products Hilbert single particle sectors symmetric antisymmetric occupations bases states wavefunctions symmetrized particles multiple.
 - Feynman propagators fields free Green functions operators inverses prescriptions epsilon i poles momentum space contours integrations frequencies energies.
-- Dirac fields anticommutation relations components spinor statistics spin fermions exclusion Pauli principles operators field fermionic.
+- Dirac fields obey anticommutation relations, spinor statistics for spin one-half fermions, and the Pauli exclusion principle for fermionic field operators.

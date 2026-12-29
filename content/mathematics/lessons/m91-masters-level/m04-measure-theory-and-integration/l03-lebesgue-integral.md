@@ -22,6 +22,6 @@ Students should also study improper integrals improper Riemann limits Lebesgue i
 ## Key ideas
 - Simple approximation suprema define nonnegative integrals positive negative decompositions signed integrability finite require.
 - Monotone Fatou dominated convergence interchanges limits integrals hypotheses varying strengths require carefully.
-- Riemann Lebesgue comparisons a.e. continuity criteria Dirichlet pathologies Lebesgue strict generalizations demonstrate.
+- Comparisons with the Riemann integral, almost-everywhere continuity criteria, and Dirichlet-type pathologies demonstrate that the Lebesgue integral strictly generalizes earlier constructions.
 - Change variables Jacobians polar forms transformation integrals orientation absolute values manage carefully.
-- Lp Hölder Minkowski completeness Fourier series foundational roles exponent hierarchies unify frameworks.
+- Lp spaces with Holder and Minkowski inequalities are complete, their Fourier series play foundational roles, and exponent hierarchies unify the frameworks.

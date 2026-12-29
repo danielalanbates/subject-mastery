@@ -27,4 +27,4 @@ Students should also examine convergence in measure through Chebyshev inequaliti
 - Simple functions finite values linear combinations indicators sets measurable functions approximate nonnegative functions truncations monotone.
 - Lusin theorem continuous restrictions functions measurable subsets large measure complements small approximations continuous almost everywhere exist.
 - Egorov theorem uniform convergence subsequences finite measure sets pointwise almost everywhere convergences sequences functions measurable.
-- Convergence measure modes pointwise almost everywhere uniform measure distinctions subsequences extraction diagonal arguments spaces measure finite.
+- Convergence in measure, pointwise almost everywhere, and uniform convergence are distinct modes, and diagonal arguments extract subsequences on finite measure spaces.

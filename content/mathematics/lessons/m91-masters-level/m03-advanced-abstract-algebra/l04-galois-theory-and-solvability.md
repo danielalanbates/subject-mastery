@@ -22,6 +22,6 @@ Students should also study Galois groups of specializations polynomial families 
 ## Key ideas
 - Fundamental correspondence anti-isomorphisms Galois groups intermediate fields degrees indices subgroup lattices relate exactly.
 - Cyclotomic constructibility applications settle ruler compass impossibilities quadratics towers criteria adjoining roots unity.
-- Solvable derived series radical extensions S5 nonsolvability Abel Ruffini quintic impossibility proves.
+- A solvable group has a derived series reaching the trivial group and corresponds to radical extensions, while the nonsolvability of the symmetric group on five letters proves the Abel-Ruffini impossibility for quintics.
 - Inverse Galois realizations open problem classes groups fields over rationals prescribed arithmetic geometry fronts.
-- Galois cohomology torsors Brauer Hilbert ninety Kummer radical abelian extensions classify arithmetically.
+- Galois cohomology classifies torsors through Brauer groups, Hilbert's Theorem ninety, and Kummer theory for radical abelian extensions in arithmetic.

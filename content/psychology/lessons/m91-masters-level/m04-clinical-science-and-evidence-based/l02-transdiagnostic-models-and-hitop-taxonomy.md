@@ -19,6 +19,6 @@ Students should also examine cultural validity HiTOP spectra expression variatio
 ## Key ideas
 - HiTOP spectra hierarchies internalizing externalizing thought detachment dimensions DSM categories validity utility compare dimensionally.
 - P factor general liability bifactor decompositions comorbidity severity predictions reification risks interpretations debate.
-- Internalizing externalizing subfactor mechanisms transdiagnostic targets dimensional assessment instruments clinical research tools develop.
+- Internalizing and externalizing subfactor mechanisms define transdiagnostic targets, and dimensional assessment instruments then develop clinical research tools.
 - Network symptom causal interactions latent factor ontologies rival comorbidity explanations centrality replication criticisms adjudicate.
-- RDoC circuit dimensional research framework HiTOP clinical taxonomy purposes distinct complementarities tensions integration proposals discuss.
+- The Research Domain Criteria dimensional framework and the Hierarchical Taxonomy of Psychopathology clinical taxonomy serve distinct purposes, and discussion should address their complementarities, tensions, and integration proposals.

@@ -12,7 +12,7 @@ Parametric variational problems free endpoints transversality conditions endpoin
 
 For practice, students should derive Lagrange multiplier equations constrained variational problems holonomic constraints generalized coordinates dependent eliminations potentials multipliers.
 
-They should solve isoperimetric Dido problems curves lengths given enclosed areas fixed semicircles solutions Wirtinger Fourier inequalities proofs.
+They should solve isoperimetric problems such as Dido's, finding curves of given length enclosing fixed areas, using semicircles as solutions and Wirtinger and Fourier inequalities as proofs.
 
 Discussion should address KKT conditions Karush Kuhn Tucker optimality necessary regular points qualifications constraints Slater convex problems duality strong.
 
@@ -24,7 +24,7 @@ Students should also examine inequality constraints through obstacle problems me
 
 ## Key ideas
 - Holonomic constraints configurations mechanical systems equations coordinates relating eliminations dependent variables multipliers Lagrange generalized coordinates.
-- Isoperimetric problems Dido curves lengths given enclosed areas minimizers circles semicircles inequalities Wirtinger Fourier proofs lengths fixed areas enclosed.
+- Isoperimetric problems fix the lengths of curves and the enclosed areas, and their minimizers are circles and semicircles, as Fourier series proofs establish the bounds for curves of fixed length enclosing given areas.
 - Lagrange multiplier equations variations constrained tangent annihilate gradients potentials multipliers functions constraints determined values equations.
 - KKT conditions Karush Kuhn Tucker optimality inequalities constraints multipliers complementarity slackness active sets gradients independence qualifications constraints.
 - Transversality conditions problems variational endpoints free manifolds terminal directions permitted curves variations terms boundary endpoint moving.

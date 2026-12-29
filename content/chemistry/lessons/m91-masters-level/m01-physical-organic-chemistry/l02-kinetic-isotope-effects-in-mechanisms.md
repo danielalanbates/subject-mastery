@@ -21,7 +21,7 @@ Students should also measure solvent isotope effects in general acid-base cataly
 
 ## Key ideas
 - Primary isotope effects diagnose bond cleavage through zero-point energy differences between isotopologues.
-- Temperature dependence and prefactor analysis distinguish hydrogen tunneling from semiclassical transfer mechanisms.
+- Temperature dependence and prefactor analysis of the rates distinguish hydrogen tunneling from semiclassical transfer mechanisms in these reactions.
 - Secondary and heavy-atom effects constrain hybridization, timing, and transition state structures complementarily.
 - Commitment masking and equilibrium contributions require intrinsic effect extraction through forward commitment analysis.
 - Enzyme and catalysis applications integrate isotope effects with viscosity, pH, and kinetic probes mechanistically.

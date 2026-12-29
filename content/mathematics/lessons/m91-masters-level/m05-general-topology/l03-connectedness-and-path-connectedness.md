@@ -24,4 +24,4 @@ Students should also study locally connected spaces through open connected neigh
 - Path connectedness stronger arcs paths intervals components finer distinctions sine curve counterexamples separate.
 - Local connectedness path bases open components algebraic topology simply connected neighborhoods foundations require.
 - Hahn Mazurkiewicz Peano continua space filling dimension raising continuous images surprises calibrate.
-- Totally disconnected clopen bases zero dimension Cantor p-adic spaces Brouwer surjection characterize.
+- Totally disconnected spaces with clopen bases have zero dimension, Cantor sets and p-adic spaces illustrate this, and Brouwer fixed point theorems characterize connectedness obstructions.

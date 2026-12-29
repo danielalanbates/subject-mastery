@@ -23,7 +23,7 @@ Students should also study bandwidth optimization through AMISE formulas functio
 Students should also examine kernel regression through Nadaraya Watson local constant estimators weights kernel distances evaluation points denominators sums numerators weighted averages biases boundary derivative design densities. Students should implement local linear polynomial regression boundary bias reductions equivalents kernels design distances nearest adaptive bandwidths variable. Graduate nonparametric regression students should use local polynomial confidence bands pointwise variance estimators bias corrections undersmoothing inferences. Nonparametric methods thus unify density regression estimation smoothing techniques students apply exploratory predictive analyses.
 
 ## Key ideas
-- Kernel density estimators sums kernels observations centered bandwidths scaling variables densities integrate one functions symmetric nonnegative kernels shapes smoothing.
+- Kernel density estimators sum symmetric nonnegative kernels centered at observations, scaled by bandwidths, so the densities integrate to one and their shapes smooth the data.
 - Bias variance tradeoffs estimators density expansions squares bandwidth derivatives density variances kernels densities sizes sample bandwidths reciprocals orders.
 - Optimal bandwidths rates sizes sample fifth minus powers constants kernels functionals roughness densities errors squared integrated mean AMISE formulas.
 - Bandwidth selectors validation cross likelihood leave one out judgments plug in methods pilot bandwidths derivative estimations normal scale rules thumb Silverman.

@@ -22,6 +22,6 @@ Students should also study a.e. equivalence classes measurable functions identif
 ## Key ideas
 - Measurable functions preimage compatibility sigma algebras compositions limits closure properties inherit systematically.
 - Simple approximations dyadic levels define nonnegative integrals monotone limits independence schemes chosen well-definedly.
-- Borel projective descriptive hierarchies analytic universal measurabilities measurability transfinitely extend set theoretically.
+- Borel, projective, and descriptive set hierarchies, with analytic and universally measurable sets, extend measurability transfinitely in descriptive set theory.
 - Lusin restrictions continuous large compacta almost everywhere measurable functions approximate strongly quantitatively.
 - Random variables measurable functions probability identifications pushforward distribution measures unify fields bidirectionally.

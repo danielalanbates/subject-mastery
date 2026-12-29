@@ -17,7 +17,7 @@ Students should also study Hoare logic through verification condition generators
 Students should also examine separation logic through shape analysis and bi-abduction inferring heap specifications automatically from code. Tools infer missing preconditions framing conditions enabling bug detection pointer programs large codebases industrial research labs deploy. Students should run shape analyses on buggy heap examples observing inferred specifications explanations produce. Bi-abduction research automates separation logic proof steps human verifiers previously performed manually painstakingly. Graduate verification students should survey automation frontiers balancing soundness completeness usability tradeoffs systems offer users. Separation logic practical impact grows through automated inference beyond interactive proof developments alone currently.
 
 ## Key ideas
-- Hoare triples precondition postcondition rules derive imperative correctness compositionally loop invariants variants ensure termination additionally.
+- Hoare triples with preconditions and postconditions derive imperative correctness compositionally, and loop invariants and variants additionally ensure termination.
 - Weakest precondition substitution transforms postconditions backwards generating verification conditions automated provers discharge assertion checking tools modern.
 - Separation logic points-to separating conjunction frame rules partition heap ownership enabling modular pointer program reasoning efficiently.
 - Concurrent separation logics Iris address interference linearizability memory relaxation specifications threads shared heap structures data reasoning.

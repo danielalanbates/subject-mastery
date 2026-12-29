@@ -24,7 +24,7 @@ Students should also examine local frames through Riemann normal coordinates met
 
 ## Key ideas
 - Weak equivalence universality free fall trajectories masses independence internal compositions experiments balance torsion lunar ranging laser precision tests.
-- Einstein equivalence principle local Lorentz invariance position invariance locally laws physics nongravitational laboratories falling freely independence spacetime positions velocities events.
+- Einstein's equivalence principle states local Lorentz invariance and position invariance: the laws of physics in nongravitational laboratories falling freely are independent of spacetime positions and velocities.
 - Strong equivalence principle laws gravity themselves invariance locally bodies gravitating self energies internal universality fall bodies sensitivities compactness parameters theories tensor scalar.
 - Lorentzian manifolds metrics signatures conventions mostly plus norms vectors timelike cones causal cones light separations intervals spacelike timelike null invariants.
 - Local flatness frames falling freely neighborhoods points spacetimes approximations Minkowski vanishings derivatives first Riemann coordinates normal expansions deviations geodesic tidal.

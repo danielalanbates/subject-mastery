@@ -24,7 +24,7 @@ Students should also examine einselection through environment monitoring pointer
 
 ## Key ideas
 - Lindblad master equations density operators generators Hamiltonian commutators dissipators jump operators anticommutator halves jump terms coherences populations decays.
-- Complete positivity trace preservation maps channels Kraus representations dilations Stinespring theorems unitaries ancillas interactions generators semigroups Markovian.
+- Completely positive, trace-preserving maps define channels through Kraus representations and Stinespring dilations to unitaries on ancillas, whose interaction generators form Markovian semigroups.
 - Pointer bases einselection environments monitoring states pointer systems observables existences objective classical properties redundancies fragments Darwinism quantum records informations encodings.
 - Decoherence factors overlaps environment states branches wavefunctions interference suppressions timescales rapidly objects macroscopic superpositions momenta positions.
 - Non Markovian dynamics kernels memory equations differential integro operators projection Nakajima Zwanzig integrals memory histories systems baths correlations timescales comparable.

@@ -20,5 +20,5 @@ Students should also examine hybrid architectures through ConvNeXt modernized co
 - ViT patch embeddings transformer encoders classify images weakly biased architectures requiring large scale training data.
 - MAE masked patch reconstruction DINO self-distillation learn transferable visual representations without labels pretraining.
 - CLIP contrastive image-text alignment enables zero-shot classification retrieval prompt based vision language tasks.
-- DeiT distillation augmentation recipes make ViTs data-efficient competitive convolutional networks ImageNet training budgets.
+- DeiT distillation and augmentation recipes make vision transformers data-efficient and competitive with convolutional networks at fixed ImageNet training budgets.
 - Hierarchical hybrid architectures Swin ConvNeXt balance locality global attention multiscale detection segmentation requirements.

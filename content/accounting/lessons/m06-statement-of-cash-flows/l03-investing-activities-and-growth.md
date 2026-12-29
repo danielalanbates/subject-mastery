@@ -1,23 +1,45 @@
 # Investing Activities and Growth
 
-Imagine you walk into a neighborhood bakery that has been running out of space for its mixing bowls, ovens, and cooling racks. To grow, the owner does not buy more flour or pay the daily electric bill. Instead, she writes a large check for a brand-new commercial oven, and she sells an old delivery van that is constantly breaking down. These transactions have nothing to do with day-to-day operations. They represent a fundamental shift in the company's long-term engine. This brings us to the second major section of the statement of cash flows, known as investing activities.
+Investors who want to know whether a company can pay for its own growth often compute a figure called free cash flow: the cash produced by operations, minus the cash spent on property and equipment. No accounting standard defines it, and companies calculate it in slightly different ways. But its second ingredient always comes from the same place, the investing section of the statement of cash flows. What belongs in that section, and what can a reader learn from it about where a business is heading?
 
-In our previous lesson, we looked at operating activities, which track the cash coming in and going out from daily business operations like selling baked goods and paying wages. But businesses do more than just repeat daily routines. They plant seeds for the future by acquiring long-term assets and harvesting resources when those assets are no longer needed. The investing activities section of the cash flow statement captures every dollar spent on, or collected from, the purchase and sale of long-term resources.
+Investing activities are the cash a business spends on, and receives from, resources it means to keep beyond the current year. There are three kinds. The first is buying and selling long-lived productive assets: land, buildings, machinery, vehicles, and intangible assets such as patents. The second is buying and selling investments in other organizations, such as their bonds or shares, other than short-term holdings that count as cash. The third is lending money to others and collecting the principal back. Under American rules, interest received on those loans stays in operating activities, as Operating Activities and Cash Flow explained.
 
-When we talk about long-term assets in this context, we mean things that stay with the company for more than one year. This includes physical property like land, buildings, machinery, and office furniture, as well as intangible assets like patents. It also includes financial investments, such as buying the stocks or bonds of other companies. Whenever a business writes a check to acquire one of these long-term items, cash flows out of the business. Because cash is leaving, this is recorded as a cash outflow within the investing section.
+Three rules govern the section, and each follows from the idea that the statement reports cash, not value.
 
-Let us look at a concrete example. Suppose a growing logistics firm purchases a new warehouse for five hundred thousand dollars in cash. On the statement of cash flows, under the heading of investing activities, you will see a cash outflow of five hundred thousand dollars, typically shown in parentheses to indicate a negative number. This does not mean the company lost five hundred thousand dollars in value. It simply traded one asset, liquid cash, for another asset, a physical building that will help generate future revenue.
+First, record the cash that actually moved. When a business sells a machine, the investing section shows the whole amount received, not the gain or loss. The gain was removed from the operating section precisely so that the sale's cash could appear here once, in full.
 
-Conversely, cash flows into the business when it sells these long-term assets. Suppose our logistics firm later sells an older storage lot it no longer needs for one hundred thousand dollars in cash. That transaction generates a cash inflow. Under investing activities, that one hundred thousand dollars appears as a positive number because cash has entered the company's bank account. Notice that the cash flow statement cares only about the actual movement of cash. The difference between what the land was originally worth on the books and what it sold for is a matter for the income statement, but the cash flow statement records strictly the raw cash received from the sale.
+Second, leave out transactions in which no cash moved. A building bought entirely with a mortgage, or equipment taken in exchange for shares, is a real investment, but it used no cash. Such transactions are disclosed separately, in a note or a schedule of noncash investing and financing activities, so that readers still learn of them.
 
-Another common element in investing activities is the buying and selling of investments in other entities. If a corporation purchases bonds issued by a supplier or buys shares of another firm as an investment, the cash paid out is classified as an investing activity. When those investments are eventually sold off, the cash collected goes right back into this same section. It is worth noting that under United States Generally Accepted Accounting Principles and International Financial Reporting Standards, there can be slight variations in where certain items like interest and dividends are placed. However, the core treatment of buying and selling long-term productive assets remains universally focused on tracking future capacity.
+Third, show purchases and sales separately rather than netting them. A company that bought five hundred thousand dollars of equipment and sold four hundred thousand dollars of old equipment reports both figures, because a net outflow of one hundred thousand would hide how much was replaced.
 
-Remember that these examples are for illustration and are not accounting advice. Standards differ across global frameworks, and real-world companies navigate complex portfolios of equipment, real estate, and financial holdings. Yet the underlying purpose remains remarkably clear. By examining the investing activities section, an analyst can see whether a company is shrinking, maintaining, or aggressively expanding its physical footprint. A heavy outflow of cash for new equipment usually signals a company that is investing heavily in its own growth, while steady cash inflows from selling off assets might signal a business that is downsizing or freeing up trapped capital.
+Here is a worked case. The figures are illustrations, not accounting advice. A company runs three car washes and is planning a fourth.
 
-As we move forward, we will see that these long-term investments must be funded somehow. While cash can come from operations and investments, it also frequently relies on borrowing or raising equity capital, which is the exact territory we will explore in our next lesson on financing activities.
+Step one, the company buys new washing equipment for one hundred twenty thousand dollars in cash. That is an outflow of one hundred twenty thousand.
+
+Step two, it sells its old equipment, which had a book value of fifteen thousand dollars, for twenty thousand dollars in cash. The investing section shows an inflow of twenty thousand. The five-thousand-dollar gain is subtracted in the operating section, as the previous lesson showed.
+
+Step three, it buys land for the fourth site at a price of eighty thousand dollars, paying thirty thousand in cash and signing a note for the other fifty thousand. Only the thirty thousand is an investing outflow. The fifty-thousand-dollar note is disclosed as a noncash transaction, and its later repayments will appear under financing.
+
+Step four, it buys government bonds it plans to hold for several years, for twenty-five thousand dollars. That is another outflow.
+
+Step five, total the section. Outflows of one hundred seventy-five thousand dollars, less the inflow of twenty thousand, give net cash used in investing activities of one hundred fifty-five thousand dollars.
+
+Step six, read it. Cash spent on property and equipment was one hundred fifty thousand dollars, the equipment plus the cash part of the land. This year's depreciation was forty thousand. Spending several times the depreciation charge says the business is adding capacity, not just replacing what wears out. Operating activities produced one hundred ten thousand dollars, so free cash flow is minus forty thousand. The expansion needs money from lenders or owners.
+
+Now your turn. Go back to step two and suppose the old equipment, with its book value of fifteen thousand dollars, had sold for only twelve thousand. What does the investing section show for the sale, what happens in the operating section, and what is net cash used in investing? Answer before going on.
+
+The investing section shows an inflow of twelve thousand dollars, the cash received. The three-thousand-dollar loss reduced net income without using cash, so it is added back in the operating section. Net cash used in investing becomes one hundred sixty-three thousand dollars.
+
+Here is the usual mistake: recording a purchase at its price rather than its cash. A student who enters the land at eighty thousand dollars overstates the cash spent by fifty thousand, and the statement will no longer agree with the change in the bank balance. The price belongs on the balance sheet; the investing section asks only how much cash left.
+
+A heavy investing outflow is not a loss. Cash has been exchanged for productive assets, which Capitalizing versus Expensing and Disposal of Fixed Assets follow through their lives. Whether a given purchase was wise is a separate question, and in Finance the Net Present Value Rule is the tool for answering it.
+
+You can now list what belongs in investing activities, record sales at the cash received, separate noncash purchases, compare capital spending with depreciation, and compute a simple free cash flow.
 
 ## Key ideas
-- Investing activities on the statement of cash flows track the actual cash movements related to buying and selling long-term assets.
-- Purchasing property, plant, equipment, or investments in other companies creates a cash outflow in this section.
-- Selling off long-term assets generates a cash inflow that is recorded as a positive number in investing activities.
-- This section reveals whether a business is actively expanding its productive capacity or shrinking its asset base.
+
+- Investing activities are cash flows from buying and selling long-lived assets and investments in other organizations, and from making and collecting loans.
+- A sale of a long-lived asset appears in investing at the full cash received, while its gain or loss is removed from operating activities.
+- Purchases paid with a note or shares use no cash and are disclosed as noncash investing and financing activities instead of appearing in the section.
+- Capital spending well above depreciation suggests a business is expanding, while spending below depreciation suggests its asset base is shrinking or aging.
+- Free cash flow, commonly operating cash flow minus capital spending, is not defined by accounting standards and shows whether operations can fund investment.

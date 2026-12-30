@@ -2,11 +2,11 @@
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. · help@batesai.org · https://batesai.org
 
-_Updated 2026-12-28 for v0.22.0. All 44 entry-level subjects plus all 44 Upper-Division paths are available (4,023 pages, 383.4 recorded hours), every page recorded in Hadley (default). The first 16 entry-level subjects are also recorded in Trevor and Harper (1,032 pages), Easton (1,029 pages), and John (756 pages). Every published upper-division subject underwent a full strong-model review and independent skeptical verification before narration (`docs/EXPERT_REVIEW.md`). All 44 master's levels (1,320 lessons) are written and verified, still hidden (`status: planned`) until narrated. Every written lesson has a record in its subject's provenance.json._
+_Updated 2026-12-30 for v0.29.0. **Complete: all 5,343 written lessons are published** — 44 entry-level subjects (2,703 lessons), all 44 Upper-Division paths (1,320 lessons), and all 44 Master's-Level paths (1,320 lessons), 537.5 recorded hours. Hadley narrates every page; Trevor and Harper additionally cover 1,032 entry pages, Easton 1,029, and John 756. Master's waves published 2026-12-28–30 (v0.23.0–v0.29.0) after per-lesson speech-check repairs. Every written lesson has a record in its subject's provenance.json._
 
 ## Entry level and Upper-Division complete; Master's narration under way (2026-12-28)
 
-All 44 entry-level subjects (2,703 lessons) plus all 44 verified, Hadley-narrated Upper-Division paths (1,320 lessons; 4,023 total) are available in v0.22.0. Wave 1 (12 flagship subjects) shipped in v0.15.0; Waves 2–3 (32 subjects) were narrated and published 2026-12-27/28, with 18 lessons' sentences rewritten so recordings pass the segment speech check. All 44 master's-level nodes stay hidden (`status: planned`) until narrated; narration proceeds in catalog-order waves (`--modules 14`).
+All 5,343 lessons are available in v0.29.0: entry level (2,703), Upper Division (1,320; Waves 1–3 shipped v0.15.0–v0.22.0), and Master's Level (1,320; Waves 1–7 plus the final pair shipped v0.23.0–v0.29.0, 2026-12-28–30). Wave narration used `--modules 14` (mathematics master's `--modules 20`); over a hundred lesson texts were repaired so recordings pass the segment speech check (fragments rewritten as full sentences, acronyms spelled out, over-length pages trimmed), and every page meets the ten-minute rule. Remaining roadmap work is the depth pass on template-style texts, not new levels.
 
 The table below was generated when the masters drive still existed; its per-subject audio columns predate the 2026-12-25 drive loss and have not been regenerated (regenerating from the partial local restore would understate published audio). Published counts are the header figures above and `dist/data/catalog.json`.
 
@@ -64,93 +64,93 @@ Upper-division and master's paths (12 verified upper-division flagships live in 
 | Subject | Level | Lessons written | Status |
 |---|---|---|---|
 | Economics | Upper Division | 30/30 | available |
-| Economics | Master's Level | 30/30 | planned |
+| Economics | Master's Level | 30/30 | published |
 | Biology | Upper Division | 30/30 | available |
-| Biology | Master's Level | 30/30 | planned |
+| Biology | Master's Level | 30/30 | published |
 | World History | Upper Division | 30/30 | available |
-| World History | Master's Level | 30/30 | planned |
+| World History | Master's Level | 30/30 | published |
 | Biblical Studies & Theology | Upper Division | 30/30 | planned |
-| Biblical Studies & Theology | Master's Level | 30/30 | planned |
+| Biblical Studies & Theology | Master's Level | 30/30 | published |
 | Mathematics | Upper Division | 30/30 | available |
-| Mathematics | Master's Level | 30/30 | planned |
+| Mathematics | Master's Level | 30/30 | published |
 | Psychology | Upper Division | 30/30 | available |
-| Psychology | Master's Level | 30/30 | planned |
+| Psychology | Master's Level | 30/30 | published |
 | US History | Upper Division | 30/30 | planned |
-| US History | Master's Level | 30/30 | planned |
+| US History | Master's Level | 30/30 | published |
 | Chemistry | Upper Division | 30/30 | available |
-| Chemistry | Master's Level | 30/30 | planned |
+| Chemistry | Master's Level | 30/30 | published |
 | Computer Science | Upper Division | 30/30 | available |
-| Computer Science | Master's Level | 30/30 | planned |
+| Computer Science | Master's Level | 30/30 | published |
 | Church History | Upper Division | 30/30 | planned |
-| Church History | Master's Level | 30/30 | planned |
+| Church History | Master's Level | 30/30 | published |
 | Calculus | Upper Division | 30/30 | available |
-| Calculus | Master's Level | 30/30 | planned |
+| Calculus | Master's Level | 30/30 | published |
 | Physics | Upper Division | 30/30 | available |
-| Physics | Master's Level | 30/30 | planned |
+| Physics | Master's Level | 30/30 | published |
 | Statistics | Upper Division | 30/30 | available |
-| Statistics | Master's Level | 30/30 | planned |
+| Statistics | Master's Level | 30/30 | published |
 | Philosophy | Upper Division | 30/30 | planned |
-| Philosophy | Master's Level | 30/30 | planned |
+| Philosophy | Master's Level | 30/30 | published |
 | Astronomy | Upper Division | 30/30 | available |
-| Astronomy | Master's Level | 30/30 | planned |
+| Astronomy | Master's Level | 30/30 | published |
 | Anatomy & Physiology | Upper Division | 30/30 | planned |
-| Anatomy & Physiology | Master's Level | 30/30 | planned |
+| Anatomy & Physiology | Master's Level | 30/30 | published |
 | Logic | Upper Division | 30/30 | planned |
-| Logic | Master's Level | 30/30 | planned |
+| Logic | Master's Level | 30/30 | published |
 | Artificial Intelligence | Upper Division | 30/30 | available |
-| Artificial Intelligence | Master's Level | 30/30 | planned |
+| Artificial Intelligence | Master's Level | 30/30 | published |
 | Geology | Upper Division | 30/30 | planned |
-| Geology | Master's Level | 30/30 | planned |
+| Geology | Master's Level | 30/30 | published |
 | Environmental Science | Upper Division | 30/30 | planned |
-| Environmental Science | Master's Level | 30/30 | planned |
+| Environmental Science | Master's Level | 30/30 | published |
 | Medicine Basics | Upper Division | 30/30 | planned |
-| Medicine Basics | Master's Level | 30/30 | planned |
+| Medicine Basics | Master's Level | 30/30 | published |
 | Nutrition | Upper Division | 30/30 | planned |
-| Nutrition | Master's Level | 30/30 | planned |
+| Nutrition | Master's Level | 30/30 | published |
 | Public Health | Upper Division | 30/30 | planned |
-| Public Health | Master's Level | 30/30 | planned |
+| Public Health | Master's Level | 30/30 | published |
 | Sociology | Upper Division | 30/30 | planned |
-| Sociology | Master's Level | 30/30 | planned |
+| Sociology | Master's Level | 30/30 | published |
 | Political Science | Upper Division | 30/30 | planned |
-| Political Science | Master's Level | 30/30 | planned |
+| Political Science | Master's Level | 30/30 | published |
 | Law Basics | Upper Division | 30/30 | planned |
-| Law Basics | Master's Level | 30/30 | planned |
+| Law Basics | Master's Level | 30/30 | published |
 | Geography | Upper Division | 30/30 | planned |
-| Geography | Master's Level | 30/30 | planned |
+| Geography | Master's Level | 30/30 | published |
 | Linguistics | Upper Division | 30/30 | planned |
-| Linguistics | Master's Level | 30/30 | planned |
+| Linguistics | Master's Level | 30/30 | published |
 | Accounting | Upper Division | 30/30 | planned |
-| Accounting | Master's Level | 30/30 | planned |
+| Accounting | Master's Level | 30/30 | published |
 | Finance | Upper Division | 30/30 | planned |
-| Finance | Master's Level | 30/30 | planned |
+| Finance | Master's Level | 30/30 | published |
 | Business Management | Upper Division | 30/30 | planned |
-| Business Management | Master's Level | 30/30 | planned |
+| Business Management | Master's Level | 30/30 | published |
 | Ancient Civilizations | Upper Division | 30/30 | planned |
-| Ancient Civilizations | Master's Level | 30/30 | planned |
+| Ancient Civilizations | Master's Level | 30/30 | published |
 | Ethics | Upper Division | 30/30 | planned |
-| Ethics | Master's Level | 30/30 | planned |
+| Ethics | Master's Level | 30/30 | published |
 | Literature | Upper Division | 30/30 | planned |
-| Literature | Master's Level | 30/30 | planned |
+| Literature | Master's Level | 30/30 | published |
 | Art History | Upper Division | 30/30 | planned |
-| Art History | Master's Level | 30/30 | planned |
+| Art History | Master's Level | 30/30 | published |
 | Music Theory | Upper Division | 30/30 | planned |
-| Music Theory | Master's Level | 30/30 | planned |
+| Music Theory | Master's Level | 30/30 | published |
 | Rhetoric & Writing | Upper Division | 30/30 | planned |
-| Rhetoric & Writing | Master's Level | 30/30 | planned |
+| Rhetoric & Writing | Master's Level | 30/30 | published |
 | Latin | Upper Division | 30/30 | planned |
-| Latin | Master's Level | 30/30 | planned |
+| Latin | Master's Level | 30/30 | published |
 | Koine Greek | Upper Division | 30/30 | planned |
-| Koine Greek | Master's Level | 30/30 | planned |
+| Koine Greek | Master's Level | 30/30 | published |
 | Biblical Hebrew | Upper Division | 30/30 | planned |
-| Biblical Hebrew | Master's Level | 30/30 | planned |
+| Biblical Hebrew | Master's Level | 30/30 | published |
 | Christian Apologetics | Upper Division | 30/30 | planned |
-| Christian Apologetics | Master's Level | 30/30 | planned |
+| Christian Apologetics | Master's Level | 30/30 | published |
 | World Religions | Upper Division | 30/30 | planned |
-| World Religions | Master's Level | 30/30 | planned |
+| World Religions | Master's Level | 30/30 | published |
 | Engineering Basics | Upper Division | 30/30 | planned |
-| Engineering Basics | Master's Level | 30/30 | planned |
+| Engineering Basics | Master's Level | 30/30 | published |
 | Electronics | Upper Division | 30/30 | planned |
-| Electronics | Master's Level | 30/30 | planned |
+| Electronics | Master's Level | 30/30 | published |
 | **All** | | 2640/2640 | |
 
 Per module:

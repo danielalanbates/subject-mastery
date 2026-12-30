@@ -1,19 +1,43 @@
 # Nominative and Accusative Functions
 
-Imagine reading an English sentence where word order is completely scrambled, yet you still know instantly who is doing what to whom. If you read, the dog chased the cat, the roles are clear. But what if the sentence read, chased cat the dog? In English, that sounds like nonsense. Yet in Latin, because of a brilliant system of word endings, a sentence with its words rearranged can still communicate its exact meaning with absolute clarity. Building on our introduction to grammatical cases, we will now examine the two most foundational case functions in Latin: the nominative for subjects and the accusative for direct objects.
+When Mount Vesuvius buried Pompeii in 79 CE, it preserved many hundreds of election notices painted on the town's walls. A typical one gives a candidate's name and the office he wanted, and often ends with three letters, O, V, F, short for a polite phrase meaning I ask you to elect him. The odd thing is the candidate's name. It is not written in its ordinary dictionary form but with an accusative ending, as if it were an object. Why would a supporter put the name of an admired candidate in the case of the thing acted upon?
 
-In any language, a basic sentence needs someone or something performing an action, and often, someone or something receiving that action. Latin assigns a specific job to a noun by changing its tail end, a process known as declining. The nominative case is the naming case. Whenever a noun acts as the subject of a sentence—the person or thing performing the verb's action—it takes the nominative ending. If a girl walks, the noun for girl must wear its nominative disguise.
+Because it was the thing acted upon. The notice is a request, elect this man, and the man is the direct object of that request. Even when the verb shrank to a single letter, the painter put the name in the accusative, and every passer-by read it correctly. That is the whole idea of this lesson. In Latin the ending of a noun, not its place in the sentence, says whether it is the subject or the object.
 
-Conversely, when a noun receives the action of a verb, it steps into the role of the direct object. Latin marks this receiver by shifting the noun into the accusative case. If the girl sees a queen, the word for queen must take the accusative ending. Notice how this frees Latin from relying heavily on word order. Whether the Latin words for girl, queen, and sees are arranged with the subject first, the object first, or the verb tucked safely in the middle, the endings tell the reader precisely who is seeing whom. The subject's ending and the object's ending remain unmistakable signposts.
+Two terms carry the idea. The subject is the noun that does the action of the verb, and Latin puts it in the nominative case. The direct object is the noun the action falls on, and Latin puts it in the accusative case. The nominative is also the form a dictionary lists, so it is the form you meet first.
 
-Let us look at a concrete example using first declension nouns, which typically end in a short ah sound in the nominative singular. Suppose we take the Latin word puella, meaning girl, and the word regina, meaning queen. If we want to say that the girl praises the queen, we place puella in the nominative case, keeping its standard ending of a short ah. Then, we transform regina into its accusative singular form, which ends in a short ah sound followed by an m, written reginam. The sentence becomes puella reginam laudat, meaning the girl praises the queen.
+Here are the endings for nouns like rēgīna, queen, and nauta, sailor, which belong to the group called the first declension. In the singular the nominative ends in a short a, as in rēgīna, and the accusative adds an m, as in rēgīnam. In the plural the nominative ends in the diphthong a-e, as in rēgīnae, queens, and the accusative ends in a long a followed by s, as in rēgīnās. Hold onto the m above all. It marks the accusative singular of almost every masculine and feminine noun in Latin, whatever group the noun belongs to, so it will keep working long after this lesson. Later lessons bring dominum, the accusative of dominus, master, and rēgem, the accusative of rēx, king.
 
-Now, watch what happens when we shift the roles. If we want to say that the queen praises the girl, we do not need to rewrite our English word order mindlessly; instead, we change the Latin endings. The word for queen becomes the nominative regina, acting as the subject, while the word for girl becomes the accusative puellam, acting as the direct object. Our sentence is now regina puellam laudat. The queen praises the girl. The ending on the noun tells you its job in the sentence, long before you even reach the verb at the end.
+Notice that nauta, sailor, is a man's job but takes exactly the same endings as rēgīna. The ending shows the noun's job in the sentence, not whether the person is male or female.
 
-This mechanism transforms reading Latin into a puzzle of recognition rather than guesswork. Every time you encounter a noun ending in ah in the nominative singular of the first declension, your mind should immediately test whether it is the subject performing the action. Whenever you see that familiar m attached to the end of a first declension noun, such as reginam or puellam, your internal parser should flag it as a direct object, receiving the verb's energy. Mastering this dynamic unlocks the core architecture of Latin sentence structure. As we move forward to our next lesson, we will expand this case system further by exploring how Latin expresses possession and indirect receivers using the genitive and dative cases.
+Here is a worked case, an invented sentence: Rēgīnam nauta laudat.
+
+Step one, find the verb. Laudat means praises. Its ending t tells you that one person or thing is doing the praising, as the lesson Personal Endings in Present Active explains.
+
+Step two, look for a nominative. Nauta ends in a short a, the nominative singular. So the sailor is the subject.
+
+Step three, look for an accusative. Rēgīnam ends in a-m, the accusative singular. So the queen is the object.
+
+Step four, rebuild the sentence in English order, subject, verb, object: the sailor praises the queen.
+
+Step five, test by swapping the endings, not the words: Nautam rēgīna laudat. Now the sailor carries the m and the queen has the bare a. The words stand in the same order, but the meaning has turned around: the queen praises the sailor.
+
+So the Latin order, object first, then subject, then verb, does not change who does what. A Roman writer might start with rēgīnam to put the queen in the spotlight, the way an English speaker might say, the queen, the sailor praised her. Latin also tends to put the verb last, but that is a habit of style, not a rule of grammar.
+
+Plurals work the same way. In Nautae puellās laudant, the sailors praise the girls, nautae is the nominative plural and puellās the accusative plural, and the verb ending nt shows that more than one person is praising.
+
+Here is the usual mistake: reading Latin as if it were English, taking the first noun as the subject and the second as the object. Readers who do this translate Rēgīnam nauta laudat as the queen praises the sailor, exactly backward. The cure is a fixed habit. Before you translate anything, find each noun's ending and say its case aloud to yourself, then find the verb, and only then build the English sentence.
+
+Now a check. Here is another invented sentence: Puellam aquila spectat. Aquila means eagle, puella means girl, and spectat means watches. Who watches whom? Answer before going on.
+
+The eagle watches the girl. Aquila has the bare a of the nominative, so the eagle is the subject. Puellam carries the m of the accusative, so the girl is the object, even though she comes first. Put the m on aquila instead, as in Puella aquilam spectat, and the girl watches the eagle.
+
+The Linguistics lesson Case and Theta Roles makes the same point with German, where Den Hund beißt der Mann means the man bites the dog, because case marking outranks order. You can now pick out the subject and the object of a simple Latin sentence by their endings, in any order, and you know why a Pompeian voter's choice of candidate was painted in the accusative.
 
 ## Key ideas
-- The nominative case marks the subject of a sentence, indicating the person or thing performing the action.
-- The accusative case marks the direct object, indicating the person or thing receiving the action of the verb.
-- Latin noun endings determine grammatical function, allowing for flexible word order without losing clarity.
-- First declension nouns signal the accusative singular by adding a characteristic m sound to the base ending.
+
+- The subject of a Latin verb stands in the nominative case and the direct object in the accusative case, whatever their order.
+- In the first declension the nominative singular ends in a short a and the accusative singular in a-m, while the plurals end in a-e and in long a s.
+- The final m marks the accusative singular of almost every masculine and feminine Latin noun.
+- Rēgīnam nauta laudat means the sailor praises the queen, because nauta is nominative and rēgīnam accusative.
+- Pompeian election notices put the candidate's name in the accusative because he was the object of the voter's request to elect him.

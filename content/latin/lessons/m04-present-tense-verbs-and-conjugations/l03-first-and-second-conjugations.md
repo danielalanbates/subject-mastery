@@ -1,21 +1,45 @@
 # The First and Second Conjugations
 
-Imagine you are looking at a set of blueprints for a building. The structure is grand, but it relies on a few fundamental patterns to stay standing. In Latin, verbs are the structural steel of the language. In our last session, we learned the personal endings—the markers that tell us who is doing the action. Today, we are going to see how those markers snap into place on the two most common types of verbs: the first and second conjugations.
+In his fifteenth letter to his friend Lucilius, written in the 60s CE, the philosopher Seneca recalls an old Roman custom, still kept in his own day, of opening a letter with the same few words: sī valēs, bene est; ego valeō. If you are well, that is good; I am well. Writers often shortened the formula to its initial letters. Two of its words are forms of one verb, valeō, valēre, be well. Valēs means you are well, and valeō means I am well. The endings s and o are the personal endings you already know. But why does valeō keep an e before its o, while amō, I love, has no a before its o? Two families of verbs, with two small rules about vowels, explain it.
 
-A conjugation is simply a family of verbs that share the same structural pattern. Think of them as different groups that follow their own specific rules for how they change their endings. To identify these groups, we look at the stem of the verb. The first conjugation is defined by the long A vowel. You can spot these in a dictionary because their infinitive form—the form that translates as to do something—ends in the letters ARE. For example, the verb to love is amare. When you remove the R E ending, you are left with the stem ama. That long A is the hallmark of this entire family.
+The first conjugation is the family of verbs whose infinitive ends in long a followed by r-e, such as amāre, to love, and nāvigāre, to sail. Its present stem ends in long a: amā. The second conjugation is the family whose infinitive ends in long e followed by r-e, such as valēre and monēre, to warn. Its present stem ends in long e: monē. Other common verbs of the first family are laudō, praise, and portō, carry, and of the second, habeō, have, and videō, see. To make the present tense, you add the six personal endings to the stem.
 
-To conjugate a first conjugation verb, you take that stem and add your personal endings. Let us take amare, to love. If you want to say I love, you start with the stem, ama, and add the ending for the first person singular, which is O. You might notice something interesting here. Instead of amao, we get amo. The A gets swallowed up by the O. This is a common quirk in Latin. For the rest of the forms, the long A remains clearly visible. You have amas for you love, and amat for he, she, or it loves. In the plural, we have amamus for we love, amatis for you all love, and amant for they love. Note that in the third person plural, amant, the A becomes short before the N T ending.
+For the first conjugation that gives, in the singular, amō, I love, amās, you love, and amat, he, she or it loves, and in the plural amāmus, we love, amātis, you all love, and amant, they love. For the second conjugation it gives moneō, I warn, monēs, you warn, and monet, he, she or it warns, then monēmus, monētis and monent.
 
-Now, let us turn our attention to the second conjugation. This family is defined by the long E vowel. Their infinitive forms end in ERE. A perfect example is the verb to warn, which is monere. If you remove the R E, you are left with the stem mone. Just like the first conjugation, the stem vowel remains present throughout the conjugation. If we want to say I warn, we take the stem mone and add our O to get moneo. For the rest of the forms, the long E is the star of the show. We have mones for you warn, and monet for he, she, or it warns. The plural forms follow the same pattern: monemus for we warn, monetis for you all warn, and monent for they warn. Again, notice that the E becomes short before the N T ending in monent.
+Two vowel rules account for every difference between those lists and a plain stem plus ending.
 
-The beauty of these two groups is that they are remarkably consistent. Once you recognize that a verb belongs to the first conjugation because of that A, or the second because of that E, you can predict exactly how it will behave. You are essentially plugging a new stem into a familiar machine. The personal endings you learned previously—the O, the S, the T, the MUS, the TIS, and the N T—do not change. The only thing that changes is the vowel that bridges the gap between the stem and the ending.
+The first rule concerns the form for I. In the first conjugation, the long a of the stem and the o of the ending merged into a single long o, so the form is amō, not amaō. In the second conjugation, the e survives, but it becomes short, because a Latin vowel standing directly before another vowel is regularly short. That is moneō, with a short e, and valeō in Seneca's formula.
 
-One detail to keep in mind is the length of the vowel. In the first conjugation, the A is generally long, and in the second, the E is generally long. However, these vowels shorten when they appear before the N T of the third person plural, and also before the final T of the third person singular. When you are reading or speaking Latin, these vowels give the language a rhythmic, rolling quality. They are not just silent markers; they are part of the music of the sentence. As you practice, try saying these forms out loud. Feel the difference between the A in amas and the E in mones. Your ear will soon begin to recognize these patterns without you having to analyze them consciously.
+The second rule concerns the endings t and n-t. A long vowel becomes short before a final t, and before n-t. So the long a of amās and amāmus is short in amat and amant, and the long e of monēs and monēmus is short in monet and monent. The stem vowel stays long before s, m-u-s and t-i-s.
 
-Mastering these two groups gives you access to a huge portion of the Latin vocabulary. Most of the verbs you will encounter early in your studies fall into these two categories. By internalizing the way the stems interact with the personal endings, you are building the foundation that will allow you to read complex sentences with confidence. You are no longer just looking at words; you are beginning to see the underlying architecture of the language.
+These lengths are not mere bookkeeping. They move the stress. Amāmus has a long penult, mā, so the stress falls there. Moneō has a short penult, the e before the o, so the stress moves back to the first syllable.
+
+Here is a worked case: the full present tense of nāvigō, nāvigāre, sail.
+
+Step one, find the stem. Remove the r-e of nāvigāre to get nāvigā, with a long a.
+
+Step two, form I. The stem's a merges with the ending o: nāvigō, I sail.
+
+Step three, add s, m-u-s and t-i-s, keeping the long a: nāvigās, nāvigāmus and nāvigātis.
+
+Step four, add t and n-t, shortening the a: nāvigat and nāvigant.
+
+Step five, place the stress. Nāvigāmus and nāvigātis have a long penult, gā, so they are stressed there. Nāvigat has three syllables, and its penult vi is short, so the stress falls on the first syllable, nā. Nāvigant has the same stress, because its penult, vi, is still short.
+
+Read the six aloud in order and you hear the pattern of the whole family: nāvigō, nāvigās, nāvigat, nāvigāmus, nāvigātis, nāvigant.
+
+Here is the usual mistake: lending one family's vowel to the other. A learner who has drilled amās and amat writes monās and monat, or treats moneō as if its e were part of the ending and produces monō. The stem vowel belongs to the verb, and the infinitive shows it: monēre has e, so every form of monēre has e, except where the first rule or the second shortens it. Keep the vowel that the infinitive gives you, and change only its length.
+
+Now a check. Timeō, timēre means fear. What are the forms for we fear and they fear, and where is the stress in each? Answer before going on.
+
+The stem is timē. We fear adds m-u-s and keeps the long e: timēmus, stressed on mē, its long penult. They fear adds n-t and shortens the e: timent, a word of two syllables, stressed on the first.
+
+Most of the verbs a beginner meets belong to these two families, and the first conjugation is by far the largest. With the stem and the two vowel rules, you can now produce the present tense of any first or second conjugation verb, and read Seneca's old greeting form by form. The lesson The Third and Fourth Conjugations turns to the families whose stem vowels change more.
 
 ## Key ideas
-- The first conjugation is identified by a long A stem vowel, which is visible in the infinitive form ending in ARE.
-- The second conjugation is identified by a long E stem vowel, which is visible in the infinitive form ending in ERE.
-- To conjugate these verbs, you attach the standard personal endings to the stem, noting that the stem vowel is preserved throughout, though it shortens before the N T ending.
-- Recognizing these patterns allows you to quickly parse and translate a vast number of Latin verbs by identifying their conjugation group.
+
+- First conjugation verbs have a present stem in long a, as in amā from amāre, and second conjugation verbs a stem in long e, as in monē from monēre.
+- The present forms are amō, amās, amat, amāmus, amātis, amant and moneō, monēs, monet, monēmus, monētis, monent.
+- In the form for I, the first conjugation's a merges into the o, while the second conjugation's e survives but is short before the vowel.
+- A long stem vowel becomes short before a final t and before n-t, so amās has a long a but amat and amant have a short one.
+- Seneca's letter formula sī valēs, bene est; ego valeō uses two present forms of the second conjugation verb valeō, valēre, be well.

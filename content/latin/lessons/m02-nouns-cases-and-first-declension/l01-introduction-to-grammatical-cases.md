@@ -1,27 +1,49 @@
 # Introduction to Grammatical Cases
 
-Imagine reading a short sentence in English like, the dog bites the man. You know instantly who is doing the biting and who is receiving the bite. You know this because of the strict word order. The subject comes first, and the direct object comes after the verb. Now, imagine swapping those words around to read, the man bites the dog. The entire meaning shifts dramatically just because the positions changed. English relies heavily on word order to make grammatical relationships clear to the listener or reader.
+The Great Seal of the United States, adopted by Congress in 1782, carries a three-word Latin motto: ē plūribus ūnum, out of many, one. English needs four words where Latin uses three, but the more interesting difference is inside the middle word. Plūribus means many, and its ending, i-b-u-s, adds the idea of from or out of, working together with the little word ē. English shows that relationship with a separate word placed in front. Latin builds it into the end of the noun. That ending is a case, and Latin cannot be read without them. What are cases, and what jobs do they do?
 
-Latin operates on an entirely different architectural principle. Building upon our earlier work with the Latin alphabet and pronunciation, we now step into the mechanics of how Latin words actually function inside a sentence. In Latin, word order is famously flexible. You can place the subject at the beginning, the middle, or the very end of a sentence. This freedom works because Latin nouns change their spelling endings to advertise their exact job in the sentence. These distinct word endings are called cases. Instead of depending on where a word sits, a reader looks at the tail end of a noun to understand its purpose.
+A case is a form of a noun that shows the noun's job in its sentence. English has kept only scraps of a case system. It says he and him, she and her, who and whom, and it adds an apostrophe and s for possession. Otherwise English relies on word order and on small words such as of, to, with and from. Latin puts that information on the noun itself, which is why Latin word order is free to serve emphasis instead.
 
-To master Latin, you must become intimately familiar with the system of noun cases, traditionally numbering six major ones. The sixth, the vocative, is used for addressing someone directly, and we will meet it with the first declension. In this lesson, we examine the core roles of the other five primary cases that you will encounter constantly. Think of these cases as a set of tools in a toolbox, where each tool performs a specific labor.
+Latin has five cases that do almost all the work, plus a sixth for calling out to someone.
 
-The first and most prominent tool is the nominative case. The nominative is the naming case, used primarily for the subject of the sentence. If a girl runs, the noun for girl takes the nominative ending because she is performing the action of running. Whenever you ask who or what is executing the verb, you are looking for the nominative case.
+The nominative is the case of the subject, the noun that does the action of the verb or that the sentence is about. In the girl sings, girl would be nominative.
 
-The second tool is the genitive case, which indicates possession or source. If you want to say the book of the girl or the girl's book, Latin places the word for girl into the genitive case. The genitive translates neatly into English using the word of, showing a close relationship or ownership between two nouns.
+The genitive links one noun to another, and English usually translates it with of or with an apostrophe and s. Possession is its commonest use, as in the queen's crown, but it also covers other relations, such as a part of a whole.
 
-The third tool is the dative case, which signals the indirect object. The dative handles situations involving giving, showing, or telling. If you give a flower to the girl, the word for girl shifts into the dative case to mark her as the recipient of that action. It answers the question to whom or for whom something is done.
+The dative marks the person or thing to whom or for whom something is done. Its central use is the indirect object, the receiver in sentences about giving, showing and telling.
 
-The fourth tool is the accusative case, which marks the direct object of a sentence. When an action falls directly upon someone or something, that noun takes the accusative ending. If you see the girl, the word for girl wears its accusative disguise because she is the direct target of your seeing. The accusative is also the case required by many common Latin prepositions, such as movement toward a place.
+The accusative is the case of the direct object, the noun that the action falls on directly. In the girl sees the island, island would be accusative.
 
-The fifth tool is the ablative case, a versatile category often translated with words like from, by, with, or in. The ablative usually expresses separation, means, or location. If you walk with the girl, or travel away from the town, those nouns enter the ablative case to explain the circumstances surrounding the main action.
+The ablative is the case of circumstances, translated by from, with, by, in or on. It is the most varied case for a historical reason. Latin's ancestor language had separate cases for separation, for means and for location, and in Latin these merged into one form. So a single ablative ending can mean from the town, with a sword or in the forum, and the sense, often with a preposition, tells you which.
 
-Let us trace a quick example to see these concepts in motion. Suppose we have a Latin sentence where a queen gives a crown to a poet in the forum. The queen, performing the giving, stands in the nominative case. The crown, receiving the direct action of being given, takes the accusative case. The poet, receiving the gift indirectly, appears in the dative case. Finally, the forum, indicating the location where this event transpires, is rendered in the ablative case.
+The sixth case, the vocative, is used to address someone directly. For most nouns it looks just like the nominative.
 
-By grasping how these five cases operate, you unlock the underlying logic of Latin sentence structure. You no longer need to panic over shifting word orders, because the endings will guide you safely through the thought. In our next lesson, we will look more closely at the specific functions of the nominative and accusative cases as we begin exploring the first declension.
+Here is a worked case, and it uses English, because the skill comes before the endings. Take this sentence: in the garden the farmer's daughter gave the queen a rose with both hands. Which Latin case would each noun take?
+
+Step one, find the verb and ask who did it. The verb is gave, and the giver is the daughter. Daughter is the subject, so it is nominative.
+
+Step two, ask what the action fell on directly. What was given? The rose. Rose is the direct object, so it is accusative.
+
+Step three, ask to whom or for whom. The rose went to the queen. Queen is the indirect object, so it is dative, even though English uses no word to in this sentence.
+
+Step four, ask whose. Whose daughter? The farmer's. Farmer is genitive.
+
+Step five, ask how, from where and where. With both hands names the means, and in the garden names the place. Both hands and garden are ablative, the garden with the Latin preposition in.
+
+So five nouns take five different cases, and once the Latin endings are learned, each noun will carry its job with it. In Latin the rose, rosa, would appear as rosam, and the queen, rēgīna, would appear as rēgīnae, wherever they stood in the sentence.
+
+Here is the usual mistake: assigning cases by English position or by English prepositions. In gave the queen a rose, the queen stands right after the verb, where English objects usually stand, but she is the receiver, not the thing given, so she is dative. The opposite trap is the word to. In the farmer walked to the forum, to marks motion toward a place, and Latin expresses that with a preposition and the accusative, not with the dative. Ask what job the noun does, not where it sits or what small word comes before it.
+
+Now a check. In the sentence the sailors showed the girl the island from the ship, which case would each noun take? Answer before going on.
+
+Sailors did the showing, so it is nominative. The island is what was shown, so it is accusative. The girl received the showing, so she is dative. From the ship names separation, so ship is ablative. No noun here is genitive, because no noun says whose.
+
+Other languages divide the same work differently. The Linguistics lesson Case and Theta Roles shows how German case marking, rather than word order, tells a reader who bit whom. Koine Greek manages without an ablative, using the five cases set out in the Koine Greek lesson Inflection and the Five Cases. You can now name the five working cases of Latin, state the job of each, and decide which case a noun needs from what it does in a sentence.
 
 ## Key ideas
-- Latin relies on noun case endings rather than strict word order to signal the grammatical function of words in a sentence.
-- The nominative case marks the subject of the sentence, which is the person or thing performing the action.
-- The genitive and dative cases express possession and indirect objects, answering questions of ownership and to whom or for whom an action is directed.
-- The accusative case identifies the direct object receiving an action, while the ablative case covers circumstances such as means, location, and separation.
+
+- A case is a form of a noun that shows its job in the sentence, so Latin can use word order for emphasis rather than for grammar.
+- The nominative marks the subject, the genitive links one noun to another as of does, the dative marks the receiver, and the accusative marks the direct object.
+- The ablative covers separation, means and location because three older cases merged into it, so it is translated by from, with, by, in or on.
+- In "gave the queen a rose", the queen is dative because she receives the rose, even though English uses no preposition.
+- Case follows a noun's job, not its English position or the English word to, since motion toward a place takes the accusative.

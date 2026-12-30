@@ -1,21 +1,40 @@
 # First Declension Feminine Nouns
 
-Imagine looking at a magnificent ancient temple where most of the massive stone pillars look identical, yet a few pillars feature distinctive carvings near their capitals. In our previous lesson, we explored second declension nouns, which predominantly house masculine and neuter vocabulary, built upon a predictable structural foundation. Today, we turn our attention to the first declension in Koine Greek, a category dominated by feminine nouns. Just like those carved temple pillars, first declension nouns introduce a delightful variety in their stem endings while maintaining the core case functions you have already mastered.
+Two common New Testament nouns look as if they should behave alike. Glossa, tongue or language, ends in a short alpha. Aletheia, truth, ends in a short alpha too. Yet of the tongue is glosses, with an eta, while of the truth is aletheias, with the alpha kept. Nothing in the meaning explains the difference, and a beginner who learns one pattern will misread the other. The explanation lies in a single letter, the one just before the ending, and once you know it you can predict the forms of hundreds of nouns.
 
-The first declension is characterized primarily by feminine gender, though you will encounter a few masculine nouns tucked inside it later. The defining feature of this declension is the vowel sound that appears at the end of the noun stem before the case endings are attached. Unlike the second declension, which relies on an omicron vowel, the first declension relies on the vowel alpha or the vowel eta. This creates three distinct sub-patterns that you must learn to recognize: pure alpha stems, mixed alpha stems, and pure eta stems.
+These nouns belong to the first declension, a family whose stems end in alpha or eta. Most of its nouns are feminine, which is why this lesson is about them; a smaller group of masculine nouns, such as prophetes, prophet, shares much of the pattern and is learned separately. In the plural the whole family uses one set of endings. The nominative ends in alpha iota, the genitive in omega nu, the dative in alpha, iota, sigma, and the accusative in alpha sigma. The genitive plural always carries a circumflex on its last syllable, whatever the accent of the other forms. All the variety lies in the singular, which comes in three patterns.
 
-Let us examine how these variations manifest in the singular cases. Consider the pure alpha stem, represented by a word like hemera, meaning day. When a feminine noun's stem ends in an epsilon, an iota, or a rho, the characteristic alpha vowel remains stable across all four cases of the singular paradigm. The nominative is hemera, the genitive is hemeras with a long alpha, the dative is hemera with an iota subscript under the alpha, and the accusative is hemeran. Notice how the alpha sound persists through every single form, providing a wonderfully consistent audio profile when you read aloud.
+The first pattern keeps alpha in every singular form. It belongs to nouns whose ending follows an epsilon, an iota or a rho. Aletheia ends after an iota, so it runs aletheia, aletheias, then aletheia with a silent iota under the alpha for the dative, then aletheian. Hemera, day, ends after a rho, so it keeps its alpha in the same way.
 
-When a short alpha follows any other letter, often a sigma or a double consonant, we encounter the mixed alpha stem pattern, often seen in words like glossa, meaning tongue. In the nominative and accusative singular, you hear the short alpha sound, as in glossa and glossan. However, in the genitive and dative singular, this alpha shifts to an eta, producing glosses for the genitive and glosse for the dative, with an iota subscript under the eta. This vowel shift is a vital phonetic clue. When your ear catches that transition from alpha to eta in the middle of a paradigm, your brain should immediately flag the noun as a first declension feminine term in a genitive or dative case.
+The second pattern mixes. When the ending follows any other letter and the nominative has a short alpha, the nominative and accusative keep the alpha, but the genitive and dative switch to eta. Glossa ends after a sigma, so it belongs here.
 
-The third major variation is the pure eta stem, beautifully illustrated by a word like phone, meaning voice. Here, the eta vowel dominates the singular paradigm entirely. The nominative is phone, the genitive is phones, the dative is phone with an iota subscript under the eta, and the accusative is phonen. There is no alpha to be found in the singular stem at all. As you read and parse Koine Greek literature, training your ear to distinguish between pure alpha, mixed alpha, and pure eta stems will allow you to identify vocabulary instantly without hesitation.
+The third pattern uses eta throughout the singular. Graphe, writing or scripture, runs graphe, graphes, graphe with a silent iota, graphen.
 
-To see this in action, let us attach the definite article, which you learned to handle earlier in this module. Because the definite article always mirrors the gender, number, and case of its noun, a feminine nominative singular noun like phone takes the feminine nominative singular article, he. Together, they form he phone, meaning the voice. If you move that same phrase to the accusative case, it becomes ten phonen, meaning the voice operating as a direct object. The article acts as a bright neon sign, confirming both the gender and the case of the noun it modifies.
+Why should one letter decide this? The reason is a sound change in the dialects from which Koine grew. In early Attic and Ionic Greek, an old long alpha turned into eta. Attic, the dialect of Athens, then reversed the change after epsilon, iota and rho, and Koine inherited that Attic pattern. So nouns like aletheia kept their alpha, and nouns like graphe got their eta. The mixed nouns like glossa had a short alpha in the nominative and accusative, which the change never touched, but a long alpha in the genitive and dative, which became eta. The three patterns are one rule seen through one sound change. The New Testament bends it in a few nouns, so the dictionary still has the last word.
 
-Mastering these feminine paradigms requires regular recitation out loud, letting the cadence of the vowels sink into your memory. As you practice declining these words, pay close attention to how the accent marks shift across the cases, particularly the genitive plural, which always takes a circumflex on the final syllable. Building this phonetic fluency now will prepare you to examine how these nouns function together within complete sentences.
+Here is a worked case: the full pattern of glossa.
+
+Step one, find the letter before the ending. It is sigma, which is not epsilon, iota or rho, and the nominative has a short alpha. So glossa follows the mixed pattern.
+
+Step two, build the singular. The nominative is glossa. The genitive switches to eta: glosses. The dative is glosse, with eta and a silent iota under it. The accusative returns to alpha: glossan.
+
+Step three, build the plural with the shared endings. Glossai, then glosson with an omega and a circumflex, then glossais, then glossas.
+
+Step four, add the article. The feminine article keeps its eta through the singular, so tes glosses means of the tongue. Its dative plural is tais, so tais glossais means with tongues or in tongues.
+
+Step five, test the result. Acts, chapter two, verse four, says that the disciples began to speak, in the words of the King James Version, with other tongues. The Greek phrase there is heterais glossais, the dative plural, which is exactly the form built in step three.
+
+Here is the usual mistake: treating every ending in alpha sigma as one form. In the first pattern, aletheias can be the genitive singular, of truth, or the accusative plural, truths. In the mixed pattern there is no such overlap, because the genitive singular is glosses, with eta, and only the accusative plural is glossas. A reader who has not sorted the noun into its pattern will guess, and half the time will guess wrong. Sort first, then read the ending, and let the article confirm it.
+
+Now a check. Kardia means heart, and doxa means glory, with a short alpha after a xi. What is the genitive singular of each? Answer before going on.
+
+Kardia ends after an iota, so it follows the first pattern and keeps its alpha: kardias, of the heart. Doxa ends after xi, a letter outside the three, and has a short alpha, so it follows the mixed pattern: doxes, of glory, with an eta. The same rule that separated aletheia from glossa separates these two.
+
+The lesson The Definite Article System showed that the feminine article keeps its eta throughout the singular; the eta nouns of the third pattern share those endings. You can now sort a first declension feminine noun into its pattern by the letter before its ending, build all eight of its forms, and explain why the patterns differ.
 
 ## Key ideas
-- First declension nouns are predominantly feminine and use alpha or eta stem vowels instead of the omicron found in the second declension.
-- Pure alpha stems maintain the alpha vowel across all singular cases, while mixed alpha stems shift to an eta in the genitive and dative singular.
-- Pure eta stems use the eta vowel consistently throughout their singular paradigms.
-- The feminine definite article matches these nouns in gender, case, and number, providing clear structural signposts in any sentence.
+- First declension nouns have stems in alpha or eta, are mostly feminine, and share the plural endings alpha iota, omega nu, alpha iota sigma and alpha sigma.
+- After epsilon, iota or rho the singular keeps alpha throughout, as in aletheia, aletheias, while other nouns with a short alpha switch to eta in the genitive and dative, as in glossa, glosses.
+- Some nouns, such as graphe, scripture, have eta in every singular form.
+- The patterns come from an old change of long alpha to eta, which Attic, the source of this part of Koine, reversed after epsilon, iota and rho.
+- In the first pattern an ending in alpha sigma may be genitive singular or accusative plural, but in the mixed pattern glossas can only be accusative plural.

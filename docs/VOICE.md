@@ -93,7 +93,7 @@ gamma or kappa a nasal. Lowercase ASCII syllables separated by spaces; a closed 
 as an English word is written "aw" (ton "tawn", hon "hawn", luson "loo sawn"). The plain transliteration
 drops the eta/omega marks, so each entry was spelled from the Greek word, not from the letters.
 Two lists in `tts.py`:
-- `KOINE_GREEK_WORDS` (321 words): Greek wherever they occur in the subject, e.g. Koine "koy nay",
+- `KOINE_GREEK_WORDS` (481 words, before capitalized forms are added): Greek wherever they occur in the subject, e.g. Koine "koy nay",
   hemera "hay meh rah", erchomai "er ko my", ginetai "ghee neh tie", theos "theh oss".
 - `KOINE_GREEK_CONTEXT` (35 regexes): words that are also English (he, to, me, te, en, an, ton, phone,
   pan, sun, nun, ego...) are respelled only in the phrases where the lesson quotes Greek: "he hemera",
@@ -121,6 +121,17 @@ respelled spans collapsed, or accept that a few pages may be withheld for a manu
 (or a phrase regex to `KOINE_GREEK_CONTEXT` if it is also an English word); render a test sentence
 to /tmp and hear it back; then compare `speech_segments` for every other subject before and after
 (they must not change). Changing an entry makes that subject's recordings stale, by design.
+
+**2026-12-30, rewritten modules 1 to 4.** The rewrite of Koine Greek modules 1 to 4 to the lesson
+standard brought about 150 new forms (tables of luo, grapho, krino, meno, leipo, the perfect leluka,
+article forms such as ta, tas, tous and hai). They are in `KOINE_GREEK_WORDS` under the dated
+comment, and `KOINE_GREEK_CONTEXT` gained phrase rules for syllables read one at a time
+(an, thro, pos; di, kai, o, su, ne; pi, steu and o) and for stems that are English words (kale, lip,
+ap, di, ti, the mi verbs, lepta duo). Each lowercase key now also matches its capitalized form, since
+a sentence can open with a Greek word. `speech_segments` for all 2,643 lessons in other subjects is
+unchanged (checked by hash before and after). Not yet heard: render a few of these pages and listen
+before the subject is re-narrated; any word that sounds wrong is fixed here, not in the lesson.
+Rewrites of modules 5 to 12 will add more forms the same way.
 
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 

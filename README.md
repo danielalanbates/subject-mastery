@@ -5,7 +5,7 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.28.0:** 5,283 available lessons across all 44 college subjects (531.4 recorded hours), including upper-division paths in 44 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Sociology, Political Science, Law Basics, Geography, Linguistics, Accounting, Finance, Business Management, US History, Ancient Civilizations, Philosophy, Ethics, Literature, Art History, Music Theory, Rhetoric & Writing, Latin, Koine Greek, Biblical Hebrew, Church History, Christian Apologetics, World Religions, Engineering Basics, and Electronics). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
+**Version 0.29.0:** 5,343 available lessons across all 44 college subjects (537.5 recorded hours), including upper-division paths in 44 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Sociology, Political Science, Law Basics, Geography, Linguistics, Accounting, Finance, Business Management, US History, Ancient Civilizations, Philosophy, Ethics, Literature, Art History, Music Theory, Rhetoric & Writing, Latin, Koine Greek, Biblical Hebrew, Church History, Christian Apologetics, World Religions, Engineering Basics, and Electronics). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
@@ -51,8 +51,8 @@ Learn a subject by listening or reading. Skip what you already know, resume wher
 | Church History (incl. Upper Division) | 126 | 13.1 |
 | Christian Apologetics (incl. Upper Division) | 120 | 12.2 |
 | World Religions (incl. Upper Division) | 115 | 11.5 |
-| Engineering Basics (incl. Upper Division) | 90 | 8.7 |
-| Electronics (incl. Upper Division) | 90 | 9.0 |
+| Engineering Basics (incl. Upper Division) | 120 | 11.7 |
+| Electronics (incl. Upper Division) | 120 | 12.1 |
 
 Lessons are original AI-assisted texts with review provenance. Further expert corrections are welcome. See [content status](docs/CONTENT_STATUS.md), [expert review](docs/EXPERT_REVIEW.md) and [Mathematics review](docs/MATH_REVIEW.md).
 

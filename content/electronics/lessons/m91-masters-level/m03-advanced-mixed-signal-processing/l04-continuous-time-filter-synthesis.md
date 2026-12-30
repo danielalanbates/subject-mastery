@@ -47,6 +47,6 @@ Students should also file graded designs with dated revision notes. Filed grades
 ## Key ideas
 - Continuous time synthesis filter analog networks specifications frequency meeting designs families rolloff ripple phase trading elliptic Chebyshev Butterworth.
 - Butterworth responses flat maximally pole placements circle unit passband smooth wise responses frequency mapping poles coefficients Butterworth computing order wise sample literacy prototype grounding computation.
-- Chebyshev equiripple designs passband ripple allowances transitions sharpening stopband gains wise order ripple trading specifications numerically calculation tradeoff selection family filter teaching.
+- Chebyshev equiripple designs trade passband ripple allowances against transition sharpening and stopband gains, choosing order and ripple numerically from specifications in filter family selection teaching.
 - Elliptic zeros transmission notch advantages stopband deepening attenuation transitions sharp achieving behaviors delay group Bessel versus elliptic comparing tradeoffs fidelity phase showing comparison visibly.
-- Frequency transformations prototype lowpass conversions bandpass highpass remapping responses prototype systematically transformations specifications bandpass to prototype one transforming practice radio design filter preparing.
+- Frequency transformations convert prototype low-pass responses systematically into band-pass and high-pass remappings, transforming specifications from band-pass to prototype in radio filter design practice.

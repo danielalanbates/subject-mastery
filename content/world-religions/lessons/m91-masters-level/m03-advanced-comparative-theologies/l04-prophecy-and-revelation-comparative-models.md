@@ -49,4 +49,4 @@ Students should also file graded briefings with dated revision notes. Filed grad
 - Biblical typology predictive forthtelling apocalyptic functions coexist classification sample texts dominant function marking.
 - Quranic wahy Gabriel recitation finality completing earlier scriptures mechanics respectful summary evaluation before.
 - Shruti smriti heard revelation remembered tradition authority distinction Hindu epistemology Christian categories without explanation.
-- Deuteronomy verification fulfillment fidelity prophet tests standards comparison covenant Quranic contexts internal rationalities.
+- Deuteronomy sets verification by fulfillment and fidelity as prophet tests and standards, compared with covenant and Quranic contexts and their internal rationalities.

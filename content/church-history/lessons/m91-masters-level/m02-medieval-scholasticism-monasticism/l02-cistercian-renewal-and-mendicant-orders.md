@@ -10,7 +10,7 @@ Cistercian decline commendatory abbots wealth accumulation observant movements r
 
 For practice, students should compare Carta Caritatis visitation provisions Bernard Apologia critiques Cluny customs observance strictness standards order claimed enforce uniformity across houses filiation networks.
 
-They should trace Franciscan poverty bulls Exiit qui seminat Cum inter nonnullis interpretations usus pauper mendicant constitutions approved solutions legal attempts settlements.
+They should trace Franciscan poverty bulls and their interpretations of usus pauper in mendicant constitutions, through approved solutions and legal settlements.
 
 Discussion should address mendicant parish conflicts burial rights preaching privileges secular clergy complaints documents papal arbitration settlements disputes resolved.
 

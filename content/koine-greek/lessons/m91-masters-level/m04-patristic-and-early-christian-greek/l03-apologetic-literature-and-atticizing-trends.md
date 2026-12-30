@@ -31,4 +31,4 @@ Students should also analyze Attic optatives morphology apologists choices regis
 - Second Sophistic Attic revival classicism paideia prestige rhetorical movements empire Greek.
 - Atticizing optative morphology vocabulary registers Koine substratum literary patristic authors.
 - Aristides Melito Easter homily liturgical apologetic rhetoric orations persuasion audiences courts.
-- Tatian Diatessaron harmony Irenaeus Against Heresies anti-Gnostic apostolic tradition apologetics theology.
+- Tatian's Diatessaron harmony and Irenaeus's Against Heresies defend apostolic tradition against Gnostic error in apologetics theology.

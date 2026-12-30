@@ -48,7 +48,7 @@ Students should also review filed grades before final presentations. Reviewed gr
 
 ## Key ideas
 - Quantum mechanics indeterminacy measurement outcomes probabilities interpretations Copenhagen many worlds neutral summary.
-- NIODA Russell noninterventionist objective divine action quantum openness definitions own source summary.
+- Russell's non-interventionist objective divine action defines quantum openness in its own source summary.
 - Interventionist providential panentheistic models causal joint charting taxonomy location assertions mapping.
 - God gaps repetition charges quantum gap hunting category mistakes critics strongest fair statement.
 - Chaos sensitivity openness sources determinism alternatives providential comparison quantum monomania prevention.

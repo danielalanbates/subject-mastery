@@ -24,7 +24,7 @@ Students should also study translation as scribal change in the Septuagint. Tran
 
 Students should finally present a scribal intervention dossier for one book section. The dossier should classify changes by type and motive. Students conclude by assessing textual stability. Stability and fluidity coexisted then.
 
-Students should also study title expansions in copied prophetic books. Added honorifics show reverence growth scribally.
+Students should also study title expansions in copied prophetic books. Added honorific titles show scribal reverence growing over time.
 
 Students should also catalogue numerical corrections across parallel accounts. Number changes expose chronology editing habits.
 

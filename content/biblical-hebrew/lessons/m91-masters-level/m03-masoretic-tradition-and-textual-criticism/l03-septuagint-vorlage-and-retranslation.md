@@ -41,6 +41,6 @@ Students should also keep a retroversion confidence scale in their notes. Graded
 ## Key ideas
 - Septuagint Vorlage Greek translation Hebrew parent differing Masoretic consonants retranslation recovery.
 - Retroversion principles misunderstandings definite consonants free renderings concealment calibration cases clear.
-- Kaige revisions Aquila Symmachus Theodotion hexaplaric obeli asterisks Origen columns stratified tradition.
+- Kaige revisions by Aquila, Symmachus, and Theodotion appear in hexaplaric columns with obels and asterisks from Origen, marking a stratified tradition.
 - Isaiah scroll comparisons agreements independent Hebrew editions Qumran empirical anchoring Septuagint criticism.
 - Translator technique literal paraphrastic profiles names numbers diagnostic evidence grading divergence strength.

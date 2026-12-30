@@ -25,7 +25,7 @@ Students should also study repentance metanoia change mind directions debates. M
 Students should also connect controversial terms modern translation committees decisions. Bible translations negotiate terms pistis dikaiosyne committee choices controversially. Renderings preach theologies congregations millions readers. Lexical decisions are doctrinal decisions translations.
 
 ## Key ideas
-- Pistis faith fidelity trust Pauline semantics debates objects contexts occurrences polysemy senses.
+- Pistis spans faith, fidelity, and trust in Pauline semantics debates over its objects, contexts, occurrences, and polysemy of senses.
 - Dikaiosyne righteousness justification translations Reformation histories doctrinal renderings choices terms.
 - Sarx flesh Spirit contrasts Pauline anthropology dualisms vocabulary theological controversies.
 - Corpus distributional surveys concordance Pauline usage ranges local senses systematic retrojection prevention.

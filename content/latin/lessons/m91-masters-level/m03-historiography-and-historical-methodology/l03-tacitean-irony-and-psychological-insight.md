@@ -26,7 +26,7 @@ Students should also connect Tacitean irony modern political satire. Compressed 
 
 Students should also annotate Tacitean sententiae collections thematic wise. Maxims gathered reveal moral psychology patterns. Anthologies aid commentary writing.
 
-Students should also construe Agricola syntax literally before paraphrase. Clause omissions Tacitean irony encode grammatically.
+Students should also construe the syntax literally before paraphrase. Clause omissions encode irony grammatically in Tacitus.
 
 Students should also track Sejanus rise fall Annals narrative. Favorite court psychology illustrates power corruption.
 

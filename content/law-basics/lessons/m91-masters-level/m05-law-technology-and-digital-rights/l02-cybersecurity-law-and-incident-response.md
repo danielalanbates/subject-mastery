@@ -19,6 +19,6 @@ Students should also examine resilience duties through risk assessments audits c
 ## Key ideas
 - APT ransomware brokers insiders supply chain threats CVEs CVSS patching zero days attack surfaces cloud identity OT vulnerabilities.
 - NIStwo essential important entities risk measures reporting CSIRT early warning seventy two hours final significant incidents chains.
-- GDPR breaches seventy two hours authorities high risk individuals CIRCIA CISA reporting SEC material eight K ten K disclosures.
+- GDPR requires breach notification within seventy-two hours to authorities and to high-risk individuals, while CIRCIA mandates CISA reporting and SEC material eight-K and ten-K disclosures.
 - Response preparation containment eradication recovery forensics imaging logs preservation playbooks tabletop privilege communications.
 - Ransom OFAC sanctions insurers law enforcement coordination resilience reasonable security negligence liability cyber incidents.

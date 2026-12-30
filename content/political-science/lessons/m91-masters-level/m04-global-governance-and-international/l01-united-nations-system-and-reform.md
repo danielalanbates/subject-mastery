@@ -18,7 +18,7 @@ Students should also examine reform proposals through Council expansion permanen
 
 ## Key ideas
 - Charter purposes Security Council P five veto Chapter VII General Assembly ECOSOC Secretariat ICJ principal organs powers.
-- Specialized agencies WHO FAO UNESCO ILO funds programmes UNICEF UNDP UNHCR WFP autonomy coordination fragmentation system.
+- Specialized agencies such as the World Health Organization, Food and Agriculture Organization, UNESCO, and the International Labour Organization, funds and programmes including UNICEF, UNDP, UNHCR, and WFP, create autonomy, coordination, and fragmentation across the system.
 - Security expansion G four Ezulwini veto restraint ACT methods Assembly ECOSOC Secretariat management finance reforms.
 - Peacekeeping consent impartiality robust mandates protection civilians humanitarian OCHA clusters localization effectiveness accountability.
 - Effectiveness coherence Delivering as One bureaucratic pathologies arrears voluntary funding system wide UN governance reforms.

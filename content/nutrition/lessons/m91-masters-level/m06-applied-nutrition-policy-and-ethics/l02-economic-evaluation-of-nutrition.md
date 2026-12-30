@@ -17,7 +17,7 @@ Students should also study distributional methods through DCEA equity weights in
 Students should also examine long term nutrition models through disease incidence latency adherence waning effects behavior changes food environments substitution effects healthcare costs productivity. Students should validate models against trials cohorts registries calibration targets predictive checks structural sensitivity assumptions. Research waste underpowered economic evaluations short horizons incomplete costs outcomes perspective inconsistences reporting CHEERS Consolidated Health Economic Evaluation Reporting Standards checklists. Graduate health economists should use CHEERS transparency model validation value decisions. Intervention economics thus resource allocation choices nutrition health students quantify.
 
 ## Key ideas
-- CEA CBA CUA perspectives comparators incremental ratios QALY DALY HALY utilities thresholds nutrition interventions costs outcomes.
+- Cost-effectiveness, cost-benefit, and cost-utility analyses compare perspectives and comparators through incremental ratios, with QALY, DALY, and HALY utilities and thresholds linking intervention costs to outcomes.
 - Decision tree Markov microsimulation models calibration validation horizons discounting hazards adherence disease pathways nutrition programs.
 - Budget impact HTA deliberations NICE CADTH ICER opportunity costs affordability willingness pay thresholds priority setting decisions.
 - Probabilistic sensitivity EVPI EVPPI uncertainty structural scenarios value information research priorities economic evaluation analyses.

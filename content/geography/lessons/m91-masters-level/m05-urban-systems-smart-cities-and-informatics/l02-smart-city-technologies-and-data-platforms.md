@@ -20,7 +20,7 @@ Students should also pilot platforms in limited districts. Pilots reveal sensor 
 
 ## Key ideas
 - Visions efficiency sustainability competitiveness citizen services Songdo Sidewalk Toronto ubiquitous smart city cases critiques.
-- Sensors cameras meters actuators fiber five G LPWAN LoRaWAN NB IoT MQTT CoAP edge gateways stacks.
+- Sensors, cameras, meters, and actuators connect through fiber, 5G, low-power wide-area networks such as LoRaWAN and NB-IoT, and messaging protocols MQTT and CoAP to edge gateways and platform stacks.
 - City OS dashboards command centers digital twins Virtual Singapore simulations operations predictive maintenance platforms.
 - Mattern discourse digital divides surveillance Zuboff vendor lock interoperability ownership accountability critical smart cities.
 - Inclusive affordability accessibility digital rights community benefits democratic governance smart technologies platforms.

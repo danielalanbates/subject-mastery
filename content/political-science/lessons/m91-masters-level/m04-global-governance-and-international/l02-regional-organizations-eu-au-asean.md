@@ -18,7 +18,7 @@ Students should also examine legitimacy effectiveness through democratic deficit
 
 ## Key ideas
 - EU neofunctional intergovernmental supranational Commission Parliament Council Court single market euro Schengen differentiated integration.
-- AU OAU APSA Peace Security Council Standby Force RECs AfCFTA trade rules financing integration security sovereignty intervention.
-- ASEAN Way noninterference consensus musyawarah mufakat quiet diplomacy centrality EAS ARF ADMM Plus architecture.
+- The African Union and ASEAN peace and security architecture, with standby forces, regional economic communities, and AfCFTA trade rules, connect financing, integration, security, and sovereignty intervention debates.
+- The ASEAN Way stresses noninterference, consensus through musyawarah and mufakat consultation, quiet diplomacy, and centrality in the East Asia Summit, ASEAN Regional Forum, and ADMM-Plus architecture.
 - Old new contagious regionalism Acharya localization norm diffusion cases regionalization markets regionalism state projects theories.
 - Comparative deep shallow legalization enforcement security communities trade agreements legitimacy effectiveness regional orders.

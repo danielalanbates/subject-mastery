@@ -17,7 +17,7 @@ Students should also study glucose rhythms through morning evening oral glucose 
 Students should also examine chronotype policies through school start times adolescent delayed phase social jetlag shift schedules daylight saving cardiovascular acute events population health. Students should evaluate delayed school starts sleep duration academic safety outcomes later starts evidence school districts. Workplace forward rotating schedules limit night shifts strategic napping light meals caffeine timing safety performance interventions. Graduate public health scientists should use circadian policies aligning social schedules biology populations schools workers. Meal timing thus biological social clock synchronization students implement evidence based schedules.
 
 ## Key ideas
-- SCN master peripheral liver gut adipose muscle pancreas clocks CLOCK BMAL PER CRY loops light food entrainment synchronization rhythms.
+- The suprachiasmatic nucleus masters peripheral clocks in liver, gut, adipose tissue, muscle, and pancreas, whose CLOCK, BMAL, PERIOD, and CRYPTOCHROME loops synchronize rhythms to light and food entrainment.
 - Early time restricted eating breakfast skipping late night meals metabolic trials circumstantial confounding isocaloric controls glucose endpoints.
 - Shift work social jetlag misalignment sleep light meal schedules metabolic cardiovascular disease risks occupational forward rotation policies.
 - Glucose tolerance insulin sensitivity diurnal rhythms morning evening phase DLMO chronotype food anticipatory ghrelin clock entrainment.

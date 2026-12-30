@@ -18,7 +18,7 @@ Students should also examine enforcement compliance through judgments binding st
 
 ## Key ideas
 - ICJ fifteen judges contentious advisory consent optional compromissory compromis provisional measures judgments procedures jurisdiction.
-- ITLOS UNCLOS maritime delimitation prompt release provisional measures Seabed Disputes Chamber ISA contractors jurisdictions.
+- The International Tribunal for the Law of the Sea applies UNCLOS to maritime delimitation, prompt release, and provisional measures, while the Seabed Disputes Chamber hears International Seabed Authority contractor jurisdictions.
 - ICC Rome genocide humanity war aggression complementarity triggers preliminary investigations trials reparations hybrid tribunals.
 - WTO panels Appellate Body negative consensus reports compliance retaliation suspensions trade dispute settlement procedures.
-- ICSID UNCITRAL investment BITs ECtHR IACtHR African courts enforcement compliance forum selection fragmentation.
+- ICSID and UNCITRAL govern investment disputes under bilateral investment treaties, while the European and Inter-American human rights courts and African courts raise enforcement, compliance, forum selection, and fragmentation questions.

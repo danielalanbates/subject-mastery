@@ -19,6 +19,6 @@ Students should also examine forgetting invented traditions through Hobsbawm usa
 ## Key ideas
 - Halbwachs social frameworks present reconstructions pasts groups localization temporalities spatial images collective memory.
 - Assmann communicative cultural memory witnesses generations carriers texts rituals monuments institutions objectivized recollections.
-- Ricoeur narrative identity emplotment discordant concordance Labov oral life stories plots turning points coherence selves.
+- Ricoeur links narrative identity through emplotment and discordant concordance, while Labov's oral life stories use plots, turning points, and coherence to construct selves.
 - Contested monuments museums textbooks anniversaries silences counter memories nation trauma triumph state narratives memory wars.
 - Invented traditions usable pasts postmemory trauma descendants forgetting erasure truth commissions reconciliation histories.

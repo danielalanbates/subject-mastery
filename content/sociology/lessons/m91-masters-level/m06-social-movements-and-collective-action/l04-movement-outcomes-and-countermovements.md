@@ -21,4 +21,4 @@ Students should also examine longterm residues through biographical careers poli
 - Giugny political mediation opportunities allies opponents access public opinion media strategies tactics radical flank effects interactions.
 - Mottl countermovements reactive mobilizations threatened interests resources elites frames opportunities status quo defenses.
 - Movement countermovement spirals escalation radicalization polarization repression concessions compromises settlements interactions.
-- Institutionalization cooptation abeyance Taylor latencies networks frames tactics identities residues longterm movement outcomes.
+- Institutionalization, cooptation, and abeyance, with Taylor latent networks, frames, tactics, identities, and residues, shape long-term movement outcomes.

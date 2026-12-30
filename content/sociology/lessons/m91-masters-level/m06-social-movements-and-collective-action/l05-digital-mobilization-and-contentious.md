@@ -18,7 +18,7 @@ Students should also examine repression resilience through internet shutdowns ce
 
 ## Key ideas
 - Bennett Segerberg connective action personalized crowd enabling technologies organizational brokerage logics personalized frames inclusion.
-- Papacharissi affective networked publics boyd affordances contexts collapse persistence visibility hashtags counterpublics imaginations.
+- Papacharissi describes affective networked publics, Boyd analyzes affordances and context collapse, and persistence and visibility of hashtags shape counterpublic imaginations.
 - Algorithmic recommender amplification trending moderation deamplification echo chambers polarization misinformation fact checks governance.
 - State censorship shutdowns surveillance firewalls spyware accounts repression corporate microtargeting data extraction privacy.
 - Digital divides access connectivity literacy disability geography inequalities movements resilience encryption circumvention decentralized platforms.

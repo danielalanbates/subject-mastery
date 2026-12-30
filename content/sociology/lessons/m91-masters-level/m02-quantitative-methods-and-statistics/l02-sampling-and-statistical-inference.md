@@ -18,7 +18,7 @@ Students should also examine generalization through coverage errors target popul
 
 ## Key ideas
 - Probability SRS stratified cluster multistage inclusion weights Horvitz Thompson finite corrections Neyman allocations design effects.
-- Nonprobability convenience snowball respondent driven coverage nonresponse calibration imputation hidden populations biases adjustments.
+- Nonprobability designs such as convenience, snowball, and respondent-driven sampling face coverage and nonresponse problems, addressed through calibration, imputation, and bias adjustments for hidden populations.
 - Sampling distributions standard errors confidence hypothesis tests central limit finite population frequentist properties estimators.
 - Bayesian priors likelihoods posteriors credible intervals hierarchical pooling model design based inference paradigms populations.
 - Complex survey weights Taylor replicate variances response rates AAPOR transparency generalizations target populations estimands.

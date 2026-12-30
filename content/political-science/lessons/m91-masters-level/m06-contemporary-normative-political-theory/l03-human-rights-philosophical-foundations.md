@@ -17,7 +17,7 @@ Students should also study rights theories through Hohfeld incidents claim privi
 Students should also examine socioeconomic rights through minimum core obligations progressive realization resource constraints justiciability adjudication. Students should evaluate rights conflicts balancing proportionality limitations derogations emergencies security balancing. Legitimacy authority beyond state next lesson following themes following sequence following contemporary normative political theory following. Graduate philosophers should use foundations critiques balancing protections. Rights thus universal claims contested foundations students defend.
 
 ## Key ideas
-- Locke natural rights life liberty property consent Gewirth agency consistency Raz interests Hart will Hohfeld correlativity foundations.
+- Locke grounds natural rights in life, liberty, and property with consent, Gewirth derives rights from agency consistency, Raz from interests, Hart from will, and Hohfeld from correlativity foundations.
 - Dworkin rights trumps collective goals Nozick side constraints entitlement acquisition transfer rectification rights theories duties.
 - Donnelly relativism universality concept conceptions Asian values Bangkok communitarian critiques feminist individualism relational autonomy.
 - Nussbaum ten central capabilities thresholds Sen freedoms conversion functionings agency development human rights approach.

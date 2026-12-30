@@ -20,5 +20,5 @@ Students should also examine deep learning remote sensing imagery next lesson fo
 - Supervised unsupervised semi self supervised reinforcement paradigms labels losses generalization spatial machine learning tasks.
 - Vector raster network trajectory representations projections datums scales resolutions positional accuracy spatial data types.
 - Tobler law Moran LISA hot spots outliers SAR CAR lag error spatial autocorrelation dependence models.
-- GWR MGWR heterogeneity nonstationarity local coefficients regimes MAUP aggregation zoning ecological atomistic fallacies.
+- Geographically weighted regression and multiscale geographically weighted regression model spatial heterogeneity and nonstationarity in local coefficients across regimes, while the modifiable areal unit problem links aggregation, zoning, and ecological and atomistic fallacies.
 - Spatial cross validation blocks buffers leakage extrapolation transfer regions times sensors populations validation.

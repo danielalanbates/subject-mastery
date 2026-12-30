@@ -1,6 +1,6 @@
 # Ecocriticism and Environmental Humanities
 
-Ecocriticism environmental humanities read literature environments multispecies relations climate cultures. Students should define ecocriticism first wave second wave environmental justice. Graduate ecocriticism should master Glotfelty Rueckert bioregional narratives. Humanities lessons should connect Mortons dark ecology hyperobjects mesh interconnections.
+Ecocriticism in the environmental humanities reads literature and environments through multispecies relations and climate cultures. Students should define ecocriticism first wave second wave environmental justice. Graduate ecocriticism should master Glotfelty and Rueckert on bioregional narratives. Humanities lessons should connect Mortons dark ecology hyperobjects mesh interconnections.
 
 First wave ecocriticism nature writing wilderness preservation. Students should examine second wave environmental justice urban toxic landscapes. Students should apply material ecocriticism flows matters bodies entanglements. Graduate ecocritics should master waves justices flows. Humanities lessons should close waves before Morton paragraphs treat Morton following dark following ecology following hyperobjects following mesh following following contexts following themes following module following sequence following contemporary following critical following frameworks following critical following race following theory following literary following intersectionality following next lesson themes following sequence following.
 

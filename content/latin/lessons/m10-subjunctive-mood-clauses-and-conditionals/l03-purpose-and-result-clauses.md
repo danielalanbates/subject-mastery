@@ -1,23 +1,39 @@
 # Purpose and Result Clauses
 
-Imagine you are watching a runner sprint toward a finish line. Why are they running? They are running to win the prize. That is their intent. What is the consequence of their immense speed? They cross the line so fast that the crowd gasps. That is their outcome. In English, we separate intent and outcome easily. Latin does something remarkably elegant. It uses the subjunctive mood, which we explored in our last lesson on tense sequences, to bridge these two ideas. When Romans wanted to express why an action was done, or what actually happened as a consequence, they turned to subordinate clauses anchored by specific conjunctions.
+The motto of Virginia Tech, the university in Blacksburg, Virginia, is two Latin words: ut prōsim, that I may serve. Prōsim is the present subjunctive of prōsum, prōdesse, be useful, a compound of sum, so prōsim matches sim. The motto is half a sentence. The main clause, something like I work or I live, is left unsaid, and what remains is a clause of purpose: ut with the subjunctive, stating an aim. Latin uses the same little word ut with the same subjunctive to state a result, an outcome that actually followed. So how does a reader tell that I may serve from so that I served?
 
-Let us look first at purpose clauses, which tell us the intention behind an action. If a general sends scouts ahead, why does he do it? He does it so that they may discover the enemy position. In Latin, we introduce this intent using the conjunction ut, meaning so that, followed by a verb in the subjunctive mood. If the general wants to express a negative intention, meaning so that not or lest, he uses the conjunction ne instead of ut.
+A purpose clause says why someone acts. It answers the question for what aim? It is introduced by ut, in order that or so that, and its verb is subjunctive, because the action is aimed at, not yet a fact. A negative purpose uses nē, so that not or lest. English often turns either into an infinitive: Mīlitēs pontem fēcērunt ut flūmen trānsīrent means the soldiers built a bridge to cross the river. With nē it becomes Mīlitēs pontem dēlēvērunt nē hostēs trānsīrent, the soldiers destroyed the bridge so that the enemy would not cross. Latin has other ways to state a purpose, such as ad with a gerundive from the lesson Future Participles and the Gerundive, but ut with the subjunctive is the commonest.
 
-The choice of subjunctive tense inside this purpose clause depends directly on the sequence of tenses we learned previously. If the main verb of the sentence is in a primary tense, like the present or future, the purpose clause will employ the present subjunctive. If the main verb sits in a secondary tense, like the imperfect or perfect, the purpose clause shifts to the imperfect subjunctive.
+A result clause says what came of an action or a state. It answers the question with what outcome? It too is introduced by ut, with the subjunctive, and English translates it as that, after a word meaning so. That signal word is the first test. Result clauses are almost always announced in the main clause by a word of degree or manner: tam, so, with adjectives and adverbs; ita and sīc, in such a way; tantus, so great; tot, so many; adeō, to such a degree.
 
-Consider this Latin sentence. Miles currit ut hostem videat. The main verb currit is present tense, meaning he runs. The purpose clause begins with ut, and the verb videat is in the present subjunctive, meaning so that he may see the enemy. Now, change the main verb to the imperfect tense, currebat, meaning he was running. The purpose clause must adapt, changing videat to videret in the imperfect subjunctive, yielding so that he might see the enemy. The intent remains crystal clear, framed entirely by the subjunctive.
+The second test is the negative. A negative result does not use nē. It uses ut nōn, so that not, or ut with a negative word such as nēmō, no one, or nihil, nothing. There is a reason. Nē is the negative of wishes and commands, and a purpose is a kind of wish about the future. Nōn is the negative of statements, and a result is a statement of what happened.
 
-While purpose clauses look toward a goal, result clauses look backward at an actual fact. They describe what happened as a consequence of an action. To spot a result clause in Latin prose, you must train your eye to look for a signal word in the main clause. These signal words are often adverbs or adjectives that hint at a degree or extent, such as tam, meaning so, so much, or ita, meaning in such a way. Once the main clause sets up this degree, the result clause follows, introduced by ut, just like a purpose clause, but translated as that.
+Both clauses follow the lesson The Sequence of Tenses. After a primary main verb they take the present subjunctive, and after a secondary main verb the imperfect. A purpose always lies at the same time or later, so it never needs the other two tenses. A result clause occasionally uses the perfect subjunctive after a past main verb, to stress that the outcome really happened, but the imperfect is the normal choice.
 
-The critical difference between purpose and result lies not in the conjunction ut, nor in the mood, since both take the subjunctive, but in the presence of those signal words and in the way the clause is negated. Furthermore, negative result clauses do not use ne. Instead, a negative result clause uses ut non, meaning that not.
+Here is a worked case: telling apart two invented sentences, Mīlitēs pontem fēcērunt ut flūmen trānsīrent, and Flūmen tam altum erat ut mīlitēs trānsīre nōn possent.
 
-Let us trace a worked example of a result clause. Imagine the phrase, the soldier was so brave that he saved the camp. In Latin, the main clause features the signal word tam, meaning so, paired with brave, fortis erat. The result clause then rolls out with ut, followed by the imperfect subjunctive verb conservaret, meaning that he kept safe, because the main verb erat is secondary. Put it together: Miles tam fortis erat ut castra conservaret. The soldier was so brave that he saved the camp. The focus is not on his intent before the battle, but on the undeniable outcome of his actions.
+Step one, find the clause. In both, ut begins it and a subjunctive ends it: trānsīrent, the imperfect of trānseō, cross, and possent, the imperfect of possum.
 
-By mastering both purpose and result clauses, you gain the power to express the full arc of human motivation and physical consequence in Latin. You can explain why actions happen and what effects they leave behind in the world. As we move forward, we will discover how these same mechanics of the subjunctive mood allow Romans to issue polite or urgent demands, and even to express anxiety about things that might go wrong.
+Step two, look back for a signal word. The first main clause, the soldiers built a bridge, has none. The second has tam before altum, so deep.
+
+Step three, check the negative. The second clause has nōn. A negative with nōn rules out purpose, which would need nē.
+
+Step four, check the tenses. Fēcērunt and erat are secondary, and both clauses use the imperfect subjunctive, as the sequence requires.
+
+Step five, translate. The first is purpose: the soldiers built a bridge in order to cross the river. The second is result: the river was so deep that the soldiers could not cross.
+
+Here is the usual mistake: translating every ut with a subjunctive as in order that. Learners render the second sentence as the river was deep in order that the soldiers could not cross, which gives a river intentions. When the main clause holds tam, ita, sīc, tantus, tot or adeō, read that, not in order that. The reverse error appears in composition. Writing ut nōn for a negative purpose, or nē for a negative result, swaps the two kinds of clause.
+
+Now a check. Classify and translate two invented sentences: Puer tam celeriter cucurrit ut nēmō eum caperet, and Puer celeriter cucurrit ut ante noctem domum venīret, with celeriter meaning quickly, cucurrit meaning ran, and ante noctem meaning before night. Answer before going on.
+
+The first is a result. Tam announces it, and ut nēmō, so that no one, is a negative of fact: the boy ran so fast that no one caught him. The second is a purpose. Nothing in the main clause announces a result, and reaching home is the boy's aim: the boy ran quickly in order to get home before night. Both use the imperfect subjunctive, caperet and venīret, after the past main verb cucurrit.
+
+You can now build purpose clauses with ut and nē, recognize result clauses by their signal words and their negative ut nōn, and choose the present or imperfect subjunctive in each by the main verb. The ut of purpose reappears, with small changes, in the lesson Indirect Commands and Fear Clauses.
 
 ## Key ideas
-- Purpose clauses express the intention behind an action using ut for positive intent or ne for negative intent, followed by a subjunctive verb whose tense is governed by the sequence of tenses.
-- Result clauses describe the actual outcome of an event and are signaled in the main clause by words like tam or ita, introducing a consequence with ut.
-- Negative result clauses are distinguished from negative purpose clauses by employing ut non rather than ne.
-- The choice of subjunctive tense within these clauses relies entirely on whether the governing main verb represents a primary or secondary tense.
+
+- A purpose clause states an aim with ut and the subjunctive, and a negative purpose uses nē, so ut prōsim means that I may serve.
+- A result clause states an outcome with ut and the subjunctive, translated as that, and is usually announced by tam, ita, sīc, tantus, tot or adeō in the main clause.
+- A negative result uses ut nōn or ut with a word such as nēmō, never nē, because a result is a statement of fact and nōn negates statements.
+- Both clauses follow the sequence of tenses, taking the present subjunctive after a primary main verb and normally the imperfect after a secondary one.
+- Flūmen tam altum erat ut mīlitēs trānsīre nōn possent means the river was so deep that the soldiers could not cross.

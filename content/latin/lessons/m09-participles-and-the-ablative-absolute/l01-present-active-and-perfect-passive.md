@@ -1,23 +1,43 @@
 # Present Active and Perfect Passive Participles
 
-Imagine looking at a burning house or reading a signed contract. In those everyday phrases, the words burning and signed are doing double duty. They are verbs because they describe an action, but they act like adjectives because they modify a noun. Latin possesses a remarkably flexible version of this verbal adjective, known as a participle. By mastering participles, you unlock a powerful tool for condensing complex ideas into elegant, fluid sentences, moving well beyond the basic clauses we explored in our last lesson on complex syntax.
+In the second book of Virgil's Aeneid, the Trojans find a huge wooden horse outside their walls, and the priest Laocoön warns them against it: timeō Danaōs et dōna ferentēs. I fear the Greeks even when they bring gifts. Danaōs is the Greeks as an object, et here means even, and dōna is gifts. The last word, ferentēs, comes from ferō, carry or bring, yet it ends like a third declension adjective and agrees with Danaōs. It is a participle, a verbal adjective: a word that keeps a verb's meaning and its power to take an object, but declines and agrees like an adjective. How is such a word built, and what does it say about time?
 
-A participle is fundamentally a hybrid part of speech. It borrows traits from verbs by having tense and sometimes voice, meaning it can show ongoing or completed action and even take objects. Yet it borrows traits from adjectives by agreeing with a noun in gender, number, and case, declining right along with the words it modifies. In classical Latin, participles appear with frequency across prose and poetry alike, allowing authors to pack rich layers of narrative action into a single phrase.
+A participle has two sides. As a verb, it has a tense and a voice, and it can take an object, as ferentēs takes dōna. As an adjective, it agrees with a noun in gender, number and case. Latin has four participles. This lesson builds the two that readers meet most often: the present active participle and the perfect passive participle. The other two belong to the lesson Future Participles and the Gerundive.
 
-We begin with the present active participle, which describes an ongoing action happening at the same time as the main verb of the sentence. Think of it as the English ending in ing, such as running, shouting, or seeing. To form a present active participle in Latin, you take the present stem of a verb and add the ending ns, which becomes ntis in the genitive. For the first and second conjugations, you use, for example, amans, meaning loving, from the verb amare. For the third and fourth conjugations, you use a similar pattern with a slight vowel shift, such as audiens, meaning hearing, from audire.
+The present active participle means doing something. Take the present stem, the infinitive without its r-e. In the first and second conjugations, add n-s. Amāre gives amāns, loving, and monēre gives monēns, warning. In the third and fourth conjugations, including the i-o verbs, a long e comes before the n-s. Regere gives regēns, ruling, capere gives capiēns, taking, and audīre gives audiēns, hearing. The genitive replaces the n-s with n-t-i-s: amantis, regentis, audientis. Notice the vowel. It is long before n-s and short before n-t, so amāns but amantis.
 
-Crucially, present active participles decline according to the third declension, specifically following the i-stem pattern that you learned previously. If you are describing a loving mother in the nominative case, you write mater amans. If you are talking about that same mother in the genitive case, the participle shifts to matris amantis. This means that whenever you spot a third declension adjective ending in ns or ntis, you are almost certainly looking at a present active participle in action.
+The genitive gives the stem, and from there the participle declines like ingēns, ingentis, huge, from the lesson Third Declension Adjectives. One nominative serves all three genders. The other forms add third declension endings to the stem in n-t, with the i-stem features you know: a genitive plural in i-u-m and a neuter plural in i-a. Ferentēs has the long e s of the masculine accusative plural. One detail differs from ingēns. In the ablative singular a participle describing an action usually ends in short e, as in amante, while the long i ending appears when the word has become a plain adjective.
 
-Next, we turn to the perfect passive participle, which describes an action that has already been completed in the past, and which is experienced passively by the noun it modifies. Think of the English phrase the conquered city or the written letter. To find this participle in Latin, you look to the fourth principal part of a verb, which is the perfect passive participle form itself, usually ending in us, a, um. For instance, portatus means having been carried, and captus means having been captured.
+What time does it mark? Not the present on the calendar, but the same time as the main verb. In an invented variation, Trōiānī Graecōs dōna ferentēs timēbant, the Trojans feared the Greeks bringing gifts, the bringing is past because the fearing is past.
 
-Unlike their present active counterparts, perfect passive participles decline entirely according to the first and second declensions, using masculine us, feminine short ah, and neuter um patterns. If you want to describe a captured city in the accusative case, you use urbem captam. Because Latin lacks a native present passive participle—there is no direct way to say being carried in a single word—the language relies heavily on this perfect passive participle to bridge the narrative gap, allowing past completed actions to modify living nouns smoothly.
+The second participle is the perfect passive participle, which means having been done to. It comes from the fourth principal part, which the lesson Principal Parts and Verb Stems gave in the shape ending in u-m, such as laudātum. Replace the u-m with the endings u-s, a and u-m of the bonus pattern: laudātus, laudāta, laudātum, praised, having been praised. Capiō, capere, cēpī, captum gives captus, captured. Mittō, mittere, mīsī, missum gives missus, sent. It declines exactly like bonus, bona, bonum. Its voice is passive, so the noun it agrees with is the one acted on. Its time is earlier than the main verb.
 
-Let us look at a brief worked example. Consider the Latin phrase miles vulneratus in castra rediit, meaning the wounded soldier returned into the camp. Here, vulneratus is a perfect passive participle meaning having been wounded, derived from the fourth principal part of vulnerare. It agrees in masculine nominative singular with miles, the subject soldier, neatly condensing the concept of a soldier who had been wounded into a single, cohesive verbal adjective.
+Two gaps follow from this pair. Latin has no present passive participle for being praised, and ordinary verbs have no perfect active participle for having praised. Much of the rest of this module is Latin's way of working around those gaps.
 
-As you read and parse Latin sentences, identifying whether a participle is present active or perfect passive will instantly clarify the time relationship between the verbal action and the main verb. In our next lesson, we will expand this verbal toolkit even further by investigating future participles and the gerundive.
+Here is a worked case with two invented sentences: Nauta puellam cantantem audit, and Rēgīna epistulam scrīptam legit.
+
+Step one, find the verbs inside the participles. Cantantem comes from cantō, cantāre, sing. Scrīptam comes from scrībō, scrībere, scrīpsī, scrīptum, write.
+
+Step two, build the present participle. The stem cantā plus n-s gives cantāns, genitive cantantis, stem cantant.
+
+Step three, make it agree. Puellam, girl, is feminine accusative singular, so the participle takes e-m: cantantem. The sailor hears the girl singing, and the singing happens at the same time as the hearing.
+
+Step four, build the perfect passive participle. The fourth part scrīptum gives scrīptus, scrīpta, scrīptum. Epistulam, letter, is feminine accusative singular, so the form is scrīptam.
+
+Step five, translate with the participle's time and voice. The queen reads the letter that has been written. The writing came first, and the letter received it.
+
+Here is the usual mistake: reading the perfect passive participle as active. Learners see mīles captus and say the soldier having captured. Captus is passive. The soldier is the one who was captured. The same habit turns epistula scrīpta into a letter that wrote, which makes no sense.
+
+Now a check. How do you say of the singing sailors, using nauta and cantō? And how do you say the soldiers, having been sent, as the subject, using mīles and mittō? Answer before going on.
+
+Of the singing sailors is nautārum cantantium. Nautārum is genitive plural, and the participle takes the i-stem genitive plural, i-u-m, on the stem cantant. The soldiers, having been sent, is mīlitēs missī. Mīlitēs is masculine nominative plural, so missus takes the plural long i, like bonī.
+
+You can now build the present active participle of any conjugation, decline it on its stem in n-t, form the perfect passive participle from the fourth principal part, and read each one's time against the main verb. The Koine Greek lesson Present Active Participles shows Greek making the same kind of word.
 
 ## Key ideas
-- A participle is a verbal adjective that combines verb characteristics like tense and voice with adjective traits of gender, number, and case agreement.
-- The present active participle describes an ongoing action happening simultaneously with the main verb and declines according to third declension i-stem patterns.
-- The perfect passive participle denotes a completed past action experienced passively by the noun and declines using first and second declension endings.
-- Recognizing these participles allows you to unpack condensed narrative descriptions and clarify the precise timing of actions within a complex Latin sentence.
+
+- A participle is a verbal adjective: it has tense and voice and can take an object, and it agrees with a noun in gender, number and case.
+- The present active participle adds n-s to the present stem, with a long e before it in the third and fourth conjugations, as in amāns, regēns and audiēns.
+- It declines like ingēns on the stem shown by the genitive, as amantis, with a genitive plural in i-u-m and usually a short e in the ablative singular.
+- The perfect passive participle takes the fourth principal part with the endings of bonus, as laudātus, captus and missus, and the noun it agrees with receives the action.
+- A present participle marks the same time as the main verb and a perfect participle an earlier time, so nauta puellam cantantem audit means the sailor hears the girl singing.

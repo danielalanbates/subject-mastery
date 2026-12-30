@@ -27,4 +27,4 @@ Students should also counterbalance talker voices across trials. Voice changes c
 - VOT formant transitions fricative spectral cues weightings reliability trading relations languages dialects perception.
 - Prototype central exemplars stored instances distributional learning infants acoustic category structures models.
 - Talker normalization voice rate context recalibration Ganong lexical effects restoration illusions perception.
-- Developmental infants adults nonnative contrasts discrimination declines continuum designs endpoint naturalness tasks.
+- Developmental studies of infants and adults show declining discrimination of nonnative contrasts, tested with continuum designs and endpoint naturalness tasks.

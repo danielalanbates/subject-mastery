@@ -27,6 +27,6 @@ Students should also smooth WACC estimates across cycles. Temporary rate spikes 
 ## Key ideas
 - EVA NOPAT minus invested capital WACC capital charge Stern Stewart residual operating profit framework.
 - MVA market values invested capital residual income dividend discounting present value equivalence creations.
-- Adjustments leases R and D brands LIFO reserves deferred taxes goodwill nonrecurring provisions.
+- Adjustments capitalize leases, research and development, and brands, convert last-in-first-out reserves, and correct deferred taxes, goodwill, and nonrecurring provisions.
 - ROIC WACC spreads invested capital competitive advantage durability capital intensity performance bonuses.
 - Divisional EVA improvements capital allocations divestitures gaming myopia estimates limitations applications.

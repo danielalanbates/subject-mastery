@@ -28,6 +28,6 @@ Students should also survey deserted qanat galleries systematically. Underground
 ## Key ideas
 - Derbent Caucasus walls Gorgan Alexander ramparts Sasanian eastern defensive systems frontiers.
 - Hephthalites Oxus wars steppe nomads Turkic Khaganates Khazars Avars confederations empires.
-- Samarkand Bukhara Merv oases qanat irrigation agriculture Silk Road trade networks cities.
+- Samarkand, Bukhara, and Merv oases used qanat irrigation for agriculture and Silk Road trade network cities.
 - Sogdian merchants diasporas letters coins prices religions languages translations archives.
 - Roman Sasanian Chinese comparisons walls mobility nomad governance tribute diplomacy effectiveness.

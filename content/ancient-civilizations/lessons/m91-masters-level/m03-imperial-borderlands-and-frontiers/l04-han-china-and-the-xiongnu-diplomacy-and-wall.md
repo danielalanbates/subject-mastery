@@ -27,7 +27,7 @@ Students should also excavate beacon towers and garrison refuse. Wooden document
 
 ## Key ideas
 - Modu Chanyu Xiongnu confederation mounted archery pastoralism raids tribute Pingcheng encirclement.
-- Han Wudi campaigns Huo Qubing Wei Qing Hexi corridor Tarim Basin protectorates garrisons.
+- Han Wudi's campaigns with Huo Qubing and Wei Qing secured the Hexi corridor and Tarim Basin protectorates and garrisons.
 - Heqin princess marriages tributary diplomacy silks horses border markets peace gifts exchanges.
 - Walls beacons Juyan Dunhuang manuscripts segments rammed earth systems signaling logistics.
-- Shiji Sima Qian biases steppe agrarian syntheses Turks Mongols comparisons confederation diversity.
+- Critical readings of Sima Qian's Shiji weigh its biases, compare steppe and agrarian syntheses, and assess Turk and Mongol confederation diversity.

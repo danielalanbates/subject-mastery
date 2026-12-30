@@ -32,7 +32,7 @@ Students should also study dung and fodder remains. Herd diets appear in coproli
 
 
 ## Key ideas
-- NISP MNI biomass meat weight utility faunal quantification killoff age sex herd management.
+- Number of identified specimens and minimum number of individuals, biomass and meat weight utility indices quantify fauna, while kill-off age and sex profiles inform herd management.
 - Flotation seeds fruits charcoal wood pollen phytolith starch archaeobotany recovery methods.
 - Domestication rachis shattering cereal morphologies horn cores size managed wild transitions.
 - Recovery mesh biases sampling contexts hearths storage midden regional vegetation pollen.

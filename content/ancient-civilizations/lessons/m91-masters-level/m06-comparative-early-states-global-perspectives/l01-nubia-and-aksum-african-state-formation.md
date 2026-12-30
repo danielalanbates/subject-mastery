@@ -28,8 +28,8 @@ Researchers should also support Sudanese and Ethiopian excavation leadership. Lo
 
 
 ## Key ideas
-- Kerma Napata Meroe Kushite kingdoms Nubia Nile Piankhy Taharqa Meroitic iron pyramids.
-- Aksum Adulis Red Sea gold ivory incense Ezana coins Ge ez Christianization stelae.
+- Kerma, Napata, and Meroe were Kushite kingdoms in Nubia on the Nile, where Piankhy and Taharqa ruled and Meroitic iron-working centers built pyramids.
+- Aksum traded through Adulis on the Red Sea in gold, ivory, and incense; Ezana's coins, Ge'ez inscriptions, Christianization, and royal stelae mark the kingdom.
 - Cataract desert resources indigenous external influence debates African state formation theories.
 - Settlement excavation houses workshops farms everyday Nubia elite monument biases corrections.
 - Heritage dams threats looting African scholars communities centred interpretations protections.

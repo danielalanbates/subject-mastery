@@ -26,7 +26,7 @@ Students should also verify no arbitrage bounds daily. Calls must exceed intrins
 
 ## Key ideas
 - Calls puts strikes expirations premiums European American styles options contracts definitions.
-- Geometric Brownian motion lognormal Ito lemma stochastic calculus Brownian dynamics stock prices.
+- Geometric Brownian motion with lognormal returns underpins the Ito lemma in stochastic calculus for Brownian dynamics of stock prices.
 - Replication delta hedging self financing portfolios partial differential equation derivations risk elimination.
 - BSM d one d two cumulative normal calls puts Greeks delta gamma theta vega rho sensitivities.
 - Assumptions diagnostics jumps dividends stochastic volatility frictions calibrations smiles extensions.

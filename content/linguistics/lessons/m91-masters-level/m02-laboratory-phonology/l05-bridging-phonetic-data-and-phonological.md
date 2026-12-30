@@ -26,7 +26,7 @@ Teams should also archive raw signals with derived measures. Future theories may
 
 ## Key ideas
 - Abstract underlying surface representations features constraints alternations phonemic allophonic complementary gradient categorical distinctions.
-- Browman Goldstein Laboratory Phonology empirical grounding Pierrehumbert exemplars Bybee frequency entrenchment usage theories.
+- Browman and Goldstein's laboratory phonology builds empirical grounding from Pierrehumbert's exemplars and Bybee's frequency entrenchment in usage-based theories.
 - Gradience optionality variable stochastic competing grammars lexical exceptions analogies schemas phonetic phonological interfaces.
 - Feedforward feedback modularity production perception monitoring speaker listener loops category learning interfaces.
 - Linking hypotheses predictions acoustic articulatory patterns near mergers variable contexts representations evidence constraints.

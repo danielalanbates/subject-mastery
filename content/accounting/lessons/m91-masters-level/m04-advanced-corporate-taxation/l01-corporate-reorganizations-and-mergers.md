@@ -23,7 +23,7 @@ Students should also study attributes through losses credits earnings carryovers
 Students should also examine multi state tax apportionment next lesson following themes following sequence following advanced corporate taxation following. Students should assess documentation term sheets early considerations. Acquisitions restructurings tax deferrals students structure compliantly.
 
 ## Key ideas
-- A B C D E F G reorganization types statutory stock asset divisive recapitalization mere change bankruptcy transactions.
+- Type A through G reorganizations include statutory mergers, stock and asset acquisitions, divisive separations, recapitalizations, mere changes, and bankruptcy transactions.
 - Continuity interest business enterprise proprietary preservation step transaction doctrines integrated plans qualification.
 - Boot cash other property taxable gain recipients carryover basis holding period tacking shareholders corporations.
 - Taxable asset acquisitions three thirty eight h ten elections step ups buyers sellers deal structures.

@@ -28,7 +28,7 @@ Curators should also publish vocabularies as linked data. Controlled terms thems
 
 ## Key ideas
 - Relational tables primary foreign keys normalization entities sites artifacts contexts schemas constraints.
-- RDF triples subjects predicates objects URIs linked open data vocabularies namespaces publication.
+- Resource Description Framework triples of subjects, predicates, and objects use uniform resource identifiers, with linked open data vocabularies and namespaces for publication.
 - CIDOC CRM ontologies classes properties events actors places objects times harmonization mappings.
 - SPARQL queries federated endpoints Pelagios Pleiades gazetteers identifiers place reconciliations.
 - Persistent identifiers policies thesauri code lists versioning migrations changelogs documentation.

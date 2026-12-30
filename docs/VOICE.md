@@ -133,6 +133,14 @@ unchanged (checked by hash before and after). Not yet heard: render a few of the
 before the subject is re-narrated; any word that sounds wrong is fixed here, not in the lesson.
 Rewrites of modules 5 to 12 will add more forms the same way.
 
+**2026-12-30, rewritten modules 5 to 8.** Modules 5 to 8 (third declension, pronouns and
+prepositions, middle and passive, participles) added about 230 forms under their own dated comment,
+generated with the same Erasmian scheme (eta as ay, omega as oh, ai as eye, chi as k, final -os as
+oss). New context rules cover Greek words that are also English words in the phrases these lessons
+use: to, he, on, me, se, en, di, ton, ten, sun, pan, id, par and ago. Latin se is read as say, and
+the English "the sun" is left alone. The dictionary now holds 704 lowercase forms. `speech_segments`
+for the 2,643 lessons in other subjects is again unchanged, checked by hashing them before and after.
+
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 
 | Part | Licence | Evidence |

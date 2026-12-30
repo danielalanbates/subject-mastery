@@ -481,7 +481,8 @@ _MATH_CMD_WORDS = {
     "subset": "subset", "subseteq": "subset of", "supset": "superset", "cup": "union",
     "cap": "intersect", "emptyset": "the empty set", "partial": "partial", "nabla": "del",
     "forall": "for all", "exists": "there exists", "Rightarrow": "implies", "to": "to",
-    "mapsto": "maps to", "iff": "if and only if",
+    "mapsto": "maps to", "iff": "if and only if", "neg": "not", "equiv": "is equivalent to",
+    "wedge": "and", "vee": "or", "land": "and", "lor": "or", "lnot": "not",
     "rightarrow": "to", "leftarrow": "from", "times": "times", "cdot": "times",
     "div": "divided by", "pm": "plus or minus", "mp": "minus or plus", "propto": "proportional to",
     "sim": "is similar to", "cong": "is congruent to", "perp": "perpendicular to",
@@ -667,7 +668,13 @@ def _verbalise_tex(tex):
     s = re.sub(r"([fghFGH])\s*\(\s*([^()]*?)\s*\)", r"\1 of \2", s)
     s = re.sub(r"\b((?:sine|cosine|tangent|secant|cosecant|cotangent|log|natural log|exponential))\s*\(\s*([^()]*?)\s*\)",
                r"\1 of \2", s)
-    s = re.sub(r"([A-Za-z])\s*\(([^()]*)\)", r"\1 times \2", s)  # implicit product n(n+1)
+    # Implicit product n(n+1) -> "times"; two-argument application R(x, y) -> "of".
+    def _app(m):
+        inner = m.group(2).strip()
+        if "," in inner or re.fullmatch(r"[A-Za-z](?: (?:squared|cubed|sub [A-Za-z0-9]+|to the power [A-Za-z0-9]+))?", inner):
+            return f"{m.group(1)} of {inner}"  # application R(x, y), phi(x), f(x squared)
+        return f"{m.group(1)} times {inner}"    # implicit product n(n+1)
+    s = re.sub(r"([A-Za-z])\s*\(([^()]*)\)", _app, s)
     s = s.replace("(", " ").replace(")", " ")
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"(?<![A-Za-z])dx\b", "d x", s)                  # the differential

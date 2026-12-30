@@ -91,10 +91,15 @@ docs/DEPTH_EXPANSION_PLAN.md.
 - Next: finish mathematics master's expansion module by module
   (m92 levels), then other STEM subjects; watch the Cloudflare Pages
   25,000-file deployment limit (see plan doc).
-- Progress 2026-12-30 (same day, later): m92 modules m02-m06 drafted,
-  registered, contract-green, and fully narrated with Hadley (48/48
-  lessons across m01-m06 pass hear-back, durations 286-362s); m07
-  probability drafted and rendering. Verbaliser hardening from ASR
+- Progress 2026-12-30 (same day, later): m92 modules m02-m12 drafted
+  and registered contract-green; m13 (measure theory II) and m14
+  (real analysis II) second-pass modules also drafted and registered.
+  Narration: m01-m12 each narrated once with hear-back pass
+  (96/96 after segment rewrites); a later verbaliser change
+  (single-letter application reads "of", \neg/\equiv spoken) staled
+  76 recordings, re-render sweep in progress at commit time; m13
+  (in sweep) and m14 (queued after) finish the set. Verbaliser
+  hardening from ASR
   failures: token joining with spaces (no more "cosinetheta" glue),
   `<`/`>` spoken, `|` dropped, `\iff`, `\mapsto`, `\operatorname{Gal}(...)`
   and `\det(...)` read as "of", `\text{...}` kept as whole words,

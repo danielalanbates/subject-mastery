@@ -1,0 +1,24 @@
+# Floating-Point Arithmetic and Error Analysis
+
+Computers store reals in binary floating point: sign, exponent, mantissa. Rounding errors are relative, roughly $2^{-53} \approx 1.1 \times 10^{-16}$ per operation in double precision. This lesson develops the floating-point model, condition numbers, and stability analysis that separate trustworthy computation from amplified noise.
+
+A double is $\pm m \times 2^e$ with $m \in [1, 2)$ stored to 53 bits including the hidden leading one. The unit roundoff $u = 2^{-53}$ bounds relative error: computed $\text{fl}(x \circ y) = (x \circ y)(1 + \delta)$ with $|\delta| \leq u$ for $+, -, \times, /$, barring overflow and underflow. Cancellation is the enemy: subtracting nearly equal numbers amplifies relative error arbitrarily, since absolute errors stay while the result shrinks. The quadratic formula suffers catastrophic cancellation in one root; the stable form rewrites with the product of roots. Summation naive versus pairwise summation differs by factors of $n$ in error growth; Kahan compensated summation recovers accuracy nearly free.
+
+Conditioning is problem sensitivity, independent of algorithm: for $f(x)$, condition number $\kappa = |x f'(x) / f(x)|$ measures relative output perturbation per relative input perturbation. Linear systems $Ax = b$: $\kappa(A) = \|A\| \|A^{-1}\|$ bounds solution sensitivity; $\kappa \sim 10^{16}$ means no digits survive. Polynomial evaluation at clustered roots, Hilbert matrices, and Vandermonde systems are ill-conditioned by birth. Backward stability is the algorithm-side virtue: computed solution exactly solves a slightly perturbed problem. Gaussian elimination with partial pivoting is backward stable; growth factors are usually modest, worst-case exponential on contrived matrices.
+
+Residuals reassure misleadingly: small residual $r = b - A\hat{x}$ can coexist with huge error $\hat{x} - x$ when $A$ is ill-conditioned, since $\| \hat{x} - x \| \leq \kappa(A) \| r \| / \| A \|$ is the honest bound. Iterative refinement polishes solutions using higher-precision residuals. Mixed precision modern hardware — single precision speeds, double corrections — industrializes the same ideas.
+
+Error taxonomy organizes practice. Rounding errors from finite precision are analyzable and usually benign. Truncation errors from discretization — step sizes, series cutoffs — are controlled by convergence theory in later lessons. Data errors from measurement and model errors from wrong equations dominate honest uncertainty in applications, and they obey no $2^{-53}$ bound: sensitivity analysis via condition numbers propagates all three through the same formulas. Mixed-precision computing exploits the hierarchy deliberately: factor in single precision for speed, refine in double, accumulate in extended — three precisions cooperating the way compensated summation cooperates with naive sums.
+
+Special values and traps complete the model. Denormals lose precision gradually toward zero; infinities and NaNs propagate per IEEE rules, and signed zeros distinguish branch cuts. Fused multiply-add computes $a b + c$ with one rounding instead of two, improving both speed and accuracy in inner products. Deterministic reproducibility across compilers and hardware is not guaranteed by the standard — contraction and reassociation reorder operations — so verified comparisons across platforms test specifications, not bit patterns. Interval arithmetic encloses true results rigorously at higher cost, the validated-computing school's answer to every issue in this lesson.
+
+Condition estimation in running software closes the loop: LAPACK's condition estimators sample the inverse's action to estimate $\kappa$ at $O(n^2)$ cost instead of $O(n^3)$, and solvers warn when digits are predicted lost. The professional habit this lesson instills is reflexive: before trusting digits, ask for the condition number and the residual, in that order.
+
+For practice, students should compute in floating point by hand-simulation the cancellation in $\sqrt{x + 1} - \sqrt{x}$ at large $x$ and derive the stable conjugate rewrite. They should estimate relative error growth for naive summation of $n$ terms as $O(nu)$ versus pairwise $O(\log n \cdot u)$. Finally, they should compute the condition number of the $3 \times 3$ Hilbert matrix approximately and state how many digits a solve can trustworthy deliver.
+
+## Key ideas
+- Doubles carry relative error $u \approx 10^{-16}$ per operation; cancellation amplifies it.
+- Condition numbers measure problem sensitivity before any algorithm runs.
+- Backward stability means small residual against a perturbed problem; pivoting provides it.
+- Small residuals do not imply small errors when $\kappa(A)$ is large.
+- Stable reformulations — conjugate forms, pairwise sums, refinement — recover accuracy cheaply.

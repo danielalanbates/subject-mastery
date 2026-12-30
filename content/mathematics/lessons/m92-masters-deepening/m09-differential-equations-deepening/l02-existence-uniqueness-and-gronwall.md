@@ -1,0 +1,22 @@
+# Existence, Uniqueness, and Gronwall's Inequality
+
+Separation produces formulas but says nothing about whether solutions exist for general $f$. Picard-Lindelöf theory answers: Lipschitz $f$ gives unique solutions; continuous $f$ gives existence at least. Gronwall's inequality converts differential inequalities into bounds and is the engine of continuous dependence and stability theory. This lesson states and uses the fundamental existence theorem.
+
+The initial value problem $y' = f(x, y)$, $y(x_0) = y_0$ with $f$ continuous near $(x_0, y_0)$ has at least one solution on some interval — Peano existence, proved by Euler polygonal approximations and Arzelà-Ascoli compactness from the topology module. If additionally $f$ is Lipschitz in $y$ on a rectangle — $|f(x, y_1) - f(x, y_2)| \leq L |y_1 - y_2|$ — the solution is unique and Picard iteration $y_{n+1}(x) = y_0 + \int_{x_0}^{x} f(t, y_n(t)) dt$ converges to it uniformly. Smooth $f$ in $y$ is locally Lipschitz, so classical equations are covered. Failure modes are classics: $y' = 3 y^{2/3}$ with $y(0) = 0$ has infinitely many solutions through the origin because $y^{2/3}$ is not Lipschitz at zero; $y' = y^2$ with $y(0) = 1$ has unique solution $1/(1 - x)$ blowing up at $x = 1$ — maximal intervals are open, uniqueness holds inside them.
+
+Gronwall's inequality: if $u(t) \leq a + \int_{x_0}^{t} L u(s) \, ds$ for nonnegative continuous $u$ and constant $L \geq 0$, then $u(t) \leq a e^{L (t - x_0)}$. The proof differentiates the integrating-factor trick. Consequences run the theory: uniqueness by applying Gronwall to $|y_1 - y_2|$; continuous dependence on initial data and parameters with exponential-in-$L$ constants; a priori bounds preventing finite blow-up when $f$ grows at most linearly. Gronwall is where Lipschitz constants become error bars.
+
+Continuation and blow-up complete the picture. Solutions extend to maximal intervals; finite endpoints mean escape from every compact set — blow-up, or exit through the boundary of the domain. Linear equations with continuous coefficients live on the whole coefficient interval, no blow-up possible, by Gronwall bounds on compacta. Nonlinear blow-up criteria — comparison with $y' = y^2$ — predict finite-time singularities in fluid and reaction models, the Millennium-adjacent territory of Navier-Stokes regularity reduced to this lesson's grammar.
+
+Picard iteration is also an algorithm: successive approximations $y_{n+1} = y_0 + \int f(t, y_n) dt$ converge geometrically on short intervals with rate governed by the Lipschitz constant times interval length, and the numerical methods lesson's Runge-Kutta schemes are its optimized descendants. The contraction mapping principle behind Picard — the integral operator is a contraction on $C([x_0, x_0 + \delta])$ with sup norm when $L \delta < 1$ — is the same Banach fixed-point theorem functional analysis uses for implicit functions and integral equations. Existence theory and numerical analysis share this root.
+
+Continuous dependence sharpens through Gronwall applied to difference equations: $|y_1(x) - y_2(x)| \leq |y_{10} - y_{20}| e^{L|x - x_0|}$ under Lipschitz $f$, so initial errors amplify at most exponentially with rate $L$. For chaotic systems the effective $L$ along trajectories is a Lyapunov exponent, and predictability horizons are logarithmic in tolerance — weather forecasting's two-week wall is Gronwall with meteorological numbers. Backward uniqueness and unique continuation — solutions agreeing on sets determine values elsewhere under analyticity — connect existence theory to complex analysis rigidity.
+
+For practice, students should prove uniqueness for $y' = y$, $y(0) = 0$ directly by Gronwall applied to $|y|$, concluding $y \equiv 0$. They should exhibit three distinct solutions of $y' = 3y^{2/3}$, $y(0) = 0$ using the cube family glued at the origin. Finally, they should apply Picard iteration twice to $y' = xy$, $y(0) = 1$, starting from $y_0 \equiv 1$, and recognize the exponential series emerging.
+
+## Key ideas
+- Peano: continuity gives existence; Lipschitz in $y$ gives uniqueness by Picard iteration.
+- Non-Lipschitz points allow multiple solutions; maximal intervals are open at blow-up ends.
+- Gronwall bounds integral inequalities by exponentials, yielding uniqueness and continuous dependence.
+- Linear equations never blow up inside their coefficient interval.
+- Comparison with $y^2$ type equations predicts finite-time blow-up in nonlinear models.

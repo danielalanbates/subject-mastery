@@ -1,0 +1,24 @@
+# Confidence Intervals and Coverage
+
+A confidence interval is a random interval that covers the parameter with scheduled probability over repeated samples. The 95% confidence interval for a normal mean is $\bar{X} \pm 1.96 \sigma / \sqrt{n}$ with known $\sigma$, and with the t-quantile $t_{n-1}$ replacing $1.96$ when $\sigma$ is estimated by $S$. This lesson develops pivotal construction, exact versus asymptotic intervals, and the interpretation discipline practitioners owe their readers.
+
+Pivotal quantities generate intervals: a function of data and parameter whose distribution is parameter-free. For normal samples, $\frac{\bar{X} - \mu}{\sigma / \sqrt{n}}$ is standard normal; $\frac{\bar{X} - \mu}{S / \sqrt{n}}$ is t with $n - 1$ degrees of freedom — Gosset's 1908 result that made small-sample inference exact. Inverting pivot inequalities $\mathbb{P}(-q \leq \text{pivot} \leq q) = 1 - \alpha$ gives intervals with exact coverage. For binomial proportions the Wilson score interval inverts the score test and outperforms Wald intervals near boundaries; Clopper-Pearson inverts exact binomial tests for guaranteed but conservative coverage.
+
+Asymptotic intervals come from asymptotic normality: $\hat{\theta} \pm z_{\alpha/2} \sqrt{\widehat{\operatorname{Var}}(\hat{\theta})}$ with estimated variance from Fisher information or the sandwich estimator under misspecification. Percentile bootstrap intervals resample the empirical distribution and read quantiles; studentized bootstrap intervals studentize first and correct the pivotal's skewness. Coverage is the contract: nominal 95% should mean unconditional coverage 95% over repeated sampling, with conditional coverage a stricter, generally unattainable ideal outside pivots.
+
+Misinterpretation is endemic. A realized interval either contains the parameter or not; 95% describes the procedure, not this interval. Bayesian credible intervals answer the posterior question instead. Confidence distributions and e-values attempt posterior-like readings with frequentist warranties. Reporting discipline: state the procedure, level, assumptions, and sample size; never write "95% probability the parameter is in this interval" for a frequentist interval.
+
+Simultaneous intervals multiply the coverage problem: $k$ intervals at level $1 - \alpha$ cover jointly with probability $(1 - \alpha)^k$ under independence, so Bonferroni and Šidák corrections buy familywise coverage at width cost. Scheffé intervals cover all contrasts simultaneously in linear models. Prediction intervals widen confidence intervals by the irreducible noise variance: $\hat{\theta} \pm z \sigma \sqrt{1 + 1/n}$ for a new observation, answering a genuinely different question students conflate at their peril. Tolerance intervals go further, covering a fraction of the population with stated confidence. Fiducial and confidence-distribution methods attempt posterior-style readings of frequentist constructions, with matching-prior calibrations where they succeed.
+
+Regression contexts add simultaneous bands: Scheffé bands cover all linear combinations of coefficients at once, pointwise bands cover the mean response at each $x$ separately, and prediction bands widen further for new observations. Each answers a different question, and naming which band is plotted is part of honest reporting.
+
+Fieller's theorem constructs intervals for ratios of normal means where delta-method intervals misbehave when the denominator estimate nears zero; its geometry produces bounded intervals, disjoint unions, or the whole line according to the denominator's significance — honest answers the Wald form cannot express. Intervals for variance components and correlation coefficients use Fisher's z transform $\operatorname{artanh}(r)$ to stabilize variance before inverting. Each construction starts from an exact or near-exact pivot; where no pivot exists, bootstrap and likelihood-ratio inversion are the general fallbacks.
+
+For practice, students should construct a t-interval for a normal mean from a sample of size 12 with given mean and standard deviation, computing degrees of freedom and the critical value. They should compare Wald and Wilson intervals for a proportion near zero, $2$ successes in $50$ trials, and explain the Wald interval's failure. Finally, they should explain in two sentences why interval width scales as $1 / \sqrt{n}$ and what that implies for halving a margin of error.
+
+## Key ideas
+- Pivotal inversion gives exact intervals: z for known variance, t for estimated variance.
+- Wilson and Clopper-Pearson handle proportions where Wald fails near boundaries.
+- Asymptotic intervals use estimated standard errors; bootstrap intervals resample the pivot.
+- Coverage is a property of the procedure across samples, not of one realized interval.
+- Width scales as $1/\sqrt{n}$; halving margin of error quadruples the sample size.

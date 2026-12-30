@@ -1061,6 +1061,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 919
     },
     "christian-apologetics/m09-christian-ethics-and-public-life/l02-human-dignity-and-the-image-of-god": {
@@ -1077,6 +1084,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 892
     },
     "christian-apologetics/m09-christian-ethics-and-public-life/l03-natural-law-in-public-discourse": {
@@ -1093,6 +1107,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 917,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 889
     },
     "christian-apologetics/m09-christian-ethics-and-public-life/l04-christian-engagement-in-pluralistic": {
@@ -1109,6 +1130,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 871
     },
     "christian-apologetics/m09-christian-ethics-and-public-life/l05-secular-critiques-of-religious-morality": {
@@ -1125,6 +1153,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 932,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 852
     },
     "christian-apologetics/m10-responding-to-objections/l01-critiques-from-new-atheism": {
@@ -1141,6 +1176,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 862
     },
     "christian-apologetics/m10-responding-to-objections/l02-scientism-and-the-limits-of-empiricism": {
@@ -1157,6 +1199,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 926,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 901
     },
     "christian-apologetics/m10-responding-to-objections/l03-psychological-and-evolutionary-reductionism": {
@@ -1175,6 +1224,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 912
     },
     "christian-apologetics/m10-responding-to-objections/l04-meaningfulness-of-secular-worldviews": {
@@ -1193,6 +1249,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 923,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 934
     },
     "christian-apologetics/m10-responding-to-objections/l05-postmodern-critiques-of-metanarratives": {
@@ -1209,6 +1272,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 922,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 895
     },
     "christian-apologetics/m11-apologetics-in-history/l01-augustine-and-early-church-defense": {
@@ -1227,6 +1297,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 923
     },
     "christian-apologetics/m11-apologetics-in-history/l02-thomas-aquinas-and-medieval-synthesis": {
@@ -1243,6 +1320,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 981
     },
     "christian-apologetics/m11-apologetics-in-history/l03-blaise-pascal-and-existential-apologetics": {
@@ -1261,6 +1345,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 932,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 944
     },
     "christian-apologetics/m11-apologetics-in-history/l04-c-s-lewis-and-twentieth-century-defense": {
@@ -1277,6 +1368,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 889,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 984
     },
     "christian-apologetics/m11-apologetics-in-history/l05-historical-shifts-in-method-and-scope": {
@@ -1293,6 +1391,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 866,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 927
     },
     "christian-apologetics/m12-argument-evaluation-and-charity/l01-assessing-validity-soundness-and-cumulative": {
@@ -1309,6 +1414,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 887,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 911
     },
     "christian-apologetics/m12-argument-evaluation-and-charity/l02-identifying-fallacies-in-theological-debates": {
@@ -1327,6 +1439,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 924,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 967
     },
     "christian-apologetics/m12-argument-evaluation-and-charity/l03-principle-of-charity-in-disagreement": {
@@ -1343,6 +1462,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 914,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 933
     },
     "christian-apologetics/m12-argument-evaluation-and-charity/l04-constructive-dialogue-across-worldview": {
@@ -1359,6 +1485,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 847,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 932
     },
     "christian-apologetics/m12-argument-evaluation-and-charity/l05-integrating-intellectual-rigor-with-personal": {
@@ -1375,6 +1508,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 866,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 956
     }
   },
